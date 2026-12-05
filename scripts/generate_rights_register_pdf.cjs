@@ -1910,6 +1910,7 @@ async function renderRegister() {
     'ks2_victorian_britain',
     'ks2_local_history_detective',
     'american_west',
+    'richard_and_john',
     'crime_punishment',
     'ocr_persian_empire',
     'ocr_alexander',

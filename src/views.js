@@ -253,6 +253,7 @@ export function renderDashboard() {
     edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
     migrants_britain: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
     anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
+    richard_and_john: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
     henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
     eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
     american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
@@ -2753,7 +2754,8 @@ function getHubTimingStrategyRows(unitId) {
         actionLabel: '8-Mark Importance Choice 2 (14m)',
       },
     ];
-  } else if (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') {
+  } else if (unitId === 'anglo_saxon_norman' || unitId === 'richard_and_john' || unitId === 'henry_viii_ministers') {
+    const bDates = unitId === 'richard_and_john' ? '1189–1216' : unitId === 'henry_viii_ministers' ? '1509–40' : '1060–88';
     rows = [
       {
         tariff: '4 Marks (2 × 2m)',
@@ -2761,7 +2763,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '6 mins',
         planSplit: '<strong>1 min</strong> identify 2 distinct features + supporting details',
         writeSplit:
-          '<strong>5 mins</strong> 2 crisp features with specific 1060–88 factual support',
+          `<strong>5 mins</strong> 2 crisp features with specific ${bDates} factual support`,
         actionMins: 6,
         actionLabel: '4-Mark Two Features (6m)',
       },
@@ -3123,6 +3125,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 2 (Booklet B): Anglo-Saxon and Norman England, c1060–88',
     searchHint: 'Select Paper 2 Booklet B1 (1HI0/B1) for Question Papers, Mark Schemes, and Examiner Reports.',
   },
+  richard_and_john: {
+    paperCode: '1HI0/B2',
+    paperName: 'Paper 2 (Booklet B): The reigns of King Richard I and King John, 1189–1216',
+    searchHint: 'Select Paper 2 Booklet B2 (1HI0/B2) for Question Papers, Mark Schemes, and Examiner Reports.',
+  },
   henry_viii_ministers: {
     paperCode: '1HI0/B3',
     paperName: 'Paper 2 (Booklet B): Henry VIII and his Ministers, 1509–40',
@@ -3365,6 +3372,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
   } else if (unitId === 'anglo_saxon_norman') {
     specTitle = 'Paper 2: Anglo-Saxon and Norman England, c1060–88';
     specPaperRef = '1HI0/B1';
+    defaultTime = '55 Minutes';
+    defaultMarks = '32 Marks';
+    pacingSummary =
+      'Single Booklet Duration: 55 mins &bull; Q4(a) Two Features (6m) &bull; Q4(b) Explain Why (19m) &bull; Q4(c) Essay (30m · 0 SPaG)';
+  } else if (unitId === 'richard_and_john') {
+    specTitle = 'Paper 2: The reigns of King Richard I and King John, 1189–1216';
+    specPaperRef = '1HI0/B2';
     defaultTime = '55 Minutes';
     defaultMarks = '32 Marks';
     pacingSummary =
@@ -3694,6 +3708,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'weimar_nazi_germany' ||
       unitId === 'eee' ||
       unitId === 'anglo_saxon_norman' ||
+      unitId === 'richard_and_john' ||
       unitId === 'henry_viii_ministers' ||
       unitId === 'usa' ||
       unitId === 'american_west' ||
@@ -3951,7 +3966,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
+  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

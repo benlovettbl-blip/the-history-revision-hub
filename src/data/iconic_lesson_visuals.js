@@ -1981,6 +1981,71 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // Queue #09: richard_and_john
+  // =========================================================================
+  richard_and_john: {
+    lesson_1: {
+      cardImage: "/images/richard_and_john/l01_banner_canterbury_cathedral_quire.jpg",
+      heroCameo: "/images/richard_and_john/l01_src_a_richard_i_silver_penny.jpg",
+      cameoAlt: "Silver Short Cross penny struck during King Richard I’s reign (Portable Antiquities Scheme FindID 613154, CC BY-SA 4.0)",
+    },
+    lesson_2: {
+      cardImage: "/images/richard_and_john/l02_banner_winchester_cathedral_nave.jpg",
+      heroCameo: "/images/richard_and_john/l02_b3_richard_i_great_seal.jpg",
+      cameoAlt: "Royal Great Seal of King Richard I showing the enthroned Angevin monarch holding sword and orb",
+    },
+    lesson_3: {
+      cardImage: "/images/richard_and_john/l03_banner_dover_castle_great_tower.jpg",
+      heroCameo: "/images/richard_and_john/l03_b3_pipe_roll_exchequer.jpg",
+      cameoAlt: "Notched medieval English Exchequer wooden tally stick split down the grain to audit sheriff county farms (British Museum, CC BY-SA 3.0)",
+    },
+    lesson_4: {
+      cardImage: "/images/richard_and_john/l04_banner_cliffords_tower_york.jpg",
+      heroCameo: "/images/richard_and_john/l04_src_b_york_shambles_medieval.jpg",
+      cameoAlt: "Overhanging medieval timber-framed shops along The Shambles in York illustrating merchant guild streets and urban trade",
+    },
+    lesson_5: {
+      cardImage: "/images/richard_and_john/l05_banner_temple_church_round_nave.jpg",
+      heroCameo: "/images/richard_and_john/l05_b5_knights_templar_seals_ms.jpg",
+      cameoAlt: "Medieval manuscript seals of the crusading Knights Templar displaying the emblem of two knights riding a single warhorse",
+    },
+    lesson_6: {
+      cardImage: "/images/richard_and_john/l06_banner_acre_crusader_walls.jpg",
+      heroCameo: "/images/richard_and_john/l06_b4_chertsey_tiles_richard_saladin.jpg",
+      cameoAlt: "Thirteenth-century Chertsey Abbey terracotta combat tiles depicting King Richard the Lionheart jousting against Sultan Saladin",
+    },
+    lesson_7: {
+      cardImage: "/images/richard_and_john/l07_banner_trifels_castle_palatinate.jpg",
+      heroCameo: "/images/richard_and_john/l07_b5_richard_lionheart_ransom_charter.jpg",
+      cameoAlt: "Stone ruins of Cistercian Rievaulx Abbey in Yorkshire, forced to surrender a full year’s wool harvest toward Richard I’s 1193–94 ransom (CC BY-SA 2.0)",
+    },
+    lesson_8: {
+      cardImage: "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",
+      heroCameo: "/images/richard_and_john/l08_b2_gisors_castle_normandy.jpg",
+      cameoAlt: "Stone keep and curtain walls of Gisors Castle on the Vexin frontier contested between Angevin kings and Philip II of France",
+    },
+    lesson_9: {
+      cardImage: "/images/richard_and_john/l09_banner_canterbury_christ_church_gate.jpg",
+      heroCameo: "/images/richard_and_john/l09_src_c_stephen_langton_seal.jpg",
+      cameoAlt: "Gothic Chapter House and cloisters of Lincoln Cathedral, allied with Archbishop Stephen Langton during the 1208–13 Interdict crisis",
+    },
+    lesson_10: {
+      cardImage: "/images/richard_and_john/l10_banner_battle_of_bouvines_1214.jpg",
+      heroCameo: "/images/richard_and_john/l10_b5_king_john_royal_hunting.jpg",
+      cameoAlt: "Fourteenth-century English illumination depicting King John riding to hounds with attendants and royal hunting dogs (British Library)",
+    },
+    lesson_11: {
+      cardImage: "/images/richard_and_john/l11_banner_lincoln_magna_carta_cathedral.jpg",
+      heroCameo: "/images/richard_and_john/l11_b2_articles_of_the_barons_1215.jpg",
+      cameoAlt: "Runnymede Magna Carta Memorial overlooking the neutral Thames meadow between royal Windsor and rebel-held London (CC BY-SA 4.0)",
+    },
+    lesson_12: {
+      cardImage: "/images/richard_and_john/l12_banner_gloucester_cathedral_nave.jpg",
+      heroCameo: "/images/richard_and_john/ki_william_marshal_effigy.jpg",
+      cameoAlt: "Purbeck marble effigy of regent William Marshal, 1st Earl of Pembroke, inside London’s Temple Church",
+    },
+  },
+  // =========================================================================
   // Queue #09: henry_viii_ministers
   // =========================================================================
   henry_viii_ministers: {

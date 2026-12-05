@@ -45,6 +45,7 @@ const GCSE_IDS = new Set([
   'eee',
   'edexcel_medicine',
   'henry_viii_ministers',
+  'richard_and_john',
   'migrants_britain',
   'gcse_cold_war',
   'usa',

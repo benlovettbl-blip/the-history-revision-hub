@@ -1110,6 +1110,55 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  richard_and_john: {
+    unitTitle: 'The reigns of King Richard I and King John, 1189–1216',
+    shortTitle: 'Richard I & King John',
+    unitCode: 'Option B2 (Paper 2)',
+    badgeColor: '#b45309',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition(
+        'richard_and_john',
+        'KT1',
+        'KT1: Life & Gov in England (1189–1216)',
+        'Key Topic 1: Life and government in England (1189–1216)',
+        '1189–1216',
+        [
+          'The Feudal System & Role of the Church',
+          'Kingship, Richard I & King John’s Claims',
+          'Royal Government, Sheriffs & Crown Finances',
+          'Countryside, Towns & Jews in Medieval England',
+        ],
+      ),
+      KT2: makeGcseFourEnquiryKtEdition(
+        'richard_and_john',
+        'KT2',
+        'KT2: Involvements Overseas (1189–1204)',
+        'Key Topic 2: Involvements overseas (1189–1204)',
+        '1189–1204',
+        [
+          'The Concept of Crusade & English Army',
+          'Richard, Saladin, Acre, Arsuf & Jerusalem',
+          'Capture, 150,000-Mark Ransom & Return',
+          'Chateau Gaillard & the Loss of Normandy (1204)',
+        ],
+      ),
+      KT3: makeGcseFourEnquiryKtEdition(
+        'richard_and_john',
+        'KT3',
+        'KT3: King John’s Downfall (1205–16)',
+        'Key Topic 3: King John’s downfall (1205–16)',
+        '1205–16',
+        [
+          'Dispute with the Papacy & 1208–13 Interdict',
+          'Baronial Fines, 1212 Plot & Bouvines (1214)',
+          'Magna Carta, Rochester & Prince Louis',
+          'John’s Death, 1216 Succession & William Marshal',
+        ],
+      ),
+    },
+  },
+
   henry_viii_ministers: {
     unitTitle: 'Henry VIII and his Ministers, 1509–40',
     shortTitle: 'Henry VIII & his Ministers',

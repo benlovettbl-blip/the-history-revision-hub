@@ -1,0 +1,141 @@
+{
+  "unitId": "richard_and_john",
+  "id": "richard_and_john_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "richard_and_john_unit_cover"
+  ],
+  "title": "King Richard I & King John — The Big Story (1189–1216)",
+  "eyebrow": "UNIT OVERTURE • 1189–1216",
+  "image": "/images/richard_and_john/unit_cover_richard_john_ms.jpg",
+  "credit": "Archival plates: Matthew Paris Historia Anglorum (British Library Royal MS 14 C. VII, Public Domain), Château Gaillard (CC BY-SA 4.0), Magna Carta 1215 (British Library Cotton MS Augustus II.106, Public Domain)",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 2 • 1189–1216",
+    "title": "King Richard I & King John",
+    "subtitle": "How did Crusade, Normandy’s collapse, and baronial fury force Magna Carta?"
+  },
+  "closingTitle": {
+    "eyebrow": "KING RICHARD I & KING JOHN • 1189–1216",
+    "title": "Why did Richard keep England loyal while John’s rule broke?",
+    "tagline": "Three Key Topics • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for late twelfth- and early thirteenth-century Angevin England. Strictly NO vocals, NO singing, NO humming, NO choir, NO modern brass fanfares. Austere medieval chamber score featuring solo bowed cello, resonant medieval lute, weathered harp, and a subtle muted low frame drum at 64 BPM in D Dorian. Opens with stately Westminster authority, builds urgent dramatic momentum across Third Crusade castles and Normandy’s fall, and concludes on an unresolved cathedral fifth resonance. Mixed gently for clear British voiceover narration.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What broke King John’s authority most catastrophically—losing Normandy in 1204, or pushing barons into civil war over taxes and Magna Carta in 1215?",
+    "tip": "Pick either the shattered frontier fortress of Château Gaillard or the parchment clauses of Magna Carta you just saw, and tell your partner in 60 seconds which one doomed John’s kingship.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      { "index": 0, "num": "KT1", "title": "Life & Government in England (1189–1216)" },
+      { "index": 4, "num": "KT2", "title": "Involvements Overseas (1189–1204)" },
+      { "index": 8, "num": "KT3", "title": "King John’s Downfall (1205–16)" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Feudal Pyramid, 1189",
+      "eraBadge": "KINGSHIP • SEP 1189",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/l02_banner_winchester_cathedral_nave.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 44,
+      "text": "Westminster Abbey, September 1189. Crowned King of England and Duke of Normandy, Richard the Lionheart ruled a cross-Channel empire bound together by feudal oaths, knight service, and the Church."
+    },
+    {
+      "id": "b2",
+      "label": "2. Dark Shadow at York",
+      "eraBadge": "JEWRY & TAX • 1190",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/l04_banner_cliffords_tower_york.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.02,
+      "scale": 1.24,
+      "originX": 52,
+      "originY": 48,
+      "text": "Yet royal power rested on brittle money and religious fear. Just six months into Richard’s reign, anti-Jewish riots swept London and ended in tragic fire atop Clifford’s Tower at York."
+    },
+    {
+      "id": "b3",
+      "label": "3. Third Crusade, 1191–92",
+      "eraBadge": "CRUSADE • 1191–92",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/l06_banner_acre_crusader_walls.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 46,
+      "originY": 48,
+      "text": "Across the sea, Richard stormed the harbour fortress of Acre and defeated Saladin at Arsuf, yet stopped short of Jerusalem—returning only to suffer a German ransom of one hundred and fifty thousand marks."
+    },
+    {
+      "id": "b4",
+      "label": "4. Loss of Normandy, 1204",
+      "eraBadge": "NORMANDY • 1204",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/kt2_cover_chateau_gaillard_seine.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.24,
+      "originX": 44,
+      "originY": 44,
+      "text": "When brother John seized power in 1199 over nephew Arthur, baronial trust collapsed. Even Château Gaillard above the Seine fell to France in 1204, stripping England’s kings of their Norman heartland."
+    },
+    {
+      "id": "b5",
+      "label": "5. Interdict & Taxes",
+      "eraBadge": "CRISIS • 1205–14",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/l09_banner_canterbury_christ_church_gate.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 46,
+      "text": "Trapped inside England, John quarrelled with Pope Innocent III over Canterbury, endured five years of Church closure, and squeezed eleven heavy scutage taxes from barons to fund disaster at Bouvines."
+    },
+    {
+      "id": "b6",
+      "label": "6. Magna Carta, 1215",
+      "eraBadge": "RUNNYMEDE • JUN 1215",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/kt3_cover_magna_carta_1215.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.02,
+      "scale": 1.24,
+      "originX": 48,
+      "originY": 42,
+      "text": "In June 1215, armed barons forced John onto Runnymede meadow to seal Magna Carta—binding the king himself beneath the law before French invasion and civil war tore the realm apart."
+    },
+    {
+      "id": "b7",
+      "label": "7. Boy King & Marshal",
+      "eraBadge": "SUCCESSION • 1216–17",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/richard_and_john/unit_cover_richard_john_ms.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.16,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 46,
+      "isPullBack": true,
+      "text": "Only John’s sudden death at Newark let nine-year-old Henry the Third and Regent William Marshal rescue the crown. Across twelve enquiries, judge who ruled better—Richard the Absent Hero, or John."
+    }
+  ]
+}

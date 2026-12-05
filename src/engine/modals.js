@@ -3519,6 +3519,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       group: 'GCSE History',
     },
     {
+      id: 'richard_and_john',
+      title: 'Paper 2: The reigns of King Richard I and King John (1189–1216)',
+      group: 'GCSE History',
+    },
+    {
       id: 'migrants_britain',
       title: 'Paper 1: Migrants in Britain (c800–Present & Notting Hill)',
       group: 'GCSE History',

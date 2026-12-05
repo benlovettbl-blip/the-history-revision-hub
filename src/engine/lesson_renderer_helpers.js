@@ -68,6 +68,7 @@ export const GCSE_CANONICAL_UNITS = [
   'cme_new',
   'american_west',
   'anglo_saxon_norman',
+  'richard_and_john',
   'henry_viii_ministers',
   'migrants_britain',
   'gcse_cold_war',
@@ -6134,7 +6135,7 @@ export function assignQuestionNumbers(lesson, targetUnitId) {
       : null);
 
   let globalQNum = 1;
-  const isGCSE = ['cme_new', 'american_west', 'anglo_saxon_norman', 'henry_viii_ministers', 'migrants_britain', 'gcse_cold_war', 'crime_punishment', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
+  const isGCSE = ['cme_new', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'gcse_cold_war', 'crime_punishment', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
     unit,
   );
   const isGreatWar = unit === 'great_war' || unit === 'great_war_part2';

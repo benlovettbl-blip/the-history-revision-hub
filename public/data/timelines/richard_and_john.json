@@ -1,0 +1,1171 @@
+{
+  "unitId": "richard_and_john",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "King Richard I & King John, 1189–1216",
+  "eyebrow": "EDEXCEL GCSE OPTION B2 (PAPER 2B) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Action / Turning Point",
+    "impact": "3. Consequence & Significance (Q4b/Q4c)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "feudal_kingship",
+      "label": "Feudal Order, Kingship & Power"
+    },
+    {
+      "id": "exchequer_society",
+      "label": "Exchequer Taxes, Towns & Jews"
+    },
+    {
+      "id": "overseas_warfare",
+      "label": "Third Crusade, Ransom & Normandy"
+    },
+    {
+      "id": "papacy_magna_carta",
+      "label": "Interdict, Magna Carta & 1216 Rescue"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Life & Gov (1189–1216)",
+      "title": "Key Topic 1: Life and government in England, 1189–1216",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Overseas (1189–1204)",
+      "title": "Key Topic 2: Involvements overseas, 1189–1204",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: John’s Downfall (1205–16)",
+      "title": "Key Topic 3: King John’s downfall, 1205–16",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "richard_and_john_ms_1",
+      "era": "kt1",
+      "stream": "feudal_kingship",
+      "date": "1189–1216",
+      "shortDate": "1189–1216",
+      "shortTitle": "Feudal Hierarchy & Homage",
+      "title": "Feudal Landholding, Homage, Knight Service & Labour Service",
+      "specTag": "KT 1.1 • Feudal System",
+      "enquiryQuestion": "How did landholding and homage structure England’s feudal hierarchy?",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/richard_and_john/l01_b1_feudal_homage_ms.jpg",
+      "imageCaption": "Fourteenth-century French illuminated manuscript depicting royal homage, illustrating the personal ceremonial bonds of medieval vassalage (Bibliothèque nationale de France, Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "Because the Crown owned every acre in England, roughly two hundred tenants-in-chief performed bareheaded homage to hold estates for the king.",
+      "turningPoint": "Barons split manors among ~5,000 knights owing forty days of knight service, while unfree villeins performed weekly unpaid labour service.",
+      "impact": "Backed by royal forfeiture for treason and wardship over minor heirs, feudal contracts bound England from royal palace to village strip.",
+      "bridgeToNext": "Side by side with royal castles, the medieval Church wielded one-fifth of English land and literate ministers.",
+      "keyAgents": [
+        "The Crown",
+        "Tenants-in-Chief",
+        "Villeins"
+      ],
+      "keyTerms": [
+        {
+          "term": "Feudal hierarchy",
+          "definition": "The strict ranking of medieval society in which the king owned all land and granted estates downwards in return for loyalty and service."
+        },
+        {
+          "term": "Homage",
+          "definition": "The solemn public ceremony where a vassal knelt bareheaded, placed clasped hands in his lord’s palms, and swore lifelong loyalty."
+        },
+        {
+          "term": "Knight service",
+          "definition": "The feudal duty obliging landholders to provide armed knights for forty days a year or castle-guard duty."
+        },
+        {
+          "term": "Labour service",
+          "definition": "Unpaid weekly and harvest agricultural work owed by unfree peasant villeins on their lord’s personal fields."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "richard_and_john_ms_2",
+      "era": "kt1",
+      "stream": "feudal_kingship",
+      "date": "1189–1216",
+      "shortDate": "Church Role",
+      "shortTitle": "Wealth & Influence of Church",
+      "title": "Clerical Literacy, Independent Church Courts & Dual Loyalty",
+      "specTag": "KT 1.1 • Role of Church",
+      "enquiryQuestion": "Why was the medieval Church so influential across English life and government?",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/richard_and_john/l01_b5_monks_scriptorium_ms.jpg",
+      "imageCaption": "Stone nave piers of Cistercian Tintern Abbey, symbolising the vast wealth and architectural power of medieval monastic houses (Geograph 7608251, CC BY-SA 2.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "Owning roughly twenty per cent of English wealth, cathedrals and abbeys trained the clerks who wrote royal Chancery charters and Exchequer tallies.",
+      "turningPoint": "While priests shaped daily parish belief about Heaven and Hell, senior bishops guarded independent Church courts answering spiritually to Rome.",
+      "impact": "Clergy made royal government work smoothly, yet overlapping loyalty to King and Pope risked explosive confrontation.",
+      "bridgeToNext": "Anointed by Canterbury bishops at Westminster, each new monarch received sacred duties alongside earthly rights.",
+      "keyAgents": [
+        "Hubert Walter",
+        "Parish Clergy",
+        "The Papacy"
+      ],
+      "keyTerms": [
+        {
+          "term": "Forfeiture",
+          "definition": "The Crown’s legal power to seize all lands and titles from any vassal who broke his oath through treason or rebellion."
+        },
+        {
+          "term": "Clergy",
+          "definition": "Ordained servants of the medieval Church, including parish priests, monks, abbots, and bishops."
+        },
+        {
+          "term": "Church courts",
+          "definition": "Special courts run by bishops that tried clergy and judged moral cases such as marriage, wills, and heresy."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "richard_and_john_ms_3",
+      "era": "kt1",
+      "stream": "feudal_kingship",
+      "date": "3 Sept 1189",
+      "shortDate": "Sept 1189",
+      "shortTitle": "Richard I Claim & Coronation",
+      "title": "Westminster Chrism Anointing, Eleanor’s Tour & Richard’s Accession",
+      "specTag": "KT 1.2 • Richard’s Accession (1189)",
+      "enquiryQuestion": "How did Richard I press his claim and secure the throne in 1189?",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l02_banner_winchester_cathedral_nave.jpg",
+      "imageCaption": "Norman stone transepts and crossing tower of Winchester Cathedral, where King Richard I staged a magnificent second crown-wearing ceremony in April 1194 to proclaim restored royal majesty (CC BY-SA 3.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "After Henry II died at Chinon in July 1189, thirty-two-year-old eldest surviving son Richard relied on freed Queen Eleanor to secure England rapidly.",
+      "turningPoint": "Eleanor toured England collecting magnate oaths before Richard swore his threefold Westminster coronation oath beneath chrism oil on 3 September 1189.",
+      "impact": "Lavish grants to brother John and admired chivalric fame let Richard raise fast crusade silver despite spending barely six months in England.",
+      "bridgeToNext": "Ten years later, Richard’s sudden 1199 death at Châlus plunged the succession into bitter dispute.",
+      "keyAgents": [
+        "King Richard I",
+        "Eleanor of Aquitaine",
+        "Prince John"
+      ],
+      "keyTerms": [
+        {
+          "term": "Anointing",
+          "definition": "Rubbing sacred chrism oil onto a monarch’s head, chest, and hands at coronation to mark him as chosen by God."
+        },
+        {
+          "term": "Coronation oath",
+          "definition": "Three solemn vows sworn by a medieval king to uphold Church peace, forbid theft, and judge with fairness and mercy."
+        },
+        {
+          "term": "Primogeniture",
+          "definition": "The custom whereby a ruler’s eldest surviving son—or that son’s direct child—inherits family lands and titles."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "richard_and_john_ms_4",
+      "era": "kt1",
+      "stream": "feudal_kingship",
+      "date": "1199–1203",
+      "shortDate": "1199–1203",
+      "shortTitle": "John’s Claim & Arthur’s Murder",
+      "title": "Disputed 1199 Succession & 1203 Disappearance of Prince Arthur",
+      "specTag": "KT 1.2 • John’s Claim & Murder",
+      "enquiryQuestion": "How did the murder of Prince Arthur and John’s character damage his kingship?",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/richard_and_john/l02_b5_rouen_castle_tower.jpg",
+      "imageCaption": "Château de Falaise in Normandy, where sixteen-year-old Prince Arthur was first imprisoned after his 1202 capture before vanishing in John’s custody at Rouen (Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "In April 1199, Anjou backed elder brother Geoffrey’s twelve-year-old son Prince Arthur, leaving John reliant on Eleanor and Archbishop Hubert Walter.",
+      "turningPoint": "Though energetic in law courts, suspicious John captured sixteen-year-old Arthur at Mirebeau in 1202 before the boy vanished in Rouen in April 1203.",
+      "impact": "Chroniclers’ accusations that John murdered his teenage nephew disgusted nobles across France and England, shattering royal honour permanently.",
+      "bridgeToNext": "When Normandy fell, John’s constant physical presence inside England brought royal administration face-to-face with barons.",
+      "keyAgents": [
+        "King John",
+        "Prince Arthur",
+        "Eleanor of Aquitaine"
+      ],
+      "keyTerms": [
+        {
+          "term": "Prince Arthur",
+          "definition": "Son of John’s deceased elder brother Geoffrey of Brittany, whose rival claim split Angevin loyalties in 1199–1203."
+        },
+        {
+          "term": "Chivalry",
+          "definition": "The aristocratic medieval knightly code celebrating battlefield courage, generosity to defeated equals, piety, and honour."
+        },
+        {
+          "term": "Châlus",
+          "definition": "Small French castle in Limousin where a crossbow bolt fatally wounded King Richard I in March–April 1199."
+        },
+        {
+          "term": "Rouen",
+          "definition": "Capital city and fortress of Normandy where Prince Arthur vanished from King John’s custody in April 1203."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "richard_and_john_ms_5",
+      "era": "kt1",
+      "stream": "exchequer_society",
+      "date": "1189–1216",
+      "shortDate": "1189–1216",
+      "shortTitle": "Justiciars & Royal Presence",
+      "title": "Hubert Walter’s Absentee Rule vs King John’s Continued Presence",
+      "specTag": "KT 1.3 • Royal Government",
+      "enquiryQuestion": "How did King John’s continued presence in England after 1204 alter rule?",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l03_banner_dover_castle_great_tower.jpg",
+      "imageCaption": "Massive square stone keep of Henry II’s Great Tower at Dover Castle, guarding England’s Channel communications and treasury lifeline between England and France (CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "After Longchamp’s 1191 ousting, Chief Justiciars Hubert Walter (1193) and Geoffrey fitz Peter (1198) kept justice and Pipe Rolls running during Richard’s absence.",
+      "turningPoint": "Confined to Britain after 1204, King John rode thirty miles daily, built Chancery Roll archives, sat beside judges, and personally policed earls.",
+      "impact": "Whereas trusted ministers shielded absent Richard from personal blame, John’s constant presence made barons blame the king directly for every extortion.",
+      "bridgeToNext": "Backing that daily control sat an unmatched royal revenue system anchored at the Westminster Exchequer.",
+      "keyAgents": [
+        "Hubert Walter",
+        "Geoffrey fitz Peter",
+        "King John"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chief Justiciar",
+          "definition": "The king’s deputy who governed England, led courts, and supervised finances whenever the monarch was abroad."
+        },
+        {
+          "term": "Hubert Walter",
+          "definition": "Archbishop of Canterbury and Chief Justiciar (1193–98) who kept England orderly and raised Richard’s massive ransom."
+        },
+        {
+          "term": "Royal demesne",
+          "definition": "Estates, royal forests, towns, and ports kept permanently under the king’s direct ownership for steady annual rent."
+        },
+        {
+          "term": "Sheriff",
+          "definition": "The senior royal officer in each shire responsible for collecting royal demesne rents, enforcing writs, and holding county courts."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "richard_and_john_ms_6",
+      "era": "kt1",
+      "stream": "exchequer_society",
+      "date": "1189–1207",
+      "shortDate": "1207",
+      "shortTitle": "Sheriffs, Scutage & 1207 Tax",
+      "title": "Demesne Rents, Auctioned Sheriffs, Feudal Incidents & 1207 Thirteenth",
+      "specTag": "KT 1.3 • Royal Revenues",
+      "enquiryQuestion": "Why was the 1207 tax on moveables and income such a decisive breakthrough?",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "imageCaption": "Reference Map: Royal Exchequer centres at Westminster and Winchester administering nationwide taxes across England’s shires (Original Hub Natural Earth Cartographic IP).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "Seeking war funds beyond royal demesne farms and auctioned county sheriffdoms, kings squeezed feudal reliefs, wardships, and eleven heavy scutages.",
+      "turningPoint": "In 1207, John persuaded an Oxford council to tax one-thirteenth of every layman’s personal moveables and income, raising sixty thousand pounds.",
+      "impact": "Raising £60,000 proved the Exchequer’s ruthless efficiency—yet spending it without invading France poisoned taxpayer trust.",
+      "bridgeToNext": "Beneath royal tax collectors lived peasants in open-field villages, chartered townsfolk, and endangered Jewish communities.",
+      "keyAgents": [
+        "County Sheriffs",
+        "Exchequer Clerks",
+        "King John"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tally stick",
+          "definition": "A notched hazelwood rod split lengthwise to give both sheriff and Exchequer matching receipts of paid taxes."
+        },
+        {
+          "term": "Feudal incidents",
+          "definition": "Extra royal payments triggered by family events such as reliefs on inheritance, wardships, and selling heiress marriages."
+        },
+        {
+          "term": "Relief",
+          "definition": "A traditional cash entry payment demanded from an heir before taking lawful possession of an inherited barony."
+        },
+        {
+          "term": "Taxes on moveables",
+          "definition": "Revolutionary royal levies (like the 1207 Thirteenth) taking a fraction of all movable goods, crops, livestock, and annual income."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "richard_and_john_ms_7",
+      "era": "kt1",
+      "stream": "exchequer_society",
+      "date": "1189–1216",
+      "shortDate": "Village & Town",
+      "shortTitle": "Open Fields vs Chartered Towns",
+      "title": "Three-Field Peasant Toil vs Chartered Wool Towns & Guilds",
+      "specTag": "KT 1.4 • Countryside & Towns",
+      "enquiryQuestion": "How did life in towns differ from villages, and what was their economic role?",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l04_b2_luttrell_watermill.jpg",
+      "imageCaption": "Medieval watermill marginal miniature from the Luttrell Psalter (BL Add MS 42130, f.181r), illustrating rural grain processing and water engineering (British Library, CC0 1.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "Nine in ten subjects lived in open-field rural villages rotating wheat, barley, and fallow strips while paying lord’s watermill tolls.",
+      "turningPoint": "Growing centres like London, York, Lincoln, and Norwich purchased royal charters freeing residents who stayed a year and a day and exported wool via guilds.",
+      "impact": "Urban commerce generated custom tolls for kings while highlighting sharp contrasts between unfree villeins and chartered townsfolk.",
+      "bridgeToNext": "Inside those walled towns lived Jewish creditors barred from guilds and farmland, trapped between debtors and the Crown.",
+      "keyAgents": [
+        "English Villeins",
+        "Craft Guilds",
+        "Wool Merchants"
+      ],
+      "keyTerms": [
+        {
+          "term": "Open-field system",
+          "definition": "Medieval village farming in which peasants worked scattered unfenced strips across two or three shared arable fields."
+        },
+        {
+          "term": "Fallow",
+          "definition": "One of three village fields left unplanted each year so exhausted soil could naturally regain nutrients."
+        },
+        {
+          "term": "Charter",
+          "definition": "A costly parchment grant bought from the king or baron giving a town self-government, market rights, and guild freedom."
+        },
+        {
+          "term": "Guild",
+          "definition": "A town association of merchants or skilled craftsmen controlling trade quality, prices, and apprenticeships."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "richard_and_john_ms_8",
+      "era": "kt1",
+      "stream": "exchequer_society",
+      "date": "1189–1210",
+      "shortDate": "1189–1210",
+      "shortTitle": "1189–90 Pogroms & 1210 Tallage",
+      "title": "Coronation Riot (1189), York Massacre (1190) & Bristol Tallage (1210)",
+      "specTag": "KT 1.4 • Jews in England",
+      "enquiryQuestion": "What caused the antisemitic pogroms of 1189–90, and how far did they spread?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/richard_and_john/l04_b3_jews_house_lincoln.jpg",
+      "imageCaption": "Twelfth-century stone Jew’s House on Steep Hill in Lincoln, built when wealthy Jewish financiers constructed fireproof stone homes beside English royal castles (Wikimedia Commons, CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
+      "mapCaption": "Reference Map: Westminster, Winchester, Dover, York, Lincoln & Royal Castles Across England (1189–1216).",
+      "catalyst": "Because Church usury rules barred Christians from lending at interest, Jewish Crown wards funded knights and monasteries while facing rising religious hostility.",
+      "turningPoint": "Anti-Jewish riots outside Richard’s Sept 1189 coronation spread east until ~150 Jews perished at York Castle (March 1190); John later exacted 66,000 marks at Bristol (1210).",
+      "impact": "Indebted knights destroyed loan records in 1190 before Hubert Walter’s 1194 Archae chests locked royal tax control firmly onto Jewish credit.",
+      "bridgeToNext": "Meanwhile, the Third Crusade zeal igniting those 1189–90 riots carried thousands of English soldiers east across Europe.",
+      "keyAgents": [
+        "Benedict of York",
+        "Richard Malebisse",
+        "Hubert Walter"
+      ],
+      "keyTerms": [
+        {
+          "term": "Usury",
+          "definition": "Lending money at interest—forbidden to medieval Christians by the Catholic Church, leaving credit markets to Jewish lenders."
+        },
+        {
+          "term": "Antisemitism",
+          "definition": "Religious, economic, and social hostility, false accusations, and prejudice directed against Jewish people."
+        },
+        {
+          "term": "Pogrom",
+          "definition": "An organised, violent mob attack targeting Jewish communities, burning homes, destroying records, and killing residents."
+        },
+        {
+          "term": "Benedict of York",
+          "definition": "Leading York Jewish elder injured in the September 1189 Westminster coronation riot whose escape briefly exposed royal leniency."
+        },
+        {
+          "term": "Tallage",
+          "definition": "An arbitrary direct tax levied without baronial consent upon royal demesne towns and especially upon England’s Jewish communities."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "richard_and_john_ms_9",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "1187–1190",
+      "shortDate": "1188–90",
+      "shortTitle": "Concept of Crusade & Preaching",
+      "title": "Papal Indulgences, Baldwin’s 1188 Tour & the Saladin Tithe",
+      "specTag": "KT 2.1 • Crusade & Attitudes",
+      "enquiryQuestion": "What were attitudes in England toward taking the cross in 1188–90?",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l05_banner_temple_church_round_nave.jpg",
+      "imageCaption": "London’s Temple Church, built by the crusading Knights Templar around a circular nave inspired by Jerusalem’s Church of the Holy Sepulchre (CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "Saladin’s 1187 victory at Hattin and capture of Jerusalem led Pope Gregory VIII to promise plenary forgiveness and legal protection to cross-bearers.",
+      "turningPoint": "Archbishop Baldwin toured Wales drawing three thousand emotional vows in 1188, even as non-crusaders groaned under the 10% Saladin Tithe.",
+      "impact": "English attitudes blended urgent religious dread of Hell with practical anxiety over dangerous voyages and heavy taxation.",
+      "bridgeToNext": "Over a hundred coastal vessels soon carried knights, foot soldiers, and camp women from Dartmouth and Chinon.",
+      "keyAgents": [
+        "Pope Gregory VIII",
+        "Baldwin of Canterbury",
+        "Gerald of Wales"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pilgrimage",
+          "definition": "A religious journey to a holy shrine—traditionally peaceful—which crusading fused with sacred warfare."
+        },
+        {
+          "term": "Indulgence",
+          "definition": "A papal grant remitting the earthly penance and spiritual debt owed for confessed sins."
+        },
+        {
+          "term": "Saladin Tithe",
+          "definition": "A 1188 national tax taking one-tenth of goods and income from anyone not fighting in the Third Crusade."
+        },
+        {
+          "term": "Baldwin of Canterbury",
+          "definition": "Devout Cistercian Archbishop who preached the Third Crusade across Wales and England in 1188 and died at Acre in 1190."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "richard_and_john_ms_10",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "1190",
+      "shortDate": "1190 Host",
+      "shortTitle": "Mixed Host & Naval Discipline",
+      "title": "Knights, Archers, Sappers, Mariners, Templars & Chinon Sea Code",
+      "specTag": "KT 2.1 • English Crusading Army",
+      "enquiryQuestion": "Who made up the English crusading army sailing in 1190?",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/richard_and_john/l05_b3_crusaders_embarking_ms.jpg",
+      "imageCaption": "Illuminated medieval manuscript depicting crowned royal leadership and mailed knights sailing eastward inside round-hulled troop transports (BnF, Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "Moving thousands across stormy Mediterranean seas demanded varied skills, steady wages, frozen debt interest, and harsh military order.",
+      "turningPoint": "Beside noble knights marched English archers, crossbowmen, siege miners, mariners, and camp laundresses governed by Richard’s Chinon laws and Templar guides.",
+      "impact": "Strict naval discipline (tarring thieves and drowning killers) forged a hardy combined-arms expedition ready for Acre.",
+      "bridgeToNext": "Reaching Syria via Sicily and Cyprus in June 1191, Richard collided both with Saladin and French rival Philip II.",
+      "keyAgents": [
+        "King Richard I",
+        "Knights Templar",
+        "Cinque Ports Mariners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Knights Templar",
+          "definition": "Wealthy order of warrior-monks guarding pilgrims and banking crusader silver from hubs like London’s Temple Church."
+        },
+        {
+          "term": "Knights Hospitaller",
+          "definition": "Rival military religious order caring for sick pilgrims and garrisoning formidable frontier fortresses in Syria."
+        },
+        {
+          "term": "Sappers",
+          "definition": "Specialist military miners and engineers skilled at digging tunnels beneath stone fortress walls to collapse them."
+        },
+        {
+          "term": "Debt moratorium",
+          "definition": "Church rule freezing interest charges on a crusader’s mortgaged debts until he returned safely from Outremer."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "richard_and_john_ms_11",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "1191",
+      "shortDate": "Jul–Sept 1191",
+      "shortTitle": "Acre Siege, Philip & Arsuf Win",
+      "title": "Siege of Acre (July 1191), Philip II’s Exit & Victory at Arsuf",
+      "specTag": "KT 2.2 • Acre, Quarrel & Arsuf",
+      "enquiryQuestion": "How did Richard achieve decisive military victory at the Battle of Arsuf?",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/richard_and_john/l06_banner_acre_crusader_walls.jpg",
+      "imageCaption": "Ancient sea-wall fortress of Acre jutting into the Mediterranean coast, where King Richard I landed in June 1191 to break a two-year stalemate (Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "Breaking Cyprus in May 1191 gave Richard grain supplies, yet jilting Alice for Berengaria and outshining Philip II broke crusade unity after Acre fell (12 July).",
+      "turningPoint": "After Philip sailed home and Acre captives died, Richard marched south beside supply ships in padded felt until shattering Saladin’s cavalry at Arsuf on 7 September 1191.",
+      "impact": "Victory at Arsuf broke Saladin’s myth of invincibility and reopened Jaffa harbour, turning Lionheart into a European legend.",
+      "bridgeToNext": "Despite beating Saladin twice along the sand, harsh inland logistics soon barred the road to Jerusalem.",
+      "keyAgents": [
+        "King Richard I",
+        "King Philip II",
+        "Sultan Saladin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Horns of Hattin",
+          "definition": "Twin volcanic hills near Galilee where Saladin trapped and destroyed Jerusalem’s Christian field army in July 1187."
+        },
+        {
+          "term": "Berengaria of Navarre",
+          "definition": "Spanish princess whom Richard I wed in Cyprus in May 1191 after breaking off his engagement to Philip II’s sister Alice."
+        },
+        {
+          "term": "Leopold of Austria",
+          "definition": "German duke whose banner Richard’s troops threw into Acre’s ditch in 1191—leading Leopold to capture Richard near Vienna in 1192."
+        },
+        {
+          "term": "Siege of Acre",
+          "definition": "Crucial 1189–91 Mediterranean port blockade shattered after Richard I’s mining and gold forced surrender on 12 July 1191."
+        },
+        {
+          "term": "Felt armour",
+          "definition": "Thick padded cloth tunics worn over chainmail by English soldiers at Arsuf to absorb Muslim horse-archers’ arrows harmlessly."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "richard_and_john_ms_12",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "1192",
+      "shortDate": "Sept 1192",
+      "shortTitle": "Retreat at Beit Nuba & Jaffa",
+      "title": "Turning Back Twice from Jerusalem & September 1192 Treaty of Jaffa",
+      "specTag": "KT 2.2 • Failure at Jerusalem",
+      "enquiryQuestion": "What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "imageCaption": "Reference Map: Full Mediterranean route of the Third Crusade alongside Richard’s return path and Norman border strongholds (Original Hub Natural Earth Cartographic IP).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "At Beit Nuba twelve miles from Jerusalem, winter rains rotted rations, Saladin poisoned rural wells, Templars warned the city could not be held, and John plotted at home.",
+      "turningPoint": "Wading ashore to rescue Jaffa in August 1192, feverish Richard signed the three-year Treaty of Jaffa on 2 September with respectful foe Saladin.",
+      "impact": "Saladin kept Jerusalem while Christian cities held the coast from Tyre to Jaffa and unarmed pilgrims gained safe entry.",
+      "bridgeToNext": "Leaving Acre in October 1192, shipwreck soon threw disguised Richard into the hands of an outraged crusading duke.",
+      "keyAgents": [
+        "King Richard I",
+        "Sultan Saladin",
+        "Duke of Burgundy"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Arsuf",
+          "definition": "7 September 1191 coastal victory where Richard’s disciplined column and timed cavalry charge broke Saladin’s army."
+        },
+        {
+          "term": "Beit Nuba",
+          "definition": "Ridge twelve miles from Jerusalem where Richard twice halted and reluctantly ordered retreat in January and June 1192."
+        },
+        {
+          "term": "Duke of Burgundy",
+          "definition": "Commander of the remaining French contingent after Philip II went home who clashed fiercely with Richard outside Jerusalem."
+        },
+        {
+          "term": "Treaty of Jaffa",
+          "definition": "September 1192 three-year truce leaving Jerusalem with Saladin while keeping coastal cities open to Christian trade and unarmed pilgrims."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "richard_and_john_ms_13",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "Dec 1192–Feb 1193",
+      "shortDate": "Dec 1192",
+      "shortTitle": "Shipwreck & Austrian Capture",
+      "title": "Aquileia Wreck, Erdberg Inn Arrest & Imperial Sale at Trifels",
+      "specTag": "KT 2.3 • Return & Capture",
+      "enquiryQuestion": "How and why was Richard I captured near Vienna in December 1192?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l07_banner_trifels_castle_palatinate.jpg",
+      "imageCaption": "Hilltop red-sandstone fortress of Reichsburg Trifels in Germany’s Palatinate forest (far left crest), where Emperor Henry VI held King Richard I for imperial ransom in 1193 (CC0 1.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "Blocked from French Marseille ports by Philip II, Richard wrecked near Aquileia and crept overland in winter disguised as a plain merchant.",
+      "turningPoint": "Spotted at Erdberg outside Vienna on 21 December 1192 via Syrian gold coins and royal gloves, Richard was jailed at Dürnstein by offended Duke Leopold.",
+      "impact": "Leopold sold England’s crusader king to German Emperor Henry VI at Trifels, turning Philip II and Prince John’s bribes into an existential English crisis.",
+      "bridgeToNext": "To beat Franco-John bribes for permanent captivity, England’s administration had to raise an impossible ransom.",
+      "keyAgents": [
+        "King Richard I",
+        "Duke Leopold V",
+        "Emperor Henry VI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aquileia",
+          "definition": "Northern Adriatic port coast where Richard I’s return ship wrecked in late 1192, forcing him overland."
+        },
+        {
+          "term": "Erdberg",
+          "definition": "Village outside Vienna where Austrian soldiers recognised and arrested disguised Richard on 21 December 1192."
+        },
+        {
+          "term": "Dürnstein",
+          "definition": "Cliff-top Danube castle in Austria where Duke Leopold V first imprisoned captured Richard I."
+        },
+        {
+          "term": "Henry VI",
+          "definition": "Ambitious Holy Roman Emperor who bought Richard from Leopold V in 1193 and extracted 150,000 marks."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "richard_and_john_ms_14",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "1193–May 1194",
+      "shortDate": "1193–94",
+      "shortTitle": "150,000-Mark Ransom Burden",
+      "title": "Quarter Tax, Church Plate, Ransom Release & John’s Submission",
+      "specTag": "KT 2.3 • Ransom Burden & Aftermath",
+      "enquiryQuestion": "How was the ransom collected, and what burden fell on England?",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/richard_and_john/l07_banner_trifels_castle_palatinate.jpg",
+      "imageCaption": "Hilltop red-sandstone fortress of Reichsburg Trifels in Germany’s Palatinate forest (far left crest), where Emperor Henry VI held King Richard I for imperial ransom in 1193 (CC0 1.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "Henry VI fixed Richard’s ransom at 150,000 silver marks (£100,000—double annual royal income) plus 200 hostages and imperial homage.",
+      "turningPoint": "Eleanor of Aquitaine and Hubert Walter collected 25% of goods, melted church chalices, and seized Cistercian wool before freeing Richard in February 1194.",
+      "impact": "Crushing John’s Nottingham revolt and wearing his crown at Winchester, Richard sailed to France in May 1194—leaving English silver deeply drained.",
+      "bridgeToNext": "Across the Seine Valley, Richard instantly poured fresh taxes into European warfare’s greatest castle.",
+      "keyAgents": [
+        "Eleanor of Aquitaine",
+        "Hubert Walter",
+        "Prince John"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trifels",
+          "definition": "Remote red-sandstone German fortress in the Palatinate where Emperor Henry VI locked away Richard I."
+        },
+        {
+          "term": "Ransom",
+          "definition": "Huge 150,000-mark (c£100,000) silver payment demanded for Richard I’s release in 1193–94."
+        },
+        {
+          "term": "Mark",
+          "definition": "Medieval English accounting unit equal to two-thirds of a pound (13 shillings and 4 pence; 150,000 marks = £100,000)."
+        },
+        {
+          "term": "Church plate",
+          "definition": "Gold and silver altar chalices, crosses, and reliquaries surrendered by churches and melted for Richard’s ransom."
+        },
+        {
+          "term": "Carucage",
+          "definition": "A royal land tax based upon every hundred-acre team of oxen (carucate), introduced alongside scutage."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "richard_and_john_ms_15",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "1196–1198",
+      "shortDate": "1196–98",
+      "shortTitle": "Chateau Gaillard Built on Seine",
+      "title": "Competing Norman Aims & £12,000 Concentric Shield at Les Andelys",
+      "specTag": "KT 2.4 • Aims & Chateau Gaillard",
+      "enquiryQuestion": "How much did Chateau Gaillard cost, and why was its design revolutionary?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l08_b2_gisors_castle_normandy.jpg",
+      "imageCaption": "Norman border stronghold of Château de Gisors—lost to France during Richard’s captivity, forcing Richard to construct an even stronger fortress nearby at Les Andelys (CC BY-SA 3.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "While Philip II sought to snap Plantagenet encirclement of Paris, Richard vowed never to yield an inch after his German ransom.",
+      "turningPoint": "Between 1196 and 1198, Richard spent £12,000 building Chateau Gaillard atop Seine cliffs with curved walls, machicolations, and river chains guarding Rouen.",
+      "impact": "As defensive shield and forward base forty miles from Paris, the fortress defied Philip II completely while Richard lived.",
+      "bridgeToNext": "After Richard died in 1199, John’s Le Goulet marriage bluff and Arthur’s killing unravelled his defensive shield.",
+      "keyAgents": [
+        "King Richard I",
+        "King Philip II",
+        "Roger de Lacy"
+      ],
+      "keyTerms": [
+        {
+          "term": "Concentric castle",
+          "definition": "Fortress built with multiple layered stone curtain walls one inside another so attackers breaching an outer ring faced higher inner fire."
+        },
+        {
+          "term": "Machicolation",
+          "definition": "Overhanging stone wall gallery with floor openings letting defenders drop rocks or boiling liquids directly onto castle miners below."
+        },
+        {
+          "term": "Roger de Lacy",
+          "definition": "Loyal Constable of Chester who commanded Chateau Gaillard heroically through six brutal winter months until its March 1204 breach."
+        },
+        {
+          "term": "River blockade",
+          "definition": "Fortified wooden bridge, sunken oak stakes, and chains spanning the Seine beneath Chateau Gaillard to stop French boats reaching Rouen."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "richard_and_john_ms_16",
+      "era": "kt2",
+      "stream": "overseas_warfare",
+      "date": "March–June 1204",
+      "shortDate": "1204 Loss",
+      "shortTitle": "Fall of Gaillard & Normandy",
+      "title": "Failed 1203 Relief, Latrine Breach & Surrender of Rouen (June 1204)",
+      "specTag": "KT 2.4 • Loss of Normandy",
+      "enquiryQuestion": "Why did John lose Normandy in 1204, and how did its loss reshape English politics?",
+      "lessonIndex": 7,
+      "stageNum": 5,
+      "imageUrl": "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",
+      "imageCaption": "Limestone cliff-top curtain walls and cylindrical towers of Château-Gaillard towering above the River Seine at Les Andelys (Wikimedia Commons, CC BY-SA 3.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg",
+      "mapCaption": "Reference Map: Third Crusade Coastline, German Ransom Corridor & Normandy Seine Front (1189–1204).",
+      "catalyst": "John’s 1200 marriage to Isabella of Angoulême sparked French war, while John’s 1203 night relief on the Seine bungled tides before John sailed to England.",
+      "turningPoint": "French climbers breached Chateau Gaillard via a chapel latrine on 6 March 1204, before alienated Norman towns surrendered Rouen on 24 June 1204.",
+      "impact": "Mocked as ‘John Softsword’, John lost continental revenues permanently and returned inside England to squeeze English barons for failed reconquests.",
+      "bridgeToNext": "Within a year of losing Normandy, Archbishop Hubert Walter’s 1205 death ignited a five-year clash with Rome.",
+      "keyAgents": [
+        "King John",
+        "Roger de Lacy",
+        "King Philip II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Treaty of Le Goulet",
+          "definition": "May 1200 peace treaty in which John paid Philip II 20,000 marks relief and surrendered border towns to protect his French titles."
+        },
+        {
+          "term": "Isabella of Angoulême",
+          "definition": "Wealthy southern French heiress whose rash 1200 marriage to John broke her betrothal to Hugh de Lusignan, giving Philip II war grounds."
+        },
+        {
+          "term": "Rouen surrender",
+          "definition": "Opening of Normandy’s capital gates to Philip II on 24 June 1204 after zero rescue fleet arrived from King John."
+        },
+        {
+          "term": "Capetian dynasty",
+          "definition": "Royal house of France led by King Philip II Augustus from Paris, enriched by taking Normandy in 1204."
+        },
+        {
+          "term": "John Softsword",
+          "definition": "Bitter chronicler nickname mocking King John after his failure to save Chateau Gaillard and Normandy in 1204."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "richard_and_john_ms_17",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "1205–1209",
+      "shortDate": "1205–09",
+      "shortTitle": "Langton Clash & 1208 Interdict",
+      "title": "Canterbury Vacancy, 1208 Papal Interdict & John’s Excommunication",
+      "specTag": "KT 3.1 • Papacy & Interdict",
+      "enquiryQuestion": "How did the 1208 Interdict affect everyday life across England?",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l09_b2_medieval_church_bell_tower.jpg",
+      "imageCaption": "Carved Romanesque abbey doorway at Romsey Abbey in Hampshire; across England from March 1208, church doors stood shut against normal public worship under the Interdict (CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "When Hubert Walter died in July 1205, rival Canterbury picks gave Innocent III cause to impose English scholar Stephen Langton in 1207.",
+      "turningPoint": "Barred from England, Innocent laid the March 1208 Interdict—halting normal Sunday Mass, bells, weddings, and churchyard burials—and excommunicated John in 1209.",
+      "impact": "Confiscating silent church lands actually poured £100,000 into royal chests while grieving parishioners feared for unburied dead.",
+      "bridgeToNext": "Yet when Innocent III backed a French invasion fleet alongside 1212 assassination plots, John turned humiliation into cover.",
+      "keyAgents": [
+        "Pope Innocent III",
+        "Stephen Langton",
+        "King John"
+      ],
+      "keyTerms": [
+        {
+          "term": "Papacy",
+          "definition": "The office and central government of the Pope in Rome as spiritual and legal head of Western Christendom."
+        },
+        {
+          "term": "Pope Innocent III",
+          "definition": "Forceful Pope (1198–1216) who placed England under Interdict, accepted John as a vassal in 1213, and annulled Magna Carta."
+        },
+        {
+          "term": "Stephen Langton",
+          "definition": "English theologian chosen by Innocent III as Archbishop of Canterbury in 1207 who later mediated Magna Carta."
+        },
+        {
+          "term": "Interdict",
+          "definition": "A papal sanction suspending public church services, weddings, bells, and consecrated burials across a kingdom."
+        },
+        {
+          "term": "Excommunication",
+          "definition": "Formal expulsion of an individual from the Church’s sacraments and Christian society until repentance."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "richard_and_john_ms_18",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "15 May 1213",
+      "shortDate": "May 1213",
+      "shortTitle": "Dover Submission to Rome",
+      "title": "Papal Vassalage at Dover, Halting France & Papal Alliance",
+      "specTag": "KT 3.1 • 1213 Reconciliation",
+      "enquiryQuestion": "Why did John surrender to Pope Innocent III at Dover in May 1213?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/richard_and_john/l09_b4_john_crown_pandulf_1213.jpg",
+      "imageCaption": "Historical painting illustrating May 1213 at Dover, where John resigned England and Ireland to Pope Innocent III through legate Pandulf before receiving them back as papal fiefs (Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Threatened with papal deposition, Philip II’s invasion fleet at Boulogne, and domestic treason plots in early 1213, John urgently needed Rome onside.",
+      "turningPoint": "Kneeling to Legate Pandulf at Dover on 15 May 1213, John accepted Langton, pledged Church repayments, and held England as Rome’s fief for 1,000 marks yearly.",
+      "impact": "Pandulf instantly cancelled Philip’s invasion before England smashed French ships at Damme—and gained John papal protection to void Magna Carta in 1215.",
+      "bridgeToNext": "Even with Rome onside, ten years of arbitrary cruelties and Bouvines’s 1214 defeat soon ignited rebellion.",
+      "keyAgents": [
+        "King John",
+        "Pandulf",
+        "Pope Innocent III"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pandulf",
+          "definition": "Italian papal envoy who received John’s crown and oath of vassalage at Dover in May 1213."
+        },
+        {
+          "term": "Papal fief",
+          "definition": "A territory held under feudal loyalty to the Pope, giving England papal protection for 1,000 marks yearly."
+        },
+        {
+          "term": "Deposition",
+          "definition": "A papal decree stripping a defiant king of his crown and releasing his subjects from loyalty oaths."
+        },
+        {
+          "term": "Reconciliation",
+          "definition": "Restoration of peaceful relations—sealed in May 1213 when John accepted Langton and knelt to Rome."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "richard_and_john_ms_19",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "1204–1212",
+      "shortDate": "1210–12",
+      "shortTitle": "Arbitrary Rule & 1212 Plot",
+      "title": "Crushing Fines, Maud de Braose Starvation & the 1212 Plot",
+      "specTag": "KT 3.2 • Baronial Relations & 1212 Plot",
+      "enquiryQuestion": "What was the plot of 1212, and what did it reveal about John’s rule?",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/richard_and_john/l10_banner_battle_of_bouvines_1214.jpg",
+      "imageCaption": "French royal knights shattering King John’s allied northern army at the Battle of Bouvines in July 1214, sealing the collapse of his plan to reconquer Normandy (Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Eleven scutages, 20,000-mark marriage reliefs, Poitevin foreign sheriffs, and the 1210 dungeon starvation of Maud de Braose and her son terrified noble families.",
+      "turningPoint": "During John’s August 1212 Welsh campaign at Nottingham, conspirators Robert FitzWalter and Eustace de Vesci secretly plotted to betray or slay him before fleeing abroad.",
+      "impact": "Shaken John hanged twenty-eight Welsh hostages and staked everything on mercenaries and a vast continental comeback against France.",
+      "bridgeToNext": "When that £40,000 comeback crumbled at Bouvines in July 1214, royal fear collapsed overnight.",
+      "keyAgents": [
+        "King John",
+        "William de Braose",
+        "Robert FitzWalter"
+      ],
+      "keyTerms": [
+        {
+          "term": "Scutage",
+          "definition": "“Shield money”—a cash payment collected from knights and barons instead of personal army service."
+        },
+        {
+          "term": "Feudal relief",
+          "definition": "Tax paid to the king by a noble heir to inherit his dead father’s lands and castle."
+        },
+        {
+          "term": "Arbitrary power",
+          "definition": "Royal rule exercised by personal whim or fury without regular custom, trial by peers, or fair law."
+        },
+        {
+          "term": "William de Braose",
+          "definition": "Marcher lord ruined by John’s debts whose wife Maud and son were starved to death in royal captivity in 1210."
+        },
+        {
+          "term": "Plot of 1212",
+          "definition": "Secret conspiracy by barons Robert FitzWalter and Eustace de Vesci to kill or betray John during his Welsh campaign."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "richard_and_john_ms_20",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "July 1214–May 1215",
+      "shortDate": "1214–15",
+      "shortTitle": "Bouvines Defeat & London Fall",
+      "title": "Bouvines Disaster (1214), Scutage Strike & March on London",
+      "specTag": "KT 3.2 • 1214 Impact & Revolt",
+      "enquiryQuestion": "Why did the 1214 failure to regain Normandy trigger open baronial rebellion?",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/richard_and_john/l10_b4_northampton_barons_march_map.jpg",
+      "imageCaption": "Tower of London medieval gatehouse and Norman keep; after Bouvines broke royal prestige in 1214, rebellious barons marched through Northampton and Bedford to seize London in May 1215 (Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Fleeing La Roche-aux-Moines before Philip II crushed Emperor Otto IV at Bouvines (27 July 1214) left £40,000 of English taxes completely wasted.",
+      "turningPoint": "When stubborn John demanded a three-mark scutage anyway, barons refused homage as the ‘Army of God’ in May 1215 and entered London peacefully.",
+      "impact": "Loss of wealthy London cut John’s war cash and cornered him into negotiating written charter restraints on Thames meadows.",
+      "bridgeToNext": "Between Windsor and rebel-held London lay neutral Runnymede.",
+      "keyAgents": [
+        "King Philip II",
+        "Robert FitzWalter",
+        "Geoffrey de Mandeville"
+      ],
+      "keyTerms": [
+        {
+          "term": "Robert FitzWalter",
+          "definition": "Essex baron exiled after the 1212 plot who later commanded rebel forces as “Marshal of the Army of God”."
+        },
+        {
+          "term": "Battle of Bouvines",
+          "definition": "Decisive 27 July 1214 victory where Philip II crushed John’s German-Flemish allies, dooming Normandy’s recovery."
+        },
+        {
+          "term": "La Roche-aux-Moines",
+          "definition": "Anjou castle where local French allies deserted John in July 1214, ruining the southern half of his French attack."
+        },
+        {
+          "term": "Army of God",
+          "definition": "Self-chosen religious title taken by rebellious English barons who marched on Northampton and London in May 1215."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "richard_and_john_ms_21",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "15 June 1215",
+      "shortDate": "June 1215",
+      "shortTitle": "Magna Carta Sealed at Runnymede",
+      "title": "March on London, Runnymede Clauses 12, 39, 40 & Clause 61",
+      "specTag": "KT 3.3 • Magna Carta (1215)",
+      "enquiryQuestion": "What were the main provisions agreed inside Magna Carta in 1215?",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/richard_and_john/kt3_cover_magna_carta_1215.jpg",
+      "imageCaption": "Original 1215 Latin parchment copy of Magna Carta; among its 63 clauses, Clauses 12, 39, 40, and 61 attacked unconsented taxes, sold justice, and unchecked royal power (Public Domain).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Checked at Northampton yet holding Lincoln and London, moderate bishop Stephen Langton urged rebels to wrap grievances into written feudal law.",
+      "turningPoint": "On 15 June 1215 at Runnymede, isolated John sealed sixty-three clauses curbing scutage without consent (12), promising peer trial (39–40), and facing 25 barons (61).",
+      "impact": "Establishing that even the monarch stood beneath fair law endured forever, even as John wrote privately to Rome demanding immediate annulment.",
+      "bridgeToNext": "Within nine weeks of Runnymede, papal annulment turned parchment peace into bloody civil war.",
+      "keyAgents": [
+        "King John",
+        "Stephen Langton",
+        "William Marshal"
+      ],
+      "keyTerms": [
+        {
+          "term": "March on London",
+          "definition": "Rebel advance from northern England and Bedford that entered London peacefully on 17 May 1215."
+        },
+        {
+          "term": "Runnymede",
+          "definition": "Water-meadow beside the Thames between Windsor and Staines where Magna Carta was sealed in June 1215."
+        },
+        {
+          "term": "Magna Carta",
+          "definition": "“Great Charter” of 63 clauses sealed on 15 June 1215 curbing arbitrary royal taxation, fines, and arrest."
+        },
+        {
+          "term": "Clause 39",
+          "definition": "Famous Magna Carta rule barring arrest, outlawry, or land seizure without lawful judgement by peers."
+        },
+        {
+          "term": "Clause 61",
+          "definition": "Security clause empowering twenty-five elected barons to seize royal castles if John broke Magna Carta."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "richard_and_john_ms_22",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "Aug 1215–May 1216",
+      "shortDate": "1215–16 War",
+      "shortTitle": "Rochester Siege & Prince Louis",
+      "title": "Bull Etsi Karissimus, Siege of Rochester & Invasion of Prince Louis",
+      "specTag": "KT 3.3 • First Barons’ War",
+      "enquiryQuestion": "How did the First Barons’ War erupt, and why did the siege of Rochester matter?",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/richard_and_john/l11_b4_rochester_castle_keep.jpg",
+      "imageCaption": "Great square keep of Rochester Castle guarding the Medway crossing from Dover to London; notice its round south-east turret rebuilt later where John’s sappers collapsed the square corner in November 1215 (CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Once Innocent III’s August 1215 bull voided Magna Carta as coerced, First Barons’ War erupted around rebel-held Rochester Keep on the London–Dover road.",
+      "turningPoint": "Burning forty fat pigs to topple Rochester’s corner tower in November 1215, John ravaged north—driving desperate barons to welcome French Prince Louis in May 1216.",
+      "impact": "Two-thirds of earls, London, and Winchester backed Prince Louis while only Dover under Hubert de Burgh and Lincoln resisted.",
+      "bridgeToNext": "Facing near-certain French conquest, disaster in the Wash suddenly flipped England’s political chessboard.",
+      "keyAgents": [
+        "King John",
+        "Prince Louis",
+        "Hubert de Burgh"
+      ],
+      "keyTerms": [
+        {
+          "term": "First Baron’s War",
+          "definition": "Bitter English civil war (1215–17) sparked after Pope Innocent III annulled Magna Carta in August 1215."
+        },
+        {
+          "term": "Rochester",
+          "definition": "Strategic Kent castle on the Medway where John’s miners toppled the south-east corner tower in November 1215."
+        },
+        {
+          "term": "Prince Louis",
+          "definition": "Eldest son of Philip II invited by desperate English barons in May 1216 to claim England’s crown."
+        },
+        {
+          "term": "Hubert de Burgh",
+          "definition": "Loyal royal Justiciar who heroically held Dover Castle against Prince Louis throughout 1216."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "richard_and_john_ms_23",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "18–28 Oct 1216",
+      "shortDate": "Oct 1216",
+      "shortTitle": "John’s Death & Boy-King Henry",
+      "title": "Wash Loss, Dysentery Death at Newark & Gloucester Coronation",
+      "specTag": "KT 3.4 • 1216 Crisis & Succession",
+      "enquiryQuestion": "How did King John’s death in October 1216 suddenly change the civil war?",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/richard_and_john/l12_banner_gloucester_cathedral_nave.jpg",
+      "imageCaption": "Monumental Norman columns inside Gloucester Cathedral nave, where nine-year-old Henry III was hastily crowned with his mother’s gold circlet on 28 October 1216 (CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Broken harvests, French invasion, and lost supply wagons in the tidal Wash weakened King John before fatal dysentery killed him at Newark (18–19 Oct 1216).",
+      "turningPoint": "Nine days later, loyalists rushed nine-year-old Henry III to Gloucester Abbey, crowning him with his mother’s gold circlet before Papal Legate Guala.",
+      "impact": "John’s death stripped rebels of their hated tyrant overnight, leaving English earls questioning why they backed a French prince against an innocent boy.",
+      "bridgeToNext": "Turning that opening into recovery required a trusted regent able to unite divided knights.",
+      "keyAgents": [
+        "King John",
+        "Henry III",
+        "Legate Guala"
+      ],
+      "keyTerms": [
+        {
+          "term": "The Wash",
+          "definition": "Treacherous tidal estuary between Norfolk and Lincolnshire where King John’s supply wagons sank in October 1216."
+        },
+        {
+          "term": "Dysentery",
+          "definition": "Deadly intestinal fever and infection that killed King John at Newark Castle on 18–19 October 1216."
+        },
+        {
+          "term": "Newark Castle",
+          "definition": "Loyalist fortress overlooking the River Trent where King John died aged forty-nine."
+        },
+        {
+          "term": "Succession",
+          "definition": "Legal handover of the Crown—endangered in October 1216 when heir Henry III was barely nine years old."
+        },
+        {
+          "term": "Henry III",
+          "definition": "King John’s eldest son (born 1207), hastily crowned at Gloucester Abbey on 28 October 1216."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "richard_and_john_ms_24",
+      "era": "kt3",
+      "stream": "papacy_magna_carta",
+      "date": "Nov 1216–1217",
+      "shortDate": "1216–17 Rescue",
+      "shortTitle": "William Marshal Protects Crown",
+      "title": "William Marshal as Protector, Bristol Reissue & Invasion Defeated",
+      "specTag": "KT 3.4 • Marshal as Protector",
+      "enquiryQuestion": "How did William Marshal as Protector rescue young Henry III in November 1216?",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/richard_and_john/ki_william_marshal_effigy.jpg",
+      "imageCaption": "Purbeck marble tomb effigy of William Marshal in London’s Temple Church; already nearing seventy in October 1216, his unmatched reputation for chivalry rallied divided English barons behind Henry III (CC BY-SA 4.0).",
+      "mapUrl": "/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg",
+      "mapCaption": "Reference Map: Dover Submission, Runnymede, Northampton, Rochester & Lincoln War Corridors (1205–1216).",
+      "catalyst": "Though seventy years old, respected champion William Marshal stepped forward as Rector (Protector) of the boy-king and endangered realm.",
+      "turningPoint": "Shrewdly reissuing Magna Carta at Bristol (Nov 1216) without Clause 61 peeled barons from Louis, before Marshal rescued Nicola de la Haye at Lincoln (May 1217).",
+      "impact": "Backed by Hubert de Burgh’s sea win off Sandwich and merciful pardons, Marshal saved Plantagenet kingship alongside Magna Carta’s legacy.",
+      "bridgeToNext": "",
+      "keyAgents": [
+        "William Marshal",
+        "Nicola de la Haye",
+        "Prince Louis"
+      ],
+      "keyTerms": [
+        {
+          "term": "William Marshal",
+          "definition": "Legendary tournament knight and Earl of Pembroke who saved the English throne as Protector at age seventy."
+        },
+        {
+          "term": "Protector",
+          "definition": "Guardian and regent (“Rector”) governing England on behalf of an under-age boy-king."
+        },
+        {
+          "term": "Legate Guala",
+          "definition": "Pope Innocent III’s Italian envoy who crowned Henry III, backed Bristol Magna Carta, and declared a crusade against Louis."
+        },
+        {
+          "term": "Nicola de la Haye",
+          "definition": "Formidable loyalist female sheriff who defended Lincoln Castle stubbornly during the 1216–17 siege."
+        }
+      ]
+    }
+  ]
+}

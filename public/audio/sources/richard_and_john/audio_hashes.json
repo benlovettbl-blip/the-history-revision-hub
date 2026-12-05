@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sB": {
+      "hash": "c00df101f399ab4d",
+      "bytes": 79436,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Jocelin of Brakelond…",
+      "updatedAt": "2026-12-05T18:53:54.823Z"
+    },
+    "lesson_1_sD": {
+      "hash": "3ea37f460554b88c",
+      "bytes": 91340,
+      "voiceKey": "male_historian",
+      "badge": "Glanvill’s Treatise on the Cerem…",
+      "updatedAt": "2026-12-05T18:53:56.209Z"
+    },
+    "lesson_2_sB": {
+      "hash": "206845e501234702",
+      "bytes": 74156,
+      "voiceKey": "male_historian",
+      "badge": "Roger of Howden on Richard I’s S…",
+      "updatedAt": "2026-12-05T18:53:57.958Z"
+    },
+    "lesson_2_sD": {
+      "hash": "32f6a6fb1420ba37",
+      "bytes": 86060,
+      "voiceKey": "male_historian",
+      "badge": "Hubert Walter’s Speech to Reluct…",
+      "updatedAt": "2026-12-05T18:54:00.108Z"
+    },
+    "lesson_3_sA": {
+      "hash": "f5f7a41d70d29dfc",
+      "bytes": 80492,
+      "voiceKey": "male_historian",
+      "badge": "Richard fitz Nigel’s Dialogue of…",
+      "updatedAt": "2026-12-05T18:54:01.469Z"
+    },
+    "lesson_3_sC": {
+      "hash": "da5deaa337f8991b",
+      "bytes": 78476,
+      "voiceKey": "male_historian",
+      "badge": "Contemporary Pipe Roll Audit Sho…",
+      "updatedAt": "2026-12-05T18:54:02.610Z"
+    },
+    "lesson_3_sE": {
+      "hash": "380f3167b72afe79",
+      "bytes": 80492,
+      "voiceKey": "male_historian",
+      "badge": "St Albans Chronicler on the Impa…",
+      "updatedAt": "2026-12-05T18:54:03.359Z"
+    },
+    "lesson_4_sA": {
+      "hash": "fbe02222c6814aaa",
+      "bytes": 96044,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Richard of Devizes on…",
+      "updatedAt": "2026-12-05T18:54:04.200Z"
+    },
+    "lesson_1_sE": {
+      "hash": "030e037dba306e73",
+      "bytes": 68492,
+      "voiceKey": "female_historian",
+      "badge": "Chronicle Account of Abbot Samso…",
+      "updatedAt": "2026-12-05T18:54:13.023Z"
+    },
+    "lesson_2_sC": {
+      "hash": "5021de42741671c6",
+      "bytes": 93548,
+      "voiceKey": "female_historian",
+      "badge": "Annals of Margam Abbey on the Di…",
+      "updatedAt": "2026-12-05T18:54:15.705Z"
+    },
+    "lesson_6_sC": {
+      "hash": "f7ecf1fd0866a4d7",
+      "bytes": 91340,
+      "voiceKey": "female_historian",
+      "badge": "Arab Historian Baha ad-Din ibn S…",
+      "updatedAt": "2026-12-05T18:54:17.206Z"
+    },
+    "lesson_6_sE": {
+      "hash": "f4e070433688e761",
+      "bytes": 95180,
+      "voiceKey": "female_historian",
+      "badge": "Chronicle Account of the Council…",
+      "updatedAt": "2026-12-05T18:54:18.440Z"
+    },
+    "lesson_7_sB": {
+      "hash": "ba7910031ebc32fb",
+      "bytes": 91436,
+      "voiceKey": "female_historian",
+      "badge": "Eleanor of Aquitaine’s Furious L…",
+      "updatedAt": "2026-12-05T18:54:19.492Z"
+    },
+    "lesson_11_sA": {
+      "hash": "fc5dcb13f9f7d51e",
+      "bytes": 121964,
+      "voiceKey": "female_historian",
+      "badge": "Key Clauses Translated from the…",
+      "updatedAt": "2026-12-05T18:54:20.387Z"
+    },
+    "lesson_11_sE": {
+      "hash": "7cd02ff2678be084",
+      "bytes": 94604,
+      "voiceKey": "female_historian",
+      "badge": "Ralph of Coggeshall on the Siege…",
+      "updatedAt": "2026-12-05T18:54:21.586Z"
+    },
+    "lesson_12_sC": {
+      "hash": "365f2bc5eeedc021",
+      "bytes": 102188,
+      "voiceKey": "female_historian",
+      "badge": "William Marshal’s Bristol Reissu…",
+      "updatedAt": "2026-12-05T18:54:22.516Z"
+    },
+    "lesson_7_sD": {
+      "hash": "fd2ea5d7302c4eba",
+      "bytes": 99596,
+      "voiceKey": "male_historian",
+      "badge": "Treaty Terms Between Richard I a…",
+      "updatedAt": "2026-12-05T18:54:26.075Z"
+    },
+    "lesson_8_sA": {
+      "hash": "57780be9d80252b6",
+      "bytes": 92876,
+      "voiceKey": "male_historian",
+      "badge": "French Poet William the Breton D…",
+      "updatedAt": "2026-12-05T18:54:26.954Z"
+    },
+    "lesson_8_sC": {
+      "hash": "b60e577adda999e1",
+      "bytes": 94892,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Gervase of Canterbury…",
+      "updatedAt": "2026-12-05T18:54:28.390Z"
+    },
+    "lesson_8_sD": {
+      "hash": "51531f038bc14fd7",
+      "bytes": 99116,
+      "voiceKey": "male_historian",
+      "badge": "Normandy Exchequer Accounts for…",
+      "updatedAt": "2026-12-05T18:54:29.321Z"
+    },
+    "lesson_8_sE": {
+      "hash": "997fe0ef630d08a7",
+      "bytes": 87596,
+      "voiceKey": "male_historian",
+      "badge": "King Philip II’s Charter Confirm…",
+      "updatedAt": "2026-12-05T18:54:30.052Z"
+    },
+    "lesson_9_sA": {
+      "hash": "130adb7d12185b43",
+      "bytes": 84236,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Roger of Wendover on…",
+      "updatedAt": "2026-12-05T18:54:31.763Z"
+    },
+    "lesson_9_sB": {
+      "hash": "ff41a1992d7beb52",
+      "bytes": 74828,
+      "voiceKey": "male_historian",
+      "badge": "Contemporary Account of John’s S…",
+      "updatedAt": "2026-12-05T18:54:32.502Z"
+    },
+    "lesson_9_sD": {
+      "hash": "34cf1bab81e33df9",
+      "bytes": 95468,
+      "voiceKey": "male_historian",
+      "badge": "King John’s Charter of Submissio…",
+      "updatedAt": "2026-12-05T18:54:33.675Z"
+    },
+    "lesson_4_sD": {
+      "hash": "7b52156f51e67b5f",
+      "bytes": 119756,
+      "voiceKey": "male_historian",
+      "badge": "Jewish Chronicle Account by Rabb…",
+      "updatedAt": "2026-12-05T18:54:56.510Z"
+    },
+    "lesson_4_sE": {
+      "hash": "74755d57e75dbf9c",
+      "bytes": 89708,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Roger of Wendover on…",
+      "updatedAt": "2026-12-05T18:54:59.708Z"
+    },
+    "lesson_5_sA": {
+      "hash": "23c457eea627b43a",
+      "bytes": 79820,
+      "voiceKey": "male_historian",
+      "badge": "Pope Gregory VIII’s Crusade Bull…",
+      "updatedAt": "2026-12-05T18:55:02.933Z"
+    },
+    "lesson_5_sC": {
+      "hash": "ec5fb3f1117f4700",
+      "bytes": 88172,
+      "voiceKey": "male_historian",
+      "badge": "Gerald of Wales Describing Archb…",
+      "updatedAt": "2026-12-05T18:55:05.965Z"
+    },
+    "lesson_5_sD": {
+      "hash": "eee7226fec688b19",
+      "bytes": 101132,
+      "voiceKey": "male_historian",
+      "badge": "Ordinance of the Saladin Tithe I…",
+      "updatedAt": "2026-12-05T18:55:07.727Z"
+    },
+    "lesson_5_sE": {
+      "hash": "98faeb09785fa188",
+      "bytes": 86156,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Ambroise on Ordinary…",
+      "updatedAt": "2026-12-05T18:55:08.733Z"
+    },
+    "lesson_6_sD": {
+      "hash": "8958434b269d2369",
+      "bytes": 84812,
+      "voiceKey": "male_historian",
+      "badge": "Crusader Witness on the Quarrel…",
+      "updatedAt": "2026-12-05T18:55:10.370Z"
+    },
+    "lesson_7_sC": {
+      "hash": "bcca580e7cb2b6c7",
+      "bytes": 103436,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Roger of Howden on Co…",
+      "updatedAt": "2026-12-05T18:55:11.659Z"
+    },
+    "lesson_10_sA": {
+      "hash": "8d5d893eb24904e7",
+      "bytes": 83564,
+      "voiceKey": "male_historian",
+      "badge": "Fine Roll Record of King John’s…",
+      "updatedAt": "2026-12-05T18:55:15.090Z"
+    },
+    "lesson_10_sB": {
+      "hash": "40f4b96b20642bd9",
+      "bytes": 100844,
+      "voiceKey": "male_historian",
+      "badge": "St Albans Chronicle on the Fate…",
+      "updatedAt": "2026-12-05T18:55:15.966Z"
+    },
+    "lesson_10_sC": {
+      "hash": "da9ca7ece184b960",
+      "bytes": 82796,
+      "voiceKey": "male_historian",
+      "badge": "The Barnwell Chronicler on North…",
+      "updatedAt": "2026-12-05T18:55:16.599Z"
+    },
+    "lesson_10_sE": {
+      "hash": "0433e90bc0e19b4f",
+      "bytes": 77036,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Walter of Coventry on…",
+      "updatedAt": "2026-12-05T18:55:17.156Z"
+    },
+    "lesson_11_sD": {
+      "hash": "58a9ed39d1ec8283",
+      "bytes": 96428,
+      "voiceKey": "male_historian",
+      "badge": "Pope Innocent III’s Bull Etsi Ka…",
+      "updatedAt": "2026-12-05T18:55:17.957Z"
+    },
+    "lesson_12_sA": {
+      "hash": "da8856ca8aeeecb1",
+      "bytes": 93164,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Roger of Wendover on…",
+      "updatedAt": "2026-12-05T18:55:18.690Z"
+    },
+    "lesson_12_sD": {
+      "hash": "0fe628ffacc63cbe",
+      "bytes": 99404,
+      "voiceKey": "male_historian",
+      "badge": "Contemporary Verse History of Wi…",
+      "updatedAt": "2026-12-05T18:55:19.981Z"
+    }
+  }
+}

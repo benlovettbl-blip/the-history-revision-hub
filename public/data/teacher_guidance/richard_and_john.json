@@ -1,0 +1,346 @@
+{
+  "unit_id": "richard_and_john",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 2 Booklet B Option B2: The reigns of King Richard I and King John, 1189–1216 (1HI0/B2).",
+    "disciplinary_threads": "Key Features (Q4a: 4 marks, 2×2m), Causal Explanation (Q4b: 12 marks + independent own knowledge), and Substantiated Evaluative Judgement (Q4c: 16 marks, choice of i or ii, zero SPaG).",
+    "non_specialist_summary": "This British Depth Study contrasts absentee crusader warrior Richard I (1189–99) with permanently resident, embattled administrator King John (1199–1216). Anchor pupils inside 1189–1216—highlighting how Richard’s absences rested securely on Chief Justiciar Hubert Walter and Queen Eleanor despite heavy 1193–94 ransom demands, whereas John’s 1204 loss of Normandy confined him inside England, exposing arbitrary fines, the 1208–13 Interdict, Bouvines defeat (1214), Magna Carta (1215), French invasion, and William Marshal’s November 1216 recovery for nine-year-old Henry III."
+  },
+  "lessons": {
+    "lesson_1": {
+      "title": "KT 1.1: The Feudal System & Role of the Church, 1189–1216",
+      "enquiry_question": "How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?",
+      "primer": "In KT 1.1, pupils explain how feudal landholding, homage, knight service, labour service, and forfeiture bound medieval society together, and evaluate the religious, economic, and political influence of the Church.",
+      "curriculum_link": "1.1 The feudal system: The feudal hierarchy and the nature of feudalism (landholding, homage, knight service, labour service); forfeiture • The role and influence of the Church. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?",
+      "hinge_guidance": "The Church controlled roughly one-fifth of England’s land, educated almost every royal clerk, shaped daily belief in Heaven and Hell, and answered ultimately to the Pope in Rome.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1189–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1189–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "English silver pennies had to weigh accurately for overseas wool traders and local feudal rents, so Richard I and John both retained Henry II’s Short Cross design. Class Discussion: Why did maintaining trusted coin weights matter even to barons and knights paying money instead of military service?",
+        "Source B": "Abbot Samson was one of the largest monastic landlords in East Anglia and regularly led knights and collected rents across dozens of villages. Class Discussion: Why might ordinary English villagers view their local abbey with both religious awe and economic frustration?",
+        "Source C": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III. Class Discussion: How did cathedral clergy exercise daily authority over ordinary laypeople as well as over nobles?",
+        "Source D": "Unlike parts of France where sub-vassals obeyed only their immediate duke, English feudal law tied every freeman’s oath ultimately back to the Crown. Class Discussion: Why could even this royal safeguard fail if barons believed a king was trampling upon traditional feudal law?",
+        "Source E": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises. Class Discussion: What dilemma would face a loyal abbot if the Pope ever ordered English bishops to defy their own anointed king?"
+      }
+    },
+    "lesson_2": {
+      "title": "KT 1.2: Kingship, Richard I & King John’s Succession, 1189–1203",
+      "enquiry_question": "Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?",
+      "primer": "In KT 1.2, pupils explain medieval expectations of kingship, compare Richard I’s and John’s claims and routes to power, and evaluate their contrasting characters alongside the murder of Prince Arthur.",
+      "curriculum_link": "1.2 Kingship and succession: The nature of kingship (duties, rights, rituals) • Richard I as king (his claim to the throne, how power was secured, his character) • John as king (his claim to the throne, how power was secured and the murder of Prince Arthur, John’s character). (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?",
+      "hinge_guidance": "Although John was intelligent and hard-working in court routine, his petty, suspicious, and cruel character—confirmed by the 1203 murder of captured nephew Prince Arthur at Rouen—alienated nobles fatally.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1189–1203 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1189–1203) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Although Richard I introduced England’s three-lions royal arms on his Second Great Seal in 1198, later English chroniclers remembered his image primarily as a fearless warrior. Class Discussion: Why did medieval knights forgive harsh taxation under a sword-wielding king like Richard more readily than under John?",
+        "Source B": "No English king since the Norman Conquest had paid ransom or bowed before a foreign emperor, so Richard carefully choreographed this liturgical spectacle. Class Discussion: Why did public rituals in cathedrals carry real political weight in an age without newspapers or television?",
+        "Source C": "Whether John killed Arthur personally, ordered his guards to drown him, or had him starved, John never produced Arthur alive to clear his name. Class Discussion: Did it matter politically whether the rumour in Source C was strictly true once Norman and Breton barons believed it?",
+        "Source D": "John faced widespread baronial suspicion in May 1199 because he had plotted against Richard back in 1193. Class Discussion: Why might Hubert Walter’s claim that a king was “elected by the realm” later come back to haunt King John in 1215?",
+        "Source E": "Monastic chroniclers after 1216 hated John for seizing church lands and losing Normandy, creating the dark portrait we inherit—yet Pipe Rolls also show John personally heard hundreds of poorer lawsuits. Class Discussion: How does balancing Worcester’s pious effigy against Margam Abbey’s murder accusation help explain why historians debate John’s character?"
+      }
+    },
+    "lesson_3": {
+      "title": "KT 1.3: Royal Government, Sheriffs & Crown Finances, 1189–1216",
+      "enquiry_question": "How did Richard’s absence and John’s presence shape royal government and Crown revenues?",
+      "primer": "In KT 1.3, pupils compare Angevin administration during Richard I’s absence (1189–99) and John’s continuous presence (1199–1216), and explain every core lever of royal revenue through to the 1207 Thirteenth tax.",
+      "curriculum_link": "1.3 Royal government and finances: How England was governed when Richard was absent, 1189–99, and during King John’s continued presence in England, 1199–1216 • Royal revenues: the royal demesne and the role of sheriffs in collecting revenues; feudal incidents; scutage; taxes on moveables and income in 1207. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did Richard’s absence and John’s presence shape royal government and Crown revenues?",
+      "hinge_guidance": "Passed by a Great Council in January 1207 to reconquer Normandy, the Thirteenth tax assessed all moveables—cattle, grain, coin, and income—raising nearly £60,000 in England’s widest national levy.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1189–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1189–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: How did Richard’s absence and John’s presence shape royal government and Crown revenues?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Annual Pipe Rolls still survive cleanly from both Richard I’s and King John’s reigns, giving historians unmatched evidence of medieval taxation. Class Discussion: Why did having an accurate Exchequer Pipe Roll become a double-edged sword for ordinary English barons under King John?",
+        "Source B": "When Richard I sailed on crusade, his chancellor carried the Great Seal inside England; on returning in 1194, Richard had a brand-new Great Seal engraved and charged lords fees to re-seal old charters! Class Discussion: Why did forcing barons to pay to re-seal existing charters in 1194 create anger even among Richard’s supporters?",
+        "Source C": "King John’s own Fine Rolls recorded ‘proffers’ in gold, cash, and palfreys paid merely to gain royal favour or win simple justice. Class Discussion: Why could barons legally challenge an unreasonable 10,000-mark relief even though the king technically had the right to charge a relief?",
+        "Source D": "John spent over £1,300 transforming Corfe, making it notorious in chronicles as the prison where rebellious nobles’ families starved. Class Discussion: How did keeping silver hoarded inside royal castles like Corfe fuel suspicion among barons paying heavy taxes?",
+        "Source E": "Clergy argued fiercely that Pope Innocent III alone could authorise taxes upon Church property, sparking royal-clerical clashes. Class Discussion: Why did the 1207 Thirteenth succeed administratively in collecting £60,000 despite failing politically?"
+      }
+    },
+    "lesson_4": {
+      "title": "KT 1.4: Countryside, Towns & Jews in Medieval England, 1189–1216",
+      "enquiry_question": "How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?",
+      "primer": "In KT 1.4, pupils compare rural peasant agriculture with growing chartered towns, and explain the legal status, moneylending role, antisemitic pogroms of 1189–90, and Crown tax exploitation of English Jews.",
+      "curriculum_link": "1.4 English society: Countryside (the nature of agriculture and peasant life) • Towns (life in towns, their role in the economy) • Jews in Medieval England (legal status, role in moneylending, antisemitism, the causes and extent of the pogroms of 1189–90, including at the coronation of Richard I, royal exploitation via taxes). (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?",
+      "hinge_guidance": "Monarchs exploited Jews via special arbitrary tallage taxes—most notoriously King John’s 66,000-mark 1210 Bristol Tallage—and tracked every Jewish loan through locked local chests supervised by a dedicated Exchequer of the Jews.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1189–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1189–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?",
+      "safeguarding_impartiality": "Present the 1189–90 anti-Jewish pogroms (Westminster and York Castle) and the August 1191 Acre prisoner executions with solemn historical dignity, avoiding sensational detail while highlighting structural antisemitism, debt motives, and wartime ruthlessness accurately.",
+      "source_context": {
+        "Source A": "Benedict of York was forcibly baptised during the chaos before begging Richard I in person next day to let him return to Judaism; soon after, Richard sailed for France. Class Discussion: Why did the King’s departure to France in December 1189 make Jewish communities in Norwich, Lincoln, and York dangerously vulnerable?",
+        "Source B": "Major English cities like York also suffered deadly fires easily when thatched timber roofs pressed close together above street-level workshops. Class Discussion: Why could medieval towns simultaneously offer escaped peasants economic freedom yet remain vulnerable to fire, plague, and mob riots?",
+        "Source C": "When Aaron of Lincoln died in 1186, his unpaid loan portfolio was so massive that Henry II set up a special ‘Aaron’s Exchequer’ still collecting debts under Richard I. Class Discussion: How did the visual wealth of stone homes ironically increase local jealousy among impoverished knights and townsfolk?",
+        "Source D": "Only a handful of survivors emerged next morning promising baptism; Richard Malebisse’s armed gang broke their word and killed them anyway before burning loan records. Class Discussion: Why is reading Rabbi Ephraim of Bonn alongside English monastic chroniclers essential for understanding the 1190 tragedy fairly?",
+        "Source E": "Exact 1210 Pipe Rolls confirm huge cash tallage quotas forced out of surviving communities across London, Lincoln, Northampton, and Bristol. Class Discussion: Compare 1190 (baronial/mob violence) with 1210 (royal tax exploitation): which threat proved harder for English Jews to escape?"
+      }
+    },
+    "lesson_5": {
+      "title": "KT 2.1: The Concept of Crusade & England’s Crusading Army, 1187–90",
+      "enquiry_question": "What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?",
+      "primer": "In KT 2.1, pupils explain the medieval concept of crusade and English attitudes towards taking the cross, and analyse the social make-up and varied motives of Richard I’s English crusading army.",
+      "curriculum_link": "2.1 The nature of crusading: The concept of crusade and attitudes in England to the crusades • The nature of the English crusading army: who they were, why they went. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?",
+      "hinge_guidance": "Richard enforced strict naval laws—threatening killers with drowning, thieves with tar and feathers, and brawlers with ducking—while uniting his host with experienced Knights Templar and Hospitaller guides.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1187–1190 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1187–1190) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Shock over Saladin’s victory at Hattin in July 1187 reconciled bitter rivals Henry II and Philip II briefly at Gisors in January 1188. Class Discussion: Why did the Pope deliberately connect Jerusalem’s defeat to Christians’ personal sins back in Europe?",
+        "Source B": "Younger sons and older knights alike coveted the spiritual prayers of Templar brothers in London and across Yorkshire preceptories. Class Discussion: How did admiration for crusading chivalry both aid Richard I’s recruitment in 1190 and strengthen his authority back home?",
+        "Source C": "Only a fraction of the three thousand Welsh volunteers actually sailed in 1190 because raising sea passage money proved brutally expensive. Class Discussion: Why could wives legally block—or conversely urge—a husband from fulfilling a public crusading vow?",
+        "Source D": "Archbishop Baldwin and King Henry II initially enforced the tithe ruthlessly through parish priests and royal knights—and Richard continued raising similar cash in 1189. Class Discussion: Do you think the Saladin Tithe proved English unity behind the crusade, or resented royal compulsion?",
+        "Source E": "Without coastal ships carrying pickled pork, flour, siege timber, and water barrels from England and Sicily, mounted knights would have starved within weeks at Acre. Class Discussion: Why do textbook pictures often focus solely on armoured knights even though Source E highlights sailors, miners, and women?"
+      }
+    },
+    "lesson_6": {
+      "title": "KT 2.2: Richard I, Saladin & the Third Crusade, 1189–92",
+      "enquiry_question": "Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
+      "primer": "In KT 2.2, pupils trace the immediate causes of the Third Crusade and Richard’s personal motives, analyse why he quarrelled with Philip II, evaluate victories at Acre and Arsuf, and weigh why Jerusalem stayed under Saladin’s rule.",
+      "curriculum_link": "2.2 Richard and the Third Crusade: Immediate causes of the Third Crusade • Richard’s motives for involvement in the Third Crusade • Richard’s quarrel with Philip II • Richard’s military victories at Acre and Arsuf • Failure to recapture Jerusalem. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
+      "hinge_guidance": "After Richard’s daring sea-rescue of Jaffa in August 1192, the Treaty of Jaffa agreed a three-year truce letting Christian pilgrims enter Jerusalem unarmed while leaving Crusader rule safely anchored along the coast from Tyre to Jaffa.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1189–1192 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1189–1192) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
+      "safeguarding_impartiality": "Present the 1189–90 anti-Jewish pogroms (Westminster and York Castle) and the August 1191 Acre prisoner executions with solemn historical dignity, avoiding sensational detail while highlighting structural antisemitism, debt motives, and wartime ruthlessness accurately.",
+      "source_context": {
+        "Source A": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland. Class Discussion: Does turning back outside walls like Source A prove Richard I was a cautious realist rather than a failed general?",
+        "Source B": "During negotiations in 1191–92, Richard sent Saladin falcons and physicians while Saladin sent feverish Richard cool Damascus fruit and fresh snow. Class Discussion: How did mutual chivalric gifts between Saladin and Richard compare with the grim realities of battles like Arsuf and the Acre prisoner killings?",
+        "Source C": "Ibn Shaddad also recorded how Saladin’s troops stayed remarkably intact on the ridge afterwards, proving Arsuf broke Saladin’s myth of invincibility without annihilating his army. Class Discussion: Why do Arab chronicles like Baha ad-Din confirm how tough both sides found the campaign by summer 1192?",
+        "Source D": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France. Class Discussion: Could any European coalition featuring two proud rival kings have stayed united for two years in Syria?",
+        "Source E": "On riding out onto a ridge within sight of Jerusalem later that summer, legend claimed Richard covered his eyes with his surcoat saying he was unworthy to look upon the city he could not liberate. Class Discussion: Who showed greater wisdom in June 1192: French knights demanding an immediate assault, or Richard and the Templars choosing retreat?"
+      }
+    },
+    "lesson_7": {
+      "title": "KT 2.3: Richard’s Capture, 150,000-Mark Ransom & Aftermath, 1192–94",
+      "enquiry_question": "Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?",
+      "primer": "In KT 2.3, pupils trace Richard’s perilous 1192 return from the Holy Land, explain his capture near Vienna and imperial handover to Henry VI, and evaluate the financial burden of the 150,000-mark ransom on England.",
+      "curriculum_link": "2.3 Aftermath of the crusade: Richard’s return from the Holy Land • Richard’s capture, the ransom and its burden on England. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?",
+      "hinge_guidance": "Released in February 1194 once Eleanor delivered the bulk of the silver, Richard landed at Sandwich, swiftly besieged Prince John’s rebel garrison at Nottingham Castle, pardoned John contemptuously as a child, and held a grand second crown-wearing at Winchester before sailing back to defend Normandy.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1192–1194 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1192–1194) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Legend even arose among later medieval troubadours that Richard’s faithful minstrel Blondel sang beneath castle windows until hearing his master answer from Dürnstein. Class Discussion: Why did Richard’s chivalric fame survive captivity cleanly, while paying taxes for John later triggered open rebellion?",
+        "Source B": "Because Celestine III feared Emperor Henry VI’s German army near Italy, the Pope delayed acting while Eleanor and Hubert Walter organised silver wagons themselves. Class Discussion: How did Eleanor’s survival and leadership across England, Aquitaine, and Germany rescue the Angevin Empire in 1193–94?",
+        "Source C": "English sheep flocks and church silver reserves took years to recover—meaning when John taxed heavily a decade later, barons felt the well was already dry. Class Discussion: Does the peaceful collection of so huge a ransom prove Hubert Walter’s government was stronger or more oppressive than critics claimed?",
+        "Source D": "Fortunately for England, Henry VI died young in 1197 after freeing Richard from tribute on his own deathbed. Class Discussion: Compare Richard’s 1193 homage to Henry VI with King John’s 1213 homage to Pope Innocent III—why did nobles judge them differently?",
+        "Source E": "Although Cistercians complained bitterly at the 1193 levy, England’s thriving cloth and wool export economy prevented economic collapse. Class Discussion: Why did taxing booming wool exports work better for raising foreign ransom silver than simply taxing villagers’ wheat or rye?"
+      }
+    },
+    "lesson_8": {
+      "title": "KT 2.4: Richard, John, Chateau Gaillard & the Loss of Normandy, 1194–1204",
+      "enquiry_question": "Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?",
+      "primer": "In KT 2.4, pupils compare the competing aims of Richard I, King John, and Philip II in Normandy, explain the extraordinary cost and strategic importance of Chateau Gaillard, and evaluate why John lost Chateau Gaillard and Normandy in 1204.",
+      "curriculum_link": "2.4 Richard, John and the loss of Normandy: Competing aims of Richard and John and Philip II in Normandy • Richard and Chateau Gaillard (its cost and importance) • John and the fall of Chateau Gaillard; the loss of Normandy (1204). (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?",
+      "hinge_guidance": "Normandy fell in June 1204 because Philip II commanded richer French taxes, Arthur’s murder shattered Norman barons’ loyalty, and John retreated to England—costing John his continental revenues and trapping him inside England chasing costly reconquest plans.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1194–1204 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1194–1204) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Because Roger de Lacy fought until the final courtyard breach without surrendering early, even conquering Philip II treated him honourably in captivity. Class Discussion: Compare Philip II’s relentless six-month winter siege with John’s abandonment of Normandy in December 1203—what contrast struck contemporaries?",
+        "Source B": "Following Caen and Rouen’s surrender, John held onto only the Channel Islands—which remain linked to the Crown down to today. Class Discussion: Why did holding strong stone castles depend just as much on royal morale and baronial loyalty as on thick masonry?",
+        "Source C": "Notice how Pipe Rolls actually prove John did try assembling funds and relief boats in autumn 1203—yet mistrusted too many Norman barons to gamble on pitched battle. Class Discussion: If John feared Norman treachery in 1203 because of Arthur’s murder, did John’s own paranoia become a self-fulfilling prophecy?",
+        "Source D": "Richard actually built Chateau Gaillard across church lands owned by the Archbishop of Rouen, shrugging off an episcopal interdict until Rome brokered land compensation. Class Discussion: Did building Chateau Gaillard justify its massive £12,000 cost if it fell inside seven years of Richard’s death?",
+        "Source E": "Only after waiting the full chivalric thirty days promised for John’s rescue—and seeing zero English sails—did Rouen’s Mayor open the city gates. Class Discussion: Why did the loss of Normandy in 1204 make life harder for King John inside England during 1205–15?"
+      }
+    },
+    "lesson_9": {
+      "title": "KT 3.1: King John, Pope Innocent III & the Interdict, 1205–13",
+      "enquiry_question": "Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?",
+      "primer": "In KT 3.1, pupils explain the causes of King John’s dispute with the Papacy, analyse the spiritual and practical impact of the 1208–13 Interdict on everyday life, and evaluate the significance of John’s reconciliation with Pope Innocent III.",
+      "curriculum_link": "3.1 The dispute with the Papacy: Causes of the dispute • The Interdict and its impact on everyday life • The significance of the reconciliation between John and Innocent III. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?",
+      "hinge_guidance": "Reconciliation instantly blocked Philip II’s 1213 invasion and later obliged Innocent III to annul Magna Carta and excommunicate English rebels—though proud chroniclers mocked John as Rome’s rent-paying servant.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1205–1213 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1205–1213) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Historians note that some isolated monasteries kept whispering quiet services behind locked doors, yet ordinary parishioners felt abandoned. Class Discussion: Why might a St Albans monk writing years later emphasise burials in ditches “like dogs” when describing John’s quarrel with Rome?",
+        "Source B": "This extra Church windfall briefly let John avoid asking Parliament-style baronial councils for national taxes between 1208 and 1212. Class Discussion: Why did seizing Church silver solve John’s money problem temporarily while deepening hatred among clergy and barons?",
+        "Source C": "When Langton returned to England in July 1213, he wept with joy at Winchester before pressing John to swear Henry I’s old Coronation Charter of good government. Class Discussion: Why did Stephen Langton urge English barons to read old royal charters rather than rely solely on Pope Innocent III?",
+        "Source D": "Within days of this charter, Papal Legate Pandulf ordered Philip II in France to call off his cross-Channel invasion immediately. Class Discussion: Was John’s Dover submission a humiliating defeat or a clever diplomatic stroke against France and rebellious barons?",
+        "Source E": "John’s five-year defiance of excommunication convinced hostile monks like Matthew Paris that he cared nothing for God, yet his frantic 1213 surrender and Worcester burial tell a subtler story. Class Discussion: How far do Sources D and E together challenge chroniclers who claimed King John was an atheist?"
+      }
+    },
+    "lesson_10": {
+      "title": "KT 3.2: Worsening Relations, Financial Impositions & Rebellion, 1204–15",
+      "enquiry_question": "Why did relations between King John and his barons collapse so catastrophically between 1204 and May 1215?",
+      "primer": "In KT 3.2, pupils analyse how financial impositions, punishing fines, and John’s arbitrary power poisoned baronial relations, explain the 1212 plot, and assess why the 1214 failure to regain Normandy triggered armed revolt.",
+      "curriculum_link": "3.2 Worsening relations with the barons: Reasons for worsening relations with the barons, including financial impositions, fines and John’s arbitrary power • The plot of 1212 • The impact of the failure to regain Normandy in 1214. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did relations between King John and his barons collapse so catastrophically between 1204 and May 1215?",
+      "hinge_guidance": "Returning defeated in October 1214, John demanded a massive three-mark scutage; northern and eastern barons flatly refused, formed the ‘Army of God’ under Robert FitzWalter, renounced feudal homage, and entered London in May 1215.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1204–1215 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1204–1215) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did relations between King John and his barons collapse so catastrophically between 1204 and May 1215?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Under Henry II, feudal reliefs for an earl’s barony normally hovered around £100; John raised them twenty-fold whenever he spotted a rich or vulnerable ward. Class Discussion: Why could charging £13,333 (20,000 marks) for one marriage buy John short-term cash yet make Geoffrey de Mandeville a lifelong enemy?",
+        "Source B": "Even the contemporary French anonymous History of William Marshal confirms John placed a raw sheaf of wheat and piece of bacon in their cell so both died slowly. Class Discussion: How can historians tell the basic de Braose starvation story was true even when written by anti-John monks?",
+        "Source C": "Before July 1214, rebels feared John’s army might storm their castles easily; after Bouvines, John returned short of money and soldiers. Class Discussion: Could Magna Carta ever have happened in 1215 if King John and Otto IV had won the Battle of Bouvines instead?",
+        "Source D": "Ironically, inflation across Europe around 1200 forced both John and Philip II to raise unprecedented cash taxes, sharpening conflict with landowning nobles. Class Discussion: How far were England’s 1215 troubles caused by rising European inflation and war costs rather than John’s personality alone?",
+        "Source E": "Those same foreign captains—Fawkes de Bréauté and Gerard d’Athée—became prime targets named for expulsion inside Clause 50 of Magna Carta. Class Discussion: Why did hiring loyal foreign crossbowmen protect John physically in 1212 yet make civil war almost certain by 1215?"
+      }
+    },
+    "lesson_11": {
+      "title": "KT 3.3: Magna Carta, Runnymede & the First Barons’ War, 1215–16",
+      "enquiry_question": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
+      "primer": "In KT 3.3, pupils trace rebel moves at Northampton, Lincoln, and London before Runnymede, explain why Magna Carta was sealed and its key provisions, and analyse the outbreak of the First Barons’ War through Rochester and Prince Louis’s invasion.",
+      "curriculum_link": "3.3 Magna Carta and the First Baron’s War: The events at Northampton, Lincoln and the march on London • Runnymede: the reasons for and key provisions of Magna Carta • The outbreak of the Barons’ War, including the siege and taking of Rochester and the invasion of Prince Louis. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
+      "hinge_guidance": "Outnumbered after Rochester’s fall and John’s brutal winter ravaging, rebels offered England’s crown to France’s Prince Louis; landing unopposed in May 1216, Louis captured Winchester and two-thirds of English barons while Dover held out.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1215–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (1215–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Ordinary peasants (villeins) remained legally unfree and fell outside Clause 39, yet Clause 20 still protected farmers’ ploughs and carts from crippling royal fines. Class Discussion: Why is Clause 39 still famous eight hundred years later even though most ordinary English peasants in 1215 were unfree villeins?",
+        "Source B": "Unlike modern cartoons showing a pen signature, John had Chancery clerks melt warm beeswax for his heavy silver seal matrix across June 1215. Class Discussion: Was peace ruined in August 1215 mainly by John’s dishonesty or by Clause 61 making rebellion almost legal?",
+        "Source C": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back. Class Discussion: Why did holding a single fortress like Dover matter more strategically than occupying London when winter approached?",
+        "Source D": "Stephen Langton refused to publish Innocent III’s excommunication of the rebels and was suspended by Rome in autumn 1215. Class Discussion: How much blame does Pope Innocent III share personally for plunging England into the First Barons’ War?",
+        "Source E": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next. Class Discussion: Why could King John execute complex siege warfare at Rochester so ruthlessly yet lose the loyalty of most English earls?"
+      }
+    },
+    "lesson_12": {
+      "title": "KT 3.4: John’s Death, the 1216 Succession & William Marshal as Protector",
+      "enquiry_question": "How did John’s death change 1216, and how did William Marshal save Henry III?",
+      "primer": "In KT 3.4, pupils assess the condition of England and the problem of the succession in autumn 1216, examine John’s death and the collapse of the French invasion, and evaluate William Marshal’s vital role as Protector for young Henry III.",
+      "curriculum_link": "3.4 The succession: The problem of the succession • The condition of England by 1216 • The deaths of the king and the invasion, and the role of William Marshal as Protector. (Edexcel Paper 2 Option B2: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did John’s death change 1216, and how did William Marshal save Henry III?",
+      "hinge_guidance": "Marshal’s 1216 Magna Carta reissue sparked rebel desertions back to Henry III; after heroic sheriff Nicola de la Haye held Lincoln Castle, Marshal’s royalists crushed rebels at Lincoln (May 1217) and sank French reinforcements off Sandwich, forcing Louis home.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing October–November 1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
+          "correction": "Anchor students strictly within 1189–1216 (October–November 1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: How did John’s death change 1216, and how did William Marshal save Henry III?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "John’s actual deathbed will appointed thirteen trusted executors—including William Marshal, Papal Legate Guala, and Peter des Roches—to protect nine-year-old Henry. Class Discussion: Why do later legends about “losing the Crown Jewels in the Wash” linger around King John’s death even though England still crowned Henry III days later?",
+        "Source B": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds. Class Discussion: Why did William Marshal’s gentle treatment of captured English nobles at Lincoln prove just as important as winning the battle itself?",
+        "Source C": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern. Class Discussion: Why was it politically clever for William Marshal to reissue Magna Carta in 1216 without John’s hated Clause 61?",
+        "Source D": "Marshal’s French estates in Normandy were also respected by Philip II, proving Marshal genuinely acted from loyal English statesmanship rather than desperate greed. Class Discussion: How should historians handle a biography paid for by a famous leader’s proud son like Source D?",
+        "Source E": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover. Class Discussion: Looking back across 1189–1216, did England suffer more from Richard I’s absence or King John’s presence?"
+      }
+    }
+  }
+}

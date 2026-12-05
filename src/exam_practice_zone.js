@@ -176,12 +176,17 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
 </ul>`;
   }
 
-  // 1a. Paper 2 Booklet B1/B3 Two Features Question (4 Marks: 2 × 2m in Anglo-Saxon & Norman / Henry VIII Q4a)
+  // 1a. Paper 2 Booklet B1/B2/B3 Two Features Question (4 Marks: 2 × 2m)
   if (
-    (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') &&
+    (unitId === 'anglo_saxon_norman' || unitId === 'richard_and_john' || unitId === 'henry_viii_ministers') &&
     (marks === 4 || qNum.includes('4(A)') || /describe two features/i.test(qText) || qType.includes('feature'))
   ) {
-    const optCode = unitId === 'henry_viii_ministers' ? 'Option B3 (1HI0/B3)' : 'Option B1 (1HI0/B1)';
+    const optCode =
+      unitId === 'henry_viii_ministers'
+        ? 'Option B3 (1HI0/B3)'
+        : unitId === 'richard_and_john'
+          ? 'Option B2 (1HI0/B2)'
+          : 'Option B1 (1HI0/B1)';
     return `<strong>4-Mark Two Features Structure Strip (Edexcel Paper 2 ${optCode} Q4a):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Booklet B ${optCode} specification format: 4 marks (2 × 2m) for two distinct supported features.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
@@ -455,8 +460,8 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
     return Math.max(3, Math.round(marks * 1.5));
   }
 
-  // Early Elizabethan England, Anglo-Saxon & Norman England, and Henry VIII & his Ministers (Paper 2 Booklet B)
-  if (normUnit === 'eee' || normUnit === 'anglo_saxon_norman' || normUnit === 'henry_viii_ministers') {
+  // Early Elizabethan England, Anglo-Saxon & Norman, Richard & John, and Henry VIII (Paper 2 Booklet B)
+  if (normUnit === 'eee' || normUnit === 'anglo_saxon_norman' || normUnit === 'richard_and_john' || normUnit === 'henry_viii_ministers') {
     if (marks === 2) return 3; // 2m Feature (3m: 30s recall + 2.5m write)
     if (marks === 4) return 6; // 4m Two Features Q4(a) (6m: 1m recall + 5m write)
     if (marks === 12) return 18; // 12m Causation Q4(b) (18m: 3m plan + 15m write)

@@ -231,6 +231,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   american_west: 'male_historian',
   anglo_saxon_norman: 'female_historian',
   henry_viii_ministers: 'male_historian',
+  richard_and_john: 'female_historian',
   aqa_germany: 'female_historian',
   aqa_america_opportunity: 'female_historian',
   aqa_conflict_interwar: 'male_historian',

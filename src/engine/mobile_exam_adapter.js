@@ -81,6 +81,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option B1 (1HI0/B1)',
   },
   {
+    id: 'richard_and_john',
+    pillLabel: 'Richard & John',
+    shortTitle: 'Richard I & King John',
+    fullTitle: 'The reigns of King Richard I and King John, 1189–1216',
+    paperLabel: 'Paper 2 · British Depth Study',
+    optionCode: 'Option B2 (1HI0/B2)',
+  },
+  {
     id: 'henry_viii_ministers',
     pillLabel: 'Henry VIII',
     shortTitle: 'Henry VIII & his Ministers',
@@ -287,6 +295,11 @@ const CANONICAL_KT_TITLES = {
     KT1: 'Anglo-Saxon England & the Norman Conquest, 1060–66',
     KT2: 'William in Power: Securing the Kingdom, 1066–87',
     KT3: 'Norman England, 1066–88',
+  },
+  richard_and_john: {
+    KT1: 'Life and Government in England, 1189–1216',
+    KT2: 'Involvements Overseas, 1189–1204',
+    KT3: 'King John’s Downfall, 1205–16',
   },
   henry_viii_ministers: {
     KT1: 'Henry VIII and Wolsey, 1509–29',

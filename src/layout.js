@@ -135,6 +135,7 @@ export function refreshSidebarUnits() {
       'edexcel_medicine',
       'migrants_britain',
       'anglo_saxon_norman',
+      'richard_and_john',
       'henry_viii_ministers',
       'eee',
       'american_west',

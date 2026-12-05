@@ -2017,8 +2017,15 @@ function extractTopicExamQuestions(lesson, unitId, item) {
           q3.model || q3.model_tiers?.tier_8m?.text || q3.model_tiers?.tier_4m?.text || null,
       });
     }
-  } else if (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') {
-    const optLabel = unitId === 'henry_viii_ministers' ? 'Option B3' : 'Option B1';
+  } else if (unitId === 'anglo_saxon_norman' || unitId === 'richard_and_john' || unitId === 'henry_viii_ministers') {
+    const optLabel =
+      unitId === 'henry_viii_ministers' ? 'Option B3' : unitId === 'richard_and_john' ? 'Option B2' : 'Option B1';
+    const bPeriodText =
+      unitId === 'richard_and_john'
+        ? '1189–1216'
+        : unitId === 'henry_viii_ministers'
+        ? '1509–40'
+        : '1060–88';
     // 1. Q4(a) Two Features [4m]
     const q1 = rawQuestions.find(
       (q) => q.type === '4-mark' || q.type === 'two_features_4m' || (q.tariff && q.tariff.toLowerCase().includes('4 mark'))
@@ -2032,9 +2039,8 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         prompt: q1.question,
         stimulus: q1.prompt || null,
         formulaTitle: 'Two Supported Features Formula',
-        formula:
-          'State Feature 1 [1m] + specific 1060–88 factual detail [1m]; then state Feature 2 [1m] + specific factual detail [1m].',
-        tip: q1.examiner_tip || 'Keep both features distinct and back each with an exact Anglo-Saxon or Norman term, date, or place.',
+        formula: `State Feature 1 [1m] + specific ${bPeriodText} factual detail [1m]; then state Feature 2 [1m] + specific factual detail [1m].`,
+        tip: q1.examiner_tip || 'Keep both features distinct and back each with an exact historical term, date, or place.',
         model: q1.model || q1.model_tiers?.tier_4m?.text || null,
       });
     }

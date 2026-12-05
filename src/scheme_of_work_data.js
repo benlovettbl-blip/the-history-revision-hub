@@ -4324,6 +4324,246 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "richard_and_john": {
+    "unitId": "richard_and_john",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 2 (Option B2): The reigns of King Richard I and King John, 1189–1216",
+    "subtitle": "Feudal Society, Governance, Towns, Antisemitism, Third Crusade, Ransom, Loss of Normandy, Interdict, Bouvines, Magna Carta & First Barons’ War (1HI0/B2)",
+    "overarchingEnquiry": "How did Richard I’s crusading absence and King John’s fiscal pressures, French defeats, and quarrel with Pope Innocent III reshape royal power between 1189 and 1216?",
+    "textbookPdf": "/pdfs/richard_and_john_textbook.pdf",
+    "workbookPdf": "/pdfs/richard_and_john_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Feudal System & Role of the Church, 1189–1216",
+        "enquiryQuestion": "How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Silver Short Cross Penny Minted Under King Richard I (1189–99); Source B: Chronicler Jocelin of Brakelond on Peasant Labour Duties at Bury St Edmunds (c1198); Source C: Stone Steps Leading to Wells Cathedral Chapter House (Late Medieval Church Architecture)",
+        "keyFigure": "Richard I & King John",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Life and Government in England (1189–1216)",
+        "vocabulary": [
+          "Feudal hierarchy",
+          "Homage",
+          "Tenants-in-chief",
+          "Knight service",
+          "Labour service",
+          "Villein",
+          "Forfeiture"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Kingship, Richard I & King John’s Succession, 1189–1203",
+        "enquiryQuestion": "Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Medieval Drawing of Crowned King Richard I with Drawn Sword & Shield; Source B: Roger of Howden on Richard I’s Second Crown-Wearing at Winchester (April 1194); Source C: Annals of Margam Abbey on the Disappearance of Prince Arthur (c1203–04)",
+        "keyFigure": "Richard I & King John",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Life and Government in England (1189–1216)",
+        "vocabulary": [
+          "Anointing",
+          "Coronation oath",
+          "Primogeniture",
+          "Aquitaine",
+          "Prince Arthur",
+          "Chivalry",
+          "Mercenaries"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Royal Government, Sheriffs & Crown Finances, 1189–1216",
+        "enquiryQuestion": "How did Richard’s absence and John’s presence shape royal government and Crown revenues?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Richard fitz Nigel’s Dialogue of the Exchequer on Counting Royal Money (c1179, In Use 1189–1216); Source B: Authentic Brown Wax Great Seal of King John Attached to Royal Parchment (1215); Source C: Contemporary Pipe Roll Audit Showing John’s Soaring Feudal Relief Demands (1200–1211)",
+        "keyFigure": "Hubert Walter",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Life and Government in England (1189–1216)",
+        "vocabulary": [
+          "Chief Justiciar",
+          "Hubert Walter",
+          "Royal demesne",
+          "Exchequer",
+          "Sheriff",
+          "Tally stick",
+          "Feudal incidents"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Countryside, Towns & Jews in Medieval England, 1189–1216",
+        "enquiryQuestion": "How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Chronicler Richard of Devizes on the London Coronation Riot (September 1189); Source B: Medieval Timber-Framed Merchants’ Street — The Shambles, York; Source C: Twelfth-Century Stone House Traditionally Known as “Aaron the Jew’s House”, Lincoln",
+        "keyFigure": "Licoricia & Aaron of Lincoln",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Life and Government in England (1189–1216)",
+        "vocabulary": [
+          "Open-field system",
+          "Fallow",
+          "Charter",
+          "Guild",
+          "Usury",
+          "Antisemitism",
+          "Pogrom"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: The Concept of Crusade & England’s Crusading Army, 1187–90",
+        "enquiryQuestion": "What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Pope Gregory VIII’s Crusade Bull Audita Tremendi (October 1187); Source B: Temple Church Purbeck Marble Knight Effigies in London (Built late 12th Century); Source C: Gerald of Wales Describing Archbishop Baldwin’s Preaching Tour (1188)",
+        "keyFigure": "Richard I",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Involvements Overseas (1189–1204)",
+        "vocabulary": [
+          "Pilgrimage",
+          "Indulgence",
+          "Outremer",
+          "Saladin Tithe",
+          "Baldwin of Canterbury",
+          "Knights Templar",
+          "Knights Hospitaller"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Richard I, Saladin & the Third Crusade, 1189–92",
+        "enquiryQuestion": "Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Medieval Fortifications of Jerusalem Surrounding the Tower of David Citadel; Source B: Medieval European Manuscript Illumination of Sultan Saladin (Early 13th Century); Source C: Arab Historian Baha ad-Din ibn Shaddad on Richard’s Troops at Arsuf (7 September 1191)",
+        "keyFigure": "Richard I & Saladin",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Involvements Overseas (1189–1204)",
+        "vocabulary": [
+          "Saladin",
+          "Horns of Hattin",
+          "Berengaria of Navarre",
+          "Leopold of Austria",
+          "Siege of Acre",
+          "Battle of Arsuf",
+          "Felt armour"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Richard’s Capture, 150,000-Mark Ransom & Aftermath, 1192–94",
+        "enquiryQuestion": "Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Tomb Effigy of Returning Hero King Richard I at Fontevraud Abbey (c1199); Source B: Eleanor of Aquitaine’s Furious Letter to Pope Celestine III (Spring 1193); Source C: Chronicler Roger of Howden on Collecting the 1193 Ransom Burden",
+        "keyFigure": "Eleanor of Aquitaine",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Involvements Overseas (1189–1204)",
+        "vocabulary": [
+          "Aquileia",
+          "Erdberg",
+          "Dürnstein",
+          "Henry VI",
+          "Trifels",
+          "Ransom",
+          "Mark"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Richard, John, Chateau Gaillard & the Loss of Normandy, 1194–1204",
+        "enquiryQuestion": "Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: French Poet William the Breton Describing the Fall of Chateau Gaillard (March 1204); Source B: Limestone Curtain Walls of Caen Castle in Normandy (Surrendered 1204); Source C: Chronicler Gervase of Canterbury on Why John Lost Baronial Loyalty (1203–04)",
+        "keyFigure": "Philip II Augustus & King John",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Involvements Overseas (1189–1204)",
+        "vocabulary": [
+          "Treaty of Le Goulet",
+          "Isabella of Angoulême",
+          "Chateau Gaillard",
+          "Concentric castle",
+          "Machicolation",
+          "Roger de Lacy",
+          "River blockade"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: King John, Pope Innocent III & the Interdict, 1205–13",
+        "enquiryQuestion": "Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Chronicler Roger of Wendover on the Impact of the 1208 Interdict (c1230s); Source B: Contemporary Account of John’s Seizure of Church Wealth (1208); Source C: Lincoln Cathedral Cloisters & Chapter House, Seat of Stephen Langton’s Church Allies (13th Century)",
+        "keyFigure": "Pope Innocent III & Stephen Langton",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: King John’s Downfall (1205–16)",
+        "vocabulary": [
+          "Papacy",
+          "Pope Innocent III",
+          "Stephen Langton",
+          "Interdict",
+          "Excommunication",
+          "Pandulf",
+          "Papal fief"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Worsening Relations, Financial Impositions & Rebellion, 1204–15",
+        "enquiryQuestion": "Why did relations between King John and his barons collapse so catastrophically between 1204 and May 1215?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Fine Roll Record of King John’s Feudal Reliefs & Debts (1210–14); Source B: St Albans Chronicle on the Fate of Maud de Braose (1210); Source C: The Barnwell Chronicler on Northern Barons After the 1214 Failure",
+        "keyFigure": "Maud de Braose & Robert FitzWalter",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: King John’s Downfall (1205–16)",
+        "vocabulary": [
+          "Scutage",
+          "Feudal relief",
+          "Arbitrary power",
+          "Poitevin favourites",
+          "William de Braose",
+          "Plot of 1212",
+          "Robert FitzWalter"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Magna Carta, Runnymede & the First Barons’ War, 1215–16",
+        "enquiryQuestion": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Key Clauses Translated from the 1215 Magna Carta (June 1215); Source B: Double-Sided Royal Great Seal of King John (Used 1199–1216); Source C: Dover Castle Curtain Walls & Gateways Held Against Prince Louis (1216)",
+        "keyFigure": "King John & Stephen Langton",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: King John’s Downfall (1205–16)",
+        "vocabulary": [
+          "Northampton",
+          "March on London",
+          "Runnymede",
+          "Magna Carta",
+          "Clause 39",
+          "Clause 61",
+          "First Baron’s War"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: John’s Death, the 1216 Succession & William Marshal as Protector",
+        "enquiryQuestion": "How did John’s death change 1216, and how did William Marshal save Henry III?",
+        "disciplinaryFocus": "Paper 2 Option B2 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Chronicler Roger of Wendover on John’s Wash Crossing & Death (October 1216); Source B: Matthew Paris Illumination of Baronial Siege Combat at Lincoln Castle (c1250); Source C: William Marshal’s Bristol Reissue of Magna Carta (12 November 1216)",
+        "keyFigure": "William Marshal & Nicola de la Haye",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: King John’s Downfall (1205–16)",
+        "vocabulary": [
+          "The Wash",
+          "Dysentery",
+          "Newark Castle",
+          "Succession",
+          "Henry III",
+          "Gloucester Abbey",
+          "William Marshal"
+        ]
+      }
+    ]
+  },
   "anglo_saxon_norman": {
     "unitId": "anglo_saxon_norman",
     "yearGroup": "GCSE (9–1)",

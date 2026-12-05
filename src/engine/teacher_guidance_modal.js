@@ -21,6 +21,7 @@ const GCSE_UNIT_IDS = new Set([
   'gcse_middle_east_1945_1995',
   'eee',
   'anglo_saxon_norman',
+  'richard_and_john',
   'henry_viii_ministers',
   'migrants_britain',
   'aqa_germany',

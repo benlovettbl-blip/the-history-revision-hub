@@ -1,0 +1,677 @@
+{
+  "unitId": "richard_and_john",
+  "tours": [
+    {
+      "id": "rj_l01_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_1_banner"],
+      "title": "Canterbury Cathedral Quire — Heart of England’s Medieval Church",
+      "eyebrow": "KEY TOPIC 1.1 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l01_banner_canterbury_cathedral_quire.jpg",
+      "credit": "Canterbury Cathedral Quire (Late 12th Century Stonework, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with scholarly warmth and clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Soaring Gothic Stone", "scale": 1.18, "originX": 50, "originY": 28, "text": "Look up into the vaulted stone ribs of Canterbury Cathedral’s quire, rebuilt just before Richard I’s coronation." },
+        { "id": "b2", "label": "2. Wealth & Landholding", "scale": 1.24, "originX": 32, "originY": 55, "text": "Cathedrals and monasteries held roughly one-fifth of all English agricultural land alongside parish tithes." },
+        { "id": "b3", "label": "3. Crown Meets Altar", "scale": 1.22, "originX": 68, "originY": 52, "text": "Bishops sat alongside earls inside the royal court as direct tenants-in-chief of the king." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "How did feudal oaths on earth and fear of Purgatory in heaven bind medieval England under one crown?" }
+      ]
+    },
+    {
+      "id": "rj_l02_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_2_banner"],
+      "title": "Winchester Cathedral Nave — Theatre of Angevin Royal Majesty",
+      "eyebrow": "KEY TOPIC 1.2 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l02_banner_winchester_cathedral_nave.jpg",
+      "credit": "Winchester Cathedral Nave (Site of Richard I’s 1194 Crown-Wearing, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with poised documentary authority",
+      "beats": [
+        { "id": "b1", "label": "1. Sacred Authority", "scale": 1.18, "originX": 50, "originY": 32, "text": "Walk down the vast limestone nave of Winchester Cathedral, stage for royal crown-wearings and oaths." },
+        { "id": "b2", "label": "2. Warriors & Lawgivers", "scale": 1.24, "originX": 35, "originY": 58, "text": "Subjects expected their anointed king to defend the Church, uphold law, and lead armies with courage." },
+        { "id": "b3", "label": "3. The 1199 Breach", "scale": 1.22, "originX": 66, "originY": 52, "text": "Whereas Richard embodied medieval chivalry, John seized the throne past his young nephew Arthur in 1199." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why did Richard command fierce devotion across his absence, while John’s succession poisoned baronial trust?" }
+      ]
+    },
+    {
+      "id": "rj_l03_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_3_banner"],
+      "title": "Dover Castle Great Tower — Stronghold of Royal Administration",
+      "eyebrow": "KEY TOPIC 1.3 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l03_banner_dover_castle_great_tower.jpg",
+      "credit": "Dover Castle Great Tower (Henry II & Angevin Fortress, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with crisp analytical clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Stone Keep on the Cliffs", "scale": 1.18, "originX": 50, "originY": 42, "text": "Rising above the Channel cliffs, Dover’s massive stone keep guarded both royal writs and silver treasure." },
+        { "id": "b2", "label": "2. Regents in Absence", "scale": 1.24, "originX": 34, "originY": 56, "text": "While Richard fought abroad, Chief Justiciar Hubert Walter used royal clerks and sheriffs to collect revenue smoothly." },
+        { "id": "b3", "label": "3. Present Supervision", "scale": 1.22, "originX": 68, "originY": 56, "text": "After 1204, King John rode shire to shire in person, raising feudal reliefs, fines, and eleven heavy scutages." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why did absent King Richard’s regency calm England, while present King John’s audits bred resentment?" }
+      ]
+    },
+    {
+      "id": "rj_l04_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_4_banner"],
+      "title": "Clifford’s Tower, York — Site of the 1190 Massacre",
+      "eyebrow": "KEY TOPIC 1.4 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l04_banner_cliffords_tower_york.jpg",
+      "credit": "Clifford’s Tower Mound, York (13th-Century Stone Keep on Timber Motte Site, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with solemn dignity and restraint",
+      "beats": [
+        { "id": "b1", "label": "1. Elevated Castle Mound", "scale": 1.18, "originX": 50, "originY": 46, "text": "High above medieval York stands the castle mound where England’s Jewish community sought royal protection in March 1190." },
+        { "id": "b2", "label": "2. Debt & Crusade Zeal", "scale": 1.24, "originX": 36, "originY": 54, "text": "Crusade fever and crushing debts owed by local landowners turned mob hatred toward Jewish households." },
+        { "id": "b3", "label": "3. Trapped Inside the Keep", "scale": 1.22, "originX": 64, "originY": 52, "text": "Trapped behind the timber keep before stone walls stood here, around one hundred and fifty Jewish men, women, and children perished." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why did towns win charters and freedom while royal protection failed England’s Jewish communities?" }
+      ]
+    },
+    {
+      "id": "rj_l05_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_5_banner"],
+      "title": "Temple Church, London — Crusading Vows in Stone",
+      "eyebrow": "KEY TOPIC 2.1 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l05_banner_temple_church_round_nave.jpg",
+      "credit": "Temple Church Exterior & Circular Nave, London (Built by the Knights Templar, 1185, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with vivid narrative engagement",
+      "beats": [
+        { "id": "b1", "label": "1. Templar Stonework", "scale": 1.2, "originX": 50, "originY": 44, "text": "Notice the twelfth-century stone walls of London’s Temple Church, built around a circular nave echoing Jerusalem’s Holy Sepulchre." },
+        { "id": "b2", "label": "2. Urgent Crusade Call", "scale": 1.24, "originX": 30, "originY": 56, "text": "After Saladin shattered Christian armies at Hattin in 1187, Pope Gregory VIII promised full forgiveness of sins." },
+        { "id": "b3", "label": "3. An Ordered Army", "scale": 1.22, "originX": 68, "originY": 54, "text": "Richard raised the Saladin Tithe to assemble knights, Welsh longbowmen, siege engineers, sailors, and Templars." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "What fused religious salvation, chivalric pride, and hard cash inside Richard’s crusading expedition?" }
+      ]
+    },
+    {
+      "id": "rj_l06_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_6_banner"],
+      "title": "Sea Walls of Acre — Landing Stage of the Third Crusade",
+      "eyebrow": "KEY TOPIC 2.2 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l06_banner_acre_crusader_walls.jpg",
+      "credit": "Mediterranean Sea Walls of Acre (Third Crusade Harbour Bastion, 1191, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with crisp strategic focus",
+      "beats": [
+        { "id": "b1", "label": "1. Bastion Above the Surf", "scale": 1.18, "originX": 52, "originY": 48, "text": "Crashing Mediterranean waves wash the massive stone ramparts of Acre, unlocked by Richard’s siege in July 1191." },
+        { "id": "b2", "label": "2. Victory & Division", "scale": 1.24, "originX": 28, "originY": 54, "text": "Yet Philip II soon sailed home, leaving Richard and Saladin locked in high-stakes manoeuvre from Arsuf to Jaffa." },
+        { "id": "b3", "label": "3. The Road to Jerusalem", "scale": 1.22, "originX": 74, "originY": 52, "text": "Saladin’s scorched-earth retreat stripped water and grain before the inland climb to Jerusalem." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "How could Richard defeat Saladin on every open battlefield yet still sail home without Jerusalem?" }
+      ]
+    },
+    {
+      "id": "rj_l07_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_7_banner"],
+      "title": "Trifels Castle — Imperial Prison of the Lionheart (1193)",
+      "eyebrow": "KEY TOPIC 2.3 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l07_banner_trifels_castle_palatinate.jpg",
+      "credit": "Trifels Castle Summit Keep, Palatinate (Imperial Prison 1193, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with measured historical tension",
+      "beats": [
+        { "id": "b1", "label": "1. Sandstone Crag Fortress", "scale": 1.2, "originX": 50, "originY": 44, "text": "High atop this red sandstone peak sat Trifels Castle, where Emperor Henry VI held a kidnapped crusader king." },
+        { "id": "b2", "label": "2. Crushing Silver Price", "scale": 1.24, "originX": 34, "originY": 56, "text": "To buy freedom, England paid an astonishing ransom of one hundred and fifty thousand silver marks." },
+        { "id": "b3", "label": "3. Churches & Wool Drained", "scale": 1.22, "originX": 68, "originY": 52, "text": "Monasteries surrendered a full year’s wool clip while towns and knights yielded one-quarter of movable goods." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why was a king returning from Crusade seized by Christian rivals, and how did England endure his ransom?" }
+      ]
+    },
+    {
+      "id": "rj_l08_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_8_banner"],
+      "title": "Château Gaillard — Richard’s Saucy Castle Above the Seine",
+      "eyebrow": "KEY TOPIC 2.4 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",
+      "credit": "Château Gaillard Outer Bastion & Keep, Les Andelys (1196–98, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with clear architectural and political precision",
+      "beats": [
+        { "id": "b1", "label": "1. Curved Concentric Rings", "scale": 1.18, "originX": 48, "originY": 46, "text": "Inspect the scalloped white chalk walls of Château Gaillard, engineered with zero flat corners for enemy sappers." },
+        { "id": "b2", "label": "2. Two Years, £12,000", "scale": 1.24, "originX": 28, "originY": 55, "text": "Richard spent roughly twelve thousand pounds—more than two years’ normal English revenue—guarding the Seine gateway." },
+        { "id": "b3", "label": "3. Abandoned by 1204", "scale": 1.22, "originX": 72, "originY": 50, "text": "Yet after Arthur’s disappearance, Norman barons deserted John, letting Philip II starve out the castle in March 1204." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why could Europe’s finest stone fortress not save Normandy once John lost baronial loyalty?" }
+      ]
+    },
+    {
+      "id": "rj_l09_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_9_banner"],
+      "title": "Canterbury Cathedral Corona — Battleground of Crown and Rome",
+      "eyebrow": "KEY TOPIC 3.1 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l09_banner_canterbury_christ_church_gate.jpg",
+      "credit": "Canterbury Cathedral Corona Turrets & Gothic Choir (Primary Dispute Site, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with dramatic historical poise",
+      "beats": [
+        { "id": "b1", "label": "1. Primacy of Canterbury", "scale": 1.18, "originX": 50, "originY": 44, "text": "Look up at the soaring Corona turrets of Canterbury Cathedral, England’s premier church seat disputed after 1205." },
+        { "id": "b2", "label": "2. Locked Doors, 1208", "scale": 1.24, "originX": 32, "originY": 54, "text": "Refusing Pope Innocent III’s candidate Stephen Langton plunged England into a five-year Papal Interdict." },
+        { "id": "b3", "label": "3. Kneeling at Dover", "scale": 1.22, "originX": 68, "originY": 52, "text": "Facing French invasion threats in May 1213, John surrendered his kingdom as a papal fief at Dover." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "How did the Interdict wound ordinary Christian life, and why did John gain from bowing to Rome?" }
+      ]
+    },
+    {
+      "id": "rj_l10_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_10_banner"],
+      "title": "Battle of Bouvines (1214) — Shattering of John’s Grand Strategy",
+      "eyebrow": "KEY TOPIC 3.2 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l10_banner_battle_of_bouvines_1214.jpg",
+      "credit": "Bouvines Cavalry Clash Illumination (Chronicles of Saint-Denis, British Library, Public Domain)",
+      "styleSuffix": "speaking with urgent narrative drive",
+      "beats": [
+        { "id": "b1", "label": "1. Clashing Banners", "scale": 1.2, "originX": 50, "originY": 46, "text": "Follow the charging knights and French royal banners crashing into John’s German and Flemish allies at Bouvines." },
+        { "id": "b2", "label": "2. Two Hundred Thousand Marks", "scale": 1.24, "originX": 28, "originY": 52, "text": "Years of scutage, arbitrary reliefs, and forest fines had drained English barons dry to buy this coalition." },
+        { "id": "b3", "label": "3. Defeat & Tax Strike", "scale": 1.22, "originX": 72, "originY": 54, "text": "When Philip II routed Otto IV in July 1214, embittered northern barons flatly refused John’s next tax." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why did defeat overseas turn smouldering hatred of John’s taxes and cruelty into open rebellion?" }
+      ]
+    },
+    {
+      "id": "rj_l11_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_11_banner"],
+      "title": "Lincoln Cathedral Chapter House — Guardian of Magna Carta (1215)",
+      "eyebrow": "KEY TOPIC 3.3 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l11_banner_lincoln_magna_carta_cathedral.jpg",
+      "credit": "Vaulted Ten-Sided Chapter House of Lincoln Cathedral (Repository of a 1215 Magna Carta, CC0 1.0)",
+      "styleSuffix": "speaking with constitutional gravitas",
+      "beats": [
+        { "id": "b1", "label": "1. Vaulted Chapter Vaults", "scale": 1.18, "originX": 50, "originY": 40, "text": "Step beneath the vaulted ribs of Lincoln Cathedral’s Chapter House, home to one of four surviving 1215 Magna Cartas." },
+        { "id": "b2", "label": "2. Runnymede Bargain", "scale": 1.24, "originX": 32, "originY": 58, "text": "Forced at Runnymede in June 1215, John promised free justice and barred imprisonment without lawful trial." },
+        { "id": "b3", "label": "3. Clause 61 & Civil War", "scale": 1.22, "originX": 68, "originY": 54, "text": "Yet Clause 61’s twenty-five baron enforcers shattered peace inside ten weeks, igniting Rochester siege and French invasion." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "Why did both John and his rebel barons treat Runnymede as a fragile truce rather than lasting peace?" }
+      ]
+    },
+    {
+      "id": "rj_l12_banner_intro",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_12_banner"],
+      "title": "Gloucester Cathedral — Boy King Henry III’s 1216 Coronation",
+      "eyebrow": "KEY TOPIC 3.4 • VISUAL DOORWAY",
+      "image": "/images/richard_and_john/l12_banner_gloucester_cathedral_nave.jpg",
+      "credit": "Gloucester Cathedral Nave (Coronation Site of Henry III, October 1216, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with hopeful documentary warmth",
+      "beats": [
+        { "id": "b1", "label": "1. Drums & Pillars", "scale": 1.18, "originX": 50, "originY": 42, "text": "Picture nine-year-old Henry III standing before these sturdy Norman pillars ten days after his father died at Newark." },
+        { "id": "b2", "label": "2. Borrowed Gold Circlet", "scale": 1.24, "originX": 34, "originY": 56, "text": "Because rebels and Prince Louis held London and Westminster, Henry was crowned in Gloucester with a gold circlet." },
+        { "id": "b3", "label": "3. Marshal’s Masterstroke", "scale": 1.22, "originX": 66, "originY": 52, "text": "Regent William Marshal reissued a trimmed Magna Carta, splitting rebel barons before winning Lincoln and Sandwich." },
+        { "id": "b4", "label": "4. Doorway Question", "scale": 1.0, "originX": 50, "originY": 50, "text": "How did John’s death turn a losing French invasion into a remarkable royalist recovery?" }
+      ]
+    },
+    {
+      "id": "rj_src_l1_penny",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l1_source_a"],
+      "title": "Silver Short Cross Penny — Authority Minted in Metal",
+      "eyebrow": "MATERIAL CULTURE • c1189–99",
+      "image": "/images/richard_and_john/l01_src_a_richard_i_silver_penny.jpg",
+      "credit": "Short Cross Silver Penny struck under Richard I (Portable Antiquities / CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sharp forensic curiosity",
+      "beats": [
+        { "id": "b1", "label": "1. Crowned Portrait Stamp", "scale": 1.24, "originX": 26, "originY": 48, "text": "Look at the crowned royal portrait on the left face: every silver penny carried the king’s face into village markets." },
+        { "id": "b2", "label": "2. Father’s Legend Kept", "scale": 1.26, "originX": 30, "originY": 30, "text": "Surprisingly, the Latin rim still reads HENRICUS—Henry—because Richard kept his father’s trusted coin design unchanged." },
+        { "id": "b3", "label": "3. Cut Into Change", "scale": 1.24, "originX": 74, "originY": 50, "text": "The double voided cross on the right served a practical purpose, guiding traders to snip coins cleanly into halfpennies." }
+      ]
+    },
+    {
+      "id": "rj_src_l1_chapter",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l1_source_c"],
+      "title": "Wells Cathedral Chapter House Steps — Institutional Permanence",
+      "eyebrow": "ECCLESIASTICAL HERITAGE • 13TH CENTURY",
+      "image": "/images/richard_and_john/l01_src_c_salisbury_chapter_house.jpg",
+      "credit": "Wells Cathedral Chapter House Steps, Somerset (Medieval English Church Governance, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with thoughtful architectural insight",
+      "beats": [
+        { "id": "b1", "label": "1. Worn Pilgrim Treads", "scale": 1.22, "originX": 52, "originY": 72, "text": "Notice how deep hollows carve the limestone treads from centuries of canons, clerks, and pilgrims climbing upward." },
+        { "id": "b2", "label": "2. Decision Chamber", "scale": 1.24, "originX": 50, "originY": 36, "text": "At the top of these Wells steps lay the octagonal chapter house, where bishop and clergy governed vast estates and courts." },
+        { "id": "b3", "label": "3. Church & Crown", "scale": 1.02, "originX": 50, "originY": 50, "text": "Because Church courts answered to Rome while bishops owed homage to the king, friction over authority could erupt quickly." }
+      ]
+    },
+    {
+      "id": "rj_src_l2_richard_bl",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l2_source_a"],
+      "title": "St Albans Ink Portrait of King Richard I",
+      "eyebrow": "CHRONICLE ARTWORK • 13TH CENTURY",
+      "image": "/images/richard_and_john/l02_src_a_richard_i_portrait_bl.jpg",
+      "credit": "Chronicle Ink Drawing of Richard I (British Library Cotton MS Vitellius A. XIII, Public Domain)",
+      "styleSuffix": "speaking with engaged manuscript observation",
+      "beats": [
+        { "id": "b1", "label": "1. Upright Sword", "scale": 1.24, "originX": 26, "originY": 38, "text": "See the raised steel sword gripping the right hand—medieval artists marked a righteous king as defender of law and faith." },
+        { "id": "b2", "label": "2. Three Golden Lions", "scale": 1.24, "originX": 74, "originY": 62, "text": "Richard’s shield displays the three Plantagenet lions adopted during his reign as England’s enduring royal emblem." },
+        { "id": "b3", "label": "3. Lionheart Reputation", "scale": 1.02, "originX": 50, "originY": 48, "text": "Notice how the monk-artist casts Richard calm, poised, and regal—shaping generations of admiration despite his long absences." }
+      ]
+    },
+    {
+      "id": "rj_src_l2_john_effigy",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l2_source_e"],
+      "title": "Purbeck Marble Tomb Effigy of King John at Worcester",
+      "eyebrow": "FUNERARY MONUMENT • c1225–30",
+      "image": "/images/richard_and_john/ki_king_john_effigy.jpg",
+      "credit": "King John Tomb Effigy, Worcester Cathedral (Early 13th Century Purbeck Marble, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with critical provenance precision",
+      "beats": [
+        { "id": "b1", "label": "1. Flanking Worcester Saints", "scale": 1.24, "originX": 50, "originY": 24, "text": "Look closely beside John’s pillow: tiny carved bishops representing Saints Oswald and Wulfstan guard his soul." },
+        { "id": "b2", "label": "2. Sword & Lion Feet", "scale": 1.24, "originX": 52, "originY": 66, "text": "In royal robes he grips a bare sword, carved deliberately by Henry III’s regime years after civil war had cooled." },
+        { "id": "b3", "label": "3. Stone Rehabilitation", "scale": 1.02, "originX": 50, "originY": 50, "text": "Treat this monument with care: Worcester monks and his son wanted a pious king remembered rather than an excommunicate." }
+      ]
+    },
+    {
+      "id": "rj_src_l3_john_seal",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l3_source_b"],
+      "title": "Wax Great Seal of King John Attached to Royal Parchment",
+      "eyebrow": "CHANCERY RECORD • 1199–1216",
+      "image": "/images/richard_and_john/l03_src_b_john_great_seal.jpg",
+      "credit": "Great Seal of King John in Beeswax (Charter Evidence, Public Domain)",
+      "styleSuffix": "speaking with archival forensic interest",
+      "beats": [
+        { "id": "b1", "label": "1. Sovereign on Throne", "scale": 1.24, "originX": 50, "originY": 44, "text": "Pressed deep into golden-brown beeswax, the obverse shows John enthroned with sword and orb—the mark of authentic royal command." },
+        { "id": "b2", "label": "2. Parchment Cords", "scale": 1.26, "originX": 50, "originY": 16, "text": "Silk cords or parchment tags anchored the heavy wax disc onto permanent Charter, Patent, and Close Rolls kept by Chancery clerks." },
+        { "id": "b3", "label": "3. Paperwork Explosion", "scale": 1.02, "originX": 50, "originY": 50, "text": "Even while John alienated earls, his permanent royal Chancery revolutionised written English government forever." }
+      ]
+    },
+    {
+      "id": "rj_src_l3_corfe",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l3_source_d"],
+      "title": "Corfe Castle Keep — John’s Dorset Treasury & Prison",
+      "eyebrow": "ROYAL FORTRESS • 12TH–13TH CENTURY",
+      "image": "/images/richard_and_john/l03_src_d_corfe_castle_ruins.jpg",
+      "credit": "Corfe Castle Chalk Hill Ruins, Dorset (Royal Treasury under King John, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Ridge-Top Stronghold", "scale": 1.2, "originX": 50, "originY": 42, "text": "Jutting above the Purbeck gap, Corfe Castle guarded John’s royal treasure chest safely away from restless northern earls." },
+        { "id": "b2", "label": "2. Dungeon of Dread", "scale": 1.24, "originX": 56, "originY": 56, "text": "Inside these thick ashlar walls, John starved twenty-two captured French knights from Mirebeau in 1202 and later imprisoned Eleanor of Brittany." },
+        { "id": "b3", "label": "3. Treasure & Terror", "scale": 1.02, "originX": 50, "originY": 50, "text": "Corfe shows the twin faces of John’s personal kingship: tighter treasury security paired with ruthless fear." }
+      ]
+    },
+    {
+      "id": "rj_src_l4_shambles",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l4_source_b"],
+      "title": "The Shambles, York — Medieval Chartered Borough Street",
+      "eyebrow": "URBAN TRADE • MEDIEVAL BOROUGH",
+      "image": "/images/richard_and_john/l04_src_b_york_shambles_medieval.jpg",
+      "credit": "The Shambles Narrow Timber Street, York (Late Medieval Fabric on Norman Plots, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with lively social-history warmth",
+      "beats": [
+        { "id": "b1", "label": "1. Jettying Timber Fronts", "scale": 1.22, "originX": 46, "originY": 38, "text": "Look up at the overhanging upper storeys reaching toward one another above narrow burgage plots laid out centuries ago." },
+        { "id": "b2", "label": "2. Guilds & Charters", "scale": 1.24, "originX": 54, "originY": 72, "text": "Cobbles sloped toward a central channel while merchant guilds inside chartered boroughs enforced fair weights, prices, and tolls." },
+        { "id": "b3", "label": "3. Escape from Serfdom", "scale": 1.02, "originX": 50, "originY": 50, "text": "Whereas rural villeins owed unpaid boon-work on manors, living unclaimed here for a year and a day made an unfree peasant free." }
+      ]
+    },
+    {
+      "id": "rj_src_l4_jew_house",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l4_source_c"],
+      "title": "Jew’s House Site, Lincoln — Stone Townhouse of Credit",
+      "eyebrow": "ANGLO-JEWISH HERITAGE • c1170–1216",
+      "image": "/images/richard_and_john/l04_src_c_aaron_lincoln_charter_site.jpg",
+      "credit": "Twelfth-Century Stone Townhouse on Steep Hill, Lincoln (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with clear social-economic precision",
+      "beats": [
+        { "id": "b1", "label": "1. Carved Stone Doorway", "scale": 1.24, "originX": 46, "originY": 58, "text": "Notice the finely carved Romanesque stonework: few townsfolk could afford limestone, built for both status and fire safety." },
+        { "id": "b2", "label": "2. First-Floor Living", "scale": 1.24, "originX": 50, "originY": 28, "text": "Romanesque windows on the upper floor lit living quarters safely raised above street traffic, charters, and business chests below." },
+        { "id": "b3", "label": "3. Royal Ward Vulnerability", "scale": 1.02, "originX": 50, "originY": 50, "text": "Though wealthy financiers funded cathedrals and castles, Crown status left families exposed to royal seizure and Bristol’s 1210 tallage." }
+      ]
+    },
+    {
+      "id": "rj_src_l5_marshal_temple",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l5_source_b"],
+      "title": "Temple Church Effigy — Crusader Ideal in Marble",
+      "eyebrow": "TEMPLAR BURIAL • EARLY 13TH CENTURY",
+      "image": "/images/richard_and_john/ki_william_marshal_effigy.jpg",
+      "credit": "Purbeck Marble Knight Effigy of William Marshal, Temple Church, London (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with clear knightly context",
+      "beats": [
+        { "id": "b1", "label": "1. Chainmail & Surcoat", "scale": 1.24, "originX": 44, "originY": 42, "text": "Trace the carved mail coif and flowing knightly surcoat: William Marshal fought in the Levant before joining the Templars on his deathbed." },
+        { "id": "b2", "label": "2. Crossed Shield", "scale": 1.24, "originX": 56, "originY": 56, "text": "Even secular barons treasured spiritual brotherhood with the Knights Templar, banking silver and vows inside their round church." },
+        { "id": "b3", "label": "3. Duty Meets Faith", "scale": 1.02, "originX": 50, "originY": 50, "text": "Purbeck tombs show how deeply armed knighthood and pilgrimage vows fused across England’s crusading nobility." }
+      ]
+    },
+    {
+      "id": "rj_src_l6_jerusalem_walls",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l6_source_a"],
+      "title": "Walls of Jerusalem & Citadel — The Unclaimed Prize",
+      "eyebrow": "THIRD CRUSADE FRONTIER • 1191–92",
+      "image": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg",
+      "credit": "Jerusalem Old City Fortifications & Citadel (Historical Crusade Approach, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sharp strategic realism",
+      "beats": [
+        { "id": "b1", "label": "1. Inland Mountain Ridge", "scale": 1.2, "originX": 44, "originY": 44, "text": "Rising high along rocky Judea, Jerusalem stood far inland from coastal supply ships sailing out of Acre and Jaffa." },
+        { "id": "b2", "label": "2. Poisoned Wells & Winter", "scale": 1.24, "originX": 62, "originY": 54, "text": "Even before these ramparts came in sight at Beit Nuba, winter rain, ruined crops, and Saladin’s cavalry threat broke crusader logistics." },
+        { "id": "b3", "label": "3. Treaty of Jaffa, 1192", "scale": 1.02, "originX": 50, "originY": 50, "text": "Richard judged that even if his troops stormed the city, an exhausted rump garrison could never hold it once he sailed west." }
+      ]
+    },
+    {
+      "id": "rj_src_l6_saladin",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l6_source_b"],
+      "title": "Medieval Manuscript Portrait of Sultan Saladin",
+      "eyebrow": "EUROPEAN CHRONICLE • c1200–50",
+      "image": "/images/richard_and_john/ki_saladin_portrait.jpg",
+      "credit": "Medieval Manuscript Illumination of Saladin (Public Domain)",
+      "styleSuffix": "speaking with balanced cross-cultural perspective",
+      "beats": [
+        { "id": "b1", "label": "1. Western Eyes on Saladin", "scale": 1.24, "originX": 50, "originY": 38, "text": "Notice how a European illuminator paints Saladin seated calmly in royal robes rather than as a cartoonish monster." },
+        { "id": "b2", "label": "2. Commander & Strategist", "scale": 1.24, "originX": 46, "originY": 58, "text": "By uniting Egypt and Syria, crushing Hattin, and stripping inland water supplies, Saladin fought Richard to an honourable draw." },
+        { "id": "b3", "label": "3. Chivalric Respect", "scale": 1.02, "originX": 50, "originY": 50, "text": "Even hostile Latin chroniclers admired Saladin’s restraint at Jerusalem’s surrender and his truce welcoming unarmed pilgrims." }
+      ]
+    },
+    {
+      "id": "rj_src_l7_richard_effigy",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l7_source_a"],
+      "title": "Fontevraud Abbey Effigy of King Richard I",
+      "eyebrow": "ANGEVIN FUNERARY ART • c1199",
+      "image": "/images/richard_and_john/ki_richard_i_effigy.jpg",
+      "credit": "Painted Limestone Tomb Effigy of Richard I, Fontevraud Abbey (Anjou, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with poised art-historical clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Anjou Heartland Burial", "scale": 1.24, "originX": 48, "originY": 32, "text": "Resting beside his father Henry II and mother Eleanor in Anjou, Richard’s painted effigy preserves vivid royal gold and crimson." },
+        { "id": "b2", "label": "2. Crown & Sceptre Restored", "scale": 1.24, "originX": 46, "originY": 54, "text": "Following his 150,000-mark captivity, Richard washed away the stain of German chains through his 1194 Winchester crown-wearing." },
+        { "id": "b3", "label": "3. Angevin Empire First", "scale": 1.02, "originX": 50, "originY": 50, "text": "Burying his body at Fontevraud while sending only his lion heart to Rouen reflects how central France remained to his empire." }
+      ]
+    },
+    {
+      "id": "rj_src_l7_cistercian",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l7_source_e"],
+      "title": "Tintern Abbey Nave Ruins — Cistercian Wool Hit by the 1193 Ransom",
+      "eyebrow": "RANSOM BURDEN • 1193–94",
+      "image": "/images/richard_and_john/l01_b5_monks_scriptorium_ms.jpg",
+      "credit": "Nave Arcade Ruins of Cistercian Tintern Abbey (Geograph 7608251, CC BY-SA 2.0)",
+      "styleSuffix": "speaking with sober social-economic clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Soaring Cistercian Stone", "scale": 1.24, "originX": 46, "originY": 44, "text": "Trace the tall stone nave piers of Tintern Abbey, financed by vast Cistercian sheep flocks grazing hills and valleys." },
+        { "id": "b2", "label": "2. Chalices & Wool Clipped", "scale": 1.24, "originX": 56, "originY": 62, "text": "Because Cistercians owned little gold plate, Eleanor and Hubert Walter seized an entire year’s wool clip toward Richard’s ransom." },
+        { "id": "b3", "label": "3. Taxed Yet Quiet", "scale": 1.02, "originX": 50, "originY": 50, "text": "Yet England bore this crushing bill without revolt because Hubert Walter rallied loyalty to save an admired king." }
+      ]
+    },
+    {
+      "id": "rj_src_l8_caen",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l8_source_b"],
+      "title": "Caen Castle Curtain Walls — Capitulation in Normandy (1204)",
+      "eyebrow": "DUCHY COLLAPSE • 1204",
+      "image": "/images/richard_and_john/l08_src_b_caen_castle_normandy.jpg",
+      "credit": "Caen Castle Stone Curtain Walls, Normandy (Surrendered May 1204, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sharp causal explanation",
+      "beats": [
+        { "id": "b1", "label": "1. Ducal Capital Fortress", "scale": 1.18, "originX": 50, "originY": 46, "text": "Stretching wide in pale Norman limestone, Caen Castle had guarded William the Conqueror’s administrative capital for generations." },
+        { "id": "b2", "label": "2. Surrendered Without a Siege", "scale": 1.24, "originX": 34, "originY": 54, "text": "Yet after Château Gaillard fell in March 1204, Caen’s garrison and townsfolk threw open their gates to Philip II in May." },
+        { "id": "b3", "label": "3. Politics Over Stone", "scale": 1.02, "originX": 50, "originY": 50, "text": "Because John stayed idle in England and alienated lords over Arthur’s murder, stone walls crumbled when morale died." }
+      ]
+    },
+    {
+      "id": "rj_src_l9_langton",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l9_source_c"],
+      "title": "Lincoln Cloisters & Chapter House — Seat of Langton’s Church Allies",
+      "eyebrow": "INTERDICT & CHURCH • 1207–13",
+      "image": "/images/richard_and_john/l09_src_c_stephen_langton_seal.jpg",
+      "credit": "Aerial View of Lincoln Cathedral Cloisters & Ten-Sided Chapter House (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with measured institutional nuance",
+      "beats": [
+        { "id": "b1", "label": "1. Cloisters & Chapter Roof", "scale": 1.2, "originX": 48, "originY": 46, "text": "Look down onto Lincoln Cathedral’s square cloister court and ten-sided Chapter House, home to clergy silenced under the 1208 Interdict." },
+        { "id": "b2", "label": "2. Lawful Kingship Above Tyranny", "scale": 1.24, "originX": 56, "originY": 54, "text": "When Stephen Langton finally landed at Winchester in July 1213, he lifted excommunication only after John swore good law." },
+        { "id": "b3", "label": "3. Bridge to Runnymede", "scale": 1.02, "originX": 50, "originY": 50, "text": "Langton soon unearthed Henry I’s coronation charter—handing frustrated barons a written blueprint for Magna Carta." }
+      ]
+    },
+    {
+      "id": "rj_src_l10_john_penny",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l10_source_d"],
+      "title": "Silver Penny of King John’s Taxation Drives",
+      "eyebrow": "FISCAL EXTORTION • c1205–15",
+      "image": "/images/richard_and_john/l03_b4_john_short_cross_penny.jpg",
+      "credit": "Short Cross Silver Penny struck under King John (Portable Antiquities, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with economic forensic clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Recoinage of 1205", "scale": 1.24, "originX": 26, "originY": 48, "text": "Notice the crisp beaded curls and sceptre from John’s 1205 recoinage, designed to pull clean silver into Crown mints." },
+        { "id": "b2", "label": "2. Fuel for Eleven Scutages", "scale": 1.24, "originX": 74, "originY": 50, "text": "Coins like these paid the 1207 thirteenth tax, steep baronial reliefs, and relentless shield-money for Poitou campaigns." },
+        { "id": "b3", "label": "3. Silver Spent in Vain", "scale": 1.02, "originX": 50, "originY": 50, "text": "Every penny sharpened baronial fury once Bouvines proved John’s vast war chest had bought total defeat." }
+      ]
+    },
+    {
+      "id": "rj_src_l11_dover_siege",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["rj_l11_source_c"],
+      "title": "Dover Castle Gateways — Held Against Prince Louis (1216)",
+      "eyebrow": "FIRST BARONS’ WAR • 1216",
+      "image": "/images/richard_and_john/l11_src_c_dover_castle_siege_tunnels.jpg",
+      "credit": "Dover Castle Curtain Walls & Gatehouse Defences (1216 Siege Site, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with tense siege-warfare clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Key to England", "scale": 1.2, "originX": 50, "originY": 44, "text": "Chronicler Matthew Paris called Dover the lock and key of England, commanding French supply crossings." },
+        { "id": "b2", "label": "2. Mining the Gatehouse", "scale": 1.24, "originX": 36, "originY": 56, "text": "After Prince Louis landed in Kent in May 1216, French miners collapsed one tower yet Hubert de Burgh drove them back." },
+        { "id": "b3", "label": "3. Lifeline for Henry III", "scale": 1.02, "originX": 50, "originY": 50, "text": "Holding Dover denied Louis a safe Channel port, giving William Marshal vital breathing space after John’s death." }
+      ]
+    },
+    {
+      "id": "rj_src_l12_lincoln_fair",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["rj_l12_source_b"],
+      "title": "Matthew Paris Illustration of the Battle of Lincoln (1217)",
+      "eyebrow": "CHRONICLE ILLUMINATION • c1250",
+      "image": "/images/richard_and_john/l12_src_b_battle_of_lincoln_matthew_paris.jpg",
+      "credit": "Battle of Lincoln 1217 by Matthew Paris (Corpus Christi College MS 16, Public Domain)",
+      "styleSuffix": "speaking with vivid tactical insight",
+      "beats": [
+        { "id": "b1", "label": "1. Castle Besieged", "scale": 1.24, "originX": 32, "originY": 44, "text": "On the left, rebel engines batter Lincoln Castle where Castellan Nicola de la Haye stubbornly defied the French." },
+        { "id": "b2", "label": "2. Crossbowmen in Streets", "scale": 1.24, "originX": 72, "originY": 52, "text": "Royalist crossbowmen and William Marshal’s cavalry surge through the narrow streets on 20 May 1217, trapping rebels inside." },
+        { "id": "b3", "label": "3. Peace at Lambeth", "scale": 1.02, "originX": 50, "originY": 50, "text": "Capturing scores of barons in the ‘Lincoln Fair’ broke rebel power and led directly to Prince Louis’s withdrawal." }
+      ]
+    },
+    {
+      "id": "rj_l01_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_1_cameo"],
+      "title": "Short Cross Silver Penny — Feudal Dues in Coin",
+      "eyebrow": "KEY TOPIC 1.1 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l01_src_a_richard_i_silver_penny.jpg",
+      "credit": "Short Cross Silver Penny of Richard I (Portable Antiquities Scheme FindID 613154, CC BY-SA 4.0)",
+      "styleSuffix": "speaking with crisp archival warmth",
+      "beats": [
+        { "id": "b1", "label": "1. Crowned Portrait", "scale": 1.22, "originX": 28, "originY": 48, "text": "Inspect the hammered silver penny carrying royal authority into every village market and manor hall." },
+        { "id": "b2", "label": "2. Shield-Money Shift", "scale": 1.22, "originX": 72, "originY": 50, "text": "Increasingly, kings accepted scutage silver like this instead of forty days of mounted knight service." }
+      ]
+    },
+    {
+      "id": "rj_l02_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_2_cameo"],
+      "title": "Second Great Seal of King Richard I (1198)",
+      "eyebrow": "KEY TOPIC 1.2 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l02_b3_richard_i_great_seal.jpg",
+      "credit": "Engraved Rendering of King Richard I’s Second Great Seal (1198, Public Domain)",
+      "styleSuffix": "speaking with poised royal-history clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Enthroned Lawgiver", "scale": 1.22, "originX": 28, "originY": 48, "text": "On one face Richard sits crowned with drawn sword, proclaiming sacred anointed majesty." },
+        { "id": "b2", "label": "2. Three Plantagenet Lions", "scale": 1.22, "originX": 72, "originY": 48, "text": "On the reverse he charges in mail behind England’s new three-lions shield—the chivalric ideal John struggled to match." }
+      ]
+    },
+    {
+      "id": "rj_l03_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_3_cameo"],
+      "title": "Exchequer Wooden Tally Stick — Receipts Cut in Hazel",
+      "eyebrow": "KEY TOPIC 1.3 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l03_b3_pipe_roll_exchequer.jpg",
+      "credit": "Notched Medieval Exchequer Wooden Tally Stick (British Museum, CC BY-SA 3.0)",
+      "styleSuffix": "speaking with forensic administrative clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Carved Tax Notches", "scale": 1.22, "originX": 42, "originY": 50, "text": "Look closely at the precise notches cut across this wooden stick to record pounds, shillings, and pence paid by a sheriff." },
+        { "id": "b2", "label": "2. Split Against Fraud", "scale": 1.2, "originX": 68, "originY": 50, "text": "Splitting the stick down the grain gave sheriff and Exchequer matching halves that no clerk or baron could forge." }
+      ]
+    },
+    {
+      "id": "rj_l04_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_4_cameo"],
+      "title": "The Shambles, York — Chartered Borough Liberty",
+      "eyebrow": "KEY TOPIC 1.4 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l04_src_b_york_shambles_medieval.jpg",
+      "credit": "The Shambles Medieval Timber-Framed Street, York (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with vivid social-history warmth",
+      "beats": [
+        { "id": "b1", "label": "1. Overhanging Burgage Plots", "scale": 1.2, "originX": 48, "originY": 40, "text": "Packed timber workshops jut above York’s narrow cobbled lane where merchant guilds regulated trade." },
+        { "id": "b2", "label": "2. Town Air Freed Serfs", "scale": 1.2, "originX": 52, "originY": 68, "text": "Any runaway villein who lived unclaimed inside a chartered town like York for a year and a day won legal freedom." }
+      ]
+    },
+    {
+      "id": "rj_l05_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_5_cameo"],
+      "title": "Emblem of the Knights Templar — Two Warriors, One Horse",
+      "eyebrow": "KEY TOPIC 2.1 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l05_b5_knights_templar_seals_ms.jpg",
+      "credit": "Matthew Paris Drawing of Two Knights Templar Sharing One Charger (Public Domain)",
+      "styleSuffix": "speaking with engaged manuscript precision",
+      "beats": [
+        { "id": "b1", "label": "1. Monastic Poverty & Steel", "scale": 1.22, "originX": 50, "originY": 46, "text": "Chronicler Matthew Paris drew two armoured Templars astride a single warhorse to symbolise sworn poverty and brotherhood." },
+        { "id": "b2", "label": "2. Veterans of Outremer", "scale": 1.16, "originX": 50, "originY": 54, "text": "Alongside the Hospitallers, these warrior-monks guarded the flanks and treasury of Richard’s Third Crusade." }
+      ]
+    },
+    {
+      "id": "rj_l06_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_6_cameo"],
+      "title": "Chertsey Abbey Floor Tiles — Lionheart Myth vs Reality",
+      "eyebrow": "KEY TOPIC 2.2 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l06_b4_chertsey_tiles_richard_saladin.jpg",
+      "credit": "Chertsey Abbey Inlaid Earthenware Tiles (British Museum, CC BY-SA 3.0)",
+      "styleSuffix": "speaking with critical provenance insight",
+      "beats": [
+        { "id": "b1", "label": "1. Imagined Lance Charge", "scale": 1.22, "originX": 34, "originY": 50, "text": "Crowned Richard levels his couched lance on the left tile while Sultan Saladin reels back on the right." },
+        { "id": "b2", "label": "2. Legend Never Met Face-to-Face", "scale": 1.22, "originX": 68, "originY": 50, "text": "In reality the two commanders never met in person—negotiating the 1192 Treaty of Jaffa solely through envoys." }
+      ]
+    },
+    {
+      "id": "rj_l07_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_7_cameo"],
+      "title": "Rievaulx Abbey Ruins — Yorkshire Wool Seized for Ransom",
+      "eyebrow": "KEY TOPIC 2.3 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l07_b5_richard_lionheart_ransom_charter.jpg",
+      "credit": "Cistercian Ruins of Rievaulx Abbey, Yorkshire (Geograph 253748, CC BY-SA 2.0)",
+      "styleSuffix": "speaking with clear economic context",
+      "beats": [
+        { "id": "b1", "label": "1. Cistercian Sheep Wealth", "scale": 1.2, "originX": 48, "originY": 44, "text": "Look across the stone arches of Rievaulx Abbey in Yorkshire, enriched by vast flocks of export wool sheep." },
+        { "id": "b2", "label": "2. 1193 Wool Surrender", "scale": 1.2, "originX": 54, "originY": 56, "text": "To pay Emperor Henry VI’s 150,000-mark ransom, Cistercian monks had to surrender an entire year’s wool harvest." }
+      ]
+    },
+    {
+      "id": "rj_l08_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_8_cameo"],
+      "title": "Château de Gisors — Lost Key to the Norman Vexin",
+      "eyebrow": "KEY TOPIC 2.4 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l08_b2_gisors_castle_normandy.jpg",
+      "credit": "Octagonal Keep atop Gisors Motte, Norman Vexin (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with sharp strategic focus",
+      "beats": [
+        { "id": "b1", "label": "1. Frontier Motte & Keep", "scale": 1.2, "originX": 50, "originY": 42, "text": "High atop its steep earthwork motte, Gisors guarded Normandy’s eastern Vexin border against Paris." },
+        { "id": "b2", "label": "2. Why Gaillard Was Built", "scale": 1.2, "originX": 50, "originY": 58, "text": "Losing Gisors during Richard’s captivity forced him to build Château Gaillard downstream at Les Andelys." }
+      ]
+    },
+    {
+      "id": "rj_l09_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_9_cameo"],
+      "title": "Lincoln Cathedral Cloisters — English Clergy Under Interdict",
+      "eyebrow": "KEY TOPIC 3.1 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l09_src_c_stephen_langton_seal.jpg",
+      "credit": "Aerial View of Lincoln Cathedral Cloisters & Chapter House (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with poised institutional clarity",
+      "beats": [
+        { "id": "b1", "label": "1. Cathedral Precinct", "scale": 1.2, "originX": 48, "originY": 48, "text": "Below you sit the square cloister walk and ten-sided Chapter House of Lincoln Cathedral." },
+        { "id": "b2", "label": "2. Caught Between King & Pope", "scale": 1.18, "originX": 54, "originY": 52, "text": "From 1208 to 1213, cathedral clergy faced royal confiscation if they obeyed Rome’s Interdict." }
+      ]
+    },
+    {
+      "id": "rj_l10_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_10_cameo"],
+      "title": "King John Hunting — Royal Forest Law & Baronial Grievance",
+      "eyebrow": "KEY TOPIC 3.2 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l10_b5_king_john_royal_hunting.jpg",
+      "credit": "King John Hunting Stags (Statutes of England, BL Cotton MS Claudius D. II, CC0 1.0)",
+      "styleSuffix": "speaking with lively legal-historical insight",
+      "beats": [
+        { "id": "b1", "label": "1. Crowned Huntsman", "scale": 1.22, "originX": 38, "originY": 50, "text": "Watch crowned King John spur his horse behind running hounds in this medieval English statute margin." },
+        { "id": "b2", "label": "2. Harsh Forest Fines", "scale": 1.22, "originX": 66, "originY": 50, "text": "Expanding royal Forest Law let John’s justices levy heavy fines on barons and villagers alike, fuelling 1215 anger." }
+      ]
+    },
+    {
+      "id": "rj_l11_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "matchSourceIds": ["richard_and_john_lesson_11_cameo"],
+      "title": "Runnymede Memorial — Neutral Ground Beside the Thames",
+      "eyebrow": "KEY TOPIC 3.3 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/l11_b2_articles_of_the_barons_1215.jpg",
+      "credit": "Runnymede Magna Carta Memorial Overlooking the Thames Meadow, Surrey (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with clear geographical context",
+      "beats": [
+        { "id": "b1", "label": "1. Between Windsor & London", "scale": 1.2, "originX": 50, "originY": 46, "text": "This quiet Surrey meadow monument marks Runnymede, halfway between royal Windsor Castle and rebel-held London." },
+        { "id": "b2", "label": "2. June 1215 Truce", "scale": 1.18, "originX": 50, "originY": 56, "text": "Here in June 1215 barons presented the Articles of the Barons, compelling John’s Great Seal on Magna Carta." }
+      ]
+    },
+    {
+      "id": "rj_l12_cameo_intro",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "matchSourceIds": ["richard_and_john_lesson_12_cameo"],
+      "title": "Effigy of William Marshal — Protector of Boy King Henry III",
+      "eyebrow": "KEY TOPIC 3.4 • CAMEO ARTEFACT",
+      "image": "/images/richard_and_john/ki_william_marshal_effigy.jpg",
+      "credit": "Purbeck Marble Tomb Effigy of William Marshal, Temple Church, London (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with warm documentary authority",
+      "beats": [
+        { "id": "b1", "label": "1. Seventy-Year-Old Knight", "scale": 1.22, "originX": 48, "originY": 44, "text": "Carved in dark Purbeck marble inside Temple Church lies William Marshal, trusted servant to four Plantagenet kings." },
+        { "id": "b2", "label": "2. Rescuer of the Dynasty", "scale": 1.2, "originX": 52, "originY": 56, "text": "Reissuing Magna Carta in 1216 and charging first into Lincoln in 1217, Marshal saved nine-year-old Henry III’s throne." }
+      ]
+    }
+  ]
+}

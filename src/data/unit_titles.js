@@ -173,6 +173,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'gcse',
     board: 'Edexcel',
   },
+  richard_and_john: {
+    paperPrefix: 'Paper 2',
+    title: 'King Richard I & King John (1189–1216)',
+    shortTitle: 'Richard I & King John',
+    stage: 'gcse',
+    board: 'Edexcel',
+  },
   henry_viii_ministers: {
     paperPrefix: 'Paper 2',
     title: 'Henry VIII & his Ministers (1509–1540)',

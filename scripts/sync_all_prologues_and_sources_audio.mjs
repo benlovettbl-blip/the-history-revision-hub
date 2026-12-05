@@ -187,6 +187,7 @@ export function resolvePrologueCast(unitId) {
     'migrants_britain',
     'american_west',
     'anglo_saxon_norman',
+    'richard_and_john',
     'henry_viii_ministers',
     'aqa_germany',
     'aqa_america_opportunity',

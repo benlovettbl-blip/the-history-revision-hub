@@ -315,6 +315,18 @@ export const unitSynopses = {
       'Dissolution of Monasteries & Pilgrimage of Grace',
     ],
   },
+  richard_and_john: {
+    period: '1189 – 1216',
+    synopsis:
+      'Follow twenty-seven turbulent years across the Angevin Empire under two sharply contrasted brothers: Richard the Lionheart, warrior-king of the Third Crusade, and King John, whose relentless taxation, bitter quarrel with Pope Innocent III, and catastrophic defeat at Bouvines provoked baronial rebellion. Investigate the feudal hierarchy, medieval towns and antisemitic pogroms, Richard’s ransom and Hubert Walter’s governance, the loss of Normandy in 1204, Magna Carta at Runnymede in 1215, and Prince Louis of France’s invasion before William Marshal saved the crown for nine-year-old Henry III.',
+    tags: [
+      'Feudal Society, Kingship & Royal Revenues',
+      'Antisemitic Pogroms & Medieval Town Life',
+      'Third Crusade, Acre, Arsuf & Richard’s Ransom',
+      'Château Gaillard & Loss of Normandy (1204)',
+      'Interdict, Bouvines, Magna Carta & Barons’ War',
+    ],
+  },
   anglo_saxon_norman: {
     period: 'c1060 – 1088',
     synopsis:
@@ -634,6 +646,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
   henry_viii_ministers:
     'Investigate how Henry VIII and two common-born chief ministers—Cardinal Wolsey and Thomas Cromwell—rebuilt the English state. Track the Great Matter, the Break with Rome, the Dissolution of the Monasteries, and the Pilgrimage of Grace.',
+  richard_and_john:
+    'Compare the crusading glory and massive ransom of Richard the Lionheart with King John’s fiscal exactions, loss of Normandy, Papal Interdict, defeat at Bouvines, Magna Carta at Runnymede, and the First Barons’ War.',
   anglo_saxon_norman:
     'Follow England’s transformation from Edward the Confessor’s wealthy shires to William the Conqueror’s castle-studded feudal kingdom. Examine 1066, the Harrying of the North, Norman Church reform, the Domesday Book, and the 1088 crisis.',
   american_west:

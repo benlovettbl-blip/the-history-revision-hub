@@ -649,6 +649,18 @@ export const ERA_PRIORITY_CALLSIGNS = {
     'The Hampton Court Steward',
     'The Tudor Spymaster',
   ],
+  richard_and_john: [
+    'Richard the Lionheart',
+    'King John',
+    'Eleanor of Aquitaine',
+    'Hubert Walter',
+    'Stephen Langton',
+    'William Marshal',
+    'Nicola de la Haye',
+    'Licoricia of Winchester',
+    'The Runnymede Baron',
+    'The Crusader Scribe',
+  ],
   gcse_cold_war: [
     'The Berlin Airlift',
     'The Iron Curtain',

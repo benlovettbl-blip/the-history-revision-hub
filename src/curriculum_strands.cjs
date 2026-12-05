@@ -89,6 +89,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'edexcel_medicine', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Medicine in Britain & Western Front (c1250–Present)' },
   { unitId: 'eee', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Early Elizabethan England (1558–1588)' },
   { unitId: 'anglo_saxon_norman', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Anglo-Saxon & Norman England (c1060–88)' },
+  { unitId: 'richard_and_john', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'King Richard I & King John (1189–1216)' },
   { unitId: 'henry_viii_ministers', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Henry VIII & his Ministers (1509–40)' },
   { unitId: 'migrants_britain', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Migrants in Britain (c800–Present & Notting Hill)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
@@ -1066,6 +1067,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'John Blanke, Equiano & Mary Seacole → 1963 Bristol Bus Boycott → Notting Hill ‘pardner’ schemes, Claudia Jones, West Indian Gazette, British Black Panthers & the 1970 Mangrove Nine (L5, L9, L15, L17, L18, L19, L20)',
       lessonsCovered: [5, 9, 15, 17, 18, 19, 20],
+    },
+  ],
+
+  richard_and_john: [
+    {
+      id: 'feudal_kingship',
+      title: 'Feudal Order, Royal Authority & Constitutional Law',
+      color: '#1e3a8a',
+      trajectory: 'Feudal homage & knight service → Absentee Richard I vs King John’s presence → 1215 Magna Carta at Runnymede & 1216 Bristol Reissue under William Marshal (L1, L2, L3, L11, L12)',
+      lessonsCovered: [1, 2, 3, 11, 12],
+    },
+    {
+      id: 'exchequer_society',
+      title: 'Exchequer Taxation, Towns, Villages & Minority Vulnerability',
+      color: '#0369a1',
+      trajectory: 'Demesne, sheriffs, eleven scutages & 1207 Thirteenth → Open-field farms vs chartered wool towns → 1189–90 anti-Jewish pogroms & 1210 Bristol Tallage (L3, L4, L10)',
+      lessonsCovered: [3, 4, 10],
+    },
+    {
+      id: 'overseas_warfare',
+      title: 'Third Crusade, German Ransom & Loss of Normandy',
+      color: '#b91c1c',
+      trajectory: '1188 Saladin Tithe & Third Crusade at Acre/Arsuf → Austrian capture & 150,000-mark ransom → Chateau Gaillard (£12k) & Rouen’s 1204 surrender (L5, L6, L7, L8)',
+      lessonsCovered: [5, 6, 7, 8],
+    },
+    {
+      id: 'papacy_magna_carta',
+      title: 'Papal Interdict, Civil War & Boy-King Survival',
+      color: '#15803d',
+      trajectory: 'Canterbury clash & 1208–13 Interdict → Bouvines defeat (1214) & First Barons’ War at Rochester → John’s Newark death & Gloucester coronation (L9, L10, L11, L12)',
+      lessonsCovered: [9, 10, 11, 12],
     },
   ],
 

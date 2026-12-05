@@ -278,6 +278,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
       'weimar_nazi_germany',
       'american_west',
       'anglo_saxon_norman',
+      'richard_and_john',
       'henry_viii_ministers',
       'gcse_cold_war',
       'eee',

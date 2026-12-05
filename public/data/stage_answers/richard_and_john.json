@@ -1,0 +1,2969 @@
+{
+  "unit_id": "richard_and_john",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "nature of feudalism",
+            "bullet": "nature of feudalism → Personal Oath of Homage, binding every vassal directly to his lord in return for land"
+          },
+          {
+            "hint": "feudal hierarchy",
+            "bullet": "feudal hierarchy → Beneath the soaring oak rafters of Westminster Hall, medieval power depended on earth and oaths"
+          },
+          {
+            "hint": "landholding",
+            "bullet": "landholding → Every acre in England belonged in law to the Crown"
+          },
+          {
+            "hint": "homage",
+            "bullet": "homage → Turned every English estate into a personal loyalty contract tying nobles downwards to the monarch"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Knight Service & The Feudal Ladder → Why did barons split their royal estates among local sub-tenants?"
+          },
+          {
+            "hint": "Paper 2 KT 1.1 anchor",
+            "bullet": "Anchor specific names and dates from 1189–1216 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link nature of feudalism directly to the question without drifting past 1216",
+        "prose_hash": "160570f91c",
+        "prose_fp": "121d05a8",
+        "question_hash": "406cf0a761"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Tenants-in-chief",
+            "bullet": "Tenants-in-chief → Sub-division of Estates, converting farmland into armed cavalry quotas"
+          },
+          {
+            "hint": "sub-tenants",
+            "bullet": "sub-tenants → Land meant military strength"
+          },
+          {
+            "hint": "castles",
+            "bullet": "castles → When the monarch granted estates to a baron, he attached a precise quota of armed warriors, often thirty"
+          },
+          {
+            "hint": "scutage option",
+            "bullet": "scutage option → Supplied the Crown with heavy cavalry or cash payments while giving barons local command"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Knight Service & Labour Service → What did knight service and peasant manor work require each year?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Feudal Hierarchy & Homage → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link Tenants-in-chief directly to the question without drifting past 1216",
+        "prose_hash": "6423d49ea1",
+        "prose_fp": "a0fc0944",
+        "question_hash": "f7436104a1"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "knight service",
+            "bullet": "knight service → Reciprocal Duties of Forty-Day Warfare and Unpaid Manorial Boon-Work"
+          },
+          {
+            "hint": "labour service",
+            "bullet": "labour service → Beneath every feudal grant lay strict daily obligations"
+          },
+          {
+            "hint": "forty days",
+            "bullet": "forty days → Under knight service, a mounted soldier owed forty days of unpaid combat a year when summoned"
+          },
+          {
+            "hint": "boon-work",
+            "bullet": "boon-work → Funded every feudal estate by extracting unpaid ploughing and harvest days from village families"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Forfeiture & Feudal Controls → Why did forfeiture give kings powerful control over barons?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Knight Service & The Feudal Ladder → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link knight service directly to the question without drifting past 1216",
+        "prose_hash": "9f681f7766",
+        "prose_fp": "5b2820cb",
+        "question_hash": "8043befddf"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "forfeiture",
+            "bullet": "forfeiture → Right of Forfeiture, empowering kings to seize estates from disloyal vassals"
+          },
+          {
+            "hint": "wardships",
+            "bullet": "wardships → If a lord broke his solemn oath, the feudal contract carried a terrifying penalty: forfeiture"
+          },
+          {
+            "hint": "marriages",
+            "bullet": "marriages → Any baron who rebelled against the king, refused a lawful summons, or betrayed a royal castle risked losing"
+          },
+          {
+            "hint": "feudal power",
+            "bullet": "feudal power → Kept ambitious earls in check so long as kings applied confiscation fairly and sparingly"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Role & Influence of the → Why was the medieval Church so influential across English life and government?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Knight Service & Labour Service → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link forfeiture directly to the question without drifting past 1216",
+        "prose_hash": "648d5fcd53",
+        "prose_fp": "2aa2369a",
+        "question_hash": "6403aa4330"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "role",
+            "bullet": "role → Monastic Wealth and Literacy, making clergy indispensable royal ministers"
+          },
+          {
+            "hint": "influence",
+            "bullet": "influence → Beyond castles stood an even taller pillar of medieval life: the role and influence of the Church"
+          },
+          {
+            "hint": "Church",
+            "bullet": "Church → From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, and pilgrimages"
+          },
+          {
+            "hint": "Hubert Walter",
+            "bullet": "Hubert Walter → Bound everyday parish life to royal administration, ensuring any quarrel between Crown and Pope shook the whole realm"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Forfeiture & Feudal Controls → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link role directly to the question without drifting past 1216",
+        "prose_hash": "d6271f6bab",
+        "prose_fp": "87dd4a95",
+        "question_hash": "aefb5d8626"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "nature of kingship",
+            "bullet": "nature of kingship → Holy Anointing at Westminster, elevating a warrior lord into God’s chosen king"
+          },
+          {
+            "hint": "duties",
+            "bullet": "duties → Becoming king required far more than wearing gold"
+          },
+          {
+            "hint": "rights",
+            "bullet": "rights → Every chronicler understood the sacred nature of kingship through clear duties, rights, and solemn rituals"
+          },
+          {
+            "hint": "rituals",
+            "bullet": "rituals → Set strict moral tests: monarchs who ignored justice or lost lands risked seeming unworthy of God’s oil"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Richard I’s Claim & Route to → How did Richard I press his claim and secure the throne in 1189?"
+          },
+          {
+            "hint": "Paper 2 KT 1.2 anchor",
+            "bullet": "Anchor specific names and dates from Sept 1189 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside Sept 1189 and link nature of kingship directly to the question without drifting past 1216",
+        "prose_hash": "8f4138a3b6",
+        "prose_fp": "ef875fd7",
+        "question_hash": "cdc49923de"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "claim to the throne",
+            "bullet": "claim to the throne → Eleanor of Aquitaine’s Swift Tour, releasing prisoners and securing magnate oaths"
+          },
+          {
+            "hint": "power was secured",
+            "bullet": "power was secured → When old Henry II died defeated at Chinon in July 1189, thirty-one-year-old Duke Richard held an unshakeable claim"
+          },
+          {
+            "hint": "Eleanor of Aquitaine",
+            "bullet": "Eleanor of Aquitaine → Earlier elder brothers had already died, leaving Richard the eldest surviving son"
+          },
+          {
+            "hint": "Richard I as king",
+            "bullet": "Richard I as king → Gave thirty-two-year-old Richard an unchallenged coronation despite having fought his dying father"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Richard I’s Character as King → Why did barons admire Richard’s character despite his ten-year absence?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Nature of Medieval Kingship → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1190 and link claim to the throne directly to the question without drifting past 1216",
+        "prose_hash": "97667d01e3",
+        "prose_fp": "f5191de7",
+        "question_hash": "544c6a087a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "character",
+            "bullet": "character → Warrior Reputation, winning Europe’s awe while draining England of silver"
+          },
+          {
+            "hint": "Richard’s character",
+            "bullet": "Richard’s character → Tall, red-gold haired, and fiercely proud, Richard embodied medieval knighthood’s brightest dream"
+          },
+          {
+            "hint": "brave",
+            "bullet": "brave → His character combined explosive battlefield courage with genuine piety and cold strategic ruthlessness"
+          },
+          {
+            "hint": "ruthless",
+            "bullet": "ruthless → Left barons admiring his glory even though he visited England for barely six months in ten years"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "King John’s Disputed Claim & Coup → Why was John’s claim to the throne weaker than his brother Richard’s?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Richard I’s Claim & Route to → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1199 and link character directly to the question without drifting past 1216",
+        "prose_hash": "79dc830d3d",
+        "prose_fp": "534862da",
+        "question_hash": "8d1b2a6a9a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "claim to the throne",
+            "bullet": "claim to the throne → Rival Nephew Claim, dividing the Angevin lands between John and young Arthur"
+          },
+          {
+            "hint": "Prince Arthur of Brittany",
+            "bullet": "Prince Arthur of Brittany → When a crossbow bolt killed Richard outside Châlus in April 1199, no simple succession rule settled the Angevin"
+          },
+          {
+            "hint": "power was secured",
+            "bullet": "power was secured → Unlike Richard, younger brother John held no clean claim to the throne"
+          },
+          {
+            "hint": "John as king",
+            "bullet": "John as king → Split Anjou, Maine, and Touraine away from England and Normandy from day one of John’s rule"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "John’s Character & Murder of Arthur → How did the murder of Prince Arthur and John’s character damage his kingship?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Richard I’s Character as King → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1199 and link claim to the throne directly to the question without drifting past 1216",
+        "prose_hash": "3a32005958",
+        "prose_fp": "18c5b19c",
+        "question_hash": "c2151075b0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "character",
+            "bullet": "character → 1203 Disappearance of Arthur, convincing lords their king broke chivalric honour"
+          },
+          {
+            "hint": "murder of Prince Arthur",
+            "bullet": "murder of Prince Arthur → King John was neither lazy nor foolish"
+          },
+          {
+            "hint": "John’s character",
+            "bullet": "John’s character → Unlike absent Richard, John’s character combined sharp intelligence, tireless love of law courts, and keen mastery of tax"
+          },
+          {
+            "hint": "cruel",
+            "bullet": "cruel → Permanently poisoned baronial trust across France and England before Philip II invaded Normandy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → How did Richard’s absence and John’s presence shape royal government and Crown revenues?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to King John’s Disputed Claim & Coup → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1202–1203 and link character directly to the question without drifting past 1216",
+        "prose_hash": "685dabaf9c",
+        "prose_fp": "bc757964",
+        "question_hash": "61ecae5202"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Richard was absent, 1189–99",
+            "bullet": "Richard was absent, 1189–99 → Hubert Walter’s Appointment, uniting Chancellor, Justiciar, and Archbishop"
+          },
+          {
+            "hint": "William Longchamp",
+            "bullet": "William Longchamp → Ruling England while fighting thousands of miles away tested Angevin government to its limit"
+          },
+          {
+            "hint": "Archbishop Hubert Walter",
+            "bullet": "Archbishop Hubert Walter → How was England governed when Richard was absent, 1189–99"
+          },
+          {
+            "hint": "Geoffrey fitz Peter",
+            "bullet": "Geoffrey fitz Peter → Proved the English administrative machine ran smoothly on writs and courts without the king present"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Governing During John’s Presence → How did King John’s continued presence in England after 1204 alter rule?"
+          },
+          {
+            "hint": "Paper 2 KT 1.3 anchor",
+            "bullet": "Anchor specific names and dates from 1189–1199 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1199 and link Richard was absent, 1189–99 directly to the question without drifting past 1216",
+        "prose_hash": "9c5fb50f50",
+        "prose_fp": "93c9e57a",
+        "question_hash": "55d0a5fe14"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "King John’s continued presence",
+            "bullet": "King John’s continued presence → Loss of Normandy, confining a restless king permanently inside England"
+          },
+          {
+            "hint": "1199–1216",
+            "bullet": "1199–1216 → Everything changed during King John’s continued presence in England, 1199–1216 —above all once France conquered Normandy in 1204"
+          },
+          {
+            "hint": "travelling court",
+            "bullet": "travelling court → Confined mainly to Britain, John rode relentlessly across counties at thirty miles a day"
+          },
+          {
+            "hint": "direct interference",
+            "bullet": "direct interference → Brought royal judges closer to ordinary townsfolk yet forced English barons to endure John’s daily surveillance"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Royal Demesne & Role of → How did the royal demesne and sheriffs generate ordinary Crown revenues?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Governing England While Richard Was Absent → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1199–1216 and link King John’s continued presence directly to the question without drifting past 1216",
+        "prose_hash": "849d1b87ea",
+        "prose_fp": "6fd1c0fb",
+        "question_hash": "e9a2f98300"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "royal revenues",
+            "bullet": "royal revenues → Twice-Yearly Exchequer Audits, counting county farms on chequered woollen cloths"
+          },
+          {
+            "hint": "royal demesne",
+            "bullet": "royal demesne → Before summoning any extraordinary war tax, kings lived off regular royal revenues drawn from the royal demesne"
+          },
+          {
+            "hint": "sheriffs",
+            "bullet": "sheriffs → These Crown lands included farms, royal forests, ports, and castles kept directly by the king"
+          },
+          {
+            "hint": "sheriffs in collecting revenues",
+            "bullet": "sheriffs in collecting revenues → Allowed kings to boost ordinary rents by auctioning sheriffdoms to ruthless profit-seekers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Feudal Incidents & Scutage → How did feudal incidents and scutage turn noble obligations into royal income?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Governing During John’s Presence → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link royal revenues directly to the question without drifting past 1216",
+        "prose_hash": "db27179674",
+        "prose_fp": "0ad7d832",
+        "question_hash": "dc8bc4d0c2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "feudal incidents",
+            "bullet": "feudal incidents → Skyrocketing Scutage Rates, turning traditional knight’s shield money into an annual tax"
+          },
+          {
+            "hint": "scutage",
+            "bullet": "scutage → Alongside demesne rents, medieval kings relied heavily on lucrative feudal incidents"
+          },
+          {
+            "hint": "relief",
+            "bullet": "relief → Whenever a tenant-in-chief died, his son paid a stiff entry fee called a relief before inheriting family estates"
+          },
+          {
+            "hint": "wardship",
+            "bullet": "wardship → Caused barons to feel exploited whenever monarchs hiked reliefs and demanded scutage without actual war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Taxes on Moveables & Income → Why was the 1207 tax on moveables and income such a decisive breakthrough?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Royal Demesne & Role of → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link feudal incidents directly to the question without drifting past 1216",
+        "prose_hash": "e808909cdb",
+        "prose_fp": "8c3e8718",
+        "question_hash": "49ce881177"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "taxes on moveables",
+            "bullet": "taxes on moveables → Oxford council approving the 1207 Thirteenth assessment across personal moveables and pay"
+          },
+          {
+            "hint": "taxes on moveables and",
+            "bullet": "taxes on moveables and → After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents"
+          },
+          {
+            "hint": "£60,000 yield",
+            "bullet": "£60,000 yield → Following Richard’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant taxes on moveables and income"
+          },
+          {
+            "hint": "national assessment",
+            "bullet": "national assessment → Raised sixty thousand pounds nationwide while leaving English taxpayers bitter over broken campaign promises"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Feudal Incidents & Scutage → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1207 and link taxes on moveables directly to the question without drifting past 1216",
+        "prose_hash": "b791339b9e",
+        "prose_fp": "7cc5b298",
+        "question_hash": "6f9ec58047"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "countryside",
+            "bullet": "countryside → Three-Field Crop Rotation, anchoring seasonal village survival around wheat and oats"
+          },
+          {
+            "hint": "nature of agriculture",
+            "bullet": "nature of agriculture → Nine out of ten English subjects lived in the countryside, waking with cockcrow inside timber cottages shared by"
+          },
+          {
+            "hint": "peasant life",
+            "bullet": "peasant life → To understand the nature of agriculture, picture vast hedgeless open fields divided into narrow scattered strips around every"
+          },
+          {
+            "hint": "open fields",
+            "bullet": "open fields → Ensured rural families lived at the mercy of harvest weather, manor lords’ tolls, and royal taxes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Towns & Their Role in the → How did life in towns differ from villages, and what was their economic role?"
+          },
+          {
+            "hint": "Paper 2 KT 1.4 anchor",
+            "bullet": "Anchor specific names and dates from 1189–1216 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link countryside directly to the question without drifting past 1216",
+        "prose_hash": "9a7a85d8b3",
+        "prose_fp": "dc73b950",
+        "question_hash": "59165d5b7e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "life in towns",
+            "bullet": "life in towns → Purchased Royal Charters, freeing prosperous towns from local lords’ tolls"
+          },
+          {
+            "hint": "towns",
+            "bullet": "towns → By contrast, life in towns pulsed with trade, bustle, and newfound freedom"
+          },
+          {
+            "hint": "role in the economy",
+            "bullet": "role in the economy → London, York, Norwich, Bristol, and Lincoln hummed with bakers, blacksmiths, tanners, and weavers leaning out over narrow cobbled"
+          },
+          {
+            "hint": "guilds",
+            "bullet": "guilds → Generated booming wool and tin customs that transformed ports into vital silver engines for the Crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Jews in Medieval England: Legal Status → What were the legal status and moneylending role of Jews in Medieval England?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Countryside: Agriculture & Peasant Life → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link life in towns directly to the question without drifting past 1216",
+        "prose_hash": "8ff89f9dcf",
+        "prose_fp": "9348fa93",
+        "question_hash": "cbcf00b1c1"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Jews in Medieval England",
+            "bullet": "Jews in Medieval England → Church Usury Ban, leaving Christian knights reliant on Jewish lenders while Crown owned Jews"
+          },
+          {
+            "hint": "legal status",
+            "bullet": "legal status → Living inside stone town houses across London, Lincoln, Norwich, and York sat roughly four thousand Jews in Medieval"
+          },
+          {
+            "hint": "role in moneylending",
+            "bullet": "role in moneylending → Their legal status set them sharply apart: barred from Christian guilds and feudal landholding, Jewish families belonged directly"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Made Jewish financiers wealthy enough to fund abbeys and castles yet utterly dependent on fragile royal protection"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Antisemitism & the 1189–90 Pogroms → What caused the antisemitic pogroms of 1189–90, and how far did they spread?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Towns & Their Role in the → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1216 and link Jews in Medieval England directly to the question without drifting past 1216",
+        "prose_hash": "08e9d94322",
+        "prose_fp": "f0ef78d7",
+        "question_hash": "e299a86c29"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "antisemitism",
+            "bullet": "antisemitism → Coronation Brawl + Crusade Zeal, igniting massacres across London, East Anglia, and York"
+          },
+          {
+            "hint": "coronation of Richard I",
+            "bullet": "coronation of Richard I → Long-simmering antisemitism exploded violently across England as crusading armies gathered"
+          },
+          {
+            "hint": "Benedict of York",
+            "bullet": "Benedict of York → Preachers falsely accused Jews of killing Christ, while indebted nobles longed to erase mortgage bonds"
+          },
+          {
+            "hint": "pogroms of 1189–90",
+            "bullet": "pogroms of 1189–90 → Culminated in the horrifying March 1190 tragedy at York when indebted nobles burned Jewish debt deeds after 150"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Royal Exploitation via Taxes → How did monarchs financially exploit Jewish communities after 1194?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Jews in Medieval England: Legal Status → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside Sept 1189–March 1190 and link antisemitism directly to the question without drifting past 1216",
+        "prose_hash": "9fbd2952ff",
+        "prose_fp": "054442b0",
+        "question_hash": "92c2215a3a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Exchequer of the Jews",
+            "bullet": "Exchequer of the Jews → 1210 Bristol Tallage, extorting 66,000 marks directly from every Jewish household"
+          },
+          {
+            "hint": "royal exploitation via taxes",
+            "bullet": "royal exploitation via taxes → Shocked less by moral horror than by losing burned royal debt records at York, Hubert Walter built a"
+          },
+          {
+            "hint": "tallage",
+            "bullet": "tallage → Royal officers locked copies of all Jewish loans inside town chests called archae, creating a special Exchequer of"
+          },
+          {
+            "hint": "1210 crisis",
+            "bullet": "1210 crisis → Left Jewish families trapped between popular hatred in towns and merciless cash extraction from the Crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Antisemitism & the 1189–90 Pogroms → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1194–1216 and link Exchequer of the Jews directly to the question without drifting past 1216",
+        "prose_hash": "8bd0304d0c",
+        "prose_fp": "62cacb10",
+        "question_hash": "727dbc9fce"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "concept of crusade",
+            "bullet": "concept of crusade → Pope Gregory VIII calling a holy crusade with an indulgence forgiving sins and protecting English manors"
+          },
+          {
+            "hint": "pilgrimage",
+            "bullet": "pilgrimage → In late-twelfth-century Europe, knights knelt inside stone naves to sew red or white woollen crosses onto their shoulders"
+          },
+          {
+            "hint": "holy war",
+            "bullet": "holy war → The concept of crusade fused two powerful medieval ideas into one: a devout pilgrimage to Christ’s tomb and"
+          },
+          {
+            "hint": "indulgence",
+            "bullet": "indulgence → Turned sacred pilgrimage and holy war into salvation for crusaders taking the cross"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Attitudes in England to the Crusades → What were attitudes in England toward taking the cross in 1188–90?"
+          },
+          {
+            "hint": "Paper 2 KT 2.1 anchor",
+            "bullet": "Anchor specific names and dates from 1187–1189 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1187–1189 and link concept of crusade directly to the question without drifting past 1216",
+        "prose_hash": "defd717abe",
+        "prose_fp": "b56941e8",
+        "question_hash": "2805f5e6ad"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "attitudes in England",
+            "bullet": "attitudes in England → Saladin Tithe & Archbishop Baldwin’s Tour, stirring devotion alongside sharp resentment"
+          },
+          {
+            "hint": "Archbishop Baldwin of Canterbury",
+            "bullet": "Archbishop Baldwin of Canterbury → Everyday attitudes in England to the crusades varied sharply between fervent awe and quiet caution"
+          },
+          {
+            "hint": "attitudes in England to",
+            "bullet": "attitudes in England to → When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled"
+          },
+          {
+            "hint": "preaching",
+            "bullet": "preaching → Divided enthusiastic vow-takers from grumbling landlords forced to pay a tenth of all goods"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Composition of the English Crusading Army → Who made up the English crusading army sailing in 1190?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Concept of Crusade → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1188–1189 and link attitudes in England directly to the question without drifting past 1216",
+        "prose_hash": "117e42f38a",
+        "prose_fp": "88352276",
+        "question_hash": "b6d33bf108"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "English crusading army",
+            "bullet": "English crusading army → National recruitment uniting earls, archers, miners, coastal sailors, and camp women in 1190"
+          },
+          {
+            "hint": "who they were",
+            "bullet": "who they were → Richard I’s expedition revealed the rich diversity inside his English crusading army"
+          },
+          {
+            "hint": "nature of the English",
+            "bullet": "nature of the English → Explaining who they were means looking well past shining knights"
+          },
+          {
+            "hint": "fleet",
+            "bullet": "fleet → Turned England’s 1190 expedition into a combined-arms force sailing east aboard over a hundred ships"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Crusader Motives Across English Ranks → Why did English lords, knights, and ordinary sailors join the crusade?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Attitudes in England to the Crusades → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1190 and link English crusading army directly to the question without drifting past 1216",
+        "prose_hash": "a190637171",
+        "prose_fp": "f1ccae47",
+        "question_hash": "0e8b6aa350"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "why they went",
+            "bullet": "why they went → Faith in papal indulgences alongside feudal lordship, paused debt interest, and army wages"
+          },
+          {
+            "hint": "religious salvation",
+            "bullet": "religious salvation → Asking historians why they went uncovers deeply tangled human motives"
+          },
+          {
+            "hint": "chivalry",
+            "bullet": "chivalry → Above every other reason towered sincere religious faith"
+          },
+          {
+            "hint": "wages",
+            "bullet": "wages → Moved barons, retainers, and ordinary sailors to march east for salvation, silver pay, and glory"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Costs, Military Discipline & Templars → How did naval discipline and military orders strengthen Richard’s army?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Composition of the English Crusading Army → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1189–1190 and link why they went directly to the question without drifting past 1216",
+        "prose_hash": "7f91d2a0cd",
+        "prose_fp": "830170ca",
+        "question_hash": "6095a20a29"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Knights Templar",
+            "bullet": "Knights Templar → Richard’s strict Chinon naval laws paired with veteran Knights Templar and Hospitaller warriors"
+          },
+          {
+            "hint": "military discipline",
+            "bullet": "military discipline → Sailing three thousand miles risked collapsing into starvation or mutiny before a sword left its scabbard"
+          },
+          {
+            "hint": "Hospitallers",
+            "bullet": "Hospitallers → Issuing stern ordinances at Chinon, Richard placed his crusading host under ruthless naval law"
+          },
+          {
+            "hint": "sea laws",
+            "bullet": "sea laws → Kept thousands of soldiers disciplined at sea and well supplied before fighting Saladin"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Crusader Motives Across English Ranks → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside 1190 and link Knights Templar directly to the question without drifting past 1216",
+        "prose_hash": "5529435ebd",
+        "prose_fp": "985ba87e",
+        "question_hash": "e932888cce"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "immediate causes",
+            "bullet": "immediate causes → Conquest of Cyprus, giving crusaders a vital permanent island supply base"
+          },
+          {
+            "hint": "Saladin",
+            "bullet": "Saladin → Three devastating months shaped the immediate causes of the Third Crusade"
+          },
+          {
+            "hint": "Richard’s motives",
+            "bullet": "Richard’s motives → In July 1187, Muslim Sultan Saladin trapped the Christian field army without water at the Horns of Hattin"
+          },
+          {
+            "hint": "Hattin",
+            "bullet": "Hattin → Turned Richard into the first European ruler to take the cross and secured rich food stores for Acre"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Acre Captured & Quarrel with Philip → Why did Richard quarrel with Philip II while capturing Acre in July 1191?"
+          },
+          {
+            "hint": "Paper 2 KT 2.2 anchor",
+            "bullet": "Anchor specific names and dates from 1187–1191 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1187–1191 and link immediate causes directly to the question without drifting past 1216",
+        "prose_hash": "9bd81f857c",
+        "prose_fp": "4ee7f98a",
+        "question_hash": "3d8fa4a9a4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "quarrel with Philip II",
+            "bullet": "quarrel with Philip II → Philip’s Early Departure, weakening crusader manpower to plot in France"
+          },
+          {
+            "hint": "Acre",
+            "bullet": "Acre → Before reaching Syria, Richard’s quarrel with Philip II poisoned Christian unity"
+          },
+          {
+            "hint": "Leopold of Austria",
+            "bullet": "Leopold of Austria → Engaged for twenty years to Philip’s sister Alice, Richard humiliated him in Sicily by marrying Berengaria instead"
+          },
+          {
+            "hint": "2,700 prisoners",
+            "bullet": "2,700 prisoners → Won Outremer’s prime harbour yet left Richard outnumbered and dangerously exposed back in Normandy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Military Victory at Arsuf → How did Richard achieve decisive military victory at the Battle of Arsuf?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Immediate Causes & Richard’s Motives → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1191 and link quarrel with Philip II directly to the question without drifting past 1216",
+        "prose_hash": "e211fd1540",
+        "prose_fp": "a5a1f3e9",
+        "question_hash": "cae55be044"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Arsuf",
+            "bullet": "Arsuf → Arsuf Counter-Charge, breaking Saladin’s myth of invincibility"
+          },
+          {
+            "hint": "military victories at Acre",
+            "bullet": "military victories at Acre → Marching eighty miles down the scorching coast from Acre to Jaffa proved Richard’s tactical genius"
+          },
+          {
+            "hint": "discipline",
+            "bullet": "discipline → His supply fleet brought salted pork, biscuit, and water alongside shore"
+          },
+          {
+            "hint": "baggage train",
+            "bullet": "baggage train → Opened Jaffa port cleanly yet failed to destroy Saladin’s field army permanently"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Why Richard Failed to Recapture Jerusalem → Why did Richard turn back twice from Jerusalem despite beating Saladin?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Acre Captured & Quarrel with Philip → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside 7 Sept 1191 and link Arsuf directly to the question without drifting past 1216",
+        "prose_hash": "b4e71f242b",
+        "prose_fp": "442b2ddb",
+        "question_hash": "1d5bb465be"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "failure to recapture Jerusalem",
+            "bullet": "failure to recapture Jerusalem → Poisoned wells, rotted supplies, winter rain, and Templar warnings at Beit Nuba near Jerusalem"
+          },
+          {
+            "hint": "winter rains",
+            "bullet": "winter rains → Twice—in January 1192 and June 1192—English soldiers stood at Beit Nuba, within twelve miles of Jerusalem’s golden domes"
+          },
+          {
+            "hint": "Saladin’s wells",
+            "bullet": "Saladin’s wells → Yet both times Richard reluctantly gave the order to retreat, causing lasting heartbreak"
+          },
+          {
+            "hint": "supply lines",
+            "bullet": "supply lines → Forced Richard to order a retreat from Jerusalem despite outfighting Saladin on the coast"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Jaffa & the Three-Year Truce with → What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Military Victory at Arsuf → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1191–1192 and link failure to recapture Jerusalem directly to the question without drifting past 1216",
+        "prose_hash": "2c2b8cd8d7",
+        "prose_fp": "93dc78d8",
+        "question_hash": "38a2bec83d"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Treaty of Jaffa",
+            "bullet": "Treaty of Jaffa → Mutual Exhaustion & Peace of Jaffa, granting pilgrim access while Saladin kept Jerusalem"
+          },
+          {
+            "hint": "Saladin mutual respect",
+            "bullet": "Saladin mutual respect → Before departing, Richard delivered one final display of astonishing nerve"
+          },
+          {
+            "hint": "three-year truce",
+            "bullet": "three-year truce → When Saladin briefly recaptured Jaffa harbour in late July 1192, fever-stricken Richard leaped straight off his red galley"
+          },
+          {
+            "hint": "pilgrim access",
+            "bullet": "pilgrim access → Ended the Third Crusade peacefully with Christian towns clinging to the coast for another century"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Why Richard Failed to Recapture Jerusalem → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside Aug–Sept 1192 and link Treaty of Jaffa directly to the question without drifting past 1216",
+        "prose_hash": "1900cdbf48",
+        "prose_fp": "86f4dfc0",
+        "question_hash": "5cbcfc1b5d"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "return from the Holy",
+            "bullet": "return from the Holy → Philip II plotting at Marseille while an Adriatic shipwreck forced Richard overland in disguise through Austria"
+          },
+          {
+            "hint": "shipwreck",
+            "bullet": "shipwreck → Setting sail from Acre on 9 October 1192, Richard I faced an agonising problem on his return from"
+          },
+          {
+            "hint": "Adriatic Sea",
+            "bullet": "Adriatic Sea → Queen Berengaria sailed cleanly onto Rome, yet Richard dared not land at Marseille: vengeful King Philip II and"
+          },
+          {
+            "hint": "disguise",
+            "bullet": "disguise → Left England’s disguised king creeping through winter snow straight into Austrian territory ruled by an enemy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Richard’s Capture Near Vienna → How and why was Richard I captured near Vienna in December 1192?"
+          },
+          {
+            "hint": "Paper 2 KT 2.3 anchor",
+            "bullet": "Anchor specific names and dates from Oct–Dec 1192 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside Oct–Dec 1192 and link return from the Holy directly to the question without drifting past 1216",
+        "prose_hash": "a16bf31d8b",
+        "prose_fp": "1e2883ee",
+        "question_hash": "00c1adc292"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Richard’s capture",
+            "bullet": "Richard’s capture → Recognised Golden Coins & Ring, delivering Richard into Duke Leopold’s Austrian dungeon"
+          },
+          {
+            "hint": "Emperor Henry VI",
+            "bullet": "Emperor Henry VI → Hunger finally ruined their disguise days before Christmas"
+          },
+          {
+            "hint": "Leopold V",
+            "bullet": "Leopold V → Resting inside a shabby inn at Erdberg just outside Vienna, Richard turned roasting meat by the hearth"
+          },
+          {
+            "hint": "Henry VI",
+            "bullet": "Henry VI → Handed Europe’s mightiest crusading king over to Holy Roman Emperor Henry VI for ransom"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Colossal 150,000-Mark Ransom → How huge was the ransom and what terms did Emperor Henry VI demand?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Richard’s Return from the Holy Land → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside Dec 1192–Feb 1193 and link Richard’s capture directly to the question without drifting past 1216",
+        "prose_hash": "f38d7ae66a",
+        "prose_fp": "1ab4441a",
+        "question_hash": "9f7c5092b7"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "ransom",
+            "bullet": "ransom → Emperor’s Price, equating to roughly £100,000 or two full years of Crown revenue"
+          },
+          {
+            "hint": "150,000 marks",
+            "bullet": "150,000 marks → Before the Imperial Diet at Speyer in spring 1193, proud King Richard charmed German princes with dignity—yet Henry"
+          },
+          {
+            "hint": "two years’ revenue",
+            "bullet": "two years’ revenue → Philip II and treacherous Prince John offered vast bribes just to keep Richard locked up until Michaelmas"
+          },
+          {
+            "hint": "hostages",
+            "bullet": "hostages → Tested the efficiency of English government and Queen Eleanor’s determination to raise cash fast"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Heavy Burden on England → How was the ransom collected, and what burden fell on England?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Richard’s Capture Near Vienna → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1193–1194 and link ransom directly to the question without drifting past 1216",
+        "prose_hash": "4d09985984",
+        "prose_fp": "736e05d0",
+        "question_hash": "65f9bcd5cc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "burden on England",
+            "bullet": "burden on England → Nationwide Silver Drive, stripping church chalices, sheep clips, and a quarter of incomes"
+          },
+          {
+            "hint": "Rievaulx",
+            "bullet": "Rievaulx → Raising this ransom inflicted the heaviest financial burden on England since 1066"
+          },
+          {
+            "hint": "25% income tax",
+            "bullet": "25% income tax → Aged Queen Eleanor and newly returned Chief Justiciar Hubert Walter organised four relentless tax waves across 1193–94"
+          },
+          {
+            "hint": "church silver",
+            "bullet": "church silver → Drained precious silver from villages and monasteries alike, proving England’s treasury unmatched efficiency"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Release, Crushing John & Second Crown → How did Richard re-establish power in England after his 1194 release?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Colossal 150,000-Mark Ransom → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1193–1194 and link burden on England directly to the question without drifting past 1216",
+        "prose_hash": "c744ab9a4b",
+        "prose_fp": "40b13a37",
+        "question_hash": "460dc54015"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1194 release",
+            "bullet": "1194 release → Return & Forgiveness of John, ending civil revolt before marching straight back to Normandy"
+          },
+          {
+            "hint": "Prince John revolt",
+            "bullet": "Prince John revolt → In February 1194, Eleanor arrived in Germany with wagon-loads of weighed English silver and sixty noble hostages"
+          },
+          {
+            "hint": "Nottingham siege",
+            "bullet": "Nottingham siege → Henry VI reluctantly freed Richard despite frantic counter-bribes from Philip II"
+          },
+          {
+            "hint": "Winchester",
+            "bullet": "Winchester → Left England drained of silver yet loyal once Richard swiftly crushed John’s garrisons"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Heavy Burden on England → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside Feb–April 1194 and link 1194 release directly to the question without drifting past 1216",
+        "prose_hash": "38e0914100",
+        "prose_fp": "2c804c42",
+        "question_hash": "543359c490"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "competing aims",
+            "bullet": "competing aims → Capetian Drive to the Sea, challenging Plantagenet encirclement of Paris"
+          },
+          {
+            "hint": "Philip II",
+            "bullet": "Philip II → Landing in Normandy in May 1194, Richard fought five relentless years to recover every border town seized during"
+          },
+          {
+            "hint": "Richard and John and",
+            "bullet": "Richard and John and → At heart lay the competing aims of Richard and John and Philip II in Normandy"
+          },
+          {
+            "hint": "Le Goulet",
+            "bullet": "Le Goulet → Made the narrow Seine valley between Paris and Rouen Europe’s hottest medieval battleground"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Chateau Gaillard: Cost & Engineering → How much did Chateau Gaillard cost, and why was its design revolutionary?"
+          },
+          {
+            "hint": "Paper 2 KT 2.4 anchor",
+            "bullet": "Anchor specific names and dates from 1194–1200 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1194–1200 and link competing aims directly to the question without drifting past 1216",
+        "prose_hash": "4c291316b9",
+        "prose_fp": "3ace98d1",
+        "question_hash": "eda23367c4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Chateau Gaillard",
+            "bullet": "Chateau Gaillard → Spending twelve thousand pounds at Les Andelys on curved stone walls and overhanging galleries"
+          },
+          {
+            "hint": "Richard and Chateau Gaillard",
+            "bullet": "Richard and Chateau Gaillard → Having yielded border fortress Gisors earlier during his ransom crisis, Richard built Europe’s finest castle from scratch above"
+          },
+          {
+            "hint": "cost",
+            "bullet": "cost → He named it Chateau Gaillard, boasting he could hold its walls even if made of butter"
+          },
+          {
+            "hint": "concentric design",
+            "bullet": "concentric design → Made Chateau Gaillard a costly engineering masterpiece built in two years to block siege miners"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Strategic Importance of Chateau Gaillard → Why was Chateau Gaillard strategically important for defending Normandy?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Competing Aims: Richard, John & Philip → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1196–1198 and link Chateau Gaillard directly to the question without drifting past 1216",
+        "prose_hash": "805bed349d",
+        "prose_fp": "ae402fc2",
+        "question_hash": "bf0355527b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Chateau Gaillard’s importance",
+            "bullet": "Chateau Gaillard’s importance → Seine River Blockade, sealing Normandy’s rich capital Rouen from French river barges"
+          },
+          {
+            "hint": "Roger de Lacy",
+            "bullet": "Roger de Lacy → Measuring Chateau Gaillard’s importance demands looking at Normandy’s geography on the map"
+          },
+          {
+            "hint": "Chateau Gaillard importance",
+            "bullet": "Chateau Gaillard importance → Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades"
+          },
+          {
+            "hint": "Rouen",
+            "bullet": "Rouen → Held the entire Anglo-Norman duchy secure so long as determined armies manned its river approaches"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "John & the Fall of Chateau → Why did Chateau Gaillard fall to Philip II in March 1204?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Chateau Gaillard: Cost & Engineering → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1198–1203 and link Chateau Gaillard’s importance directly to the question without drifting past 1216",
+        "prose_hash": "f4c77b0e85",
+        "prose_fp": "3b3f7f85",
+        "question_hash": "2297129bda"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "John and the fall",
+            "bullet": "John and the fall → King John sailing to England while French climbers scaled a chapel latrine chute in March 1204"
+          },
+          {
+            "hint": "1203–04 siege",
+            "bullet": "1203–04 siege → Even after Arthur’s disappearance triggered defections, Constable Roger de Lacy’s garrison held Chateau Gaillard heroically from September 1203"
+          },
+          {
+            "hint": "Roger de Lacy",
+            "bullet": "Roger de Lacy → Unfortunately, John and the fall of Chateau Gaillard revealed fatal royal blundering"
+          },
+          {
+            "hint": "relief failure",
+            "bullet": "relief failure → Left French climbers lowering the drawbridge and capturing gallant Roger de Lacy inside Chateau Gaillard"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why Normandy Fell & Its Consequences → Why did John lose Normandy in 1204, and how did its loss reshape English politics?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Strategic Importance of Chateau Gaillard → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside Sept 1203–March 1204 and link John and the fall directly to the question without drifting past 1216",
+        "prose_hash": "b2894116d9",
+        "prose_fp": "e7f0f853",
+        "question_hash": "09adb690a9"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "loss of Normandy",
+            "bullet": "loss of Normandy → Surrender of Rouen, ending 138 years of Anglo-Norman union"
+          },
+          {
+            "hint": "Softsword",
+            "bullet": "Softsword → Once Chateau Gaillard cracked, northern resistance crumpled swiftly"
+          },
+          {
+            "hint": "barons split estates",
+            "bullet": "barons split estates → Falaise, Caen, and proud capital Rouen opened their gates by 24 June 1204 as disillusioned Norman magnates abandoned"
+          },
+          {
+            "hint": "taxes in England",
+            "bullet": "taxes in England → Confined John inside England and created the toxic tax-and-distrust spiral leading directly to 1215"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to John & the Fall of Chateau → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside June 1204 and link loss of Normandy directly to the question without drifting past 1216",
+        "prose_hash": "c86fa3f096",
+        "prose_fp": "62948bf4",
+        "question_hash": "f3994ffc56"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "dispute",
+            "bullet": "dispute → Death of Archbishop Hubert Walter in July 1205, sparking rival elections at Canterbury"
+          },
+          {
+            "hint": "Stephen Langton",
+            "bullet": "Stephen Langton → When Archbishop Hubert Walter died in July 1205, King John expected to pick a loyal servant for Canterbury"
+          },
+          {
+            "hint": "dispute with the Papacy",
+            "bullet": "dispute with the Papacy → Yet younger monks secretly elected their sub-prior Reginald, while John pressured older monks into choosing his treasurer, Bishop"
+          },
+          {
+            "hint": "Canterbury election",
+            "bullet": "Canterbury election → Turned a local church election into a head-on clash over who ruled English bishops"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Papal Interdict Falls on England → How did the 1208 Interdict affect everyday life across England?"
+          },
+          {
+            "hint": "Paper 2 KT 3.1 anchor",
+            "bullet": "Anchor specific names and dates from 1205–1207 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1205–1207 and link dispute directly to the question without drifting past 1216",
+        "prose_hash": "982e714ff8",
+        "prose_fp": "9b411595",
+        "question_hash": "cf9f206099"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Pope Innocent III",
+            "bullet": "Pope Innocent III → John’s refusal to admit Stephen Langton after repeated papal warnings"
+          },
+          {
+            "hint": "Interdict",
+            "bullet": "Interdict → Determined to break royal defiance, Pope Innocent III laid an Interdict on England and Wales in March 1208"
+          },
+          {
+            "hint": "implications for everyday life",
+            "bullet": "implications for everyday life → Across thousands of parishes, church bells stopped ringing and altar candles stayed unlit"
+          },
+          {
+            "hint": "closed churches",
+            "bullet": "closed churches → Silenced church bells across the realm to turn anxious English Christians against their king"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "John Strikes Back & Excommunication → How did King John respond to the Interdict and his 1209 excommunication?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Causes of the Canterbury Dispute → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside March 1208 and link Pope Innocent III directly to the question without drifting past 1216",
+        "prose_hash": "06ce0bbac0",
+        "prose_fp": "1f3c4d28",
+        "question_hash": "7e276f2591"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "excommunication",
+            "bullet": "excommunication → Bishops proclaiming the Interdict before fleeing abroad to France"
+          },
+          {
+            "hint": "royal confiscations",
+            "bullet": "royal confiscations → Remarkably, the Interdict did not bring John quickly to his knees"
+          },
+          {
+            "hint": "papal showdown",
+            "bullet": "papal showdown → Instead, he ordered sheriffs to confiscate the estates of every bishop and monk who closed churches, letting clergy"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Poured over £100,000 of confiscated church rents straight into John’s war treasury"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Reconciliation at Dover → Why did John surrender to Pope Innocent III at Dover in May 1213?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Papal Interdict Falls on England → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1208–1211 and link excommunication directly to the question without drifting past 1216",
+        "prose_hash": "9093f97fb1",
+        "prose_fp": "91c271aa",
+        "question_hash": "07171c4c9a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "King Philip II",
+            "bullet": "King Philip II → Innocent III threatening deposition and backing Philip II’s French invasion plan"
+          },
+          {
+            "hint": "Pandulf",
+            "bullet": "Pandulf → By early 1213, royal luck turned sour"
+          },
+          {
+            "hint": "reconciliation with Innocent III",
+            "bullet": "reconciliation with Innocent III → Word reached London that English barons were plotting John’s murder while Innocent III threatened to depose him and"
+          },
+          {
+            "hint": "papal vassal",
+            "bullet": "papal vassal → Swapped bitter papal hostility for Rome’s mighty diplomatic shield just as barons plotted revolt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Significance of the Papal Settlement → What was the political significance of John’s submission to Rome?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to John Strikes Back & Excommunication → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1212–1213 and link King Philip II directly to the question without drifting past 1216",
+        "prose_hash": "ef63f17bd3",
+        "prose_fp": "7f28276c",
+        "question_hash": "f1d822c319"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "significance of reconciliation",
+            "bullet": "significance of reconciliation → Innocent III commanding Philip II to halt his French invasion fleet"
+          },
+          {
+            "hint": "papal overlord",
+            "bullet": "papal overlord → Though English chroniclers later sneered that John had turned a proud kingdom into Rome’s rent-paying tenant, the significance"
+          },
+          {
+            "hint": "annulled Magna Carta",
+            "bullet": "annulled Magna Carta → Legate Pandulf immediately crossed to Boulogne and ordered King Philip II to abandon his invasion fleet"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Won John Rome’s decisive backing against Philip II and rebellious barons alike"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → Why did relations between King John and his barons collapse so catastrophically between 1204 and May"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Reconciliation at Dover → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside 1213–1215 and link significance of reconciliation directly to the question without drifting past 1216",
+        "prose_hash": "1f9d1db43e",
+        "prose_fp": "508fbb9a",
+        "question_hash": "d58aa9f557"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "financial impositions",
+            "bullet": "financial impositions → Eleven heavy scutages and massive inheritance reliefs to fund Norman reconquest plans"
+          },
+          {
+            "hint": "taxation",
+            "bullet": "taxation → Before 1204, Angevin kings shared tax burdens between wealthy Normandy and England"
+          },
+          {
+            "hint": "scutages",
+            "bullet": "scutages → Trapped inside England after losing Rouen, John relied on growing financial impositions and heavy taxation to raise money"
+          },
+          {
+            "hint": "fines",
+            "bullet": "fines → Drained noble estates across England while offering zero battlefield victories in return"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "John’s Arbitrary Power & Suspicion → How did John’s arbitrary power terrify barons by 1210?"
+          },
+          {
+            "hint": "Paper 2 KT 3.2 anchor",
+            "bullet": "Anchor specific names and dates from 1204–1214 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1204–1214 and link financial impositions directly to the question without drifting past 1216",
+        "prose_hash": "8c87fa9fc1",
+        "prose_fp": "2fcbc204",
+        "question_hash": "f4ff504ad0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "John’s arbitrary power",
+            "bullet": "John’s arbitrary power → John demanding nobles’ sons as hostages and starving Maud de Braose to death"
+          },
+          {
+            "hint": "arbitrary power",
+            "bullet": "arbitrary power → Money hurt barons’ pockets, yet John’s arbitrary power terrified their households"
+          },
+          {
+            "hint": "Poitevin favourites",
+            "bullet": "Poitevin favourites → Ruling like a suspicious tyrant, John seized castles without judgement by peers and coerced heiresses into marrying his"
+          },
+          {
+            "hint": "de Braose",
+            "bullet": "de Braose → Convinced nobles that law no longer protected their castles, families, or lives"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Plot of 1212 → What was the plot of 1212, and what did it reveal about John’s rule?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Financial Impositions & Crushing Fines → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1204–1212 and link John’s arbitrary power directly to the question without drifting past 1216",
+        "prose_hash": "806c90a4d7",
+        "prose_fp": "634ad8b7",
+        "question_hash": "d2a0e0c92b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "plot of 1212",
+            "bullet": "plot of 1212 → John ordering barons to muster at Nottingham for a Welsh punitive campaign"
+          },
+          {
+            "hint": "Robert FitzWalter",
+            "bullet": "Robert FitzWalter → Resentment erupted into hidden treason through the plot of 1212 while John mustered knights at Nottingham that August"
+          },
+          {
+            "hint": "Eustace de Vesci",
+            "bullet": "Eustace de Vesci → Secret letters warned him that Essex lord Robert FitzWalter and northern baron Eustace de Vesci led a baronial"
+          },
+          {
+            "hint": "treason",
+            "bullet": "treason → Revealed for the first time that discontent had turned into active treason to kill the king"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Failure to Regain Normandy & Bouvines → Why did the 1214 failure to regain Normandy trigger open baronial rebellion?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to John’s Arbitrary Power & Suspicion → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside Summer 1212 and link plot of 1212 directly to the question without drifting past 1216",
+        "prose_hash": "ab9f9b9196",
+        "prose_fp": "6f9acefc",
+        "question_hash": "76ebdebfb7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Battle of Bouvines",
+            "bullet": "Battle of Bouvines → John’s Poitou army retreating at La Roche-aux-Moines and Philip II crushing John’s allies at Bouvines"
+          },
+          {
+            "hint": "failure to regain Normandy",
+            "bullet": "failure to regain Normandy → Between 1213 and 1214, John poured roughly £40,000 of English silver into an ambitious pincer plan to smash"
+          },
+          {
+            "hint": "1214 scutage",
+            "bullet": "1214 scutage → John landed personally in Poitou to pull Philip II southward"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Left John militarily humiliated, bankrupt, and defenceless against northern barons refusing to pay again"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "From Tax Strike to Armed Revolt → How did defeated baronial resistance erupt into armed revolt by May 1215?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Plot of 1212 → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1214 and link Battle of Bouvines directly to the question without drifting past 1216",
+        "prose_hash": "544bd41551",
+        "prose_fp": "f4d59a2c",
+        "question_hash": "64b54cce82"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "three-mark scutage",
+            "bullet": "three-mark scutage → John demanding a heavy three-mark scutage from stay-at-home English barons"
+          },
+          {
+            "hint": "Army of God",
+            "bullet": "Army of God → Landing back in England in October 1214, a stubborn John immediately demanded a massive three-mark scutage from every"
+          },
+          {
+            "hint": "civil war brink",
+            "bullet": "civil war brink → Northern and East Anglian barons led by FitzWalter, de Vesci, and young Geoffrey de Mandeville fought back"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Turned scattered noble resentment into an organised rebel army occupying London by May 1215"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Failure to Regain Normandy & Bouvines → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside Late 1214–May 1215 and link three-mark scutage directly to the question without drifting past 1216",
+        "prose_hash": "966d9468f7",
+        "prose_fp": "0d82ebc1",
+        "question_hash": "8e892cdaf8"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Northampton",
+            "bullet": "Northampton → Barons renouncing homage and seizing Lincoln before marching south on London"
+          },
+          {
+            "hint": "Lincoln",
+            "bullet": "Lincoln → Civil hostilities began awkwardly for the barons"
+          },
+          {
+            "hint": "march on London",
+            "bullet": "march on London → Gathering in May 1215, rebels lacked heavy siege engines and wasted two frustrating weeks outside royal Northampton before"
+          },
+          {
+            "hint": "Runnymede",
+            "bullet": "Runnymede → Stripped John of England’s richest city and forced him to negotiate at Runnymede"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Runnymede: Reasons for Magna Carta → Why did King John and barons seal Magna Carta between Windsor and Staines?"
+          },
+          {
+            "hint": "Paper 2 KT 3.3 anchor",
+            "bullet": "Anchor specific names and dates from May–June 1215 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside May–June 1215 and link Northampton directly to the question without drifting past 1216",
+        "prose_hash": "11a1d0a666",
+        "prose_fp": "ab44c24c",
+        "question_hash": "7e7f6520d2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Stephen Langton",
+            "bullet": "Stephen Langton → Royal loss of London making immediate military crushing of rebels impossible"
+          },
+          {
+            "hint": "reasons for Magna Carta",
+            "bullet": "reasons for Magna Carta → Meeting between Windsor and Staines from 10 June 1215, Archbishop Stephen Langton and loyal veteran William Marshal moderated"
+          },
+          {
+            "hint": "Articles of the Barons",
+            "bullet": "Articles of the Barons → Each side brought urgent reasons for Magna Carta"
+          },
+          {
+            "hint": "Runnymede",
+            "bullet": "Runnymede → Bought John precious breathing space while Stephen Langton sought lasting written law"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Key Provisions of Magna Carta → What were the main provisions agreed inside Magna Carta in 1215?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Northampton, Lincoln & the March on → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 15–19 June 1215 and link Stephen Langton directly to the question without drifting past 1216",
+        "prose_hash": "dc4ab0bcd1",
+        "prose_fp": "d8d100bc",
+        "question_hash": "2d21078692"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "key provisions of Magna",
+            "bullet": "key provisions of Magna → Codifying sixty-three clauses curbing Crown abuses over tax, law, and enforcement"
+          },
+          {
+            "hint": "Clause 39",
+            "bullet": "Clause 39 → Stretched across sixty-three Latin clauses in 1215, the key provisions of Magna Carta targeted John’s worst abuses cleanly"
+          },
+          {
+            "hint": "25 barons",
+            "bullet": "25 barons → Clause 1 guaranteed English Church freedom, while Clause 2 capped baronial inheritance reliefs at £100"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Placed even the King of England formally beneath the law of the land for the first time"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "First Barons’ War & the Siege → How did the First Barons’ War erupt, and why did the siege of Rochester matter?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Runnymede: Reasons for Magna Carta → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside June 1215 and link key provisions of Magna directly to the question without drifting past 1216",
+        "prose_hash": "65895c37a4",
+        "prose_fp": "63ee6c74",
+        "question_hash": "7c1fb0fa09"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "First Baron’s War",
+            "bullet": "First Baron’s War → Pope Innocent III’s annulment bull arriving alongside John’s hired Flemish mercenaries"
+          },
+          {
+            "hint": "siege",
+            "bullet": "siege → Runnymede’s fragile truce lasted barely nine weeks"
+          },
+          {
+            "hint": "Rochester",
+            "bullet": "Rochester → When rebels refused to hand back London, John hired mercenary armies from Flanders"
+          },
+          {
+            "hint": "outbreak of the Barons’",
+            "bullet": "outbreak of the Barons’ → Shattered the Runnymede truce and showcased John’s brutal skill at siege warfare"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Prince Louis’s French Invasion → Why did rebels invite Prince Louis to invade England in May 1216?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Key Provisions of Magna Carta → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside Aug–Nov 1215 and link First Baron’s War directly to the question without drifting past 1216",
+        "prose_hash": "824640a68e",
+        "prose_fp": "566ffe18",
+        "question_hash": "69274da076"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "invasion of Prince Louis",
+            "bullet": "invasion of Prince Louis → Desperate rebels offering England’s throne to Philip II’s eldest son after Rochester fell"
+          },
+          {
+            "hint": "Barons’ War",
+            "bullet": "Barons’ War → Watching John’s mercenaries take Rochester and ravage manors north to Berwick during winter 1215–16, cornered barons played a"
+          },
+          {
+            "hint": "London welcome",
+            "bullet": "London welcome → They formally deposed John in London and invited the invasion of Prince Louis, eldest son of King Philip"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Plunged England into an international dynastic war as over half the realm joined Louis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → How did John’s death change 1216, and how did William Marshal save Henry III?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to First Barons’ War & the Siege → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1215–1216 and link invasion of Prince Louis directly to the question without drifting past 1216",
+        "prose_hash": "5d4ea5b360",
+        "prose_fp": "983a93a5",
+        "question_hash": "da81c309f9"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "condition of England",
+            "bullet": "condition of England → French forces occupying London and eastern counties while John lost treasure in the Wash"
+          },
+          {
+            "hint": "Prince Louis",
+            "bullet": "Prince Louis → At the time of John’s death in October 1216, the condition of England looked bleak"
+          },
+          {
+            "hint": "problem of the succession",
+            "bullet": "problem of the succession → Civil war had scorched harvests across Kent and East Anglia, and law courts halted across rebel shires"
+          },
+          {
+            "hint": "Wash treasure",
+            "bullet": "Wash treasure → Left England shattered by civil war just as royal luggage sank in the Wash"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "John’s Death & Retreat from the → How did King John’s death in October 1216 suddenly change the civil war?"
+          },
+          {
+            "hint": "Paper 2 KT 3.4 anchor",
+            "bullet": "Anchor specific names and dates from Autumn 1216 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay inside Autumn 1216 and link condition of England directly to the question without drifting past 1216",
+        "prose_hash": "62be2472f6",
+        "prose_fp": "638c009a",
+        "question_hash": "4df40e79a4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Newark Castle",
+            "bullet": "Newark Castle → High tide flooding the King’s baggage wagons across the Wash before dysentery struck"
+          },
+          {
+            "hint": "John’s death",
+            "bullet": "John’s death → Marching to relieve Lincoln from Norfolk on 11 October 1216, John’s forces suffered disaster in the tidal marshes"
+          },
+          {
+            "hint": "Wash crossing",
+            "bullet": "Wash crossing → His slower baggage train carrying gold plate, chapel treasures, and silver sank in rising quicksand tides"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Removed the despised king personally, ironically destroying Prince Louis’s biggest excuse for rebellion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Hastily Crowning Young Henry III at → How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Condition of England & Problem → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, royal officers enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 18–19 October 1216 and link Newark Castle directly to the question without drifting past 1216",
+        "prose_hash": "75ce7f9b77",
+        "prose_fp": "da319012",
+        "question_hash": "2fb3030325"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Gloucester Abbey",
+            "bullet": "Gloucester Abbey → Need to crown a lawful English king immediately before Prince Louis claimed the throne"
+          },
+          {
+            "hint": "Henry III",
+            "bullet": "Henry III → Delay meant certain defeat while French troops held London and Westminster Abbey’s ancient regalia"
+          },
+          {
+            "hint": "succession",
+            "bullet": "succession → Barely nine days after burying John at Worcester, loyalist barons rushed to safe western Gloucester Abbey"
+          },
+          {
+            "hint": "Papal Legate Guala",
+            "bullet": "Papal Legate Guala → Established a consecrated Christian boy-king whose rights Rome and English law stood sworn to defend"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "William Marshal as Protector & the → How did William Marshal as Protector rescue young Henry III in November 1216?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to John’s Death & Retreat from the → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 28 October 1216 and link Gloucester Abbey directly to the question without drifting past 1216",
+        "prose_hash": "4103059691",
+        "prose_fp": "4234d0e9",
+        "question_hash": "fcdef4abcc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "William Marshal",
+            "bullet": "William Marshal → Elderly William Marshal becoming Rector and reissuing Magna Carta at Bristol in November 1216"
+          },
+          {
+            "hint": "Protector",
+            "bullet": "Protector → Crowning a child only solved half the crisis, since England needed a leader respected by loyalists and rebels"
+          },
+          {
+            "hint": "Magna Carta",
+            "bullet": "Magna Carta → At Gloucester and Bristol, tournament hero William Marshal was nearly seventy years old"
+          },
+          {
+            "hint": "Bristol Magna Carta reissue",
+            "bullet": "Bristol Magna Carta reissue → Used Henry III’s Bristol Magna Carta reissue to split English barons away from Prince Louis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Crushing the Invasion & Restoring the → How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Hastily Crowning Young Henry III at → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or baronial power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted loyalty toward"
+          }
+        ],
+        "watch_out": "Stay inside Oct–Nov 1216 and link William Marshal directly to the question without drifting past 1216",
+        "prose_hash": "9eebacbd22",
+        "prose_fp": "ca5ee35f",
+        "question_hash": "46bc8085cf"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Nicola de la Haye",
+            "bullet": "Nicola de la Haye → English rebels deserting Louis after Marshal’s Bristol charter and royalist relief marches"
+          },
+          {
+            "hint": "William Marshal",
+            "bullet": "William Marshal → Marshal’s Bristol charter acted like poison inside Prince Louis’s French camp"
+          },
+          {
+            "hint": "invasion defeated",
+            "bullet": "invasion defeated → Disillusioned English nobles distrusted French knights taking English castles and quietly rejoined Henry III during winter 1216"
+          },
+          {
+            "hint": "Lincoln",
+            "bullet": "Lincoln → Turned near-certain French conquest into triumphant recovery for Henry III and the Magna Carta settlement"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Course Synthesis",
+            "bullet": "Completes the arc from 1189 feudal loyalty to Magna Carta and Henry III’s 1216 rescue"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to William Marshal as Protector & the → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside Nov 1216–1217 and link Nicola de la Haye directly to the question without drifting past 1216",
+        "prose_hash": "35f026dbd6",
+        "prose_fp": "f3209b45",
+        "question_hash": "c0ed439608"
+      }
+    ]
+  }
+}

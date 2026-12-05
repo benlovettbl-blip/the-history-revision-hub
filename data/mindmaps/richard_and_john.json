@@ -1,0 +1,2322 @@
+{
+  "unitId": "richard_and_john",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/B2",
+  "paperType": "Paper 2B",
+  "paperLabel": "Paper 2 · Booklet B (British Depth Study)",
+  "courseTitle": "The reigns of King Richard I and King John, 1189–1216",
+  "examDateBoundary": "1189–1216",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B2). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Henry II’s reign before July 1189 and later thirteenth-century events under adult King Henry III (after 1217) lie strictly outside Edexcel Option B2 (1189–1216).",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Richard I & John, 1189–1216",
+    "subLabel": "Edexcel Option B2",
+    "dateChip": "1189–1216",
+    "gloss": "Twenty-seven turbulent years spanning England’s feudal hierarchy, Exchequer taxation, the 1189–90 anti-Jewish pogroms, the Third Crusade at Acre and Arsuf, Richard I’s German ransom, the fall of Chateau Gaillard and Normandy, Pope Innocent III’s Interdict, Magna Carta at Runnymede, and William Marshal’s 1216 rescue.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "KT1: Life & Gov 1189–1216",
+        "dateChip": "1189–1216",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Feudal",
+        "gloss": "Key topic 1: Life and government in England, 1189–1216 — The feudal system: Feudal hierarchy & the nature of feudalism landholding, homage, knight service, labour service; forfeiture; Role & influence: Church | Kingship and succession: Nature of kingship: duties, rights, rituals; Richard I as king: his claim to the throne; how power was secured; his character; John as king: his claim to the throne; how power was secured & the murder of Prince Arthur; John’s character | Royal government and finances: How England was governed when Richard was absent, 1189–99 & during King John’s continued presence in England, 1199–1216; Royal revenues: the royal demesne & sheriffs in collecting revenues; feudal incidents; scutage; taxes on moveables & income in 1207 | English society: Countryside: the nature of agriculture & peasant life; Towns: life in towns; their role in the economy; Jews in Medieval England: legal status; role in moneylending; antisemitism; the causes & extent of the pogroms of 1189–90 coronation of Richard I; royal exploitation via taxes",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1 The feudal system",
+            "dateChip": "1189–1216",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Feudal hierarchy",
+            "q2Chain": "The Feudal Hierarchy & → Knight Service & The → Knight Service & Labour",
+            "gloss": "The feudal system: Feudal hierarchy & the nature of feudalism landholding, homage, knight service, labour service; forfeiture; Role & influence: Church",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "The Feudal Hierarchy & Homage & Knight",
+                "dateChip": "1189–1216",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Feudal hierarchy",
+                "gloss": "Under the feudal hierarchy, the king owned all English land and granted fiefs to roughly two hundred barons and bishops, who knelt bareheaded in homage to become loyal vassals. Barons split their royal fiefs among roughly 5,000 mounted knights so they could raise heavy cavalry quotas owed to the king while governing distant shire manors efficiently.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "feudal hierarchy → nature of feudalism",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "nature of feudalism",
+                    "gloss": "Personal Oath of Homage, binding every vassal directly to his lord in return for land. Turned every English estate into a personal loyalty contract tying nobles downwards to the monarch.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "feudal hierarchy: Personal Oath of Homage",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "nature of feudalism",
+                        "gloss": "feudal hierarchy: Personal Oath of Homage"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "nature of feudalism: Turned every English",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "feudal hierarchy",
+                        "gloss": "nature of feudalism: Turned every English"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Knight Service & The Feudal Ladder",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Tenants-in-chief",
+                    "gloss": "Sub-division of Estates, converting farmland into armed cavalry quotas. Supplied the Crown with heavy cavalry or cash payments while giving barons local command.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Tenants-in-chief: Sub-division of Estates",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Knight Service & The Feudal Ladder",
+                        "gloss": "Tenants-in-chief: Sub-division of Estates"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "sub-tenants: Supplied the Crown with heavy",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Knight Service & The Feudal Ladder",
+                        "gloss": "sub-tenants: Supplied the Crown with heavy"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Knight Service & Labour Service to The",
+                "dateChip": "1189–1216",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Feudal hierarchy",
+                "gloss": "Knight service required forty days of unpaid military duty or castle-guard each year, whereas peasant labour service meant unfree villeins worked two or three days weekly on the lord’s land. Forfeiture allowed the king to strip lands, castles, and titles from any baron who betrayed his homage oath, deterring rebellion while rewarding loyal supporters with seized estates. The Church controlled roughly one-fifth of England’s land, educated almost every royal clerk, shaped daily belief in Heaven and Hell, and answered ultimately to the Pope in Rome.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "knight service → forty days",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "knight service",
+                    "gloss": "Reciprocal Duties of Forty-Day Warfare and Unpaid Manorial Boon-Work. Funded every feudal estate by extracting unpaid ploughing and harvest days from village families.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "knight service: Reciprocal Duties of",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "knight service",
+                        "gloss": "knight service: Reciprocal Duties of"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "forty days: Funded every feudal estate by",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "labour service",
+                        "gloss": "forty days: Funded every feudal estate by"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Forfeiture & Feudal Controls",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "forfeiture",
+                    "gloss": "Right of Forfeiture, empowering kings to seize estates from disloyal vassals. Kept ambitious earls in check so long as kings applied confiscation fairly and sparingly.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "forfeiture: Right of Forfeiture",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "forfeiture",
+                        "gloss": "forfeiture: Right of Forfeiture"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "wardships: Kept ambitious earls in check so",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "forfeiture",
+                        "gloss": "wardships: Kept ambitious earls in check so"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "The Role & Influence of the Church",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "role",
+                    "gloss": "Monastic Wealth and Literacy, making clergy indispensable royal ministers. Bound everyday parish life to royal administration, ensuring any quarrel between Crown and Pope shook the whole realm.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "role and influence: Monastic Wealth and",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "role",
+                        "gloss": "role and influence: Monastic Wealth and"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Church: Bound everyday parish life to royal",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "influence",
+                        "gloss": "Church: Bound everyday parish life to royal"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "2 Kingship and succession",
+            "dateChip": "1189–1203",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Anointing",
+            "q2Chain": "The Nature of Medieval → Richard I’s Claim & → Richard I’s Character",
+            "gloss": "Kingship and succession: Nature of kingship: duties, rights, rituals; Richard I as king: his claim to the throne; how power was secured; his character; John as king: his claim to the throne; how power was secured & the murder of Prince Arthur; John’s character",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "The Nature of Medieval Kingship &",
+                "dateChip": "Sept 1189",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Anointing",
+                "gloss": "Medieval kingship carried sacred duties to defend England, protect the Church, and deliver fair law, royal rights to taxes and obedience, and Westminster coronation rituals of chrism anointing and crown-wearing. As Henry II’s eldest surviving son, Richard had an overwhelming hereditary claim and secured power rapidly when freed queen mother Eleanor toured England, freed political prisoners, and rewarded barons.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "nature of kingship → duties",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "nature of kingship",
+                    "gloss": "Holy Anointing at Westminster, elevating a warrior lord into God’s chosen king. Set strict moral tests: monarchs who ignored justice or lost lands risked seeming unworthy of God’s oil.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "nature of kingship: Holy Anointing at",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "nature of kingship",
+                        "gloss": "nature of kingship: Holy Anointing at"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "duties: Set strict moral tests: monarchs",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "duties",
+                        "gloss": "duties: Set strict moral tests: monarchs"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Richard I’s Claim & Route to Power",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "claim to the throne",
+                    "gloss": "Eleanor of Aquitaine’s Swift Tour, releasing prisoners and securing magnate oaths. Gave thirty-two-year-old Richard an unchallenged coronation despite having fought his dying father.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Richard I as king: Eleanor of Aquitaine’s",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "claim to the throne",
+                        "gloss": "Richard I as king: Eleanor of Aquitaine’s"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "claim to the throne: Gave",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "power was secured",
+                        "gloss": "claim to the throne: Gave"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Richard I’s Character as King to John’s",
+                "dateChip": "1189–1199",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Anointing",
+                "gloss": "Barons admired Richard I because he was fearless in battle, generous to brave foes like William Marshal, devout, and decisive, forgiving his ruthless cruelty and using England mainly as a crusade treasury. John faced a disputed claim in 1199 because his twelve-year-old nephew Prince Arthur—son of John’s late elder brother Geoffrey—had a stronger hereditary right in Anjou, forcing John to rely on Richard’s deathbed backing and English baronial choice. Although John was intelligent and hard-working in court routine, his petty, suspicious, and cruel character—confirmed by the 1203 murder of captured nephew Prince Arthur at Rouen—alienated nobles fatally.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Richard’s character → brave",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "character",
+                    "gloss": "Warrior Reputation, winning Europe’s awe while draining England of silver. Left barons admiring his glory even though he visited England for barely six months in ten years.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Richard’s character: Warrior Reputation",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "character",
+                        "gloss": "Richard’s character: Warrior Reputation"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "brave: Left barons admiring his glory even",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "character",
+                        "gloss": "brave: Left barons admiring his glory even"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "King John’s Disputed Claim & Coup",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "claim to the throne",
+                    "gloss": "Rival Nephew Claim, dividing the Angevin lands between John and young Arthur. Split Anjou, Maine, and Touraine away from England and Normandy from day one of John’s rule.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "John as king: Rival Nephew Claim",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "claim to the throne",
+                        "gloss": "John as king: Rival Nephew Claim"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "claim to the throne: Split Anjou",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Prince Arthur of Brittany",
+                        "gloss": "claim to the throne: Split Anjou"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "John’s Character & Murder of Arthur",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "character",
+                    "gloss": "1203 Disappearance of Arthur, convincing lords their king broke chivalric honour. Permanently poisoned baronial trust across France and England before Philip II invaded Normandy.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "murder of Prince Arthur: 1203 Disappearance",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "character",
+                        "gloss": "murder of Prince Arthur: 1203 Disappearance"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "John’s character: Permanently poisoned",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "murder of Prince Arthur",
+                        "gloss": "John’s character: Permanently poisoned"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "3 Royal government and finances",
+            "dateChip": "1189–1216",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Chief Justiciar",
+            "q2Chain": "Governing England While → Governing During John’s → The Royal Demesne &",
+            "gloss": "Royal government and finances: How England was governed when Richard was absent, 1189–99 & during King John’s continued presence in England, 1199–1216; Royal revenues: the royal demesne & sheriffs in collecting revenues; feudal incidents; scutage; taxes on moveables & income in 1207",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Governing England While Richard Was",
+                "dateChip": "1189–1199",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Chief Justiciar",
+                "gloss": "When Richard was absent in 1189–99, England was governed smoothly by Chief Justiciars—especially Archbishop Hubert Walter from 1193 and Geoffrey fitz Peter from 1198—through royal writs, itinerant judges, and Exchequer Pipe Rolls. During King John’s continued presence in England (especially after 1204), he toured tirelessly across shires, heard lawsuits personally, audited sheriffs closely, and squeezed feudal dues without baronial breathing space.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Richard was absent, 1189–99 → Chief Justiciar",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Richard was absent, 1189–99",
+                    "gloss": "Hubert Walter’s Appointment, uniting Chancellor, Justiciar, and Archbishop. Proved the English administrative machine ran smoothly on writs and courts without the king present.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Richard was absent, 1189–99: Hubert",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Richard was absent, 1189–99",
+                        "gloss": "Richard was absent, 1189–99: Hubert"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Chief Justiciar: Proved the English",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "William Longchamp",
+                        "gloss": "Chief Justiciar: Proved the English"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Governing During John’s Presence",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "King John’s continued presence in England, 1199–1216",
+                    "gloss": "Loss of Normandy, confining a restless king permanently inside England. Brought royal judges closer to ordinary townsfolk yet forced English barons to endure John’s daily surveillance.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "King John’s continued presence: Loss of",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "King John’s continued presence in England, 1199–1216",
+                        "gloss": "King John’s continued presence: Loss of"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "1199–1216: Brought royal judges closer to",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "King John’s continued presence in England, 1199–1216",
+                        "gloss": "1199–1216: Brought royal judges closer to"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "The Royal Demesne & Role of Sheriffs to",
+                "dateChip": "1189–1216",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Chief Justiciar",
+                "gloss": "Kings drew steady ordinary revenues from rents and profits on their own royal demesne estates alongside court fines, all collected twice yearly by county sheriffs who accounted on the Exchequer’s chequered cloth. Kings tapped feudal incidents—charging reliefs on inheritance, profiting from wardships, and selling noble marriages—while demanding scutage cash instead of knights’ forty-day military service eleven times under John. Passed by a Great Council in January 1207 to reconquer Normandy, the Thirteenth tax assessed all moveables—cattle, grain, coin, and income—raising nearly £60,000 in England’s widest national levy.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "royal revenues → royal demesne",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "royal revenues",
+                    "gloss": "Twice-Yearly Exchequer Audits, counting county farms on chequered woollen cloths. Allowed kings to boost ordinary rents by auctioning sheriffdoms to ruthless profit-seekers.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "royal revenues: Twice-Yearly Exchequer",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "royal revenues",
+                        "gloss": "royal revenues: Twice-Yearly Exchequer"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "royal demesne: Allowed kings to boost",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "royal demesne",
+                        "gloss": "royal demesne: Allowed kings to boost"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Feudal Incidents & Scutage",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "feudal incidents",
+                    "gloss": "Skyrocketing Scutage Rates, turning traditional knight’s shield money into an annual tax. Caused barons to feel exploited whenever monarchs hiked reliefs and demanded scutage without actual war.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "feudal incidents: Skyrocketing Scutage Rates",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "feudal incidents",
+                        "gloss": "feudal incidents: Skyrocketing Scutage Rates"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "scutage: Caused barons to feel exploited",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "scutage",
+                        "gloss": "scutage: Caused barons to feel exploited"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Taxes on Moveables & Income",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "taxes on moveables",
+                    "gloss": "Oxford council approving the 1207 Thirteenth assessment across personal moveables and pay. Raised sixty thousand pounds nationwide while leaving English taxpayers bitter over broken campaign promises.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "taxes on moveables and income in 1207",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "taxes on moveables",
+                        "gloss": "taxes on moveables and income in 1207"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "£60,000 yield: Raised sixty thousand pounds",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "taxes on moveables",
+                        "gloss": "£60,000 yield: Raised sixty thousand pounds"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "4 English society",
+            "dateChip": "1189–1216",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Open-field system",
+            "q2Chain": "The Countryside: Agricul → Towns & Their Role in → Jews in Medieval England",
+            "gloss": "English society: Countryside: the nature of agriculture & peasant life; Towns: life in towns; their role in the economy; Jews in Medieval England: legal status; role in moneylending; antisemitism; the causes & extent of the pogroms of 1189–90 coronation of Richard I; royal exploitation via taxes",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "The Countryside: Agriculture & Peasant",
+                "dateChip": "1189–1216",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Open-field system",
+                "gloss": "In the countryside, nine in ten English people lived in villages farming open arable strips under three-field rotation; unfree villeins worked their lord’s fields and endured smoky cottages, harvest famine risk, and strict manor tolls. Life in towns offered freedom through royal charters, crowded timber streets, and craft guilds setting prices and standards, while towns drove the English economy as trading hubs exporting raw wool to Flanders.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "countryside → nature of agriculture",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "countryside",
+                    "gloss": "Three-Field Crop Rotation, anchoring seasonal village survival around wheat and oats. Ensured rural families lived at the mercy of harvest weather, manor lords’ tolls, and royal taxes.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "countryside: Three-Field Crop Rotation",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "countryside",
+                        "gloss": "countryside: Three-Field Crop Rotation"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "nature of agriculture: Ensured rural",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "nature of agriculture",
+                        "gloss": "nature of agriculture: Ensured rural"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Towns & Their Role in the Economy",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "life in towns",
+                    "gloss": "Purchased Royal Charters, freeing prosperous towns from local lords’ tolls. Generated booming wool and tin customs that transformed ports into vital silver engines for the Crown.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Towns: Purchased Royal Charters",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "life in towns",
+                        "gloss": "Towns: Purchased Royal Charters"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "life in towns: Generated booming wool and",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "towns",
+                        "gloss": "life in towns: Generated booming wool and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "Jews in Medieval England: Legal Status",
+                "dateChip": "1189–1216",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Open-field system",
+                "gloss": "Legally classified as the king’s direct property, Jews in Medieval England enjoyed royal protection and lived outside Church bans on Christian usury, allowing them to become vital moneylenders funding nobles, towns, and monastic building. Religious antisemitism whipped up by Third Crusade preaching, combined with baronial hatred of Jewish debts, sparked deadly 1189–90 pogroms starting at Richard I’s London coronation and spreading to Lynn, Norwich, Stamford, Bury St Edmunds, and York, where 150 died inside Clifford’s Tower. Monarchs exploited Jews via special arbitrary tallage taxes—most notoriously King John’s 66,000-mark 1210 Bristol Tallage—and tracked every Jewish loan through locked local chests supervised by a dedicated Exchequer of the Jews.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Jews in Medieval England → legal status",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Jews in Medieval England",
+                    "gloss": "Church Usury Ban, leaving Christian knights reliant on Jewish lenders while Crown owned Jews. Made Jewish financiers wealthy enough to fund abbeys and castles yet utterly dependent on fragile royal protection.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Jews in Medieval England: Church Usury Ban",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Jews in Medieval England",
+                        "gloss": "Jews in Medieval England: Church Usury Ban"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "legal status: Made Jewish financiers",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "legal status",
+                        "gloss": "legal status: Made Jewish financiers"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Antisemitism & the 1189–90 Pogroms",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "antisemitism",
+                    "gloss": "Coronation Brawl + Crusade Zeal, igniting massacres across London, East Anglia, and York. Culminated in the horrifying March 1190 tragedy at York when indebted nobles burned Jewish debt deeds after 150 deaths.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "antisemitism: Coronation Brawl + Crusade",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "antisemitism",
+                        "gloss": "antisemitism: Coronation Brawl + Crusade"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "causes and extent: Culminated in the",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "coronation of Richard I",
+                        "gloss": "causes and extent: Culminated in the"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Royal Exploitation via Taxes",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Exchequer of the Jews",
+                    "gloss": "1210 Bristol Tallage, extorting 66,000 marks directly from every Jewish household. Left Jewish families trapped between popular hatred in towns and merciless cash extraction from the Crown.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "royal exploitation via taxes: 1210 Bristol",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Exchequer of the Jews",
+                        "gloss": "royal exploitation via taxes: 1210 Bristol"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Exchequer of the Jews: Left Jewish families",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "royal exploitation via taxes",
+                        "gloss": "Exchequer of the Jews: Left Jewish families"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1e3a8a",
+        "label": "KT2: Overseas 1189–1204",
+        "dateChip": "1189–1204",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Crusade",
+        "gloss": "Key topic 2: Involvements overseas, 1189–1204 — The nature of crusading: Concept of crusade & attitudes in England to the crusades; Nature of the English crusading army: who they were, why they went | Richard and the Third Crusade: Immediate causes of the Third Crusade; Richard’s motives for involvement in the Third Crusade; Richard’s quarrel with Philip II; Richard’s military victories at Acre & Arsuf; Failure to recapture Jerusalem | Aftermath of the crusade: Richard’s return from the Holy Land; Richard’s capture, the ransom & its burden on England | Richard, John and the loss of Normandy: Competing aims of Richard & John & Philip II in Normandy; Richard & Chateau Gaillard: its cost & importance; John & the fall of Chateau Gaillard; the loss of Normandy 1204",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "1 The nature of crusading",
+            "dateChip": "1187–1190",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Pilgrimage",
+            "q2Chain": "The Concept of Crusade → Attitudes in England to → Composition of the Engli",
+            "gloss": "The nature of crusading: Concept of crusade & attitudes in England to the crusades; Nature of the English crusading army: who they were, why they went",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "The Concept of Crusade & Attitudes in",
+                "dateChip": "1187–1189",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Pilgrimage",
+                "gloss": "A crusade combined Christian pilgrimage and holy war authorised by the Pope: warriors stitched red cloth crosses onto their cloaks in return for full forgiveness of sin and protection of their English estates. Attitudes in England mixed genuine religious awe—shown by thousands flocking to Archbishop Baldwin’s sermons—with hesitation over danger and resentment toward heavy crusading taxes like the 1188 Saladin Tithe.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "concept of crusade → holy war",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "concept of crusade",
+                    "gloss": "Pope Gregory VIII calling a holy crusade with an indulgence forgiving sins and protecting English manors. Turned sacred pilgrimage and holy war into salvation for crusaders taking the cross.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "concept of crusade: Pope Gregory VIII",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "concept of crusade",
+                        "gloss": "concept of crusade: Pope Gregory VIII"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "holy war: Turned sacred pilgrimage and holy",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "pilgrimage",
+                        "gloss": "holy war: Turned sacred pilgrimage and holy"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Attitudes in England to the Crusades",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "attitudes in England",
+                    "gloss": "Saladin Tithe & Archbishop Baldwin’s Tour, stirring devotion alongside sharp resentment. Divided enthusiastic vow-takers from grumbling landlords forced to pay a tenth of all goods.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "attitudes in England to the crusades",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "attitudes in England",
+                        "gloss": "attitudes in England to the crusades"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "preaching: Divided enthusiastic vow-takers",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Archbishop Baldwin of Canterbury",
+                        "gloss": "preaching: Divided enthusiastic vow-takers"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Composition of the English Crusading",
+                "dateChip": "1189–1190",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Pilgrimage",
+                "gloss": "The English crusading army included great earls, bishops like Hubert Walter, mounted household knights, crossbowmen, longbow archers, skilled sappers, coastal sailors manning 100+ ships, and female pilgrims and laundresses. English crusaders went primarily for religious salvation and forgiveness of sins, alongside noble chivalry and family duty, papal freezes on debt interest, and regular silver wages or plunder for ordinary soldiers. Richard enforced strict naval laws—threatening killers with drowning, thieves with tar and feathers, and brawlers with ducking—while uniting his host with experienced Knights Templar and Hospitaller guides.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "nature of the English crusading army → who",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "English crusading army",
+                    "gloss": "National recruitment uniting earls, archers, miners, coastal sailors, and camp women in 1190. Turned England’s 1190 expedition into a combined-arms force sailing east aboard over a hundred ships.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "nature of the English crusading army",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "English crusading army",
+                        "gloss": "nature of the English crusading army"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "who they were: Turned England’s 1190",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "who they were",
+                        "gloss": "who they were: Turned England’s 1190"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Crusader Motives Across English Ranks",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "why they went",
+                    "gloss": "Faith in papal indulgences alongside feudal lordship, paused debt interest, and army wages. Moved barons, retainers, and ordinary sailors to march east for salvation, silver pay, and glory.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "why they went: Faith in papal indulgences",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "why they went",
+                        "gloss": "why they went: Faith in papal indulgences"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "religious salvation: Moved barons",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "why they went",
+                        "gloss": "religious salvation: Moved barons"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Costs, Military Discipline & Templars",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Knights Templar",
+                    "gloss": "Richard’s strict Chinon naval laws paired with veteran Knights Templar and Hospitaller warriors. Kept thousands of soldiers disciplined at sea and well supplied before fighting Saladin.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "military discipline: Richard’s strict",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Knights Templar",
+                        "gloss": "military discipline: Richard’s strict"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Knights Templar: Kept thousands of soldiers",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Knights Templar",
+                        "gloss": "Knights Templar: Kept thousands of soldiers"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2 Richard and the Third Crusade",
+            "dateChip": "1189–1192",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Saladin",
+            "q2Chain": "Immediate Causes & Richa → Acre Captured & Quarrel → Military Victory at",
+            "gloss": "Richard and the Third Crusade: Immediate causes of the Third Crusade; Richard’s motives for involvement in the Third Crusade; Richard’s quarrel with Philip II; Richard’s military victories at Acre & Arsuf; Failure to recapture Jerusalem",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Immediate Causes & Richard’s Motives &",
+                "dateChip": "1187–1191",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Saladin",
+                "gloss": "Saladin’s 1187 crushing defeat of the Crusaders at Hattin and capture of Jerusalem formed the immediate causes, while Richard’s motives combined genuine devotion, knightly thirst for glory, family ties to Jerusalem, and political pride beside rival Philip II. Richard quarrelled bitterly with Philip II over Richard jilting Philip’s sister Alice for Berengaria, disputing who ruled Jerusalem and Cyprus, and outshining French miners—causing Philip to sail home days after their combined assault captured Acre in July 1191.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "immediate causes → Richard’s motives",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "immediate causes",
+                    "gloss": "Conquest of Cyprus, giving crusaders a vital permanent island supply base. Turned Richard into the first European ruler to take the cross and secured rich food stores for Acre.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "immediate causes: Conquest of Cyprus",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "immediate causes",
+                        "gloss": "immediate causes: Conquest of Cyprus"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Richard’s motives: Turned Richard into the",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Saladin",
+                        "gloss": "Richard’s motives: Turned Richard into the"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Acre Captured & Quarrel with Philip II",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "quarrel with Philip II",
+                    "gloss": "Philip’s Early Departure, weakening crusader manpower to plot in France. Won Outremer’s prime harbour yet left Richard outnumbered and dangerously exposed back in Normandy.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "quarrel with Philip II: Philip’s Early",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "quarrel with Philip II",
+                        "gloss": "quarrel with Philip II: Philip’s Early"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Acre: Won Outremer’s prime harbour yet left",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Acre",
+                        "gloss": "Acre: Won Outremer’s prime harbour yet left"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Military Victory at Arsuf to Jaffa &",
+                "dateChip": "7 Sept 1191",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Saladin",
+                "gloss": "Marching south alongside supply ships, Richard protected troops with padded felt armour and strict formation until Hospitallers charged prematurely on 7 September 1191—whereupon Richard led a ferocious heavy cavalry counter-charge that shattered Saladin’s forces. Despite twice reaching twelve miles from Jerusalem, Richard failed to recapture Jerusalem because winter storms ruined supplies, Saladin poisoned rural wells and reinforced walls, Templars warned the army could not hold the city once pilgrims went home, and urgent letters warned John was plotting in England. After Richard’s daring sea-rescue of Jaffa in August 1192, the Treaty of Jaffa agreed a three-year truce letting Christian pilgrims enter Jerusalem unarmed while leaving Crusader rule safely anchored along the coast from Tyre to Jaffa.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "military victories at Acre and Arsuf →",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Arsuf",
+                    "gloss": "Arsuf Counter-Charge, breaking Saladin’s myth of invincibility. Opened Jaffa port cleanly yet failed to destroy Saladin’s field army permanently.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "military victories at Acre and Arsuf: Arsuf",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Arsuf",
+                        "gloss": "military victories at Acre and Arsuf: Arsuf"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "discipline: Opened Jaffa port cleanly yet",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Arsuf",
+                        "gloss": "discipline: Opened Jaffa port cleanly yet"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Why Richard Failed to Recapture Jerusalem",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "failure to recapture Jerusalem",
+                    "gloss": "Poisoned wells, rotted supplies, winter rain, and Templar warnings at Beit Nuba near Jerusalem. Forced Richard to order a retreat from Jerusalem despite outfighting Saladin on the coast.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "failure to recapture Jerusalem: Poisoned",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "failure to recapture Jerusalem",
+                        "gloss": "failure to recapture Jerusalem: Poisoned"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "winter rains: Forced Richard to order a",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "failure to recapture Jerusalem",
+                        "gloss": "winter rains: Forced Richard to order a"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Jaffa & the Three-Year Truce with Saladin",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Treaty of Jaffa",
+                    "gloss": "Mutual Exhaustion & Peace of Jaffa, granting pilgrim access while Saladin kept Jerusalem. Ended the Third Crusade peacefully with Christian towns clinging to the coast for another century.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Treaty of Jaffa: Mutual Exhaustion & Peace",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Jaffa & the Three-Year Truce with Saladin",
+                        "gloss": "Treaty of Jaffa: Mutual Exhaustion & Peace"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Saladin mutual respect: Ended the Third",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Jaffa & the Three-Year Truce with Saladin",
+                        "gloss": "Saladin mutual respect: Ended the Third"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "3 Aftermath of the crusade",
+            "dateChip": "1192–1194",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Aquileia",
+            "q2Chain": "Richard’s Return from → Richard’s Capture Near → The Colossal 150,000-Mar",
+            "gloss": "Aftermath of the crusade: Richard’s return from the Holy Land; Richard’s capture, the ransom & its burden on England",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Richard’s Return from the Holy Land &",
+                "dateChip": "Oct–Dec 1192",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Aquileia",
+                "gloss": "Unable to land safely in southern France because Philip II and local counts planned to ambush him, Richard’s storm-battered ship wrecked in the Adriatic, forcing him to travel overland in winter disguised as a pilgrim merchant. Because Richard’s servant flashed gold bezants and costly gloves in an inn near Vienna—and Richard bore an unforgettable grudge from insulting Duke Leopold’s banner at Acre—Austrian guards seized him on 21 December 1192 before selling him to Emperor Henry VI.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "return from the Holy Land → shipwreck",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "return from the Holy Land",
+                    "gloss": "Philip II plotting at Marseille while an Adriatic shipwreck forced Richard overland in disguise through Austria. Left England’s disguised king creeping through winter snow straight into Austrian territory ruled by an enemy.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "return from the Holy Land: Philip II",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "return from the Holy Land",
+                        "gloss": "return from the Holy Land: Philip II"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "shipwreck: Left England’s disguised king",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "return from the Holy Land",
+                        "gloss": "shipwreck: Left England’s disguised king"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Richard’s Capture Near Vienna",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Richard’s capture",
+                    "gloss": "Recognised Golden Coins & Ring, delivering Richard into Duke Leopold’s Austrian dungeon. Handed Europe’s mightiest crusading king over to Holy Roman Emperor Henry VI for ransom.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Richard’s capture: Recognised Golden Coins",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Richard’s capture",
+                        "gloss": "Richard’s capture: Recognised Golden Coins"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Leopold V: Handed Europe’s mightiest",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Emperor Henry VI",
+                        "gloss": "Leopold V: Handed Europe’s mightiest"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "The Colossal 150,000-Mark Ransom to",
+                "dateChip": "1193–1194",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Aquileia",
+                "gloss": "Emperor Henry VI set Richard’s ransom at an astronomical 150,000 silver marks (around £100,000—equal to two full years of royal revenue), plus 200 noble hostages and Richard performing humiliating homage to hold England from the Empire. Hubert Walter and Eleanor of Aquitaine imposed a staggering burden on England: a 25% tax on every layman’s goods and income, 20-shilling knight scutage, one year’s Cistercian abbey wool clip, melted church silver chalices, and heavy Jewish and town tallages. Released in February 1194 once Eleanor delivered the bulk of the silver, Richard landed at Sandwich, swiftly besieged Prince John’s rebel garrison at Nottingham Castle, pardoned John contemptuously as a child, and held a grand second crown-wearing at Winchester before sailing back to defend Normandy.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "ransom → 150,000 marks",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "ransom",
+                    "gloss": "Emperor’s Price, equating to roughly £100,000 or two full years of Crown revenue. Tested the efficiency of English government and Queen Eleanor’s determination to raise cash fast.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "ransom: Emperor’s Price",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "ransom",
+                        "gloss": "ransom: Emperor’s Price"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "150,000 marks: Tested the efficiency of",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "ransom",
+                        "gloss": "150,000 marks: Tested the efficiency of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "The Heavy Burden on England",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "burden on England",
+                    "gloss": "Nationwide Silver Drive, stripping church chalices, sheep clips, and a quarter of incomes. Drained precious silver from villages and monasteries alike, proving England’s treasury unmatched efficiency.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "burden on England: Nationwide Silver Drive",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "burden on England",
+                        "gloss": "burden on England: Nationwide Silver Drive"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "25% income tax: Drained precious silver",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Rievaulx",
+                        "gloss": "25% income tax: Drained precious silver"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Release, Crushing John & Second Crown",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "1194 release",
+                    "gloss": "Return & Forgiveness of John, ending civil revolt before marching straight back to Normandy. Left England drained of silver yet loyal once Richard swiftly crushed John’s garrisons.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "1194 release: Return & Forgiveness of John",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Release, Crushing John & Second Crown",
+                        "gloss": "1194 release: Return & Forgiveness of John"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Prince John revolt: Left England drained of",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Release, Crushing John & Second Crown",
+                        "gloss": "Prince John revolt: Left England drained of"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "4 Richard, John and the loss of",
+            "dateChip": "1194–1204",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Treaty of Le Goulet",
+            "q2Chain": "Competing Aims: Richard → Chateau Gaillard: Cost → Strategic Importance of",
+            "gloss": "Richard, John and the loss of Normandy: Competing aims of Richard & John & Philip II in Normandy; Richard & Chateau Gaillard: its cost & importance; John & the fall of Chateau Gaillard; the loss of Normandy 1204",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "Competing Aims: Richard, John & Philip",
+                "dateChip": "1194–1200",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Treaty of Le Goulet",
+                "gloss": "Philip II aimed to expel the Plantagenets and take Normandy’s rich ports and Seine trade; Richard aimed to hold every ancestral castle by relentless war; and John aimed initially to buy uneasy peace through the 1200 Treaty of Le Goulet. Ignoring Archbishop of Rouen protests, Richard built Chateau Gaillard beside the Seine at Les Andelys in just two years (1196–98) for roughly £12,000—employing curved concentric stone walls, machicolations, and river chains to defeat mining and siege towers.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "competing aims → Richard and John and Philip",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "competing aims",
+                    "gloss": "Capetian Drive to the Sea, challenging Plantagenet encirclement of Paris. Made the narrow Seine valley between Paris and Rouen Europe’s hottest medieval battleground.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "competing aims: Capetian Drive to the Sea",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "competing aims",
+                        "gloss": "competing aims: Capetian Drive to the Sea"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Richard and John and Philip II in Normandy",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Philip II",
+                        "gloss": "Richard and John and Philip II in Normandy"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Chateau Gaillard: Cost & Engineering",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Chateau Gaillard",
+                    "gloss": "Spending twelve thousand pounds at Les Andelys on curved stone walls and overhanging galleries. Made Chateau Gaillard a costly engineering masterpiece built in two years to block siege miners.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Richard and Chateau Gaillard: Spending",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Chateau Gaillard",
+                        "gloss": "Richard and Chateau Gaillard: Spending"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "cost: Made Chateau Gaillard a costly",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Richard and Chateau Gaillard",
+                        "gloss": "cost: Made Chateau Gaillard a costly"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Strategic Importance of Chateau",
+                "dateChip": "1198–1203",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Treaty of Le Goulet",
+                "gloss": "Chateau Gaillard’s importance lay in blocking Philip II’s only direct river and road invasion path down the Seine toward Rouen—Normandy’s capital—while serving simultaneously as Richard’s forward supply base to strike toward Paris. After an uncoordinated two-pronged relief raid ordered by John failed in late 1203, Philip II built siege towers, drained river defences, starved starving townsfolk, and broke in through an unguarded chapel-latrine chute on 6 March 1204. Normandy fell in June 1204 because Philip II commanded richer French taxes, Arthur’s murder shattered Norman barons’ loyalty, and John retreated to England—costing John his continental revenues and trapping him inside England chasing costly reconquest plans.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Chateau Gaillard importance → Rouen",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Chateau Gaillard’s importance",
+                    "gloss": "Seine River Blockade, sealing Normandy’s rich capital Rouen from French river barges. Held the entire Anglo-Norman duchy secure so long as determined armies manned its river approaches.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Chateau Gaillard importance: Seine River",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Chateau Gaillard’s importance",
+                        "gloss": "Chateau Gaillard importance: Seine River"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Rouen: Held the entire Anglo-Norman duchy",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Roger de Lacy",
+                        "gloss": "Rouen: Held the entire Anglo-Norman duchy"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "John & the Fall of Chateau Gaillard",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "John and the fall of Chateau Gaillard",
+                    "gloss": "King John sailing to England while French climbers scaled a chapel latrine chute in March 1204. Left French climbers lowering the drawbridge and capturing gallant Roger de Lacy inside Chateau Gaillard.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "John and the fall of Chateau Gaillard: King",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "John and the fall of Chateau Gaillard",
+                        "gloss": "John and the fall of Chateau Gaillard: King"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "1203–04 siege: Left French climbers",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "John and the fall of Chateau Gaillard",
+                        "gloss": "1203–04 siege: Left French climbers"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Why Normandy Fell & Its Consequences",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "loss of Normandy",
+                    "gloss": "Surrender of Rouen, ending 138 years of Anglo-Norman union. Confined John inside England and created the toxic tax-and-distrust spiral leading directly to 1215.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "loss of Normandy: Surrender of Rouen",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "loss of Normandy",
+                        "gloss": "loss of Normandy: Surrender of Rouen"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Softsword: Confined John inside England and",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "loss of Normandy",
+                        "gloss": "Softsword: Confined John inside England and"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#92400e",
+        "label": "KT3: John Downfall 1205–16",
+        "dateChip": "1205–16",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Magna Carta",
+        "gloss": "Key topic 3: King John’s downfall, 1205–16 — The dispute with the Papacy: Causes of the dispute; The Interdict & its impact on everyday life; Significance: reconciliation between John & Innocent III | Worsening relations with the barons: Growing financial impositions to raise money for war with France: taxation & ‘fines’; John’s use of arbitrary power; plot of 1212; Impact of the failure to regain Normandy in 1214; Rebellion of 1215: Northampton, Lincoln, the march on London | Magna Carta and the First Barons’ War: Runnymede: the motives of John & the barons & the main provisions of Magna Carta; Causes of outbreak of the First Baron’s War; The siege & taking of Rochester; the invasion of Prince Louis | England in 1216: Condition of England at the time of John’s death; Problem of the succession; William Marshal as Protector",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "1 The dispute with the Papacy",
+            "dateChip": "1205–1213",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Papacy",
+            "q2Chain": "Causes of the Canterbury → The Papal Interdict → John Strikes Back &",
+            "gloss": "The dispute with the Papacy: Causes of the dispute; The Interdict & its impact on everyday life; Significance: reconciliation between John & Innocent III",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Causes of the Canterbury Dispute & The",
+                "dateChip": "1205–1207",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Papacy",
+                "gloss": "After Hubert Walter died in 1205, Canterbury monks elected Reginald in secret while John pushed John de Gray; Pope Innocent III rejected both men and chose English scholar Stephen Langton in 1207, which John furiously refused. During the Interdict, parish church bells fell silent, regular Mass and public weddings stopped, and the dead could not be buried in consecrated churchyards—leaving ordinary families terrified for their souls.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "dispute with the Papacy → Stephen Langton",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "dispute",
+                    "gloss": "Death of Archbishop Hubert Walter in July 1205, sparking rival elections at Canterbury. Turned a local church election into a head-on clash over who ruled English bishops.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "dispute with the Papacy: Death of",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "dispute",
+                        "gloss": "dispute with the Papacy: Death of"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Stephen Langton: Turned a local church",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Stephen Langton",
+                        "gloss": "Stephen Langton: Turned a local church"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "The Papal Interdict Falls on England",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Pope Innocent III",
+                    "gloss": "John’s refusal to admit Stephen Langton after repeated papal warnings. Silenced church bells across the realm to turn anxious English Christians against their king.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Interdict: John’s refusal to admit Stephen",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Pope Innocent III",
+                        "gloss": "Interdict: John’s refusal to admit Stephen"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "implications for everyday life: Silenced",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Interdict",
+                        "gloss": "implications for everyday life: Silenced"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "John Strikes Back & Excommunication to",
+                "dateChip": "1208–1211",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Papacy",
+                "gloss": "John confiscated estates belonging to bishops who obeyed the Interdict—raising roughly £100,000 from vacant sees—ignored his 1209 excommunication, and even suppressed Welsh and Irish rebellions while Rome’s bishops sat in exile. By 1213 John faced baronial plots at home and a papal-backed French invasion fleet under Philip II, so he accepted Stephen Langton, promised church compensation, and knelt to Papal Legate Pandulf as Rome’s feudal vassal. Reconciliation instantly blocked Philip II’s 1213 invasion and later obliged Innocent III to annul Magna Carta and excommunicate English rebels—though proud chroniclers mocked John as Rome’s rent-paying servant.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "excommunication → royal confiscations",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "excommunication",
+                    "gloss": "Bishops proclaiming the Interdict before fleeing abroad to France. Poured over £100,000 of confiscated church rents straight into John’s war treasury.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "excommunication: Bishops proclaiming the",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "John Strikes Back & Excommunication",
+                        "gloss": "excommunication: Bishops proclaiming the"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "royal confiscations: Poured over £100",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "John Strikes Back & Excommunication",
+                        "gloss": "royal confiscations: Poured over £100"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Reconciliation at Dover",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "King Philip II",
+                    "gloss": "Innocent III threatening deposition and backing Philip II’s French invasion plan. Swapped bitter papal hostility for Rome’s mighty diplomatic shield just as barons plotted revolt.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "reconciliation with Innocent III: Innocent",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "King Philip II",
+                        "gloss": "reconciliation with Innocent III: Innocent"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Pandulf: Swapped bitter papal hostility for",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Pandulf",
+                        "gloss": "Pandulf: Swapped bitter papal hostility for"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Significance of the Papal Settlement",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "significance of reconciliation",
+                    "gloss": "Innocent III commanding Philip II to halt his French invasion fleet. Won John Rome’s decisive backing against Philip II and rebellious barons alike.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "significance of reconciliation: Innocent",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "significance of reconciliation",
+                        "gloss": "significance of reconciliation: Innocent"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "papal overlord: Won John Rome’s decisive",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "significance of reconciliation",
+                        "gloss": "papal overlord: Won John Rome’s decisive"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "2 Worsening relations with the barons",
+            "dateChip": "1204–1215",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Scutage",
+            "q2Chain": "Financial Impositions & → John’s Arbitrary Power → The Plot of 1212",
+            "gloss": "Worsening relations with the barons: Growing financial impositions to raise money for war with France: taxation & ‘fines’; John’s use of arbitrary power; plot of 1212; Impact of the failure to regain Normandy in 1214; Rebellion of 1215: Northampton, Lincoln, the march on London",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Financial Impositions & Crushing Fines",
+                "dateChip": "1204–1214",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Scutage",
+                "gloss": "Stuck inside England after 1204, John demanded eleven scutages, huge inheritance reliefs such as Geoffrey de Mandeville’s 20,000 marks, and massive court fines—pushing indebted barons close to ruin. John ruled through arbitrary power: seizing barons’ castles without trial, taking their children as hostages, promoting hated foreign favourites like Peter des Roches, and starving William de Braose’s wife and son in 1210.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "financial impositions → fines",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "financial impositions",
+                    "gloss": "Eleven heavy scutages and massive inheritance reliefs to fund Norman reconquest plans. Drained noble estates across England while offering zero battlefield victories in return.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "financial impositions: Eleven heavy",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "financial impositions",
+                        "gloss": "financial impositions: Eleven heavy"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "fines: Drained noble estates across England",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "taxation",
+                        "gloss": "fines: Drained noble estates across England"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "John’s Arbitrary Power & Suspicion",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "John’s arbitrary power",
+                    "gloss": "John demanding nobles’ sons as hostages and starving Maud de Braose to death. Convinced nobles that law no longer protected their castles, families, or lives.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "arbitrary power: John demanding nobles’",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "John’s arbitrary power",
+                        "gloss": "arbitrary power: John demanding nobles’"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Poitevin favourites: Convinced nobles that",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "John’s arbitrary power",
+                        "gloss": "Poitevin favourites: Convinced nobles that"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "The Plot of 1212 to From Tax Strike to",
+                "dateChip": "Summer 1212",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Scutage",
+                "gloss": "During John’s 1212 Welsh campaign, Robert FitzWalter and northern baron Eustace de Vesci secretly plotted to murder him or hand him to the Welsh; tipped off, John cancelled the campaign, hanged Welsh hostages, and forced both leaders into exile. John spent ten years of English taxes hiring German and Flemish allies for a pincer attack on France, yet after John fled Poitou and Philip II smashed Otto IV at Bouvines in July 1214, angry English barons refused his new scutage and armed for revolt. Returning defeated in October 1214, John demanded a massive three-mark scutage; northern and eastern barons flatly refused, formed the ‘Army of God’ under Robert FitzWalter, renounced feudal homage, and entered London in May 1215.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "plot of 1212 → Robert FitzWalter",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "plot of 1212",
+                    "gloss": "John ordering barons to muster at Nottingham for a Welsh punitive campaign. Revealed for the first time that discontent had turned into active treason to kill the king.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "plot of 1212: John ordering barons to",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "plot of 1212",
+                        "gloss": "plot of 1212: John ordering barons to"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Robert FitzWalter: Revealed for the first",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Robert FitzWalter",
+                        "gloss": "Robert FitzWalter: Revealed for the first"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Failure to Regain Normandy & Bouvines",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Battle of Bouvines",
+                    "gloss": "John’s Poitou army retreating at La Roche-aux-Moines and Philip II crushing John’s allies at Bouvines. Left John militarily humiliated, bankrupt, and defenceless against northern barons refusing to pay again.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "failure to regain Normandy in 1214: John’s",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Bouvines",
+                        "gloss": "failure to regain Normandy in 1214: John’s"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Battle of Bouvines: Left John militarily",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Bouvines",
+                        "gloss": "Battle of Bouvines: Left John militarily"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "From Tax Strike to Armed Revolt",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "three-mark scutage",
+                    "gloss": "John demanding a heavy three-mark scutage from stay-at-home English barons. Turned scattered noble resentment into an organised rebel army occupying London by May 1215.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "three-mark scutage: John demanding a heavy",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "From Tax Strike to Armed Revolt",
+                        "gloss": "three-mark scutage: John demanding a heavy"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Army of God: Turned scattered noble",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "From Tax Strike to Armed Revolt",
+                        "gloss": "Army of God: Turned scattered noble"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3 Magna Carta and the First Barons’",
+            "dateChip": "1215–1216",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Northampton",
+            "q2Chain": "Northampton, Lincoln & → Runnymede: Reasons for → Key Provisions of Magna",
+            "gloss": "Magna Carta and the First Barons’ War: Runnymede: the motives of John & the barons & the main provisions of Magna Carta; Causes of outbreak of the First Baron’s War; The siege & taking of Rochester; the invasion of Prince Louis",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Northampton, Lincoln & the March on",
+                "dateChip": "May–June 1215",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Northampton",
+                "gloss": "In May 1215 rebels failed to take Northampton Castle, yet quickly captured Lincoln before secretly winning London’s merchant gates on 17 May—cutting royal tax cash and forcing John onto Runnymede meadow. Rebels sought written curbs on arbitrary fines, scutages, and justice without trial, while isolated John sealed the charter on 15 June 1215 purely to regain London and buy time until Pope Innocent III annulled it.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Northampton → Lincoln",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Northampton",
+                    "gloss": "Barons renouncing homage and seizing Lincoln before marching south on London. Stripped John of England’s richest city and forced him to negotiate at Runnymede.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Northampton: Barons renouncing homage and",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Northampton",
+                        "gloss": "Northampton: Barons renouncing homage and"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Lincoln: Stripped John of England’s richest",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Lincoln",
+                        "gloss": "Lincoln: Stripped John of England’s richest"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Runnymede: Reasons for Magna Carta",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Stephen Langton",
+                    "gloss": "Royal loss of London making immediate military crushing of rebels impossible. Bought John precious breathing space while Stephen Langton sought lasting written law.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "reasons for Magna Carta: Royal loss of",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "Stephen Langton",
+                        "gloss": "reasons for Magna Carta: Royal loss of"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Articles of the Barons: Bought John",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "reasons for Magna Carta",
+                        "gloss": "Articles of the Barons: Bought John"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Key Provisions of Magna Carta to Prince",
+                "dateChip": "June 1215",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Northampton",
+                "gloss": "Magna Carta protected Church freedom, capped feudal reliefs at £100, banned scutage without common counsel, guaranteed freemen justice and trial by peers (Clauses 39–40), expelled foreign captains, and let twenty-five barons seize royal castles if John broke his word. By August 1215, Innocent III annulled Magna Carta as coerced; as the First Barons’ War erupted, rebels seized Rochester Castle on the London road, only for John’s miners to collapse its corner tower in November after burning forty pigs’ fat underneath. Outnumbered after Rochester’s fall and John’s brutal winter ravaging, rebels offered England’s crown to France’s Prince Louis; landing unopposed in May 1216, Louis captured Winchester and two-thirds of English barons while Dover held out.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "key provisions of Magna Carta → Clause 39",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "key provisions of Magna Carta",
+                    "gloss": "Codifying sixty-three clauses curbing Crown abuses over tax, law, and enforcement. Placed even the King of England formally beneath the law of the land for the first time.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "key provisions of Magna Carta: Codifying",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "key provisions of Magna Carta",
+                        "gloss": "key provisions of Magna Carta: Codifying"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Clause 39: Placed even the King of England",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "key provisions of Magna Carta",
+                        "gloss": "Clause 39: Placed even the King of England"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "First Barons’ War & the Siege of Rochester",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "First Baron’s War",
+                    "gloss": "Pope Innocent III’s annulment bull arriving alongside John’s hired Flemish mercenaries. Shattered the Runnymede truce and showcased John’s brutal skill at siege warfare.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "outbreak of the Barons’ War: Pope Innocent",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "First Baron’s War",
+                        "gloss": "outbreak of the Barons’ War: Pope Innocent"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "siege and taking of Rochester: Shattered",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "siege",
+                        "gloss": "siege and taking of Rochester: Shattered"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Prince Louis’s French Invasion",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "invasion of Prince Louis",
+                    "gloss": "Desperate rebels offering England’s throne to Philip II’s eldest son after Rochester fell. Plunged England into an international dynastic war as over half the realm joined Louis.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "invasion of Prince Louis: Desperate rebels",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "invasion of Prince Louis",
+                        "gloss": "invasion of Prince Louis: Desperate rebels"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Barons’ War: Plunged England into an",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "invasion of Prince Louis",
+                        "gloss": "Barons’ War: Plunged England into an"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "4 England in 1216",
+            "dateChip": "October–November 1216",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "The Wash",
+            "q2Chain": "The Condition of England → John’s Death & Retreat → Hastily Crowning Young",
+            "gloss": "England in 1216: Condition of England at the time of John’s death; Problem of the succession; William Marshal as Protector",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "The Condition of England & Problem of",
+                "dateChip": "Autumn 1216",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "The Wash",
+                "gloss": "By October 1216 England was split by civil war: French Prince Louis held London and rich eastern shires while loyal castles clung on in the west, and John’s nine-year-old heir Henry looked impossibly young to survive. After crossing the tidal Wash near King’s Lynn—where rising water swallowed royal packhorses and treasure—sick John caught severe dysentery and died at Newark Castle on 18–19 October 1216, removing the target of baronial hatred overnight.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "condition of England → problem of the",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "condition of England",
+                    "gloss": "French forces occupying London and eastern counties while John lost treasure in the Wash. Left England shattered by civil war just as royal luggage sank in the Wash.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "condition of England: French forces",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "condition of England",
+                        "gloss": "condition of England: French forces"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "problem of the succession: Left England",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Prince Louis",
+                        "gloss": "problem of the succession: Left England"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "John’s Death & Retreat from the Wash",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Newark Castle",
+                    "gloss": "High tide flooding the King’s baggage wagons across the Wash before dysentery struck. Removed the despised king personally, ironically destroying Prince Louis’s biggest excuse for rebellion.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "John’s death: High tide flooding the King’s",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Newark Castle",
+                        "gloss": "John’s death: High tide flooding the King’s"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Newark Castle: Removed the despised king",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "John’s death",
+                        "gloss": "Newark Castle: Removed the despised king"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Hastily Crowning Young Henry III at",
+                "dateChip": "28 October 1216",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "The Wash",
+                "gloss": "With rebel London holding Westminster Abbey and crown jewels lost, royalists rushed nine-year-old Henry to Gloucester Cathedral on 28 October 1216, crowned him with his mother’s gold circlet before Papal Legate Guala, and tied his throne straight to Rome. Though nearly seventy, veteran knight William Marshal stepped forward as Rector (Protector) of the boy-king and kingdom, united rival loyalists, and smartly reissued a revised Magna Carta at Bristol in November 1216 to peel English rebels away from Prince Louis. Marshal’s 1216 Magna Carta reissue sparked rebel desertions back to Henry III; after heroic sheriff Nicola de la Haye held Lincoln Castle, Marshal’s royalists crushed rebels at Lincoln (May 1217) and sank French reinforcements off Sandwich, forcing Louis home.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "succession → Gloucester Abbey",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Gloucester Abbey",
+                    "gloss": "Need to crown a lawful English king immediately before Prince Louis claimed the throne. Established a consecrated Christian boy-king whose rights Rome and English law stood sworn to defend.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "succession: Need to crown a lawful English",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Gloucester Abbey",
+                        "gloss": "succession: Need to crown a lawful English"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Gloucester Abbey: Established a consecrated",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Henry III",
+                        "gloss": "Gloucester Abbey: Established a consecrated"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "William Marshal as Protector & the Bristol",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "William Marshal",
+                    "gloss": "Elderly William Marshal becoming Rector and reissuing Magna Carta at Bristol in November 1216. Used Henry III’s Bristol Magna Carta reissue to split English barons away from Prince Louis.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "William Marshal: Elderly William Marshal",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "William Marshal",
+                        "gloss": "William Marshal: Elderly William Marshal"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Protector: Used Henry III’s Bristol Magna",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Protector",
+                        "gloss": "Protector: Used Henry III’s Bristol Magna"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Crushing the Invasion & Restoring the Crown",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "Nicola de la Haye",
+                    "gloss": "English rebels deserting Louis after Marshal’s Bristol charter and royalist relief marches. Turned near-certain French conquest into triumphant recovery for Henry III and the Magna Carta settlement.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "invasion defeated: English rebels deserting",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Nicola de la Haye",
+                        "gloss": "invasion defeated: English rebels deserting"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "William Marshal: Turned near-certain French",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "William Marshal",
+                        "gloss": "William Marshal: Turned near-certain French"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

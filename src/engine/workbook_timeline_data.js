@@ -2888,6 +2888,272 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk."
     }
   ],
+  "richard_and_john": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (1189–1216)",
+      "date": "1189–1216",
+      "title": "The Feudal System & Role of the Church, 1189–1216",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Feudal System & Role of the Church on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Feudal Hierarchy & Homage",
+        "📌 Knight Service & Labour Service",
+        "📌 Forfeiture & the Role of the Church"
+      ],
+      "conceptTitle": "The Feudal System & Role of the Church",
+      "branches": [
+        { "label": "Structure", "value": "The Feudal Hierarchy & Homage" },
+        { "label": "Obligations", "value": "Knight Service & Labour Service" },
+        { "label": "Authority", "value": "Role & Influence of the Church" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Feudal Duties on the left and Church Influence on the right for KT 1.1."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (1189–1203)",
+      "date": "1189–1203",
+      "title": "Kingship, Richard I & King John’s Succession, 1189–1203",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?",
+      "sketchPrompt": "Compare Richard I’s 1189 claim and character against John’s 1199 coup and Arthur’s disappearance on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Nature of Medieval Kingship & Oath",
+        "📌 Richard I’s Character & Absence",
+        "📌 John’s Disputed Claim & Prince Arthur"
+      ],
+      "conceptTitle": "Kingship, Richard I & John’s Succession",
+      "branches": [
+        { "label": "Ideal", "value": "Anointing & Coronation Oath" },
+        { "label": "Contrast", "value": "Richard’s Chivalry vs Military Absences" },
+        { "label": "Crisis", "value": "John’s Coup & Murder of Arthur (1203)" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Royal Legitimacy and Character contrasts for KT 1.2."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (1189–1216)",
+      "date": "1189–1216",
+      "title": "Royal Government, Sheriffs & Crown Finances, 1189–1216",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Richard’s absence and John’s presence shape royal government and Crown revenues?",
+      "sketchPrompt": "Map Hubert Walter’s regency, sheriffs, feudal incidents, scutage, and the 1207 tax on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Longchamp vs Hubert Walter in 1190s",
+        "📌 Sheriffs, Exchequer & Royal Demesne",
+        "📌 Feudal Incidents, Scutage & 1207 Tax"
+      ],
+      "conceptTitle": "Royal Government & Crown Finances",
+      "branches": [
+        { "label": "Governance", "value": "Justiciars in Absence vs John’s Eyres" },
+        { "label": "Machinery", "value": "Sheriffs, Exchequer & Royal Demesne" },
+        { "label": "Revenues", "value": "Scutage, Reliefs & 1207 Moveables Tax" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Royal Administration and Fiscal Pressures for KT 1.3."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (1189–1216)",
+      "date": "1189–1216",
+      "title": "Countryside, Towns & Jews in Medieval England, 1189–1216",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?",
+      "sketchPrompt": "Branch out manor life, chartered towns, 1189–90 pogroms, and tallage taxes on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Rural Agriculture vs Chartered Towns",
+        "📌 Jewish Legal Status & Money-Lending",
+        "📌 1189–90 Pogroms & Royal Exploitation"
+      ],
+      "conceptTitle": "Countryside, Towns & English Jewry",
+      "branches": [
+        { "label": "Society", "value": "Open-Field Farming vs Merchant Guilds" },
+        { "label": "Persecution", "value": "Antisemitism & 1189–90 York Pogrom" },
+        { "label": "Crown", "value": "Archae Registries & 1210 Bristol Tallage" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Social Contrasts and Antisemitism for KT 1.4."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (1187–90)",
+      "date": "1187–90",
+      "title": "The Concept of Crusade & England’s Crusading Army, 1187–90",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?",
+      "sketchPrompt": "Map crusade indulgences, the Saladin Tithe, military orders, and Richard’s diverse army on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Concept of Crusade & Indulgence",
+        "📌 Attitudes in England & Saladin Tithe",
+        "📌 Army Ranks, Motives & Templars"
+      ],
+      "conceptTitle": "The Concept of Crusade & English Army",
+      "branches": [
+        { "label": "Belief", "value": "Armed Pilgrimage & Full Indulgence" },
+        { "label": "Finance", "value": "Baldwin’s Preaching & Saladin Tithe" },
+        { "label": "Forces", "value": "Nobles, Crossbowmen, Miners & Templars" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Crusading Ideology and Army Composition for KT 2.1."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (1189–92)",
+      "date": "1189–92",
+      "title": "Richard I, Saladin & the Third Crusade, 1189–92",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
+      "sketchPrompt": "Trace the Third Crusade from Sicily and Cyprus through Acre and Arsuf to the stalemate before Jerusalem on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Fall of Acre & Quarrels with Rivals",
+        "📌 Battle of Arsuf Victory (Sept 1191)",
+        "📌 Supply Lines & 1192 Treaty of Jaffa"
+      ],
+      "conceptTitle": "Richard I, Saladin & the Third Crusade",
+      "branches": [
+        { "label": "Victories", "value": "Siege of Acre & Battle of Arsuf" },
+        { "label": "Limits", "value": "Scorched Earth & Vulnerable Supply Lines" },
+        { "label": "Outcome", "value": "Treaty of Jaffa (Sept 1192)" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Military Successes and Strategic Limits for KT 2.2."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (1192–94)",
+      "date": "1192–94",
+      "title": "Richard’s Capture, 150,000-Mark Ransom & Aftermath, 1192–94",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?",
+      "sketchPrompt": "Branch out Richard’s Vienna arrest, the 150,000-mark ransom, Eleanor’s collection, and John’s defeat on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Shipwreck & Capture by Leopold (1192)",
+        "📌 150,000 Marks Demanded by Henry VI",
+        "📌 Heavy Burden, Forgiving John & 1194 Crown"
+      ],
+      "conceptTitle": "Capture, 150,000-Mark Ransom & Aftermath",
+      "branches": [
+        { "label": "Capture", "value": "Adriatic Storm & Arrest at Erdberg" },
+        { "label": "Burden", "value": "25% Income Tax, Wool & Church Plate" },
+        { "label": "Return", "value": "John’s Revolt Crushed & Winchester 1194" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Diplomatic Causes and Domestic Tax Strain for KT 2.3."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (1194–1204)",
+      "date": "1194–1204",
+      "title": "Richard, John, Chateau Gaillard & the Loss of Normandy, 1194–1204",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?",
+      "sketchPrompt": "Map Chateau Gaillard’s Seine defences, John’s mistakes, Arthur’s death, and Philip II’s 1204 conquest on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Engineering of Chateau Gaillard",
+        "📌 Treaty of Le Goulet & Lusignan Feud",
+        "📌 March 1204 Siege & French Victory"
+      ],
+      "conceptTitle": "Chateau Gaillard & Loss of Normandy",
+      "branches": [
+        { "label": "Fortress", "value": "Concentric Curtain Walls on the Seine" },
+        { "label": "Errors", "value": "Isabella Marriage & Arthur’s Murder" },
+        { "label": "Collapse", "value": "Fall of Chateau Gaillard & Rouen (1204)" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Military Engineering and Political Collapse for KT 2.4."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (1205–13)",
+      "date": "1205–13",
+      "title": "King John, Pope Innocent III & the Interdict, 1205–13",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?",
+      "sketchPrompt": "Trace the Canterbury election dispute, 1208 Interdict, 1209 Excommunication, and 1213 submission at Dover on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Canterbury Election & Stephen Langton",
+        "📌 Papal Interdict (1208) & Church Wealth",
+        "📌 Excommunication & Dover Surrender (1213)"
+      ],
+      "conceptTitle": "King John, Pope Innocent III & Interdict",
+      "branches": [
+        { "label": "Dispute", "value": "Pope Appoints Langton Over John de Grey" },
+        { "label": "Crisis", "value": "Closed Churches, No Burials, Seized Sees" },
+        { "label": "Settlement", "value": "England Becomes Papal Fief (1213)" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Church-State Conflict and Impact on England for KT 3.1."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (1204–15)",
+      "date": "1204–15",
+      "title": "Worsening Relations, Financial Impositions & Rebellion, 1204–15",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did relations between King John and his barons collapse so catastrophically between 1204 and May 1215?",
+      "sketchPrompt": "Map extortionate scutage, Matilda de Braose’s fate, the 1212 plot, and the 1214 Battle of Bouvines defeat on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Eleven Scutages & Crushing Reliefs",
+        "📌 Arbitrary Power & the De Braose Family",
+        "📌 1212 Plot & Battle of Bouvines (1214)"
+      ],
+      "conceptTitle": "Financial Impositions & Baronial Revolt",
+      "branches": [
+        { "label": "Exactions", "value": "Scutage, Arbitrary Fines & Poitevins" },
+        { "label": "Fear", "value": "Starvation of Maud & William de Braose" },
+        { "label": "Trigger", "value": "Defeat at Bouvines (July 1214)" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Financial, Legal, and Military Drivers of Revolt for KT 3.2."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (1215–16)",
+      "date": "1215–16",
+      "title": "Magna Carta, Runnymede & the First Barons’ War, 1215–16",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
+      "sketchPrompt": "Branch out London’s capture, Runnymede Clauses 39–40 & 61, Pope Innocent III’s annulment, Rochester, and Prince Louis on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 London Opens Gates to Rebel Barons",
+        "📌 Magna Carta Clauses 39, 40 & 61",
+        "📌 Rochester Siege & Prince Louis’s Invasion"
+      ],
+      "conceptTitle": "Magna Carta & the First Barons’ War",
+      "branches": [
+        { "label": "Charter", "value": "Free Justice (c.39–40) & 25-Baron Council (c.61)" },
+        { "label": "Breakdown", "value": "Pope Annuls Charter; Rebels Invite Louis" },
+        { "label": "War", "value": "Rochester Mined; East England Invaded" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Magna Carta’s Clauses and Civil War Escalation for KT 3.3."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (1216–17)",
+      "date": "1216–17",
+      "title": "John’s Death, the 1216 Succession & William Marshal as Protector",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did John’s death change 1216, and how did William Marshal save Henry III?",
+      "sketchPrompt": "Map the Wash crossing, John’s death at Newark, Henry III’s Gloucester coronation, the Bristol charter, and Lincoln/Sandwich on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Wash Disaster & Death at Newark (Oct 1216)",
+        "📌 Henry III Crowned at Gloucester & Marshal",
+        "📌 Lincoln Fair & Treaty of Lambeth (1217)"
+      ],
+      "conceptTitle": "John’s Death & William Marshal’s Victory",
+      "branches": [
+        { "label": "Succession", "value": "Death at Newark & Nine-Year-Old Henry III" },
+        { "label": "Settlement", "value": "Bristol Reissue Splits Rebel Coalition" },
+        { "label": "Victory", "value": "Battle of Lincoln & Naval Battle of Sandwich" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Political Conciliation and Military Recovery for KT 3.4."
+    }
+  ],
   "anglo_saxon_norman": [
     {
       "lessonIndex": 0,

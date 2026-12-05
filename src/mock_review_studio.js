@@ -302,6 +302,12 @@ const UNIT_SLOT_MAP = {
     p2b_q2: 'asn_q4b',
     p2b_q34: 'asn_q4c',
   },
+  richard_and_john: {
+    p2b_q1a: 'rj_q4a',
+    p2b_q1b: 'rj_q4a',
+    p2b_q2: 'rj_q4b',
+    p2b_q34: 'rj_q4c',
+  },
   henry_viii_ministers: {
     p2b_q1a: 'h8_q4a',
     p2b_q1b: 'h8_q4a',

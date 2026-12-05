@@ -186,6 +186,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'richard_and_john',
+    slug: 'gcse-richard-i-and-king-john-1189-1216',
+    aliases: ['edexcel-richard-and-john', 'king-richard-i-and-king-john-1189-1216'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option B2)',
+    heading: 'The reigns of King Richard I and King John, 1189–1216',
+    seoTitle:
+      'King Richard I & King John (1189–1216) | Edexcel GCSE History Paper 2 | The History Revision Hub',
+    metaDescription:
+      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option B2 revision and classroom lessons for King Richard I and King John, 1189–1216: feudal society, medieval towns, antisemitism, Third Crusade, Richard’s ransom, loss of Normandy, Papal Interdict, Battle of Bouvines, Magna Carta, and the First Barons’ War.',
+    priority: '0.9',
+  },
+  {
     unitId: 'anglo_saxon_norman',
     slug: 'gcse-anglo-saxon-norman-england-1060-1088',
     aliases: ['edexcel-anglo-saxon-norman', 'anglo-saxon-and-norman-england-c1060-88'],

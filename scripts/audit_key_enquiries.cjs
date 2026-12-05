@@ -58,6 +58,8 @@ const STAGE_MAP = {
     'edexcel_medicine',
     'eee',
     'gcse_cold_war',
+    'henry_viii_ministers',
+    'richard_and_john',
     'usa',
     'weimar_nazi_germany',
     'ocr_persian_empire',

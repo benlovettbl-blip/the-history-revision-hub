@@ -235,6 +235,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'usa' ||
     currentUnitId === 'american_west' ||
     currentUnitId === 'anglo_saxon_norman' ||
+    currentUnitId === 'richard_and_john' ||
     currentUnitId === 'henry_viii_ministers' ||
     currentUnitId === 'gcse_cold_war' ||
     currentUnitId === 'aqa_germany' ||
@@ -571,6 +572,42 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           bgPos: 'center 30%',
           enquiry:
             'Why did domestic opposition force the USA to withdraw, and what was the consequence of the fall of Saigon?',
+        },
+      ];
+    } else if (
+      currentUnitId === 'richard_and_john' ||
+      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Richard I and King John'))
+    ) {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Life and Government in England, 1189–1216',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #b91c1c)',
+          border: '#dc2626',
+          image: '/images/richard_and_john/l01_banner_canterbury_cathedral_quire.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did the feudal system, royal administration, towns, and antisemitism shape Angevin England between 1189 and 1216?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: Involvements Overseas, 1189–1204',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#2563eb',
+          image: '/images/richard_and_john/l06_banner_acre_crusader_walls.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did Richard fight the Third Crusade, how did his ransom strain England, and why did John lose Normandy in 1204?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: King John’s Downfall, 1205–16',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#0d9488',
+          image: '/images/richard_and_john/l11_banner_lincoln_magna_carta_cathedral.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did the Papal Interdict, military defeat at Bouvines, Magna Carta, and the First Barons’ War bring John’s reign to collapse?',
         },
       ];
     } else if (

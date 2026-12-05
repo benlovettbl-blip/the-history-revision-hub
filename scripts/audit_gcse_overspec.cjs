@@ -124,6 +124,7 @@ const TEXTBOOK_MAP = {
   cme_new: { mode: 'spec_only', files: [] },
   migrants_britain: { mode: 'spec_only', files: [] },
   henry_viii_ministers: { mode: 'spec_only', files: [] },
+  richard_and_john: { mode: 'spec_only', files: [] },
 };
 
 const STOP_WORDS = new Set([

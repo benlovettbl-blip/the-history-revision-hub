@@ -362,6 +362,7 @@ async function runSync(preferDataJs = false) {
     'american_west',
     'anglo_saxon_norman',
     'henry_viii_ministers',
+    'richard_and_john',
     'migrants_britain',
     'cme_new',
     'crime_punishment',
@@ -520,6 +521,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_henry_viii_ministers_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'richard_and_john') {
+        console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 48p Master & Mark Schemes for [richard_and_john]...`);
+        execSync(`node scripts/render_richard_and_john_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_richard_and_john_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

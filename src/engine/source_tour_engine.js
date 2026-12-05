@@ -29,6 +29,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'the_shoah',
   'eee',
   'anglo_saxon_norman',
+  'richard_and_john',
   'henry_viii_ministers',
   'cold_war',
   'gcse_cold_war',
