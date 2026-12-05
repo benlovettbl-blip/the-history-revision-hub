@@ -1955,20 +1955,20 @@
           "type": "extended_writing",
           "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why the First Day of the Somme (1 July 1916) resulted in catastrophic British casualties.",
+          "question": "Explain why attacking trenches on the Western Front was so deadly, using 1 July 1916 as a key example.",
           "stimulus": [
-            "The failure of the 7-day artillery bombardment to cut German barbed wire",
-            "German soldiers sheltering in deep underground concrete dugouts"
+            "Three-tier zig-zag trenches, barbed wire belts, and Maxim machine guns",
+            "The failed 7-day bombardment and deep German dugouts on 1 July 1916"
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Failed Bombardment & Uncut Wire",
-                "prompt": "Explain why the 7-day British artillery barrage (1.5 million shells) failed—many shells were duds and shrapnel could not cut thick German barbed wire [4.1, 4.2]."
+                "col": "PEEL Paragraph 1: Defensive Firepower & Trench Architecture",
+                "prompt": "Explain how rapid-firing Maxim machine guns, bursting artillery shrapnel, three-tier zig-zag trenches, dense barbed wire, and deep 30-foot concrete dugouts gave defenders an overwhelming advantage over attackers [2.1, 2.2]."
               },
               {
-                "col": "PEEL Paragraph 2: Deep German Dugouts & Machine Guns",
-                "prompt": "Explain how German soldiers survived underground in deep concrete dugouts (Stollen) and emerged with Maxim machine guns as heavily laden British lines walked across No Man’s Land [2.2, 4.2]."
+                "col": "PEEL Paragraph 2: The Somme Example (1 July 1916)",
+                "prompt": "Use 1 July 1916 to prove why attacks failed: a seven-day bombardment of 1.5 million shells left German barbed wire uncut and defenders safe in deep underground shelters, leading to 57,470 British casualties (19,240 dead) in one day [2.4]."
               }
             ],
             "sentence_starters": [
@@ -1985,18 +1985,20 @@
               "Therefore..."
             ],
             "word_bank": [
+              "Maxim machine guns",
+              "three-tier trenches",
+              "zig-zag traverses",
+              "barbed wire",
+              "concrete dugouts",
               "General Sir Douglas Haig",
               "7-day bombardment",
               "1.5 million shells",
-              "uncut barbed wire",
-              "concrete dugouts",
-              "Spandau Maxim machine guns",
               "No Man’s Land",
               "57,470 casualties",
               "19,240 dead"
             ]
           },
-          "model_answer": "A primary reason the First Day of the Somme resulted in catastrophic casualties (57,470 British casualties, with 19,240 killed) was the complete failure of the preliminary artillery bombardment. The seven-day artillery barrage failed to cut the German barbed wire or destroy deep underground German concrete dugouts.<br><br>Furthermore, rigid British tactical orders proved disastrous. British soldiers were ordered to walk slowly in straight lines across No Man's Land burdened with 30kg of equipment. When the bombardment lifted, German machine gunners emerged from their deep shelters and mowed down advancing infantry in open daylight.",
+          "model_answer": "One key reason attacking trenches on the Western Front was so deadly was the overwhelming strength of industrial defences. Rapid-firing Maxim machine guns and bursting artillery shrapnel made crossing open No Man’s Land almost suicidal, while three-tier zig-zag trenches, dense barbed wire belts, and concrete dugouts thirty feet underground protected defenders from enemy fire.<br><br>The First Day of the Somme on 1 July 1916 proves how deadly these defences were in practice. General Sir Douglas Haig launched a seven-day bombardment firing 1.5 million shells, yet shrapnel failed to cut the thick barbed wire and German troops waited safely in deep underground shelters. When British battalions climbed into No Man’s Land, German machine gunners emerged to inflict 57,470 casualties, including 19,240 dead, in a single day.",
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",

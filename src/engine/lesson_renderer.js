@@ -1426,7 +1426,12 @@ export function renderLesson(lesson) {
                     ? `${cleanCit.replace(/[.]+$/, '')}. ${cleanCtx}`
                     : cleanCtx || cleanCit || displayTitle || '',
                 ).trim();
-                const shortProv = (provStr.match(/[^.!?]+[.!?]+(?:\s+[^.!?]+[.!?]+)?/) || [provStr])[0].trim();
+                const shortProv = provStr
+                  .split(/(?<=[.!?])\s+/)
+                  .filter(Boolean)
+                  .slice(0, 2)
+                  .join(' ')
+                  .trim();
                 const formattedShortProv = formatKs2SourceProvenanceHtml(
                   typeof window !== 'undefined' && window.formatBold ? window.formatBold(shortProv) : shortProv,
                   isKs2,
@@ -5105,8 +5110,13 @@ export function renderLesson(lesson) {
 
           const takeTwoSentences = (s) => {
             if (!s) return '';
-            const m = s.match(/[^.!?]+[.!?]+(?:\s+[^.!?]+[.!?]+)?/);
-            return (m ? m[0] : s).trim();
+            return String(s)
+              .trim()
+              .split(/(?<=[.!?])\s+/)
+              .filter(Boolean)
+              .slice(0, 2)
+              .join(' ')
+              .trim();
           };
 
           const norm = (s) =>
@@ -5129,7 +5139,7 @@ export function renderLesson(lesson) {
               !ctxNorm.includes(provNorm) &&
               !provNorm.includes(ctxNorm)
             ) {
-              const firstCtxSentence = (ctxTwo.match(/[^.!?]+[.!?]+/) || [ctxTwo])[0].trim();
+              const firstCtxSentence = (ctxTwo.split(/(?<=[.!?])\s+/).filter(Boolean)[0] || ctxTwo).trim();
               if (combined.length + firstCtxSentence.length <= 280) {
                 combined = `${combined} ${firstCtxSentence}`;
               }
