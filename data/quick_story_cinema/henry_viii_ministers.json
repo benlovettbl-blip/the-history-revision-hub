@@ -191,7 +191,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
-          "caption": "1509 woodcut celebrating the joint coronation of eighteen-year-old Henry VIII and Catherine of Aragon.",
+          "caption": "1509 woodcut of eighteen-year-old Henry VIII and Catherine’s coronation.",
           "sourceTag": "Westminster · June 1509",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -211,7 +211,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
-          "caption": "Detail of young King Henry VIII crowned beneath the Tudor Rose beside bishops and peers.",
+          "caption": "Young King Henry VIII crowned beneath the Tudor Rose with lords and bishops.",
           "sourceTag": "Joint Coronation · 1509",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -231,7 +231,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_b2_westminster_tournament_roll_1511.jpg",
-          "caption": "1511 Westminster Tournament Roll depicting Black royal trumpeter John Blanke among court musicians.",
+          "caption": "1511 Westminster Tournament Roll showing Black royal trumpeter John Blanke.",
           "sourceTag": "Tudor Court · 1511",
           "sourceMeta": "College of Arms",
           "graphicIdx": 1,
@@ -247,8 +247,7 @@
           "midCaption": "Timber-framed wool-cloth guild hall at Lavenham in rural Tudor Suffolk.",
           "midSourceTag": "Cloth Towns · Suffolk",
           "midSourceMeta": "Historic England Archive",
-          "text": "Roughly 2.3 million people lived in England, over ninety per cent working rural farms. <short pause> Preachers taught a strict Great Chain of Being beneath fifty nobles and five thousand gentry. Yet London’s court also employed Black trumpeter John Blanke, who petitioned for double wages.",
-          "ttsText": "Roughly 2.3 million people lived in England, over ninety per cent working rural farms. <short pause> Preachers taught a strict Great Chain of Being beneath fifty nobles and five thousand gentry. Yet London’s court also employed Black trumpeter John Blanke, who petitioned for double wages."
+          "text": "Roughly 2.3 million people lived in England, over ninety per cent working rural farms. <short pause> Preachers taught a strict Great Chain of Being beneath fifty nobles and five thousand gentry. Yet London’s court also employed Black trumpeter John Blanke, who petitioned for double wages."
         },
         {
           "id": "b3",
@@ -257,7 +256,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b3_parliament_of_henry_viii_1523.jpg",
-          "caption": "Wriothesley Garter Book illustration of Henry VIII opening Parliament at Blackfriars with Lords and bishops.",
+          "caption": "Wriothesley Garter Book: Henry VIII opening Parliament with Lords and bishops.",
           "sourceTag": "Parliament & Council",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 2,
@@ -268,13 +267,14 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "midImage": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
+          "midImage": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Wenceslaus Hollar engraving of Westminster Hall and the Palace Yard, seat of royal courts.",
+          "midCaption": "Hollar engraving of Whitehall and Westminster, seat of Tudor royal government.",
           "midSourceTag": "Westminster Hall",
           "midSourceMeta": "Metropolitan Museum of Art",
           "text": "Tudor government revolved around the royal court, Privy Chamber, and Royal Council. <short pause> Parliament met rarely, only for emergency war taxes or laws. With no standing army or paid police, local enforcement depended entirely on unpaid gentry serving as Justices of the Peace.",
-          "ttsText": "Tudor government revolved around the royal court, Privy Chamber, and Royal Council. <short pause> Parliament met rarely, only for emergency war taxes or laws. With no standing army or paid police, local enforcement depended entirely on unpaid gentry serving as Justices of the Peace."
+          "midOriginX": 50,
+          "midOriginY": 50
         },
         {
           "id": "b4",
@@ -283,7 +283,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
-          "caption": "Vaulted stonework and heraldic banners inside Henry VII’s Lady Chapel at Westminster Abbey.",
+          "caption": "Vaulted stonework and heraldic banners inside Henry VII’s Westminster chapel.",
           "sourceTag": "Westminster · Piety",
           "sourceMeta": "Westminster Abbey Archive",
           "graphicIdx": 3,
@@ -294,13 +294,14 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "midImage": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
+          "midImage": "/images/crime_punishment/cinema/kt1_tower_of_london_royal_ms_1500.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "The Norman White Tower of London, royal fortress, mint, and state prison.",
+          "midCaption": "c. 1500 manuscript view of the Tower, where Empson and Dudley were held.",
           "midSourceTag": "Tower of London",
           "midSourceMeta": "Historic Royal Palaces",
           "text": "Educated as a spare second son before Arthur died in 1502, Henry dazzled observers. <short pause> He spoke French and Latin, composed music, and heard three Masses daily, yet preferred hunting stags and tiltyard jousting to tedious treasury paperwork.",
-          "ttsText": "Educated as a spare second son before Arthur died in 1502, Henry dazzled observers. <short pause> He spoke French and Latin, composed music, and heard three Masses daily, yet preferred hunting stags and tiltyard jousting to tedious treasury paperwork."
+          "midOriginX": 58,
+          "midOriginY": 44
         },
         {
           "id": "b5",
@@ -330,7 +331,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_b5_henry_viii_gold_sovereign.jpg",
-          "caption": "Gold Sovereign coin of Henry VIII showing the enthroned king beneath a closed imperial crown.",
+          "caption": "Gold Sovereign coin depicting Henry VIII beneath a closed imperial crown.",
           "sourceTag": "Gold Sovereign · 1509+",
           "sourceMeta": "Portable Antiquities Scheme",
           "graphicIdx": 5,
@@ -343,7 +344,7 @@
           "pauseAfterSec": 0.8,
           "midImage": "/images/henry_viii_ministers/q09_anthony_roll_mary_rose.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "The Anthony Roll watercolour showing Henry VIII’s flagship warship Mary Rose armed for Channel warfare.",
+          "midCaption": "The Anthony Roll painting of Henry VIII’s warship Mary Rose.",
           "midSourceTag": "Tudor Navy · Mary Rose",
           "midSourceMeta": "Pepys Library, Cambridge",
           "text": "Henry’s gold sovereign stamped his belief in divine-right sovereignty: wearing a closed imperial crown, he answered to God alone. <short pause> Rejecting cautious elder councillors, he longed to win battlefield fame against France like warrior-ancestor Henry V at Agincourt.",
@@ -356,7 +357,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_b2_westminster_tournament_roll_1511.jpg",
-          "caption": "Tournament splendour, Parliamentary consent, and sovereign gold coins framed early Tudor kingship.",
+          "caption": "Pageantry, Parliament, and gold coins framed early Tudor royal authority.",
           "sourceTag": "Triad · 1509–15",
           "sourceMeta": "Society, Institutions & Crown",
           "graphicIdx": 6,
@@ -395,7 +396,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
-          "caption": "The 1509 coronation celebration hid the practical constraints on Tudor royal power.",
+          "caption": "The 1509 coronation arch hid real limits on early Tudor royal power.",
           "sourceTag": "Verdict · Crown Limits",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -414,7 +415,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
-          "caption": "Young Henry’s appetite for French war and dislike of state routine invited a dominant minister.",
+          "caption": "Henry’s desire for French war and distaste for paperwork invited a minister.",
           "sourceTag": "Final Synthesis · 1509–15",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -433,10 +434,10 @@
           "q": "1. Without a standing army or paid police force, who enforced royal law across the English shires in 1509?",
           "opts": [
             "Royal Privy Chamber courtiers riding out weekly",
-            "Unpaid county gentry appointed as Justices of the Peace",
-            "Permanent professional regiments garrisoned in every market town"
+            "Permanent professional regiments garrisoned in every market town",
+            "Unpaid county gentry appointed as Justices of the Peace"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Because the Crown had no standing army or paid police, local enforcement rested on roughly 5,000 gentry families serving as unpaid Justices of the Peace."
         },
         {
@@ -453,10 +454,10 @@
           "q": "3. Why did Henry VIII’s personal style of kingship invite the rise of a powerful minister?",
           "opts": [
             "He lacked interest in music, hunting, or European diplomacy",
-            "He refused to claim divine right or wear an imperial crown",
-            "He disliked tedious daily paperwork while craving chivalric fame and French war"
+            "He disliked tedious daily paperwork while craving chivalric fame and French war",
+            "He refused to claim divine right or wear an imperial crown"
           ],
-          "ans": 2,
+          "ans": 1,
           "fb": "Henry guarded the final word fiercely, yet hated signing routine dispatches—creating an opening for whoever could organise war supplies and daily government."
         }
       ]
@@ -650,7 +651,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
-          "caption": "Hampton Court Palace Great Gatehouse, rebuilt in brick by Cardinal Wolsey from 1514.",
+          "caption": "Hampton Court Great Gatehouse, rebuilt in brick by Wolsey from 1514.",
           "sourceTag": "Hampton Court · 1514–26",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 0,
@@ -669,7 +670,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
-          "caption": "Detail of Hampton Court’s Tudor brick turrets and carved stone royal arms above the archway.",
+          "caption": "Tudor brick turrets and royal arms carved above Hampton Court’s gatehouse.",
           "sourceTag": "Cardinal’s Palace · 1514+",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 0,
@@ -680,7 +681,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Zoom onto Hampton Court’s grand brick gatehouse, built by Thomas Wolsey to outshine noble residences. <short pause> Earning over £35,000 a year from stacked Church offices, Wolsey lived like almost another king—provoking bitter noble resentment.",
-          "ttsText": "Zoom onto Hampton Court’s grand brick gatehouse, built by Thomas Wolsey to outshine noble residences. <short pause> Earning over thirty-five thousand pounds a year from stacked Church offices, Wolsey lived like almost another king—provoking bitter noble resentment."
+          "ttsText": "Zoom onto Hampton Court’s grand brick gatehouse, built by Thomas Wool-zee to outshine noble residences. <short pause> Earning over thirty-five thousand pounds a year from stacked Church offices, Wool-zee lived like almost another king—provoking bitter noble resentment."
         },
         {
           "id": "b2",
@@ -689,7 +690,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
-          "caption": "Terracotta roundel of Cardinal Wolsey’s coat of arms and cardinal’s hat at Hampton Court.",
+          "caption": "Terracotta roundel of Wolsey’s coat of arms and cardinal’s hat.",
           "sourceTag": "Cardinal’s Arms · 1515+",
           "sourceMeta": "Hampton Court Archive",
           "graphicIdx": 1,
@@ -702,11 +703,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l02_b1_christ_church_tom_quad_oxford.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Great Quadrangle of Christ Church, Oxford, originally founded by Wolsey as Cardinal College.",
+          "midCaption": "Tom Quad at Christ Church, Oxford, founded by Wolsey as Cardinal College.",
           "midSourceTag": "Cardinal College · Oxford",
           "midSourceMeta": "Oxford Architectural Record",
           "text": "Born to an Ipswich butcher, Oxford-educated Wolsey became Royal Almoner in 1509. <short pause> After brilliantly supplying thirty thousand troops invading France in 1513, he rose within five years to Archbishop of York, Lord Chancellor, Cardinal, and lifelong Papal Legate.",
-          "ttsText": "Born to an Ipswich butcher, Oxford-educated Wolsey became Royal Almoner in 1509. <short pause> After brilliantly supplying thirty thousand troops invading France in 1513, he rose within five years to Archbishop of York, Lord Chancellor, Cardinal, and lifelong Papal Legate."
+          "ttsText": "Born to an Ipswich butcher, Oxford-educated Wool-zee became Royal Almoner in 1509. <short pause> After brilliantly supplying thirty thousand troops invading France in 1513, he rose within five years to Archbishop of York, Lord Chancellor, Cardinal, and lifelong Papal Legate."
         },
         {
           "id": "b3",
@@ -728,11 +729,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l05_b1_ipswich_wolsey_gate_tudor.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Red-brick Tudor gateway in Ipswich, sole standing remnant of Wolsey’s hometown college.",
+          "midCaption": "Wolsey’s red-brick Tudor gateway in Ipswich, remnant of his home college.",
           "midSourceTag": "Ipswich · Wolsey’s Gate",
           "midSourceMeta": "Suffolk Heritage Record",
-          "text": "Old medieval fifteenths and tenths used outdated valuations that starved the Crown. <short pause> Wolsey’s Tudor subsidy assessed real annual income from land, goods, and wages, raising £320,000—yet £260,000 in 1522 forced loans triggered angry pushback from 1523 MPs.",
-          "ttsText": "Old medieval fifteenths and tenths used outdated valuations that starved the Crown. <short pause> Wolsey’s Tudor subsidy assessed real annual income from land, goods, and wages, raising three hundred and twenty thousand pounds—yet two hundred and sixty thousand pounds in 1522 forced loans triggered angry pushback from 1523 Members of Parliament."
+          "text": "Medieval fifteenths and tenths starved the Crown. <short pause> Wolsey’s Tudor subsidy taxed real annual income, raising £320,000—yet demanding £260,000 in 1522 forced loans provoked fierce resistance from 1523 MPs.",
+          "ttsText": "Medieval fifteenths and tenths starved the Crown. <short pause> Wool-zee’s Tudor subsidy taxed real annual income, raising three hundred and twenty thousand pounds—yet demanding two hundred and sixty thousand pounds in 1522 forced loans provoked fierce resistance from 1523 Members of Parliament."
         },
         {
           "id": "b4",
@@ -741,7 +742,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
-          "caption": "Engraved view of the panelled Star Chamber at Westminster where Wolsey heard cases.",
+          "caption": "Panelled Star Chamber at Westminster where Wolsey judged royal cases.",
           "sourceTag": "Star Chamber · Westminster",
           "sourceMeta": "British Museum",
           "graphicIdx": 3,
@@ -754,11 +755,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/tudor_vagrant_whipping.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Sixteenth-century woodcut showing vagabonds driven from enclosed parishes and punished.",
+          "midCaption": "Tudor woodcut of homeless vagrants punished after village enclosures.",
           "midSourceTag": "Rural Dislocation",
           "midSourceMeta": "British Library",
-          "text": "As Lord Chancellor, Wolsey boosted Star Chamber cases tenfold to 120 a year, punishing nobles who bribed juries. <short pause> In 1517, he prosecuted 264 landowners over illegal enclosures of village commons for sheep, winning temporary fence removals yet lasting landlord hatred.",
-          "ttsText": "As Lord Chancellor, Wolsey boosted Star Chamber cases tenfold to one hundred and twenty a year, punishing nobles who bribed juries. <short pause> In 1517, he prosecuted two hundred and sixty-four landowners over illegal enclosures of village commons for sheep, winning temporary fence removals yet lasting landlord hatred."
+          "text": "In Star Chamber, Wolsey boosted cases tenfold to 120 yearly, punishing nobles who bribed juries. <short pause> In 1517, he prosecuted 264 landowners over illegal village enclosures for sheep, winning brief fence removals yet lasting landlord hatred.",
+          "ttsText": "In Star Chamber, Wool-zee boosted cases tenfold to one hundred and twenty yearly, punishing nobles who bribed juries. <short pause> In 1517, he prosecuted two hundred and sixty-four landowners over illegal village enclosures for sheep, winning brief fence removals yet lasting landlord hatred."
         },
         {
           "id": "b5",
@@ -767,7 +768,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
-          "caption": "Hammerbeam timber ceiling inside Hampton Court’s Great Hall, hub of Tudor court hospitality.",
+          "caption": "Hammerbeam ceiling inside Hampton Court Great Hall, Tudor court hub.",
           "sourceTag": "Eltham Ordinances · 1526",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 4,
@@ -779,7 +780,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "In January 1526, Wolsey issued seventy-nine palace cost-cutting rules called the Eltham Ordinances. <short pause> Ostensibly trimming kitchen waste and hunting dogs, his true goal was political survival: halving Henry’s mocking Privy Chamber minions from twelve to six and installing allies.",
-          "ttsText": "In January 1526, Wolsey issued seventy-nine palace cost-cutting rules called the Elt-am Ordinances. <short pause> Ostensibly trimming kitchen waste and hunting dogs, his true goal was political survival: halving Henry’s mocking Privy Chamber minions from twelve to six and installing allies."
+          "ttsText": "In January 1526, Wool-zee issued seventy-nine palace cost-cutting rules called the Elt-am Ordinances. <short pause> Ostensibly trimming kitchen waste and hunting dogs, his true goal was political survival: halving Henry’s mocking Privy Chamber minions from twelve to six and installing allies."
         },
         {
           "id": "b6",
@@ -788,7 +789,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_b5_lavenham_little_hall_suffolk.jpg",
-          "caption": "Little Hall on Lavenham Market Place, heart of the Suffolk cloth trade in May 1525.",
+          "caption": "Lavenham Little Hall in Suffolk, centre of the 1525 Amicable Grant protest.",
           "sourceTag": "Lavenham · May 1525",
           "sourceMeta": "Suffolk Record Archive",
           "graphicIdx": 5,
@@ -805,7 +806,7 @@
           "midSourceTag": "Tax Revolt · 1525",
           "midSourceMeta": "Hub Historical Atlas",
           "text": "Wolsey’s worst crisis struck in spring 1525 when Henry demanded war against France without cash. <short pause> Bypassing Parliament, the Amicable Grant demanded one-sixth of lay property. Four thousand clothworkers gathered at Lavenham, forcing Henry to cancel the tax and blame Wolsey.",
-          "ttsText": "Wolsey’s worst crisis struck in spring 1525 when Henry demanded war against France without cash. <short pause> Bypassing Parliament, the Amicable Grant demanded one-sixth of lay property. Four thousand clothworkers gathered at Lav-en-am, forcing Henry to cancel the tax and blame Wolsey."
+          "ttsText": "Wool-zee’s worst crisis struck in spring 1525 when Henry demanded war against France without cash. <short pause> Bypassing Parliament, the Amicable Grant demanded one-sixth of lay property. Four thousand clothworkers gathered at Lav-en-am, forcing Henry to cancel the tax and blame Wool-zee."
         },
         {
           "id": "b7",
@@ -814,7 +815,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
-          "caption": "Star Chamber justice, Cardinal prestige, and Lavenham tax refusal shaped Wolsey’s home record.",
+          "caption": "Star Chamber, the Tudor subsidy, and Lavenham defined Wolsey’s home record.",
           "sourceTag": "Triad · 1509–26",
           "sourceMeta": "Finance, Justice & Crisis",
           "graphicIdx": 6,
@@ -845,7 +846,7 @@
             }
           ],
           "text": "Compare Star Chamber justice, the Tudor subsidy, and Lavenham’s tax protest. <short pause> Wolsey built durable fiscal machinery, yet uncompleted enclosure campaigns, swollen court backlogs, and the non-parliamentary Amicable Grant eroded both noble and popular trust.",
-          "ttsText": "Compare Star Chamber justice, the Tudor subsidy, and Lav-en-am’s tax protest. <short pause> Wolsey built durable fiscal machinery, yet uncompleted enclosure campaigns, swollen court backlogs, and the non-parliamentary Amicable Grant eroded both noble and popular trust."
+          "ttsText": "Compare Star Chamber justice, the Tudor subsidy, and Lav-en-am’s tax protest. <short pause> Wool-zee built durable fiscal machinery, yet uncompleted enclosure campaigns, swollen court backlogs, and the non-parliamentary Amicable Grant eroded both noble and popular trust."
         },
         {
           "id": "b8",
@@ -854,7 +855,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
-          "caption": "Hampton Court’s splendour belonged to a minister whose survival depended entirely on the King.",
+          "caption": "Hampton Court’s splendour belonged to a minister dependent on royal favour.",
           "sourceTag": "Verdict · Alter Rex",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 7,
@@ -864,7 +865,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back to Hampton Court’s gatehouse. Though Venetian envoys called Wolsey almost another king, May 1525 proved he possessed zero independent power base when Henry chose to protect himself and pin failure on his minister."
+          "text": "Pull back to Hampton Court’s gatehouse. Though Venetian envoys called Wolsey almost another king, May 1525 proved he possessed zero independent power base when Henry chose to protect himself and pin failure on his minister.",
+          "ttsText": "Pull back to Hampton Court’s gatehouse. Though Venetian envoys called Wool-zee almost another king, May 1525 proved he possessed zero independent power base when Henry chose to protect himself and pin failure on his minister."
         },
         {
           "id": "b9",
@@ -884,7 +886,7 @@
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
           "text": "Between 1509 and 1526, Wolsey reformed war taxation and opened Star Chamber to ordinary litigants. Yet the Eltham purge and 1525 Amicable Grant left powerful enemies waiting for his first foreign stumble.",
-          "ttsText": "Between 1509 and 1526, Wolsey reformed war taxation and opened Star Chamber to ordinary litigants. Yet the Elt-am purge and 1525 Amicable Grant left powerful enemies waiting for his first foreign stumble."
+          "ttsText": "Between 1509 and 1526, Wool-zee reformed war taxation and opened Star Chamber to ordinary litigants. Yet the Elt-am purge and 1525 Amicable Grant left powerful enemies waiting for his first foreign stumble."
         }
       ],
       "quickCheck": [
@@ -902,20 +904,20 @@
           "q": "2. Why did the 1525 Amicable Grant provoke widespread tax refusal and the Lavenham gathering?",
           "opts": [
             "It taxed only Catholic bishops rather than wealthy landowners",
-            "It bypassed Parliament right after unpaid 1522 forced loans, threatening clothiers with lay-offs",
-            "It abolished the Tudor subsidy and restored outdated fifteenth valuations"
+            "It abolished the Tudor subsidy and restored outdated fifteenth valuations",
+            "It bypassed Parliament right after unpaid 1522 forced loans, threatening clothiers with lay-offs"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Demanded without Parliamentary consent while 1522 loans remained unpaid, the heavy Grant threatened weavers’ livelihoods and triggered 4,000 protesters at Lavenham."
         },
         {
           "q": "3. How did Wolsey’s Tudor subsidy improve upon medieval ‘fifteenths and tenths’?",
           "opts": [
             "It relied entirely on voluntary charity from parish churches",
-            "It exempted all noblemen and gentry from contributing to French wars",
-            "It used royal commissioners to assess taxpayers directly on real annual income, raising over £320,000"
+            "It used royal commissioners to assess taxpayers directly on real annual income, raising over £320,000",
+            "It exempted all noblemen and gentry from contributing to French wars"
           ],
-          "ans": 2,
+          "ans": 1,
           "fb": "Instead of frozen fourteenth-century parish quotas, the Tudor subsidy assessed current income from land, goods, and wages."
         }
       ]
@@ -1109,7 +1111,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
-          "caption": "16th-century painting of the Field of the Cloth of Gold summit near Calais in June 1520.",
+          "caption": "1520 Field of the Cloth of Gold royal summit near Calais.",
           "sourceTag": "Calais · June 1520",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 0,
@@ -1119,7 +1121,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Arrive outside Calais in June 1520, where Wolsey’s diplomacy dazzled Europe without winning lasting allies."
+          "text": "Arrive outside Calais in June 1520, where Wolsey’s diplomacy dazzled Europe without winning lasting allies.",
+          "ttsText": "Arrive outside Calais in June 1520, where Wool-zee’s diplomacy dazzled Europe without winning lasting allies."
         },
         {
           "id": "b1",
@@ -1128,7 +1131,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
-          "caption": "Detail of Henry VIII riding beneath gilded cloth tents and wine fountains at Guînes.",
+          "caption": "Henry VIII riding beneath gilded cloth tents and wine fountains at Guînes.",
           "sourceTag": "Cloth of Gold · 1520",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 0,
@@ -1148,7 +1151,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg",
-          "caption": "Tudor painting of Henry VIII’s 1513 victory at the Battle of the Spurs before Thérouanne.",
+          "caption": "Tudor painting of Henry VIII’s 1513 Battle of the Spurs near Thérouanne.",
           "sourceTag": "Battle of Spurs · 1513",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 1,
@@ -1164,8 +1167,8 @@
           "midCaption": "The Anthony Roll watercolour of Henry VIII’s great warship Mary Rose.",
           "midSourceTag": "Tudor Fleet · Mary Rose",
           "midSourceMeta": "Pepys Library, Cambridge",
-          "text": "England’s small tax base was dwarfed by Valois France and the vast Habsburg Empire. <short pause> Though 1513’s Battle of the Spurs won Thérouanne and Tournai, it burned £900,000. Once Francis I crushed Milan in 1515, Wolsey turned to cheaper peacemaking.",
-          "ttsText": "England’s small tax base was dwarfed by Valois France and the vast Habsburg Empire. <short pause> Though 1513’s Battle of the Spurs won Teh-roo-ann and Toor-nay, it burned nine hundred thousand pounds. Once Francis the First crushed Milan in 1515, Wolsey turned to cheaper peacemaking."
+          "text": "England’s tax base was dwarfed by Valois France and Habsburg lands. <short pause> Though 1513’s Battle of the Spurs won Thérouanne and Tournai, it burned £900,000. Once Francis I took Milan in 1515, Wolsey turned to peacemaking.",
+          "ttsText": "England’s tax base was dwarfed by Valois France and Habsburg lands. <short pause> Though 1513’s Battle of the Spurs won Ter-oo-ahn and Toor-nay, it burned nine hundred thousand pounds. Once Francis the First took Milan in 1515, Wool-zee turned to peacemaking."
         },
         {
           "id": "b3",
@@ -1174,7 +1177,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
-          "caption": "Wenceslaus Hollar engraving of Old St Paul’s Cathedral, where ambassadors signed the 1518 pacts.",
+          "caption": "Hollar etching of Old St Paul’s, where the 1518 Treaty of London was signed.",
           "sourceTag": "St Paul’s · Oct 1518",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 2,
@@ -1186,7 +1189,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Wolsey’s diplomatic triumph peaked in October 1518. <short pause> Hijacking a papal crusade appeal, he drew twenty European powers to St Paul’s Cathedral to sign the Treaty of London. Collective defence pacts won Henry continental prestige while selling back expensive Tournai.",
-          "ttsText": "Wolsey’s diplomatic triumph peaked in October 1518. <short pause> Hijacking a papal crusade appeal, he drew twenty European powers to St Paul’s Cathedral to sign the Treaty of London. Collective defence pacts won Henry continental prestige while selling back expensive Toor-nay."
+          "ttsText": "Wool-zee’s diplomatic triumph peaked in October 1518. <short pause> Hijacking a papal crusade appeal, he drew twenty European powers to St Paul’s Cathedral to sign the Treaty of London. Collective defence pacts won Henry continental prestige while selling back expensive Toor-nay."
         },
         {
           "id": "b4",
@@ -1195,7 +1198,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
-          "caption": "Tudor painting of Henry VIII’s royal fleet embarking from Dover Castle in May 1520.",
+          "caption": "Henry VIII’s royal fleet embarking from Dover Castle in May 1520.",
           "sourceTag": "Channel Alliance · 1521–23",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 3,
@@ -1206,8 +1209,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "When Franco-Habsburg war erupted in 1521, Antwerp cloth trade and Catherine’s family ties drew Wolsey into the secret Treaty of Bruges with Emperor Charles V. <short pause> Yet Suffolk’s 1522 and 1523 marches toward Paris received zero Imperial backup and wasted £430,000.",
-          "ttsText": "When Franco-Habsburg war erupted in 1521, Antwerp cloth trade and Catherine’s family ties drew Wolsey into the secret Treaty of Bruges with Emperor Charles the Fifth. <short pause> Yet Suffolk’s 1522 and 1523 marches toward Paris received zero Imperial backup and wasted four hundred and thirty thousand pounds."
+          "text": "As war returned in 1521, Antwerp cloth and Catherine’s ties drew Wolsey into the Treaty of Bruges with Charles V. <short pause> Yet Suffolk’s 1522–23 marches toward Paris received no Imperial help and wasted £430,000.",
+          "ttsText": "As war returned in 1521, Antwerp cloth and Catherine’s ties drew Wool-zee into the Treaty of Broozh with Charles the Fifth. <short pause> Yet Suffolk’s 1522 and 1523 marches toward Paris received no Imperial help and wasted four hundred and thirty thousand pounds."
         },
         {
           "id": "b5",
@@ -1216,7 +1219,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
-          "caption": "Sixteenth-century painted panorama of Imperial troops shattering the French army at Pavia, 1525.",
+          "caption": "Painted panorama of Imperial troops crushing France at Pavia, 1525.",
           "sourceTag": "Battle of Pavia · 1525",
           "sourceMeta": "Royal Armouries / Ashmolean",
           "graphicIdx": 4,
@@ -1227,8 +1230,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "On 24 February 1525, Charles V’s army shattered France at Pavia and captured Francis I alive. <short pause> Henry urged partitioning France—sparking the failed Amicable Grant—but Charles ignored England, freed Francis for ransom, and broke off his engagement to Princess Mary.",
-          "ttsText": "On the twenty-fourth of February 1525, Charles the Fifth’s army shattered France at Pah-vee-ah and captured Francis the First alive. <short pause> Henry urged partitioning France—sparking the failed Amicable Grant—but Charles ignored England, freed Francis for ransom, and broke off his engagement to Princess Mary."
+          "text": "On 24 February 1525, Charles V shattered France at Pavia and captured Francis I. <short pause> Henry’s call to partition France sparked the failed Amicable Grant—while Charles ignored England, freed Francis for ransom, and jilted Mary.",
+          "ttsText": "On 24 February 1525, Charles the Fifth shattered France at Pah-vee-ah and captured Francis the First. <short pause> Henry’s call to partition France sparked the failed Amicable Grant—while Charles ignored England, freed Francis for ransom, and jilted Mary."
         },
         {
           "id": "b6",
@@ -1237,7 +1240,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
-          "caption": "Castel Sant’Angelo in Rome, where Pope Clement VII took refuge during the 1527 Imperial sack.",
+          "caption": "Castel Sant’Angelo in Rome, where Pope Clement VII fled in May 1527.",
           "sourceTag": "Rome & Cambrai · 1527–29",
           "sourceMeta": "Rome Heritage Archive",
           "graphicIdx": 5,
@@ -1250,11 +1253,11 @@
           "pauseAfterSec": 0.8,
           "midImage": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
           "midAtFrac": 0.56,
-          "midCaption": "Atlas map tracing England trapped between Valois France, Habsburg Spain, and Antwerp.",
+          "midCaption": "Atlas tracing England between France, Spain, and the Antwerp cloth market.",
           "midSourceTag": "Wolsey’s Europe · 1509–29",
           "midSourceMeta": "Hub Historical Atlas",
-          "text": "Wolsey pivoted to France via the League of Cognac, yet lacked war funds. <short pause> After Imperial troops sacked Rome in May 1527 and trapped Clement VII, Wolsey’s 1528 Antwerp trade embargo hurt English weavers—and France signed the 1529 Peace of Cambrai behind his back.",
-          "ttsText": "Wolsey pivoted to France via the League of Con-yak, yet lacked war funds. <short pause> After Imperial troops sacked Rome in May 1527 and trapped Clement the Seventh, Wolsey’s 1528 Antwerp trade embargo hurt English weavers—and France signed the 1529 Peace of Com-bray behind his back."
+          "text": "Wolsey joined France’s League of Cognac without war funds. <short pause> After Imperial troops sacked Rome in May 1527 and trapped Clement VII, Wolsey’s 1528 Antwerp embargo hurt weavers—and France signed the 1529 Peace of Cambrai alone.",
+          "ttsText": "Wool-zee joined France’s League of Con-yak without war funds. <short pause> After Imperial troops sacked Rome in May 1527 and trapped Clement the Seventh, Wool-zee’s 1528 Antwerp embargo hurt weavers—and France signed the 1529 Peace of Kam-bray alone."
         },
         {
           "id": "b7",
@@ -1263,7 +1266,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg",
-          "caption": "1513 cavalry war, Dover naval pomp, and Pavia’s battlefield defeat defined Wolsey’s foreign swings.",
+          "caption": "1513 cavalry war, Dover pomp, and Pavia framed Wolsey’s foreign swings.",
           "sourceTag": "Triad · 1512–29",
           "sourceMeta": "War, Prestige & Isolation",
           "graphicIdx": 6,
@@ -1294,7 +1297,7 @@
             }
           ],
           "text": "Compare 1513’s victory, Dover’s fleet, and Pavia’s battle. <short pause> Whenever France and Spain balanced evenly, Wolsey shone as peacemaker; once Charles V dominated Europe after 1525, England lacked the money or troops to shape events.",
-          "ttsText": "Compare 1513’s victory, Dover’s fleet, and Pah-vee-ah’s battle. <short pause> Whenever France and Spain balanced evenly, Wolsey shone as peacemaker; once Charles the Fifth dominated Europe after 1525, England lacked the money or troops to shape events."
+          "ttsText": "Compare 1513’s victory, Dover’s fleet, and Pah-vee-ah’s battle. <short pause> Whenever France and Spain balanced evenly, Wool-zee shone as peacemaker; once Charles the Fifth dominated Europe after 1525, England lacked the money or troops to shape events."
         },
         {
           "id": "b8",
@@ -1303,7 +1306,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
-          "caption": "Painted decades later, the Field of the Cloth of Gold commemorated Tudor prestige over real treaty gains.",
+          "caption": "Field of the Cloth of Gold celebrated Tudor theatre over treaty gains.",
           "sourceTag": "Verdict · Theatre vs Power",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 7,
@@ -1313,7 +1316,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back to Guînes’s golden camp. As Renaissance theatre, Wolsey’s summits convinced Europe that England mattered—yet glittering tents could never disguise how small England’s population and tax revenue remained beside France and Spain."
+          "text": "Pull back to Guînes’s golden camp. As Renaissance theatre, Wolsey’s summits convinced Europe that England mattered—yet glittering tents could never disguise how small England’s population and tax revenue remained beside France and Spain.",
+          "ttsText": "Pull back to Gheen’s golden camp. As Renaissance theatre, Wool-zee’s summits convinced Europe that England mattered—yet glittering tents could never disguise how small England’s population and tax revenue remained beside France and Spain."
         },
         {
           "id": "b9",
@@ -1322,7 +1326,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
-          "caption": "By August 1529, foreign exclusion left Wolsey powerless to deliver Henry’s papal annulment.",
+          "caption": "By August 1529, foreign isolation left Wolsey unable to win the annulment.",
           "sourceTag": "Final Synthesis · 1512–29",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 7,
@@ -1333,7 +1337,7 @@
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
           "text": "By August 1529, Wolsey’s foreign policy lay in ruins: Rome had been sacked, English cloth exports had stalled, and Cambrai excluded England altogether—leaving Wolsey helpless when Henry demanded a papal annulment.",
-          "ttsText": "By August 1529, Wolsey’s foreign policy lay in ruins: Rome had been sacked, English cloth exports had stalled, and Com-bray excluded England altogether—leaving Wolsey helpless when Henry demanded a papal annulment."
+          "ttsText": "By August 1529, Wool-zee’s foreign policy lay in ruins: Rome had been sacked, English cloth exports had stalled, and Kam-bray excluded England altogether—leaving Wool-zee helpless when Henry demanded a papal annulment."
         }
       ],
       "quickCheck": [
@@ -1350,21 +1354,21 @@
         {
           "q": "2. How did Charles V’s victory at Pavia in February 1525 damage Anglo-Habsburg relations?",
           "opts": [
-            "Charles refused Henry’s plan to partition France, released Francis I for ransom, and broke off his engagement to Princess Mary",
             "Charles immediately invaded Kent and occupied Dover Castle",
-            "Charles forced England to join the anti-papal League of Cognac"
+            "Charles forced England to join the anti-papal League of Cognac",
+            "Charles refused Henry’s plan to partition France, released Francis I for ransom, and broke off his engagement to Princess Mary"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Having crushed France without English soldiers, Charles V no longer needed Henry VIII—leaving the failed 1525 Amicable Grant humiliated at home."
         },
         {
           "q": "3. What did the August 1529 Treaty of Cambrai prove about England’s European standing?",
           "opts": [
+            "That France and the Empire had settled peace behind England’s back, leaving Wolsey isolated",
             "That Wolsey’s 1528 Netherlands trade embargo had conquered Calais",
-            "That Pope Clement VII had granted Wolsey full authority to annul Henry’s marriage",
-            "That France and the Empire had settled peace behind England’s back, leaving Wolsey isolated"
+            "That Pope Clement VII had granted Wolsey full authority to annul Henry’s marriage"
           ],
-          "ans": 2,
+          "ans": 0,
           "fb": "Locked out of the Cambrai settlement between Francis I and Charles V, Wolsey lost any diplomatic leverage to pressure Pope Clement VII."
         }
       ]
@@ -1558,7 +1562,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
-          "caption": "Vatican Archive love letter written by Henry VIII to Anne Boleyn during the annulment campaign.",
+          "caption": "Vatican Archive love letter written by Henry VIII to Anne Boleyn.",
           "sourceTag": "Great Matter · c1527",
           "sourceMeta": "Vatican Apostolic Archive",
           "graphicIdx": 0,
@@ -1569,7 +1573,7 @@
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
           "text": "Read Henry VIII’s own love letter, written as the King’s Great Matter shattered Wolsey’s career.",
-          "ttsText": "Read Henry the Eighth’s own love letter, written as the King’s Great Matter shattered Wolsey’s career."
+          "ttsText": "Read Henry the Eighth’s own love letter, written as the King’s Great Matter shattered Wool-zee’s career."
         },
         {
           "id": "b1",
@@ -1578,7 +1582,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
-          "caption": "Detail of Henry’s French-and-English script promising triumph \"by my lord cardinal’s means\".",
+          "caption": "Henry’s script pledging victory 'by my lord cardinal’s means'.",
           "sourceTag": "Royal Autograph · c1528",
           "sourceMeta": "Vatican Apostolic Archive",
           "graphicIdx": 0,
@@ -1589,7 +1593,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Zoom onto Henry’s bold signature below seventeen surviving letters to Anne Boleyn. <short pause> Notice how Henry vowed victory by my lord cardinal’s means—pinning Wolsey’s entire political survival on overturning a 1503 papal dispensation.",
-          "ttsText": "Zoom onto Henry’s bold signature below seventeen surviving letters to Anne Boleyn. <short pause> Notice how Henry vowed victory by my lord cardinal’s means—pinning Wolsey’s entire political survival on overturning a 1503 papal dispensation."
+          "ttsText": "Zoom onto Henry’s bold signature below seventeen surviving letters to Anne Bull-in. <short pause> Notice how Henry vowed victory by my lord cardinal’s means—pinning Wool-zee’s entire political survival on overturning a 1503 papal dispensation."
         },
         {
           "id": "b2",
@@ -1611,11 +1615,10 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Henry VII’s dynastic chapel at Westminster Abbey, built to anchor Tudor royal continuity.",
+          "midCaption": "Henry VII’s chapel at Westminster Abbey, monument to Tudor dynasty.",
           "midSourceTag": "Tudor Dynasty · Westminster",
           "midSourceMeta": "Westminster Abbey Archive",
-          "text": "Loyal Queen Catherine had governed victoriously during Flodden in 1513, yet only Princess Mary survived out of six pregnancies. <short pause> By 1525, forty-year-old Catherine could bear no more children—and England remembered civil war under twelfth-century Matilda.",
-          "ttsText": "Loyal Queen Catherine had governed victoriously during Flodden in 1513, yet only Princess Mary survived out of six pregnancies. <short pause> By 1525, forty-year-old Catherine could bear no more children—and England remembered civil war under twelfth-century Matilda."
+          "text": "Loyal Queen Catherine had governed victoriously during Flodden in 1513, yet only Princess Mary survived out of six pregnancies. <short pause> By 1525, forty-year-old Catherine could bear no more children—and England remembered civil war under twelfth-century Matilda."
         },
         {
           "id": "b3",
@@ -1635,8 +1638,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Witty, French-educated Anne Boleyn refused to become a discarded mistress like her sister Mary, holding out for marriage. <short pause> Meanwhile Henry read Leviticus 20:21 and became convinced God cursed his union with brother Arthur’s widow—though Catherine cited Deuteronomy and swore Arthur’s match went unconsummated.",
-          "ttsText": "Witty, French-educated Anne Boleyn refused to become a discarded mistress like her sister Mary, holding out for marriage. <short pause> Meanwhile Henry read Leviticus chapter twenty, verse twenty-one and became convinced God cursed his union with brother Arthur’s widow—though Catherine cited Deuteronomy and swore Arthur’s match went unconsummated."
+          "text": "Anne Boleyn refused to become a mistress like her sister Mary, holding out for marriage. <short pause> Meanwhile Henry read Leviticus 20:21 and feared God cursed his match with Arthur’s widow—though Catherine cited Deuteronomy and swore it remained unconsummated.",
+          "ttsText": "Anne Bull-in refused to become a mistress like her sister Mary, holding out for marriage. <short pause> Meanwhile Henry read Leviticus chapter twenty, verse twenty-one and feared God cursed his match with Arthur’s widow—though Catherine cited Deuteronomy and swore it remained unconsummated."
         },
         {
           "id": "b4",
@@ -1658,11 +1661,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Castel Sant’Angelo in Rome, where Imperial troops besieged Pope Clement VII in 1527.",
+          "midCaption": "Castel Sant’Angelo in Rome, besieged by Imperial troops in 1527.",
           "midSourceTag": "Rome · May 1527",
           "midSourceMeta": "Rome Heritage Archive",
           "text": "Wolsey’s legal attempts hit immovable European power. <short pause> Following May 1527’s Sack of Rome, Catherine’s nephew Emperor Charles V dominated Italy. Terrified of offending Charles, Pope Clement VII sent elderly Cardinal Campeggio slowly to London with secret instructions to stall.",
-          "ttsText": "Wolsey’s legal attempts hit immovable European power. <short pause> Following May 1527’s Sack of Rome, Catherine’s nephew Emperor Charles the Fifth dominated Italy. Terrified of offending Charles, Pope Clement the Seventh sent elderly Cardinal Cam-pej-ee-oh slowly to London with secret instructions to stall."
+          "ttsText": "Wool-zee’s legal attempts hit immovable European power. <short pause> Following May 1527’s Sack of Rome, Catherine’s nephew Emperor Charles the Fifth dominated Italy. Terrified of offending Charles, Pope Clement the Seventh sent elderly Cardinal Cam-pedge-oh slowly to London with secret instructions to stall."
         },
         {
           "id": "b5",
@@ -1682,8 +1685,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Blackfriars legatine court opened in June 1529, yet Catherine knelt before Henry, defended twenty faithful years, and appealed to Rome. <short pause> Once Charles V signed peace with the Pope at Barcelona, Campeggio abruptly adjourned Blackfriars on 30 July—and Rome recalled the case.",
-          "ttsText": "Blackfriars legatine court opened in June 1529, yet Catherine knelt before Henry, defended twenty faithful years, and appealed to Rome. <short pause> Once Charles the Fifth signed peace with the Pope at Barcelona, Cam-pej-ee-oh abruptly adjourned Blackfriars on the thirtieth of July—and Rome recalled the case."
+          "text": "Blackfriars opened in June 1529, yet Catherine knelt, defended twenty faithful years, and appealed to Rome. <short pause> After Charles V made papal peace at Barcelona, Campeggio adjourned Blackfriars on 30 July—and Rome recalled the case.",
+          "ttsText": "Blackfriars opened in June 1529, yet Catherine knelt, defended twenty faithful years, and appealed to Rome. <short pause> After Charles the Fifth made papal peace at Barcelona, Cam-pedge-oh adjourned Blackfriars on 30 July—and Rome recalled the case."
         },
         {
           "id": "b6",
@@ -1708,8 +1711,8 @@
           "midCaption": "Wolsey’s terracotta cardinal arms above Hampton Court’s inner gatehouse.",
           "midSourceTag": "Fall of Wolsey · 1529–30",
           "midSourceMeta": "Hampton Court Archive",
-          "text": "Anne Boleyn and the Duke of Norfolk whispered that Papal Legate Wolsey served Rome over Henry. <short pause> Indicted for Praemunire in October 1529 and stripped of York Place, Wolsey retired north—until treason arrest ended in his death at Leicester Abbey on 29 November 1530.",
-          "ttsText": "Anne Boleyn and the Duke of Norfolk whispered that Papal Legate Wolsey served Rome over Henry. <short pause> Indicted for pray-myoo-nye-ree in October 1529 and stripped of York Place, Wolsey retired north—until treason arrest ended in his death at Leicester Abbey on the twenty-ninth of November 1530."
+          "text": "Anne Boleyn and Norfolk whispered Papal Legate Wolsey served Rome first. <short pause> Charged with Praemunire in October 1529 and stripped of York Place, Wolsey retired north—until his arrest ended in death at Leicester Abbey on 29 November 1530.",
+          "ttsText": "Anne Bull-in and Norfolk whispered Papal Legate Wool-zee served Rome first. <short pause> Charged with prem yoo-nigh-ree in October 1529 and stripped of York Place, Wool-zee retired north—until his arrest ended in death at Leicester Abbey on 29 November 1530."
         },
         {
           "id": "b7",
@@ -1718,7 +1721,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_src_b_hever_castle_kent.jpg",
-          "caption": "The Boleyn faction, Clement VII’s papal seal, and Habsburg Rome crushed Wolsey between them.",
+          "caption": "The Boleyn faction, papal seal, and Rome crushed Wolsey between them.",
           "sourceTag": "Triad · 1527–30",
           "sourceMeta": "Faction, Papacy & Empire",
           "graphicIdx": 6,
@@ -1748,7 +1751,8 @@
               "tone": "red"
             }
           ],
-          "text": "Compare Hever Castle’s Boleyn faction, Queen Catherine’s royal coronation, and Rome’s fortress. <short pause> Even a master diplomat could not outmanoeuvre an Emperor who controlled Italy—and once Blackfriars collapsed, envious nobles and Boleyn allies swiftly struck him down."
+          "text": "Compare Hever Castle’s Boleyn faction, Queen Catherine’s royal coronation, and Rome’s fortress. <short pause> Even a master diplomat could not outmanoeuvre an Emperor who controlled Italy—and once Blackfriars collapsed, envious nobles and Boleyn allies swiftly struck him down.",
+          "ttsText": "Compare Hever Castle’s Bull-in faction, Queen Catherine’s royal coronation, and Rome’s fortress. <short pause> Even a master diplomat could not outmanoeuvre an Emperor who controlled Italy—and once Blackfriars collapsed, envious nobles and Bull-in allies swiftly struck him down."
         },
         {
           "id": "b8",
@@ -1757,7 +1761,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
-          "caption": "Henry’s love letter captured the personal urgency that destroyed Cardinal Wolsey.",
+          "caption": "Henry’s letter reveals the personal urgency that destroyed Wolsey.",
           "sourceTag": "Verdict · Why He Fell",
           "sourceMeta": "Vatican Apostolic Archive",
           "graphicIdx": 7,
@@ -1768,7 +1772,7 @@
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
           "text": "Pull back to Henry’s parchment letter. Wolsey did not fall because he turned disloyal—he fell because Henry’s impatience met an impossible European reality where Charles V held Clement VII prisoner in spirit.",
-          "ttsText": "Pull back to Henry’s parchment letter. Wolsey did not fall because he turned disloyal—he fell because Henry’s impatience met an impossible European reality where Charles the Fifth held Clement the Seventh prisoner in spirit."
+          "ttsText": "Pull back to Henry’s parchment letter. Wool-zee did not fall because he turned disloyal—he fell because Henry’s impatience met an impossible European reality where Charles the Fifth held Clement the Seventh prisoner in spirit."
         },
         {
           "id": "b9",
@@ -1777,7 +1781,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
-          "caption": "Wolsey’s fall convinced Henry that papal courts had failed—opening the door for Thomas Cromwell.",
+          "caption": "Wolsey’s 1529 fall proved papal courts failed—opening Cromwell’s path.",
           "sourceTag": "Final Synthesis · 1527–30",
           "sourceMeta": "Vatican Apostolic Archive",
           "graphicIdx": 7,
@@ -1788,18 +1792,18 @@
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
           "text": "Wolsey’s 1529 disgrace taught Henry VIII a fateful lesson: papal diplomacy could never annul Catherine’s marriage. To win a lawful male heir and wed Anne Boleyn, England would need a minister bold enough to break Rome’s power altogether.",
-          "ttsText": "Wolsey’s 1529 disgrace taught Henry the Eighth a fateful lesson: papal diplomacy could never annul Catherine’s marriage. To win a lawful male heir and wed Anne Boleyn, England would need a minister bold enough to break Rome’s power altogether."
+          "ttsText": "Wool-zee’s 1529 disgrace taught Henry the Eighth a fateful lesson: papal diplomacy could never annul Catherine’s marriage. To win a lawful male heir and wed Anne Bull-in, England would need a minister bold enough to break Rome’s power altogether."
         }
       ],
       "quickCheck": [
         {
           "q": "1. Why did Pope Clement VII instruct Cardinal Campeggio to stall the 1529 Blackfriars court?",
           "opts": [
-            "Clement feared Catherine’s nephew, Emperor Charles V, whose armies dominated Italy after the 1527 Sack of Rome",
             "Clement wished to crown Thomas Wolsey as the next King of England",
-            "Clement believed Leviticus 20:21 required Henry to marry Anne Boleyn immediately"
+            "Clement believed Leviticus 20:21 required Henry to marry Anne Boleyn immediately",
+            "Clement feared Catherine’s nephew, Emperor Charles V, whose armies dominated Italy after the 1527 Sack of Rome"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Following the 1527 Sack of Rome and 1529 Treaty of Barcelona, Clement VII could not risk offending Charles V by annulling Catherine of Aragon’s marriage."
         },
         {
@@ -1815,11 +1819,11 @@
         {
           "q": "3. Which combination of domestic and religious pressures drove Henry VIII’s annulment bid?",
           "opts": [
+            "Fear of civil war without a legitimate male heir, Henry’s reading of Leviticus 20:21, and Anne Boleyn’s refusal to be a mistress",
             "Catherine’s wish to become a nun and Princess Mary’s popularity in Spain",
-            "England’s need to rejoin the Treaty of Cambrai with Francis I",
-            "Fear of civil war without a legitimate male heir, Henry’s reading of Leviticus 20:21, and Anne Boleyn’s refusal to be a mistress"
+            "England’s need to rejoin the Treaty of Cambrai with Francis I"
           ],
-          "ans": 2,
+          "ans": 0,
           "fb": "Dynastic panic over having only Princess Mary, genuine religious scruples over Leviticus 20:21, and Anne Boleyn’s demand for marriage fused into the Great Matter."
         }
       ]
@@ -2010,7 +2014,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
-          "caption": "Wenceslaus Hollar engraving of Whitehall Palace on the Thames, nerve centre of Tudor politics.",
+          "caption": "Hollar etching of Whitehall Palace, nerve centre of Tudor royal politics.",
           "sourceTag": "Whitehall · 1529–34",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 0,
@@ -2020,7 +2024,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Stand beside Whitehall Palace after Wolsey’s 1529 fall, where Thomas Cromwell quietly forged royal supremacy."
+          "text": "Stand beside Whitehall Palace after Wolsey’s 1529 fall, where Thomas Cromwell quietly forged royal supremacy.",
+          "ttsText": "Stand beside Whitehall Palace after Wool-zee’s 1529 fall, where Thomas Cromwell quietly forged royal supremacy."
         },
         {
           "id": "b1",
@@ -2029,7 +2034,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
-          "caption": "Detail of Whitehall’s riverside chambers seized from Wolsey in 1529 to house Henry’s court.",
+          "caption": "Whitehall’s riverside chambers, seized from Wolsey by the Crown in 1529.",
           "sourceTag": "Whitehall · Court Hub",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 0,
@@ -2040,7 +2045,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Zoom onto Whitehall’s riverside chimneys, seized from Wolsey in 1529. <short pause> Unlike the scarlet Cardinal, Wolsey’s quiet lawyer Thomas Cromwell wore plain black wool, avoided building rival palaces, and rose by calling himself a humble clerk carrying out Henry’s genius.",
-          "ttsText": "Zoom onto Whitehall’s riverside chimneys, seized from Wolsey in 1529. <short pause> Unlike the scarlet Cardinal, Wolsey’s quiet lawyer Thomas Cromwell wore plain black wool, avoided building rival palaces, and rose by calling himself a humble clerk carrying out Henry’s genius."
+          "ttsText": "Zoom onto Whitehall’s riverside chimneys, seized from Wool-zee in 1529. <short pause> Unlike the scarlet Cardinal, Wool-zee’s quiet lawyer Thomas Cromwell wore plain black wool, avoided building rival palaces, and rose by calling himself a humble clerk carrying out Henry’s genius."
         },
         {
           "id": "b2",
@@ -2049,7 +2054,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_b1_ipswich_wolsey_gate_tudor.jpg",
-          "caption": "Wolsey’s red-brick gateway in Ipswich, linked to the twenty-nine priories Cromwell dissolved.",
+          "caption": "Wolsey’s Ipswich gateway, tied to twenty-nine priories Cromwell dissolved.",
           "sourceTag": "Ipswich · 1524–29",
           "sourceMeta": "Suffolk Heritage Record",
           "graphicIdx": 1,
@@ -2062,11 +2067,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l02_b1_christ_church_tom_quad_oxford.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Tom Quad at Christ Church, Oxford, funded from priories Cromwell dissolved for Wolsey.",
+          "midCaption": "Christ Church, Oxford, funded from priories Cromwell closed for Wolsey.",
           "midSourceTag": "Cardinal College · Oxford",
           "midSourceMeta": "Oxford Architectural Record",
           "text": "Born in Putney to a blacksmith and brewer, Cromwell spent his youth as a soldier, Florentine bank clerk, and Antwerp cloth merchant. <short pause> Returning fluent in three languages, he served Wolsey from 1524, dissolving twenty-nine tiny priories for Oxford and Ipswich colleges.",
-          "ttsText": "Born in Putney to a blacksmith and brewer, Cromwell spent his youth as a soldier, Florentine bank clerk, and Antwerp cloth merchant. <short pause> Returning fluent in three languages, he served Wolsey from 1524, dissolving twenty-nine tiny priories for Oxford and Ipswich colleges."
+          "ttsText": "Born in Putney to a blacksmith and brewer, Cromwell spent his youth as a soldier, Florentine bank clerk, and Antwerp cloth merchant. <short pause> Returning fluent in three languages, he served Wool-zee from 1524, dissolving twenty-nine tiny priories for Oxford and Ipswich colleges."
         },
         {
           "id": "b3",
@@ -2075,7 +2080,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
-          "caption": "Wenceslaus Hollar view of Westminster Hall and Palace Yard where Parliament and law courts met.",
+          "caption": "Hollar view of Westminster Hall and Palace Yard, seat of Parliament.",
           "sourceTag": "Westminster · 1529–31",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 2,
@@ -2086,8 +2091,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "When Wolsey fell, Cromwell became MP for Taunton in November 1529 and defended his old master in the Commons. <short pause> As Norfolk and More stalled over the annulment, bold statutory proposals won Cromwell a Royal Council seat—fining English clergy £118,840 in 1531.",
-          "ttsText": "When Wolsey fell, Cromwell became Member of Parliament for Taunton in November 1529 and defended his old master in the Commons. <short pause> As Norfolk and More stalled over the annulment, bold statutory proposals won Cromwell a Royal Council seat—fining English clergy one hundred and eighteen thousand pounds in 1531."
+          "text": "Elected MP for Taunton in November 1529, Cromwell defended Wolsey in the Commons. <short pause> As Norfolk and More stalled, bold statutory bills won Cromwell a Council seat—helping fine clergy £118,840 in 1531.",
+          "ttsText": "Elected Member of Parliament for Taunton in November 1529, Cromwell defended Wool-zee in the Commons. <short pause> As Norfolk and More stalled, bold statutory bills won Cromwell a Council seat—helping fine clergy one hundred and eighteen thousand eight hundred and forty pounds in 1531."
         },
         {
           "id": "b4",
@@ -2096,7 +2101,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
-          "caption": "Map connecting Westminster Parliament, Dunstable’s annulment court, and Canterbury’s archbishopric.",
+          "caption": "Map linking Westminster Parliament, Dunstable court, and Canterbury.",
           "sourceTag": "Break with Rome · 1532–33",
           "sourceMeta": "Hub Historical Atlas",
           "graphicIdx": 3,
@@ -2109,11 +2114,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/ks3_med7/med7_l3_card_canterbury_cathedral_towers.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Canterbury Cathedral, mother church of Archbishop Thomas Cranmer, who annulled Henry’s first marriage.",
+          "midCaption": "Canterbury Cathedral, seat of Archbishop Cranmer who annulled the match.",
           "midSourceTag": "Canterbury · May 1533",
           "midSourceMeta": "Kent Heritage Archive",
-          "text": "Cromwell grasped one plain fact: Charles V would never let Rome grant an annulment, so Parliament must act. <short pause> May 1532’s Submission of the Clergy drove More to resign. When Anne fell pregnant, March 1533’s Appeals Act let Archbishop Cranmer annul Catherine’s union.",
-          "ttsText": "Cromwell grasped one plain fact: Charles the Fifth would never let Rome grant an annulment, so Parliament must act. <short pause> May 1532’s Submission of the Clergy drove More to resign. When Anne fell pregnant, March 1533’s Appeals Act let Archbishop Cranmer annul Catherine’s union."
+          "text": "Seeing Charles V would block a Roman annulment, Cromwell turned to Parliament. <short pause> May 1532’s Submission of the Clergy pushed More to resign—and March 1533’s Appeals Act let Cranmer annul Catherine’s marriage.",
+          "ttsText": "Seeing Charles the Fifth would block a Roman annulment, Cromwell turned to Parliament. <short pause> May 1532’s Submission of the Clergy pushed More to resign—and March 1533’s Appeals Act let Cranmer annul Catherine’s marriage."
         },
         {
           "id": "b5",
@@ -2122,7 +2127,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_b4_great_seal_henry_viii.jpg",
-          "caption": "Great Seal of King Henry VIII representing sovereign royal justice across the realm.",
+          "caption": "Great Seal of Henry VIII symbolising sovereign English royal justice.",
           "sourceTag": "Imperial Crown · 1533",
           "sourceMeta": "British Library",
           "graphicIdx": 4,
@@ -2133,8 +2138,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Stamped with Henry’s Great Seal, Cromwell’s Appeals Act declared boldly that this realm of England is an empire. <short pause> Claiming ancient English kings owed obedience to nobody beneath God, that ringing constitutional formula flattered Henry’s pride while banning Catherine from appealing to Rome.",
-          "ttsText": "Stamped with Henry’s Great Seal, Cromwell’s Appeals Act declared boldly that this realm of England is an empire. <short pause> Claiming ancient English kings owed obedience to nobody beneath God, that ringing constitutional formula flattered Henry’s pride while banning Catherine from appealing to Rome."
+          "text": "Stamped with Henry’s Great Seal, Cromwell’s Appeals Act declared boldly that this realm of England is an empire. <short pause> Claiming ancient English kings owed obedience to nobody beneath God, that ringing constitutional formula flattered Henry’s pride while banning Catherine from appealing to Rome."
         },
         {
           "id": "b6",
@@ -2143,7 +2147,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
-          "caption": "Westminster court chamber reflecting the legal and conciliar machinery Cromwell harnessed.",
+          "caption": "Westminster chamber representing the conciliar machinery Cromwell led.",
           "sourceTag": "Chief Minister · 1533–36",
           "sourceMeta": "British Museum",
           "graphicIdx": 5,
@@ -2163,7 +2167,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_b1_ipswich_wolsey_gate_tudor.jpg",
-          "caption": "Wolsey’s Ipswich legacy, Henry’s Great Seal, and the Break with Rome map chart Cromwell’s ascent.",
+          "caption": "Wolsey’s training, the Great Seal, and Rome’s break trace Cromwell’s rise.",
           "sourceTag": "Triad · 1529–34",
           "sourceMeta": "Law, Statute & Office",
           "graphicIdx": 6,
@@ -2193,7 +2197,8 @@
               "tone": "green"
             }
           ],
-          "text": "Compare Wolsey’s Ipswich training, the Great Seal, and Canterbury Cathedral. <short pause> Cromwell rose because he solved what noblemen could not: using Parliamentary statute to sever Rome’s courts while presenting every triumph as Henry’s own inspiration."
+          "text": "Compare Wolsey’s Ipswich training, the Great Seal, and Canterbury Cathedral. <short pause> Cromwell rose because he solved what noblemen could not: using Parliamentary statute to sever Rome’s courts while presenting every triumph as Henry’s own inspiration.",
+          "ttsText": "Compare Wool-zee’s Ipswich training, the Great Seal, and Canterbury Cathedral. <short pause> Cromwell rose because he solved what noblemen could not: using Parliamentary statute to sever Rome’s courts while presenting every triumph as Henry’s own inspiration."
         },
         {
           "id": "b8",
@@ -2202,7 +2207,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
-          "caption": "Whitehall remained Henry’s stage—where even an indispensable Secretary served at royal pleasure.",
+          "caption": "At Whitehall, even an indispensable minister served at Henry’s pleasure.",
           "sourceTag": "Verdict · Royal Favour",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 7,
@@ -2231,28 +2236,29 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Between 1529 and 1534, Thomas Cromwell solved Henry’s annulment through Parliament, crowned Anne Boleyn, and rebuilt the Principal Secretaryship—proving legal mastery could lift a Putney merchant above England’s proudest peers."
+          "text": "Between 1529 and 1534, Thomas Cromwell solved Henry’s annulment through Parliament, crowned Anne Boleyn, and rebuilt the Principal Secretaryship—proving legal mastery could lift a Putney merchant above England’s proudest peers.",
+          "ttsText": "Between 1529 and 1534, Thomas Cromwell solved Henry’s annulment through Parliament, crowned Anne Bull-in, and rebuilt the Principal Secretaryship—proving legal mastery could lift a Putney merchant above England’s proudest peers."
         }
       ],
       "quickCheck": [
         {
           "q": "1. How did Cromwell break the deadlock over Henry VIII’s annulment between 1532 and 1533?",
           "opts": [
-            "He persuaded Emperor Charles V to withdraw Imperial troops from Italy",
             "He used Parliamentary statutes like the Act in Restraint of Appeals to ban appeals to Rome so Cranmer could annul the marriage in England",
+            "He persuaded Emperor Charles V to withdraw Imperial troops from Italy",
             "He bought Pope Clement VII’s resignation with forced loans from London merchants"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Realising Rome would never defy Charles V, Cromwell used Parliament and the 1533 Appeals Act to settle the annulment inside England."
         },
         {
           "q": "2. Why did Cromwell’s 1533 preamble claiming \"this realm of England is an empire\" appeal so strongly to Henry VIII?",
           "opts": [
-            "It echoed Henry’s belief that he held supreme royal authority beneath God alone without foreign papal interference",
             "It promised to unite England permanently with the French crown",
+            "It echoed Henry’s belief that he held supreme royal authority beneath God alone without foreign papal interference",
             "It abolished Parliament’s right to vote on future royal taxes"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Cromwell’s legal formula flattered Henry’s belief in divine-right imperial sovereignty while providing legal justification to sever papal courts."
         },
         {
@@ -2456,7 +2462,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/upgraded/gcse-med-eee/eee_tower_of_london_1597_haiward.jpg",
-          "caption": "1597 survey of the Tower of London showing the White Tower, curtain walls, and Tower Green.",
+          "caption": "1597 survey of the Tower of London, curtain walls, and Tower Green.",
           "sourceTag": "Tower of London · 1536",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -2466,7 +2472,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Look over the Tower of London, where Anne Boleyn’s execution reshaped Tudor politics overnight."
+          "text": "Look over the Tower of London, where Anne Boleyn’s execution reshaped Tudor politics overnight.",
+          "ttsText": "Look over the Tower of London, where Anne Bull-in’s execution reshaped Tudor politics overnight."
         },
         {
           "id": "b1",
@@ -2475,7 +2482,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/upgraded/gcse-med-eee/eee_tower_of_london_1597_haiward.jpg",
-          "caption": "Detail of the inner fortress beside St Peter ad Vincula where Anne Boleyn died on 19 May 1536.",
+          "caption": "Inner fortress beside St Peter’s chapel where Anne died on 19 May 1536.",
           "sourceTag": "Tower Green · May 1536",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -2486,7 +2493,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Zoom onto the inner bailey beside St Peter’s chapel, where a Calais swordsman beheaded Anne Boleyn on 19 May 1536. <short pause> Just three years after tearing England from Rome to crown her, Henry stood betrothed to Jane Seymour twenty-four hours later.",
-          "ttsText": "Zoom onto the inner bailey beside St Peter’s chapel, where a Calais swordsman beheaded Anne Boleyn on the nineteenth of May 1536. <short pause> Just three years after tearing England from Rome to crown her, Henry stood betrothed to Jane Seymour twenty-four hours later."
+          "ttsText": "Zoom onto the inner bailey beside St Peter’s chapel, where a Calais swordsman beheaded Anne Bull-in on 19 May 1536. <short pause> Just three years after tearing England from Rome to crown her, Henry stood betrothed to Jane Seymour twenty-four hours later."
         },
         {
           "id": "b2",
@@ -2508,11 +2515,10 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l01_b2_westminster_tournament_roll_1511.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Tudor tournament spectacle—in January 1536 a jousting crash left Henry unconscious for two hours.",
+          "midCaption": "Tournament roll—a January 1536 jousting crash left Henry unconscious.",
           "midSourceTag": "Tiltyard Crash · 1536",
           "midSourceMeta": "College of Arms",
-          "text": "After Princess Elizabeth’s birth in 1533, Anne suffered a painful 1534 miscarriage while Henry tired of her sharp tongue and courted quiet Jane Seymour. <short pause> On 7 January 1536, Catherine of Aragon died—and days after Henry’s near-fatal jousting fall, Anne miscarried a son.",
-          "ttsText": "After Princess Elizabeth’s birth in 1533, Anne suffered a painful 1534 miscarriage while Henry tired of her sharp tongue and courted quiet Jane Seymour. <short pause> On the seventh of January 1536, Catherine of Aragon died—and days after Henry’s near-fatal jousting fall, Anne miscarried a son."
+          "text": "After Elizabeth’s birth, Anne suffered a 1534 miscarriage while Henry tired of her sharp tongue and courted Jane Seymour. <short pause> On 7 January 1536, Catherine died—and days after Henry’s jousting crash, Anne miscarried a son."
         },
         {
           "id": "b3",
@@ -2521,7 +2527,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-          "caption": "Wenceslaus Hollar view of the Tower of London and Tower Hill execution ground.",
+          "caption": "Hollar etching of the Tower beside Tower Hill where Anne’s circle died.",
           "sourceTag": "Treason Trial · May 1536",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 2,
@@ -2532,8 +2538,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Former allies collided fatally in spring 1536: Anne opposed Cromwell’s Imperial talks and wanted dissolved abbey wealth spent on charity. <short pause> Fearing destruction, Cromwell interrogated musician Mark Smeaton on 30 April, arrested five men including Anne’s brother George, and executed almost certainly innocent Anne.",
-          "ttsText": "Former allies collided fatally in spring 1536: Anne opposed Cromwell’s Imperial talks and wanted dissolved abbey wealth spent on charity. <short pause> Fearing destruction, Cromwell interrogated musician Mark Smeaton on the thirtieth of April, arrested five men including Anne’s brother George, and executed almost certainly innocent Anne."
+          "text": "Allies collided in spring 1536: Anne opposed Cromwell’s Imperial talks and wanted abbey wealth for charity. <short pause> Fearing ruin, Cromwell questioned Mark Smeaton on 30 April, arrested five men including George Boleyn, and executed almost certainly innocent Anne.",
+          "ttsText": "Allies collided in spring 1536: Anne opposed Cromwell’s Imperial talks and wanted abbey wealth for charity. <short pause> Fearing ruin, Cromwell questioned Mark Smeaton on 30 April, arrested five men including George Bull-in, and executed almost certainly innocent Anne."
         },
         {
           "id": "b4",
@@ -2542,7 +2548,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
-          "caption": "Great Hall at Hampton Court, where Jane Seymour’s quiet courtly style replaced French fashion.",
+          "caption": "Hampton Court Great Hall, scene of Jane Seymour’s quiet courtly reign.",
           "sourceTag": "Marriage · 30 May 1536",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 3,
@@ -2553,8 +2559,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Marrying Henry on 30 May 1536, demure Jane Seymour chose the motto Bound to obey and serve, banned French gowns, and lifted her brother Edward Seymour. <short pause> Backed by conservatives, Jane reconciled Henry with Lady Mary while June’s Succession Act bastardised both Mary and Elizabeth.",
-          "ttsText": "Marrying Henry on the thirtieth of May 1536, demure Jane Seymour chose the motto Bound to obey and serve, banned French gowns, and lifted her brother Edward Seymour. <short pause> Backed by conservatives, Jane reconciled Henry with Lady Mary while June’s Succession Act bastardised both Mary and Elizabeth."
+          "text": "Marrying Henry on 30 May 1536, Jane Seymour chose Bound to obey and serve, banned French gowns, and lifted brother Edward Seymour. <short pause> Backed by conservatives, she reconciled Henry with Mary as June’s Succession Act bastardised both princesses."
         },
         {
           "id": "b5",
@@ -2563,19 +2568,18 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
-          "caption": "The White Tower of London, whose cannon fired two thousand salutes for Prince Edward’s birth.",
+          "caption": "The White Tower, whose cannon fired 2,000 salutes for Prince Edward.",
           "sourceTag": "Male Heir · 12 Oct 1537",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 4,
           "scale": 1.13,
           "driftScale": 1.14,
           "originX": 50,
-          "originY": 42,
+          "originY": 34,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "After nearly thirty hours of labour at Hampton Court, Jane delivered Prince Edward on 12 October 1537. <short pause> Tower guns fired two thousand salutes while free wine ran in Cheapside. With Catherine and Anne both dead, even Catholic Europe accepted Edward as Henry’s undisputed heir.",
-          "ttsText": "After nearly thirty hours of labour at Hampton Court, Jane delivered Prince Edward on the twelfth of October 1537. <short pause> Tower guns fired two thousand salutes while free wine ran in Cheapside. With Catherine and Anne both dead, even Catholic Europe accepted Edward as Henry’s undisputed heir."
+          "text": "After long labour at Hampton Court, Jane delivered Prince Edward on 12 October 1537. <short pause> Tower cannon fired two thousand salutes as free wine flowed in Cheapside. With Catherine and Anne dead, Catholic Europe accepted Edward as lawful heir."
         },
         {
           "id": "b6",
@@ -2584,7 +2588,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l04_src_b_hever_castle_kent.jpg",
-          "caption": "Hever Castle, later granted to Anne of Cleves as the Crown searched abroad for a fourth queen.",
+          "caption": "Hever Castle, later granted to Anne of Cleves as Henry sought a bride.",
           "sourceTag": "Postnatal Death · Oct 1537",
           "sourceMeta": "Kent Heritage Archive",
           "graphicIdx": 5,
@@ -2597,11 +2601,10 @@
           "pauseAfterSec": 0.8,
           "midImage": "/images/henry_viii_ministers/l08_b3_anne_of_cleves_house_lewes.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Timber-framed Sussex house at Lewes forming part of Anne of Cleves’s eventual settlement.",
+          "midCaption": "Tudor house at Lewes forming part of Anne of Cleves’s 1540 settlement.",
           "midSourceTag": "Foreign Search · 1537–39",
           "midSourceMeta": "Sussex Past Archive",
-          "text": "Twelve days after Edward’s birth, Jane Seymour died of postnatal infection on 24 October 1537. <short pause> Heartbroken Henry wore black into the New Year and buried her at Windsor. Yet one infant son felt perilous—so councillors pressed Cromwell to find a foreign fourth wife.",
-          "ttsText": "Twelve days after Edward’s birth, Jane Seymour died of postnatal infection on the twenty-fourth of October 1537. <short pause> Heartbroken Henry wore black into the New Year and buried her at Windsor. Yet one infant son felt perilous—so councillors pressed Cromwell to find a foreign fourth wife."
+          "text": "Twelve days later, Jane died of postnatal infection on 24 October 1537. <short pause> Grieving Henry wore black until spring and buried her at Windsor. Yet one infant son left the dynasty fragile—pressing Cromwell to seek a foreign fourth queen."
         },
         {
           "id": "b7",
@@ -2610,7 +2613,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-          "caption": "Tower executions, Hampton Court celebrations, and Tower cannon marked 1536–37’s dynastic swing.",
+          "caption": "Tower arrests, court weddings, and cannon marked 1536–37’s royal turn.",
           "sourceTag": "Triad · 1536–37",
           "sourceMeta": "Fall, Birth & Grief",
           "graphicIdx": 6,
@@ -2649,7 +2652,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/upgraded/gcse-med-eee/eee_tower_of_london_1597_haiward.jpg",
-          "caption": "The Tower’s moat and walls remind us how swiftly royal disillusionment turned into treason.",
+          "caption": "The Tower’s moat shows how quickly royal displeasure meant treason.",
           "sourceTag": "Verdict · Deadly Faction",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -2659,7 +2662,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back over the Tower’s moat. Anne Boleyn’s fall revealed that even a crowned queen or chief minister stood one faction defeat away from the scaffold whenever Henry’s patience snapped."
+          "text": "Pull back over the Tower’s moat. Anne Boleyn’s fall revealed that even a crowned queen or chief minister stood one faction defeat away from the scaffold whenever Henry’s patience snapped.",
+          "ttsText": "Pull back over the Tower’s moat. Anne Bull-in’s fall revealed that even a crowned queen or chief minister stood one faction defeat away from the scaffold whenever Henry’s patience snapped."
         },
         {
           "id": "b9",
@@ -2668,7 +2672,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/upgraded/gcse-med-eee/eee_tower_of_london_1597_haiward.jpg",
-          "caption": "Securing Prince Edward still left Cromwell tasked with arranging Henry’s next royal marriage.",
+          "caption": "Prince Edward’s birth still left Cromwell tasked with a fourth match.",
           "sourceTag": "Final Synthesis · 1536–37",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -2685,21 +2689,21 @@
         {
           "q": "1. Why did Catherine of Aragon’s death on 7 January 1536 dangerously weaken Anne Boleyn’s position?",
           "opts": [
-            "Henry was now free to discard Anne and marry a third wife without anyone demanding he return to Catherine",
             "Catherine left her entire Spanish inheritance to Thomas Cromwell",
+            "Henry was now free to discard Anne and marry a third wife without anyone demanding he return to Catherine",
             "Princess Elizabeth was immediately declared England’s only possible heir"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "While Catherine lived, discarding Anne risked pressure to reconcile with Catherine; once she died, a fresh marriage offered Henry an undisputed heir."
         },
         {
           "q": "2. Why did Thomas Cromwell move against Anne Boleyn in April–May 1536?",
           "opts": [
-            "Anne demanded England rejoin papal obedience immediately",
             "Anne clashed with him over Habsburg diplomacy and monastic funds while Henry turned toward Jane Seymour, threatening Cromwell’s survival",
+            "Anne demanded England rejoin papal obedience immediately",
             "Mark Smeaton confessed that Anne was plotting to crown Edward Seymour"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Fearing Anne would destroy him just as she had toppled Wolsey, Cromwell used Mark Smeaton’s tortured confession to arrest and execute Anne and five men."
         },
         {
@@ -2903,7 +2907,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg",
-          "caption": "Illuminated 1535 Valor Ecclesiasticus folio recording every English church and monastery’s income.",
+          "caption": "Illuminated 1535 Valor Ecclesiasticus listing every church’s income.",
           "sourceTag": "Valor Survey · 1535",
           "sourceMeta": "The National Archives",
           "graphicIdx": 0,
@@ -2914,7 +2918,7 @@
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
           "text": "Open the 1535 Valor Ecclesiasticus, as Cromwell rebuilt Tudor finance, council rule, and Parliament.",
-          "ttsText": "Open the 1535 Vah-lor Ek-lee-zee-ass-ti-kus, as Cromwell rebuilt Tudor finance, council rule, and Parliament."
+          "ttsText": "Open the 1535 Vah-lor Ek-lee-zee-as-tik-uss, as Cromwell rebuilt Tudor finance, council rule, and Parliament."
         },
         {
           "id": "b1",
@@ -2923,7 +2927,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg",
-          "caption": "Detail of Henry VIII enthroned inside the decorated initial V of the 1535 Valor Ecclesiasticus.",
+          "caption": "Henry VIII enthroned inside the initial V of the 1535 Valor manuscript.",
           "sourceTag": "Royal Tax Roll · 1535",
           "sourceMeta": "The National Archives",
           "graphicIdx": 0,
@@ -2933,8 +2937,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto Henry enthroned inside the Valor Ecclesiasticus. <short pause> Before 1534, ordinary Crown income hovered near £100,000. First Fruits and Tenths plus this six-month survey added £40,000 instantly—and exposed monastic incomes exceeding £160,000 yearly.",
-          "ttsText": "Zoom onto Henry enthroned inside the Vah-lor Ek-lee-zee-ass-ti-kus. <short pause> Before 1534, ordinary Crown income hovered near one hundred thousand pounds. First Fruits and Tenths plus this six-month survey added forty thousand pounds instantly—and exposed monastic incomes exceeding one hundred and sixty thousand pounds yearly."
+          "text": "Zoom onto Henry enthroned inside the Valor Ecclesiasticus. <short pause> Before 1534, ordinary Crown income hovered near £100,000. First Fruits and Tenths added £40,000 immediately—and this six-month survey exposed monastic wealth exceeding £160,000 yearly.",
+          "ttsText": "Zoom onto Henry enthroned inside the Vah-lor Ek-lee-zee-as-tik-uss. <short pause> Before 1534, ordinary Crown income hovered near one hundred thousand pounds. First Fruits and Tenths added forty thousand pounds immediately—and this six-month survey exposed monastic wealth exceeding one hundred and sixty thousand pounds yearly."
         },
         {
           "id": "b2",
@@ -2964,7 +2968,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_b4_great_seal_henry_viii.jpg",
-          "caption": "Henry VIII’s Great Seal signifying unified royal law across former feudal liberties.",
+          "caption": "Great Seal of Henry VIII marking unified Crown law across the realm.",
           "sourceTag": "Privy Council · 1536–40",
           "sourceMeta": "British Library",
           "graphicIdx": 2,
@@ -2977,11 +2981,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Titchfield Abbey’s Tudor conversion—monastic revenues flowed into royal courts like Augmentations.",
+          "midCaption": "Titchfield Abbey conversion—monastic land wealth flowed to Augmentations.",
           "midSourceTag": "Augmentations · 1536+",
           "midSourceMeta": "Hampshire Heritage Record",
-          "text": "Between 1536 and 1540, Cromwell shrunk the swollen fifty-man Royal Council into a twenty-member Privy Council with a clerk and minute book. <short pause> Outside Westminster, 1536 statutes abolished private liberties, created Welsh shires and MPs, and strengthened the Council of the North.",
-          "ttsText": "Between 1536 and 1540, Cromwell shrunk the swollen fifty-man Royal Council into a twenty-member Privy Council with a clerk and minute book. <short pause> Outside Westminster, 1536 statutes abolished private liberties, created Welsh shires and Members of Parliament, and strengthened the Council of the North."
+          "text": "Cromwell trimmed the bloated fifty-man Royal Council into a twenty-member Privy Council with clerk and minute book. <short pause> Outside Westminster, 1536 statutes ended private liberties, created Welsh shires and MPs, and strengthened northern government.",
+          "ttsText": "Cromwell trimmed the bloated fifty-man Royal Council into a twenty-member Privy Council with clerk and minute book. <short pause> Outside Westminster, 1536 statutes ended private liberties, created Welsh shires and Members of Parliament, and strengthened northern government."
         },
         {
           "id": "b4",
@@ -2990,7 +2994,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
-          "caption": "Whitehall and Westminster waterfront, connecting royal court policy to Parliamentary legislation.",
+          "caption": "Whitehall and Westminster waterfront linking court and Parliament.",
           "sourceTag": "Statute Law · 1529–36",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 3,
@@ -3007,7 +3011,7 @@
           "midSourceTag": "Council of North · York",
           "midSourceMeta": "York Heritage Archive",
           "text": "Wolsey called Parliament just twice in fifteen years; Cromwell used all seven sessions of the Reformation Parliament to pass 137 statutes. <short pause> Because King-in-Parliament outranked any court, statute reshaped Church and succession—yet MPs were no passive rubber stamp.",
-          "ttsText": "Wolsey called Parliament just twice in fifteen years; Cromwell used all seven sessions of the Reformation Parliament to pass one hundred and thirty-seven statutes. <short pause> Because King-in-Parliament outranked any court, statute reshaped Church and succession—yet Members of Parliament were no passive rubber stamp."
+          "ttsText": "Wool-zee called Parliament just twice in fifteen years; Cromwell used all seven sessions of the Reformation Parliament to pass one hundred and thirty-seven statutes. <short pause> Because King-in-Parliament outranked any court, statute reshaped Church and succession—yet Members of Parliament were no passive rubber stamp."
         },
         {
           "id": "b5",
@@ -3016,7 +3020,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b3_parliament_of_henry_viii_1523.jpg",
-          "caption": "Tudor Parliament sitting before the throne with Lords spiritual, peers, and Commons.",
+          "caption": "Tudor Parliament sitting before Henry VIII with Lords and Commons.",
           "sourceTag": "Commons Management",
           "sourceMeta": "Royal Collection Trust",
           "graphicIdx": 4,
@@ -3037,7 +3041,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
-          "caption": "Westminster Hall’s medieval roof above the seat of English statutory and common law.",
+          "caption": "Westminster Hall roof above England’s statutory and common-law courts.",
           "sourceTag": "Historiography · 1534–40",
           "sourceMeta": "Parliamentary Archives",
           "graphicIdx": 5,
@@ -3050,7 +3054,7 @@
           "pauseAfterSec": 0.8,
           "midImage": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Westminster Hall exterior, enduring monument to English institutional continuity.",
+          "midCaption": "Westminster Hall exterior, enduring symbol of institutional continuity.",
           "midSourceTag": "Traditional vs Modern",
           "midSourceMeta": "Metropolitan Museum of Art",
           "text": "Did Cromwell achieve a Tudor Revolution? <short pause> The Traditional View stresses lasting bureaucratic courts, unified borders, sovereign statutes, and a Privy Council that ran England without a Chief Minister after 1540. The Modern View counters that 1536 crisis drove hasty fixes—and faction stayed lethal."
@@ -3062,7 +3066,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_src_b_tudor_silver_groat_henry_viii.jpg",
-          "caption": "Tax coinage, Parliamentary sittings, and Westminster Hall anchor Cromwell’s administrative legacy.",
+          "caption": "Coinage, 137 statutes, and Westminster anchor Cromwell’s reforms.",
           "sourceTag": "Triad · 1534–40",
           "sourceMeta": "Finance, Parliament & Council",
           "graphicIdx": 6,
@@ -3101,7 +3105,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg",
-          "caption": "The illuminated Valor Ecclesiasticus placed Henry VIII himself at the centre of administrative reform.",
+          "caption": "The illuminated Valor placed Henry VIII atop administrative reform.",
           "sourceTag": "Verdict · King vs State",
           "sourceMeta": "The National Archives",
           "graphicIdx": 7,
@@ -3111,7 +3115,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back to Henry’s figure on the Valor parchment. Salaried courts and minute books never tamed court patronage—or stopped Henry burning monastic capital on foreign wars once Cromwell was gone."
+          "text": "Pull back to Henry’s figure on the Valor parchment. Salaried courts and minute books never tamed court patronage—or stopped Henry burning monastic capital on foreign wars once Cromwell was gone.",
+          "ttsText": "Pull back to Henry’s figure on the Vah-lor parchment. Salaried courts and minute books never tamed court patronage—or stopped Henry burning monastic capital on foreign wars once Cromwell was gone."
         },
         {
           "id": "b9",
@@ -3120,7 +3125,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg",
-          "caption": "Cromwell’s 1534–40 reforms built durable institutions while leaving royal whim unchallenged.",
+          "caption": "Cromwell’s 1534–40 departments endured, yet royal whim stayed supreme.",
           "sourceTag": "Final Synthesis · 1534–40",
           "sourceMeta": "The National Archives",
           "graphicIdx": 7,
@@ -3138,10 +3143,10 @@
           "q": "1. Why did Cromwell establish permanent bureaucratic departments such as the 1536 Court of Augmentations?",
           "opts": [
             "To replace Parliamentary statutes with royal proclamations",
-            "Because swelling monastic revenues past £250,000 overwhelmed informal Privy Chamber cash management",
-            "To return former abbey estates directly to Pope Paul III"
+            "To return former abbey estates directly to Pope Paul III",
+            "Because swelling monastic revenues past £250,000 overwhelmed informal Privy Chamber cash management"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Monastic confiscations more than doubled royal income past £250,000, requiring salaried auditors in permanent courts like Augmentations."
         },
         {
@@ -3158,10 +3163,10 @@
           "q": "3. How did Cromwell’s use of Parliament differ sharply from Cardinal Wolsey’s?",
           "opts": [
             "Cromwell barred MPs from debating religious or succession bills",
-            "Cromwell summoned Parliament only once to approve the Amicable Grant",
-            "Cromwell passed 137 statutes across seven sessions, using pamphlets, committees, and compromise to anchor King-in-Parliament"
+            "Cromwell passed 137 statutes across seven sessions, using pamphlets, committees, and compromise to anchor King-in-Parliament",
+            "Cromwell summoned Parliament only once to approve the Amicable Grant"
           ],
-          "ans": 2,
+          "ans": 1,
           "fb": "Whereas Wolsey called Parliament just twice in fifteen years, Cromwell made King-in-Parliament the sovereign legislative engine of the 1530s."
         }
       ]
@@ -3176,8 +3181,9 @@
         "hookQuestion": "How did an unpopular German alliance, conservative bishops, and teenage Catherine Howard carry Cromwell from Earl of Essex to Tower Hill in sixteen weeks?",
         "hookSub": "Press Play to inspect Wenceslaus Hollar’s Tower engraving alongside the Cleves atlas, St Paul’s, Anne of Cleves’s Lewes house, and Hampton Court.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Seventeenth-century etching by Wenceslaus Hollar depicting the Tower of London and Tower Hill execution ground beside the Thames.",
-        "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg"
+        "provenance": "Seventeenth-century etching by Wenceslaus Hollar (‘Castrum Royale Londinense, vulgo the TOWER’) depicting the Tower of London riverside elevation, beside which Thomas Cromwell was executed on Tower Hill on 28 July 1540.",
+        "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
+        "caption": "Wenceslaus Hollar’s Tower of London etching; Cromwell died on nearby Tower Hill, 28 July 1540."
       },
       "graphics": [
         {
@@ -3355,7 +3361,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-          "caption": "Wenceslaus Hollar engraving of the Tower of London and Tower Hill execution site.",
+          "caption": "Hollar etching of the Tower of London beside Tower Hill (28 July 1540).",
           "sourceTag": "Tower Hill · July 1540",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 0,
@@ -3374,7 +3380,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-          "caption": "Detail of the Tower ramparts beside Tower Hill where Cromwell died on 28 July 1540.",
+          "caption": "Tower walls beside nearby Tower Hill where Cromwell died on 28 July 1540.",
           "sourceTag": "Arrest to Axe · 1540",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 0,
@@ -3384,8 +3390,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto the fortress walls towering above Tower Hill. <short pause> Arrested at the Privy Council table on 10 June 1540 as Norfolk ripped the St George medal from his neck, Cromwell died here on 28 July—the exact morning Henry married Catherine Howard.",
-          "ttsText": "Zoom onto the fortress walls towering above Tower Hill. <short pause> Arrested at the Privy Council table on the tenth of June 1540 as Norfolk ripped the St George medal from his neck, Cromwell died here on the twenty-eighth of July—the exact morning Henry married Catherine Howard."
+          "text": "Zoom onto the fortress walls beside Tower Hill. <short pause> Arrested at Council on 10 June 1540 as Norfolk tore the St George badge from his neck, Cromwell died there on 28 July—the morning Henry wed Catherine Howard."
         },
         {
           "id": "b2",
@@ -3394,7 +3399,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
-          "caption": "Strategic geography across the English Channel linking London, Calais, and Continental powers.",
+          "caption": "English Channel geography linking London, Calais, and rival powers.",
           "sourceTag": "Invasion Scare · 1538–39",
           "sourceMeta": "Hub Historical Atlas",
           "graphicIdx": 1,
@@ -3407,11 +3412,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Dover’s coastal defences, reinforced alongside new Channel forts during the 1538 invasion scare.",
+          "midCaption": "Dover’s coastal defences strengthened during the 1538 invasion scare.",
           "midSourceTag": "Channel Defence · 1538",
           "midSourceMeta": "Royal Collection Trust",
-          "text": "When Francis I and Charles V signed a ten-year truce at Nice in June 1538, Pope Paul III urged a Catholic crusade against England. <short pause> Seeking Rhineland allies bordering Charles’s Netherlands, Cromwell arranged Henry’s October 1539 treaty to wed Anne of Cleves.",
-          "ttsText": "When Francis the First and Charles the Fifth signed a ten-year truce at Nice in June 1538, Pope Paul the Third urged a Catholic crusade against England. <short pause> Seeking Rhineland allies bordering Charles’s Netherlands, Cromwell arranged Henry’s October 1539 treaty to wed Anne of Cleves."
+          "text": "When Francis I and Charles V made a ten-year Nice truce in June 1538, Pope Paul III urged a Catholic crusade. <short pause> Seeking German allies bordering Charles’s Netherlands, Cromwell arranged Henry’s October 1539 treaty to wed Anne of Cleves.",
+          "ttsText": "When Francis the First and Charles the Fifth made a ten-year Nice truce in June 1538, Pope Paul the Third urged a Catholic crusade. <short pause> Seeking German allies bordering Charles’s Netherlands, Cromwell arranged Henry’s October 1539 treaty to wed Anne of Kleevz."
         },
         {
           "id": "b3",
@@ -3419,15 +3424,15 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
-          "caption": "Old St Paul’s Cathedral, focal point of London’s fierce 1539 doctrinal clashes.",
+          "image": "/images/eee/kt1/banner_l2_kings_college_chapel_tudor.jpg",
+          "caption": "King’s College Chapel interior (1515–44), traditional liturgy in 1539.",
           "sourceTag": "Six Articles · June 1539",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 2,
           "scale": 1.13,
           "driftScale": 1.14,
-          "originX": 54,
-          "originY": 54,
+          "originX": 50,
+          "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
@@ -3440,7 +3445,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_b3_anne_of_cleves_house_lewes.jpg",
-          "caption": "Tudor timber-framed house at Lewes granted to Anne of Cleves in her 1540 settlement.",
+          "caption": "Tudor timber house at Lewes granted to Anne of Cleves in 1540.",
           "sourceTag": "Rochester · Jan 1540",
           "sourceMeta": "Sussex Past Archive",
           "graphicIdx": 3,
@@ -3451,7 +3456,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "On New Year’s Day 1540 at Rochester, disguised forty-eight-year-old Henry burst into Anne’s chamber expecting courtly romance. <short pause> Startled Anne froze, bruising Henry’s pride: I like her not! Forced to wed on 6 January without consummation, Henry watched France and Charles quarrel again—making Cleves pointless."
+          "text": "On New Year’s Day 1540 at Rochester, disguised Henry burst into Anne’s chamber expecting romance. <short pause> Startled Anne froze, wounding Henry’s pride: I like her not! Forced to wed on 6 January without consummation, Henry watched France and Charles quarrel—making Cleves pointless.",
+          "ttsText": "On New Year’s Day 1540 at Rochester, disguised Henry burst into Anne’s chamber expecting romance. <short pause> Startled Anne froze, wounding Henry’s pride: I like her not! Forced to wed on 6 January without consummation, Henry watched France and Charles quarrel—making Kleevz pointless."
         },
         {
           "id": "b5",
@@ -3459,24 +3465,25 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
-          "caption": "Hampton Court Great Hall, where Henry fell for teenager Catherine Howard at court gatherings.",
+          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
+          "caption": "Hampton Court West Front, where Catherine Howard entered royal favour.",
           "sourceTag": "Howard Trap · Spring 1540",
           "sourceMeta": "Historic Royal Palaces",
           "graphicIdx": 4,
           "scale": 1.13,
           "driftScale": 1.14,
-          "originX": 52,
-          "originY": 46,
+          "originX": 48,
+          "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "The Tower of London, where Cromwell was imprisoned immediately after his June arrest.",
+          "midCaption": "The Tower of London, where Cromwell was held after his 10 June arrest.",
           "midSourceTag": "Arrest · 10 June 1540",
           "midSourceMeta": "Historic Royal Palaces",
-          "text": "Replaying his 1529 Boleyn strategy, the Duke of Norfolk placed lively teenage niece Catherine Howard in Anne’s household while Bishop Gardiner fed Henry heresy dossiers from Calais. <short pause> Even after naming Cromwell Earl of Essex in April, Henry ordered his treason arrest on 10 June."
+          "text": "Replaying his 1529 Boleyn tactic, Norfolk placed teenage niece Catherine Howard in Anne’s household while Bishop Gardiner fed Henry heresy reports. <short pause> Though named Earl of Essex in April, Cromwell was arrested for treason on 10 June.",
+          "ttsText": "Replaying his 1529 Bull-in tactic, Norfolk placed teenage niece Catherine Howard in Anne’s household while Bishop Gardiner fed Henry heresy reports. <short pause> Though named Earl of Essex in April, Cromwell was arrested for treason on 10 June."
         },
         {
           "id": "b6",
@@ -3485,7 +3492,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/upgraded/gcse-med-eee/eee_tower_of_london_1597_haiward.jpg",
-          "caption": "The Tower complex where Cromwell wrote annulment evidence before his Tower Hill execution.",
+          "caption": "The Tower complex where Cromwell wrote evidence before Tower Hill.",
           "sourceTag": "Attainder · July 1540",
           "sourceMeta": "British Library",
           "graphicIdx": 5,
@@ -3496,7 +3503,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.8,
-          "text": "Fearing Cromwell’s legal brilliance in court, rivals condemned him unheard by Parliamentary Act of Attainder. <short pause> Spared just long enough to confirm non-consummation for the 9 July Cleves annulment, Cromwell was clumsily beheaded on 28 July—and irritable Henry soon lamented losing his faithful servant."
+          "text": "Fearing Cromwell’s courtroom skill, rivals condemned him unheard by Parliamentary Act of Attainder. <short pause> Spared to confirm non-consummation for the 9 July Cleves annulment, Cromwell was beheaded on 28 July—and Henry soon lamented losing his ablest servant.",
+          "ttsText": "Fearing Cromwell’s courtroom skill, rivals condemned him unheard by Parliamentary Act of Attainder. <short pause> Spared to confirm non-consummation for the 9 July Kleevz annulment, Cromwell was beheaded on 28 July—and Henry soon lamented losing his ablest servant."
         },
         {
           "id": "b7",
@@ -3505,7 +3513,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_b3_anne_of_cleves_house_lewes.jpg",
-          "caption": "Foreign alliance shifts, Anne of Cleves’s fiasco, and the Tower scaffold converged in 1540.",
+          "caption": "Channel diplomacy, Cleves’s fiasco, and the Tower converged in 1540.",
           "sourceTag": "Triad · 1538–40",
           "sourceMeta": "Diplomacy, Pride & Faction",
           "graphicIdx": 6,
@@ -3535,7 +3543,8 @@
               "tone": "red"
             }
           ],
-          "text": "Compare the Channel balance, Anne’s Lewes legacy, and the Tower. <short pause> Shifting European alliances made Cleves redundant, religious conservatives exploited 1539’s Six Articles, and Norfolk’s teenage niece turned Henry’s wounded pride into fatal treason."
+          "text": "Now compare the Channel balance, Anne’s house at Lewes, and the Tower. <short pause> Shifting European alliances made Cleves redundant, religious conservatives exploited 1539’s Six Articles, and Norfolk’s teenage niece turned Henry’s wounded pride into fatal treason.",
+          "ttsText": "Now compare the Channel balance, Anne’s house at Loo-iss, and the Tower. <short pause> Shifting European alliances made Kleevz redundant, religious conservatives exploited 1539’s Six Articles, and Norfolk’s teenage niece turned Henry’s wounded pride into fatal treason."
         },
         {
           "id": "b8",
@@ -3544,7 +3553,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-          "caption": "Tower Hill marked the ultimate cost of losing Henry VIII’s personal confidence.",
+          "caption": "Hollar’s Tower view marks the steep price of losing Henry VIII’s favour.",
           "sourceTag": "Verdict · Attainder",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 7,
@@ -3554,7 +3563,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back over Tower Hill’s quay. Even the architect of Parliamentary sovereignty could not defend himself once enemies used Cromwell’s own weapon—an Act of Attainder without trial—backed by Henry’s royal anger."
+          "text": "Pull back over Tower Hill’s quay. Even the architect of Parliamentary sovereignty could not defend himself once enemies used Cromwell’s own weapon—an Act of Attainder without trial—backed by Henry’s royal anger.",
+          "ttsText": "Pull back, over Tower Hill’s key. Even the architect of Parliamentary sovereignty could not defend himself once enemies used Cromwell’s own weapon—an Act of Attainder without trial—backed by Henry’s royal anger."
         },
         {
           "id": "b9",
@@ -3563,7 +3573,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-          "caption": "After Cromwell’s 1540 execution, Henry VIII never trusted another single Chief Minister.",
+          "caption": "After Cromwell’s 1540 execution, Henry never appointed one Chief Minister.",
           "sourceTag": "Final Synthesis · 1538–40",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 7,
@@ -3591,20 +3601,20 @@
           "q": "2. Why did Cromwell’s enemies use a Parliamentary Act of Attainder rather than a standard court trial in June 1540?",
           "opts": [
             "Parliament was banned from passing treason laws after 1534",
-            "They feared a brilliant lawyer like Cromwell would demolish weak heresy and treason charges in open court",
-            "Anne of Cleves demanded an Attainder before accepting her estates"
+            "Anne of Cleves demanded an Attainder before accepting her estates",
+            "They feared a brilliant lawyer like Cromwell would demolish weak heresy and treason charges in open court"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "An Act of Attainder declared Cromwell guilty by statute without giving him any right to speak or cross-examine accusers in court."
         },
         {
           "q": "3. Which combination of domestic factors sealed Cromwell’s downfall between June 1539 and July 1540?",
           "opts": [
             "The 1525 Amicable Grant and Cardinal Campeggio’s arrival in London",
-            "Sir Thomas More’s resignation and the Battle of Pavia",
-            "Conservative backlash after the 1539 Six Articles, Henry’s Rochester humiliation, and Norfolk promoting Catherine Howard"
+            "Conservative backlash after the 1539 Six Articles, Henry’s Rochester humiliation, and Norfolk promoting Catherine Howard",
+            "Sir Thomas More’s resignation and the Battle of Pavia"
           ],
-          "ans": 2,
+          "ans": 1,
           "fb": "Henry’s fury at the Cleves match, Gardiner’s heresy accusations, and Norfolk’s promotion of Catherine Howard combined fatally against Cromwell."
         }
       ]
@@ -3798,7 +3808,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg",
-          "caption": "Tudor royal binding of Henry VIII’s 1521 book defending seven Catholic sacraments against Luther.",
+          "caption": "Tudor binding of Henry VIII’s 1521 book defending seven sacraments.",
           "sourceTag": "Assertio · May 1521",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -3808,8 +3818,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Examine Henry VIII’s own 1521 theology book, before royal marriage politics shattered England’s obedience to Rome.",
-          "ttsText": "Examine Henry the Eighth’s own 1521 theology book, before royal marriage politics shattered England’s obedience to Rome."
+          "text": "Examine Henry VIII’s 1521 book, before royal marriage shattered England’s obedience to Rome.",
+          "ttsText": "Examine Henry the Eighth’s 1521 book, before royal marriage shattered England’s obedience to Rome."
         },
         {
           "id": "b1",
@@ -3818,7 +3828,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg",
-          "caption": "Detail of embossed Tudor Roses and fleurs-de-lis on the leather cover of Assertio Septem Sacramentorum.",
+          "caption": "Embossed Tudor Roses and fleurs-de-lis on Assertio Septem Sacramentorum.",
           "sourceTag": "Defender of Faith · 1521",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -3838,7 +3848,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
-          "caption": "Old St Paul’s Cathedral, where Wolsey had burned Lutheran books and Parliament later debated Church fees.",
+          "caption": "Old St Paul’s, where Wolsey burned books and clergy faced Church reform.",
           "sourceTag": "Pressure · 1529–33",
           "sourceMeta": "Metropolitan Museum of Art",
           "graphicIdx": 1,
@@ -3851,11 +3861,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l01_b5_henry_viii_gold_sovereign.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Henry VIII’s gold sovereign—clerical fines and withheld annates boosted royal revenue.",
+          "midCaption": "Henry’s gold sovereign—clerical fines and annates boosted royal wealth.",
           "midSourceTag": "Annates & Fines · 1531–32",
           "midSourceMeta": "Portable Antiquities Scheme",
-          "text": "Four pressures drove Henry’s 1529 to 1533 campaign against Rome: the stalled annulment, parliamentary anticlericalism over burial fees, the 1530 Collectanea Satis Copiosa claiming ancient royal Church control, and cash. <short pause> After fining clergy £118,840 and threatening annates, Anne’s pregnancy triggered severance.",
-          "ttsText": "Four pressures drove Henry’s 1529 to 1533 campaign against Rome: the stalled annulment, parliamentary anticlericalism over burial fees, the 1530 Col-lek-tah-nee-ah Sah-tis Co-pee-oh-sah claiming ancient royal Church control, and cash. <short pause> After fining clergy one hundred and eighteen thousand pounds and threatening an-ates, Anne’s pregnancy triggered severance."
+          "text": "Four pressures drove Henry’s 1529–33 attack on Rome: the annulment, fee anger, the 1530 Collectanea Satis Copiosa, and cash. <short pause> Fining clergy £118,840, halting annates, and Anne’s pregnancy sealed severance.",
+          "ttsText": "Four pressures drove Henry’s 1529 to 1533 attack on Rome: the annulment, fee anger, the 1530 Col-lek-tah-nee-ah Sat-iss Co-pee-oh-sah, and cash. <short pause> Fining clergy one hundred and eighteen thousand eight hundred and forty pounds, halting an-ayts, and Anne’s pregnancy sealed severance."
         },
         {
           "id": "b3",
@@ -3864,7 +3874,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/q09_papal_bulla_clement_vii.jpg",
-          "caption": "Lead papal bulla of Pope Clement VII, whose authority English statutes extinguished in 1534.",
+          "caption": "Lead papal bulla of Clement VII, whose English power ended in 1534.",
           "sourceTag": "1534 Statutes",
           "sourceMeta": "Portable Antiquities Scheme",
           "graphicIdx": 2,
@@ -3877,11 +3887,10 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Habsburg power demonstrated at Pavia had locked Clement VII against Henry’s annulment.",
+          "midCaption": "Imperial victory at Pavia kept Clement VII under Habsburg pressure.",
           "midSourceTag": "Papal Severance · 1534",
           "midSourceMeta": "Royal Armouries / Ashmolean",
-          "text": "In 1534, Cromwell’s statutes ended Peter’s Pence and papal dispensations. <short pause> March’s Act of Succession voided Catherine’s marriage and named Anne’s daughter Elizabeth heir. Then November’s unconditional Act of Supremacy dropped 1531’s loophole, making Henry Supreme Head of the Church of England.",
-          "ttsText": "In 1534, Cromwell’s statutes ended Peter’s Pence and papal dispensations. <short pause> March’s Act of Succession voided Catherine’s marriage and named Anne’s daughter Elizabeth heir. Then November’s unconditional Act of Supremacy dropped 1531’s loophole, making Henry Supreme Head of the Church of England."
+          "text": "In 1534, Cromwell’s statutes ended Peter’s Pence and papal dispensations. <short pause> March’s Act of Succession voided Catherine’s marriage and named Anne’s daughter Elizabeth heir. Then November’s unconditional Act of Supremacy dropped 1531’s loophole, making Henry Supreme Head of the Church of England."
         },
         {
           "id": "b4",
@@ -3890,7 +3899,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_b4_coverdale_bible_1535_title_page.jpg",
-          "caption": "1535 Coverdale Bible title page showing Henry enthroned handing Scripture to English bishops.",
+          "caption": "1535 Coverdale Bible woodcut showing Henry handing Scripture to bishops.",
           "sourceTag": "Oaths & Treason · 1534",
           "sourceMeta": "British Library",
           "graphicIdx": 3,
@@ -3909,15 +3918,15 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
-          "caption": "Westminster Hall, where royal supremacy transferred ecclesiastical appeals from Rome to the Crown.",
+          "image": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
+          "caption": "Hollar view of Whitehall and Westminster, hub of Crown supremacy.",
           "sourceTag": "Parish Reality · 1534",
           "sourceMeta": "Parliamentary Archives",
           "graphicIdx": 4,
           "scale": 1.13,
           "driftScale": 1.14,
           "originX": 50,
-          "originY": 30,
+          "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
@@ -3950,7 +3959,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
-          "caption": "St Paul’s churchyard, royal Scripture, and traditional cathedrals framed the 1534 break.",
+          "caption": "St Paul’s, royal Scripture, and cathedrals framed the 1534 Break.",
           "sourceTag": "Triad · 1521–34",
           "sourceMeta": "Schism, Law & Worship",
           "graphicIdx": 6,
@@ -3980,8 +3989,7 @@
               "tone": "blue"
             }
           ],
-          "text": "Compare Old St Paul’s, Coverdale’s royal frontispiece, and Canterbury’s Gothic nave. <short pause> By late 1534 England had staged a constitutional revolution removing papal rule, backed by loyalty oaths—yet parish religion stayed overwhelmingly Catholic.",
-          "ttsText": "Compare Old St Paul’s, Coverdale’s royal frontispiece, and Canterbury’s Gothic nave. <short pause> By late 1534 England had staged a constitutional revolution removing papal rule, backed by loyalty oaths—yet parish religion stayed overwhelmingly Catholic."
+          "text": "Compare Old St Paul’s, Coverdale’s royal frontispiece, and Canterbury’s Gothic nave. <short pause> By late 1534 England had staged a constitutional revolution removing papal rule, backed by loyalty oaths—yet parish religion stayed overwhelmingly Catholic."
         },
         {
           "id": "b8",
@@ -3990,7 +3998,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg",
-          "caption": "Henry’s 1521 Assertio confirms how conservative his personal theology remained beneath the schism.",
+          "caption": "Henry’s 1521 Assertio shows his conservative theology beneath the split.",
           "sourceTag": "Verdict · Henrician Faith",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -4009,7 +4017,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg",
-          "caption": "By 1534, the Crown claimed absolute supremacy over England’s Church through Parliament and oaths.",
+          "caption": "By Christmas 1534, Crown-in-Parliament replaced papal jurisdiction.",
           "sourceTag": "Final Synthesis · 1521–34",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -4026,31 +4034,31 @@
         {
           "q": "1. Why did Pope Leo X award Henry VIII the title ‘Defender of the Faith’ in October 1521?",
           "opts": [
-            "Henry published Assertio Septem Sacramentorum defending the seven Catholic sacraments against Martin Luther",
             "Henry passed the 1534 Act of Supremacy",
+            "Henry published Assertio Septem Sacramentorum defending the seven Catholic sacraments against Martin Luther",
             "Henry financed the Imperial army at the Battle of Pavia"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Assisted by More and Fisher, Henry wrote Assertio Septem Sacramentorum against Luther’s theology—and proudly kept the papal title even after 1534."
         },
         {
           "q": "2. How did Cromwell’s November 1534 Treason Act radically widen English treason law?",
           "opts": [
             "It abolished all royal courts outside London",
-            "It made malicious spoken words calling the King a heretic or tyrant high treason carrying death",
-            "It exempted parish priests from swearing the Oath of Succession"
+            "It exempted parish priests from swearing the Oath of Succession",
+            "It made malicious spoken words calling the King a heretic or tyrant high treason carrying death"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Previously treason required violent action; the 1534 Treason Act criminalised spoken words alongside mandatory Oaths of Succession."
         },
         {
           "q": "3. Which description best fits England’s Church immediately after the 1534 Break with Rome?",
           "opts": [
+            "A constitutional schism under Crown supremacy, while parish worship kept Latin Mass, celibacy, and purgatory prayers",
             "Fully Lutheran, with married priests and abolished Masses across every village",
-            "Still sending Peter’s Pence and annates to Pope Clement VII",
-            "A constitutional schism under Crown supremacy, while parish worship kept Latin Mass, celibacy, and purgatory prayers"
+            "Still sending Peter’s Pence and annates to Pope Clement VII"
           ],
-          "ans": 2,
+          "ans": 0,
           "fb": "By Christmas 1534 papal authority had vanished from law and taxes, yet everyday doctrine in England’s 9,000 parishes remained orthodox Catholic."
         }
       ]
@@ -4244,7 +4252,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
-          "caption": "Coloured frontispiece of the 1539 Great Bible commissioned for every English parish church.",
+          "caption": "Frontispiece of the 1539 Great Bible placed in every parish church.",
           "sourceTag": "Great Bible · 1539",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -4263,7 +4271,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
-          "caption": "Detail of Henry VIII enthroned at the top passing the English Bible to Cranmer and Cromwell.",
+          "caption": "Henry VIII enthroned passing the English Bible to Cranmer and Cromwell.",
           "sourceTag": "Royal Word · 1539",
           "sourceMeta": "British Library",
           "graphicIdx": 0,
@@ -4283,7 +4291,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/ks3_med7/med7_l3_card_canterbury_cathedral_towers.jpg",
-          "caption": "Canterbury Cathedral, near where Kentish visionary Elizabeth Barton drew crowds of Catholic listeners.",
+          "caption": "Canterbury Cathedral, near where visionary Elizabeth Barton preached.",
           "sourceTag": "Barton & Fisher · 1534–35",
           "sourceMeta": "Kent Heritage Archive",
           "graphicIdx": 1,
@@ -4294,13 +4302,14 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "midImage": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
+          "midImage": "/images/crime_punishment/cinema/kt1_tower_of_london_royal_ms_1500.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "The Tower of London, where elderly Bishop John Fisher was imprisoned before his June 1535 execution.",
+          "midCaption": "c. 1500 manuscript Tower view; John Fisher was held there before 1535.",
           "midSourceTag": "Bishop Fisher · June 1535",
           "midSourceMeta": "Historic Royal Palaces",
-          "text": "Open opposition began in Kent with visionary servant Elizabeth Barton, hanged by Attainder with five priests in April 1534 after prophesying Henry’s fall. <short pause> Alone among England’s twenty-six bishops, elderly John Fisher refused the Oath—and was beheaded on 22 June 1535 after Rome made him Cardinal.",
-          "ttsText": "Open opposition began in Kent with visionary servant Elizabeth Barton, hanged by Attainder with five priests in April 1534 after prophesying Henry’s fall. <short pause> Alone among England’s twenty-six bishops, elderly John Fisher refused the Oath—and was beheaded on the twenty-second of June 1535 after Rome made him Cardinal."
+          "text": "Open dissent began with Kent visionary Elizabeth Barton, hanged by Attainder with five priests in April 1534. <short pause> Alone among England’s bishops, elderly John Fisher refused the Oath—and was beheaded on 22 June 1535 after Rome made him Cardinal.",
+          "midOriginX": 58,
+          "midOriginY": 44
         },
         {
           "id": "b3",
@@ -4309,7 +4318,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
-          "caption": "Rowland Lockey’s Tudor group painting after Holbein showing Sir Thomas More, Margaret Roper, and his family.",
+          "caption": "Rowland Lockey painting after Holbein of Thomas More and his family.",
           "sourceTag": "Chelsea & Tower · 1532–35",
           "sourceMeta": "Nostell Priory / National Trust",
           "graphicIdx": 2,
@@ -4320,8 +4329,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Even weightier across Europe was former Lord Chancellor Thomas More, shown here with learned daughter Margaret Roper. <short pause> Guarded by strict legal silence for fifteen Tower months, More fell only when Solicitor-General Rich testified against him—dying on 6 July 1535 as God’s servant first.",
-          "ttsText": "Even weightier across Europe was former Lord Chancellor Thomas More, shown here with learned daughter Margaret Roper. <short pause> Guarded by strict legal silence for fifteen Tower months, More fell only when Solicitor-General Rich testified against him—dying on the sixth of July 1535 as God’s servant first."
+          "text": "Weightier still across Europe was former Lord Chancellor Thomas More, painted with learned daughter Margaret Roper. <short pause> Guarded by strict legal silence for fifteen months, More fell when Solicitor-General Rich testified against him—dying on 6 July 1535."
         },
         {
           "id": "b4",
@@ -4330,7 +4338,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b3_london_charterhouse_tudor.jpg",
-          "caption": "Tudor courtyard of the London Charterhouse, whose Carthusian monks defied Royal Supremacy.",
+          "caption": "Tudor courtyard of the London Charterhouse, home of martyred monks.",
           "sourceTag": "Charterhouse · 1535",
           "sourceMeta": "London Print Archive",
           "graphicIdx": 3,
@@ -4350,7 +4358,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/q09_medieval_reliquary_casket.jpg",
-          "caption": "Limoges enamel reliquary depicting St Thomas Becket’s martyrdom—Henry stripped Becket’s Canterbury shrine in 1538.",
+          "caption": "Becket reliquary casket—royal agents stripped his shrine in 1538.",
           "sourceTag": "Injunctions · 1536–38",
           "sourceMeta": "Victoria and Albert Museum",
           "graphicIdx": 4,
@@ -4363,7 +4371,7 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Canterbury Cathedral nave—by 1538 royal carts stripped Becket’s jewelled shrine.",
+          "midCaption": "Canterbury nave—royal carts stripped Becket’s shrine in 1538.",
           "midSourceTag": "Shrine Dismantled · 1538",
           "midSourceMeta": "Kent Heritage Archive",
           "text": "Between 1536 and 1538, Cranmer and Cromwell reshaped parish life. <short pause> July 1536’s Ten Articles highlighted three sacraments and questioned purgatory. Cromwell’s Royal Injunctions ordered English prayers, parish registers of births and deaths, snuffed shrine candles, and stripped Thomas Becket’s Canterbury tomb."
@@ -4375,7 +4383,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l09_b4_coverdale_bible_1535_title_page.jpg",
-          "caption": "Coverdale’s 1535 English Bible paved the way for the 1539 Great Bible placed in every church.",
+          "caption": "Coverdale’s 1535 English Bible paved the way for the 1539 Great Bible.",
           "sourceTag": "Halfway House · 1537–39",
           "sourceMeta": "British Library",
           "graphicIdx": 5,
@@ -4395,7 +4403,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
-          "caption": "More’s conscience, Carthusian martyrdom, and dismantled saints’ shrines defined the 1530s struggle.",
+          "caption": "More’s household, the Charterhouse, and Becket’s shrine show 1530s tension.",
           "sourceTag": "Triad · 1533–39",
           "sourceMeta": "Conscience, Terror & Reform",
           "graphicIdx": 6,
@@ -4434,7 +4442,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
-          "caption": "The Great Bible placed King Henry—neither Pope nor Luther—above England’s Church.",
+          "caption": "The Great Bible placed King Henry—not Luther—above England’s Church.",
           "sourceTag": "Verdict · Via Media",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -4444,7 +4452,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back across the Great Bible woodcut. Even here, subjects do not shout praise to Martin Luther—their ribbons cry Vivat Rex! Cromwell and Cranmer pushed reform only as far as Henry permitted."
+          "text": "Pull back across the Great Bible woodcut. Even here, subjects do not shout praise to Martin Luther—their ribbons cry Vivat Rex! Cromwell and Cranmer pushed reform only as far as Henry permitted.",
+          "ttsText": "Pull back across the Great Bible woodcut. Even here, subjects do not shout praise to Martin Luther—their ribbons cry Vee-vat Rex! Cromwell and Cranmer pushed reform only as far as Henry permitted."
         },
         {
           "id": "b9",
@@ -4453,7 +4462,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
-          "caption": "By 1540 England’s Church blended an English Bible with traditional Catholic Mass.",
+          "caption": "By 1539 England paired English Bibles with conservative Catholic Mass.",
           "sourceTag": "Final Synthesis · 1533–39",
           "sourceMeta": "British Library",
           "graphicIdx": 7,
@@ -4470,11 +4479,11 @@
         {
           "q": "1. Why was Sir Thomas More’s refusal of the 1534 Oath of Succession so damaging to Henry VIII’s image?",
           "opts": [
-            "More was Europe-famous as a humanist scholar and former Lord Chancellor whose silent integrity carried immense moral weight",
             "More led an army of forty thousand northern rebels into York",
-            "More had translated the 1539 Great Bible without royal permission"
+            "More had translated the 1539 Great Bible without royal permission",
+            "More was Europe-famous as a humanist scholar and former Lord Chancellor whose silent integrity carried immense moral weight"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Because More was respected across Christendom and carefully stayed silent on supremacy, only Richard Rich’s disputed testimony secured his 1535 conviction."
         },
         {
@@ -4490,11 +4499,11 @@
         {
           "q": "3. Which pairing shows why England’s Church stood caught ‘halfway’ by 1539?",
           "opts": [
+            "Cromwell’s 1539 English Great Bible and 1538 shrine removals alongside Henry’s Catholic 1539 Act of Six Articles",
             "The 1521 Assertio and the 1525 Amicable Grant",
-            "The 1534 Act of Supremacy and Cardinal Wolsey’s Eltham Ordinances",
-            "Cromwell’s 1539 English Great Bible and 1538 shrine removals alongside Henry’s Catholic 1539 Act of Six Articles"
+            "The 1534 Act of Supremacy and Cardinal Wolsey’s Eltham Ordinances"
           ],
-          "ans": 2,
+          "ans": 0,
           "fb": "Parishioners read the Great Bible in English and lost pilgrimages, yet the Six Articles still enforced transubstantiation and priestly celibacy under pain of death."
         }
       ]
@@ -4685,7 +4694,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_b3_fountains_abbey_ruins_yorkshire.jpg",
-          "caption": "Ruined medieval nave and bell tower of Fountains Abbey in North Yorkshire.",
+          "caption": "Ruined medieval nave and tower of Fountains Abbey in North Yorkshire.",
           "sourceTag": "Fountains Abbey · 1539",
           "sourceMeta": "Historic England Archive",
           "graphicIdx": 0,
@@ -4704,7 +4713,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_b3_fountains_abbey_ruins_yorkshire.jpg",
-          "caption": "Detail of Fountains Abbey’s tall Gothic east gable and unroofed stone choir.",
+          "caption": "Detail of Fountains Abbey’s Gothic east gable and roofless stone choir.",
           "sourceTag": "Yorkshire Abbey · 1539",
           "sourceMeta": "Historic England Archive",
           "graphicIdx": 0,
@@ -4714,8 +4723,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto Fountains Abbey’s empty bell tower and sky-lit arch. <short pause> In 1535, over eight hundred religious houses sheltered ten thousand monks, nuns, and friars and held nearly a quarter of English farmland. Five years later, every single one stood dissolved.",
-          "ttsText": "Zoom onto Fountains Abbey’s empty bell tower and sky-lit arch. <short pause> In 1535, over eight hundred religious houses sheltered ten thousand monks, nuns, and friars and held nearly a quarter of English farmland. Five years later, every single one stood dissolved."
+          "text": "Zoom onto Fountains Abbey’s empty bell tower and sky-lit arch. <short pause> In 1535, over eight hundred religious houses sheltered ten thousand monks, nuns, and friars and held nearly a quarter of English farmland. Five years later, every single one stood dissolved."
         },
         {
           "id": "b2",
@@ -4724,7 +4732,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_b1_glastonbury_abbey_ruins.jpg",
-          "caption": "Stone arches and Abbot’s Kitchen at Glastonbury Abbey, once Somerset’s wealthiest religious house.",
+          "caption": "Stone arches and Abbot’s Kitchen at wealthy Glastonbury Abbey.",
           "sourceTag": "Glastonbury · Community",
           "sourceMeta": "Somerset Heritage Record",
           "graphicIdx": 1,
@@ -4737,7 +4745,7 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/q09_medieval_reliquary_casket.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Medieval enamelled reliquary—monastic choirs sang ceaseless Masses for benefactors’ souls.",
+          "midCaption": "Medieval reliquary—monastic choirs sang ceaseless Masses for souls.",
           "midSourceTag": "Prayers & Relics",
           "midSourceMeta": "Victoria and Albert Museum",
           "text": "Religious houses were spiritual and civic anchors. <short pause> Choirs sang Masses day and night to ease benefactors’ souls through purgatory. Locally, abbeys distributed food alms, tended sick patients in infirmaries, taught children, hired lay servants, and hosted travellers in remote northern dales."
@@ -4749,7 +4757,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg",
-          "caption": "1535 Valor Ecclesiasticus assessment listing monastic estates worth £160,000 yearly.",
+          "caption": "1535 Valor survey valuing monastic estates above £160,000 a year.",
           "sourceTag": "1535 Commissions",
           "sourceMeta": "The National Archives",
           "graphicIdx": 2,
@@ -4760,8 +4768,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Money, political loyalty, and evangelical disdain for relics combined to doom them. <short pause> After the 1535 Valor Ecclesiasticus valued monastic incomes above £160,000, Cromwell sent fast-riding visitors Layton and Legh to compile the Compendium Compertorum—justifying March 1536’s First Dissolution Act closing lesser houses.",
-          "ttsText": "Money, political loyalty, and evangelical disdain for relics combined to doom them. <short pause> After the 1535 Vah-lor Ek-lee-zee-ass-ti-kus valued monastic incomes above one hundred and sixty thousand pounds, Cromwell sent fast-riding visitors Layton and Lee to compile the Com-pen-dee-um Com-per-tor-um—justifying March 1536’s First Dissolution Act closing lesser houses."
+          "text": "Money, loyalty, and evangelical scorn for relics doomed the houses. <short pause> After 1535’s Valor Ecclesiasticus topped £160,000, visitors Layton and Legh rushed the Compendium Compertorum to justify March 1536’s First Dissolution Act closing lesser houses.",
+          "ttsText": "Money, loyalty, and evangelical scorn for relics doomed the houses. <short pause> After 1535’s Vah-lor Ek-lee-zee-as-tik-uss topped one hundred and sixty thousand pounds, visitors Layton and Lee rushed the Com-pen-dee-um Com-per-tor-um to justify March 1536’s First Dissolution Act closing lesser houses."
         },
         {
           "id": "b4",
@@ -4770,7 +4778,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_src_c_roche_abbey_yorkshire.jpg",
-          "caption": "Roche Abbey’s stripped choir walls in South Yorkshire, unroofed for lead and stone.",
+          "caption": "Roche Abbey’s stripped choir walls in Yorkshire, unroofed for lead.",
           "sourceTag": "1539 Greater Act",
           "sourceMeta": "English Heritage Archive",
           "graphicIdx": 3,
@@ -4783,7 +4791,7 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Rievaulx Abbey ruins in North Yorkshire, surrendered during the second wave of suppressions.",
+          "midCaption": "Rievaulx Abbey ruins, surrendered during the second suppression wave.",
           "midSourceTag": "Rievaulx · 1538",
           "midSourceMeta": "Yorkshire Heritage Record",
           "text": "Initially praising great and solemn abbeys in 1536 split opposition. <short pause> Yet once northern abbots aided the 1536 Pilgrimage of Grace, commissioners squeezed giant houses like Rievaulx into voluntary surrenders before 1539’s Second Act—hanging defiant abbots at Glastonbury, Reading, and Colchester.",
@@ -4796,7 +4804,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_b4_lacock_abbey_cloisters.jpg",
-          "caption": "Lacock Abbey in Wiltshire, bought for £783 by Sir William Sharington and converted into a Tudor manor.",
+          "caption": "Lacock Abbey, bought for £783 by Sir William Sharington.",
           "sourceTag": "Lacock Abbey · Sold",
           "sourceMeta": "Wiltshire Heritage Record",
           "graphicIdx": 4,
@@ -4809,11 +4817,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Titchfield Abbey’s Tudor gatehouse—converted into a stately residence for royal servant Thomas Wriothesley.",
+          "midCaption": "Titchfield Abbey gatehouse, converted into a royal minister’s manor.",
           "midSourceTag": "Gentry Estates · 1537+",
           "midSourceMeta": "Hampshire Heritage Record",
-          "text": "By 1547, rents, melted silver, and land sales netted the Crown £1.3 million—funding coastal artillery forts before 1540s wars swallowed capital. <short pause> Long-term winners were peers and gentry like Sir William Sharington at Lacock, binding landed families financially against any papal return.",
-          "ttsText": "By 1547, rents, melted silver, and land sales netted the Crown one point three million pounds—funding coastal artillery forts before 1540s wars swallowed capital. <short pause> Long-term winners were peers and gentry like Sir William Sharington at Lay-cock, binding landed families financially against any papal return."
+          "text": "By 1547, rents, silver, and land sales netted the Crown £1.3 million—funding coastal forts before 1540s wars drained reserves. <short pause> Biggest winners were gentry buyers like Sir William Sharington at Lacock, binding landed families against papal return.",
+          "ttsText": "By 1547, rents, silver, and land sales netted the Crown one point three million pounds—funding coastal forts before 1540s wars drained reserves. <short pause> Biggest winners were gentry buyers like Sir William Sharington at Lay-cock, binding landed families against papal return."
         },
         {
           "id": "b6",
@@ -4822,7 +4830,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/tudor_vagrant_whipping.jpg",
-          "caption": "Tudor woodcut showing homeless vagrants whipped through town streets as monastic charity vanished.",
+          "caption": "Tudor woodcut of vagrants whipped as monastic parish relief vanished.",
           "sourceTag": "Social Cost · 1536–40",
           "sourceMeta": "British Library",
           "graphicIdx": 5,
@@ -4835,7 +4843,7 @@
           "pauseAfterSec": 0.8,
           "midImage": "/images/migrants_britain/l04_src_d_st_marys_abbey_york.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Ruined nave wall of St Mary’s Abbey, York—former northern anchor stripped of roof lead and glass.",
+          "midCaption": "St Mary’s Abbey, York—stripped of lead and stained glass after 1539.",
           "midSourceTag": "St Mary’s · York",
           "midSourceMeta": "York Heritage Archive",
           "text": "While monks received £5 pensions or parish livings, two thousand nuns—barred from priesthood or marriage under the Six Articles—scraped by on £2 a year. <short pause> Unpensioned friars, sacked lay servants, rack-rented tenants, sick Londoners losing hospitals, and medieval manuscript libraries all suffered.",
@@ -4848,7 +4856,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_b1_glastonbury_abbey_ruins.jpg",
-          "caption": "Glastonbury’s fallen walls, Lacock’s manor house, and Roche’s stripped stone show diverging fates.",
+          "caption": "Glastonbury’s ruins, Lacock’s manor, and Roche show diverging fates.",
           "sourceTag": "Triad · 1535–40",
           "sourceMeta": "Faith, Land & Welfare",
           "graphicIdx": 6,
@@ -4879,7 +4887,7 @@
             }
           ],
           "text": "Compare Glastonbury’s ruined walls, Lacock’s Tudor manor, and Roche’s stripped masonry. <short pause> Royal commissioners auctioned lead and stone swiftly, enriching Crown and county gentry while tearing away northern England’s charity, hospitals, and monastic scholarship.",
-          "ttsText": "Compare Glastonbury’s ruined walls, Lay-cock’s Tudor manor, and Roche’s stripped masonry. <short pause> Royal commissioners auctioned lead and stone swiftly, enriching Crown and county gentry while tearing away northern England’s charity, hospitals, and monastic scholarship."
+          "ttsText": "Compare Glastonbury’s ruined walls, Lay-cock’s Tudor manor, and Roach’s stripped masonry. <short pause> Royal commissioners auctioned lead and stone swiftly, enriching Crown and county gentry while tearing away northern England’s charity, hospitals, and monastic scholarship."
         },
         {
           "id": "b8",
@@ -4888,7 +4896,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l11_b3_fountains_abbey_ruins_yorkshire.jpg",
-          "caption": "Fountains Abbey’s vast valley footprint shows the sheer scale of land transferred by 1540.",
+          "caption": "Fountains Abbey’s vast footprint reveals the land shift by 1540.",
           "sourceTag": "Verdict · Land Revolution",
           "sourceMeta": "Historic England Archive",
           "graphicIdx": 7,
@@ -4925,21 +4933,21 @@
         {
           "q": "1. Why did Cromwell’s March 1536 First Dissolution Act close only smaller monasteries worth under £200 a year?",
           "opts": [
-            "It split opposition by praising ‘great and solemn’ abbeys so powerful abbots in the Lords would pass the bill",
             "The Valor Ecclesiasticus showed larger abbeys owned no farmland",
+            "It split opposition by praising ‘great and solemn’ abbeys so powerful abbots in the Lords would pass the bill",
             "Pope Paul III ordered Henry to preserve the larger Yorkshire houses"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Flattering the wealthy abbots in the House of Lords divided monastic resistance until after the 1536 Pilgrimage of Grace gave Henry an excuse to close the great abbeys too."
         },
         {
           "q": "2. Why were displaced nuns among the hardest-hit losers after the dissolutions?",
           "opts": [
-            "They received £50 annual pensions while monks received nothing",
             "They received tiny £2–£3 pensions, could not become parish priests, and were banned from marrying under the 1539 Six Articles",
+            "They received £50 annual pensions while monks received nothing",
             "They were deported to France with the Carthusian monks"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Unlike former monks who could serve as parish priests, ~2,000 nuns were barred from both ordination and marriage, surviving on tiny pensions."
         },
         {
@@ -5140,7 +5148,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
-          "caption": "Painting of Pontefract Castle in Yorkshire, rebel stronghold during autumn 1536.",
+          "caption": "Painting of Pontefract Castle, rebel headquarters in autumn 1536.",
           "sourceTag": "Pontefract · Oct 1536",
           "sourceMeta": "Pontefract Museum / Wakefield",
           "graphicIdx": 0,
@@ -5160,7 +5168,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
-          "caption": "Detail of Pontefract’s massive stone towers surrendered by Lord Darcy in October 1536.",
+          "caption": "Pontefract Castle’s keep, surrendered by Lord Darcy on 21 October 1536.",
           "sourceTag": "Northern Stronghold · 1536",
           "sourceMeta": "Pontefract Museum / Wakefield",
           "graphicIdx": 0,
@@ -5170,8 +5178,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto Pontefract Castle’s towering keep, yielded by veteran commander Lord Darcy on 21 October 1536. <short pause> Opposite thirty thousand disciplined northern bowmen at Doncaster, royal general Thomas Howard, Duke of Norfolk held barely eight thousand troops—yet Henry survived without fighting.",
-          "ttsText": "Zoom onto Pontefract Castle’s towering keep, yielded by veteran commander Lord Darcy on the twenty-first of October 1536. <short pause> Opposite thirty thousand disciplined northern bowmen at Doncaster, royal general Thomas Howard, Duke of Norfolk held barely eight thousand troops—yet Henry survived without fighting."
+          "text": "Zoom onto Pontefract Castle’s towering keep, yielded by veteran commander Lord Darcy on 21 October 1536. <short pause> Opposite thirty thousand disciplined northern bowmen at Doncaster, royal general Thomas Howard, Duke of Norfolk held barely eight thousand troops—yet Henry survived without fighting."
         },
         {
           "id": "b2",
@@ -5180,7 +5187,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b1_st_james_church_louth_lincolnshire.jpg",
-          "caption": "Spire of St James’s Church in Louth, Lincolnshire, where townsfolk rallied on 1 October 1536.",
+          "caption": "St James’s steeple in Louth, where townsfolk rallied on 1 October 1536.",
           "sourceTag": "Louth · 1 Oct 1536",
           "sourceMeta": "Lincolnshire Heritage",
           "graphicIdx": 1,
@@ -5193,7 +5200,7 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
           "midAtFrac": 0.56,
-          "midCaption": "Atlas map tracing dissolved abbeys and the 1536–37 Lincolnshire and Yorkshire uprisings.",
+          "midCaption": "Atlas tracing dissolved abbeys and the 1536–37 northern uprisings.",
           "midSourceTag": "Northern Rising · 1536",
           "midSourceMeta": "Hub Historical Atlas",
           "text": "Faith, hardship, and politics erupted together. <short pause> Closing lesser abbeys threatened northern charity and prayers, while rumours warned taxmen would seize Louth’s parish silver. Wet 1535 harvests, enclosures, tenant gressums, and the 1534 subsidy fed fury aimed at low-born Cromwell.",
@@ -5206,7 +5213,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b2_beverley_minster_yorkshire.jpg",
-          "caption": "Beverley Minster in East Yorkshire, where lawyer Robert Aske rallied the Pilgrimage of Grace.",
+          "caption": "Beverley Minster, where Robert Aske rallied the Pilgrimage of Grace.",
           "sourceTag": "Beverley · Oct 1536",
           "sourceMeta": "Yorkshire Heritage Record",
           "graphicIdx": 2,
@@ -5219,11 +5226,11 @@
           "pauseAfterSec": 0.75,
           "midImage": "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Heart-shaped devotional badge of the Five Wounds of Christ, emblem worn by Yorkshire Pilgrims.",
+          "midCaption": "Devotional badge of the Five Wounds of Christ worn by Yorkshire Pilgrims.",
           "midSourceTag": "Five Wounds Badge",
           "midSourceMeta": "Portable Antiquities Scheme",
-          "text": "On 1 October, cobbler Nicholas Melton sparked a ten-thousand-strong Lincolnshire rising that gentry disbanded by 18 October. <short pause> Across the Humber, one-eyed lawyer Robert Aske led thirty thousand Yorkshire Pilgrims wearing Five Wounds badges, paying cash for food and peacefully occupying York.",
-          "ttsText": "On the first of October, cobbler Nicholas Melton sparked a ten-thousand-strong Lincolnshire rising that gentry disbanded by the eighteenth of October. <short pause> Across the Humber, one-eyed lawyer Robert Ask led thirty thousand Yorkshire Pilgrims wearing Five Wounds badges, paying cash for food and peacefully occupying York."
+          "text": "On 1 October, cobbler Nicholas Melton raised ten thousand Lincolnshire rebels, disbanding by 18 October. <short pause> Across the Humber, one-eyed lawyer Robert Aske led thirty thousand Yorkshire Pilgrims with Five Wounds badges, paying cash and entering York.",
+          "ttsText": "On 1 October, cobbler Nicholas Melton raised ten thousand Lincolnshire rebels, disbanding by 18 October. <short pause> Across the Humber, one-eyed lawyer Robert Ahsk led thirty thousand Yorkshire Pilgrims with Five Wounds badges, paying cash and entering York."
         },
         {
           "id": "b4",
@@ -5232,7 +5239,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/migrants_britain/l04_src_d_st_marys_abbey_york.jpg",
-          "caption": "Ruined nave of St Mary’s Abbey, York—restored monks were briefly welcomed back during October 1536.",
+          "caption": "St Mary’s Abbey, York—restored monks were briefly welcomed back in Oct 1536.",
           "sourceTag": "Doncaster · Dec 1536",
           "sourceMeta": "York Heritage Archive",
           "graphicIdx": 3,
@@ -5243,8 +5250,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Outnumbered four-to-one at Doncaster Bridge, Norfolk stalled on Henry’s orders. <short pause> Aske’s council issued the Twenty-Four Pontefract Articles seeking papal spiritual headship, Mary’s legitimacy, restored abbeys, and Cromwell’s dismissal. Promised pardons and a York Parliament on 6 December, trusting Aske sent his army home.",
-          "ttsText": "Outnumbered four-to-one at Doncaster Bridge, Norfolk stalled on Henry’s orders. <short pause> Ask’s council issued the Twenty-Four Pontefract Articles seeking papal spiritual headship, Mary’s legitimacy, restored abbeys, and Cromwell’s dismissal. Promised pardons and a York Parliament on the sixth of December, trusting Ask sent his army home."
+          "text": "Outnumbered four-to-one at Doncaster, Norfolk stalled on royal orders. <short pause> Aske’s council issued twenty-four Pontefract Articles seeking papal spiritual headship, Mary’s legitimacy, restored abbeys, and Cromwell’s dismissal. Promised pardons and a 6 December York Parliament, trusting Aske sent men home.",
+          "ttsText": "Outnumbered four-to-one at Doncaster, Norfolk stalled on royal orders. <short pause> Ahsk’s council issued twenty-four Pontefract Articles seeking papal spiritual headship, Mary’s legitimacy, restored abbeys, and Cromwell’s dismissal. Promised pardons and a 6 December York Parliament, trusting Ahsk sent men home."
         },
         {
           "id": "b5",
@@ -5253,7 +5260,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b4_jervaulx_abbey_ruins_yorkshire.jpg",
-          "caption": "Jervaulx Abbey in Wensleydale—its abbot was executed in 1537 after Norfolk imposed martial law.",
+          "caption": "Jervaulx Abbey—its abbot died under 1537 martial law.",
           "sourceTag": "Suppression · 1537",
           "sourceMeta": "Yorkshire Dales Record",
           "graphicIdx": 4,
@@ -5264,8 +5271,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Why did the Pilgrimage fail? Loyal rebels blamed evil councillors, never Henry—who flattered Aske with a crimson jacket while restocking arsenals. <short pause> Lincolnshire and Yorkshire never marched together, and Sir Francis Bigod’s January 1537 rising gave Henry his pretext to execute 178 rebels.",
-          "ttsText": "Why did the Pilgrimage fail? Loyal rebels blamed evil councillors, never Henry—who flattered Ask with a crimson jacket while restocking arsenals. <short pause> Lincolnshire and Yorkshire never marched together, and Sir Francis Bye-god’s January 1537 rising gave Henry his pretext to execute one hundred and seventy-eight rebels."
+          "text": "Loyal rebels blamed evil councillors, never Henry—who flattered Aske with a crimson coat while restocking arsenals. <short pause> Lincolnshire and Yorkshire stayed divided, and Sir Francis Bigod’s January 1537 rising gave Henry his pretext to execute 178 rebels.",
+          "ttsText": "Loyal rebels blamed evil councillors, never Henry—who flattered Ahsk with a crimson coat while restocking arsenals. <short pause> Lincolnshire and Yorkshire stayed divided, and Sir Francis Big-ud’s January 1537 rising gave Henry his pretext to execute one hundred and seventy-eight rebels."
         },
         {
           "id": "b6",
@@ -5274,7 +5281,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg",
-          "caption": "York’s fortified city walls—outside York Castle, Robert Aske was hanged alive in iron chains in July 1537.",
+          "caption": "York’s walls—outside York Castle, Aske was hanged in chains in July 1537.",
           "sourceTag": "York · July 1537",
           "sourceMeta": "York Heritage Archive",
           "graphicIdx": 5,
@@ -5287,11 +5294,11 @@
           "pauseAfterSec": 0.8,
           "midImage": "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Rievaulx Abbey—rather than saving northern abbeys, defeat accelerated total dissolution by 1540.",
+          "midCaption": "Rievaulx Abbey—defeat in 1537 accelerated total dissolution by 1540.",
           "midSourceTag": "Total Dissolution · 1540",
           "midSourceMeta": "Yorkshire Heritage Record",
           "text": "Hanging Aske in chains at York in July 1537 sealed a paradox. <short pause> Tudor England’s largest rising exposed northern monastic devotion and royal weakness—yet defeat kept Cromwell in office, closed every great abbey by 1540, and strengthened York’s Council of the North.",
-          "ttsText": "Hanging Ask in chains at York in July 1537 sealed a paradox. <short pause> Tudor England’s largest rising exposed northern monastic devotion and royal weakness—yet defeat kept Cromwell in office, closed every great abbey by 1540, and strengthened York’s Council of the North."
+          "ttsText": "Hanging Ahsk in chains at York in July 1537 sealed a paradox. <short pause> Tudor England’s largest rising exposed northern monastic devotion and royal weakness—yet defeat kept Cromwell in office, closed every great abbey by 1540, and strengthened York’s Council of the North."
         },
         {
           "id": "b7",
@@ -5300,7 +5307,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b1_st_james_church_louth_lincolnshire.jpg",
-          "caption": "Louth’s spark, the Five Wounds banner, and Jervaulx’s ruin map the arc of 1536–37.",
+          "caption": "Louth’s spire, Beverley Minster, and Jervaulx’s ruin trace 1536–37.",
           "sourceTag": "Triad · 1536–37",
           "sourceMeta": "Spark, Truce & Retribution",
           "graphicIdx": 6,
@@ -5340,7 +5347,7 @@
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
-          "caption": "Pontefract’s surrender showed the Crown’s danger—only Norfolk’s diplomacy and loyal southern peers saved Henry.",
+          "caption": "Pontefract’s towers mark how Norfolk’s truce and loyalty saved Henry.",
           "sourceTag": "Verdict · Why Henry Survived",
           "sourceMeta": "Pontefract Museum / Wakefield",
           "graphicIdx": 7,
@@ -5351,7 +5358,7 @@
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
           "text": "Pull back to Pontefract’s towers. Henry survived 1536 not by battlefield strength, but because southern peers held firm, Norfolk bought vital time at Doncaster, and Aske refused to overthrow an anointed king.",
-          "ttsText": "Pull back to Pontefract’s towers. Henry survived 1536 not by battlefield strength, but because southern peers held firm, Norfolk bought vital time at Doncaster, and Ask refused to overthrow an anointed king."
+          "ttsText": "Pull back to Pontefract’s towers. Henry survived 1536 not by battlefield strength, but because southern peers held firm, Norfolk bought vital time at Doncaster, and Ahsk refused to overthrow an anointed king."
         },
         {
           "id": "b9",
@@ -5360,7 +5367,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
-          "caption": "By 1540, the defeat of the Pilgrimage of Grace left Henry’s Reformation unchallenged.",
+          "caption": "By 1540, defeat of the Pilgrimage left Henry’s Reformation unchallenged.",
           "sourceTag": "Final Synthesis · 1536–37",
           "sourceMeta": "Pontefract Museum / Wakefield",
           "graphicIdx": 7,
@@ -5388,20 +5395,20 @@
           "q": "2. How did Sir Francis Bigod’s January 1537 rising change the outcome of the Pilgrimage of Grace?",
           "opts": [
             "It forced Henry VIII to dismiss Thomas Cromwell immediately",
-            "It gave Henry a legal pretext to tear up Norfolk’s pardon, impose martial law, and execute 178 rebels including Aske",
-            "It reunited Lincolnshire and Yorkshire forces to capture London"
+            "It reunited Lincolnshire and Yorkshire forces to capture London",
+            "It gave Henry a legal pretext to tear up Norfolk’s pardon, impose martial law, and execute 178 rebels including Aske"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Even though Aske opposed Bigod’s renewed rising, Henry used it to declare the truce broken and crush northern resistance under martial law."
         },
         {
           "q": "3. Which consequence best captures the paradox of the Pilgrimage of Grace after 1537?",
           "opts": [
             "All lesser monasteries were permanently reopened across Yorkshire",
-            "England abolished the Tudor subsidy and returned to papal obedience",
-            "Defeat accelerated the closure of all great abbeys by 1540 and strengthened York’s permanent Council of the North"
+            "Defeat accelerated the closure of all great abbeys by 1540 and strengthened York’s permanent Council of the North",
+            "England abolished the Tudor subsidy and returned to papal obedience"
           ],
-          "ans": 2,
+          "ans": 1,
           "fb": "Instead of saving monasteries or removing Cromwell, the crushed rising gave Henry both the excuse to dissolve major abbeys and tighter northern control."
         }
       ]
