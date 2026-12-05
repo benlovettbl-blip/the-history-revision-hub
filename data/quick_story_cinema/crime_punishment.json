@@ -5322,10 +5322,10 @@
       "cover": {
         "title": "How Did Technology and Social Attitudes Redefine Crime After 1900?",
         "hookLabel": "Enquiry Hook",
-        "hookQuestion": "Were twentieth-century crimes brand new inventions—or ancient motives re-engineered through cars, aeroplanes, and the internet?",
+        "hookQuestion": "Were twentieth-century crimes brand-new inventions—or ancient motives re-engineered through cars, aeroplanes, and the internet?",
         "hookSub": "Press Play to inspect the 7 July 2005 Memorial in Hyde Park and trace how modern technology and changing public values redrew British law.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Modern photograph of the 7 July 2005 Memorial in Hyde Park, London—fifty-two stainless-steel pillars commemorating every commuter killed in the London transport bombings.",
+        "provenance": "Photograph of the 7 July 2005 Memorial in Hyde Park, London—fifty-two stainless-steel pillars commemorating every commuter killed in the London transport bombings.",
         "image": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg"
       },
       "graphics": [
@@ -5336,13 +5336,13 @@
           "top": {
             "kicker": "FIFTY-TWO STEEL PILLARS",
             "title": "Old Motives at Modern Scale",
-            "sub": "**Political violence** dated back to **1605** and Fenian blasts",
+            "sub": "**Political terror** traced back to **1605** and Fenian blasts",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "HIGH EXPLOSIVES & LIVE TV",
-            "title": "Instant National Terror Impact",
+            "kicker": "COMPACT EXPLOSIVES & LIVE TV",
+            "title": "Instant National Impact",
             "sub": "Tube and bus bombs killed **52** and injured **~770**",
             "tone": "red"
           }
@@ -5375,7 +5375,7 @@
           "date": "c.1900–Present",
           "top": {
             "num": "Untaxed Tobacco & Alcohol",
-            "sub": "Lorry & ferry contraband kept 1700s **‘social crime’** tolerance",
+            "sub": "Lorry and ferry contraband kept 1700s social crime tolerance",
             "tone": "gold"
           },
           "pill": "VS",
@@ -5404,22 +5404,20 @@
           }
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "Mass Car Laws",
           "date": "1934–Present",
           "top": {
             "kicker": "OVER 7,000 ROAD DEATHS",
-            "num": "1934 Test & 30 mph Limit",
+            "title": "1934 Test & 30 mph Limit",
             "sub": "Added **insurance**, **MOTs** & **seat belts** to cut carnage",
             "tone": "blue"
           },
-          "connector": "1967 ACT →",
+          "connector": "→",
           "bottom": {
-            "kicker": "ROADSIDE BREATHALYSER",
-            "num": "Drink-Driving Shunned",
-            "sub": "**1967 Road Safety Act** + speed cameras & phone bans",
-            "barPct": 92,
-            "barColor": "#22c55e",
+            "kicker": "1967 ROAD SAFETY ACT",
+            "title": "Roadside Breathalyser & Shame",
+            "sub": "Strict limit + **speed cameras** & phone bans curbed deaths",
             "tone": "green"
           }
         },
@@ -5498,57 +5496,57 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: The 7 July 2005 Hyde Park Memorial",
+          "label": "1. Establish: The 7 July 2005 Hyde Park Memorial",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
           "caption": "Fifty-two stainless-steel pillars in Hyde Park remembering victims of the 7 July 2005 London bombings.",
-          "sourceTag": "HYDE PARK MEMORIAL · LONDON",
-          "sourceMeta": "52 stainless-steel pillars · 7 July 2005",
+          "sourceTag": "Hyde Park Memorial • London",
+          "sourceMeta": "52 steel pillars · 7 July 2005",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "Hyde Park's 7 July Memorial — fifty-two steel pillars remembering victims of modern terrorism."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Modern Britain, from 1900 to the present — did cars, cybercrime, and new social attitudes invent entirely new crimes? Begin in Hyde Park."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Steel Pillars in Hyde Park",
+          "label": "2. Close Eye on the Steel Pillars in Hyde Park",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
-          "caption": "Clustered tall stainless-steel stelae set among trees in Hyde Park commemorating fifty-two victims.",
-          "sourceTag": "7 JULY MEMORIAL · CLOSE DETAIL",
-          "sourceMeta": "Individual pillars for each Underground & bus victim",
+          "caption": "Clustered tall stainless-steel stelae set among trees commemorating fifty-two Tube and bus victims.",
+          "sourceTag": "7 July Memorial • Close Detail",
+          "sourceMeta": "One steel column for each victim",
           "graphicIdx": 0,
           "scale": 1.54,
-          "originX": 50,
+          "originX": 55,
           "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Pause beside these tall stainless-steel columns — one marker for each commuter murdered on London's Tube and a Tavistock Square bus on 7 July 2005. <short pause> Trying to terrify governments dated back to the 1605 Gunpowder Plot, yet compact explosives and live television gave modern terrorism unprecedented reach."
+          "text": "Zoom onto those clustered steel columns — one marker per commuter murdered on London's Tube and a bus on 7 July 2005. <short pause> Political terror dated back to 1605, yet modern explosives and live television multiplied its shock."
         },
         {
           "id": "b2",
-          "label": "2. New Forms of Theft: From Cars to Cybercrime",
+          "label": "3. New Forms of Theft: From Cars to Cybercrime",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt4_police_telephone_box_uk.jpg",
-          "caption": "Classic British street corner police pillar facing twentieth-century motorised streets and shops.",
-          "sourceTag": "URBAN STREETS · 20TH CENTURY",
-          "sourceMeta": "Growth of consumer property, cars & banking",
+          "image": "/images/crime_punishment/cinema/kt4_cybercrime_computer_security.jpg",
+          "caption": "Ethernet network switches carrying digital banking traffic vulnerable to remote phishing and fraud.",
+          "sourceTag": "Digital Networks • Cybercrime",
+          "sourceMeta": "Online banking, hacking & ransomware",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
-          "midSourceTag": "MODERN TARGETS · MOTOR & CYBER",
-          "midSourceMeta": "Car crime, credit cards & borderless online fraud",
-          "midCaption": "Modern patrol vehicle policing mobile road theft and coordinated regional crime.",
+          "midSourceTag": "Motorised Theft • 20th Century",
+          "midSourceMeta": "Car crime, shoplifting & card cloning",
+          "midCaption": "Modern police patrol vehicles responding to mobile motor crime and urban property theft.",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5557,43 +5555,43 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Everyday stealing stayed Britain's commonest offence after 1900, yet consumer technology constantly handed thieves new targets. <short pause> Mass car ownership bred vehicle crime, self-service supermarkets invited shoplifting, credit cards sparked cloning fraud — and since the 1990s, online hacking, ransomware, and phishing emails empty bank accounts from continents away."
+          "text": "Everyday theft stayed Britain's commonest crime, reshaped by technology. <short pause> Cars bred motor crime, supermarkets brought shoplifting, credit cards sparked cloning — and since the 1990s, hacking, ransomware, and phishing emails empty accounts from continents away."
         },
         {
           "id": "b3",
-          "label": "3. New Forms of Smuggling: Untaxed Goods vs Global Trafficking",
+          "label": "4. New Forms of Smuggling: Ferry Freight vs Trafficking",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt4_neighbourhood_watch_sign_uk.jpg",
-          "caption": "UK roadside warning combining Recorded CCTV deterrence with the Neighbourhood Watch emblem.",
-          "sourceTag": "MODERN DETERRENCE · SIGNAGE",
-          "sourceMeta": "Recorded CCTV & community vigilance signs",
+          "image": "/images/crime_punishment/cinema/kt4_port_of_dover_ferries.jpg",
+          "caption": "Freight lorries boarding a cross-Channel ferry beneath Dover cliffs along busy British import routes.",
+          "sourceTag": "Port of Dover • Pier 9",
+          "sourceMeta": "Cross-Channel lorry & ferry freight",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
-          "originX": 50,
-          "originY": 48,
+          "originX": 48,
+          "originY": 50,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Smuggling evolved along a stark moral divide. Just like eighteenth-century tea runners, gangs pack millions of untaxed cigarettes and bottles inside sealed lorries — and many buyers still treat duty-free contraband as a minor social crime. <short pause> Yet globalised borders also bred brutal international drug cartels and people-trafficking networks exploiting migrants in dangerous Channel boats."
+          "text": "Smuggling split down a moral fault line. Like Georgian tea runners, gangs pack untaxed cigarettes inside Channel lorries — and many buyers shrug it off. <short pause> Yet global borders also bred violent drug cartels and people-trafficking gangs exploiting small boats."
         },
         {
           "id": "b4",
-          "label": "4. Crimes Against Authority: IRA Campaigns and 7 July 2005",
+          "label": "5. Crimes Against Authority: IRA Campaigns and 7/7",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_new_scotland_yard_sign.jpg",
           "caption": "New Scotland Yard headquarters coordinating national counter-terrorism intelligence across Britain.",
-          "sourceTag": "SCOTLAND YARD · COUNTER-TERROR",
-          "sourceMeta": "Response to IRA & Al-Qaeda-inspired attacks",
+          "sourceTag": "New Scotland Yard • London",
+          "sourceMeta": "National counter-terror command",
           "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/cinema/cp_emergency_999_sign.jpg",
-          "midSourceTag": "999 EMERGENCY RESPONSE",
-          "midSourceMeta": "Coordinated emergency response to urban attacks",
-          "midCaption": "British 999 emergency alert sign used during rapid urban incident response.",
+          "midImage": "/images/crime_punishment/cinema/kt4_uk_cctv_camera_street.jpg",
+          "midSourceTag": "Street Surveillance • UK",
+          "midSourceMeta": "Post-1970s security cameras & monitoring",
+          "midCaption": "Overhead British high-street CCTV camera expanded during late twentieth-century security campaigns.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5602,18 +5600,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Political violence challenged state authority repeatedly after 1970. Over three decades, the Irish Republican Army planted car and timer bombs across mainland cities to pressure London over Northern Ireland. <short pause> Then on 7 July 2005, four Al-Qaeda-inspired suicide bombers killed fifty-two commuters — triggering airport scanners, surveillance laws, and counter-extremism strategies."
+          "text": "Political violence struck civilian streets after 1970. Across three decades, Irish Republican Army car and timer bombs hit mainland cities over Northern Ireland. <short pause> Then 7 July 2005 suicide bombings triggered airport scanners, CCTV expansion, and strict counter-extremism laws."
         },
         {
           "id": "b5",
-          "label": "5. Mass Motoring Created Statutory Driving Offences",
+          "label": "6. Mass Motoring Created Statutory Driving Offences",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_uk_speed_camera_gatso.jpg",
-          "caption": "British Gatso roadside speed camera monitoring vehicle limits along a modern highway.",
-          "sourceTag": "TRAFFIC ENFORCEMENT · UK",
-          "sourceMeta": "Speed enforcement & statutory motoring rules",
+          "caption": "British roadside speed camera monitoring vehicle limits along a modern road.",
+          "sourceTag": "Roadside Enforcement • UK",
+          "sourceMeta": "Speed cameras & motoring statutes",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -5622,23 +5620,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Now look at an entirely new legal category created by the twentieth century: driving offences. When annual road deaths passed seven thousand, Parliament introduced compulsory driving tests and a thirty-mile-an-hour town limit in 1934, followed by MOTs and seat belts. <short pause> Crucially, the 1967 Road Safety Act introduced roadside breathalysers — turning drink-driving from a tolerated habit into social disgrace."
+          "text": "Mass motoring invented brand-new crimes. When annual road deaths passed seven thousand, Parliament introduced driving tests and a thirty-mile-an-hour town limit in 1934, adding seat belts later. <short pause> In 1967, roadside breathalysers turned drink-driving into social disgrace."
         },
         {
           "id": "b6",
-          "label": "6. Race Hate Laws, Drug Bans and 1967 Decriminalisation",
+          "label": "7. Race Hate Laws, Drug Bans and 1967 Reforms",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_westminster_palace_modern.jpg",
           "caption": "Palace of Westminster where twentieth-century Acts created hate crimes and decriminalised private conduct.",
-          "sourceTag": "WESTMINSTER PARLIAMENT · LAWS",
-          "sourceMeta": "1965–2006 statutory changes in social attitudes",
+          "sourceTag": "Westminster Parliament • Laws",
+          "sourceMeta": "1965–2006 statutes & moral reforms",
           "midAtFrac": 0.56,
           "midImage": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-          "midSourceTag": "CENTRAL CRIMINAL COURT · OLD BAILEY",
-          "midSourceMeta": "Lady Justice overseeing transformed modern criminal codes",
-          "midCaption": "Gilded Lady Justice standing above the Central Criminal Court at the Old Bailey, London.",
+          "midSourceTag": "Old Bailey Dome • Justice",
+          "midSourceMeta": "Criminal law redefined by social tolerance",
+          "midCaption": "Gilded Lady Justice standing above the Central Criminal Court at the Old Bailey.",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5647,23 +5645,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Shifting social values redrew British courts twice over. As Britain became multicultural after 1945, Parliament passed the 1965 and 1968 Race Relations Acts and tougher 2005–06 hate-crime laws, while the 1971 Misuse of Drugs Act classified Class A, B, and C substances. <short pause> Conversely, 1967 reforms decriminalised private adult homosexuality and legalised regulated abortion."
+          "text": "Changing social attitudes pulled the law two ways. Multicultural Britain passed 1965 and 1968 Race Relations Acts, tougher 2005 hate-crime laws, and the 1971 Misuse of Drugs Act. <short pause> Conversely, 1967 laws decriminalised private adult homosexuality and abortion."
         },
         {
           "id": "b7",
-          "label": "7. Old Motives, Motor Laws and Shifting Public Values",
+          "label": "8. Old Motives, Motor Laws and Shifting Public Values",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
-          "caption": "Motor crime, roadside speed laws, and Westminster social statutes show continuity beside dramatic change.",
-          "sourceTag": "MODERN MIX · c.1900–PRESENT",
-          "sourceMeta": "Consumer theft, traffic statutes & parliamentary reform",
+          "image": "/images/crime_punishment/cinema/kt4_cybercrime_computer_security.jpg",
+          "caption": "Cybercrime networks, roadside speed laws, and Westminster social statutes show continuity beside change.",
+          "sourceTag": "Modern Mix • c.1900–Present",
+          "sourceMeta": "Digital theft, traffic laws & social reform",
           "compareImages": [
             {
-              "src": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
-              "label": "TECH THEFT",
-              "sub": "Cars, cards & cyber",
+              "src": "/images/crime_punishment/cinema/kt4_cybercrime_computer_security.jpg",
+              "label": "CYBER & TECH",
+              "sub": "Cards, hacks & scams",
               "tone": "gold"
             },
             {
@@ -5686,18 +5684,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Bring those three threads into focus across the modern century. Theft, smuggling, and terrorism adapted ancient motives to cars and internet banking, mass motoring invented driving law from scratch, and Westminster both criminalised racial hostility and ended private moral bans."
+          "text": "See those three strands side by side: cars and computers supercharged ancient theft, smuggling, and terror; motoring forced brand-new road laws; and Westminster outlawed racial hate while lifting private moral bans."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: Continuity Inside Modern Crime",
+          "label": "9. Pulling Back: Continuity Inside Modern Crime",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
           "caption": "Full view of the 7 July 2005 Memorial reflecting continuity of violence alongside modern reach.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "Hyde Park Memorial · Continuity & change since 1900",
+          "sourceTag": "Historical Verdict • Full Frame",
+          "sourceMeta": "Hyde Park Memorial · Continuity & change",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -5705,18 +5703,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to the fifty-two pillars in Hyde Park. <short pause> Modern Britain did not invent human dishonesty or political violence from thin air: petty theft, untaxed contraband, and terror all trace deep roots back through earlier centuries."
+          "text": "Pull back now to Hyde Park's fifty-two steel pillars. <short pause> Modern Britain did not invent greed or political terror: everyday theft, untaxed smuggling, and bombs extended old human motives."
         },
         {
           "id": "b9",
-          "label": "9. Technology and Tolerance Decide What Enters Court",
+          "label": "10. Technology and Tolerance Decide What Enters Court",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
           "caption": "From cybercrime to hate-crime statutes, technology and social attitudes jointly shape modern justice.",
-          "sourceTag": "FACTOR SYNTHESIS · 1900–PRESENT",
-          "sourceMeta": "Digital globalisation, motoring & equality laws",
+          "sourceTag": "Factor Synthesis • 1900–Present",
+          "sourceMeta": "Technology & public attitudes",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -5724,39 +5722,39 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "What genuinely transformed the courtroom was the twin engine of rapid technology and changing social beliefs. <short pause> Computers, motorways, and equality campaigns continually forced Parliament to invent cyber, traffic, and hate-crime offences while setting private adult life free."
+          "text": "What genuinely remade British courts was the twin engine of technology and public opinion. <short pause> Computers and cars demanded brand-new statutes, while equality campaigns protected minorities and freed private adult life."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Which modern law made drink-driving measurable and socially unacceptable after 1967?",
+          "q": "1. Why do historians view modern cigarette smuggling as continuity with the 1700s?",
           "opts": [
-            "The 1967 Road Safety Act setting a strict blood-alcohol limit with roadside breathalysers",
-            "The 1968 Race Relations Act",
-            "The 1971 Misuse of Drugs Act"
+            "Mounted highwaymen still rob stagecoaches along Dover cliff roads",
+            "High customs taxes push gangs to smuggle untaxed goods while many buyers tolerate it as a social crime",
+            "Parliament abolished all customs duties on tobacco in 1967"
+          ],
+          "ans": 1,
+          "fb": "Unlike drug and people-trafficking cartels, duty dodging keeps echoes of Georgian social crime."
+        },
+        {
+          "q": "2. How did Parliament’s 1965–2006 reforms prove shifting attitudes can both make and unmake crimes?",
+          "opts": [
+            "Courts banned all car ownership after 1967",
+            "Local watchmen replaced Westminster statutes in 1971",
+            "Race and Hate Acts created new protections while 1967 reforms decriminalised homosexuality and abortion"
+          ],
+          "ans": 2,
+          "fb": "Multicultural equality values ended outdated private bans while demanding strict legal protection against racial and religious hostility."
+        },
+        {
+          "q": "3. Which 1967 law used roadside breathalysers to turn drink-driving into a socially shunned crime?",
+          "opts": [
+            "The 1967 Road Safety Act",
+            "The 1971 Misuse of Drugs Act",
+            "The 1968 Race Relations Act"
           ],
           "ans": 0,
-          "fb": "Combined with 1934 driving tests and speed limits, the 1967 breathalyser turned drink-driving into a stigmatised crime."
-        },
-        {
-          "q": "2. Why do historians see modern cigarette smuggling as showing continuity with the 1700s?",
-          "opts": [
-            "Horseback highwaymen still ambush cross-Channel ferries",
-            "High customs taxes push gangs to smuggle goods while many buyers tolerate untaxed tobacco as a \"social crime\"",
-            "Prime Minister William Pitt abolished tobacco duties in 1995"
-          ],
-          "ans": 1,
-          "fb": "Unlike universally despised drug and people-trafficking cartels, duty dodging keeps echoes of Georgian social crime."
-        },
-        {
-          "q": "3. How did Parliament’s 1967–2006 reforms prove shifting public attitudes can both make and unmake crimes?",
-          "opts": [
-            "Laws ended all property theft across England in 1967",
-            "1965–2006 Race and Hate Acts created new protections, while the 1967 Sexual Offences and Abortion Acts decriminalised private acts",
-            "Only courts outside Parliament were allowed to pass motoring laws"
-          ],
-          "ans": 1,
-          "fb": "Changing social tolerance ended outdated bans in 1967 while demanding tougher legal protection against racial and religious hostility."
+          "fb": "Following 1934 driving tests and 30 mph town limits, the 1967 breathalyser set a clear blood-alcohol offence."
         }
       ]
     },
@@ -5798,7 +5796,7 @@
           "date": "1982–2002",
           "top": {
             "num": "Neighbourhood Watch (1982)",
-            "sub": "Mollington scheme grew to **150,000+** groups (strongest in suburbs)",
+            "sub": "Mollington scheme grew past 150,000 groups, strongest in suburbs",
             "tone": "green"
           },
           "pill": "+ 2002 PCSOs",
@@ -5814,7 +5812,7 @@
           "date": "1919–Present",
           "kicker": "INCREASING SPECIALISATION",
           "num": "Expert Units",
-          "sub": "Women patrols from **1919**; equal pay **1970s**; post-1999 diversity",
+          "sub": "Women patrols from 1919; equal pay 1970s; post-1999 diversity",
           "actions": [
             {
               "label": "SPECIALIST TEAMS",
@@ -5831,22 +5829,20 @@
           ]
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "Communications & Data",
-          "date": "1930s–Present",
+          "date": "1937–Present",
           "top": {
             "kicker": "1937 EMERGENCY 999 & RADIOS",
-            "num": "Minutes to Reach Scenes",
+            "title": "Minutes to Reach Scenes",
             "sub": "Cars & radios sped response, though fewer **beat bobbies** walked",
             "tone": "gold"
           },
-          "connector": "1974 PNC →",
+          "connector": "→",
           "bottom": {
-            "kicker": "POLICE NATIONAL COMPUTER",
-            "num": "Instant UK Record Checks",
-            "sub": "Joined by **CCTV**, thermal choppers & **ANPR** plate cameras",
-            "barPct": 95,
-            "barColor": "#38bdf8",
+            "kicker": "1974 POLICE NATIONAL COMPUTER",
+            "title": "Instant UK Record & Plate Checks",
+            "sub": "Joined by **CCTV**, thermal helicopters & **ANPR** cameras",
             "tone": "blue"
           }
         },
@@ -5943,52 +5939,52 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: Ultraviolet DNA Electrophoresis Bands",
+          "label": "1. Establish: Ultraviolet DNA Electrophoresis Bands",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_dna_gel_electrophoresis.jpg",
           "caption": "Gel electrophoresis bands separating unique genetic patterns under ultraviolet light.",
-          "sourceTag": "FORENSIC DNA GEL · LEICESTER PRINCIPLE",
-          "sourceMeta": "Unique genetic bands pioneered by Alec Jeffreys (1984)",
+          "sourceTag": "Forensic DNA Gel • 1984 Principle",
+          "sourceMeta": "Genetic banding discovered by Alec Jeffreys",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "Glowing DNA banding lines — the genetic barcode that transformed criminal investigation after 1984."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Modern policing, 1901 to today — did science and computers replace community policing, or still rely on local eyes? Start with DNA."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Genetic Banding Ladder",
+          "label": "2. Close Eye on the Genetic Banding Ladder",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_dna_gel_electrophoresis.jpg",
           "caption": "Sharp glowing horizontal stripes showing how each individual produces a distinct genetic ladder.",
-          "sourceTag": "DNA BANDS · CLOSE DETAIL",
-          "sourceMeta": "Sir Alec Jeffreys discovery · Sept 1984",
+          "sourceTag": "DNA Bands • Close Detail",
+          "sourceMeta": "Sir Alec Jeffreys · Leicester 1984",
           "graphicIdx": 0,
           "scale": 1.54,
-          "originX": 50,
-          "originY": 48,
+          "originX": 45,
+          "originY": 54,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Focus straight onto those luminous horizontal bars side by side. In September 1984 at Leicester, geneticist Sir Alec Jeffreys saw that these patterns act as a unique personal barcode. <short pause> Within four years, that discovery cleared an innocent teenager first and then convicted double murderer Colin Pitchfork."
+          "text": "Focus straight onto those glowing genetic bars beside the measurement ladder. In 1984 at Leicester, Sir Alec Jeffreys saw they work like a personal barcode <short pause> — clearing innocent Richard Buckland before convicting murderer Colin Pitchfork in 1988."
         },
         {
           "id": "b2",
-          "label": "2. Neighbourhood Watch (1982) and PCSOs (2002)",
+          "label": "3. Neighbourhood Watch (1982) and PCSOs (2002)",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_neighbourhood_watch_sign_uk.jpg",
           "caption": "UK Neighbourhood Watch and CCTV community crime-prevention street sign.",
-          "sourceTag": "NEIGHBOURHOOD WATCH · EST. 1982",
-          "sourceMeta": "Mollington, Cheshire blueprint & 2002 PCSOs",
+          "sourceTag": "Neighbourhood Watch • 1982",
+          "sourceMeta": "Mollington scheme & 2002 PCSOs",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5997,22 +5993,22 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Yet high science never replaced ordinary public watchfulness. After patrol cars took bobbies off pavements, Mollington residents launched Britain's first Neighbourhood Watch in 1982, scaling past 150,000 groups. <short pause> Because busy inner-city estates struggled for volunteers compared with quiet suburbs, the 2002 Police Reform Act added salaried Police Community Support Officers back on foot."
+          "text": "High science never replaced ordinary public eyes. After patrol cars took bobbies off pavements, Mollington launched Britain's first Neighbourhood Watch in 1982. <short pause> Because inner-city estates lacked volunteers, the 2002 Police Reform Act added salaried Police Community Support Officers back on foot."
         },
         {
           "id": "b3",
-          "label": "3. Women Officers (1919) and Specialist Police Squads",
+          "label": "4. Women Officers (1919) and Specialist Police Squads",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
-          "caption": "Modern high-visibility British police vehicle supporting specialised operational units.",
-          "sourceTag": "MODERN FORCE · SPECIALISATION",
-          "sourceMeta": "Armed Response, Fraud, Cyber & NCA squads",
+          "caption": "Modern high-visibility British police patrol vehicles supporting specialised operational squads.",
+          "sourceTag": "Modern Force • Specialisation",
+          "sourceMeta": "Fraud, cyber, armed & NCA units",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_new_scotland_yard_sign.jpg",
-          "midSourceTag": "SCOTLAND YARD COMMAND",
-          "midSourceMeta": "Specialist Fraud, Cyber & Special Branch divisions",
+          "midSourceTag": "Scotland Yard Command",
+          "midSourceMeta": "Women patrols 1919 & specialist squads",
           "midCaption": "New Scotland Yard coordinating specialist crime, counter-terrorism, and diverse recruitment.",
           "graphicIdx": 2,
           "scale": 1.14,
@@ -6022,48 +6018,48 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Inside police forces, twentieth-century crime demanded far broader skills. Women joined Metropolitan beats in 1919, won equal pay in the 1970s, and post-1999 recruitment widened ethnic diversity. <short pause> Meanwhile, generalist constables made room for Fraud Squads, Armed Response Units, dog handlers, Special Branch, cybercrime teams, and the National Crime Agency."
+          "text": "Police forces rapidly broadened and specialised. Women joined Metropolitan beats in 1919, won equal pay in the 1970s, and post-1999 recruitment widened ethnic diversity. <short pause> Fraud Squads, Armed Units, dog handlers, Special Branch, cyber teams, and the National Crime Agency tackled complex threats."
         },
         {
           "id": "b4",
-          "label": "4. Police Cars, 1937 999 Calls, PNC (1974) and ANPR",
+          "label": "5. GPO 999 Calls (1937), Computers and CCTV Cameras",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt4_police_box_london.jpg",
-          "caption": "Blue street police telephone box linking 1930s patrols to telephone switchboards.",
-          "sourceTag": "STREET POLICE BOX · LONDON",
-          "sourceMeta": "Mid-20th-century street comms before digital PNC",
+          "image": "/images/crime_punishment/cinema/kt4_gpo_999_rotary_telephone.jpg",
+          "caption": "British General Post Office rotary Bakelite telephone used to dial the 1937 emergency 999 service.",
+          "sourceTag": "GPO 999 Telephone • 1937",
+          "sourceMeta": "London emergency dispatch system",
           "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/cinema/cp_emergency_999_sign.jpg",
-          "midSourceTag": "DIAL 999 · LAUNCHED 1937",
-          "midSourceMeta": "Instant emergency dispatch to radio patrol cars",
-          "midCaption": "British 999 emergency telephone sign connecting callers directly to mobile response units.",
+          "midImage": "/images/crime_punishment/cinema/kt4_uk_cctv_camera_street.jpg",
+          "midSourceTag": "CCTV & ANPR Surveillance",
+          "midSourceMeta": "1974 Police National Computer & street cameras",
+          "midCaption": "High-street CCTV camera linked to modern vehicle tracking and emergency response networks.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 46,
+          "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Speed and shared data transformed response times completely. From the 1930s, two-way radio cars, blue street boxes, and London's 1937 999 emergency line reached incidents within minutes. <short pause> Then the 1974 Police National Computer checked millions of records and stolen plates instantly — later joined by CCTV, thermal helicopters, and motorway ANPR scanners."
+          "text": "Speed and shared data transformed response times. From the 1930s, radio patrol cars and London's 1937 999 telephone line reached incidents in minutes. <short pause> Then the 1974 Police National Computer checked records instantly — joined by street CCTV and number-plate cameras."
         },
         {
           "id": "b5",
-          "label": "5. 1901 Fingerprint Branch to the 1995 National DNA Database",
+          "label": "6. 1901 Fingerprint Branch to the 1995 DNA Database",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
-          "caption": "Sir Francis Galton’s 1892 fingerprint pattern classification plate establishing unique skin ridges.",
-          "sourceTag": "GALTON FINGERPRINT PLATE · 1892",
-          "sourceMeta": "Galton, Finger Prints (1892) · Basis of 1901 Met Branch",
+          "caption": "Sir Francis Galton’s 1892 fingerprint pattern plate classifying unique skin ridge whorls and loops.",
+          "sourceTag": "Galton Fingerprint Plate • 1892",
+          "sourceMeta": "Basis of Scotland Yard 1901 Branch",
           "midAtFrac": 0.56,
           "midImage": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
-          "midSourceTag": "FORENSIC LAB · MICRO-EVIDENCE",
-          "midSourceMeta": "DNA, blood-type, ballistics & microscopic fibre analysis",
-          "midCaption": "Modern forensic laboratory pipette preparing biological DNA samples for court analysis.",
+          "midSourceTag": "Forensic DNA Lab",
+          "midSourceMeta": "1995 National DNA Database & ballistics",
+          "midCaption": "Forensic laboratory equipment processing biological samples for court analysis.",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -6072,23 +6068,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Microscopic evidence turned silent rooms into courtroom proof. Scotland Yard opened its Metropolitan Fingerprint Branch in 1901 using Henry's ridge system, soon adding blood-typing, ballistics, and fibre matching. <short pause> Following Jeffreys's 1984 DNA breakthrough, Britain launched the 1995 National DNA Database — though catching Colin Pitchfork still required a pub tip-off exposing a swapped blood sample."
+          "text": "Microscopic evidence turned silent rooms into courtroom proof. Scotland Yard opened its 1901 Fingerprint Branch using Henry's ridge system alongside blood-typing, ballistics, and fibres. <short pause> After Jeffreys's breakthrough, Britain opened the 1995 DNA Database — though catching Pitchfork still took a pub tip-off."
         },
         {
           "id": "b6",
-          "label": "6. Prevention: Immobilisers, E-Safety and Prevent",
+          "label": "7. Prevention: Immobilisers, E-Safety and Prevent",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg",
-          "caption": "Forensic whorl card symbolising identity security, alarms, and proactive crime prevention.",
-          "sourceTag": "FORENSIC RECORD · PREVENTION",
-          "sourceMeta": "Security design, school PCSOs & cyber prevention",
-          "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/cinema/cp_uk_speed_camera_gatso.jpg",
-          "midSourceTag": "ROADSIDE DETERRENCE · PREVENTION",
-          "midSourceMeta": "Immobilisers, CCTV, e-safety & Prevent outreach",
-          "midCaption": "Automated roadside deterrent working alongside car immobilisers and digital e-safety advice.",
+          "image": "/images/crime_punishment/cinema/kt4_cybercrime_computer_security.jpg",
+          "caption": "Connected computer networks protected by electronic security, anti-phishing alerts, and early prevention.",
+          "sourceTag": "Crime Prevention • Digital & Physical",
+          "sourceMeta": "Immobilisers, e-safety & Prevent outreach",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6097,18 +6088,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "True to Robert Peel's 1829 motto, modern policing invests heavily in preventing crime before it happens. Crime-prevention officers advise shops and homes on deadlocks, alarms, and lighting, while factory-fitted electronic car immobilisers slashed vehicle theft after the mid-1990s. <short pause> Meanwhile, school PCSOs, online e-safety alerts against phishing, and the Prevent counter-extremism scheme tackle trouble early."
+          "text": "True to Robert Peel's 1829 motto, modern forces invest heavily in preventing crime before it happens. Advising shops on deadlocks and factory-fitted electronic car immobilisers slashed vehicle theft after 1995. <short pause> Meanwhile, school officers, anti-phishing alerts, and the Prevent programme intervene early."
         },
         {
           "id": "b7",
-          "label": "7. Communities, Emergency Networks and Lab Science",
+          "label": "8. Communities, Emergency Networks and Lab Science",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_neighbourhood_watch_sign_uk.jpg",
           "caption": "Neighbourhood Watch, 999 emergency dispatch, and forensic DNA labs reshaped policing together.",
-          "sourceTag": "TRIPLE PILLAR · 1901–PRESENT",
-          "sourceMeta": "Community partners, 999 comms & forensic labs",
+          "sourceTag": "Triple Pillar • 1901–Present",
+          "sourceMeta": "Communities, 999 comms & forensic labs",
           "compareImages": [
             {
               "src": "/images/crime_punishment/kt4_neighbourhood_watch_sign_uk.jpg",
@@ -6117,7 +6108,7 @@
               "tone": "green"
             },
             {
-              "src": "/images/crime_punishment/cinema/cp_emergency_999_sign.jpg",
+              "src": "/images/crime_punishment/cinema/kt4_gpo_999_rotary_telephone.jpg",
               "label": "999 & 1974 PNC",
               "sub": "Instant national data",
               "tone": "blue"
@@ -6136,18 +6127,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Look how all three engines interlock in modern British policing: residents and PCSOs keep Peel's preventative presence alive on streets, 999 and the 1974 computer connect officers in seconds, and fingerprints plus DNA turn microscopic clues into proof."
+          "text": "See how all three engines interlock: residents and community officers keep Peel's preventative watch alive, 999 and the 1974 national computer link officers in seconds, and fingerprints plus DNA turn microscopic clues into proof."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: Fastest Technological Shift in Policing History",
+          "label": "9. Pulling Back: Fastest Technological Shift in Policing History",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_dna_gel_electrophoresis.jpg",
-          "caption": "Full view of the DNA gel bars showing science’s transformative impact on twentieth-century detection.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "DNA profiling · Science & technology in modern policing",
+          "caption": "Full view of the DNA gel bars showing science’s transformative impact on modern detection.",
+          "sourceTag": "Historical Verdict • Full Frame",
+          "sourceMeta": "Science & technology in policing",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -6155,18 +6146,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to those glowing DNA bars. <short pause> After 1900, science, computing, and specialist units transformed British policing faster than in any preceding century — uniting 1901 fingerprints, 1937 999 calls, 1974 PNC computers, and 1984 genetics into one national detection web."
+          "text": "Step back now to those glowing DNA bars. <short pause> After 1900, science, computers, and specialist units transformed British policing faster than in any century before — linking 1901 fingerprints, 1937 999 calls, and 1984 genetics."
         },
         {
           "id": "b9",
-          "label": "9. Why Science Still Relies on Human Policing",
+          "label": "10. Why Science Still Relies on Human Policing",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_dna_gel_electrophoresis.jpg",
           "caption": "Preventative ideals and community cooperation remained vital alongside forensic breakthroughs.",
-          "sourceTag": "FACTOR SYNTHESIS · 1901–PRESENT",
-          "sourceMeta": "Forensic science, digital networks & public trust",
+          "sourceTag": "Factor Synthesis • 1901–Present",
+          "sourceMeta": "Forensic science, computers & trust",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -6174,39 +6165,39 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Yet Peel's 1829 focus on crime prevention and community consent still runs beneath the machines. <short pause> As Colin Pitchfork's case proved, laboratory samples only win convictions when honest detectives and willing local residents work side by side."
+          "text": "Yet Peel's 1829 goal of prevention and public trust still sits beneath the machines. <short pause> As Colin Pitchfork's capture proved, laboratory proof still closes cases when honest detectives and willing neighbours work together."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Why did the 2002 Police Reform Act introduce Police Community Support Officers (PCSOs)?",
+          "q": "1. Which national system launched in 1974 to give every British force instant record and vehicle checks?",
           "opts": [
-            "Because fast patrol cars reduced foot patrols and Neighbourhood Watch struggled in transient inner-city estates",
-            "To replace the 1901 Metropolitan Fingerprint Branch",
-            "To abolish the 1974 Police National Computer"
+            "The 1772 Bow Street Hue and Cry newspaper",
+            "The 1982 Mollington Neighbourhood Watch",
+            "The Police National Computer (PNC)"
+          ],
+          "ans": 2,
+          "fb": "Opened in 1974, the PNC shared criminal records, fingerprints, and stolen vehicle details nationwide within seconds."
+        },
+        {
+          "q": "2. Why did the 2002 Police Reform Act introduce Police Community Support Officers (PCSOs)?",
+          "opts": [
+            "Patrol cars reduced foot patrols and volunteer Neighbourhood Watch struggled in busy inner-city estates",
+            "To shut down the 1901 Metropolitan Fingerprint Branch",
+            "To abolish the 1937 999 emergency telephone line"
           ],
           "ans": 0,
           "fb": "Salaried PCSOs restored visible reassurance on streets where volunteer Watch schemes were weakest."
         },
         {
-          "q": "2. Why was the 1986–88 Pitchfork investigation a landmark for Sir Alec Jeffreys’s DNA profiling?",
+          "q": "3. Why was the 1986–88 Pitchfork investigation a landmark for Sir Alec Jeffreys’s DNA profiling?",
           "opts": [
-            "It convicted Richard Buckland solely on a false confession",
-            "DNA cleared innocent Richard Buckland first before convicting Colin Pitchfork via mass screening and a tip-off",
-            "It led Parliament to outlaw fingerprinting at Scotland Yard"
+            "It convicted Richard Buckland using a confession without scientific tests",
+            "DNA cleared innocent Richard Buckland first before convicting Colin Pitchfork after mass testing and a tip-off",
+            "It led Parliament to outlaw DNA testing in English courts"
           ],
           "ans": 1,
           "fb": "Jeffreys proved both victims were killed by the same unknown killer, freeing innocent Buckland before nailing Pitchfork."
-        },
-        {
-          "q": "3. Which technology linked every British police force in 1974 to check vehicles and records instantly?",
-          "opts": [
-            "The 1772 Hue and Cry newspaper",
-            "The Police National Computer (PNC)",
-            "The 1937 999 switchboard alone"
-          ],
-          "ans": 1,
-          "fb": "Opened in 1974, the PNC shared national criminal records, fingerprints, and stolen vehicle details within seconds."
         }
       ]
     },
@@ -6248,7 +6239,7 @@
           "date": "1916–1918",
           "top": {
             "num": "12,000 Alternativists",
-            "sub": "Carried stretchers in **Friends’ Ambulance** or Non-Combatant Corps",
+            "sub": "Carried stretchers in Friends Ambulance or Non-Combatant Corps",
             "tone": "blue"
           },
           "pill": "VS",
@@ -6259,22 +6250,20 @@
           }
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "WWII Policy Shift (1939)",
           "date": "1939–1945",
           "top": {
             "kicker": "LESSONS OF 1916 + ANTI-NAZI CONTRAST",
-            "num": "59,000+ Registered (Men & Women)",
+            "title": "59,000+ Registered (Men & Women)",
             "sub": "Ministers barred army officers from **civilian tribunals**",
             "tone": "gold"
           },
-          "connector": "75% EXEMPT →",
+          "connector": "→",
           "bottom": {
-            "kicker": "CONSTRUCTIVE WAR WORK",
-            "num": "Farms, Blitz Rescue & Bomb Squads",
+            "kicker": "75% EXEMPT • CONSTRUCTIVE WORK",
+            "title": "Farms, Blitz Rescue & Bomb Squads",
             "sub": "Prison became last resort, though **press & councils** stayed hostile",
-            "barPct": 76,
-            "barColor": "#22c55e",
             "tone": "green"
           }
         },
@@ -6284,11 +6273,11 @@
           "date": "1922–1948",
           "kicker": "PATERSON & END OF SILENT RULE",
           "num": "1933 Open Prisons",
-          "sub": "Sent **as** punishment, not **for** extra torment",
+          "sub": "Sent as punishment, not for extra torment",
           "actions": [
             {
               "label": "1933 NEW HALL & FORD",
-              "title": "Unwalled Open Prisons",
+              "title": "Low-Security Open Prisons",
               "sub": "Low-risk inmates gained **trade training** & schooling",
               "tone": "green"
             },
@@ -6393,57 +6382,57 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: Dyce Camp Conscientious Objectors (Oct 1916)",
+          "label": "1. Establish: Dyce Camp Conscientious Objectors (Oct 1916)",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
           "caption": "October 1916 photograph of ninety British Conscientious Objectors on granite rubble at Dyce Camp.",
-          "sourceTag": "DYCE WORK CAMP · OCT 1916",
-          "sourceMeta": "Aberdeenshire · First World War conscientious objectors",
+          "sourceTag": "Dyce Work Camp • Oct 1916",
+          "sourceMeta": "Aberdeenshire · First World War",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "Dyce Camp, October 1916 — ninety First World War objectors breaking granite instead of fighting."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Twentieth-century punishment, from 1902 — how did Britain treat Conscientious Objectors and move beyond harsh prison deterrence? Begin at Dyce Camp."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Dyce Camp Banner and Civilians",
+          "label": "2. Close Eye on the Dyce Camp Sign and Civilians",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
           "caption": "Civilians in suits and flat caps sitting behind their painted camp sign beside granite heaps.",
-          "sourceTag": "DYCE BANNER · CLOSE DETAIL",
-          "sourceMeta": "90 pacifists, socialists & Quakers breaking stone",
+          "sourceTag": "Dyce Banner • Close Detail",
+          "sourceMeta": "Pacifists, socialists & Quakers",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 50,
-          "originY": 54,
+          "originX": 56,
+          "originY": 74,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto the hand-lettered white sign stretched across jagged granite rubble: 'Conscientious Objectors to Military Service, Dyce Camp, Oct 1916.' <short pause> Nearly ninety ordinary men sit here in flat caps and tweed jackets — criminalised not for theft or violence, but for refusing on conscience to take human life."
+          "text": "Zoom onto the hand-lettered white sign on the jagged granite rubble: 'Conscientious Objectors to Military Service, Dyce Camp, Oct 1916.' <short pause> Nearly ninety civilians sit here, punished not for theft, but for refusing on conscience to kill."
         },
         {
           "id": "b2",
-          "label": "2. First World War Military Tribunals and Absolutist Torment",
+          "label": "3. First World War Military Tribunals and Absolutist Torment",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
-          "caption": "Official February 1916 Recruiting Poster warning men applying for a Local Tribunal exemption certificate.",
-          "sourceTag": "RECRUITING POSTER 159 · FEB 1916",
-          "sourceMeta": "Imperial War Museum PST 5042 · Military Service Act",
+          "caption": "Official February 1916 Recruiting Poster explaining Local Tribunal applications under the Military Service Act.",
+          "sourceTag": "Recruiting Poster 159 • Feb 1916",
+          "sourceMeta": "IWM PST 5042 · Military Service Act",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_dartmoor_prison.jpg",
-          "midSourceTag": "DARTMOOR HARD LABOUR · WWI",
-          "midSourceMeta": "Granite prison holding absolutist objectors until 1919",
-          "midCaption": "Granite walls of HM Prison Dartmoor where absolutist objectors endured harsh labour.",
+          "midSourceTag": "HM Prison Dartmoor",
+          "midSourceMeta": "Hard quarry labour for absolutists",
+          "midCaption": "Granite buildings of HM Prison Dartmoor where absolutist objectors endured harsh labour.",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6452,18 +6441,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Under the March 1916 Military Service Act, around 16,000 Quakers, socialists, and pacifists objected to conscription, yet biased military tribunals granted barely four hundred full exemptions. <short pause> Roughly 12,000 alternativists drove stretcher ambulances, while 1,500 absolutists refused every war order — suffering dark solitary cells, granite quarrying at Dyce and Dartmoor where seventy-three died, white feathers, and lost voting rights until 1926."
+          "text": "In 1916, sixteen thousand men objected, yet biased tribunals granted barely four hundred full exemptions. <short pause> Around twelve thousand carried stretchers as alternativists, while fifteen hundred absolutists suffered solitary cells, Dartmoor stone-breaking where seventy-three died, and lost votes until 1926."
         },
         {
           "id": "b3",
-          "label": "3. Second World War Civilian Tribunals (1939–45)",
+          "label": "4. Second World War Civilian Tribunals (1939–45)",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_friends_ambulance_ww2.jpg",
-          "caption": "Second World War conscientious objector working as a Friends Ambulance Unit driver.",
-          "sourceTag": "FRIENDS AMBULANCE UNIT · WWII",
-          "sourceMeta": "Civilian tribunals allowed constructive medical & Blitz service",
+          "caption": "Second World War conscientious objector serving with the Friends Ambulance Unit.",
+          "sourceTag": "Friends Ambulance Unit • 1939–45",
+          "sourceMeta": "Constructive medical & Blitz service",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -6472,23 +6461,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "When war returned in 1939, ashamed of First World War deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from tribunals. <short pause> Judge-led panels exempted nearly three-quarters of 59,000 male and female applicants — placing objectors on farms, hospitals, Blitz rescue, or bomb disposal, though grieving neighbours and local councils still dismissed many."
+          "text": "In 1939, ashamed of 1916 deaths and keen to contrast British freedom with Nazi tyranny, ministers barred officers from panels. <short pause> Civilian tribunals exempted three-quarters of fifty-nine thousand men and women for farm, Blitz, or medical work, though neighbours stayed hostile."
         },
         {
           "id": "b4",
-          "label": "4. Paterson, Open Prisons (1933) and 1948 Criminal Justice Act",
+          "label": "5. Paterson, Open Prisons (1933) and 1948 Criminal Justice Act",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_ford_open_prison.jpg",
-          "caption": "Open unwalled perimeter of HM Prison Ford, continuing the 1933 New Hall Camp open-prison model.",
-          "sourceTag": "HM PRISON FORD · OPEN CATEGORY D",
-          "sourceMeta": "Trust & trade training for low-risk prisoners",
+          "caption": "Category D low-security perimeter at HM Prison Ford, continuing the 1933 New Hall Camp open-prison model.",
+          "sourceTag": "HM Prison Ford • Category D",
+          "sourceMeta": "Open-prison trust & trade training",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_holloway_prison_1908.jpg",
-          "midSourceTag": "CLASSIFICATION & REFORM · 1922–1948",
-          "midSourceMeta": "Separation by gender and risk alongside the 1948 Act",
-          "midCaption": "Exterior of Holloway Prison, London, as early twentieth-century reforms classified prisoners by security risk.",
+          "midSourceTag": "Holloway Gate • 1908 Reform",
+          "midSourceMeta": "Prison classification & 1948 Criminal Justice Act",
+          "midCaption": "Early twentieth-century crowds outside Holloway Prison gatehouse, north London, before 1948 reforms.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6497,18 +6486,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Peacetime prisons transformed just as dramatically under Prison Commissioner Alexander Paterson, who argued offenders came to prison as punishment rather than for torment. Scrapping cropped hair, broad-arrow uniforms, and silent rules, Britain ended Victorian hard labour and flogging in the 1948 Criminal Justice Act. <short pause> From 1933 at New Hall and later Ford, unwalled open prisons gave trusted low-risk inmates education and work."
+          "text": "Peacetime prisons transformed under Commissioner Alexander Paterson, who argued offenders came as punishment rather than for torment. The 1948 Criminal Justice Act ended hard labour, flogging, cropped hair, and silence. <short pause> From 1933 at New Hall and Ford, open prisons trained low-risk inmates."
         },
         {
           "id": "b5",
-          "label": "5. Specialised Youth Justice: Borstals to YOIs (1902–82)",
+          "label": "6. Specialised Youth Justice: Borstals to Young Offenders",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
-          "caption": "Victorian brick cellblocks contrasted with twentieth-century reforms separating young people from adult convicts.",
-          "sourceTag": "YOUTH JUSTICE · 1902–1982",
-          "sourceMeta": "Ending child imprisonment inside adult Victorian gaols",
+          "image": "/images/crime_punishment/cinema/kt4_hmp_rochester_borstal.jpg",
+          "caption": "HM Prison and Young Offender Institution Rochester, Kent—the original 1902 Borstal site.",
+          "sourceTag": "Rochester Borstal • Kent",
+          "sourceMeta": "Youth discipline & education from 1902",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -6517,23 +6506,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Convinced adult cells corrupted teenagers, reformers opened an experimental Kent centre at Borstal in 1902 mixing classrooms, workshops, and drill, rolled out nationwide in 1908. <short pause> Later statutes raised criminal responsibility from seven to ten by 1963, added 1948 detention centres, and replaced Borstals with Young Offender Institutions in 1982 — though youth reoffending remained stubbornly high."
+          "text": "Convinced adult cells corrupted teenagers, reformers opened the first Kent Borstal in 1902 mixing classrooms and workshops, expanded nationwide in 1908. <short pause> Statutes raised criminal responsibility to age ten by 1963 and created Young Offender Institutions in 1982, yet reoffending stayed high."
         },
         {
           "id": "b6",
-          "label": "6. Probation, CSOs and Electronic Tags Outside Prison Gates",
+          "label": "7. Probation, Community Service and Electronic Tags",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_manchester_magistrates_court.jpg",
           "caption": "Manchester Magistrates’ Court where community sentences, probation, and tags largely replaced short gaol terms.",
-          "sourceTag": "MAGISTRATES’ COURT · NON-CUSTODIAL",
-          "sourceMeta": "1907 Probation, 1972 CSOs & 1990s electronic tagging",
+          "sourceTag": "Magistrates’ Court • Non-Custodial",
+          "sourceMeta": "1907 Probation & 1972 Community Service",
           "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/cinema/cp_westminster_palace_modern.jpg",
-          "midSourceTag": "WESTMINSTER POLICY · REHABILITATION",
-          "midSourceMeta": "Governments backed community options despite tabloid pressure",
-          "midCaption": "Palace of Westminster where ministers expanded non-custodial sentences to curb overcrowding.",
+          "midImage": "/images/crime_punishment/cinema/kt4_electronic_ankle_monitor.jpg",
+          "midSourceTag": "Electronic Tagging • 1990s",
+          "midSourceMeta": "Curfew tags, parole & restorative justice",
+          "midCaption": "Electronic monitoring ankle bracelet and curfew base unit used for community supervision.",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6542,18 +6531,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Jails holding over 85,000 inmates at forty thousand pounds a cell pushed judges outside prison walls. Starting with 1907 probation, Parliament added 1967 parole, 1972 Community Service Orders for up to three hundred hours of local work, 1990s curfew tags, and restorative justice. <short pause> Remarkably, ministers reformed ahead of popular anger even when tabloids mocked 'holiday camps'."
+          "text": "Overcrowded jails exceeding eighty-five thousand inmates at forty thousand pounds a cell pushed judges beyond prison gates. Starting with 1907 probation, Parliament added 1967 parole, 1972 Community Service Orders, 1990s curfew tags, and restorative justice — even as tabloids mocked 'holiday camps'."
         },
         {
           "id": "b7",
-          "label": "7. From Dyce Hard Labour to Ambulances and Open Farms",
+          "label": "8. From Dartmoor Hard Labour to Ambulances and Open Camps",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_dartmoor_prison.jpg",
-          "caption": "Comparing WWI Dartmoor hard labour, WWII ambulance service, and modern Ford Open Prison.",
-          "sourceTag": "PUNISHMENT TRAJECTORY · 1916–PRESENT",
-          "sourceMeta": "Hard labour → humane war service → open rehabilitation",
+          "caption": "Comparing First World War Dartmoor hard labour, Second World War ambulance service, and Ford Open Prison.",
+          "sourceTag": "Punishment Trajectory • 1916–Present",
+          "sourceMeta": "Hard labour → humane service → open care",
           "compareImages": [
             {
               "src": "/images/crime_punishment/cinema/cp_dartmoor_prison.jpg",
@@ -6581,18 +6570,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Set those three scenes beside one another. From WWI quarry hardship at Dartmoor, Britain swung to compassionate civilian war panels in 1939 and unwalled rehabilitation camps like Ford Open Prison alongside probation and community sentences."
+          "text": "Set those three scenes side by side: from 1916 quarry hardship at Dartmoor, Britain moved to civilian war panels in 1939 and low-security training prisons like Ford alongside probation and electronic tags."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: Rehabilitation Over Blind Physical Deterrence",
+          "label": "9. Pulling Back: Rehabilitation Over Physical Deterrence",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
-          "caption": "Full view of Dyce Camp capturing Britain’s turn away from physical prison deterrence.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "Dyce Camp, Oct 1916 · Reform vs harsh deterrence",
+          "caption": "Full view of Dyce Camp capturing Britain’s turn away from blind physical deterrence.",
+          "sourceTag": "Historical Verdict • Full Frame",
+          "sourceMeta": "Dyce Camp, Oct 1916 · Humane reform",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -6600,18 +6589,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to Dyce Camp in October 1916. <short pause> Across the twentieth century, British penal policy moved decisively away from blind physical punishment — ending hard labour in 1948, separating young offenders from 1902, and expanding probation, community service, and electronic tags."
+          "text": "Step back now to Dyce Camp in October 1916. <short pause> Twentieth-century penal policy turned firmly away from blind physical deterrence — ending hard labour in 1948, separating young offenders from 1902, and expanding community alternatives."
         },
         {
           "id": "b9",
-          "label": "9. The Moral Battle Over State Mercy Versus Anger",
+          "label": "10. The Moral Battle Over State Mercy Versus Anger",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
-          "caption": "Tensions between humane policy and vocal public anger set up the clash over capital punishment.",
-          "sourceTag": "FACTOR SYNTHESIS · 1902–PRESENT",
-          "sourceMeta": "Overcrowding, human rights & public backlash",
+          "caption": "Tension between principled reform and vocal public anger prepared the fight over capital punishment.",
+          "sourceTag": "Factor Synthesis • 1902–Present",
+          "sourceMeta": "Costs, 1916 shame & public pressure",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -6619,39 +6608,39 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Yet the tug-of-war between public anger and principled reform never vanished, as 1916 and 1939 proved. <short pause> Within ten years of 1948, that very clash between Parliament and public opinion erupted over whether Britain should hang anyone at all."
+          "text": "Yet tension between public anger and humane reform never vanished. <short pause> Within ten years of ending hard labour in 1948, that exact clash between Parliament and popular opinion erupted over whether Britain should hang anyone at all."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Why did Britain grant nearly three-quarters of WWII Conscientious Objectors exemptions after 1939?",
+          "q": "1. What did Alexander Paterson and the 1948 Criminal Justice Act end inside British prisons?",
           "opts": [
-            "Shame over WWI prison deaths and a wish to contrast democratic liberty with Nazi tyranny led to civilian tribunals",
-            "Britain abolished conscription completely throughout 1939–45",
-            "Military generals ordered all pacifists sent to Dartmoor quarries"
+            "They shut down all open prisons and probation services",
+            "They abolished Victorian hard labour, flogging, cropped hair, and silence rules in favour of rehabilitation",
+            "They returned young offenders to adult Victorian gaols"
+          ],
+          "ans": 1,
+          "fb": "Paterson insisted loss of liberty was itself the punishment, preparing the 1933 open camps and 1948 reforms."
+        },
+        {
+          "q": "2. Why did Britain grant nearly three-quarters of WWII Conscientious Objectors exemptions after 1939?",
+          "opts": [
+            "Shame over WWI prison deaths and a wish to contrast British liberty with Nazi tyranny led to civilian tribunals",
+            "Britain abolished military conscription throughout 1939–45",
+            "Army generals ordered every pacifist back to Dartmoor quarries"
           ],
           "ans": 0,
-          "fb": "Civilian tribunals directed exempted objectors into farms, hospitals, Blitz civil defence, and ambulance service."
+          "fb": "Judge-led civilian tribunals directed exempted objectors into farming, hospital care, Blitz rescue, and ambulance work."
         },
         {
-          "q": "2. What did Alexander Paterson and the 1948 Criminal Justice Act end inside British prisons?",
-          "opts": [
-            "They ended Borstals and youth detention centres",
-            "They abolished Victorian hard labour, flogging, cropped hair, and strict silence rules in favour of rehabilitation",
-            "They reopened Pentonville’s Silent System treadwheels"
-          ],
-          "ans": 1,
-          "fb": "Paterson insisted prison loss of liberty was itself the punishment, preparing the 1933 open camps and 1948 reforms."
-        },
-        {
-          "q": "3. Which non-custodial sentence introduced in 1972 kept offenders out of overcrowded £40,000-a-year cells?",
+          "q": "3. Which non-custodial sentence introduced in 1972 kept offenders out of overcrowded £40,000-a-year prison cells?",
           "opts": [
             "Australian penal transportation",
-            "Community Service Orders requiring up to 300 hours of unpaid local work",
-            "The 1797 Unlawful Oaths Act"
+            "The 1797 Unlawful Oaths Act",
+            "Community Service Orders requiring up to 300 hours of unpaid local work"
           ],
-          "ans": 1,
-          "fb": "Alongside 1907 probation and 1990s electronic tagging, 1972 CSOs punished minor offences inside the community."
+          "ans": 2,
+          "fb": "Alongside 1907 probation and 1990s electronic tagging, 1972 CSOs punished minor offences in the community."
         }
       ]
     },
@@ -6688,22 +6677,20 @@
           }
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "1908–1950 Turning Point",
           "date": "1908–1953",
           "top": {
             "kicker": "YOUTH HANGINGS CURBED",
-            "num": "1908 (<16) & 1933 (<18)",
-            "sub": "1922 **Infanticide Act** spared distressed new mothers",
+            "title": "1908 (<16) & 1933 (<18) Limits",
+            "sub": "1922 **Infanticide Act** also spared distressed new mothers",
             "tone": "blue"
           },
-          "connector": "1950 TRAGEDY →",
+          "connector": "→",
           "bottom": {
-            "kicker": "10 RILLINGTON PLACE PROOF (1953)",
-            "num": "Innocent Timothy Evans Hanged",
-            "sub": "Prosecution witness **John Christie** was real serial killer",
-            "barPct": 95,
-            "barColor": "#ef4444",
+            "kicker": "1950 PENTONVILLE • 10 RILLINGTON PLACE",
+            "title": "Innocent Timothy Evans Hanged",
+            "sub": "1953 discovery showed prosecution witness **Christie** was killer",
             "tone": "red"
           }
         },
@@ -6713,7 +6700,7 @@
           "date": "Nov 1952",
           "top": {
             "num": "Craig (16) Fired Fatal Shot",
-            "sub": "Too young to hang under **1933 Act** → prison sentence",
+            "sub": "Too young to hang under 1933 Act → prison sentence",
             "tone": "blue"
           },
           "pill": "JOINT ENTERPRISE",
@@ -6729,7 +6716,7 @@
           "date": "1953–1955",
           "kicker": "CRUEL REPRIEVE LOTTERY",
           "num": "Public Shock Grew",
-          "sub": "Home Secretary **Maxwell Fyfe** ignored jury mercy plea & 200 MPs",
+          "sub": "Home Secretary Maxwell Fyfe ignored jury mercy plea and 200 MPs",
           "actions": [
             {
               "label": "28 JANUARY 1953",
@@ -6838,57 +6825,52 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: HMP Wandsworth’s Victorian Brick Gatehouse",
+          "label": "1. Establish: HMP Wandsworth’s Victorian Brick Gatehouse",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
           "caption": "Arched brick gatehouse of HM Prison Wandsworth in south London.",
-          "sourceTag": "HM PRISON WANDSWORTH · LONDON",
-          "sourceMeta": "Site of Derek Bentley’s execution on 28 January 1953",
+          "sourceTag": "HM Prison Wandsworth • London",
+          "sourceMeta": "Site of Derek Bentley execution · 28 Jan 1953",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "HM Prison Wandsworth — where Derek Bentley's 1953 execution shook Britain's centuries-old faith in hanging."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Mid-twentieth-century Britain — how did Derek Bentley's 1953 hanging inside Wandsworth help end the death penalty? Look closely at this gatehouse."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on Wandsworth’s Heavy Arched Gate",
+          "label": "2. Close Eye on Wandsworth’s Heavy Arched Gate",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
           "caption": "Heavy stone-trimmed archway where crowds gathered begging for clemency on 28 January 1953.",
-          "sourceTag": "PRISON GATEHOUSE · CLOSE DETAIL",
-          "sourceMeta": "Arched entrance & notice board · 1953 vigil",
+          "sourceTag": "Prison Gatehouse • Close Detail",
+          "sourceMeta": "Arched gate · January 1953 vigil",
           "graphicIdx": 0,
-          "scale": 1.56,
-          "originX": 50,
-          "originY": 54,
+          "scale": 1.58,
+          "originX": 35,
+          "originY": 56,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Look straight at that heavy arched gatehouse. On the freezing morning of 28 January 1953, thousands stood silently outside these bricks — not jeering like Tyburn crowds, but pleading for mercy. <short pause> Inside, nineteen-year-old Derek Bentley walked to the gallows, igniting a twelve-year campaign that brought abolition."
+          "text": "Zoom straight onto that arched prison gatehouse. On 28 January 1953, thousands stood outside pleading for mercy — not jeering like Tyburn crowds. <short pause> Inside, nineteen-year-old Derek Bentley walked to the gallows, sparking a twelve-year abolition campaign."
         },
         {
           "id": "b2",
-          "label": "2. Youth Curbs and the Wrongful Hanging of Timothy Evans (1950)",
+          "label": "3. Youth Curbs and Wrongful Hanging of Timothy Evans (1950)",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_holloway_prison_1908.jpg",
-          "caption": "London prison facade recalling pre-1933 courts before youth and infanticide exemptions matured.",
-          "sourceTag": "LONDON PRISON GATE · PRE-1950",
-          "sourceMeta": "1908 & 1933 Children Acts raised minimum age to 18",
-          "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
-          "midSourceTag": "PENTONVILLE · 1950 EVANS HANGING",
-          "midSourceMeta": "Timothy Evans executed here in 1950; pardoned 1966",
-          "midCaption": "Pentonville Prison, where Timothy Evans was wrongfully executed in 1950 before Christie’s 1953 exposure.",
+          "image": "/images/crime_punishment/cinema/kt4_hmp_pentonville_gatehouse.jpg",
+          "caption": "HM Prison Pentonville perimeter in north London, where Timothy Evans was wrongfully executed in 1950.",
+          "sourceTag": "HM Prison Pentonville • London",
+          "sourceMeta": "1950 Evans execution; 1908–33 youth curbs",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6897,18 +6879,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "MPs had already barred hanging under-sixteens in 1908 and under-eighteens in 1933 alongside the 1922 Infanticide Act. <short pause> Then confidence shattered: in 1950 Timothy Evans was hanged at Pentonville for Rillington Place murders — and three years later, six bodies hidden by chief prosecution witness John Christie proved Britain had executed an innocent man."
+          "text": "Parliament barred hanging under-eighteens by 1933 alongside the 1922 Infanticide Act. <short pause> Then faith cracked: in 1950 Timothy Evans was hanged at Pentonville for Rillington Place murders — until corpses hidden by witness John Christie proved an innocent man died."
         },
         {
           "id": "b3",
-          "label": "3. Croydon Warehouse Roof and Joint Enterprise (1952)",
+          "label": "4. Croydon Warehouse Roof and Joint Enterprise (1952)",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-          "caption": "Lady Justice above the Central Criminal Court (Old Bailey), where Derek Bentley stood trial in December 1952.",
-          "sourceTag": "OLD BAILEY · DEC 1952 TRIAL",
-          "sourceMeta": "Joint-enterprise conviction of Derek Bentley & Chris Craig",
+          "caption": "Lady Justice above the Central Criminal Court (Old Bailey), where Derek Bentley was tried in December 1952.",
+          "sourceTag": "Old Bailey Dome • Dec 1952 Trial",
+          "sourceMeta": "Joint-enterprise conviction of Bentley & Craig",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -6917,23 +6899,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Months before Christie's victims came to light, unarmed nineteen-year-old Derek Bentley — epileptic, with severe learning difficulties and a mental age of ten — broke onto a Croydon roof with armed sixteen-year-old Chris Craig. <short pause> Already arrested by Detective Fairfax when Craig fatally shot PC Sidney Miles over the disputed phrase 'Let him have it, Chris', Bentley received death under joint enterprise while underage Craig went to prison."
+          "text": "Already under arrest on a Croydon roof, unarmed nineteen-year-old Derek Bentley — epileptic, with a mental age of ten — heard armed sixteen-year-old Chris Craig shoot Constable Miles. <short pause> Over the words 'Let him have it', joint enterprise hanged Bentley while underage Craig lived."
         },
         {
           "id": "b4",
-          "label": "4. Maxwell Fyfe’s Refusal and Ruth Ellis (1953–1955)",
+          "label": "5. Maxwell Fyfe’s Refusal and Ruth Ellis (1953–1955)",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
-          "caption": "Central Criminal Court dock where mandatory death sentences left juries relying on Home Office mercy.",
-          "sourceTag": "CRIMINAL COURT · MERCY LOTTERY",
-          "sourceMeta": "Jury mercy plea & 200 MPs overridden in Jan 1953",
+          "image": "/images/crime_punishment/cinema/kt4_old_bailey_exterior.jpg",
+          "caption": "Central Criminal Court (Old Bailey) facade bearing the stone motto Defend the Children of the Poor.",
+          "sourceTag": "Old Bailey Facade • Dec 1952",
+          "sourceMeta": "Mandatory death & 200-MP mercy plea",
           "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/cinema/cp_house_of_commons_1890.jpg",
-          "midSourceTag": "HOUSE OF COMMONS · 200 MPS",
-          "midSourceMeta": "Urgent clemency motion went undebated before execution",
-          "midCaption": "The House of Commons, where over 200 MPs backed clemency for Bentley prior to 28 January 1953.",
+          "midImage": "/images/crime_punishment/cinema/cp_holloway_prison_1908.jpg",
+          "midSourceTag": "HM Prison Holloway • July 1955",
+          "midSourceMeta": "Site of Ruth Ellis execution · 50k petition",
+          "midCaption": "Exterior gatehouse of Holloway Prison, where Ruth Ellis was hanged in July 1955.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6942,18 +6924,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Even though the Old Bailey jury pleaded for mercy and over two hundred MPs signed a Commons motion, Home Secretary Sir David Maxwell Fyfe refused a reprieve, exposing clemency as a cruel lottery. <short pause> Two years later in July 1955, hanging battered mother Ruth Ellis — despite years of violent abuse — sparked fifty thousand petitioners to demand change."
+          "text": "Although Bentley's jury pleaded mercy and two hundred Members of Parliament backed clemency, Home Secretary Maxwell Fyfe refused, exposing reprieves as a cruel lottery. <short pause> Hanging abused mother Ruth Ellis at Holloway in July 1955 brought fifty thousand petitions."
         },
         {
           "id": "b5",
-          "label": "5. 1957 Homicide Compromise and Sydney Silverman’s 1965 Act",
+          "label": "6. 1957 Homicide Compromise and Silverman’s 1965 Act",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_westminster_palace_modern.jpg",
-          "caption": "Palace of Westminster, where Sydney Silverman steered the 1965 Murder Abolition Act through Parliament.",
-          "sourceTag": "WESTMINSTER · 1957–1969 ACTS",
-          "sourceMeta": "1957 Homicide Act, 1965 suspension & 1969 permanent ban",
+          "caption": "Palace of Westminster where Sydney Silverman steered the 1965 Murder Abolition Act through Parliament.",
+          "sourceTag": "Westminster • 1957–1969 Acts",
+          "sourceMeta": "1957 compromise & 1965–69 abolition",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -6962,18 +6944,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Parliament first tried saving the rope in the 1957 Homicide Act, adding diminished responsibility while keeping death for five murder categories such as shooting or killing police. <short pause> That bred absurd contradictions — shooting meant hanging, poisoning meant prison — so after Britain's final hangings in August 1964, Labour MP Sydney Silverman won the 1965 Murder Act, made permanent in 1969."
+          "text": "The 1957 Homicide Act kept hanging only for five categories, creating absurd anomalies — shooting hanged you while poisoning meant prison. <short pause> After Britain's last executions in August 1964, Member of Parliament Sydney Silverman won 1965 abolition, made permanent in 1969."
         },
         {
           "id": "b6",
-          "label": "6. MPs Ahead of Opinion Polls and the 1998 Court of Appeal",
+          "label": "7. Ahead of Opinion Polls and 1998 Court of Appeal",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
-          "caption": "The Royal Courts of Justice on the Strand, London, where Lord Chief Justice Bingham quashed Bentley’s conviction in July 1998.",
-          "sourceTag": "ROYAL COURTS OF JUSTICE · 1998",
-          "sourceMeta": "Strand Appeal Court · Derek Bentley exonerated July 1998",
+          "caption": "The Royal Courts of Justice on the Strand, London, where Lord Bingham quashed Bentley’s conviction in 1998.",
+          "sourceTag": "Royal Courts of Justice • July 1998",
+          "sourceMeta": "Iris Bentley campaign & Appeal Court victory",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -6982,21 +6964,21 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Remarkably, over sixty percent of voters still favoured hanging in 1965, yet MPs voted on conscience to protect innocent life; treason and piracy penalties vanished under 1998 human-rights laws too. <short pause> After forty years of tireless campaigning by Derek's sister Iris Bentley, Lord Chief Justice Bingham sat here at the Royal Courts of Justice in July 1998 and quashed Bentley's conviction forever."
+          "text": "Over sixty percent of voters still supported hanging in 1965, yet Parliament protected innocent life; treason hanging ended in 1998 too. <short pause> After sister Iris Bentley campaigned for forty-five years, Lord Chief Justice Bingham quashed Derek's conviction on the Strand in July 1998."
         },
         {
           "id": "b7",
-          "label": "7. Old Bailey Conviction, Westminster Repeal and 1998 Appeal",
+          "label": "8. Old Bailey Conviction, Westminster Repeal and 1998 Appeal",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+          "image": "/images/crime_punishment/cinema/kt4_old_bailey_exterior.jpg",
           "caption": "Comparing the Old Bailey trial, Westminster abolition votes, and the 1998 Court of Appeal.",
-          "sourceTag": "ARC OF JUSTICE · 1952–1998",
-          "sourceMeta": "1952 trial, 1965 Parliament & 1998 exoneration",
+          "sourceTag": "Arc of Justice • 1952–1998",
+          "sourceMeta": "1952 trial, 1965 Parliament & 1998 appeal",
           "compareImages": [
             {
-              "src": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+              "src": "/images/crime_punishment/cinema/kt4_old_bailey_exterior.jpg",
               "label": "1952 OLD BAILEY",
               "sub": "Joint enterprise verdict",
               "tone": "red"
@@ -7021,18 +7003,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Trace how three London landmarks close the story. What began under the Old Bailey's 1952 joint-enterprise ruling pushed Westminster MPs past opinion polls by 1965 — and ended forty-six years later with Derek Bentley cleared on the Strand."
+          "text": "Trace three London landmarks across forty-six years: the Old Bailey's 1952 joint-enterprise sentence pushed Westminster lawmakers past opinion polls by 1965 — and ended with Derek Bentley's name cleared on the Strand."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: Closing a Thousand-Year Tradition",
+          "label": "9. Pulling Back: Closing a Thousand-Year Tradition",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
           "caption": "Full view of Wandsworth gatehouse marking Britain’s historic break from state executions.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "HMP Wandsworth · End of capital punishment",
+          "sourceTag": "Historical Verdict • Full Frame",
+          "sourceMeta": "HMP Wandsworth · End of capital rope",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -7040,18 +7022,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to Wandsworth's brick towers. <short pause> From Anglo-Saxon crossroads gallows to the eighteenth-century Bloody Code, hanging stood as Britain's deepest judicial continuity — until principled MPs dismantled it across 1965, 1969, and 1998."
+          "text": "Step back now to Wandsworth's brick towers. <short pause> From Saxon crossroads gallows to the Bloody Code, hanging endured as Britain's deepest continuity — until Parliament dismantled it across 1965, 1969, and 1998."
         },
         {
           "id": "b9",
-          "label": "9. Why Tragic Mistakes Outweighed Popular Opinion",
+          "label": "10. Why Tragic Mistakes Outweighed Popular Opinion",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
           "caption": "Bentley, Evans, and Ellis proved courts make fatal mistakes, ending British executions permanently.",
-          "sourceTag": "FACTOR SYNTHESIS · 1950–1998",
-          "sourceMeta": "Miscarriages of justice, MPs’ conscience & human rights",
+          "sourceTag": "Factor Synthesis • 1950–1998",
+          "sourceMeta": "Miscarriages of justice & human rights",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -7059,39 +7041,39 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Bentley's 1953 hanging did not topple the gallows overnight — twelve contentious years separated Wandsworth from Silverman's vote. <short pause> Yet alongside Timothy Evans and Ruth Ellis, his death proved one unanswerable truth: fallible human courts must never inflict an irreversible punishment."
+          "text": "Bentley's 1953 hanging took twelve contentious years to change the law. <short pause> Yet alongside Timothy Evans and Ruth Ellis, his death proved one unanswerable truth: fallible human courts must never inflict an irreversible punishment."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Why was Derek Bentley hanged in January 1953 while sixteen-year-old shooter Christopher Craig was not?",
+          "q": "1. Why did the 1957 Homicide Act fail to settle Britain’s death-penalty debate?",
           "opts": [
-            "The 1933 Act barred executing under-18s like Craig, whereas 19-year-old Bentley was convicted of murder under joint enterprise",
-            "Craig received a royal pardon from 200 MPs before the trial",
-            "Bentley fired the revolver that killed PC Sidney Miles"
+            "It immediately restored executing children under sixteen",
+            "It outlawed prison sentences for all property offences",
+            "Limiting hanging to five categories created glaring unfairness, such as hanging shooters while sparing poisoners"
+          ],
+          "ans": 2,
+          "fb": "Along with Evans, Bentley, and Ellis, these anomalies strengthened Sydney Silverman’s campaign for 1965 abolition."
+        },
+        {
+          "q": "2. Why was Derek Bentley hanged in January 1953 while sixteen-year-old shooter Christopher Craig was not?",
+          "opts": [
+            "Craig received an urgent royal pardon from two hundred MPs",
+            "The 1933 Act barred hanging under-eighteens like Craig, whereas nineteen-year-old Bentley died under joint enterprise",
+            "Bentley fired the fatal revolver shot on the Croydon roof"
+          ],
+          "ans": 1,
+          "fb": "Joint enterprise held unarmed Bentley legally responsible for Craig’s shot, despite a mental age of ten and jury mercy plea."
+        },
+        {
+          "q": "3. What happened in July 1998 at the Royal Courts of Justice after Iris Bentley’s forty-five-year campaign?",
+          "opts": [
+            "Lord Chief Justice Bingham ruled the 1952 trial unfair and quashed Derek Bentley’s conviction forever",
+            "Parliament voted to resume hangings at Wandsworth Prison",
+            "Timothy Evans and Christopher Craig were retried together"
           ],
           "ans": 0,
-          "fb": "Joint-enterprise law made unarmed Bentley legally responsible for Craig’s shot, despite a mental age of ten and jury mercy plea."
-        },
-        {
-          "q": "2. Why did the 1957 Homicide Act fail to settle the death-penalty debate?",
-          "opts": [
-            "It immediately restored hanging for children under sixteen",
-            "Restricting death to five murder types created glaring unfairness—such as hanging shooters while sparing poisoners",
-            "It ended executions for treason and piracy in 1957"
-          ],
-          "ans": 1,
-          "fb": "Combined with cases like Evans, Bentley, and Ellis, the 1957 anomalies strengthened Sydney Silverman’s push for 1965 abolition."
-        },
-        {
-          "q": "3. What happened in July 1998 at the Royal Courts of Justice after Iris Bentley’s decades-long campaign?",
-          "opts": [
-            "Parliament voted to restore public executions inside Wandsworth",
-            "Lord Chief Justice Bingham ruled the 1952 trial unfair and quashed Derek Bentley’s conviction forever",
-            "Timothy Evans was tried alongside Christopher Craig"
-          ],
-          "ans": 1,
-          "fb": "Bentley received a partial pardon in 1993 and full exoneration by the Court of Appeal in 1998, the same year treason death penalties ended."
+          "fb": "Bentley received a partial pardon in 1993 and full exoneration in July 1998, the same year treason death penalties ended."
         }
       ]
     },

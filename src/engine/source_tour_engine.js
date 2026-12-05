@@ -56,6 +56,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'ks2_ww2',
   'edexcel_medicine',
   'aqa_conflict_interwar',
+  'aqa_cold_war',
   'masterpiece_gallery',
 ]);
 
@@ -66,6 +67,12 @@ export const UNITS_WITH_OVERTURES = new Set([
   'first_british_empire',
   'second_british_empire',
   'water_and_sanitation',
+  'australia',
+  'post_war_britain',
+  'great_war',
+  'great_war_part2',
+  'the_shoah',
+  'aqa_cold_war',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
@@ -821,6 +828,45 @@ function ensureTourStyles() {
       color: #0f172a;
       border-color: #f8fafc;
     }
+    .hrh-tour-dialog.is-solemn .hrh-overture-title-eyebrow {
+      color: #cbd5e1;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-title-rule {
+      background: linear-gradient(90deg, transparent 0%, #94a3b8 50%, transparent 100%);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-title-sub {
+      color: #e2e8f0;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-era-pill {
+      color: #e2e8f0;
+      background: rgba(148, 163, 184, 0.22);
+      border-color: rgba(203, 213, 225, 0.42);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-dilemma-card {
+      border-color: rgba(148, 163, 184, 0.42);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-dilemma-eyebrow {
+      color: #e2e8f0;
+      background: rgba(148, 163, 184, 0.16);
+      border-color: rgba(203, 213, 225, 0.35);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-dilemma-bookend {
+      color: #cbd5e1;
+      background: rgba(148, 163, 184, 0.1);
+      border-color: rgba(148, 163, 184, 0.28);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-enquiry-num {
+      background: rgba(148, 163, 184, 0.24);
+      color: #f1f5f9;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-overture-start-btn {
+      background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+      color: #0f172a;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.45);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-progress {
+      accent-color: #cbd5e1;
+    }
     .hrh-tour-transport {
       display: flex;
       align-items: center;
@@ -1055,7 +1101,7 @@ export function openSourceTour(tourId) {
             </button>
             <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-overture-replay>
               <i class="fa-solid fa-rotate-left"></i>
-              <span>Replay Trailer</span>
+              <span>${solemn ? 'Replay Archival Context' : 'Replay Trailer'}</span>
             </button>
           </div>
         </div>
@@ -1105,7 +1151,7 @@ export function openSourceTour(tourId) {
         ${closingTitleHtml}
         ${dilemmaHtml}
       </div>
-      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? 'Press Play or Space to launch the Unit Trailer&hellip;' : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
+      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to launch the Unit Trailer&hellip;') : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
       <div class="hrh-tour-controls">
         <div class="hrh-tour-chapters">
           ${tour.beats
