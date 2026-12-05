@@ -35,7 +35,7 @@ const ESSAY_PLAN_TOOL_PARAMETERS = {
           sourcesToCite: {
             type: 'array',
             items: { type: 'string' },
-            description: 'Specific Sources A-E or dates from the lesson to cite',
+            description: 'Specific historical facts, quotes, or dates harvested from Sources A-E (formatted as usable essay evidence, e.g. "contemporary Stab-in-the-Back propaganda blaming civilian leaders (from Source C)")',
           },
         },
         required: ['theme', 'pupilPoints', 'sourcesToCite'],
@@ -197,6 +197,7 @@ async function loadUnitManifest(unitId, request, env, customLoader = null) {
 
 function buildVivaSystemPrompt(manifest, lesson, targetPrompt) {
   const isSolemn = lesson.vivaPolicy === 'solemn_analytical' || manifest.unitPolicy === 'solemn_analytical';
+  const isGcse = String(manifest.keyStage || '').toUpperCase().includes('GCSE');
   const stageLines = (lesson.stages || [])
     .map((s) => `- Stage ${s.step} (${s.title}): ${s.digest}`)
     .join('\n');
@@ -232,6 +233,9 @@ function buildVivaSystemPrompt(manifest, lesson, targetPrompt) {
     '1. On the pupil’s opening pitch (Turn 1): briefly affirm 1 accurate point they made (1 sentence), then ask ONE focused pushback question referencing a specific Source letter (e.g. Source B or Source C) or missing causal factor.',
     '2. After the pupil replies to your pushback (Turn 2): give a brief 1-2 sentence encouraging wrap-up, AND immediately call the `submit_essay_plan` tool.',
     '3. Build `submit_essay_plan` strictly from the pupil’s OWN spoken claims and the Sources A-E/vocab discussed. Never write full essay paragraphs — use concise bullet prompts so the pupil writes the full essay themselves next lesson.',
+    isGcse
+      ? '4. SOURCE-TO-ESSAY EVIDENCE RULE (GCSE): When pushing back with Sources A-E or filling `sourcesToCite`, always translate the source into concrete, usable own-knowledge evidence (the actual event, date, brief quote, or contemporary reaction, e.g. "1919 right-wing Stab-in-the-Back propaganda (from Source C)"). In closed-book essays (12/16 marks), pupils should weave that historical fact into their argument rather than writing "As Source C shows...".'
+      : '4. SOURCE-TO-ESSAY EVIDENCE RULE (KS3): Encourage the pupil to weave concrete evidence from Sources A-E directly into their paragraphs, pairing the source letter with the specific historical detail inside it.',
   ]
     .filter(Boolean)
     .join('\n');
