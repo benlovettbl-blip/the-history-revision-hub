@@ -491,7 +491,8 @@
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
     "portrait": "/images/med_person_seacole.jpg",
-    "fullAudioPath": "/audio/callsigns/mary-seacole_full.mp3"
+    "fullAudioPath": "/audio/callsigns/mary-seacole_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "James Simpson": {
     "slug": "james-simpson",
@@ -829,7 +830,8 @@
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
     "portrait": "/images/portraits/elizabeth_eckford_1957.jpg",
-    "fullAudioPath": "/audio/callsigns/the-little-rock-nine_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-little-rock-nine_full.mp3",
+    "portraitPosition": "80% 15%"
   },
   "The Freedom Rider": {
     "slug": "the-freedom-rider",
@@ -1245,7 +1247,8 @@
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
     "portrait": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-    "fullAudioPath": "/audio/callsigns/the-maroon-strategist_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-maroon-strategist_full.mp3",
+    "portraitPosition": "center 35%"
   },
   "The Boston Printer": {
     "slug": "the-boston-printer",
@@ -1557,7 +1560,8 @@
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
     "portrait": "/images/callsigns/queen-nanny.jpg",
-    "fullAudioPath": "/audio/callsigns/queen-nanny_full.mp3"
+    "fullAudioPath": "/audio/callsigns/queen-nanny_full.mp3",
+    "portraitPosition": "center 30%"
   },
   "Toussaint Louverture": {
     "slug": "toussaint-louverture",
@@ -1583,7 +1587,8 @@
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
     "portrait": "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg",
-    "fullAudioPath": "/audio/callsigns/toussaint-louverture_full.mp3"
+    "fullAudioPath": "/audio/callsigns/toussaint-louverture_full.mp3",
+    "portraitPosition": "center 22%"
   },
   "Granville Sharp": {
     "slug": "granville-sharp",
@@ -2519,7 +2524,8 @@
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
     "portrait": "/images/cme_plate_unef_peacekeepers_sinai_1957.jpg",
-    "fullAudioPath": "/audio/callsigns/the-sinai-peacekeeper_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-sinai-peacekeeper_full.mp3",
+    "portraitPosition": "center 65%"
   },
   "The Pony Express Rider": {
     "slug": "the-pony-express-rider",
@@ -3325,7 +3331,8 @@
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
     "portrait": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
-    "fullAudioPath": "/audio/callsigns/the-land-army-ploughwoman_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-land-army-ploughwoman_full.mp3",
+    "portraitPosition": "center 35%"
   },
   "The Sopwith Camel Pilot": {
     "slug": "the-sopwith-camel-pilot",
@@ -3975,7 +3982,8 @@
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
     "portrait": "/images/aqa_health_people/l02_b1_avicenna_ibn_sina.jpg",
-    "fullAudioPath": "/audio/callsigns/ibn-sina_full.mp3"
+    "fullAudioPath": "/audio/callsigns/ibn-sina_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Al-Razi": {
     "slug": "al-razi",
@@ -4391,7 +4399,8 @@
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
     "portrait": "/images/callsigns/irene-joliot-curie.jpg",
-    "fullAudioPath": "/audio/callsigns/irene-joliot-curie_full.mp3"
+    "fullAudioPath": "/audio/callsigns/irene-joliot-curie_full.mp3",
+    "portraitPosition": "95% 20%"
   },
   "Francis Crick": {
     "slug": "francis-crick",
@@ -4625,7 +4634,8 @@
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
     "portrait": "/images/callsigns/patrick-steptoe.jpg",
-    "fullAudioPath": "/audio/callsigns/patrick-steptoe_full.mp3"
+    "fullAudioPath": "/audio/callsigns/patrick-steptoe_full.mp3",
+    "portraitPosition": "78% 20%"
   },
   "Jean Purdy": {
     "slug": "jean-purdy",
@@ -4703,7 +4713,8 @@
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
     "portrait": "/images/aqa_health_people/l07_banner_barber_surgeons.jpg",
-    "fullAudioPath": "/audio/callsigns/the-guild-barber-surgeon_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-guild-barber-surgeon_full.mp3",
+    "portraitPosition": "15% 15%"
   },
   "The Tudor Apothecary": {
     "slug": "the-tudor-apothecary",
@@ -5067,7 +5078,8 @@
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
     "portrait": "/images/callsigns/hild-of-whitby.jpg",
-    "fullAudioPath": "/audio/callsigns/hild-of-whitby_full.mp3"
+    "fullAudioPath": "/audio/callsigns/hild-of-whitby_full.mp3",
+    "portraitPosition": "center 3%"
   },
   "Queen Emma of Normandy": {
     "slug": "queen-emma-of-normandy",
@@ -5197,7 +5209,8 @@
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
     "portrait": "/images/callsigns/archbishop-lanfranc.jpg",
-    "fullAudioPath": "/audio/callsigns/archbishop-lanfranc_full.mp3"
+    "fullAudioPath": "/audio/callsigns/archbishop-lanfranc_full.mp3",
+    "portraitPosition": "center 4%"
   },
   "Saint Anselm": {
     "slug": "saint-anselm",
@@ -5379,7 +5392,8 @@
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
     "portrait": "/images/callsigns/stephen-langton.jpg",
-    "fullAudioPath": "/audio/callsigns/stephen-langton_full.mp3"
+    "fullAudioPath": "/audio/callsigns/stephen-langton_full.mp3",
+    "portraitPosition": "center 4%"
   },
   "Hubert Walter": {
     "slug": "hubert-walter",
@@ -6575,7 +6589,8 @@
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
     "portrait": "/images/callsigns/martin-frobisher.jpg",
-    "fullAudioPath": "/audio/callsigns/martin-frobisher_full.mp3"
+    "fullAudioPath": "/audio/callsigns/martin-frobisher_full.mp3",
+    "portraitPosition": "center 4%"
   },
   "Richard Hakluyt": {
     "slug": "richard-hakluyt",
@@ -7329,7 +7344,8 @@
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
     "portrait": "/units/ks2_crime_and_punishment/assets/ki_elizabeth_fry.jpg",
-    "fullAudioPath": "/audio/callsigns/elizabeth-fry_full.mp3"
+    "fullAudioPath": "/audio/callsigns/elizabeth-fry_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "John Howard": {
     "slug": "john-howard",
@@ -7381,7 +7397,8 @@
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
     "portrait": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
-    "fullAudioPath": "/audio/callsigns/sir-robert-peel_full.mp3"
+    "fullAudioPath": "/audio/callsigns/sir-robert-peel_full.mp3",
+    "portraitPosition": "center 5%"
   },
   "Henry Fielding": {
     "slug": "henry-fielding",
@@ -7667,7 +7684,8 @@
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
     "portrait": "/images/callsigns/sophia-duleep-singh.jpg",
-    "fullAudioPath": "/audio/callsigns/sophia-duleep-singh_full.mp3"
+    "fullAudioPath": "/audio/callsigns/sophia-duleep-singh_full.mp3",
+    "portraitPosition": "center 22%"
   },
   "Annie Kenney": {
     "slug": "annie-kenney",
@@ -7745,7 +7763,8 @@
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
     "portrait": "/images/callsigns/constance-lytton.jpg",
-    "fullAudioPath": "/audio/callsigns/constance-lytton_full.mp3"
+    "fullAudioPath": "/audio/callsigns/constance-lytton_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Lilian Lenton": {
     "slug": "lilian-lenton",
@@ -7823,7 +7842,8 @@
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
     "portrait": "/images/callsigns/mary-anning.jpg",
-    "fullAudioPath": "/audio/callsigns/mary-anning_full.mp3"
+    "fullAudioPath": "/audio/callsigns/mary-anning_full.mp3",
+    "portraitPosition": "center 10%"
   },
   "Mary Somerville": {
     "slug": "mary-somerville",
@@ -8057,7 +8077,8 @@
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
     "portrait": "/images/callsigns/titus-salt.jpg",
-    "fullAudioPath": "/audio/callsigns/titus-salt_full.mp3"
+    "fullAudioPath": "/audio/callsigns/titus-salt_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Robert Owen": {
     "slug": "robert-owen",
@@ -9149,7 +9170,8 @@
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
     "portrait": "/images/callsigns/ruby-bridges.jpg",
-    "fullAudioPath": "/audio/callsigns/ruby-bridges_full.mp3"
+    "fullAudioPath": "/audio/callsigns/ruby-bridges_full.mp3",
+    "portraitPosition": "66% 18%"
   },
   "Elizabeth Eckford": {
     "slug": "elizabeth-eckford",
@@ -9175,7 +9197,8 @@
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
     "portrait": "/images/portraits/elizabeth_eckford_1957.jpg",
-    "fullAudioPath": "/audio/callsigns/elizabeth-eckford_full.mp3"
+    "fullAudioPath": "/audio/callsigns/elizabeth-eckford_full.mp3",
+    "portraitPosition": "80% 15%"
   },
   "Minnijean Brown": {
     "slug": "minnijean-brown",
@@ -9617,7 +9640,8 @@
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
     "portrait": "/images/callsigns/sacagawea.jpg",
-    "fullAudioPath": "/audio/callsigns/sacagawea_full.mp3"
+    "fullAudioPath": "/audio/callsigns/sacagawea_full.mp3",
+    "portraitPosition": "center 35%"
   },
   "Sarah Winnemucca": {
     "slug": "sarah-winnemucca",
@@ -9643,7 +9667,8 @@
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
     "portrait": "/images/american_west/portrait_sarah_winnemucca.jpg",
-    "fullAudioPath": "/audio/callsigns/sarah-winnemucca_full.mp3"
+    "fullAudioPath": "/audio/callsigns/sarah-winnemucca_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Suzette La Flesche": {
     "slug": "suzette-la-flesche",
@@ -9747,7 +9772,8 @@
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
     "portrait": "/images/callsigns/mary-fields.jpg",
-    "fullAudioPath": "/audio/callsigns/mary-fields_full.mp3"
+    "fullAudioPath": "/audio/callsigns/mary-fields_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Nat Love": {
     "slug": "nat-love",
@@ -9851,7 +9877,8 @@
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
     "portrait": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
-    "fullAudioPath": "/audio/callsigns/ignatius-sancho_full.mp3"
+    "fullAudioPath": "/audio/callsigns/ignatius-sancho_full.mp3",
+    "portraitPosition": "center 55%"
   },
   "Mary Prince": {
     "slug": "mary-prince",
@@ -10787,7 +10814,8 @@
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
     "portrait": "/images/callsigns/margaret-hamilton.jpg",
-    "fullAudioPath": "/audio/callsigns/margaret-hamilton_full.mp3"
+    "fullAudioPath": "/audio/callsigns/margaret-hamilton_full.mp3",
+    "portraitPosition": "center 45%"
   },
   "Yuri Gagarin": {
     "slug": "yuri-gagarin",
@@ -11229,7 +11257,8 @@
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
     "portrait": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
-    "fullAudioPath": "/audio/callsigns/pericles-of-athens_full.mp3"
+    "fullAudioPath": "/audio/callsigns/pericles-of-athens_full.mp3",
+    "portraitPosition": "center 1%"
   },
   "Themistocles of Athens": {
     "slug": "themistocles-of-athens",
@@ -11255,7 +11284,8 @@
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
     "portrait": "/images/callsigns/themistocles-of-athens.jpg",
-    "fullAudioPath": "/audio/callsigns/themistocles-of-athens_full.mp3"
+    "fullAudioPath": "/audio/callsigns/themistocles-of-athens_full.mp3",
+    "portraitPosition": "center 1%"
   },
   "Leonidas of Sparta": {
     "slug": "leonidas-of-sparta",
@@ -11359,7 +11389,8 @@
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
     "portrait": "/images/callsigns/aphrodite.jpg",
-    "fullAudioPath": "/audio/callsigns/aphrodite_full.mp3"
+    "fullAudioPath": "/audio/callsigns/aphrodite_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Aristotle of Stagira": {
     "slug": "aristotle-of-stagira",
@@ -11983,7 +12014,8 @@
     "unitId": "ks2_maya_civilisation",
     "unitLabel": "The Ancient Maya (c. 2000 BC–AD 1500)",
     "portrait": "/units/ks2_maya_civilisation/assets/king_pakal_jade_funerary_mask.jpg",
-    "fullAudioPath": "/audio/callsigns/pakal-the-great_full.mp3"
+    "fullAudioPath": "/audio/callsigns/pakal-the-great_full.mp3",
+    "portraitPosition": "center 2%"
   },
   "Lady Six Sky": {
     "slug": "lady-six-sky",
