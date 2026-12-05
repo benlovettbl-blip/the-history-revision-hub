@@ -15,9 +15,9 @@
 ---
 
 ## Live Progress Summary
-- **Completed (v2):** **10 / 43 units** (**151 / 417 lessons**)
+- **Completed (v2):** **11 / 43 units** (**171 / 417 lessons**)
 - **Queued (Parked Chats Ready):** **0 units** (**0 lessons**)
-- **Pending:** **33 units** (**266 lessons**)
+- **Pending:** **32 units** (**246 lessons**)
 
 ---
 
@@ -32,7 +32,7 @@
 - [x] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **✅ DONE** (`f4f83c0d7`, 2026-12-05)
 - [x] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **✅ DONE** (`9a449c880`, 2026-12-05)
 - [x] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons) — **✅ DONE** (2026-12-05)
-- [ ] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split into 2 × 10-lesson batches) — **⬜ PENDING** *(Next up)*
+- [x] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons, `1HI0/13`, 2 × 10-lesson batches) — **✅ DONE** (2026-12-05)
 
 ---
 
