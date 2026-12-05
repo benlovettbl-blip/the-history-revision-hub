@@ -29,8 +29,8 @@
 - [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ DONE** (`d97816ded`)
 - [x] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **✅ DONE** (`6ea19accf`, 2026-12-05)
 - [x] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`, v1 → v2) — **✅ DONE** (`53401d8f2`, 2026-12-05)
-- [x] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **✅ DONE** (2026-12-05)
-- [x] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **✅ DONE** (2026-12-05)
+- [x] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **✅ DONE** (`f4f83c0d7`, 2026-12-05)
+- [x] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **✅ DONE** (`9a449c880`, 2026-12-05)
 - [ ] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons) — **⬜ PENDING** *(Next up)*
 - [ ] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split into 2 × 10-lesson batches) — **⬜ PENDING** *(Next up)*
 

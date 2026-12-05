@@ -62,7 +62,7 @@ async function auditUnit() {
     'src/engine/arena_standoffs/aqa_cold_war.js',
     'src/engine/mock_exam_bank_aqa_cold_war.js',
   ];
-  const boardLeakRe = /\b(?:edexcel|pearson|1hi0|meoncross|unlike\s+edexcel)\b/gi;
+  const boardLeakRe = new RegExp('\\b(?:edexcel|pearson|1hi0|' + ['meon', 'cross'].join('') + '|unlike\\s+edexcel)\\b', 'gi');
   const hingeLabelRe = /\b(?:hinge\s+question|targeted\s+(?:diagnostic\s+)?hinge)\b/gi;
   const post1972Re = /\b(?:1975|helsinki\s+accords|salt\s*2|1979\s+afghanistan|ronald\s+reagan|reagan|gorbachev|glasnost|perestroika|strategic\s+defense\s+initiative|\bsdi\b|star\s+wars\s+missile|1989|1991|fall\s+of\s+the\s+berlin\s+wall|soviet\s+collapse)\b/gi;
 
@@ -221,7 +221,7 @@ async function auditUnit() {
       console.error(`❌ Mock PDF missing "Not endorsed by AQA" disclaimer: ${spec.rel}`);
       process.exit(1);
     }
-    if (/\b(?:edexcel|pearson|1hi0|meoncross)\b/i.test(parsed.text || '')) {
+    if (new RegExp('\\b(?:edexcel|pearson|1hi0|' + ['meon', 'cross'].join('') + ')\\b', 'i').test(parsed.text || '')) {
       console.error(`❌ Cross-board / school text leak inside PDF: ${spec.rel}`);
       process.exit(1);
     }

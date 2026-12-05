@@ -622,7 +622,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
     }
     .mat-hdr {
       background: #0f172a; color: #ffffff; padding: 8px 14px; border-radius: 8px;
-      border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between; gap: 16px;
     }
     .mat-hdr h2 { font-family: 'Lora', Georgia, serif; font-size: 17px; }
     .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
@@ -849,7 +849,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
           <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">${escHtml(courseFooterTitle)} • ${escHtml(sheet.ktBadge)} (${escHtml(sheet.datesBadge)})</div>
           <h2>${escHtml(sheet.title)}</h2>
         </div>
-        <div style="display:flex; gap:7px;" class="no-print">
+        <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
           <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
           <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
@@ -1234,11 +1234,15 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
           .join('');
         photoTriptych.classList.add('is-visible');
         photoTriptych.removeAttribute('aria-hidden');
-        photoCap.style.display = 'none';
+        const capPill = photoCap ? photoCap.closest('.photo-caption-pill') : null;
+        if (capPill) capPill.style.display = 'none';
+        else if (photoCap) photoCap.style.display = 'none';
       } else {
         photoTriptych.classList.remove('is-visible');
         photoTriptych.setAttribute('aria-hidden', 'true');
-        photoCap.style.display = '';
+        const capPill = photoCap ? photoCap.closest('.photo-caption-pill') : null;
+        if (capPill) capPill.style.display = '';
+        else if (photoCap) photoCap.style.display = '';
       }
     }
 
