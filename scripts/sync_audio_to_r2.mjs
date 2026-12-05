@@ -32,6 +32,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const AUDIO_DIR = path.join(ROOT_DIR, 'public', 'audio');
+const VIDEO_DIR = path.join(ROOT_DIR, 'public', 'video');
 const MANIFEST_PATH = path.join(ROOT_DIR, 'data', 'r2_audio_sync_manifest.json');
 
 // Load local .env.r2 or .env without clobbering process.env
@@ -104,6 +105,30 @@ function getMetadataForFile(relPath) {
       cacheControl: 'public, max-age=31536000, immutable',
     };
   }
+  if (lower.endsWith('.mp4')) {
+    return {
+      contentType: 'video/mp4',
+      cacheControl: 'public, max-age=31536000, immutable',
+    };
+  }
+  if (lower.endsWith('.webm')) {
+    return {
+      contentType: 'video/webm',
+      cacheControl: 'public, max-age=31536000, immutable',
+    };
+  }
+  if (lower.endsWith('.jpg') || lower.endsWith('.jpeg')) {
+    return {
+      contentType: 'image/jpeg',
+      cacheControl: 'public, max-age=31536000, immutable',
+    };
+  }
+  if (lower.endsWith('.png')) {
+    return {
+      contentType: 'image/png',
+      cacheControl: 'public, max-age=31536000, immutable',
+    };
+  }
   if (lower.endsWith('.json')) {
     return {
       contentType: 'application/json; charset=utf-8',
@@ -121,7 +146,12 @@ function isUploadableAudioFile(relPath, includeHashes) {
   return false;
 }
 
-function walkAudioFiles(dir, prefixFilter, includeHashes) {
+function isUploadableVideoFile(relPath) {
+  const base = path.basename(relPath).toLowerCase();
+  return base.endsWith('.mp4') || base.endsWith('.webm') || base.endsWith('.jpg') || base.endsWith('.jpeg') || base.endsWith('.png');
+}
+
+function walkMediaFiles(dir, keyPrefix, filterFn, prefixFilter) {
   const out = [];
   if (!fs.existsSync(dir)) return out;
   const walk = (curr) => {
@@ -130,14 +160,14 @@ function walkAudioFiles(dir, prefixFilter, includeHashes) {
       if (entry.isDirectory()) {
         walk(full);
       } else if (entry.isFile()) {
-        const rel = path.relative(AUDIO_DIR, full).split(path.sep).join('/');
-        if (prefixFilter && !rel.startsWith(prefixFilter)) continue;
-        if (!isUploadableAudioFile(rel, includeHashes)) continue;
+        const rel = path.relative(dir, full).split(path.sep).join('/');
+        if (prefixFilter && !rel.startsWith(prefixFilter) && !`${keyPrefix}/${rel}`.startsWith(prefixFilter)) continue;
+        if (!filterFn(rel)) continue;
         const stat = fs.statSync(full);
         out.push({
           fullPath: full,
           relPath: rel,
-          r2Key: `audio/${rel}`,
+          r2Key: `${keyPrefix}/${rel}`,
           bytes: stat.size,
           mtimeMs: Math.round(stat.mtimeMs),
         });
@@ -257,7 +287,7 @@ async function listRemoteR2ObjectsS3(opts) {
   while (true) {
     const query = {
       'list-type': '2',
-      prefix: opts.prefix ? `audio/${opts.prefix}` : 'audio/',
+      prefix: opts.prefix || '',
       'max-keys': '1000',
     };
     if (continuationToken) query['continuation-token'] = continuationToken;
@@ -357,11 +387,18 @@ async function uploadOneObject(opts, mode, item, buf, meta) {
 
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
-  const files = walkAudioFiles(AUDIO_DIR, opts.prefix, opts.includeHashes);
+  const audioFiles = walkMediaFiles(
+    AUDIO_DIR,
+    'audio',
+    (rel) => isUploadableAudioFile(rel, opts.includeHashes),
+    opts.prefix,
+  );
+  const videoFiles = walkMediaFiles(VIDEO_DIR, 'video', isUploadableVideoFile, opts.prefix);
+  const files = [...audioFiles, ...videoFiles];
   const totalBytes = files.reduce((acc, f) => acc + f.bytes, 0);
 
   console.log(
-    `[r2-audio-sync] Scanned public/audio/${opts.prefix || ''}: ${files.length.toLocaleString()} uploadable files (${(totalBytes / (1024 * 1024)).toFixed(1)} MB) -> bucket "${opts.bucket}"`,
+    `[r2-audio-sync] Scanned public/audio/ + public/video/${opts.prefix ? ` (${opts.prefix})` : ''}: ${files.length.toLocaleString()} uploadable files (${(totalBytes / (1024 * 1024)).toFixed(1)} MB) -> bucket "${opts.bucket}"`,
   );
 
   if (files.length === 0) {

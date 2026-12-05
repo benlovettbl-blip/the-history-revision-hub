@@ -1161,12 +1161,14 @@ function selectivePublicCopyPlugin() {
       const pubDir = path.resolve(process.cwd(), 'public');
       const distDir = path.resolve(process.cwd(), 'dist');
       const keepAudio = process.env.KEEP_DIST_AUDIO === '1';
+      const keepVideo = process.env.KEEP_DIST_VIDEO === '1';
       if (!fs.existsSync(pubDir)) return;
       let copiedFiles = 0;
       const copyFiltered = (src, dst, rel = '') => {
         for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
           const childRel = rel ? `${rel}/${entry.name}` : entry.name;
           if (!keepAudio && childRel === 'audio') continue;
+          if (!keepVideo && childRel === 'video') continue;
           if (childRel === 'database.json') continue;
           const sPath = path.join(src, entry.name);
           const dPath = path.join(dst, entry.name);

@@ -391,6 +391,14 @@ export function initEventDelegation() {
         break;
       }
 
+      case 'open-funtley-lab': {
+        const initialTab = target?.dataset?.tab || 'film';
+        import('../interactive_labs/funtley_1784_lab.js')
+          .then((mod) => mod.openFuntley1784Lab({ initialTab }))
+          .catch((err) => console.error('Failed to load Funtley 1784 Lab:', err));
+        break;
+      }
+
       case 'open-modal': {
         if (
           (target.classList.contains('lesson-hero') ||

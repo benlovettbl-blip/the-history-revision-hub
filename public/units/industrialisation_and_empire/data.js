@@ -24,12 +24,12 @@ export default {
   "key_individuals": [
     {
       "name": "Henry Cort",
-      "dates": "1741 – 1800",
+      "dates": "1740 – 1800",
       "title": "Fareham Ironmaster & Metallurgical Pioneer",
       "role": "Industrial Pioneer",
       "significance": "Invented the puddling process at Funtley Ironworks in Hampshire. His breakthrough liberated Britain from foreign iron imports, providing the structural wrought iron that built the Royal Navy and the world’s railways.",
-      "actions": "Patented puddling and grooved rolling (1783–1784); produced naval iron tested at Portsmouth Dockyard; transformed Britain from an iron importer into the world’s leading exporter.",
-      "lifespan": "1741 – 1800",
+      "actions": "Patented grooved rolling (January 1783) and puddling (February 1784); produced naval iron tested at Portsmouth Dockyard; transformed Britain from an iron importer into the world’s leading exporter.",
+      "lifespan": "1740 – 1800",
       "entity_type": "person"
     },
     {
@@ -188,13 +188,13 @@ export default {
         "source_context": {
           "Source A": "Philipp Jakob de Loutherbourg’s 1801 painting captures the violent energy transition of the Industrial Revolution in Shropshire. Blast furnaces replaced tranquil rural darkness with 24-hour smoke and fire. **Hinge Question:** Why did the shift from water power to coal-fired blast furnaces transform both Britain’s physical landscape and the daily autonomy of its workers?",
           "Source B": "Carl Frederik von Breda’s 1792 portrait depicts James Watt seated beside his drafting table, with mechanical engineering drawings of his separate condenser steam engine. **Hinge Question:** Why did Watt’s separate condenser liberate British factories from their dependence on remote river valleys?",
-          "Source C": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
-          "Source D": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+          "Source C": "1873 technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
+          "Source D": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
           "Source E": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars. **Hinge Question:** How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?"
         },
         "curriculum_link": "KS3 Industrial Britain & Local History Study (1750–1800): Analysing technological causation — James Watt's rotary steam engine and Henry Cort's puddling and rolling revolution at Funtley.",
         "hinge_question": "Why couldn't Britain build its Industrial Revolution or Royal Navy anchors using ordinary coal-smelted pig iron before 1783—and how did Henry Cort solve BOTH quality and speed at Funtley?",
-        "hinge_guidance": "Strong answers pinpoint the chemical and mechanical breakthroughs: burning coal directly in blast furnaces contaminated pig iron with carbon and sulphur so it snapped under shock, leaving the Royal Navy dependent on Swedish Orgrounds iron. Cort's 1783 reverberatory puddling furnace (Source C) kept coal separate from molten metal while stirring burned off carbon, and his 1784 grooved rollers (Source D) squeezed out glassy slag fifteen times faster than forge hammers—proven in the 1787 Portsmouth Dockyard trials (Source E).",
+        "hinge_guidance": "Strong answers pinpoint the chemical and mechanical breakthroughs: burning coal directly in blast furnaces contaminated pig iron with carbon and sulphur so it snapped under shock, leaving the Royal Navy dependent on Swedish Orgrounds iron. Cort's February 1784 reverberatory puddling furnace (Source C, Patent No. 1420) kept coal separate from molten metal while stirring burned off carbon, and his January 1783 grooved rollers (Source D, Patent No. 1351) squeezed out glassy slag fifteen times faster than forge hammers—proven in the 1787 Portsmouth Dockyard trials (Source E).",
         "misconceptions": [
           {
             "misconception": "James Watt invented the very first steam engine from scratch in 1769.",
@@ -293,7 +293,7 @@ export default {
           "words": [
             {
               "term": "Reverberatory Furnace Chamber",
-              "clue": "In 1783, Cort patented the reverberatory furnace chamber (reverberatory puddling furnace)."
+              "clue": "In February 1784, Cort patented the reverberatory furnace chamber (reverberatory puddling furnace)."
             },
             {
               "term": "Stirring Molten Decarburisation",
@@ -326,7 +326,7 @@ export default {
           "words": [
             {
               "term": "Mechanical Grooved Cylinders",
-              "clue": "Instead of having teams of exhausted blacksmiths slowly hammer hot iron blooms by hand, Cort patented mechanical grooved cylinders in 1784."
+              "clue": "Instead of having teams of exhausted blacksmiths slowly hammer hot iron blooms by hand, Cort patented mechanical grooved cylinders in January 1783."
             },
             {
               "term": "Squeezing Out Slag Impurities",
@@ -648,8 +648,8 @@ export default {
                 "badge": "Puddling Furnace & Rollers",
                 "date": "1775–1784",
                 "title": "Funtley Ironworks, Hampshire (1783–84): Henry Cort’s Twin Patents",
-                "body": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his 1783 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron) and his 1784 grooved rollers (shaping bars fifteen times faster than hand hammers).",
-                "details": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his 1783 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron) and his 1784 grooved rollers (shaping bars fifteen times faster than hand hammers).",
+                "body": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his January 1783 grooved rollers (shaping bars fifteen times faster than hand hammers) and his February 1784 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron).",
+                "details": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his January 1783 grooved rollers (shaping bars fifteen times faster than hand hammers) and his February 1784 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron).",
                 "hinge": "Why did Cort need both chemical purification (the puddling furnace) and mechanical speed (grooved rollers) to transform British ironmaking?"
               },
               {
@@ -725,8 +725,8 @@ export default {
                 "badge": "Puddling Furnace & Rollers",
                 "date": "1775–1784",
                 "title": "Funtley Ironworks, Hampshire (1783–84): Henry Cort’s Twin Patents",
-                "body": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his 1783 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron) and his 1784 grooved rollers (shaping bars fifteen times faster than hand hammers).",
-                "details": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his 1783 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron) and his 1784 grooved rollers (shaping bars fifteen times faster than hand hammers).",
+                "body": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his January 1783 grooved rollers (shaping bars fifteen times faster than hand hammers) and his February 1784 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron).",
+                "details": "Harnessing the River Meon waterwheel near Fareham, ironmaster Henry Cort solved Britain’s wrought-iron crisis with two breakthroughs: his January 1783 grooved rollers (shaping bars fifteen times faster than hand hammers) and his February 1784 reverberatory puddling furnace (bouncing 1,200°C heat off an arched brick roof so coal sulphur never poisoned the molten iron).",
                 "hinge": "Why did Cort need both chemical purification (the puddling furnace) and mechanical speed (grooved rollers) to transform British ironmaking?"
               },
               {
@@ -806,16 +806,16 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>\n<p class=\"prose-p\">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>",
           "source": {
             "letter": "C",
-            "title": "Source C (Technical Cross-Section): Cort’s Reverberatory Puddling Furnace at Funtley (1783)",
-            "context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
+            "title": "Source C (Technical Cross-Section): Reverberatory Puddling Furnace (after Cort’s Feb 1784 Funtley Design)",
+            "context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
             "image": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
-            "caption": "Source C: Technical cross-section and plan of a reverberatory puddling furnace (Four à puddler, after Henry Cort’s 1783–1784 Funtley design), showing how the brick fire-bridge kept dirty coal separate while the low arched roof deflected intense heat onto the stirred molten iron.",
+            "caption": "Source C: Technical cross-section and plan of a reverberatory puddling furnace (Four à puddler, Louis Figuier, 1873, illustrating the arched fire-bridge principle patented by Henry Cort at Funtley in February 1784), showing how the brick fire-bridge kept dirty coal separate while the low arched roof deflected intense heat onto the stirred molten iron.",
             "question_badge": "Technology & Change",
             "question": "How did Henry Cort's arched furnace design allow ironworkers to make pure, strong iron using British coal?",
             "model_answer": "By curving the flame over a low roof to heat the metal without letting the dirty coal touch it, Cort kept the iron pure and tough enough for Royal Navy ships.",
-            "source_context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
+            "source_context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
             "teacher_notes": {
-              "source_context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
+              "source_context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
               "hinge_question": "How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?"
             },
             "id": "iae_l1_src_c",
@@ -835,16 +835,16 @@ export default {
           "sources": [
             {
               "letter": "C",
-              "title": "Source C (Technical Cross-Section): Cort’s Reverberatory Puddling Furnace at Funtley (1783)",
-              "context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
+              "title": "Source C (Technical Cross-Section): Reverberatory Puddling Furnace (after Cort’s Feb 1784 Funtley Design)",
+              "context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
               "image": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
-              "caption": "Source C: Technical cross-section and plan of a reverberatory puddling furnace (Four à puddler, after Henry Cort’s 1783–1784 Funtley design), showing how the brick fire-bridge kept dirty coal separate while the low arched roof deflected intense heat onto the stirred molten iron.",
+              "caption": "Source C: Technical cross-section and plan of a reverberatory puddling furnace (Four à puddler, Louis Figuier, 1873, illustrating the arched fire-bridge principle patented by Henry Cort at Funtley in February 1784), showing how the brick fire-bridge kept dirty coal separate while the low arched roof deflected intense heat onto the stirred molten iron.",
               "question_badge": "Technology & Change",
               "question": "How did Henry Cort's arched furnace design allow ironworkers to make pure, strong iron using British coal?",
               "model_answer": "By curving the flame over a low roof to heat the metal without letting the dirty coal touch it, Cort kept the iron pure and tough enough for Royal Navy ships.",
-              "source_context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
+              "source_context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
               "teacher_notes": {
-                "source_context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
+                "source_context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
                 "hinge_question": "How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?"
               },
               "id": "iae_l1_src_c",
@@ -889,7 +889,7 @@ export default {
               {
                 "tab_label": "2. Puddling Furnace",
                 "title": "Cort’s Reverberatory Puddling Furnace at Funtley",
-                "dates": "1775–1784 • Chemical Purification",
+                "dates": "Feb 1784 • Patent No. 1420",
                 "badge": "Sulphur Removed",
                 "color": "#f59e0b",
                 "bg_color": "rgba(245, 158, 11, 0.2)",
@@ -912,7 +912,7 @@ export default {
               {
                 "tab_label": "3. Grooved Rollers",
                 "title": "Water-Powered Grooved Rolling Cylinders",
-                "dates": "1783–1784 • Patent No. 1420",
+                "dates": "Jan 1783 • Patent No. 1351",
                 "badge": "15× Faster",
                 "color": "#38bdf8",
                 "bg_color": "rgba(56, 189, 248, 0.2)",
@@ -968,50 +968,50 @@ export default {
           "caption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (Encyclopaedia Londinensis, 1826, Wellcome Collection V0024519): Geared collared and grooved iron cylinders (Figs. 5–6) of the type patented by Henry Cort at Funtley in 1783–1784 to squeeze out glassy slag and shape wrought-iron bars fifteen times faster than forge hammers.",
           "source": {
             "letter": "D",
-            "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1420 for Grooved Rollers (1784)",
-            "context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+            "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)",
+            "context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
             "text": "“I, the said Henry Cort, have discovered a new and peculiar method of preparing, welding, and working various sorts of iron... by passing the blooms through rollers having collars and grooves of different forms and dimensions. By this operation, the fibrous texture of the iron is preserved, the liquid slag and impurities are squeezed out, and the heated iron is manufactured into bars, bolts, and plates with a speed fifteen times greater than can be performed by the heaviest forge hammer. The iron so produced possesses the highest degree of malleability and toughness, capable of supplying the Royal Navy with bolts, stays, and anchors of unyielding strength.”",
-            "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1420, enrolled in the Court of Chancery in February 1784, detailing the mechanisation of iron rolling.",
+            "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1351, enrolled in the Court of Chancery in January 1783, detailing the mechanisation of iron rolling.",
             "id": "iae_l1_src_d",
             "question": "How did Henry Cort’s grooved rollers revolutionise the speed and quality of iron production according to this patent?",
             "question_badge": "Technological Innovation & Economy",
             "question_type": "Technological Innovation & Economy",
             "model_answer": "Cort explains that grooved rollers squeezed out impurities and shaped hot iron into tough, durable naval bars fifteen times faster than traditional hand hammering.",
-            "citation": "Henry Cort, Patent Specification No. 1420, Enrolled 21 February 1784, Court of Chancery / The National Archives, Kew (C 210/37).",
-            "source_context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+            "citation": "Henry Cort, Patent Specification No. 1351, Enrolled January 1783, Court of Chancery / The National Archives, Kew.",
+            "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
             "teacher_notes": {
-              "source_context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+              "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
               "hinge_question": "Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?"
             },
             "type": "written",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sD.mp3",
-            "studio_voice_label": "Henry Cort (1784)"
+            "studio_voice_label": "Henry Cort (1783)"
           },
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1420 for Grooved Rollers (1784)",
-              "context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+              "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)",
+              "context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
               "text": "“I, the said Henry Cort, have discovered a new and peculiar method of preparing, welding, and working various sorts of iron... by passing the blooms through rollers having collars and grooves of different forms and dimensions. By this operation, the fibrous texture of the iron is preserved, the liquid slag and impurities are squeezed out, and the heated iron is manufactured into bars, bolts, and plates with a speed fifteen times greater than can be performed by the heaviest forge hammer. The iron so produced possesses the highest degree of malleability and toughness, capable of supplying the Royal Navy with bolts, stays, and anchors of unyielding strength.”",
-              "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1420, enrolled in the Court of Chancery in February 1784, detailing the mechanisation of iron rolling.",
+              "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1351, enrolled in the Court of Chancery in January 1783, detailing the mechanisation of iron rolling.",
               "id": "iae_l1_src_d",
               "question": "How did Henry Cort’s grooved rollers revolutionise the speed and quality of iron production according to this patent?",
               "question_badge": "Technological Innovation & Economy",
               "question_type": "Technological Innovation & Economy",
               "model_answer": "Cort explains that grooved rollers squeezed out impurities and shaped hot iron into tough, durable naval bars fifteen times faster than traditional hand hammering.",
-              "citation": "Henry Cort, Patent Specification No. 1420, Enrolled 21 February 1784, Court of Chancery / The National Archives, Kew (C 210/37).",
-              "source_context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+              "citation": "Henry Cort, Patent Specification No. 1351, Enrolled January 1783, Court of Chancery / The National Archives, Kew.",
+              "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
               "teacher_notes": {
-                "source_context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+                "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
                 "hinge_question": "Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?"
               },
               "type": "written",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sD.mp3",
-              "studio_voice_label": "Henry Cort (1784)"
+              "studio_voice_label": "Henry Cort (1783)"
             }
           ],
           "heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
@@ -1151,14 +1151,14 @@ export default {
         },
         {
           "term": "Puddling Process",
-          "definition": "Cort's 1783 method of melting pig iron in a reverberatory furnace and stirring it to burn away carbon impurities without coal contact.",
+          "definition": "Cort's February 1784 method (Patent No. 1420) of melting pig iron in a reverberatory furnace and stirring it to burn away carbon impurities without coal contact.",
           "syllables": "Pu-ddling Pro-cess",
           "phonetic": "puddling process",
           "tier": "3"
         },
         {
           "term": "Grooved Rolling Mill",
-          "definition": "Cort's 1784 mechanised grooved rollers that squeezed out slag and formed iron bars fifteen times faster than forge hammers.",
+          "definition": "Cort's January 1783 mechanised grooved rollers (Patent No. 1351) that squeezed out slag and formed iron bars fifteen times faster than forge hammers.",
           "syllables": "Groo-ved Ro-lling Mill",
           "phonetic": "grooved rolling mill",
           "tier": "2"
@@ -1548,16 +1548,16 @@ export default {
         },
         {
           "letter": "C",
-          "title": "Source C (Technical Cross-Section): Cort’s Reverberatory Puddling Furnace at Funtley (1783)",
-          "context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
+          "title": "Source C (Technical Cross-Section): Reverberatory Puddling Furnace (after Cort’s Feb 1784 Funtley Design)",
+          "context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
           "image": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
-          "caption": "Source C: Technical cross-section and plan of a reverberatory puddling furnace (Four à puddler, after Henry Cort’s 1783–1784 Funtley design), showing how the brick fire-bridge kept dirty coal separate while the low arched roof deflected intense heat onto the stirred molten iron.",
+          "caption": "Source C: Technical cross-section and plan of a reverberatory puddling furnace (Four à puddler, Louis Figuier, 1873, illustrating the arched fire-bridge principle patented by Henry Cort at Funtley in February 1784), showing how the brick fire-bridge kept dirty coal separate while the low arched roof deflected intense heat onto the stirred molten iron.",
           "question_badge": "Technology & Change",
           "question": "How did Henry Cort's arched furnace design allow ironworkers to make pure, strong iron using British coal?",
           "model_answer": "By curving the flame over a low roof to heat the metal without letting the dirty coal touch it, Cort kept the iron pure and tough enough for Royal Navy ships.",
-          "source_context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
+          "source_context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis.",
           "teacher_notes": {
-            "source_context": "Patent drawing cross-section of Henry Cort’s 1783 reverberatory puddling furnace at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
+            "source_context": "1873 French technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
             "hinge_question": "How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?"
           },
           "id": "iae_l1_src_c",
@@ -1567,26 +1567,26 @@ export default {
         },
         {
           "letter": "D",
-          "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1420 for Grooved Rollers (1784)",
-          "context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+          "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)",
+          "context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
           "text": "“I, the said Henry Cort, have discovered a new and peculiar method of preparing, welding, and working various sorts of iron... by passing the blooms through rollers having collars and grooves of different forms and dimensions. By this operation, the fibrous texture of the iron is preserved, the liquid slag and impurities are squeezed out, and the heated iron is manufactured into bars, bolts, and plates with a speed fifteen times greater than can be performed by the heaviest forge hammer. The iron so produced possesses the highest degree of malleability and toughness, capable of supplying the Royal Navy with bolts, stays, and anchors of unyielding strength.”",
-          "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1420, enrolled in the Court of Chancery in February 1784, detailing the mechanisation of iron rolling.",
+          "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1351, enrolled in the Court of Chancery in January 1783, detailing the mechanisation of iron rolling.",
           "id": "iae_l1_src_d",
           "question": "How did Henry Cort’s grooved rollers revolutionise the speed and quality of iron production according to this patent?",
           "question_badge": "Technological Innovation & Economy",
           "question_type": "Technological Innovation & Economy",
           "model_answer": "Cort explains that grooved rollers squeezed out impurities and shaped hot iron into tough, durable naval bars fifteen times faster than traditional hand hammering.",
-          "citation": "Henry Cort, Patent Specification No. 1420, Enrolled 21 February 1784, Court of Chancery / The National Archives, Kew (C 210/37).",
-          "source_context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+          "citation": "Henry Cort, Patent Specification No. 1351, Enrolled January 1783, Court of Chancery / The National Archives, Kew.",
+          "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
           "teacher_notes": {
-            "source_context": "In February 1784, Henry Cort registered Patent No. 1420 at the Court of Chancery. While his earlier 1783 patent introduced the reverberatory puddling furnace, this second breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+            "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
             "hinge_question": "Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?"
           },
           "type": "written",
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sD.mp3",
-          "studio_voice_label": "Henry Cort (1784)"
+          "studio_voice_label": "Henry Cort (1783)"
         },
         {
           "letter": "E",
@@ -8309,7 +8309,7 @@ export default {
         {
           "term": "Puddling Furnace",
           "pronunciation": "PUD-ling FUR-niss",
-          "def": "Henry Cort’s 1783 Hampshire coal-fired furnace that burned impurities out of brittle pig iron to make tough wrought iron."
+          "def": "Henry Cort’s 1784 Hampshire coal-fired furnace that burned impurities out of brittle pig iron to make tough wrought iron."
         },
         {
           "term": "Satanic Mills",

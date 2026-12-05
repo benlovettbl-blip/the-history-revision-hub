@@ -1,0 +1,48 @@
+{
+  "title": "Inside Funtley Ironworks, 1784",
+  "subtitle": "How Henry Cort’s Hampshire puddling furnace and grooved rollers transformed Britain",
+  "credit": "Historical reconstruction grounded in the 1784 Funtley watercolour, National Archives E 144/31, and Patents No. 1351 (1783) & No. 1420 (1784).",
+  "durationSec": 47.29,
+  "chapters": [
+    {
+      "id": "c1",
+      "label": "1. Funtley Mill",
+      "badge": "RIVER MEON • 1784",
+      "subtitle": "Hampshire, 1784. Beside the River Meon at Funtley, Henry Cort paired coal heat with waterpower.",
+      "startSec": 0.0,
+      "endSec": 8.71
+    },
+    {
+      "id": "c2",
+      "label": "2. Brick Fire-Bridge",
+      "badge": "PATENT NO. 1420 • FEB 1784",
+      "subtitle": "Inside his brick air furnace, a solid wall blocked sulphur coal, bouncing clean flame onto melting pig iron.",
+      "startSec": 8.71,
+      "endSec": 17.9
+    },
+    {
+      "id": "c3",
+      "label": "3. Stirring & Blue Flames",
+      "badge": "COMING TO NATURE",
+      "subtitle": "Through the door slot, puddlers stirred the pool until blue flames burned carbon away into white-hot wrought iron.",
+      "startSec": 17.9,
+      "endSec": 26.88
+    },
+    {
+      "id": "c4",
+      "label": "4. Tilt Hammer",
+      "badge": "9 CWT SHINGLING HAMMER",
+      "subtitle": "Next, a waterwheel tilt hammer smashed that spongy ball, squeezing out showers of black glassy Funtley waste slag.",
+      "startSec": 26.88,
+      "endSec": 36.99
+    },
+    {
+      "id": "c5",
+      "label": "5. Grooved Rollers",
+      "badge": "PATENT NO. 1351 • JAN 1783",
+      "subtitle": "Finally, Cort’s grooved rollers of 1783 rolled uniform Royal Navy bars fifteen times faster than hand hammers.",
+      "startSec": 36.99,
+      "endSec": 47.29
+    }
+  ]
+}

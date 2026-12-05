@@ -26,6 +26,29 @@ export function resolveAudioUrl(path) {
   return normalized;
 }
 
+export function resolveVideoUrl(path) {
+  if (!path || typeof path !== 'string') return '';
+  const trimmed = path.trim();
+  if (!trimmed) return '';
+  if (
+    /^https?:\/\//i.test(trimmed) ||
+    trimmed.startsWith('blob:') ||
+    trimmed.startsWith('data:')
+  ) {
+    return trimmed;
+  }
+  const normalized = trimmed.startsWith('/video/')
+    ? trimmed
+    : trimmed.startsWith('video/')
+      ? `/${trimmed}`
+      : trimmed;
+
+  if (import.meta.env.PROD && normalized.startsWith('/video/')) {
+    return `${AUDIO_CDN_ORIGIN}${normalized}`;
+  }
+  return normalized;
+}
+
 export function getAssetUrl(path, explicitUnitId = null) {
   if (!path) return '';
   if (typeof path === 'object' && path !== null) {
@@ -40,6 +63,9 @@ export function getAssetUrl(path, explicitUnitId = null) {
   if (typeof path !== 'string') return '';
   if (path.startsWith('/audio/') || path.startsWith('audio/')) {
     return resolveAudioUrl(path);
+  }
+  if (path.startsWith('/video/') || path.startsWith('video/')) {
+    return resolveVideoUrl(path);
   }
   if (path.startsWith('http') || path.startsWith('/')) return path;
   const resolvedUnitId = explicitUnitId || window.currentUnitId;

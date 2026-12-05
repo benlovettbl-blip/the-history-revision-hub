@@ -1425,9 +1425,20 @@ export function renderLesson(lesson) {
                       const tourOverlay = sourceTour
                         ? `<button type="button" class="hrh-source-tour-trigger-pill" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.6); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.35);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
                         : '';
-                      const tourCtaBtn = sourceTour
-                        ? `<div style="display: flex; justify-content: center; margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button></div>`
+                      const isFuntleySourceC =
+                        source?.id === 'iae_l1_src_c' ||
+                        String(sourceImgUrl || '').includes('ind_l1_s2_reverberatory_puddling_furnace');
+                      const funtleyBtn = isFuntleySourceC
+                        ? `<button type="button" class="hh-funtley-cta-btn no-print" data-action="open-funtley-lab" data-tab="film" style="background: linear-gradient(135deg, #9a3412 0%, #d97706 100%); color: #fffbeb; border: 1px solid #fbbf24; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(154,52,18,0.28);"><i class="fa-solid fa-fire-flame-curved"></i> Inside Funtley Ironworks, 1784 (Film &amp; Lab)</button>`
                         : '';
+                      const tourCtaBtn =
+                        sourceTour || funtleyBtn
+                          ? `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px;">${
+                              sourceTour
+                                ? `<button type="button" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button>`
+                                : ''
+                            }${funtleyBtn}</div>`
+                          : '';
                       return `
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                   <div style="position: relative; width: 100%; display: flex; justify-content: center;">
@@ -5383,9 +5394,20 @@ export function renderLesson(lesson) {
             const rawTourOverlay = rawSourceTour
               ? `<button type="button" class="hrh-source-tour-trigger-pill" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.6); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.35);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
               : '';
-            const rawTourCtaBtn = rawSourceTour
-              ? `<div style="display: flex; justify-content: center; margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button></div>`
+            const isRawFuntleySourceC =
+              rawSource?.id === 'iae_l1_src_c' ||
+              String(rawSourceImgUrl || '').includes('ind_l1_s2_reverberatory_puddling_furnace');
+            const rawFuntleyBtn = isRawFuntleySourceC
+              ? `<button type="button" class="hh-funtley-cta-btn no-print" data-action="open-funtley-lab" data-tab="film" style="background: linear-gradient(135deg, #9a3412 0%, #d97706 100%); color: #fffbeb; border: 1px solid #fbbf24; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(154,52,18,0.28);"><i class="fa-solid fa-fire-flame-curved"></i> Inside Funtley Ironworks, 1784 (Film &amp; Lab)</button>`
               : '';
+            const rawTourCtaBtn =
+              rawSourceTour || rawFuntleyBtn
+                ? `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px;">${
+                    rawSourceTour
+                      ? `<button type="button" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button>`
+                      : ''
+                  }${rawFuntleyBtn}</div>`
+                : '';
             mediaCleanHtml = `
               <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                 <div style="position: relative; width: 100%; display: flex; justify-content: center;">
@@ -5462,6 +5484,12 @@ export function renderLesson(lesson) {
           const rawDrawerTourPill = rawDrawerTourMatch
             ? `<span style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 7px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</span>`
             : '';
+          const isSummaryFuntleyC =
+            rawSource?.id === 'iae_l1_src_c' ||
+            String(rawSource?.image || rawSource?.src || '').includes('ind_l1_s2_reverberatory_puddling_furnace');
+          const rawDrawerFuntleyPill = isSummaryFuntleyC
+            ? `<button type="button" class="no-print" data-action="open-funtley-lab" data-tab="film" onclick="event.preventDefault();" style="font-size: 0.67rem; font-weight: 800; color: #fffbeb; background: linear-gradient(135deg, #9a3412 0%, #d97706 100%); border: 1px solid #fbbf24; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fa-solid fa-fire-flame-curved" style="font-size: 0.62rem;"></i> Film &amp; Lab</button>`
+            : '';
 
           return `
             <details class="cme-source-drawer medicine-source-drawer eee-source-drawer weimar-source-drawer usa-source-drawer cold-war-source-drawer gcse-source-drawer archival-drawer gcse-source-container archival-source-box${hasPerspectivePair ? ' has-perspective-pair' : ''}" ${bCardIdAttr}${studioSrcAudioAttr} style="margin: 5px 0 0 0; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: all 0.25s ease;">
@@ -5470,6 +5498,7 @@ export function renderLesson(lesson) {
                   <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">${drawerPillLabel}</span>
                   <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
                   ${rawDrawerTourPill}
+                  ${rawDrawerFuntleyPill}
                 </div>
                 <div style="display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;">
                   ${studioSrcVoicePill}
@@ -5702,6 +5731,7 @@ export function renderLesson(lesson) {
         'gcse_cold_war',
         'usa',
         'weimar_nazi_germany',
+        'russia_soviet_union',
         'eee',
         'cold_war',
         'crime_punishment',
@@ -8567,16 +8597,18 @@ export function renderLesson(lesson) {
         `;
       const isPaper3Weimar =
         (typeof unitId !== 'undefined' &&
-          (unitId === 'weimar_nazi_germany' || unitId === 'germany' || unitId === 'usa')) ||
+          (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'germany' || unitId === 'usa')) ||
         (typeof activeUnit !== 'undefined' &&
           activeUnit &&
-          (activeUnit.id === 'weimar_nazi_germany' || activeUnit.id === 'usa')) ||
+          (activeUnit.id === 'weimar_nazi_germany' || activeUnit.id === 'russia_soviet_union' || activeUnit.id === 'usa')) ||
         (typeof window !== 'undefined' &&
           (window.currentUnitId === 'weimar_nazi_germany' ||
+            window.currentUnitId === 'russia_soviet_union' ||
             window.currentUnitId === 'usa' ||
             (window.location &&
               window.location.search &&
               (window.location.search.includes('weimar_nazi_germany') ||
+                window.location.search.includes('russia_soviet_union') ||
                 window.location.search.includes('usa')))));
 
       const getWorkbookTaskMeta = (unitId, lessonId, qObj, qText, qIdx, lesson) => {
@@ -8708,11 +8740,11 @@ export function renderLesson(lesson) {
           };
         }
 
-        // 3. WEIMAR & NAZI GERMANY (weimar_nazi_germany)
-        if (unitId === 'weimar_nazi_germany') {
+        // 3. WEIMAR & NAZI GERMANY / RUSSIA & SOVIET UNION (Paper 3 4-enquiry units)
+        if (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union') {
           const mapEntry =
-            WORKBOOK_PAGE_MAP?.weimar_nazi_germany?.[lessonId] ||
-            WORKBOOK_PAGE_MAP?.weimar_nazi_germany?.[`lesson_${ktNum}_${lNum}`];
+            WORKBOOK_PAGE_MAP?.[unitId]?.[lessonId] ||
+            WORKBOOK_PAGE_MAP?.[unitId]?.[`lesson_${ktNum}_${lNum}`];
           const startPg = mapEntry?.page ? mapEntry.page + 1 : 2 + lNum * 3;
           const endPg = mapEntry?.endPage || startPg + 1;
           const booklet = mapEntry?.booklet ? ` (${mapEntry.booklet})` : '';
@@ -9285,7 +9317,7 @@ export function renderLesson(lesson) {
         const qLower = qRaw.toLowerCase();
         const qTypeLower = String(q.type || '').toLowerCase();
         const codeAndText = `${q.qCode || ''} ${qRaw}`;
-        const isPaper3Unit = ['weimar_nazi_germany', 'usa'].includes(unitId);
+        const isPaper3Unit = ['weimar_nazi_germany', 'russia_soviet_union', 'usa'].includes(unitId);
 
         const isPaper3Q3b =
           /main\s+difference\s+between\s+(?:these\s+|the\s+)?views/i.test(qRaw) ||
@@ -9542,7 +9574,7 @@ export function renderLesson(lesson) {
         const qTariff = String(q.tariff || '');
         const qType = String(q.type || '');
         const combined = `${qTariff} ${qType} ${qRaw}`;
-        const isPaper3Unit = ['weimar_nazi_germany', 'usa'].includes(unitId);
+        const isPaper3Unit = ['weimar_nazi_germany', 'russia_soviet_union', 'usa'].includes(unitId);
 
         let marks = parseInt(q.marks, 10) || 0;
         if (!marks) {
@@ -9559,7 +9591,7 @@ export function renderLesson(lesson) {
         }
         const cleanMarks = marks === 20 ? 16 : marks;
         const hasSpag =
-          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
+          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
         const isSplitTwoPartFeatures =
           /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
@@ -9691,6 +9723,7 @@ export function renderLesson(lesson) {
           'edexcel_medicine',
           'cme_new',
           'gcse_cold_war',
+          'russia_soviet_union',
           'weimar_nazi_germany',
           'usa',
         ].includes(unitId) || String(unitId || '').startsWith('aqa_');
@@ -10586,7 +10619,7 @@ export function renderLesson(lesson) {
 
         const isPaper3InterpVerdict =
           /how far do you agree with interpretation/i.test(q.question || '') ||
-          (['weimar_nazi_germany', 'usa'].includes(unitId) && isVerdict16);
+          (['weimar_nazi_germany', 'russia_soviet_union', 'usa'].includes(unitId) && isVerdict16);
 
         const bulletItems =
           Array.isArray(q.bullet_points) && q.bullet_points.length > 0
