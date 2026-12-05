@@ -1,5 +1,6 @@
 {
   "unitId": "second_british_empire",
+  "preserveExisting": true,
   "tours": [
     {
       "id": "sbe_l1_banner",
@@ -623,6 +624,96 @@
           "originX": 20,
           "originY": 70,
           "text": "On the lower left, a stout guard sits on sacks marked Gold behind a padlocked door, locking winged Hope away from Britain’s own workers."
+        }
+      ]
+    },
+    {
+      "id": "sbe_cf_east_riches_1778",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "second_british_empire_lesson_2_plate_3",
+        "sbe_cf_east_riches_1778"
+      ],
+      "matchImageSubstrings": [
+        "sbe_l2_b2_east_offering_riches_britannia_1778"
+      ],
+      "title": "Imperial Fantasy: The East Offering its Riches (1778)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • SPIRIDIONE ROMA, 1778",
+      "image": "/images/ks3_sbe/sbe_l2_b2_east_offering_riches_britannia_1778.jpg",
+      "credit": "The East Offering its Riches to Britannia by Spiridione Roma (1778) • British Library India Office Collections (BL Foster 245), Public Domain / CC0",
+      "styleSuffix": "speaking with calm, forensic clarity as a historian unpacking imperial propaganda",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Britannia Enthroned",
+          "scale": 2.0,
+          "originX": 35,
+          "originY": 32,
+          "text": "Look high on the left rock. Pale Britannia sits above everyone beside a British lion and cherubs, lifting long white pearl strings while gazing calmly downward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kneeling Gifts",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 54,
+          "text": "Lower down in the centre, a kneeling figure representing India offers a golden basket overflowing with jewels. Beside her kneels China with porcelain and a tea chest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trade & Propaganda",
+          "scale": 1.9,
+          "originX": 80,
+          "originY": 50,
+          "text": "On the right, Mercury directs porters carrying corded bales past an East Indiaman ship. Painted for Company directors, it hides tax force behind a myth of willing gifts."
+        }
+      ]
+    },
+    {
+      "id": "sbe_cf_bellary_famine_1877",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "second_british_empire_lesson_5_plate_3",
+        "sbe_cf_bellary_famine_1877"
+      ],
+      "matchImageSubstrings": [
+        "madras_famine_1877"
+      ],
+      "title": "Lived Reality: Famine Relief at Bellary (1877)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • BELLARY, MADRAS, 1877",
+      "image": "/images/madras_famine_1877.jpg",
+      "credit": "The Famine in India — Distribution of Relief to the Sufferers at Bellary, Madras Presidency (1877 wood engraving) • Wellcome Collection (L0057038), Public Domain",
+      "styleSuffix": "speaking with quiet dignity and solemn historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Platform",
+          "scale": 2.1,
+          "originX": 29,
+          "originY": 50,
+          "text": "Start left of centre on the raised stone step. Two British officials in white pith helmets tower above the queue—one logging names, the other doling rations out."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cupped Hands",
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 56,
+          "text": "Directly below them stands a gaunt father cupping trembling hands beside open grain sacks. A woman steadies him while a thin child reaches up toward the step."
+        },
+        {
+          "id": "b3",
+          "label": "3. Waiting Crowds",
+          "scale": 1.9,
+          "originX": 78,
+          "originY": 62,
+          "text": "Scan right beneath the thatched huts. Hungry mothers, infants, and slumped villagers wait in the dust—engraved in 1877 while Indian wheat sailed for Britain."
         }
       ]
     }

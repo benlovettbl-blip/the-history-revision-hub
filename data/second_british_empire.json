@@ -1150,11 +1150,9 @@
               "Another key reason was..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
+              "Consequently...",
               "Furthermore...",
-              "Therefore..."
+              "Ultimately..."
             ],
             "word_bank": [
               "Portsmouth Dockyard",
@@ -1173,6 +1171,36 @@
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
+      "workbook_recto": {
+        "archetype": "causal_pie",
+        "live_lab": true,
+        "kicker": "THINKING LAB • CAUSAL WEIGHING",
+        "title": "What Powered the Second British Empire?",
+        "cornellBridge": "Re-read your Open Cornell notes on pp. 2–3 before dividing the 100% pie chart.",
+        "question": "How much credit does each engine deserve for sustaining British maritime power (1783–1914)?",
+        "factors": [
+          {
+            "code": "A",
+            "label": "Navigation Acts & Trade",
+            "hint": "Closed colonial shipping funnelling sugar, cotton & customs profits into Britain [1.1]"
+          },
+          {
+            "code": "B",
+            "label": "Trafalgar & Sea Control",
+            "hint": "Nelson’s 1805 victory removing rival fleets and securing global sea lanes [1.2]"
+          },
+          {
+            "code": "C",
+            "label": "Portsmouth Dockyard",
+            "hint": "Industrial shipbuilding, dry docks & mass-produced pulley blocks [1.3]"
+          },
+          {
+            "code": "D",
+            "label": "Ironclads & Two-Power Rule",
+            "hint": "HMS Warrior (1860) and the 1889 Naval Defence Act outbuilding rivals [1.4–1.5]"
+          }
+        ]
+      },
       "enquiry_question": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
       "workbook_stages": [
         {
@@ -2502,11 +2530,9 @@
               "Another key reason was..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Consequently...",
+              "In contrast...",
+              "Ultimately..."
             ],
             "word_bank": [
               "de-industrialisation",
@@ -2525,6 +2551,21 @@
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
+      "workbook_recto": {
+        "archetype": "weighing_pyramid",
+        "live_lab": false,
+        "kicker": "THINKING LAB • CAUSE RANKING PYRAMID",
+        "title": "Why Did India’s Handloom Industry Collapse?",
+        "cornellBridge": "Check your Stage 1–5 notes on pp. 6–7, then rank all 6 drivers from #1 Peak (most decisive) to the base.",
+        "cards": [
+          "1700 & 1721 Calico Acts banning painted Indian cloth in Britain",
+          "1765 Treaty of Allahabad granting the Company the Bengal Diwani",
+          "Indian taxes used to buy silk & cotton without sending British silver",
+          "British tariffs of up to 70% blocking Indian exports",
+          "Lancashire steam-powered spinning mules & power looms",
+          "Duty-free machine cloth flooding weaving towns like Dhaka"
+        ]
+      },
       "enquiry_question": "How did East India Company rule ruin India’s world-leading textile industry?",
       "workbook_stages": [
         {
@@ -3961,62 +4002,116 @@
       ],
       "tasks": [
         {
-          "id": "sbe_l3_explain_why_1857_rebellion",
-          "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why the 1857 Indian Rebellion broke out and spread rapidly across northern India.",
+          "id": "sbe_l3_judgement_1857_mutiny",
+          "type": "evaluative_essay",
+          "tariff": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
+          "title": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
+          "question": "‘The events of 1857 were only a limited army mutiny over rifle cartridges.’ How far do you agree?",
           "stimulus": [
-            "Lord Dalhousie’s Doctrine of Lapse and the annexation of Awadh (1856)",
-            "The introduction of Enfield rifle cartridges greased with animal fat"
+            "Military trigger: Pattern 1853 Enfield rifle cartridges and the Meerut mutiny (May 1857)",
+            "Wider uprising: Dalhousie’s Doctrine of Lapse, Awadh annexation, Bahadur Shah Zafar, and Rani Lakshmibai"
           ],
           "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+            "Agree (PEEL): Explain the evidence showing 1857 began as a military mutiny over greased Enfield cartridges.",
+            "Disagree (PEEL): Weigh wider political anger over Dalhousie’s annexations and royal leaders like Rani Lakshmibai.",
+            "Final Verdict: Decide clearly how far 1857 was a limited mutiny rather than a wider anti-Company rebellion."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Political Annexations & Heavy Land Taxes",
-                "prompt": "Explain how Lord Dalhousie’s Doctrine of Lapse seized states like Jhansi and Awadh (1856)—home to 75,000 Bengal sepoys—angering rulers, soldiers, and taxed peasants [3.1, 3.2]."
+                "col": "Agree (PEEL): Cartridge Trigger & Sepoy Mutiny",
+                "prompt": "Explain why 1857 started inside army garrisons over greased Enfield cartridges at Meerut [3.2, 3.3]."
               },
               {
-                "col": "PEEL Paragraph 2: Religious Spark — The Enfield Rifle Cartridges",
-                "prompt": "Explain how new Enfield paper cartridges rumoured to be greased with cow and pig fat outraged both Hindu and Muslim sepoys at Meerut, igniting wider rebellion [3.3, 3.4]."
+                "col": "Disagree (PEEL): Annexations, Rulers & Wider Resistance",
+                "prompt": "Explain why the Doctrine of Lapse, Awadh’s seizure, Delhi’s Emperor, and Rani Lakshmibai made this wider than soldiers alone [3.1, 3.3, 3.4]."
+              },
+              {
+                "col": "Final Verdict: Limited Mutiny or Wider Uprising?",
+                "prompt": "State your judgement clearly, weighing military sparks against deeper political grievances and the 1858 transfer to Crown rule [3.5]."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
+              "To an extent, 1857 began as a mutiny because...",
               "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
+              "However, the uprising went far beyond soldiers because...",
+              "Overall, I agree to a [small/moderate/large] extent because..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Consequently...",
+              "However...",
+              "Ultimately..."
             ],
             "word_bank": [
-              "Indian Rebellion (1857)",
-              "Sepoy Mutiny",
-              "Enfield rifle",
-              "greased cartridges",
               "Doctrine of Lapse",
               "Lord Dalhousie",
-              "Awadh (Oudh)",
-              "Rani of Jhansi",
-              "Meerut garrison (May 1857)",
-              "Bahadur Shah Zafar"
+              "Awadh",
+              "Enfield rifle",
+              "greased cartridges",
+              "sepoys",
+              "Meerut",
+              "Bahadur Shah Zafar",
+              "Rani Lakshmibai",
+              "Government of India Act 1858"
             ]
           },
-          "model_answer": "A primary cause of the 1857 Indian Rebellion was deep religious and cultural grievance among Indian sepoys. The immediate spark was the introduction of the new Enfield rifle cartridge, which was rumoured to be greased with cow and pig fat, violating both Hindu and Muslim religious laws. Sepoys feared the British East India Company was plotting to forcibly convert them to Christianity.<br><br>Furthermore, aggressive British annexation policies caused intense political resentment. Governor-General Dalhousie’s 'Doctrine of Lapse' allowed the Company to seize princely states like Awadh (Oudh) when rulers died without a natural heir, disinheriting traditional Indian royalty and provoking wide rebellion.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
+          "model_answer": "To some extent, the events of 1857 began as a military mutiny triggered by religious alarm among Company soldiers. When officers issued the new Pattern 1853 Enfield rifle, sepoys at Meerut were ordered to bite paper cartridges coated with animal tallow. Rumours that the grease mixed sacred cow fat and forbidden pig fat outraged Hindu and Muslim regiments, leading eighty-five soldiers at Meerut to refuse parade and prompting fellow sepoys to break them out of jail on 10 May 1857.<br><br>However, describing 1857 as only a limited army mutiny ignores deep political anger across northern and central India. Lord Dalhousie had used the Doctrine of Lapse after 1848 to annex Jhansi, Satara, and Nagpur, and seized wealthy Awadh in 1856, offending local courts and 75,000 Awadh-born sepoys. Once rebels marched to Delhi, they hailed Mughal Emperor Bahadur Shah Zafar as India’s rightful ruler, while widowed queen Rani Lakshmibai led cavalry and cannon resistance at Jhansi until her death in June 1858.<br><br>Overall, the statement holds only limited truth because rifle cartridges acted merely as the spark onto decades of political resentment. While the uprising remained concentrated across northern and central India rather than the whole subcontinent, its fusion of soldiers, deposed princes, and civilians frightened Parliament into passing the Government of India Act 1858, proving British leaders themselves recognised far more than a routine garrison mutiny.",
+          "topic": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)"
         }
       ],
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": true,
+        "kicker": "THINKING LAB • LIVING TENSION GRAPH",
+        "title": "Escalation to the 1857 Indian Rebellion",
+        "cornellBridge": "Use your Open Cornell notes on pp. 10–11 to plot tension & resistance (0–10), then circle your Point of No Return.",
+        "stepHint": "Tension Score (0–10)",
+        "pinStepLabel": "Circle your Point of No Return",
+        "pinShortLabel": "⭕ Point of No Return",
+        "ponrLabel": "Point of No Return",
+        "yAxisTitle": "REBELLION TENSION & RESISTANCE (0–10)",
+        "yAxisLabels": {
+          "0": "0 Calm",
+          "2": "2",
+          "4": "4 Unrest",
+          "6": "6 Anger",
+          "8": "8 Crisis",
+          "10": "10 Uprising"
+        },
+        "events": [
+          {
+            "stage": "Stage 1",
+            "year": "1848–56",
+            "label": "Doctrine of Lapse & Awadh seized"
+          },
+          {
+            "stage": "Stage 2",
+            "year": "Early 1857",
+            "label": "Greased Enfield rifle cartridges"
+          },
+          {
+            "stage": "Stage 3",
+            "year": "May 1857",
+            "label": "Meerut mutiny & march on Delhi"
+          },
+          {
+            "stage": "Stage 4",
+            "year": "1857–58",
+            "label": "Rani Lakshmibai defends Jhansi"
+          },
+          {
+            "stage": "Stage 5",
+            "year": "1858",
+            "label": "British Raj & Queen’s Proclamation"
+          }
+        ],
+        "verdictPrompt": "Which event was the true Point of No Return — when resentment turned into unstoppable rebellion?",
+        "stems": [
+          "I circled...",
+          "Before this point...",
+          "After this moment..."
+        ]
+      },
       "enquiry_question": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
       "workbook_stages": [
         {
@@ -5003,7 +5098,7 @@
           "q": "How did European powers have to prove Effective Occupation over claimed African territories after 1885?",
           "options": [
             "Marching troops into interior regions and establishing fortified administrative posts",
-            "Purchasing interior farmland directly from local African rulers using silver bullion",
+            "Purchasing interior farmland directly from local African rulers using silver coins",
             "Holding supervised democratic plebiscites across every rural inland settlement",
             "Securing formal diplomatic papal bulls from Rome granting entire river basins"
           ],
@@ -5378,11 +5473,9 @@
               "Another key reason was..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
+              "Consequently...",
               "Furthermore...",
-              "Therefore..."
+              "Ultimately..."
             ],
             "word_bank": [
               "Scramble for Africa",
@@ -5401,6 +5494,42 @@
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
+      "workbook_recto": {
+        "archetype": "map_and_source",
+        "live_lab": false,
+        "kicker": "THINKING LAB • GIS MAP & AFRICAN VOICE",
+        "title": "Partition on Paper vs Sovereignty on the Ground",
+        "cornellBridge": "Inspect the Reference Map alongside King Lobengula’s 1888 letter, linking back to pp. 16–17.",
+        "mapTask": {
+          "prompt": "Study the 1879–1914 partition map, then record one key detail for each of the four pressures below:",
+          "map_svg_url": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
+          "map_alt": "Reference Map: The Scramble for Africa — Imperial Partition, Maxim Guns & Resistance, 1879–1914",
+          "boxes": [
+            {
+              "leg": "1. Berlin Rules (1884–85)",
+              "placeholder": "Who attended? Who was shut out?..."
+            },
+            {
+              "leg": "2. Effective Occupation",
+              "placeholder": "How did this speed inland takeover?..."
+            },
+            {
+              "leg": "3. Quinine & Maxim Guns",
+              "placeholder": "Why could small forces beat larger armies?..."
+            },
+            {
+              "leg": "4. Congo Rubber & Resistance",
+              "placeholder": "Who suffered & who fought back?..."
+            }
+          ]
+        },
+        "sourceTask": {
+          "badge": "SOURCE E • AFRICAN DIPLOMATIC PROTEST",
+          "highlightPrompt": "Underline the animal metaphor Lobengula uses to warn Queen Victoria, then explain what it exposes about the Rudd Concession.",
+          "attribution": "King Lobengula of Matabeleland, Letter of Protest to Queen Victoria (November 1888)",
+          "extract": "“A document was written and presented to me for signature. I asked what it contained, and was told that in it were my words and the words of those men. I put my hand to it. Some months afterwards, I heard from other sources that I had given by that document the right to all the minerals of my country... Did you ever see a chameleon catch a fly? The chameleon gets behind the fly and remains motionless for some time, then he advances very slowly and gently, one step at a time. At last, when well within reach, he darts his tongue and the fly disappears. England is the chameleon and my country is that fly.”"
+        }
+      },
       "enquiry_question": "How did European industrial powers partition Africa, and how was conquest justified?",
       "workbook_stages": [
         {
@@ -6316,7 +6445,7 @@
           "q": "What rigid economic doctrine did Viceroy Lytton enforce when monsoon rains failed across India in 1876–1878?",
           "options": [
             "Strict free-market economic theory",
-            "Mercantilist state bullion hoarding",
+            "Mercantilist gold and silver hoarding",
             "Centralised socialist grain rationing",
             "Traditional village price controls"
           ],
@@ -6635,62 +6764,89 @@
       ],
       "tasks": [
         {
-          "id": "sbe_l5_explain_why_imperial_debate",
-          "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why the overall impact of the British Empire remains a subject of intense historical debate today.",
+          "id": "sbe_l5_judgement_progress_or_extraction",
+          "type": "evaluative_essay",
+          "tariff": "Enquiry Writing • Capstone Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
+          "title": "Enquiry Writing • Capstone Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
+          "question": "‘The British Empire brought modern progress, not exploitation, between 1851 and 1914.’ How far do you agree?",
           "stimulus": [
-            "The Traditional Pro-Empire View: railways, telegraph networks, and legal systems",
-            "The Modern Anti-Colonial View: Dadabhai Naoroji’s \"Drain of Wealth\", famines, and violent partition borders"
+            "Optimist Case: the 1851 Great Exhibition, 25,000 railway miles, irrigation canals, and telegraph wires",
+            "Extraction Case: export-led 1876–1878 Great Famines, Naoroji’s Drain of Wealth, and the Swadeshi boycotts"
           ],
           "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+            "Agree (PEEL): Weigh Victorian engineering, Crystal Palace trade, railways, canals, and telegraph links.",
+            "Disagree (PEEL): Contrast famine policy, railway export priorities, Dadabhai Naoroji’s Drain Theory, and Swadeshi protest.",
+            "Final Verdict: Decide how far technological infrastructure outweighed economic extraction by 1914."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Contrasting Evidence of Infrastructure vs Extraction",
-                "prompt": "Explain how defenders point to 25,000 miles of Indian railways and courts, whereas critics like Dadabhai Naoroji proved taxes and raw materials drained wealth out to Britain [5.1–5.3]."
+                "col": "Agree (PEEL): Infrastructure, Exhibition & The Optimist Case",
+                "prompt": "Explain what evidence supports progress: 1851 Crystal Palace, 25,000 rail miles, irrigation canals, and telegraph links [5.1, 5.2]."
               },
               {
-                "col": "PEEL Paragraph 2: Human Cost, Famines & Lasting Partition Borders",
-                "prompt": "Explain why severe colonial famines, racial inequality, and hastily drawn partition borders (such as 1947) make the Empire’s human legacy deeply painful and contested today [5.4, 5.5]."
+                "col": "Disagree (PEEL): Famines, Drain of Wealth & Swadeshi Protest",
+                "prompt": "Explain how the 1876–78 Great Famines, Naoroji’s tax drain, and the Koh-i-Noor show imperial exploitation [5.1–5.5]."
+              },
+              {
+                "col": "Final Verdict: Progress or Age of Extraction?",
+                "prompt": "Deliver a decisive judgement weighing who gained from railways and tax flows versus who paid the human price by 1914 [5.2–5.5]."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
+              "To a limited extent, supporters argued empire brought progress because...",
               "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
+              "However, the evidence of systematic extraction is stronger because...",
+              "Overall, I agree to only a [very small/limited] extent because..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Conversely...",
+              "Consequently...",
+              "Ultimately..."
             ],
             "word_bank": [
+              "Great Exhibition",
+              "Crystal Palace",
+              "Koh-i-Noor",
+              "railway lines",
+              "irrigation canals",
+              "Viceroy Lytton",
+              "1876–1878",
               "Drain of Wealth",
               "Dadabhai Naoroji",
-              "Great Exhibition (1851)",
-              "1876–78 Indian Famine",
-              "famines",
-              "railways",
-              "common law",
-              "Partition of India (1947)",
-              "Bengal Famine (1943)",
-              "historical debate"
+              "Swadeshi"
             ]
           },
-          "model_answer": "A primary reason the British Empire remains fiercely debated is the stark contrast between infrastructural modernisation and brutal colonial exploitation. Proponents highlight the construction of railways, legal systems, and modern education, arguing it laid the foundations for global commerce.<br><br>Conversely, critics emphasise the devastating economic destruction, racism, and violent repression inflicted on colonised peoples. Policies created man-made famines, such as the 1943 Bengal famine, and displaced indigenous cultures. Therefore, because the Empire brought technological advancement to some while causing immense human suffering and economic drain to millions, its legacy remains deeply contested today.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
+          "model_answer": "To some extent, defenders of the Empire argued that British rule delivered genuine technological modernisation between 1851 and 1914. Inside the glass Crystal Palace at the 1851 Great Exhibition, over six million visitors saw steam machinery celebrating Britain as the workshop of the world. Across India between 1853 and 1900, British engineers and hundreds of thousands of Indian labourers built more than twenty-five thousand miles of railway lines, large irrigation canals, and electric telegraph networks, which imperial officials claimed unified distant provinces and sped up trade.<br><br>However, strong evidence shows that infrastructure served imperial extraction rather than colonised welfare. Railway routes ran from inland farms to coastal ports to carry cotton and wheat out to Britain while rushing troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt food exports or cap prices as around ten million starved in hard labour camps. Indian mathematician and Westminster MP Dadabhai Naoroji proved through his Drain of Wealth theory that Indian taxes paid for British pensions and wars without fair return, fuelling the 1905 Swadeshi boycotts of Manchester cotton.<br><br>Overall, I mostly disagree with the statement because modern engineering existed alongside severe economic extraction. Even proud displays like the 1851 Great Exhibition paired British looms with the looted Koh-i-Noor diamond, showing that railways and canals primarily moved imperial profits outward while leaving millions exposed to poverty and famine.",
+          "topic": "Enquiry Writing • Capstone Judgement Essay (Agree / Disagree / Verdict • 15 mins)"
         }
       ],
+      "workbook_recto": {
+        "archetype": "historiography_spectrum",
+        "live_lab": true,
+        "kicker": "THINKING LAB • CLASH OF HISTORIANS",
+        "title": "Workshop of the World or Age of Extraction?",
+        "cornellBridge": "Compare Lord Curzon (1901) and Dadabhai Naoroji (1901) with your Stage 1–5 evidence on pp. 20–21.",
+        "interp1": {
+          "label": "Imperial Optimist View (0)",
+          "author": "Lord Curzon, Viceroy of India (1901)",
+          "extract": "“We have stepped in to preserve peace… substitute the impartial reign of law… and construct railways, irrigation canals, and telegraphs that shield millions from famine.”"
+        },
+        "interp2": {
+          "label": "Drain of Wealth Critique (10)",
+          "author": "Dadabhai Naoroji, First Indian MP (1901)",
+          "extract": "“Millions of pounds sterling are drained from India every year without any economic return. This continuous drain of wealth is the true, fundamental cause of the recurring famines that kill millions.”"
+        },
+        "spectrumPrompt": "Classify the 4 evidence clues as [O] Optimist or [E] Extraction, then mark X on the 0–10 verdict bar:",
+        "leftPole": "Imperial Progress (Curzon)",
+        "rightPole": "Age of Extraction (Naoroji)",
+        "evidenceSort": [
+          "1851 Great Exhibition showcased steam engines alongside the looted Koh-i-Noor diamond [5.1]",
+          "Over 25,000 miles of Indian railways linked farms to coastal ports & army bases [5.2]",
+          "In the 1876–78 Great Famines, around ten million starved while wheat sailed to Britain [5.3]",
+          "Indian taxes funded British pensions & wars, sparking 1905–14 Swadeshi boycotts [5.4–5.5]"
+        ]
+      },
       "enquiry_question": "How and why do historians disagree fiercely over the legacy of the British Empire?",
       "workbook_stages": [
         {

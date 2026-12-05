@@ -54,6 +54,7 @@ const CALIBRATED_STAGE_UNITS = new Set([
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_elizabethan_england',
+  'aqa_norman_england',
   'gcse_cold_war',
   'cme_new',
   'cold_war',
@@ -110,6 +111,7 @@ const UNIT_COHORT_CONFIG = {
   aqa_cold_war: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   aqa_health_people: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
   aqa_elizabethan_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  aqa_norman_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
 };
 
 const DEMONYM_AND_BROAD_EQUIVALENTS = {
@@ -180,8 +182,8 @@ function normalizeQuotes(s) {
   return String(s || '')
     .replace(/[‘’`]/g, "'")
     .replace(/[“”]/g, '"')
-    .replace(/&rsquo;|&lsquo;/g, "'")
-    .replace(/&rdquo;|&ldquo;/g, '"')
+    .replace(/&rsquo;|&lsquo;|&#0*39;|&apos;/g, "'")
+    .replace(/&rdquo;|&ldquo;|&quot;/g, '"')
     .replace(/&amp;/g, '&')
     .replace(/&ndash;/g, '–')
     .replace(/&mdash;/g, '—')
