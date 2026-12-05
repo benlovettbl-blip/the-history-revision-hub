@@ -454,10 +454,28 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
   fs.mkdirSync(HASH_DIR, { recursive: true });
   fs.mkdirSync(BEAT_WAV_CACHE_DIR, { recursive: true });
 
+  const outJsonPath = path.join(ROOT, 'public', 'data', 'quick_story_cinema', `${unitId}.json`);
+  const prevCompiled = fs.existsSync(outJsonPath) ? JSON.parse(fs.readFileSync(outJsonPath, 'utf8')) : null;
+  const unitHashFile = path.join(HASH_DIR, `${unitId}.json`);
+  const prevUnitHashes = fs.existsSync(unitHashFile) ? JSON.parse(fs.readFileSync(unitHashFile, 'utf8')) : {};
+
   const missingJobs = [];
   const seenHashes = new Set();
 
   for (const lesson of spec.lessons) {
+    const numStr = String(lesson.num).padStart(2, '0');
+    const outMp3Disk = path.join(ROOT, 'public', 'audio', 'visual_sheets', unitId, `l${numStr}_cinema.mp3`);
+    const lessonBeatSig = lesson.beats.map((b) => beatHashKey(b)).join(',');
+    const prevCompiledLesson = prevCompiled?.lessons?.find((l) => l.lessonId === lesson.lessonId);
+    const canReuseLessonAudio =
+      prevUnitHashes[lesson.lessonId] === lessonBeatSig &&
+      prevCompiledLesson &&
+      Array.isArray(prevCompiledLesson.beats) &&
+      prevCompiledLesson.beats.length === lesson.beats.length &&
+      fs.existsSync(outMp3Disk) &&
+      fs.statSync(outMp3Disk).size > 8000;
+    if (canReuseLessonAudio) continue;
+
     lesson.beats.forEach((b, idx) => {
       const hash = sha256_18(`${b.voiceKey}|${b.style}|${speechSourceOf(b)}`);
       const cachedWav = path.join(BEAT_WAV_CACHE_DIR, `${hash}.wav`);
@@ -490,10 +508,6 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
     ]);
   }
 
-  const outJsonPath = path.join(ROOT, 'public', 'data', 'quick_story_cinema', `${unitId}.json`);
-  const prevCompiled = fs.existsSync(outJsonPath) ? JSON.parse(fs.readFileSync(outJsonPath, 'utf8')) : null;
-  const unitHashFile = path.join(HASH_DIR, `${unitId}.json`);
-  const prevUnitHashes = fs.existsSync(unitHashFile) ? JSON.parse(fs.readFileSync(unitHashFile, 'utf8')) : {};
   const nextUnitHashes = {};
 
   let rebuiltCount = 0;
