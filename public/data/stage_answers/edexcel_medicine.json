@@ -270,7 +270,7 @@
           },
           {
             "hint": "Revered fixed dogma",
-            "bullet": "Medieval faculties treated Hippocratic manuals as infallible authority → ironically discouraged fresh clinical testing"
+            "bullet": "Medieval faculties treated Galenic manuals as infallible authority → ironically discouraged fresh clinical testing"
           }
         ],
         "stems": [
@@ -309,7 +309,7 @@
         "context": [
           {
             "hint": "Twin classical backing",
-            "bullet": "Endorsed by both Hippocrates and Galen with Church approval → carried unchallenged intellectual prestige across Christendom"
+            "bullet": "Endorsed by classical tradition and Galen with Church approval → carried unchallenged intellectual prestige across Christendom"
           },
           {
             "hint": "Unfalsifiable flexibility",
@@ -348,7 +348,7 @@
           },
           {
             "hint": "Active intervention shift",
-            "bullet": "Replaced passive Hippocratic rest with active rebalancing → justified prescriptive diets, bleeding, and purges"
+            "bullet": "Used diet, bleeding, and purges for active rebalancing → justified prescriptive diets, bleeding, and purges"
           }
         ],
         "context": [
@@ -364,7 +364,7 @@
         "stems": [
           {
             "badge": "ACTIVE REBALANCING",
-            "stem": "Expanding Hippocratic ideas into active intervention, Galen's ____________ taught that a cold, wet chill required ____________."
+            "stem": "Expanding classical ideas into active intervention, Galen's ____________ taught that a cold, wet chill required ____________."
           },
           {
             "badge": "PRACTICAL REMEDIES",
@@ -375,7 +375,7 @@
             "stem": "Because Roman law barred human dissection, Galen cut ____________ instead, bequeathing ____________ that Church universities forbade questioning."
           }
         ],
-        "watch_out": "Hippocrates developed the Four Humours, whereas Galen added the Theory of Opposites—do not credit Hippocrates with the contraries-cure-contraries rule.",
+        "watch_out": "Galen developed the Theory of Opposites to treat excess humours actively—link cold, wet chills directly to hot remedies like pepper or wine.",
         "prose_hash": "7f6ce5e2b7",
         "prose_fp": "0abaf1cd",
         "question_hash": "92457b7eec"
@@ -4016,7 +4016,7 @@
           },
           {
             "hint": "1945 Labour landslide",
-            "bullet": "Voters elected Clement Attlee’s Labour government in 1945 → delivered a decisive mandate to enact Beveridge"
+            "bullet": "Voters elected Clement Attlee’s Labour government in 1945 → delivered a decisive mandate to establish the NHS"
           }
         ],
         "stems": [
@@ -4103,8 +4103,8 @@
             "bullet": "Modern chemotherapy, immunotherapy, and patented pharmaceuticals cost thousands per patient → far exceed 1948 penicillin budgets"
           },
           {
-            "hint": "1948 Beveridge miscalculation",
-            "bullet": "Beveridge predicted better health would shrink NHS spending → instead new treatments multiplied patient demand"
+            "hint": "1948 NHS cost assumption",
+            "bullet": "Early planners predicted better health would shrink NHS spending → instead new treatments multiplied patient demand"
           }
         ],
         "stems": [
@@ -4121,7 +4121,7 @@
             "stem": "Funding ever-pricier pharmaceuticals and scans while preserving Bevan’s ____________ principle creates relentless financial strain."
           }
         ],
-        "watch_out": "Beveridge originally predicted NHS costs would fall as Britain grew healthier—in reality, higher life expectancy and high-tech treatments made demand rise continuously.",
+        "watch_out": "Early planners originally predicted NHS costs would fall as Britain grew healthier. Instead, higher life expectancy and high-tech treatments made demand rise continuously.",
         "prose_hash": "cbde071917",
         "prose_fp": "2bac1495",
         "question_hash": "e081030344"
@@ -5380,7 +5380,7 @@
         "context": [
           {
             "hint": "Volunteer motor funding",
-            "bullet": "Red Cross newspaper appeals funded hundreds of motor ambulances often driven by FANY women volunteers → expanded rear transport"
+            "bullet": "Red Cross newspaper appeals funded hundreds of motor ambulances driven by trained RAMC and volunteer ambulance drivers → expanded rear transport"
           },
           {
             "hint": "Continued horse-wagon need",
