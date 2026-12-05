@@ -3,620 +3,1381 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Key Topic 1.3 • Lesson 3: How Did the Berlin Crisis Produce Two Germanys &amp; Two Nuclear Alliances? | The History Revision Hub</title>
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
+  <title>Key Topic 1.3 • Lesson 3: The Berlin Crisis, NATO, Arms Race &amp; Warsaw Pact | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
   <style>
     @page { size: A4 landscape; margin: 0; }
-    :root { --paper: #fcfbf7; --ink: #0f172a; --muted: #475569; --border: #cbd5e1; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      background: #0b1120;
-      color: var(--ink);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      width: 100%; height: 100dvh;
+      background: #050811; color: #f8fafc;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow: hidden;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
-    body {
-      width: 100vw; height: 100vh; overflow: hidden;
-      display: flex; align-items: center; justify-content: center; padding: 0;
+
+    /* 1. FRONT COVER (Clean Hook • Zero Mark Tariff) */
+    .cover-screen {
+      position: fixed; inset: 0; z-index: 50;
+      background: radial-gradient(circle at 15% 20%, #172554 0%, #050811 70%);
+      display: grid; grid-template-columns: 1fr 1.05fr;
+      padding: clamp(20px, 3.6vw, 48px) clamp(24px, 4.5vw, 60px);
+      gap: clamp(24px, 3.6vw, 48px); align-items: center;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
     }
-    .mat-container {
-      width: 1123px; height: 794px; flex-shrink: 0;
-      transform-origin: center center;
-      background: var(--paper); border-radius: 10px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-      padding: 12px 18px 10px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      gap: 6px; position: relative; overflow: hidden; border: 2px solid #e2e8f0;
+    body:not([data-view="cover"]) .cover-screen { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    .cover-left { display: flex; flex-direction: column; gap: 18px; max-width: 610px; }
+    .cover-pills { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pill-gold {
+      background: #f59e0b; color: #0f172a; font-size: 11.5px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.06em; padding: 5px 12px; border-radius: 999px;
     }
-    .sheet-header {
+    .pill-blue {
+      background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid rgba(125, 211, 252, 0.35);
+      font-size: 11.5px; font-weight: 800; padding: 5px 12px; border-radius: 999px;
+    }
+    .cover-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(26px, 3.3vw, 44px); font-weight: 700; line-height: 1.14; color: #ffffff;
+    }
+    .detective-hook {
+      background: rgba(15, 23, 42, 0.78); border-left: 4px solid #f59e0b;
+      border-radius: 0 12px 12px 0; padding: 14px 18px;
+      font-size: clamp(14px, 1.22vw, 16px); line-height: 1.48; color: #e2e8f0; font-weight: 500;
+    }
+    .detective-hook strong { color: #fde68a; font-weight: 800; }
+
+    .cover-actions { display: flex; align-items: center; gap: 12px; margin-top: 2px; flex-wrap: wrap; }
+    .btn-play-hero {
+      background: linear-gradient(135deg, #f59e0b, #ea580c); color: #0f172a;
+      border: 2px solid #fde68a; border-radius: 14px; padding: 14px 28px;
+      font-family: inherit; font-size: 17px; font-weight: 900; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 10px;
+      box-shadow: 0 14px 34px rgba(245, 158, 11, 0.34); transition: transform 0.16s ease;
+    }
+    .btn-play-hero:hover { transform: translateY(-2px) scale(1.01); }
+    .btn-see-all {
+      background: transparent; color: #cbd5e1; border: 1.5px solid rgba(148, 163, 184, 0.38);
+      border-radius: 12px; padding: 13px 18px; font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer;
+    }
+    .btn-see-all:hover { background: rgba(255, 255, 255, 0.08); color: #ffffff; }
+
+    .edexcel-source-card {
+      background: #fcfbf7; color: #0f172a; border-radius: 16px; overflow: hidden;
+      border: 2.5px solid #cbd5e1; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      display: flex; flex-direction: column; max-height: 80vh;
+    }
+    .edexcel-provenance {
+      padding: 13px 18px; background: #f8fafc; border-bottom: 2px solid #0f172a;
+      font-family: 'Lora', Georgia, serif; font-size: 13.8px; line-height: 1.42; color: #0f172a;
+    }
+    .edexcel-provenance strong { font-family: 'Inter', sans-serif; font-weight: 900; }
+    .edexcel-photo-stage {
+      position: relative; height: min(54vh, 430px); background: #0b1120;
+      display: flex; align-items: center; justify-content: center; overflow: hidden;
+    }
+    .edexcel-photo-stage .bg-blur {
+      position: absolute; inset: -16px; width: calc(100% + 32px); height: calc(100% + 32px);
+      object-fit: cover; filter: blur(14px) brightness(0.38);
+    }
+    .edexcel-photo-stage img.fg {
+      position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; padding: 8px;
+    }
+
+    /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
+    .story-shell {
+      position: fixed; inset: 0;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto auto;
+      background: #050811;
+      padding: 10px 20px 14px;
+      gap: 10px;
+    }
+    body[data-view="cover"] .story-shell,
+    body[data-view="sheet"] .story-shell { display: none; }
+
+    .story-topbar {
+      max-width: 1320px; width: 100%; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .tb-btn {
+      background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
+      padding: 5px 13px; font-family: inherit; font-size: 12px; font-weight: 700;
+      cursor: pointer; text-decoration: none; white-space: nowrap; transition: all 0.16s ease;
+    }
+    .tb-btn:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; }
+    .tb-title {
+      font-family: 'Lora', Georgia, serif; font-size: 14.5px; font-weight: 700; color: #e2e8f0;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+
+    .vertical-split-workspace {
+      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-rows: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .top-visual-half {
+      background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
+      border: 1.5px solid #1e293b; border-radius: 16px;
+      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+      min-height: 0; overflow: hidden; position: relative;
+    }
+    .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
+    .k-badge {
+      background: rgba(245, 158, 11, 0.16); border: 1.5px solid #f59e0b; color: #fde68a;
+      font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em;
+      padding: 4px 12px; border-radius: 999px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .k-date {
+      background: #1e293b; border: 1px solid #475569; color: #7dd3fc;
+      font-size: 12.5px; font-weight: 800; padding: 4px 12px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;
+    }
+    .tv-canvas {
+      flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;
+    }
+
+    .big-num {
+      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+    }
+    .k-step-reveal {
+      opacity: 0.22; transform: translateY(5px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
+
+    .sg-stack {
+      display: flex; flex-direction: column; align-items: stretch; justify-content: center;
+      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+    }
+    .sg-card {
+      border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
+      text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .sg-kicker { font-size: clamp(12px, 1.5vh, 13.5px); font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sg-title { font-size: clamp(20px, 2.9vh, 28px); font-weight: 900; color: #ffffff; line-height: 1.15; }
+    .sg-sub { font-size: clamp(15px, 1.95vh, 18.5px); font-weight: 500; line-height: 1.35; }
+    .sg-em { color: #ffffff; font-weight: 800; }
+    .sg-connector { text-align: center; font-size: clamp(18px, 2.5vh, 24px); font-weight: 900; line-height: 1; align-self: center; }
+    .sg-action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
+    .sg-action-tile { border-radius: 13px; padding: clamp(12px, 1.9vh, 18px) 14px; }
+    .sg-action-title { font-size: clamp(16px, 2.2vh, 21px); font-weight: 900; color: #ffffff; line-height: 1.18; margin-top: 4px; }
+    .sg-action-sub { font-size: clamp(13.5px, 1.7vh, 16px); margin-top: 4px; }
+    .sg-tri-card {
+      border-radius: 13px; padding: clamp(12px, 1.8vh, 18px) clamp(14px, 1.8vw, 22px);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      background: #0f172a; color: #ffffff; padding: 8px 15px;
-      border-radius: 8px; border-bottom: 4px solid #f59e0b; flex-shrink: 0;
     }
-    .header-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-    .eyebrow-row {
-      display: flex; align-items: center; gap: 8px;
-      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+    .sg-tri-title { font-size: clamp(17px, 2.3vh, 22px); font-weight: 900; color: #ffffff; line-height: 1.15; margin-top: 3px; }
+    .sg-tri-stat { font-size: clamp(15.5px, 2.1vh, 21px); font-weight: 900; flex-shrink: 0; letter-spacing: -0.02em; text-align: right; max-width: 155px; line-height: 1.15; }
+    .sg-hero-sub { font-size: clamp(15.5px, 2vh, 19px); font-weight: 600; color: #cbd5e1; margin-top: -2px; }
+    .sg-bullets {
+      margin-top: 8px; padding: 0; list-style: none;
+      display: flex; flex-direction: column; gap: 8px; text-align: left; width: 100%;
     }
-    .pill-kt { background: #f59e0b; color: #0f172a; padding: 2px 8px; border-radius: 4px; }
-    .pill-dates {
-      background: rgba(56, 189, 248, 0.2); color: #7dd3fc;
-      border: 1px solid rgba(125, 211, 252, 0.4); padding: 2px 8px; border-radius: 4px;
+    .sg-card .sg-bullets {
+      width: fit-content; max-width: 100%; margin: 10px auto 0;
     }
-    .eyebrow-brand { color: #cbd5e1; font-weight: 700; }
-    .sheet-title {
-      font-family: 'Lora', Georgia, serif; font-size: 19.5px; font-weight: 700;
-      line-height: 1.18; color: #ffffff;
+    .sg-bullet-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: clamp(15.5px, 2vh, 18.5px); line-height: 1.38; color: #e2e8f0; font-weight: 500;
     }
-    .header-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
-    .action-btn {
-      border: 1px solid rgba(255, 255, 255, 0.25); background: #1e293b; color: #f8fafc;
-      font-family: inherit; font-size: 11.5px; font-weight: 800; padding: 6px 12px;
-      border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
-      transition: all 0.15s ease;
+    .sg-bullet-dot {
+      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 0.44em;
     }
-    .action-btn:hover { background: #0284c7; border-color: #7dd3fc; }
-    .action-btn.primary-listen { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: #7dd3fc; }
-    .action-btn.speaking { background: #d97706; border-color: #fde68a; color: #ffffff; }
-    .action-btn.stop-btn {
-      background: rgba(239, 68, 68, 0.2); border-color: rgba(248, 113, 113, 0.5);
-      color: #fca5a5; padding: 6px 9px; display: none;
+    .sg-strip-row {
+      border-radius: 13px; padding: clamp(12px, 1.8vh, 18px) clamp(16px, 2vw, 24px);
+      text-align: left; display: flex; flex-direction: column; gap: 4px;
     }
-    .story-rows {
-      flex: 1; min-height: 0; display: flex; flex-direction: column;
-      justify-content: space-between; gap: 0;
+    .sg-strip-title { font-size: clamp(18px, 2.5vh, 24px); font-weight: 900; color: #ffffff; line-height: 1.15; }
+
+    .bottom-photo-half {
+      background: #070b14; border: 1.5px solid #334155; border-radius: 16px;
+      position: relative; overflow: hidden; min-height: 0;
+      display: flex; flex-direction: column; padding: 0;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
     }
-    .story-row {
-      flex: 1; min-height: 0; display: grid;
-      grid-template-columns: 1fr 72px 1fr 72px 1fr; align-items: stretch;
+    .photo-stage-header {
+      padding: 7px 14px; background: rgba(9, 14, 28, 0.94);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-shrink: 0; z-index: 5;
     }
-    .arrow-col {
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      gap: 4px; padding: 0 2px;
+    .ps-tag {
+      font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em;
+      color: #fbbf24; white-space: nowrap; flex-shrink: 0;
     }
-    .arrow-pill {
-      font-size: 8.3px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em;
-      color: #0f172a; background: #e2e8f0; border: 1.5px solid #94a3b8;
-      padding: 3px 5px; border-radius: 5px; text-align: center; line-height: 1.15;
-      transition: all 0.2s ease;
+    .ps-meta {
+      font-size: 11px; font-weight: 600; color: #cbd5e1;
+      display: flex; align-items: center; justify-content: flex-end; gap: 5px; min-width: 0;
     }
-    .arrow-pill.active-bridge, .row-turn-badge.active-bridge {
-      background: #f59e0b !important; color: #0f172a !important;
-      border-color: #b45309 !important; transform: scale(1.07);
-      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+    .ps-meta-txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .ps-lic {
+      flex-shrink: 0; white-space: nowrap; font-size: 10px; font-weight: 700;
+      color: #94a3b8; opacity: 0.88;
     }
-    .arrow-svg { width: 28px; height: 18px; }
-    .row-turn-connector {
-      height: 22px; flex: 0 0 22px; position: relative;
+    .photo-stage-body {
+      flex: 1; min-height: 0; position: relative; overflow: hidden;
       display: flex; align-items: center; justify-content: center;
     }
-    .row-turn-svg { width: 100%; height: 22px; display: block; }
-    .row-turn-badge {
-      position: absolute; background: #fef3c7; color: #92400e; border: 1.5px solid #d97706;
-      font-size: 8.8px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
-      padding: 1.5px 10px; border-radius: 999px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08); transition: all 0.2s ease;
+    .photo-stage-body .bg-blur {
+      position: absolute; inset: -18px; width: calc(100% + 36px); height: calc(100% + 36px);
+      object-fit: cover; filter: blur(18px) brightness(0.32); pointer-events: none;
     }
-    .story-card {
-      background: #ffffff; border: 2px solid #cbd5e1; border-top-width: 5px;
-      border-radius: 9px; display: flex; flex-direction: column; overflow: hidden;
-      cursor: pointer; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
-      transition: box-shadow 0.18s ease, outline 0.18s ease, border-color 0.18s ease;
+    .photo-stage-body img.fg {
+      position: absolute; z-index: 1;
+      max-width: 96%; max-height: 94%; width: auto; height: auto;
+      object-fit: contain; will-change: transform, opacity;
+      transform-origin: 50% 50%;
+      opacity: 0;
+      transition: opacity 0.28s ease-out;
+      pointer-events: none;
+      border-radius: 4px;
     }
-    .story-card:hover { border-color: #94a3b8; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1); }
-    .story-card.active-reading, .takeaway-box.active-reading {
-      outline: 3.5px solid #f59e0b; box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.25);
+    .photo-stage-body img.fg.is-active { opacity: 1; z-index: 2; transition: opacity 0.55s ease-in; }
+    .photo-triptych {
+      position: absolute; inset: 0; z-index: 3;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 12px;
+      background: #070b14; opacity: 0; pointer-events: none;
+      transition: opacity 0.5s ease;
     }
-    .card-c1 { border-top-color: #0284c7; --accent: #0369a1; --accent-soft: #e0f2fe; }
-    .card-c2 { border-top-color: #d97706; --accent: #b45309; --accent-soft: #fef3c7; }
-    .card-c3 { border-top-color: #dc2626; --accent: #b91c1c; --accent-soft: #fee2e2; }
-    .card-c4 { border-top-color: #7c3aed; --accent: #6d28d9; --accent-soft: #ede9fe; }
-    .card-c5 { border-top-color: #0d9488; --accent: #0f766e; --accent-soft: #ccfbf1; }
-    .card-outcome {
-      border-color: #1e3a8a; border-top-width: 5px; border-top-color: #1e3a8a;
-      background: #f8fafc; --accent: #1e3a8a; --accent-soft: #dbeafe;
+    .photo-triptych.is-visible { opacity: 1; pointer-events: auto; }
+    .triptych-pane {
+      display: flex; flex-direction: column; min-width: 0; min-height: 0;
+      border-radius: 12px; overflow: hidden; background: #0b1120;
+      border: 2px solid #334155;
     }
-    .card-top {
-      display: flex; flex-direction: column; gap: 3px; padding: 5px 9px 5px;
-      background: #f8fafc; border-bottom: 1px solid #e2e8f0; flex-shrink: 0;
+    .triptych-head {
+      padding: 8px 10px; background: rgba(9, 14, 28, 0.94);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex; flex-direction: column; gap: 1px; flex-shrink: 0;
     }
-    .card-outcome .card-top { background: #eff6ff; border-bottom-color: #bfdbfe; }
-    .card-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-    .step-badge {
-      height: 18px; padding: 0 6px; border-radius: 4px; background: var(--accent); color: #ffffff;
-      font-size: 9.2px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
-      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    .triptych-label { font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; }
+    .triptych-sub { font-size: 12px; font-weight: 600; color: #e2e8f0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .triptych-img-wrap { flex: 1; min-height: 0; overflow: hidden; position: relative; }
+    .triptych-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-caption-pill {
+      position: absolute; bottom: 10px; left: 12px; right: 12px; z-index: 4;
+      width: fit-content; max-width: calc(100% - 24px); margin-left: auto;
+      background: rgba(5, 8, 17, 0.88); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 12px;
+      padding: 6px 13px;
+      pointer-events: none;
     }
-    .step-badge.outcome-badge { background: #1e3a8a; color: #fde68a; }
-    .card-top-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
-    .step-date {
-      font-size: 9.4px; font-weight: 800; background: var(--accent-soft); color: var(--accent);
-      padding: 1.5px 7px; border-radius: 999px; white-space: nowrap;
+    .photo-caption-text {
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+      font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
-    .card-speak-btn {
-      width: 19px; height: 19px; border-radius: 4px; border: 1px solid #cbd5e1;
-      background: #ffffff; color: #334155; font-size: 10px; cursor: pointer;
-      display: inline-flex; align-items: center; justify-content: center; transition: all 0.15s ease;
+
+    .hrh-cinema-matte {
+      height: 58px; overflow: hidden; padding: 2px 20px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      transition: opacity 0.18s ease;
     }
-    .card-speak-btn:hover, .card-speak-btn.playing {
-      background: #f59e0b; border-color: #d97706; color: #0f172a;
+    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    .hrh-cinema-caption {
+      max-width: min(880px, 94vw);
+      font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
     }
-    .step-heading {
-      font-size: 12.6px; font-weight: 900; color: #0f172a; line-height: 1.18; white-space: nowrap;
+    .hrh-speaker-tag {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.06em; margin-right: 9px; vertical-align: middle;
     }
-    .card-visual {
-      height: 112px; background: #0f172a; position: relative; overflow: hidden;
-      flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+    .hrh-speaker-a { color: #fbbf24; }
+    .hrh-speaker-b { color: #38bdf8; }
+
+    .hrh-cinema-bar-wrap { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .hrh-cinema-bar {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14); padding: 6px 11px; border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7); max-width: 96vw; flex-wrap: wrap; justify-content: center;
     }
-    .card-visual.light-matte { background: #f8fafc; padding: 3px; }
-    .card-visual .bg-blur {
-      position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
-      object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
+    .hrh-cbtn {
+      background: transparent; color: #e2e8f0; border: 1px solid transparent;
+      padding: 6px 13px; border-radius: 999px; font-family: inherit; font-size: 0.78rem; font-weight: 600;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      white-space: nowrap; transition: all 0.16s ease;
     }
-    .card-visual img.archival-contain {
-      position: relative; z-index: 1; max-width: 100%; max-height: 100%;
-      width: auto; height: 100%; object-fit: contain; display: block;
+    .hrh-cbtn:hover { background: rgba(255, 255, 255, 0.08); color: #ffffff; }
+    .hrh-cbtn-primary { background: #f8fafc; color: #050811; font-weight: 800; }
+    .hrh-cbtn-primary:hover { background: #fde68a; color: #050811; }
+    .hrh-cbtn.is-on { background: rgba(251, 191, 36, 0.2); color: #fde68a; border-color: rgba(251, 191, 36, 0.45); }
+
+    .hrh-beat-dots { display: inline-flex; align-items: center; gap: 6px; padding: 0 6px; }
+    .hrh-beat-dot {
+      width: 7px; height: 7px; border-radius: 999px; border: none; padding: 0;
+      background: rgba(255, 255, 255, 0.28); cursor: pointer; transition: all 0.2s ease;
     }
-    .card-visual img.archival-landscape {
-      width: 100%; height: 100%; object-fit: cover; display: block;
+    .hrh-beat-dot:hover { background: rgba(255, 255, 255, 0.65); }
+    .hrh-beat-dot.is-active { width: 22px; background: #fbbf24; }
+
+    .end-choice-pills {
+      display: none; align-items: center; justify-content: center; flex-wrap: wrap; gap: 7px;
+      background: rgba(15, 23, 42, 0.92); border: 1px solid rgba(251, 191, 36, 0.45);
+      padding: 6px 10px; border-radius: 18px; max-width: 96vw;
     }
-    .stat-strip {
-      background: #f1f5f9; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0;
-      color: #0f172a; font-size: 9.6px; font-weight: 800; padding: 2.5px 9px;
-      display: flex; align-items: center; gap: 5px; flex-shrink: 0; letter-spacing: 0.01em;
-      white-space: nowrap; overflow: hidden;
+    .end-choice-pills.is-visible { display: inline-flex; }
+    .ec-btn {
+      border-radius: 999px; padding: 6px 13px; font-family: inherit; font-size: 0.78rem; font-weight: 800;
+      cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.06); color: #f8fafc; white-space: nowrap;
     }
-    .stat-dot { width: 6.5px; height: 6.5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
-    .partition-visual {
-      background: #f8fafc; display: grid; grid-template-columns: 82px 1fr;
-      align-items: center; padding: 4px 8px; gap: 8px;
+    .ec-btn.rec { background: linear-gradient(135deg, #f59e0b, #ea580c); color: #050811; border-color: #fde68a; }
+
+    .hrh-cinema-loupe {
+      position: fixed; width: 180px; height: 180px; border-radius: 50%;
+      border: 2px solid rgba(251, 191, 36, 0.85);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), inset 0 0 18px rgba(0, 0, 0, 0.4);
+      pointer-events: none; background-repeat: no-repeat; z-index: 30; display: none;
     }
-    .partition-visual img {
-      width: 78px; height: 104px; object-fit: contain; background: #ffffff;
-      border: 1px solid #cbd5e1; border-radius: 4px;
+
+    /* 3. ALL 6 CARDS PRINT & FILL-THE-BLANKS REVISION SHEET */
+    .overview-wrap {
+      position: fixed; inset: 0; background: #050811;
+      display: none; align-items: center; justify-content: center;
     }
-    .partition-bars { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-    .p-bar-title { font-size: 8.8px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e; }
-    .split-track {
-      display: flex; height: 21px; border-radius: 5px; overflow: hidden;
-      border: 1.5px solid #0f172a; font-size: 9.2px; font-weight: 900; white-space: nowrap;
+    body[data-view="sheet"] .overview-wrap { display: flex; }
+    .mat-container {
+      width: 1123px; height: 794px; flex-shrink: 0; transform-origin: center center;
+      background: #fcfbf7; color: #0f172a; border-radius: 10px;
+      padding: 12px 18px 10px; display: flex; flex-direction: column; justify-content: space-between;
+      gap: 8px; border: 2px solid #e2e8f0; box-shadow: 0 20px 50px rgba(0,0,0,0.65);
     }
-    .split-jewish {
-      background: #ea580c; color: #ffffff; display: flex; align-items: center; justify-content: center; padding: 0 3px;
+    .mat-hdr {
+      background: #0f172a; color: #ffffff; padding: 8px 14px; border-radius: 8px;
+      border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between;
     }
-    .split-arab {
-      background: repeating-linear-gradient(-45deg, #fef08a, #fef08a 5px, #fde047 5px, #fde047 10px);
-      color: #0f172a; display: flex; align-items: center; justify-content: center;
-      border-left: 1.5px solid #0f172a; padding: 0 3px;
+    .mat-hdr h2 { font-family: 'Lora', Georgia, serif; font-size: 17px; }
+    .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
+    .m-card {
+      background: #ffffff; border: 1.5px solid #cbd5e1; border-top: 4px solid #0284c7; border-radius: 8px;
+      overflow: hidden; display: flex; flex-direction: column; cursor: pointer;
     }
-    .p-legend { font-size: 9.3px; line-height: 1.24; color: #1e293b; font-weight: 600; }
-    .card-body { padding: 6px 9px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
-    .story-text { font-size: 11.7px; line-height: 1.35; color: #1e293b; font-weight: 500; }
-    .story-text strong {
-      color: #0f172a; font-weight: 800; background: #fef9c3; padding: 0 1.5px; border-radius: 2px;
+    .m-card:nth-child(2) { border-top-color: #d97706; }
+    .m-card:nth-child(3) { border-top-color: #dc2626; }
+    .m-card:nth-child(4) { border-top-color: #7c3aed; }
+    .m-card:nth-child(5) { border-top-color: #0d9488; }
+    .m-card:nth-child(6) { border-top-color: #1e3a8a; }
+    .m-vis-strip { height: 112px; display: grid; grid-template-columns: 0.92fr 1.08fr; border-bottom: 1px solid #e2e8f0; }
+    .m-stat { background: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px; text-align: center; border-right: 1px solid #e2e8f0; }
+    .m-stat .num { font-size: 13.5px; font-weight: 900; color: #0f172a; line-height: 1.15; }
+    .m-stat .lbl { font-size: 9px; font-weight: 700; color: #475569; margin-top: 4px; line-height: 1.2; }
+    .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 3px; }
+    .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .m-body { padding: 8px 10px; font-size: 11.4px; line-height: 1.38; color: #1e293b; flex: 1; }
+    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0 2px; border-radius: 2px; }
+    body.qs-blanks-active .qs-blank {
+      background: #fef3c7 !important; color: #92400e !important; border: 1.5px dashed #d97706;
+      border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer;
     }
-    .bottom-strip { display: grid; grid-template-columns: 1.12fr 1.38fr; gap: 12px; flex-shrink: 0; }
-    .takeaway-box {
-      background: #eff6ff; border: 2px solid #1e3a8a; border-left-width: 6px; border-radius: 8px;
-      padding: 6px 11px; display: flex; flex-direction: column; justify-content: center; gap: 2px;
-      cursor: pointer; transition: outline 0.18s ease, box-shadow 0.18s ease;
+    body.qs-blanks-active .qs-blank.is-rev {
+      background: #dcfce7 !important; color: #166534 !important; border: 1.5px solid #16a34a;
     }
-    .strip-label { font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; color: #1e3a8a; }
-    .takeaway-text { font-size: 11.6px; line-height: 1.32; font-weight: 700; color: #0f172a; }
-    .vocab-box {
-      background: #ffffff; border: 2px solid #cbd5e1; border-radius: 8px; padding: 6px 10px;
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: center;
+    .mat-bot {
+      background: #eff6ff; border: 1.5px solid #1e3a8a; border-left-width: 5px; border-radius: 8px;
+      padding: 7px 12px; font-size: 11.5px; font-weight: 700; color: #0f172a;
     }
-    .vocab-item { border-left: 3px solid #f59e0b; padding-left: 7px; font-size: 10.3px; line-height: 1.24; color: #334155; }
-    .vocab-item strong { display: block; font-size: 11px; font-weight: 900; color: #0f172a; margin-bottom: 1px; }
-    .sheet-footer {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 8.6px; color: #64748b; font-weight: 600; padding: 0 2px; flex-shrink: 0;
+
+    /* Quick Check Modal */
+    .qc-modal {
+      position: fixed; inset: 0; z-index: 80; background: rgba(5, 8, 17, 0.86);
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .qc-modal.is-open { display: flex; }
+    .qc-box {
+      width: 620px; max-width: 100%; background: #0f172a; color: #f8fafc; border-radius: 16px;
+      border: 1.5px solid rgba(251, 191, 36, 0.45); overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,0.85);
+    }
+    .qc-hdr { background: #090d16; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .qc-body { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .qc-q { font-size: 1rem; font-weight: 700; line-height: 1.4; }
+    .qc-opt {
+      text-align: left; font-family: inherit; font-size: 0.86rem; font-weight: 600;
+      padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.04); color: #e2e8f0; cursor: pointer; width: 100%;
+    }
+    .qc-opt:hover:not(:disabled) { border-color: #fbbf24; background: rgba(251, 191, 36, 0.08); }
+    .qc-opt.right { background: rgba(22, 163, 74, 0.22); border-color: #22c55e; color: #dcfce7; }
+    .qc-opt.wrong { background: rgba(220, 38, 38, 0.22); border-color: #ef4444; color: #fee2e2; }
+    .qc-fb { display: none; padding: 10px 13px; border-radius: 9px; background: rgba(255,255,255,0.06); font-size: 0.83rem; line-height: 1.45; color: #fde68a; }
+    .qc-fb.show { display: block; }
+
+    @media (max-width: 900px), (orientation: portrait) {
+      .cover-screen {
+        grid-template-columns: 1fr;
+        align-items: start; align-content: start;
+        overflow-y: auto;
+        padding: 16px 16px 24px; gap: 14px;
+      }
+      .cover-left { gap: 12px; }
+      .edexcel-source-card { max-height: none; }
+      .edexcel-photo-stage { height: min(36vh, 260px); }
+      .story-shell { padding: 8px 10px 10px; gap: 7px; }
+      .tb-title { display: none; }
+      .vertical-split-workspace {
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.92fr 1.08fr;
+        gap: 8px;
+      }
+      .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
+      .k-badge { font-size: 10px; padding: 3px 9px; }
+      .k-date { font-size: 10px; padding: 3px 9px; }
+      .tv-canvas { overflow: hidden; justify-content: center; }
+      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .sg-stack { gap: 4px; }
+      .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
+      .sg-kicker { font-size: 9.5px; }
+      .sg-title { font-size: 14.5px; }
+      .sg-sub { font-size: 11.5px; line-height: 1.25; }
+      .sg-action-grid { gap: 7px; }
+      .sg-action-tile { padding: 7px 8px; border-radius: 10px; }
+      .sg-action-title { font-size: 12.5px; }
+      .sg-action-sub { font-size: 10.5px; }
+      .sg-tri-card { padding: 5px 8px; border-radius: 9px; gap: 6px; }
+      .sg-tri-card .sg-kicker { font-size: 9px; }
+      .sg-tri-title { font-size: 13px; line-height: 1.12; }
+      .sg-tri-card .sg-sub { font-size: 10.5px; line-height: 1.15; }
+      .sg-tri-stat { font-size: 11px; max-width: 110px; }
+      .sg-hero-sub { font-size: 11.5px; }
+      .sg-bullets { margin-top: 4px; gap: 3px; }
+      .sg-bullet-item { font-size: 11.5px; line-height: 1.22; gap: 5px; }
+      .sg-bullet-dot { width: 5px; height: 5px; margin-top: 0.42em; }
+      .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
+      .sg-strip-title { font-size: 13px; }
+      .photo-triptych { gap: 6px; padding: 6px; }
+      .triptych-head { padding: 5px 6px; }
+      .triptych-label { font-size: 9.5px; }
+      .triptych-sub { font-size: 10px; }
+      .photo-stage-header { padding: 5px 10px; gap: 6px; }
+      .ps-tag { font-size: 9.5px; }
+      .ps-meta { font-size: 10px; }
+      .hrh-cinema-matte { height: auto; min-height: 44px; max-height: 72px; padding: 2px 10px; }
+      .hrh-cinema-caption { font-size: 0.80rem; line-height: 1.26; }
+      .hrh-cbtn { padding: 5px 10px; font-size: 0.72rem; }
+      .end-choice-pills { padding: 4px 7px; gap: 5px; }
+      .ec-btn { padding: 4px 8px; font-size: 0.68rem; }
     }
     @media print {
-      html, body { background: #ffffff; width: auto; height: auto; overflow: visible; padding: 0; display: block; }
-      .mat-container {
-        transform: none !important; box-shadow: none; border: none; border-radius: 0;
-        background: #ffffff; width: 297mm; height: 210mm;
-      }
-      .sheet-header {
-        background: #ffffff !important; color: #0f172a !important;
-        border: 2px solid #0f172a !important; border-bottom: 4px solid #0f172a !important;
-      }
-      .sheet-title { color: #0f172a !important; }
-      .pill-dates { background: #f1f5f9 !important; color: #0f172a !important; border-color: #64748b !important; }
-      .eyebrow-brand { color: #334155 !important; }
-      .card-visual { background: #f1f5f9 !important; }
-      .card-visual .bg-blur { display: none !important; }
-      .story-text strong { background: none !important; text-decoration: underline; text-decoration-thickness: 1.5px; }
-      .no-print { display: none !important; }
+      .cover-screen, .story-shell, .qc-modal, .no-print { display: none !important; }
+      html, body { background: #ffffff; overflow: visible; height: auto; }
+      .overview-wrap { display: block !important; position: static; background: #ffffff; }
+      .mat-container { transform: none !important; width: 297mm; height: 210mm; border: none; box-shadow: none; }
     }
   </style>
 </head>
-<body data-self-fit="true">
-  <main class="mat-container" id="visual-story-sheet">
-    <header class="sheet-header">
-      <div class="header-left">
-        <div class="eyebrow-row">
-          <span class="pill-kt">Key Topic 1.3 • Lesson 3</span>
-          <span class="pill-dates">1948 – May 1955</span>
-          <span class="eyebrow-brand">1-Page Visual Story Sheet • Tap Any Stage to Listen</span>
-        </div>
-        <h1 class="sheet-title" style="font-size:17.2px;">How Did the Berlin Crisis Produce Two Germanys &amp; Two Nuclear Alliances?</h1>
+<body data-view="cover" data-self-fit="true" class="cc-off">
+
+  <section class="cover-screen" aria-label="Quick Story Cover">
+    <div class="cover-left">
+      <div class="cover-pills">
+        <span class="pill-gold">Superpower Relations and the Cold War, 1941–91</span>
+        <span class="pill-blue">Key Topic 1.3 • Lesson 3 • 1948 – May 1955</span>
       </div>
-      <div class="header-actions no-print">
-        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()">
-          <span id="read-icon">🎙️</span> <span id="read-label">Listen to Story</span>
+
+      <h1 class="cover-title">How Did the Berlin Blockade Turn Division into Armed Alliances?</h1>
+
+      <div class="detective-hook">
+        <strong>Enquiry Hook:</strong> How did Stalin’s 1948 blockade of West Berlin produce two German states, NATO, and the Warsaw Pact?<br/>
+        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to inspect Tempelhof’s runway during the Berlin Airlift alongside the Deutschmark, NATO, H-bombs, and 1955 alliances.</span>
+      </div>
+
+      <div class="cover-actions">
+        <button type="button" class="btn-play-hero" onclick="startStory()">
+          <span>▶</span> <span>Play Story</span>
         </button>
-        <button type="button" class="action-btn stop-btn" id="btn-stop-aloud" onclick="stopAllAudio()" title="Stop Narration">
-          ⏹️
+        <button type="button" class="btn-see-all" onclick="switchView('sheet', false)">
+          See all 6 cards
         </button>
-        <button type="button" class="action-btn" onclick="window.print()">
-          🖨️ Print 1-Page A4
-        </button>
+      </div>
+    </div>
+
+    <div class="edexcel-source-card">
+      <div class="edexcel-provenance">
+        <strong>Key Evidence:</strong> Official USAF photograph from 1948 showing a Douglas C-54 Skymaster descending toward Tempelhof Airport in West Berlin while a construction worker grades a new runway.
+      </div>
+      <div class="edexcel-photo-stage">
+        <img class="bg-blur" src="/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg" alt="" aria-hidden="true" />
+        <img class="fg" src="/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg" alt="Official USAF photograph from 1948 showing a Douglas C-54 Skymaster descending toward Tempelhof Airport in West Berlin while a construction worker grades a new runway." />
+      </div>
+    </div>
+  </section>
+
+  <main class="story-shell">
+    <header class="story-topbar">
+      <div class="tb-group">
+        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="tb-title">The Berlin Crisis, NATO, Arms Race &amp; Warsaw Pact (1948 – May 1955)</span>
+      </div>
+      <div class="tb-group">
+        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <a class="tb-btn" href="/?unit=gcse_cold_war" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
 
-    <section class="story-rows" aria-label="Five lesson stages and final outcome">
-      <div class="story-row">
-        <article class="story-card card-c1" id="card-0" onclick="jumpToStage(0)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 1</span>
-              <div class="card-top-right">
-                <span class="step-date">June 1948</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(0);" title="Listen from Stage 1">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Trizonia &amp; Deutschmark</h2>
-          </div>
-          <div class="card-visual">
-            <img class="archival-landscape" src="/images/cold_war/berlin_blockade_air_corridors_map.png" alt="Trizonia &amp; Deutschmark" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>West Berlin 100 Miles Inside Soviet Zone</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">When the Allies merged Trizonia and launched the Deutschmark, <strong>Stalin</strong> cut all land and canal links to <strong>2.1m West Berliners</strong> on 24 June 1948.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-1">24 June<br/>Blockade</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <section class="vertical-split-workspace">
+      <div class="top-visual-half">
+        <div class="tv-header">
+          <span class="k-badge" id="k-badge"></span>
+          <span class="k-date" id="k-date"></span>
         </div>
-        <article class="story-card card-c2" id="card-1" onclick="jumpToStage(1)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 2</span>
-              <div class="card-top-right">
-                <span class="step-date">June 1948–May 1949</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(1);" title="Listen from Stage 2">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">The Berlin Airlift</h2>
-          </div>
-          <div class="card-visual">
-            <img class="bg-blur" src="/images/cold_war/berlin_airlift_c54_tempelhof.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/cold_war/berlin_airlift_c54_tempelhof.jpg" alt="The Berlin Airlift" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>275,000+ Flights • 3 Air Corridors</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">In Operation Vittles &amp; <strong>Plainfare</strong>, US and British planes delivered thousands of tons daily until Stalin lifted the blockade on <strong>12 May 1949</strong>.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-2">275,000<br/>Flights</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <article class="story-card card-c3" id="card-2" onclick="jumpToStage(2)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 3</span>
-              <div class="card-top-right">
-                <span class="step-date">4 April 1949</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(2);" title="Listen from Stage 3">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">NATO Collective Security</h2>
-          </div>
-          <div class="card-visual">
-            <img class="archival-landscape" src="/images/gcse_cold_war/truman_signing_nato_1949.jpg" alt="NATO Collective Security" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>12 Founding States • Article 5</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Alarmed by the blockade, the USA and 11 Western allies founded <strong>NATO</strong>—pledging that an armed attack on one member meant an attack on all.</p>
-          </div>
-        </article>
+        <div class="tv-canvas" id="tv-canvas"></div>
       </div>
 
-      <div class="row-turn-connector" aria-hidden="true">
-        <svg class="row-turn-svg" viewBox="0 0 1087 22" preserveAspectRatio="none">
-          <path d="M 930 0 L 930 11 L 156 11 L 156 20" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4" />
-          <polygon points="156,22 150,15 162,15" fill="#d97706" />
-        </svg>
-        <span class="row-turn-badge" id="bridge-3">NATO Shield</span>
-      </div>
-
-      <div class="story-row">
-        <article class="story-card card-c4" id="card-3" onclick="jumpToStage(3)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 4</span>
-              <div class="card-top-right">
-                <span class="step-date">May–Oct 1949</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Propaganda Victory &amp; FRG/GDR</h2>
-          </div>
-          <div class="card-visual">
-            <img class="archival-landscape" src="/images/cold_war/candy_bomber_gail_halvorsen_1948.jpg" alt="Propaganda Victory &amp; FRG/GDR" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>FRG (May 1949) vs GDR (Oct 1949)</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Germany split formally into the democratic <strong>Federal Republic of Germany (FRG)</strong> in the West and Communist <strong>German Democratic Republic (GDR)</strong> in the East.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-4">Two<br/>Germanys</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="bottom-photo-half">
+        <div class="photo-stage-header">
+          <span class="ps-tag" id="photo-source-tag">Tempelhof · 1948</span>
+          <span class="ps-meta" id="photo-source-meta">US Air Force Record</span>
         </div>
-        <article class="story-card card-c5" id="card-4" onclick="jumpToStage(4)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 5</span>
-              <div class="card-top-right">
-                <span class="step-date">1949–1954</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Thermonuclear Arms Race</h2>
-          </div>
-          <div class="card-visual">
-            <img class="bg-blur" src="/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg" alt="Thermonuclear Arms Race" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>1949 Soviet A-Bomb • 1952–53 H-Bombs</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">After the USSR tested an <strong>atomic bomb (1949)</strong>, both superpowers built <strong>hydrogen bombs</strong> 1,000 times stronger than Hiroshima.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-5">H-Bombs &amp;<br/>Pact</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#1e3a8a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <article class="story-card card-outcome" id="card-5" onclick="jumpToStage(5)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge outcome-badge">Stage 6</span>
-              <div class="card-top-right">
-                <span class="step-date">14 May 1955</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(5);" title="Listen from Stage 6">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">The Warsaw Pact</h2>
-          </div>
-          <div class="card-visual">
-            <img class="archival-landscape" src="/images/cold_war/cold_war_global_alliances_map_1980.svg" alt="The Warsaw Pact" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>USSR + 7 Eastern Satellites</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">When rearmed <strong>West Germany joined NATO</strong> in May 1955, Khrushchev immediately created the rival <strong>Warsaw Pact</strong> under Soviet command.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="bottom-strip">
-      <div class="takeaway-box" id="takeaway-box" onclick="jumpToStage(6)">
-        <span class="strip-label">💡 The Big Story in One Sentence</span>
-        <p class="takeaway-text">Stalin’s failed 1948–49 Berlin Blockade backfired completely: West Berlin stayed free, Germany split into FRG and GDR, and Europe hardened into two nuclear-armed alliances—NATO and the Warsaw Pact.</p>
-      </div>
-      <div class="vocab-box" aria-label="Three key words">
-        <div class="vocab-item">
-          <strong>New Currency</strong>
-          Western zones’ 1948 currency reform that triggered the Berlin Blockade.
-        </div>
-        <div class="vocab-item">
-          <strong>FRG &amp; GDR</strong>
-          Federal Republic of Germany (West, May 1949) and German Democratic Republic (East, Oct 1949).
-        </div>
-        <div class="vocab-item">
-          <strong>NATO</strong>
-          April 1949 Western collective military alliance led by the USA.
-        </div>
-        <div class="vocab-item">
-          <strong>Warsaw Pact</strong>
-          May 1955 Soviet-led military alliance of Eastern Bloc states.
+        <div class="photo-stage-body" id="photo-stage">
+          <img class="bg-blur" id="photo-blur" src="/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg" alt="" aria-hidden="true" />
+          <img class="fg is-active" id="photo-fg-a" src="/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg" alt="USAF C-54 Skymaster approaching Tempelhof Airport over runway crews in West Berlin, 1948." draggable="false" />
+          <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
+          <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
+          <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">USAF C-54 Skymaster approaching Tempelhof Airport over runway crews in West Berlin, 1948.</span></div>
         </div>
       </div>
     </section>
 
-    <footer class="sheet-footer">
-      <span>The History Revision Hub • Superpower Relations and the Cold War, 1941–91 (Key Topic 1.3 • Lesson 3)</span>
-      <span>Authentic Archival Sources: US National Archives, USAF Museum &amp; Department of Energy Archive (Zero AI Imagery)</span>
-    </footer>
+    <div class="hrh-cinema-matte">
+      <div class="hrh-cinema-caption" id="cinema-subtitle" aria-live="polite"></div>
+    </div>
+
+    <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
+
+    <div class="hrh-cinema-bar-wrap">
+      <div class="hrh-cinema-bar">
+        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+          <span id="play-label">▶ Play</span>
+        </button>
+
+        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+      </div>
+
+      <div class="end-choice-pills" id="end-choices">
+        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
+        <a class="ec-btn" href="/?unit=gcse_cold_war" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      </div>
+    </div>
   </main>
 
+  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+    <div class="mat-container" id="visual-story-sheet">
+      <header class="mat-hdr">
+        <div>
+          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Superpower Relations and the Cold War, 1941–91 • Key Topic 1.3 • Lesson 3 (1948 – May 1955)</div>
+          <h2>How Did the Berlin Crisis Produce Two Germanys &amp; Two Nuclear Alliances?</h2>
+        </div>
+        <div style="display:flex; gap:7px;" class="no-print">
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
+          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+        </div>
+      </header>
+
+      <div class="mat-grid" id="mat-grid"></div>
+
+      <div class="mat-bot">
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        Stalin’s failed 1948–49 Berlin Blockade backfired completely: West Berlin stayed free, Germany split into two rival states, and Europe locked into two nuclear-armed alliances—NATO and the Warsaw Pact.
+      </div>
+    </div>
+  </section>
+
+  <div class="qc-modal" id="qc-modal" onclick="if(event.target===this) closeQuickCheck()">
+    <div class="qc-box" role="dialog" aria-modal="true">
+      <div class="qc-hdr">
+        <strong id="qc-hdr-title" style="color:#fde68a; font-size:0.9rem;">⚡ Question 1 of 3</strong>
+        <button type="button" class="tb-btn" onclick="closeQuickCheck()">Close ✕</button>
+      </div>
+      <div class="qc-body">
+        <p class="qc-q" id="qc-q"></p>
+        <div id="qc-opts" style="display:flex; flex-direction:column; gap:8px;"></div>
+        <div class="qc-fb" id="qc-fb"></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+          <span id="qc-score" style="font-size:0.82rem; font-weight:700; color:#94a3b8;">Score: 0 / 3</span>
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="qc-next" style="display:none;" onclick="nextQc()">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
-    function fitSheetToViewport() {
-      const sheet = document.getElementById('visual-story-sheet');
-      if (!sheet) return;
-      const pad = 16;
-      const availW = Math.max(320, window.innerWidth - pad);
-      const availH = Math.max(240, window.innerHeight - pad);
-      const scale = Math.min(availW / 1123, availH / 794, 1.18);
-      sheet.style.transform = `scale(${scale.toFixed(4)})`;
+    const TOP_GRAPHICS = [{"type":"clash","badge":"Berlin Airlift · 1948–49","date":"26 JUNE 1948–12 MAY 1949","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <div class=\"big-num\" style=\"color:#7dd3fc;\">275,000+ Flights<\/div>\n          \n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">OPERATION VITTLES<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <div class=\"sg-title\" style=\"color:#fbbf24;\">West Berlin Kept Alive<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Up to 13,000 tons delivered daily<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Currency Trigger","date":"JUNE 1948","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TRIZONIA &amp; DEUTSCHMARK<\/div>\n        <div class=\"sg-title\">West Revives Economy<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Marshall Aid fuels western recovery<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">24 JUNE 1948<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Stalin Cuts All Land Links<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">2.1 million West Berliners isolated<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_dots","badge":"Airlift Lifeline","date":"1948–1949","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#94a3b8;\">3 AGREED AIR CORRIDORS<\/div>\n        <div class=\"big-num\" style=\"color:#fbbf24;\">Every 90 Seconds<\/div>\n        <div style=\"display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:2px 0;\"><span style=\"width:15px;height:15px;border-radius:50%;background:#10b981;display:inline-block;box-shadow:0 0 10px rgba(16,185,129,0.5);\"><\/span><span style=\"width:15px;height:15px;border-radius:50%;background:#10b981;display:inline-block;box-shadow:0 0 10px rgba(16,185,129,0.5);\"><\/span><span style=\"width:15px;height:15px;border-radius:50%;background:#10b981;display:inline-block;box-shadow:0 0 10px rgba(16,185,129,0.5);\"><\/span><\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-title\" style=\"color:#ffffff;\">Stalin Lifts Blockade (May 1949)<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Shooting unarmed planes risked war<\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"NATO Founded","date":"4 APRIL 1949","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">12 WESTERN ALLIES<\/div>\n        <div class=\"sg-title\">Collective Security Pact<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Led by Bevin and Truman<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(99,102,241,0.14);border:2px solid #6366f1;\">\n        <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">ARTICLE 5 PLEDGE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Attack on One = All<\/div>\n        <div class=\"sg-sub\" style=\"color:#c7d2fe;\">US bombers stationed in Europe<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Two Germanys","date":"MAY & OCT 1949","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">23 MAY 1949<\/div>\n        <div class=\"sg-title\">West Germany (FRG)<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Bonn capital; Chancellor Adenauer<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">OCTOBER 1949<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">East Germany (GDR)<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">One-party state under Ulbricht<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Nuclear & Military Blocs","date":"1949–1955","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">ESCALATION ACROSS EUROPE<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">H-Bomb &amp; Warsaw Pact<\/div>\n        \n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1<\/div>\n                <div class=\"sg-action-title\">USSR Tests A-Bomb (1949) &amp; H-Bomb (1953)<\/div>\n                \n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2<\/div>\n                <div class=\"sg-action-title\">FRG Joins NATO; Warsaw Pact (1955)<\/div>\n                \n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"From Blockade to Blocs","date":"1948–1955","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">LOGISTICS<\/div>\n              <div class=\"sg-strip-title\">Airlift Beat Stalin Without War<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">275,000+ flights<\/strong> kept West Berlin fed and warm<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">PARTITION<\/div>\n              <div class=\"sg-strip-title\">FRG &amp; GDR Split Germany<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Bonn<\/strong> and <strong class=\"sg-em\">East Berlin<\/strong> cemented division in 1949<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">MILITARISATION<\/div>\n              <div class=\"sg-strip-title\">NATO, Warsaw Pact &amp; H-Bombs<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">Article 5<\/strong> and <strong class=\"sg-em\">1955 pacts<\/strong> armed both camps<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Historical Verdict","date":"BY MAY 1955","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CONTAINMENT PROVED<\/div>\n                <div class=\"sg-tri-title\">Air Power Defeated Blockade<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Truman held <strong class=\"sg-em\">West Berlin<\/strong> without firing a shot across roads<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">MAY 1949<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PERMANENT SPLIT<\/div>\n                <div class=\"sg-tri-title\">Two Armed Blocs Formed<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">FRG<\/strong>, <strong class=\"sg-em\">GDR<\/strong>, <strong class=\"sg-em\">NATO<\/strong>, and the <strong class=\"sg-em\">Warsaw Pact<\/strong> divided Europe<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1949–1955<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">KEY FACTOR<\/div>\n                <div class=\"sg-tri-title\">Nuclear Arms Raised the Stakes<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Soviet <strong class=\"sg-em\">A-bombs<\/strong>, <strong class=\"sg-em\">H-bombs<\/strong>, and <strong class=\"sg-em\">ICBMs<\/strong> ended US monopoly<\/div>\n                <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span>When West Germany joined <strong class=\"sg-em\">NATO<\/strong> in 1955, Khrushchev forged the <strong class=\"sg-em\">Warsaw Pact<\/strong><\/span><\/li><\/ul>\n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">ARMS RACE<\/span>\n            <\/div>\n      <\/div>"}];
+    const MAT_CARDS = [{"beatIdx":2,"date":"June 1948","num":"Western Zones & New Currency","lbl":"West Berlin 100 Miles Inside Soviet Zone","img":"/images/cold_war/berlin_blockade_air_corridors_map.png","html":"When the Allies united their <strong>three Western zones<\/strong> and launched a new currency, <strong>Stalin<\/strong> blocked all roads, railways, and canals into <strong>West Berlin<\/strong>."},{"beatIdx":3,"date":"June 1948–May 1949","num":"The Berlin Airlift","lbl":"275,000+ Flights • 3 Air Corridors","img":"/images/cold_war/berlin_airlift_c54_tempelhof.jpg","html":"In <strong>Operation Plainfare<\/strong> and US supply flights, Allied planes kept West Berliners fed and warm until Stalin lifted the blockade on <strong>12 May 1949<\/strong>."},{"beatIdx":4,"date":"4 April 1949","num":"NATO Collective Security","lbl":"12 Founding States • Mutual Defence","img":"/images/gcse_cold_war/truman_signing_nato_1949.jpg","html":"Alarmed by the blockade, the USA and 11 Western allies formed <strong>NATO<\/strong>—agreeing that an armed attack on one member was an attack on them all."},{"beatIdx":5,"date":"May–Oct 1949","num":"Two Rival Germanys","lbl":"FRG (West) vs GDR (East)","img":"/images/gcse_cold_war/kt1/cw_l3_b2_gdr_founding_pieck_grotewohl_1949.jpg","html":"Following the airlift, Germany split formally into the democratic <strong>Federal Republic of Germany<\/strong> in the West and the Communist <strong>German Democratic Republic<\/strong> in the East."},{"beatIdx":6,"date":"1949–1954","num":"Nuclear Arms Race","lbl":"1949 Soviet A-Bomb • 1952–53 H-Bombs","img":"/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg","html":"After the USSR tested its own <strong>atomic bomb<\/strong> in 1949, both superpowers built <strong>hydrogen bombs<\/strong>—weapons roughly 1,000 times more powerful than Hiroshima."},{"beatIdx":7,"date":"14 May 1955","num":"The Warsaw Pact","lbl":"USSR + 7 Eastern Satellites","img":"/images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg","html":"When West Germany joined <strong>NATO<\/strong> in May 1955, the Soviet Union created the rival <strong>Warsaw Pact<\/strong>—uniting seven Eastern European states under Soviet command."}];
+    const TOUR_DATA = {"unitId":"gcse_cold_war","lessonId":"lesson_3","coverImage":"/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/gcse_cold_war/l03_cinema.mp3?v=1fcf181f","durationSec":198.8,"beats":[{"id":"b0","label":"0. Establishing the Frame","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg","caption":"USAF C-54 Skymaster approaching Tempelhof Airport over runway crews in West Berlin, 1948.","sourceTag":"Tempelhof · 1948","sourceMeta":"US Air Force Record","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":8.41,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Look up from Tempelhof’s runway in 1948, as Allied planes broke Stalin’s Berlin Blockade."},{"id":"b1","label":"1. Close Eye on Tempelhof","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg","caption":"Close view of the heavy C-54 transport descending above dust and runway graders at Tempelhof.","sourceTag":"Close Detail · 1948","sourceMeta":"Berlin Airlift","graphicIdx":0,"graphicPart":null,"startSec":8.41,"durSec":23.19,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":64,"originY":36,"subtitle":"Focus on that four-engined Skymaster dropping straight over a grader building new tarmac. Inside Soviet-occupied Germany, 2.1 million West Berliners depended on planes landing every ninety seconds—delivering coal, flour, and medicine without firing a single shot."},{"id":"b2","label":"2. Deutschmark and Blockade","speaker":"Historian","voiceKey":"male_historian","image":"/images/gcse_cold_war/kt1/cw_l3_b0_wahrungsreform_essen_june_1948.jpg","caption":"West Germans queuing outside a Sparkasse bank for the new Deutschmark currency, June 1948.","sourceTag":"Currency Reform · June 1948","sourceMeta":"Bundesarchiv · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":31.6,"durSec":19.81,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":46,"originY":58,"subtitle":"Britain, France, and America merged their zones into Trizonia and launched the Deutschmark in June 1948 without Moscow’s consent. Furious at a thriving capitalist enclave, Stalin cut all roads, rails, and canals into West Berlin on 24 June 1948.","midImage":"/images/cold_war/berlin_blockade_air_corridors_map.png","midAtFrac":0.56,"midCaption":"Allied occupation zones and the three 20-mile air corridors into blockaded West Berlin, 1948–49.","midSourceTag":"Air Corridors · 1948–49","midSourceMeta":"Allied Military Record"},{"id":"b3","label":"3. Operation Vittles","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/cold_war/berlin_airlift_c54_tempelhof.jpg","caption":"Berlin children watching a USAF C-54 transport fly overhead into Tempelhof Airport, 1948.","sourceTag":"Operation Vittles · 1948","sourceMeta":"US Federal Government Record","graphicIdx":2,"graphicPart":null,"startSec":51.41,"durSec":23.92,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":54,"originY":38,"subtitle":"Refusing to abandon Berlin or smash roadblocks with tanks, Truman and Britain launched the Berlin Airlift on 26 June 1948. Over 275,000 flights supplied 13,000 tons daily until Stalin admitted defeat and reopened land routes on 12 May 1949.","midImage":"/images/ks3_cold_war/cw_gr2_c54_candy_drop_berlin_1949.jpg","midAtFrac":0.56,"midCaption":"US Air Force C-54 Skymaster flying low over Berlin rooftops during the 1948–49 airlift.","midSourceTag":"Airlift Over Berlin · 1949","midSourceMeta":"US Air Force"},{"id":"b4","label":"4. Founding NATO","speaker":"Historian","voiceKey":"male_historian","image":"/images/gcse_cold_war/truman_signing_nato_1949.jpg","caption":"President Harry S. Truman signing the North Atlantic Treaty in Washington, 4 April 1949.","sourceTag":"NATO Pact · 4 April 1949","sourceMeta":"Truman Library / NARA","graphicIdx":3,"graphicPart":null,"startSec":75.33,"durSec":21.58,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":54,"originY":54,"subtitle":"Even before the blockade ended, Western Europe wanted permanent American protection. On 4 April 1949, twelve nations signed NATO’s Article 5 collective security pledge—an attack on one meant war with all—placing US nuclear power behind Europe.","midImage":"/images/ks3_cold_war/cw_l3_b4_eisenhower_shape_nato_nara.jpg","midAtFrac":0.56,"midCaption":"Flags of the twelve NATO member nations flying at Supreme Headquarters Allied Powers Europe.","midSourceTag":"SHAPE Headquarters · NATO","midSourceMeta":"US National Archives"},{"id":"b5","label":"5. Two Rival Germanys","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/gcse_cold_war/kt1/cw_l3_b2_gdr_founding_pieck_grotewohl_1949.jpg","caption":"Wilhelm Pieck (centre) and Otto Grotewohl applauding the founding of East Germany (GDR), October 1949.","sourceTag":"GDR Founded · Oct 1949","sourceMeta":"Bundesarchiv · CC BY-SA 3.0","graphicIdx":4,"graphicPart":null,"startSec":96.91,"durSec":21.43,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":52,"originY":44,"subtitle":"On 23 May 1949, the western zones became the democratic Federal Republic of Germany under Chancellor Konrad Adenauer. Moscow replied in October by creating the Communist German Democratic Republic under Walter Ulbricht, leaving Berlin split inside East Germany.","midImage":"/images/ks3_cold_war/cw_l3_b4_adenauer_pinay_nato_1955.jpg","midAtFrac":0.56,"midCaption":"West German Chancellor Konrad Adenauer shaking hands as West Germany entered NATO in May 1955.","midSourceTag":"FRG in NATO · May 1955","midSourceMeta":"Archival Press Release"},{"id":"b6","label":"6. Arms Race and Warsaw Pact","speaker":"Historian","voiceKey":"male_historian","image":"/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg","caption":"US Castle Bravo thermonuclear hydrogen bomb test at Bikini Atoll, 1 March 1954.","sourceTag":"H-Bomb Test · 1 Mar 1954","sourceMeta":"US Department of Energy","graphicIdx":5,"graphicPart":null,"startSec":118.34,"durSec":22.32,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":46,"subtitle":"When the USSR tested an atomic bomb in 1949, the nuclear arms race exploded into H-bombs and long-range missiles. After West Germany joined NATO, Khrushchev formed the Warsaw Pact on 14 May 1955, binding seven satellites under Soviet command.","midImage":"/images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg","midAtFrac":0.56,"midCaption":"Cartographic map of NATO and the newly formed Warsaw Pact across Europe, May 1955.","midSourceTag":"Two Blocs · May 1955","midSourceMeta":"Historical GIS Map"},{"id":"b7","label":"7. Three Escalations Compared","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg","caption":"Europe divided between NATO and the Warsaw Pact by May 1955.","sourceTag":"Triad · 1948–1955","sourceMeta":"Airlift, NATO & H-bombs","graphicIdx":6,"graphicPart":null,"startSec":140.66,"durSec":21.7,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":50,"subtitle":"Compare Berlin’s airlift crowds, Truman’s NATO signing, and the Castle Bravo fireball. In six years, a currency dispute over one blockaded city grew into two German states, rival military alliances, and thermonuclear stockpiles.","compareImages":[{"src":"/images/cold_war/berlin_airlift_c54_tempelhof.jpg","label":"Airlift · 1948–49","sub":"Supply planes beat blockade","tone":"green"},{"src":"/images/gcse_cold_war/truman_signing_nato_1949.jpg","label":"NATO · Apr 1949","sub":"Article 5 nuclear shield","tone":"blue"},{"src":"/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg","label":"H-Bombs · 1952–54","sub":"Deadlier arms race","tone":"red"}]},{"id":"b8","label":"8. Pull-Back on Tempelhof","speaker":"Historian","voiceKey":"male_historian","image":"/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg","caption":"Full view of the C-54 Skymaster descending toward Tempelhof runway workers in 1948.","sourceTag":"Verdict · Containment Tested","sourceMeta":"Berlin 1948–55","graphicIdx":7,"graphicPart":null,"startSec":162.36,"durSec":17.64,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back to Tempelhof’s landing strip. Truman proved containment worked without triggering world war, forcing Stalin to retreat. Yet Berlin’s crisis convinced both superpowers that political lines across Germany were now permanent."},{"id":"b9","label":"9. Armed Blocs Lock Europe In","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg","caption":"The 1948–49 crisis hardened Europe into NATO, the Warsaw Pact, and two rival German states.","sourceTag":"Final Synthesis · 1948–55","sourceMeta":"Two armed alliances","graphicIdx":7,"graphicPart":null,"startSec":180,"durSec":18.82,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"By May 1955, NATO and the Warsaw Pact faced each other across two German states armed with hydrogen bombs. Ironically, Moscow’s new alliance would soon roll not against Western armies, but into rebellious Budapest."}]};
+    const QC = [{"q":"1. Why did Stalin impose the Berlin Blockade on 24 June 1948?","opts":["Because West Berlin’s workers had attacked Soviet barracks","Because Western allies introduced the Deutschmark across Trizonia and West Berlin without his consent","Because West Germany had already joined the Warsaw Pact"],"ans":1,"fb":"Stalin feared a prosperous West German currency inside Soviet-occupied Germany and tried to force the Allies out of Berlin."},{"q":"2. Why was Article 5 of the April 1949 NATO Treaty a turning point in US foreign policy?","opts":["It committed America in peacetime to defend Western Europe under collective security","It abolished all nuclear weapons across Europe","It handed control of West Berlin to the United Nations"],"ans":0,"fb":"Under Article 5, an attack on one NATO member counted as an attack on all, ending US peacetime isolation."},{"q":"3. What directly triggered the creation of the Soviet-led Warsaw Pact on 14 May 1955?","opts":["The launch of Sputnik 1 into Earth orbit","Britain’s withdrawal from Greece and Turkey","A rearmed West Germany formally joining NATO"],"ans":2,"fb":"When West Germany joined NATO in May 1955, Khrushchev united the USSR and seven satellites in the Warsaw Pact."}];
+
+    document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
+      <article class="m-card" onclick="switchView('story', false); jumpToBeat(${c.beatIdx});">
+        <div class="m-vis-strip">
+          <div class="m-stat"><div class="num">${c.num}</div><div class="lbl">${c.lbl}</div></div>
+          <div class="m-photo"><img src="${c.img}" alt="Stage ${i + 1}" /></div>
+        </div>
+        <div class="m-body">
+          <div style="display:flex; justify-content:space-between; font-size:10px; font-weight:800; color:#64748b; margin-bottom:3px;">
+            <span>STAGE ${i + 1}</span><span style="color:#0369a1;">${c.date}</span>
+          </div>
+          <div>${c.html}</div>
+        </div>
+      </article>
+    `).join('');
+
+    function fitMat() {
+      const mat = document.getElementById('visual-story-sheet');
+      if (!mat) return;
+      const sc = Math.min((window.innerWidth - 20) / 1123, (window.innerHeight - 20) / 794, 1.15);
+      mat.style.transform = `scale(${sc.toFixed(4)})`;
     }
-    window.addEventListener('resize', fitSheetToViewport);
-    window.addEventListener('DOMContentLoaded', fitSheetToViewport);
-    fitSheetToViewport();
+    window.addEventListener('resize', fitMat);
+    fitMat();
 
-    const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l03_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
-    ];
+    const tvCanvas = document.getElementById('tv-canvas');
+    const kBadge = document.getElementById('k-badge');
+    const kDate = document.getElementById('k-date');
+    const photoStage = document.getElementById('photo-stage');
+    const photoFgA = document.getElementById('photo-fg-a');
+    const photoFgB = document.getElementById('photo-fg-b');
+    const photoBlur = document.getElementById('photo-blur');
+    const photoCap = document.getElementById('photo-caption');
+    const photoSourceTag = document.getElementById('photo-source-tag');
+    const photoSourceMeta = document.getElementById('photo-source-meta');
+    const subEl = document.getElementById('cinema-subtitle');
+    const playLbl = document.getElementById('play-label');
+    const dotsWrap = document.getElementById('beat-dots');
+    const endChoices = document.getElementById('end-choices');
+    const loupeEl = document.getElementById('cinema-loupe');
 
-    const player = new Audio();
-    player.preload = 'none';
-    let mode = 'idle';
-    let currentStepIdx = 0;
-    let bridgeTimer = null;
+    const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+    const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
+      ? 'https://media.historyrevisionhub.co.uk' + TOUR_DATA.audio
+      : TOUR_DATA.audio;
 
-    function clearVisualHighlights() {
-      if (bridgeTimer) {
-        clearTimeout(bridgeTimer);
-        bridgeTimer = null;
-      }
-      document.querySelectorAll('.story-card, .takeaway-box').forEach((el) => el.classList.remove('active-reading'));
-      document.querySelectorAll('.arrow-pill, .row-turn-badge').forEach((el) => el.classList.remove('active-bridge'));
-      document.querySelectorAll('.card-speak-btn').forEach((el) => el.classList.remove('playing'));
-    }
+    const audio = new Audio(audioUrl);
+    audio.preload = 'auto';
 
-    function updateHeaderButtons() {
-      const btnMain = document.getElementById('btn-read-aloud');
-      const icon = document.getElementById('read-icon');
-      const label = document.getElementById('read-label');
-      const btnStop = document.getElementById('btn-stop-aloud');
-      if (!btnMain || !icon || !label || !btnStop) return;
+    let currentBeatIdx = -1;
+    let currentGraphicIdx = -1;
+    let lastRenderedChunk = '';
+    let ccEnabled = false;
+    let loupeOn = false;
+    const SPEEDS = [1.0, 1.15, 0.9];
+    let speedIdx = 0;
 
-      if (mode === 'playing') {
-        btnMain.classList.add('speaking');
-        icon.textContent = '⏸️';
-        label.textContent = 'Pause Story';
-        btnStop.style.display = 'inline-flex';
-      } else if (mode === 'paused') {
-        btnMain.classList.add('speaking');
-        icon.textContent = '▶️';
-        label.textContent = 'Resume Story';
-        btnStop.style.display = 'inline-flex';
-      } else {
-        btnMain.classList.remove('speaking');
-        icon.textContent = '🎙️';
-        label.textContent = 'Listen to Story';
-        btnStop.style.display = 'none';
-      }
-    }
-
-    function applyStepHighlight(idx, skipBridgeLead) {
-      clearVisualHighlights();
-      const step = AUDIO_STEPS[idx];
-      if (!step) return;
-      const cardEl = document.getElementById(step.cardId);
-      const cardBtns = document.querySelectorAll('.card-speak-btn');
-      if (idx < cardBtns.length) cardBtns[idx].classList.add('playing');
-
-      if (!skipBridgeLead && step.bridgeId) {
-        const bEl = document.getElementById(step.bridgeId);
-        if (bEl) bEl.classList.add('active-bridge');
-        bridgeTimer = setTimeout(() => {
-          if (bEl) bEl.classList.remove('active-bridge');
-          if (cardEl) cardEl.classList.add('active-reading');
-        }, step.bridgeHoldMs);
-      } else if (cardEl) {
-        cardEl.classList.add('active-reading');
-      }
+    function returnToLesson(ev) {
+      try {
+        if (window.top && window.top !== window) {
+          ev.preventDefault();
+          const closeBtn = window.top.document.getElementById('infographic-close-btn');
+          if (closeBtn) closeBtn.click();
+          return false;
+        }
+      } catch (_) {}
+      return true;
     }
 
-    function playStepAt(idx, jumpedDirectly) {
-      if (idx < 0 || idx >= AUDIO_STEPS.length) {
-        stopAllAudio();
-        return;
-      }
-      currentStepIdx = idx;
-      mode = 'playing';
-      updateHeaderButtons();
-      applyStepHighlight(idx, Boolean(jumpedDirectly));
+    function fmtMmSs(sec) {
+      const s = Math.max(0, Math.round(Number(sec) || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${m}:${r < 10 ? '0' : ''}${r}`;
+    }
 
-      player.onended = () => {
-        if (mode === 'playing') {
-          playStepAt(idx + 1, false);
+    function splitBeatIntoRollingLines(text = '') {
+      const raw = String(text || '').trim();
+      if (!raw) return [''];
+      const sentences = raw.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+      const chunks = [];
+      for (const s of sentences) {
+        if (s.length > 98 && s.includes(' — ')) {
+          const parts = s.split(/\s+—\s+/);
+          parts.forEach((p, idx) => chunks.push(idx < parts.length - 1 ? `${p.trim()} —` : p.trim()));
+        } else if (s.length > 115 && s.includes(', ')) {
+          const mid = Math.floor(s.length / 2);
+          let bestIdx = -1;
+          let bestDist = Infinity;
+          let pos = s.indexOf(', ', 25);
+          while (pos !== -1 && pos < s.length - 25) {
+            const dist = Math.abs(pos - mid);
+            if (dist < bestDist) { bestDist = dist; bestIdx = pos; }
+            pos = s.indexOf(', ', pos + 2);
+          }
+          if (bestIdx > 0) {
+            chunks.push(s.slice(0, bestIdx + 1).trim());
+            chunks.push(s.slice(bestIdx + 2).trim());
+          } else {
+            chunks.push(s);
+          }
+        } else {
+          chunks.push(s);
+        }
+      }
+      return chunks.length ? chunks : [raw];
+    }
+
+    function pickRollingChunkForTime(beat, nextBeatStartSec, currentTime, totalDurSec) {
+      const chunks = beat._chunks || (beat._chunks = splitBeatIntoRollingLines(beat.subtitle));
+      if (chunks.length === 1) return chunks[0];
+      const start = Number(beat.startSec) || 0;
+      const rawSpan = (Number.isFinite(nextBeatStartSec) ? nextBeatStartSec : totalDurSec) - start;
+      const speechSpan = Math.max(1.5, beat.isPullBack ? rawSpan - 1.6 : rawSpan - 0.2);
+      const elapsed = Math.max(0, currentTime - start);
+      const totalChars = chunks.reduce((acc, c) => acc + c.length, 0) || 1;
+      let accTime = 0;
+      for (let i = 0; i < chunks.length; i++) {
+        accTime += (chunks[i].length / totalChars) * speechSpan;
+        if (elapsed <= accTime || i === chunks.length - 1) return chunks[i];
+      }
+      return chunks[chunks.length - 1];
+    }
+
+    function fmtCamTransform(cam) {
+      return `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
+    }
+
+    function createPaneCamera(targetViewport, targetImg) {
+      let currentCam = { dx: 0, dy: 0, scale: 1 };
+      let activeCamAnim = null;
+
+      const readLiveCam = () => {
+        try {
+          const raw = window.getComputedStyle(targetImg).transform;
+          if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
+            const m = new DOMMatrix(raw);
+            if (Number.isFinite(m.a) && m.a > 0) {
+              return { dx: m.e, dy: m.f, scale: m.a };
+            }
+          }
+        } catch (_) {}
+        return { ...currentCam };
+      };
+
+      const clampCamForScale = (dx, dy, scale) => {
+        const baseW = targetImg.offsetWidth || 640;
+        const baseH = targetImg.offsetHeight || 360;
+        const vpW = targetViewport.clientWidth || window.innerWidth;
+        const vpH = targetViewport.clientHeight || 400;
+        const maxDx = Math.max(0, (baseW * scale - vpW * 0.9) / 2);
+        const maxDy = Math.max(0, (baseH * scale - vpH * 0.9) / 2);
+        return {
+          dx: Math.max(-maxDx, Math.min(maxDx, dx)),
+          dy: Math.max(-maxDy, Math.min(maxDy, dy)),
+          scale,
+        };
+      };
+
+      const computeState = (beat, scaleOverride = null) => {
+        const scale = Math.max(1, Number(scaleOverride ?? beat?.scale) || 1);
+        if (scale <= 1.01) return { dx: 0, dy: 0, scale: 1 };
+        const ox = Math.max(0, Math.min(100, Number(beat?.originX ?? 50))) / 100;
+        const oy = Math.max(0, Math.min(100, Number(beat?.originY ?? 50))) / 100;
+        const baseW = targetImg.offsetWidth || 640;
+        const baseH = targetImg.offsetHeight || 360;
+        const idealDx = (0.5 - ox) * baseW * scale;
+        const idealDy = (0.5 - oy) * baseH * scale;
+        return clampCamForScale(idealDx, idealDy, scale);
+      };
+
+      const glideTo = (target, { instant = false, pullingBack = false, durationOverride = null, easing = 'cubic-bezier(0.45, 0.05, 0.25, 1)', fromOverride = null } = {}) => {
+        const prefersReduced =
+          typeof window.matchMedia === 'function' &&
+          window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const from = fromOverride || (activeCamAnim ? readLiveCam() : { ...currentCam });
+
+        if (activeCamAnim) {
+          try { activeCamAnim.cancel(); } catch (_) {}
+          activeCamAnim = null;
+        }
+
+        const samePos =
+          !fromOverride &&
+          Math.abs(target.dx - from.dx) < 0.8 &&
+          Math.abs(target.dy - from.dy) < 0.8 &&
+          Math.abs(target.scale - from.scale) < 0.008;
+
+        if (instant || prefersReduced || samePos || typeof targetImg.animate !== 'function') {
+          currentCam = { ...target };
+          targetImg.style.transform = fmtCamTransform(target);
+          return;
+        }
+
+        const span = Math.max(targetViewport.clientWidth || 800, targetViewport.clientHeight || 500, 500);
+        const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / span;
+        const scaleDelta = Math.abs(target.scale - from.scale);
+
+        const duration =
+          durationOverride ||
+          (pullingBack
+            ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
+            : Math.round(Math.min(3200, Math.max(1750, 1650 + panFrac * 1100 + scaleDelta * 550))));
+
+        const keyframes = [{ transform: fmtCamTransform(from) }];
+        if (!pullingBack && !durationOverride && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
+          const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
+          const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
+          keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
+        }
+        keyframes.push({ transform: fmtCamTransform(target) });
+
+        currentCam = { ...target };
+        const anim = targetImg.animate(keyframes, { duration, easing, fill: 'forwards' });
+        activeCamAnim = anim;
+        anim.onfinish = () => {
+          if (activeCamAnim !== anim) return;
+          targetImg.style.transform = fmtCamTransform(target);
+          try { anim.cancel(); } catch (_) {}
+          activeCamAnim = null;
+        };
+      };
+
+      const driftTo = (beat) => {
+        const stillEstablish = beat.id === 'b0' || (Number(beat.scale || 1) <= 1.01 && !beat.driftScale);
+        if (stillEstablish) {
+          glideTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
+          return;
+        }
+        const startCam = computeState(beat, 1.02);
+        const targetScale = Number(beat.driftScale) > 1.02 ? Number(beat.driftScale) : (Number(beat.scale) > 1.04 ? Number(beat.scale) : 1.13);
+        const endCam = computeState(beat, targetScale);
+        const durMs = Math.max(8000, Math.round((Number(beat.durSec) || 13) * 1000));
+        targetImg.style.transform = fmtCamTransform(startCam);
+        glideTo(endCam, {
+          fromOverride: startCam,
+          durationOverride: durMs,
+          easing: 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        });
+      };
+
+      const cancel = () => {
+        if (activeCamAnim) {
+          try { activeCamAnim.cancel(); } catch (_) {}
+          activeCamAnim = null;
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+
+      const freezeAtLive = () => {
+        const live = readLiveCam();
+        cancel();
+        currentCam = live;
+        targetImg.style.transform = fmtCamTransform(live);
+      };
+
+      const pause = () => {
+        if (activeCamAnim && activeCamAnim.playState === 'running') {
+          try { activeCamAnim.pause(); } catch (_) {}
+        }
+      };
+
+      const resume = () => {
+        if (activeCamAnim && activeCamAnim.playState === 'paused') {
+          try { activeCamAnim.play(); } catch (_) {}
+        }
+      };
+
+      const isAnimating = () => Boolean(activeCamAnim);
+
+      return { computeState, glideTo, driftTo, cancel, freezeAtLive, pause, resume, isAnimating };
     }
 
-    function jumpToStage(targetIdx) {
-      if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
-        mode = 'paused';
-        updateHeaderButtons();
-        return;
+    const camA = createPaneCamera(photoStage, photoFgA);
+    const camB = createPaneCamera(photoStage, photoFgB);
+    const photoTriptych = document.getElementById('photo-triptych');
+    const TRI_TONES = {
+      red: ['#ef4444', '#fca5a5'],
+      gold: ['#f59e0b', '#fbbf24'],
+      green: ['#10b981', '#6ee7b7'],
+      blue: ['#38bdf8', '#7dd3fc'],
+      indigo: ['#6366f1', '#a5b4fc'],
+    };
+    let activeLayer = 'a';
+    let currentImageSrc = TOUR_DATA.beats[0]?.image || '';
+    let activePhotoVariant = 'main';
+    let swapToken = 0;
+
+    function getActiveImg() { return activeLayer === 'a' ? photoFgA : photoFgB; }
+    function getActiveCam() { return activeLayer === 'a' ? camA : camB; }
+
+    function autoFitLeftPanel() {
+      const stack = tvCanvas.querySelector('.sg-stack');
+      if (!stack) return;
+      stack.style.transform = '';
+      const availH = tvCanvas.clientHeight;
+      if (!availH) return;
+      const naturalH = stack.scrollHeight;
+      if (naturalH > availH - 4) {
+        const sc = Math.max(0.76, (availH - 6) / naturalH);
+        stack.style.transform = `scale(${sc.toFixed(4)})`;
       }
-      if (mode === 'paused' && currentStepIdx === targetIdx) {
-        mode = 'playing';
-        updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
-        return;
-      }
-      playStepAt(targetIdx, true);
     }
 
-    function toggleFullStoryAudio() {
-      if (mode === 'playing') {
-        player.pause();
-        mode = 'paused';
-        updateHeaderButtons();
-      } else if (mode === 'paused') {
-        mode = 'playing';
-        updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+    function syncPhotoHeaderAndCap(beat, useMid = false) {
+      const cap = useMid ? (beat.midCaption || beat.caption || '') : (beat.caption || '');
+      const tag = useMid
+        ? (beat.midSourceTag || beat.sourceTag || 'Historical Source')
+        : (beat.sourceTag || (beat.image === TOUR_DATA.coverImage ? (TOUR_DATA.coverSourceLabel || 'Source A') : 'Historical Source'));
+      const meta = useMid ? (beat.midSourceMeta || beat.sourceMeta || beat.label || '') : (beat.sourceMeta || beat.label || '');
+      photoCap.textContent = cap;
+      if (photoSourceTag) photoSourceTag.textContent = tag;
+      if (photoSourceMeta) {
+        const licMatch = meta.match(/\s*·\s*((?:Wellcome Collection\s*·\s*)?CC\s*BY(?:-SA)?(?:\s*[\d.]+)?)$/i);
+        if (licMatch) {
+          const mainPart = meta.slice(0, licMatch.index);
+          photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span><span class="ps-lic"></span>';
+          photoSourceMeta.firstChild.textContent = mainPart;
+          photoSourceMeta.lastChild.textContent = '· ' + licMatch[1];
+        } else {
+          photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+          photoSourceMeta.firstChild.textContent = meta;
+        }
+      }
+    }
+
+    function renderTriptych(beat) {
+      if (!photoTriptych) return;
+      if (Array.isArray(beat.compareImages) && beat.compareImages.length) {
+        photoTriptych.innerHTML = beat.compareImages
+          .slice(0, 3)
+          .map((ci) => {
+            const pair = TRI_TONES[String(ci.tone || 'blue').toLowerCase()] || TRI_TONES.blue;
+            return `<div class="triptych-pane" style="border-color:${pair[0]};">
+              <div class="triptych-head">
+                <span class="triptych-label" style="color:${pair[1]};">${ci.label || ''}</span>
+                ${ci.sub ? `<span class="triptych-sub">${ci.sub}</span>` : ''}
+              </div>
+              <div class="triptych-img-wrap">
+                <img src="${ci.src}" alt="${ci.label || ''}" />
+              </div>
+            </div>`;
+          })
+          .join('');
+        photoTriptych.classList.add('is-visible');
+        photoTriptych.removeAttribute('aria-hidden');
+        photoCap.style.display = 'none';
       } else {
-        playStepAt(0, false);
+        photoTriptych.classList.remove('is-visible');
+        photoTriptych.setAttribute('aria-hidden', 'true');
+        photoCap.style.display = '';
+      }
+    }
+
+    function transitionPhotoTo(imgSrc, beat, opts = {}) {
+      const instant = Boolean(opts.instant);
+      const pullingBack = Boolean(opts.pullingBack);
+      const camCfg = opts.isMidSwap
+        ? { ...beat, id: 'mid', originX: 50, originY: 50, scale: 1.08, driftScale: 1.12, durSec: Math.max(8, (beat.durSec || 18) * (1 - Number(beat.midAtFrac ?? 0.58))) }
+        : beat;
+
+      if (currentImageSrc === imgSrc) {
+        const curCam = getActiveCam();
+        if (camCfg.driftScale && Number(camCfg.driftScale) > 1.02 && Number(camCfg.scale || 1) <= 1.15 && !pullingBack && !instant) {
+          curCam.driftTo(camCfg);
+        } else {
+          curCam.glideTo(curCam.computeState(camCfg), { instant, pullingBack });
+        }
+        return;
+      }
+
+      const myToken = ++swapToken;
+      const nextLayer = activeLayer === 'a' ? 'b' : 'a';
+      const nextImg = nextLayer === 'a' ? photoFgA : photoFgB;
+      const prevImg = nextLayer === 'a' ? photoFgB : photoFgA;
+      const nextCam = nextLayer === 'a' ? camA : camB;
+      const prevCam = nextLayer === 'a' ? camB : camA;
+
+      nextImg.src = imgSrc;
+      nextImg.alt = opts.isMidSwap ? (beat.midCaption || beat.caption || '') : (beat.caption || '');
+      photoBlur.src = imgSrc;
+
+      const commitCrossfade = () => {
+        if (swapToken !== myToken) return;
+        prevCam.freezeAtLive();
+        nextCam.cancel();
+        const startScale = camCfg.id === 'b0' || (Number(camCfg.scale || 1) <= 1.01 && !camCfg.driftScale) ? 1 : 1.02;
+        nextCam.glideTo({ dx: 0, dy: 0, scale: startScale }, { instant: true });
+
+        activeLayer = nextLayer;
+        currentImageSrc = imgSrc;
+        nextImg.classList.add('is-active');
+        nextImg.removeAttribute('aria-hidden');
+        prevImg.classList.remove('is-active');
+        prevImg.setAttribute('aria-hidden', 'true');
+
+        requestAnimationFrame(() => {
+          if (swapToken !== myToken) return;
+          if (instant) {
+            nextCam.glideTo(nextCam.computeState(camCfg), { instant: true });
+          } else {
+            nextCam.driftTo(camCfg);
+          }
+        });
+      };
+
+      if (typeof nextImg.decode === 'function') {
+        nextImg.decode().then(commitCrossfade, commitCrossfade);
+      } else if (nextImg.complete) {
+        commitCrossfade();
+      } else {
+        nextImg.onload = commitCrossfade;
+      }
+    }
+
+    function renderRollingCaption(beatIdx, currentTime = 0) {
+      if (!TOUR_DATA.beats[beatIdx]) return;
+      const beat = TOUR_DATA.beats[beatIdx];
+      const nextBeat = TOUR_DATA.beats[beatIdx + 1];
+      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const sig = `${beatIdx}|${chunkText}`;
+      if (sig === lastRenderedChunk) return;
+      lastRenderedChunk = sig;
+      const isB = beat.voiceKey === 'male_historian';
+      subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    function updateTopStepReveal(beatIdx, currentTime = 0) {
+      if (!TOUR_DATA.beats[beatIdx]) return;
+      const beat = TOUR_DATA.beats[beatIdx];
+      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const isEstablishing = beat.id === 'b0';
+      tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
+        const part = Number(el.dataset.part || 0);
+        if (isLastBeat) {
+          el.classList.add('is-lit');
+        } else if (gType === 'verdict3') {
+          el.classList.toggle('is-lit', part === 0);
+        } else if (isEstablishing) {
+          el.classList.toggle('is-lit', part === 0);
+        } else {
+          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        }
+      });
+    }
+
+    function applyBeat(idx, currentTime = 0, opts = {}) {
+      if (!TOUR_DATA.beats[idx]) return;
+      const beat = TOUR_DATA.beats[idx];
+      const instant = Boolean(opts.instant);
+      const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
+      currentBeatIdx = idx;
+
+      const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
+      if (graphicIdx !== currentGraphicIdx) {
+        currentGraphicIdx = graphicIdx;
+        const topCfg = TOP_GRAPHICS[graphicIdx] || TOP_GRAPHICS[0];
+        kBadge.textContent = topCfg.badge;
+        kDate.textContent = topCfg.date;
+        tvCanvas.innerHTML = topCfg.html;
+        autoFitLeftPanel();
+      }
+      updateTopStepReveal(idx, currentTime);
+
+      renderTriptych(beat);
+      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
+      activePhotoVariant = wantMid ? 'mid' : 'main';
+      syncPhotoHeaderAndCap(beat, wantMid);
+      if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
+        transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
+      }
+
+      renderRollingCaption(idx, currentTime || beat.startSec);
+      Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
+      endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+    }
+
+    if (typeof ResizeObserver === 'function' && photoStage) {
+      let lastStageW = photoStage.clientWidth;
+      let lastStageH = photoStage.clientHeight;
+      const stageResizeObserver = new ResizeObserver(() => {
+        autoFitLeftPanel();
+        const nextW = photoStage.clientWidth;
+        const nextH = photoStage.clientHeight;
+        if (Math.abs(nextW - lastStageW) < 2 && Math.abs(nextH - lastStageH) < 2) return;
+        lastStageW = nextW;
+        lastStageH = nextH;
+        const beat = TOUR_DATA.beats[currentBeatIdx];
+        const curCam = getActiveCam();
+        if (beat && !curCam.isAnimating()) {
+          curCam.glideTo(curCam.computeState(beat), { instant: true });
+        }
+      });
+      stageResizeObserver.observe(photoStage);
+    }
+
+    function syncPlayUi() {
+      const playing = !audio.paused && !audio.ended;
+      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      if (playing) {
+        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+      } else {
+        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+      }
+    }
+
+    function escAttr(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+    dotsWrap.innerHTML = TOUR_DATA.beats
+      .map((b, i) => {
+        const lbl = escAttr(b.label || `Beat ${i + 1} of ${TOUR_DATA.beats.length}`);
+        return `<button type="button" class="hrh-beat-dot ${i === 0 ? 'is-active' : ''}" title="${lbl}" aria-label="${lbl}" onclick="jumpToBeat(${i})"></button>`;
+      })
+      .join('');
+    TOUR_DATA.beats.forEach((b) => {
+      const im = new Image(); im.src = b.image;
+      if (b.midImage) { const mim = new Image(); mim.src = b.midImage; }
+      if (Array.isArray(b.compareImages)) {
+        b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
+      }
+    });
+    syncPlayUi();
+
+    function startStory() {
+      document.body.dataset.view = 'story';
+      audio.currentTime = 0;
+      currentBeatIdx = -1;
+      currentGraphicIdx = -1;
+      lastRenderedChunk = '';
+      applyBeat(0, 0);
+      audio.playbackRate = SPEEDS[speedIdx];
+      audio.play().catch(() => {});
+    }
+
+    function startOrToggle() {
+      if (audio.paused) {
+        if (audio.ended || audio.currentTime === 0) {
+          startStory();
+          return;
+        }
+        audio.playbackRate = SPEEDS[speedIdx];
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    }
+
+    function jumpToBeat(idx) {
+      if (!TOUR_DATA.beats[idx]) return;
+      const b = TOUR_DATA.beats[idx];
+      audio.currentTime = b.startSec;
+      lastRenderedChunk = '';
+      applyBeat(idx, b.startSec);
+      if (audio.paused) {
+        audio.playbackRate = SPEEDS[speedIdx];
+        audio.play().catch(() => {});
+      }
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      if (audio.paused && audio.currentTime === 0) return;
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, audio.currentTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!audio.paused) {
+          renderRollingCaption(currentBeatIdx, audio.currentTime);
+          updateTopStepReveal(currentBeatIdx, audio.currentTime);
+        }
+      }
+      syncPlayUi();
+    });
+
+    audio.addEventListener('play', () => {
+      syncPlayUi();
+      getActiveCam().resume();
+    });
+    audio.addEventListener('pause', () => {
+      syncPlayUi();
+      getActiveCam().pause();
+    });
+    audio.addEventListener('ended', () => {
+      syncPlayUi();
+      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+      endChoices.classList.add('is-visible');
+    });
+
+    function toggleCc() {
+      ccEnabled = !ccEnabled;
+      document.body.classList.toggle('cc-off', !ccEnabled);
+      document.getElementById('btn-cc').classList.toggle('is-on', ccEnabled);
+    }
+
+    function cycleSpeed() {
+      speedIdx = (speedIdx + 1) % SPEEDS.length;
+      audio.playbackRate = SPEEDS[speedIdx];
+      if ('preservesPitch' in audio) audio.preservesPitch = true;
+      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+    }
+
+    function toggleLoupe() {
+      loupeOn = !loupeOn;
+      document.getElementById('btn-loupe').classList.toggle('is-on', loupeOn);
+      if (!loupeOn) loupeEl.style.display = 'none';
+    }
+
+    photoStage.addEventListener('mousemove', (e) => {
+      if (!loupeOn) return;
+      const activeImg = getActiveImg();
+      const rect = activeImg.getBoundingClientRect();
+      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+        loupeEl.style.display = 'none';
+        return;
+      }
+      const zoom = 2.6;
+      const relX = (e.clientX - rect.left) / rect.width;
+      const relY = (e.clientY - rect.top) / rect.height;
+      loupeEl.style.display = 'block';
+      loupeEl.style.left = `${e.clientX - 90}px`;
+      loupeEl.style.top = `${e.clientY - 90}px`;
+      loupeEl.style.backgroundImage = `url('${activeImg.src}')`;
+      loupeEl.style.backgroundSize = `${rect.width * zoom}px ${rect.height * zoom}px`;
+      loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
+    });
+
+    function switchView(view, enableBlanks) {
+      if (view !== 'story') audio.pause();
+      document.body.dataset.view = view;
+      if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
+      if (view === 'sheet') {
+        fitMat();
+        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      player.pause();
-      player.currentTime = 0;
-      player.onended = null;
-      mode = 'idle';
-      currentStepIdx = 0;
-      clearVisualHighlights();
-      updateHeaderButtons();
+      audio.pause();
+      audio.currentTime = 0;
+    }
+    window.stopAllAudio = stopAllAudio;
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistration().then((r) => { if (r) r.update(); }).catch(() => {});
     }
 
+    window.addEventListener('beforeunload', stopAllAudio);
     window.addEventListener('keydown', (e) => {
-      if (mode === 'idle') return;
-      if (e.key === ' ') {
-        e.preventDefault();
-        toggleFullStoryAudio();
-      } else if (e.key === 'ArrowDown' || (e.key === 'ArrowRight' && e.altKey)) {
-        e.preventDefault();
-        playStepAt(Math.min(AUDIO_STEPS.length - 1, currentStepIdx + 1), true);
-      } else if (e.key === 'ArrowUp' || (e.key === 'ArrowLeft' && e.altKey)) {
-        e.preventDefault();
-        playStepAt(Math.max(0, currentStepIdx - 1), true);
+      if (e.key === 'Escape') {
+        const qm = document.getElementById('qc-modal');
+        if (qm && qm.classList.contains('is-open')) { closeQuickCheck(); return; }
       }
+      if (document.body.dataset.view !== 'story') return;
+      if (e.key === ' ') { e.preventDefault(); startOrToggle(); }
+      else if (e.key === 'ArrowRight') jumpToBeat(Math.min(TOUR_DATA.beats.length - 1, currentBeatIdx + 1));
+      else if (e.key === 'ArrowLeft') jumpToBeat(Math.max(0, currentBeatIdx - 1));
+      else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    window.addEventListener('beforeunload', stopAllAudio);
+    let blanksOn = false;
+    function makeCue(str) {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
+      return str.trim().split(/\s+/).map((w) => {
+        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+        if (!m) return w;
+        const [, pre, core, post] = m;
+        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
+        return pre + core[0] + '•••' + post;
+      }).join(' ');
+    }
+    function toggleMatBlanks(forceState) {
+      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
+      document.body.classList.toggle('qs-blanks-active', blanksOn);
+      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
+      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
+        if (!el.dataset.orig) el.dataset.orig = el.textContent;
+        if (blanksOn) {
+          el.classList.add('qs-blank'); el.classList.remove('is-rev');
+          el.textContent = makeCue(el.dataset.orig);
+        } else {
+          el.classList.remove('qs-blank', 'is-rev');
+          el.textContent = el.dataset.orig;
+        }
+      });
+    }
+    window.setQuickStoryTestMe = (enabled) => {
+      if (enabled) switchView('sheet', true);
+      else toggleMatBlanks(false);
+    };
+    document.addEventListener('click', (e) => {
+      const b = e.target.closest('.qs-blank');
+      if (!b) return;
+      e.stopPropagation();
+      const rev = b.classList.toggle('is-rev');
+      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
+    }, true);
+
+    let qcI = 0, qcS = 0;
+    function openQuickCheck() {
+      if (!QC.length) return;
+      audio.pause();
+      qcI = 0; qcS = 0; renderQc();
+      document.getElementById('qc-modal').classList.add('is-open');
+    }
+    function closeQuickCheck() { document.getElementById('qc-modal').classList.remove('is-open'); }
+    function renderQc() {
+      const item = QC[qcI];
+      document.getElementById('qc-hdr-title').textContent = `⚡ Question ${qcI + 1} of ${QC.length}`;
+      document.getElementById('qc-q').textContent = item.q;
+      document.getElementById('qc-score').textContent = `Score: ${qcS} / ${QC.length}`;
+      const fb = document.getElementById('qc-fb'); fb.className = 'qc-fb'; fb.textContent = '';
+      const nxt = document.getElementById('qc-next'); nxt.style.display = 'none';
+      const box = document.getElementById('qc-opts'); box.innerHTML = '';
+      item.opts.forEach((txt, i) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'qc-opt'; b.textContent = txt;
+        b.onclick = () => {
+          box.querySelectorAll('.qc-opt').forEach((ob, oi) => {
+            ob.disabled = true;
+            if (oi === item.ans) ob.classList.add('right');
+            else if (oi === i) ob.classList.add('wrong');
+          });
+          if (i === item.ans) qcS++;
+          document.getElementById('qc-score').textContent = `Score: ${qcS} / ${QC.length}`;
+          fb.textContent = item.fb; fb.className = 'qc-fb show';
+          nxt.style.display = 'inline-flex';
+          nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+        };
+        box.appendChild(b);
+      });
+    }
+    function nextQc() {
+      if (qcI < QC.length - 1) { qcI++; renderQc(); }
+      else closeQuickCheck();
+    }
   </script>
 </body>
 </html>
