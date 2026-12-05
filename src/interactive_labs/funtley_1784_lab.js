@@ -16,47 +16,47 @@ const FALLBACK_FILM_DATA = {
   title: 'Inside Funtley Ironworks, 1784',
   subtitle: 'How Henry Cort’s Hampshire puddling furnace and grooved rollers transformed Britain',
   credit: 'Historical reconstruction grounded in the 1784 Funtley watercolour, National Archives E 144/31, and Patents No. 1351 (1783) & No. 1420 (1784).',
-  durationSec: 47.29,
+  durationSec: 47.83,
   chapters: [
     {
       id: 'c1',
       label: '1. Funtley Mill',
       badge: 'RIVER MEON • 1784',
       startSec: 0,
-      endSec: 8.71,
+      endSec: 8.59,
       subtitle: 'Hampshire, 1784. Beside the River Meon at Funtley, Henry Cort paired coal heat with waterpower.',
     },
     {
       id: 'c2',
       label: '2. Brick Fire-Bridge',
       badge: 'PATENT NO. 1420 • FEB 1784',
-      startSec: 8.71,
-      endSec: 17.9,
+      startSec: 8.59,
+      endSec: 17.64,
       subtitle: 'Inside his brick air furnace, a solid wall blocked sulphur coal, bouncing clean flame onto melting pig iron.',
     },
     {
       id: 'c3',
       label: '3. Stirring & Blue Flames',
       badge: 'COMING TO NATURE',
-      startSec: 17.9,
-      endSec: 26.88,
+      startSec: 17.64,
+      endSec: 26.48,
       subtitle: 'Through the door slot, puddlers stirred the pool until blue flames burned carbon away into white-hot wrought iron.',
     },
     {
       id: 'c4',
       label: '4. Tilt Hammer',
       badge: '9 CWT SHINGLING HAMMER',
-      startSec: 26.88,
-      endSec: 36.99,
+      startSec: 26.48,
+      endSec: 36.41,
       subtitle: 'Next, a waterwheel tilt hammer smashed that spongy ball, squeezing out showers of black glassy Funtley waste slag.',
     },
     {
       id: 'c5',
       label: '5. Grooved Rollers',
       badge: 'PATENT NO. 1351 • JAN 1783',
-      startSec: 36.99,
-      endSec: 47.29,
-      subtitle: 'Finally, Cort’s grooved rollers of 1783 rolled uniform Royal Navy bars fifteen times faster than hand hammers.',
+      startSec: 36.41,
+      endSec: 47.83,
+      subtitle: 'Finally, Cort’s grooved rollers—patented a year earlier, in 1783—rolled uniform Royal Navy bars fifteen times faster than hand hammers.',
     },
   ],
 };
@@ -458,7 +458,7 @@ function ensureStyles() {
     }
     .hh-fl-ev-card img {
       width: 100%;
-      height: 64px;
+      height: 50px;
       object-fit: cover;
       border-radius: 4px;
       display: block;
@@ -998,8 +998,8 @@ export async function openFuntley1784Lab(options = {}) {
               </button>
             </div>
 
-            <details class="hh-fl-evidence-details">
-              <summary><i class="fa-solid fa-magnifying-glass"></i> Compare with Real Funtley Evidence (Click any source to enlarge)</summary>
+            <details class="hh-fl-evidence-details" open>
+              <summary><i class="fa-solid fa-magnifying-glass"></i> Compare with Real Funtley Evidence — Link to Source C (Click any photo or plate to enlarge)</summary>
               <div class="hh-fl-evidence-grid">
                 ${REAL_EVIDENCE_GALLERY.map(
                   (ev, idx) => `
@@ -1073,7 +1073,7 @@ export async function openFuntley1784Lab(options = {}) {
                   <span id="hh-fl-damper-pct" style="color:#fbbf24;min-width:34px;">72%</span>
                 </label>
                 <button type="button" class="hh-fl-btn hh-fl-btn-primary" id="hh-fl-stir-btn">
-                  <i class="fa-solid fa-wand-magic-sparkles"></i> Hold to Stir with Rabble Bar
+                  <i class="fa-solid fa-fire-burner"></i> Hold to Stir with Rabble Bar
                 </button>
                 <button type="button" class="hh-fl-btn" id="hh-fl-wall-toggle">
                   <i class="fa-solid fa-triangle-exclamation"></i> What if coal touched the iron?
@@ -1299,8 +1299,12 @@ export async function openFuntley1784Lab(options = {}) {
 
   const labPlates = {};
   for (const [k, file] of [
+    ['s1_closed', '/video/funtley_lab_s1_closed.jpg'],
     ['s1_start', '/video/funtley_lab_s1_start.jpg'],
     ['s1_molten', '/video/funtley_lab_s1_molten.jpg'],
+    ['s1_candles', '/video/funtley_lab_s1_candles.jpg'],
+    ['s1_ball', '/video/funtley_lab_s1_ball.jpg'],
+    ['s1_broken', '/video/funtley_lab_s1_broken.jpg'],
     ['s2_start', '/video/funtley_lab_s2_start.jpg'],
     ['s2_strike', '/video/funtley_lab_s2_strike.jpg'],
     ['s3_start', '/video/funtley_lab_s3_start.jpg'],
@@ -1311,21 +1315,45 @@ export async function openFuntley1784Lab(options = {}) {
     labPlates[k] = img;
   }
 
+  function createLabVideo(file) {
+    const v = document.createElement('video');
+    v.crossOrigin = 'anonymous';
+    v.muted = true;
+    v.playsInline = true;
+    v.preload = 'auto';
+    v.src = getAssetUrl(file);
+    return v;
+  }
+  const labVideos = {
+    s2: createLabVideo('/video/funtley_lab_s2_hammer.mp4'),
+    s3: createLabVideo('/video/funtley_lab_s3_rollers.mp4'),
+  };
+  let s2PlayUntil = -1;
+  let s3TargetTime = 0;
+
   function isPlateReady(img) {
     return Boolean(img && img.complete && img.naturalWidth > 0);
   }
 
-  function drawCoverPlate(img, W, H, alpha = 1, dx = 0, dy = 0) {
-    const scale = Math.max(W / img.naturalWidth, H / img.naturalHeight);
-    const dw = img.naturalWidth * scale;
-    const dh = img.naturalHeight * scale;
+  function isVideoFrameReady(v) {
+    return Boolean(v && v.readyState >= 2 && v.videoWidth > 0 && v.videoHeight > 0);
+  }
+
+  function drawCoverMedia(media, natW, natH, W, H, alpha = 1, dx = 0, dy = 0) {
+    const scale = Math.max(W / natW, H / natH);
+    const dw = natW * scale;
+    const dh = natH * scale;
     const ox = (W - dw) * 0.5 + dx;
     const oy = (H - dh) * 0.5 + dy;
     ctx.save();
     ctx.globalAlpha = alpha;
-    ctx.drawImage(img, ox, oy, dw, dh);
+    ctx.drawImage(media, ox, oy, dw, dh);
     ctx.restore();
     return { x: ox, y: oy, w: dw, h: dh };
+  }
+
+  function drawCoverPlate(img, W, H, alpha = 1, dx = 0, dy = 0) {
+    return drawCoverMedia(img, img.naturalWidth, img.naturalHeight, W, H, alpha, dx, dy);
   }
 
   function drawGlassPill(text, x, y, border = 'rgba(251, 191, 36, 0.55)', fg = '#fef3c7') {
@@ -1445,6 +1473,14 @@ export async function openFuntley1784Lab(options = {}) {
     sim.sledgeAnim = 0;
     sim.sledgeStruck = false;
     sim.particles = [];
+    s2PlayUntil = -1;
+    s3TargetTime = 0;
+    try {
+      labVideos.s2.pause();
+      labVideos.s2.currentTime = 0;
+      labVideos.s3.pause();
+      labVideos.s3.currentTime = 0;
+    } catch (_) {}
     wallToggleBtn.classList.remove('is-on');
     autoHammerBtn.classList.remove('is-on');
     nextS2Btn.style.display = 'none';
@@ -1458,6 +1494,18 @@ export async function openFuntley1784Lab(options = {}) {
     ctrlS1.style.display = num === 1 ? 'flex' : 'none';
     ctrlS2.style.display = num === 2 ? 'flex' : 'none';
     ctrlS3.style.display = num === 3 ? 'flex' : 'none';
+    try {
+      if (num === 2) {
+        if (labVideos.s2.readyState === 0) labVideos.s2.load();
+      } else {
+        labVideos.s2.pause();
+      }
+      if (num === 3) {
+        if (labVideos.s3.readyState === 0) labVideos.s3.load();
+      } else {
+        labVideos.s3.pause();
+      }
+    } catch (_) {}
     syncLabDeckUI();
   }
 
@@ -1585,6 +1633,16 @@ export async function openFuntley1784Lab(options = {}) {
   function triggerHammerStrike() {
     if (sim.hammerAnim > 0.05) return;
     sim.hammerAnim = 1;
+    const v2 = labVideos.s2;
+    if (isVideoFrameReady(v2)) {
+      const segLen = Math.max(1.25, ((v2.duration || 8) - 0.5) / 5);
+      const startAt = Math.min(Math.max(0, sim.strikes * segLen), Math.max(0, (v2.duration || 8) - 1.5));
+      try {
+        v2.currentTime = startAt;
+        s2PlayUntil = Math.min(v2.duration || 8, startAt + segLen);
+        v2.play().catch(() => {});
+      } catch (_) {}
+    }
     setTimeout(() => {
       if (sim.strikes < 5) sim.strikes++;
       ambientAudio.playHammerImpact();
@@ -1592,7 +1650,7 @@ export async function openFuntley1784Lab(options = {}) {
       spawnParticles(W * 0.52, H * 0.59, 36, 'slag');
       spawnParticles(W * 0.52, H * 0.59, 28, 'spark');
       syncLabDeckUI();
-    }, 180);
+    }, 240);
   }
   hammerBtn.addEventListener('click', triggerHammerStrike);
   autoHammerBtn.addEventListener('click', () => {
@@ -1604,8 +1662,19 @@ export async function openFuntley1784Lab(options = {}) {
     sim.rollPass = sim.rollPass >= 3 ? 1 : sim.rollPass + 1;
     sim.rollAnim = 1;
     sim.sledgeStruck = false;
+    const v3 = labVideos.s3;
+    if (isVideoFrameReady(v3)) {
+      const dur = v3.duration || 8;
+      const targets = [0, dur * 0.34, dur * 0.68, Math.max(0.5, dur - 0.12)];
+      const prevStart = sim.rollPass === 1 ? 0 : targets[sim.rollPass - 1];
+      s3TargetTime = targets[sim.rollPass] || dur - 0.12;
+      try {
+        v3.currentTime = Math.min(prevStart, s3TargetTime);
+        v3.play().catch(() => {});
+      } catch (_) {}
+    }
     const { W, H } = getLogicalSize();
-    spawnParticles(W * 0.44, H * 0.5, 22, 'spark');
+    spawnParticles(W * 0.48, H * 0.54, 22, 'spark');
     syncLabDeckUI();
   });
 
@@ -1686,115 +1755,74 @@ export async function openFuntley1784Lab(options = {}) {
     if (isPlateReady(labPlates.s1_start) && isPlateReady(labPlates.s1_molten)) {
       ctx.fillStyle = '#07090f';
       ctx.fillRect(0, 0, W, H);
-      const meltMix = sim.damper < 40 ? 0.08 : Math.min(1, 0.25 + sim.puddleProgress * 0.85);
-      const box = drawCoverPlate(labPlates.s1_start, W, H, 1);
-      if (meltMix > 0.01) {
-        drawCoverPlate(labPlates.s1_molten, W, H, meltMix);
+      let box;
+
+      if (sim.wallBroken && isPlateReady(labPlates.s1_broken)) {
+        // Real photoreal plate where the brick fire-bridge wall is physically removed
+        box = drawCoverPlate(labPlates.s1_broken, W, H, 1);
+      } else if (sim.damper < 40 && isPlateReady(labPlates.s1_closed)) {
+        // Real photoreal plate where the top chimney damper lid is shut flat, choking the fire
+        const openMix = Math.max(0, (sim.damper - 10) / 30);
+        box = drawCoverPlate(labPlates.s1_closed, W, H, 1);
+        if (openMix > 0.02) {
+          drawCoverPlate(labPlates.s1_start, W, H, openMix * 0.65);
+        }
+      } else {
+        const p = sim.puddleProgress;
+        box = drawCoverPlate(labPlates.s1_start, W, H, 1);
+        const meltAlpha = Math.min(1, 0.25 + p * 2.4);
+        if (meltAlpha > 0.01) {
+          drawCoverPlate(labPlates.s1_molten, W, H, meltAlpha);
+        }
+        // Genuine photorealistic pale-blue CO "puddler's candles" & rabble rod plate
+        if (p > 0.2 && isPlateReady(labPlates.s1_candles)) {
+          const candlesAlpha = p < 0.72
+            ? Math.min(1, (p - 0.2) / 0.22)
+            : Math.max(0, 1 - (p - 0.72) / 0.2);
+          if (candlesAlpha > 0.01) {
+            drawCoverPlate(labPlates.s1_candles, W, H, candlesAlpha);
+          }
+        }
+        // Genuine photorealistic blazing white-hot spongy ball ("Coming to Nature")
+        if (p > 0.72 && isPlateReady(labPlates.s1_ball)) {
+          const ballAlpha = Math.min(1, (p - 0.72) / 0.22);
+          if (ballAlpha > 0.01) {
+            drawCoverPlate(labPlates.s1_ball, W, H, ballAlpha);
+          }
+        }
       }
 
-      const draught = Math.max(0.15, sim.damper / 100);
-      if (sim.damper < 40) {
-        ctx.fillStyle = `rgba(2, 6, 23, ${(40 - sim.damper) / 70})`;
-        ctx.fillRect(0, 0, W, H);
+      // Subtle living flame breath inside the vaulted arch (no solid cartoon shapes!)
+      if (!sim.wallBroken && sim.damper >= 40) {
+        const draught = Math.max(0.2, sim.damper / 100);
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        const shimmer = 0.09 + Math.sin(sim.t * 6.5) * 0.035;
+        const fg = ctx.createRadialGradient(
+          box.x + box.w * 0.44,
+          box.y + box.h * 0.42,
+          box.w * 0.02,
+          box.x + box.w * 0.46,
+          box.y + box.h * 0.46,
+          box.w * (0.14 + draught * 0.08),
+        );
+        fg.addColorStop(0, `rgba(255, 215, 130, ${shimmer * draught})`);
+        fg.addColorStop(1, 'rgba(249, 115, 22, 0)');
+        ctx.fillStyle = fg;
+        ctx.fillRect(box.x, box.y, box.w, box.h);
+        ctx.restore();
       }
 
-      // Live additive volumetric flame shimmer along vaulted brick arch
-      ctx.save();
-      ctx.globalCompositeOperation = 'lighter';
-      const wob = Math.sin(sim.t * 7.5) * 6;
-      const fg = ctx.createRadialGradient(
-        box.x + box.w * 0.44,
-        box.y + box.h * 0.31 + wob * 0.4,
-        box.w * 0.03,
-        box.x + box.w * 0.47,
-        box.y + box.h * 0.36,
-        box.w * (0.14 + draught * 0.14),
+      // Crisp frosted callout pills matching corrected furnace geometry
+      drawGlassPill('1. Coal Grate', box.x + box.w * 0.17, box.y + box.h * 0.91);
+      drawGlassPill(
+        sim.wallBroken ? '2. Bridge Removed!' : '2. Brick Fire-Bridge',
+        box.x + box.w * 0.34,
+        box.y + box.h * 0.91,
+        sim.wallBroken ? '#ef4444' : 'rgba(251,191,36,0.55)',
       );
-      fg.addColorStop(0, `rgba(255, 220, 140, ${0.28 * draught})`);
-      fg.addColorStop(0.55, `rgba(249, 115, 22, ${0.18 * draught})`);
-      fg.addColorStop(1, 'rgba(249, 115, 22, 0)');
-      ctx.fillStyle = fg;
-      ctx.fillRect(box.x, box.y, box.w, box.h);
-      ctx.restore();
-
-      const hX = box.x + box.w * 0.44;
-      const hW = box.w * 0.27;
-      const hY = box.y + box.h * 0.67;
-
-      // Yellow-olive sulphur smoke pouring over fire-bridge if wallBroken toggled
-      if (sim.wallBroken) {
-        ctx.save();
-        for (let s = 0; s < 9; s++) {
-          const prog = (sim.t * 0.34 + s / 9) % 1;
-          const sx = box.x + box.w * (0.24 + prog * 0.43);
-          const sy = box.y + box.h * (0.48 + Math.sin(prog * 7 + s) * 0.08 + prog * 0.15);
-          ctx.fillStyle = `rgba(202, 138, 4, ${0.42 * Math.sin(prog * Math.PI)})`;
-          ctx.beginPath();
-          ctx.arc(sx, sy, 18 + prog * 18, 0, Math.PI * 2);
-          ctx.fill();
-        }
-        drawGlassPill('FIRE-BRIDGE REMOVED: COAL SULPHUR POISONING IRON!', box.x + box.w * 0.5, box.y + box.h * 0.12, '#ef4444', '#fecaca');
-        ctx.restore();
-      }
-
-      // Blue CO gas "puddler's candles" during decarburisation
-      const p = sim.puddleProgress;
-      if (!sim.wallBroken && sim.damper >= 40 && p > 0.05 && p < 0.94) {
-        const cAlpha = Math.sin(p * Math.PI) * 0.95;
-        ctx.save();
-        ctx.globalCompositeOperation = 'lighter';
-        for (const c of sim.candles) {
-          const cx = hX + hW * c.x;
-          const flick = Math.sin(sim.t * 10 + c.phase) * 5;
-          const ch = (18 + c.h * 18) * cAlpha;
-          ctx.fillStyle = `rgba(56, 189, 248, ${0.78 * cAlpha})`;
-          ctx.beginPath();
-          ctx.moveTo(cx - 5, hY);
-          ctx.quadraticCurveTo(cx + flick, hY - ch, cx + 5, hY);
-          ctx.fill();
-        }
-        ctx.restore();
-      }
-
-      // "Coming to Nature": dazzling incandescent white-hot solid loop swelling inside the fire
-      if (p > 0.38 && !sim.wallBroken) {
-        const bf = Math.min(1, (p - 0.38) / 0.62);
-        const bx = hX + hW * 0.52 + (sim.stirring ? Math.sin(sim.t * 5) * 14 : 0);
-        const by = hY - 4 - bf * 6;
-        const rad = 16 + bf * 24;
-        ctx.save();
-        ctx.globalCompositeOperation = 'lighter';
-        const bg = ctx.createRadialGradient(bx, by, 2, bx, by, rad * 1.9);
-        bg.addColorStop(0, '#ffffff');
-        bg.addColorStop(0.45, `rgba(255, 244, 195, ${0.55 + bf * 0.45})`);
-        bg.addColorStop(1, 'rgba(249, 115, 22, 0)');
-        ctx.fillStyle = bg;
-        ctx.beginPath();
-        ctx.arc(bx, by, rad * 1.9, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.restore();
-      }
-
-      // Animated iron rabble bar entering hearth when stirring
-      if (sim.stirring) {
-        const rabX = hX + hW * 0.5 + (sim.dragRabbleX ? sim.dragRabbleX * 48 : Math.sin(sim.t * 8) * 44);
-        ctx.save();
-        ctx.strokeStyle = '#cbd5e1';
-        ctx.lineWidth = 4;
-        ctx.lineCap = 'round';
-        ctx.beginPath();
-        ctx.moveTo(rabX, hY + 2);
-        ctx.lineTo(box.x + box.w * 0.72, box.y + box.h * 0.64);
-        ctx.lineTo(W, box.y + box.h * 0.68);
-        ctx.stroke();
-        ctx.restore();
-      }
-
-      // Crisp frosted callout pills
-      drawGlassPill('1. Coal Grate', box.x + box.w * 0.21, box.y + box.h * 0.87);
-      drawGlassPill(sim.wallBroken ? '2. Bridge Removed!' : '2. Brick Fire-Bridge', box.x + box.w * 0.37, box.y + box.h * 0.87, sim.wallBroken ? '#ef4444' : 'rgba(251,191,36,0.55)');
-      drawGlassPill('3. Concave Sand Hearth', box.x + box.w * 0.57, box.y + box.h * 0.87);
-      drawGlassPill(`4. Damper ${sim.damper}%`, box.x + box.w * 0.84, box.y + box.h * 0.87);
+      drawGlassPill('3. Concave Sand Hearth', box.x + box.w * 0.56, box.y + box.h * 0.91);
+      drawGlassPill(`4. Top Chimney Damper: ${sim.damper}%`, box.x + box.w * 0.81, box.y + box.h * 0.12);
       return;
     }
 
@@ -2022,6 +2050,23 @@ export async function openFuntley1784Lab(options = {}) {
   }
 
   function drawStation2(W, H) {
+    const v2 = labVideos.s2;
+    if (isVideoFrameReady(v2)) {
+      if (s2PlayUntil > 0 && v2.currentTime >= s2PlayUntil && !v2.paused) {
+        v2.pause();
+        s2PlayUntil = -1;
+      }
+      ctx.fillStyle = '#07090f';
+      ctx.fillRect(0, 0, W, H);
+      const strikeFlash = sim.hammerAnim > 0 ? Math.sin(sim.hammerAnim * Math.PI) : 0;
+      const shakeX = strikeFlash > 0.35 ? (Math.random() - 0.5) * 5 : 0;
+      const shakeY = strikeFlash > 0.35 ? (Math.random() - 0.5) * 5 : 0;
+      const box = drawCoverMedia(v2, v2.videoWidth, v2.videoHeight, W, H, 1, shakeX, shakeY);
+      const slagPct = Math.min(98, Math.round((sim.strikes / 5) * 98));
+      drawGlassPill('River Meon Waterwheel & Cam', box.x + box.w * 0.34, box.y + box.h * 0.1, 'rgba(56,189,248,0.6)', '#bae6fd');
+      drawGlassPill(`9 cwt Tilt Hammer • Slag Squeezed Out: ${slagPct}%`, box.x + box.w * 0.5, box.y + box.h * 0.91);
+      return;
+    }
     if (isPlateReady(labPlates.s2_start) && isPlateReady(labPlates.s2_strike)) {
       ctx.fillStyle = '#07090f';
       ctx.fillRect(0, 0, W, H);
@@ -2162,13 +2207,23 @@ export async function openFuntley1784Lab(options = {}) {
   }
 
   function drawStation3(W, H) {
-    if (isPlateReady(labPlates.s3_start) && isPlateReady(labPlates.s3_rolled)) {
+    const v3 = labVideos.s3;
+    const videoActive3 = isVideoFrameReady(v3);
+    if (videoActive3 || (isPlateReady(labPlates.s3_start) && isPlateReady(labPlates.s3_rolled))) {
+      if (videoActive3 && !v3.paused && v3.currentTime >= s3TargetTime - 0.04) {
+        v3.pause();
+      }
       ctx.fillStyle = '#07090f';
       ctx.fillRect(0, 0, W, H);
-      const rollMix = sim.rollPass >= 2 ? 1 : sim.rollPass === 1 ? 0.45 : 0;
-      const box = drawCoverPlate(labPlates.s3_start, W, H, 1);
-      if (rollMix > 0.01) {
-        drawCoverPlate(labPlates.s3_rolled, W, H, rollMix);
+      let box;
+      if (videoActive3) {
+        box = drawCoverMedia(v3, v3.videoWidth, v3.videoHeight, W, H, 1);
+      } else {
+        const rollMix = sim.rollPass >= 2 ? 1 : sim.rollPass === 1 ? 0.45 : 0;
+        box = drawCoverPlate(labPlates.s3_start, W, H, 1);
+        if (rollMix > 0.01) {
+          drawCoverPlate(labPlates.s3_rolled, W, H, rollMix);
+        }
       }
 
       if (sim.rollAnim > 0.05) {
@@ -2590,6 +2645,12 @@ export async function openFuntley1784Lab(options = {}) {
     ambientAudio.destroy();
     try {
       video.pause();
+      labVideos.s2.pause();
+      labVideos.s2.removeAttribute('src');
+      labVideos.s2.load();
+      labVideos.s3.pause();
+      labVideos.s3.removeAttribute('src');
+      labVideos.s3.load();
     } catch (_) {}
     if (dialog.open) dialog.close();
     dialog.remove();

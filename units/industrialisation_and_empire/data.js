@@ -343,7 +343,7 @@ export default {
           "question": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
           "questionHeading": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
           "focusClue": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
-          "prose_hash": "c7996c3172"
+          "prose_hash": "9c6a90de83"
         },
         {
           "step": 5,
@@ -441,7 +441,7 @@ export default {
             "connective": "Accelerated bar production fifteen-fold while leaving tons of dark puddling slag along the Meon, forming Hampshire’s only iron slag wall.",
             "because": "Traditional blacksmiths took hours of manual hammering to draw out a single bar, creating an immense industrial production bottleneck.",
             "therefore": "Funtley Ironworks could mass-produce uniform naval hull bolts and railway rails at unprecedented speed and commercial scale.",
-            "prose_hash": "c7996c3172"
+            "prose_hash": "9c6a90de83"
           },
           {
             "step": 5,
@@ -962,7 +962,7 @@ export default {
           "act": 4,
           "title": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
           "theme_heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented steam- and water-driven grooved cylinders beside the River Meon. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
           "image": "/images/ks3_ind/ind_l1_b3_iron_grooved_rolling_mill_pass.jpg",
           "image_alt": "Hand-coloured Regency technical engraving by J. Pass titled ROLLING MILL: Machines for rolling bars and plates of Iron (1826) showing six elevations of heavy geared flat and grooved iron rolling cylinders",
           "caption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (Encyclopaedia Londinensis, 1826, Wellcome Collection V0024519): Geared collared and grooved iron cylinders (Figs. 5–6) of the type patented by Henry Cort at Funtley in 1783–1784 to squeeze out glassy slag and shape wrought-iron bars fifteen times faster than forge hammers.",
@@ -1015,8 +1015,8 @@ export default {
             }
           ],
           "heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented steam- and water-driven grooved cylinders beside the River Meon. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented steam- and water-driven grooved cylinders beside the River Meon. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>"
         },
         {
           "act": 5,
@@ -1335,8 +1335,8 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with steam-driven grooved cylinders?",
-          "q": "What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with steam-driven grooved cylinders?",
+          "question": "What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with water-driven grooved cylinders?",
+          "q": "What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with water-driven grooved cylinders?",
           "options": [
             "Spinning mules",
             "Trip-hammers",
@@ -1472,7 +1472,7 @@ export default {
               },
               {
                 "col": "PEEL Paragraph 2: Cort’s Funtley Technical Breakthrough",
-                "prompt": "Explain how Henry Cort combined his coal-fired puddling furnace (burning off impurities) with steam-powered grooved rollers to shape iron 15 times faster than hammers [1.3, 1.4]."
+                "prompt": "Explain how Henry Cort combined his coal-fired puddling furnace (burning off impurities) with water-driven grooved rollers to shape iron 15 times faster than hammers [1.3, 1.4]."
               }
             ],
             "sentence_starters": [
@@ -1716,8 +1716,8 @@ export default {
             "img": "/images/henry_cort.jpg",
             "mode": "caviglioli_svg",
             "stat": "15x Faster Than Traditional Forge Trip-Hammers",
-            "html": "In <strong>1783</strong>, Cort replaced slow hammers with steam-powered <strong>grooved rollers</strong>. Heavy rollers squeezed out waste and shaped iron bars <strong>fifteen times faster</strong>.",
-            "spoken": "Cort soon added a second breakthrough to shape hot metal. <short pause> In 1783 , Cort replaced slow hammers with steam-powered grooved rollers . Heavy rollers squeezed out waste and shaped iron bars fifteen times faster .",
+            "html": "In <strong>1783</strong>, Cort replaced slow hammers with water-driven <strong>grooved rollers</strong>. Heavy rollers squeezed out waste and shaped iron bars <strong>fifteen times faster</strong>.",
+            "spoken": "Cort soon added a second breakthrough to shape hot metal. <short pause> In 1783 , Cort replaced slow hammers with water-driven grooved rollers . Heavy rollers squeezed out waste and shaped iron bars fifteen times faster .",
             "paired_prose_hash": "94769b54bc",
             "connective": "Cort soon added a second breakthrough to shape hot metal.",
             "prose_hash": "c2fd041628",
@@ -2205,7 +2205,7 @@ export default {
           },
           {
             "stage": 4,
-            "question": "What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with steam-driven grooved cylinders?",
+            "question": "What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with water-driven grooved cylinders?",
             "answer": "Trip-hammers",
             "explanation": "In 1783, Cort patented heavy grooved cylinders to replace slow traditional forge trip-hammers."
           },

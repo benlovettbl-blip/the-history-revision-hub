@@ -288,7 +288,7 @@
       "image": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
       "audio": "/audio/source_tours/iae_l1_src.mp3",
       "credit": "Technical Cross-Section and Plan of a Reverberatory Puddling Furnace (illustrating Henry Cort’s February 1784 Funtley Patent No. 1420), Louis Figuier, Les Merveilles de l’Industrie (1873) • Bibliothèque nationale de France (Public Domain)",
-      "durationSec": 33.9,
+      "durationSec": 37.4,
       "beats": [
         {
           "id": "b1",
@@ -297,12 +297,12 @@
           "scale": 2.1,
           "originX": 23,
           "originY": 21,
-          "subtitle": "In February 1784, Hampshire ironmaster Henry Cort solved a major puzzle. In this upper-left firebox, cheap coal burned fiercely behind a solid brick wall."
+          "subtitle": "This 1873 French drawing illustrates Hampshire ironmaster Henry Cort’s February 1784 breakthrough. In this upper-left firebox, cheap coal burned fiercely behind a solid brick wall."
         },
         {
           "id": "b2",
           "label": "2. The Reverberating Roof",
-          "startSec": 11.4,
+          "startSec": 12.8,
           "scale": 2.1,
           "originX": 40,
           "originY": 18,
@@ -311,11 +311,11 @@
         {
           "id": "b3",
           "label": "3. Stirring the Puddle",
-          "startSec": 22.3,
+          "startSec": 24.5,
           "scale": 2,
           "originX": 36,
           "originY": 73,
-          "subtitle": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle cast iron turned tough."
+          "subtitle": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle pig iron turned into tough wrought iron."
         }
       ]
     },
