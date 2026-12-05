@@ -2503,9 +2503,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     unitId === 'henry_viii_ministers' ||
     unitId === 'cme_new' ||
     unitId === 'weimar_nazi_germany' ||
+    unitId === 'russia_soviet_union' ||
     unitId === 'crime_punishment' ||
     unitId === 'edexcel_medicine' ||
     unitId === 'migrants_britain' ||
+    unitId === 'warfare_british_society' ||
     unitId === 'eee' ||
     unitId === 'usa'
   ) {
@@ -2843,7 +2845,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const isOcrUnitNav = String(unitId || '').startsWith('ocr_');
   const isAqaUnitNav = String(unitId || '').startsWith('aqa_');
   const isGcseUnitNav =
-    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) ||
+    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'weimar_nazi_germany', 'usa'].includes(unitId) ||
     isOcrUnitNav ||
     isAqaUnitNav;
 

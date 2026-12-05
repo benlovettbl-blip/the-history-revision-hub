@@ -1,0 +1,606 @@
+{
+  "unit_id": "russia_soviet_union",
+  "unit_title": "Russia and the Soviet Union, 1917–41",
+  "terms": [
+    {
+      "term": "Autocracy",
+      "definition": "A system of government in which one absolute monarch (the Tsar) holds unlimited personal power without legal limits.",
+      "lesson": "lesson_1_1",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Commander-in-Chief",
+      "definition": "Supreme military leader of all armed forces; Tsar Nicholas II assumed this title at Mogilev in August 1915.",
+      "lesson": "lesson_1_1",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "State Duma",
+      "definition": "The elected national Russian parliament created after the 1905 Revolution, whose powers the Tsar heavily restricted.",
+      "lesson": "lesson_1_1",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Inflation",
+      "definition": "A rapid rise in food and fuel prices that slashed the real value of printed paper roubles by 1917.",
+      "lesson": "lesson_1_1",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Rasputin",
+      "definition": "A controversial Siberian mystic trusted by Tsarina Alexandra for easing her son’s haemophilia, widely hated for influencing ministerial appointments.",
+      "lesson": "lesson_1_1",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Mogilev",
+      "definition": "The railway town in western Russia where Tsar Nicholas II relocated to act as military Commander-in-Chief from 1915.",
+      "lesson": "lesson_1_1",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "International Women’s Day",
+      "definition": "Annual socialist women’s demonstration held on 23 February (8 March), which triggered mass strikes in Petrograd in 1917.",
+      "lesson": "lesson_1_2",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Putilov",
+      "definition": "Petrograd’s largest steel and armaments factory, whose 30,000 locked-out workers joined February 1917 street protests.",
+      "lesson": "lesson_1_2",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Petrograd Garrison",
+      "definition": "Roughly 170,000 soldiers stationed in Petrograd barracks, mostly peasant recruits reluctant to fire on civilians.",
+      "lesson": "lesson_1_2",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Mutiny",
+      "definition": "Open rebellion by soldiers or sailors refusing officers’ orders, decisively carried out by the Volynsky Regiment on 27 February 1917.",
+      "lesson": "lesson_1_2",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Pskov",
+      "definition": "The railway city 150 miles south-west of Petrograd where Nicholas II’s royal train was halted and he abdicated.",
+      "lesson": "lesson_1_2",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Abdication",
+      "definition": "A monarch’s formal renunciation of the throne; Nicholas II signed his on 2 March 1917, ending 304 years of Romanov rule.",
+      "lesson": "lesson_1_2",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Provisional Government",
+      "definition": "Temporary government set up by twelve former Duma deputies after Nicholas II abdicated in March 1917.",
+      "lesson": "lesson_1_3",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Dual Control",
+      "definition": "The awkward power-sharing system from March to October 1917 between the Provisional Government and the Petrograd Soviet.",
+      "lesson": "lesson_1_3",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Soviet Order Number 1",
+      "definition": "The 1 March 1917 decree ordering soldiers to obey Provisional Government commands only when approved by the Petrograd Soviet.",
+      "lesson": "lesson_1_3",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Alexander Kerensky",
+      "definition": "Moderate socialist lawyer who served as Justice Minister, War Minister, and Prime Minister (July–October 1917).",
+      "lesson": "lesson_1_3",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "June Offensive",
+      "definition": "Kerensky’s failed June 1917 military attack against Austria-Hungary, which lost 400,000 troops and destroyed army discipline.",
+      "lesson": "lesson_1_3",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Kornilov Revolt",
+      "definition": "General Lavr Kornilov’s attempted August 1917 military coup against Petrograd, defeated only after Kerensky armed Bolshevik Red Guards.",
+      "lesson": "lesson_1_3",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "April Theses",
+      "definition": "Lenin’s radical April 1917 programme ending cooperation with the Provisional Government and demanding “Peace, Bread and Land”.",
+      "lesson": "lesson_1_4",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "July Days",
+      "definition": "Chaotic armed protests in Petrograd (3–6 July 1917) crushed by loyal troops, briefly driving Lenin into hiding in Finland.",
+      "lesson": "lesson_1_4",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Leon Trotsky",
+      "definition": "Brilliant orator who joined the Bolsheviks in 1917, chaired the Petrograd Soviet, and led the Military Revolutionary Committee in October.",
+      "lesson": "lesson_1_4",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Military Revolutionary Committee",
+      "definition": "The armed coordinating body (MRC) created by the Petrograd Soviet on 9 October 1917 under Trotsky to organise the seizure of power.",
+      "lesson": "lesson_1_4",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Aurora",
+      "definition": "The Baltic Fleet naval cruiser moored on the Neva River whose blank shell at 9:40 pm on 25 October signalled the entry into the Winter Palace.",
+      "lesson": "lesson_1_4",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "Sovnarkom",
+      "definition": "The Council of People’s Commissars—the new Bolshevik government cabinet headed by Vladimir Lenin from October 1917.",
+      "lesson": "lesson_1_4",
+      "key_topic": "Key Topic 1"
+    },
+    {
+      "term": "decrees",
+      "definition": "Immediate executive laws issued by Sovnarkom without waiting for parliamentary debate, such as on peace and land.",
+      "lesson": "lesson_2_1",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Constituent Assembly",
+      "definition": "Russia’s democratically elected parliament of November 1917, shut down by Lenin after sitting for just one day.",
+      "lesson": "lesson_2_1",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Cheka",
+      "definition": "The Bolshevik secret political police created in December 1917 under Felix Dzerzhinsky to crush counter-revolution.",
+      "lesson": "lesson_2_1",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Treaty of Brest-Litovsk",
+      "definition": "The harsh March 1918 peace treaty taking Russia out of the First World War at huge territorial and economic cost.",
+      "lesson": "lesson_2_1",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "reparations",
+      "definition": "Large payments in gold, raw materials or money demanded by Germany under the Treaty of Brest-Litovsk.",
+      "lesson": "lesson_2_1",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Civil War",
+      "definition": "The bloody 1918–21 conflict between Lenin’s Reds and their divided White, Green and national rivals.",
+      "lesson": "lesson_2_2",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Whites",
+      "definition": "A loose anti-Bolshevik coalition including monarchists, former tsarist generals, liberals and moderate socialists.",
+      "lesson": "lesson_2_2",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "foreign intervention",
+      "definition": "Troops, weapons and funds sent by Britain, France, Japan and the USA to aid White forces in 1918–20.",
+      "lesson": "lesson_2_2",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Red Army",
+      "definition": "The five-million-strong revolutionary military force created and disciplined by Leon Trotsky.",
+      "lesson": "lesson_2_2",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "political commissar",
+      "definition": "A loyal Communist official attached to Red Army units to watch ex-tsarist officers and enforce morale.",
+      "lesson": "lesson_2_2",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "pogrom",
+      "definition": "Violent organised mob attack or massacre targeting Jewish communities, widespread during Civil War fighting.",
+      "lesson": "lesson_2_2",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Red Terror",
+      "definition": "Mass arrests, hostage-taking and summary executions carried out by the Cheka from 1918 to crush opposition.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "War Communism",
+      "definition": "Lenin’s 1918–21 economic policy featuring state nationalisation, trade bans and armed peasant grain requisitioning.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "unpopularity",
+      "definition": "Deep hostility among peasants and workers toward grain seizures, rationing and banned strikes.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Kronstadt Mutiny",
+      "definition": "The March 1921 revolt of loyal Baltic sailors demanding free Soviets and an end to grain seizures.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "centralisation",
+      "definition": "Concentrating political and economic decisions in Moscow rather than allowing regional autonomy.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Politburo",
+      "definition": "The small inner cabinet of five Communist leaders created in 1919 that directed Soviet state policy.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "USSR",
+      "definition": "The Union of Soviet Socialist Republics, officially established in December 1922 under Moscow’s party rule.",
+      "lesson": "lesson_2_3",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "New Economic Policy",
+      "definition": "Lenin’s March 1921 economic retreat replacing grain seizures with a fixed tax and permitting small private trade.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Nepmen",
+      "definition": "Private traders, shopkeepers and middlemen who profited rapidly from legal retail trade under the NEP.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "Scissors Crisis",
+      "definition": "The 1923 economic imbalance when high industrial prices and falling farm prices threatened peasant grain sales.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "social changes",
+      "definition": "Transformations in Soviet marriage, women’s rights, literacy, youth clubs and everyday culture after 1917.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "women",
+      "definition": "Citizens granted legal equality, civil marriage, divorce and 1920 abortion rights, organised via Zhenotdel.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "education",
+      "definition": "Free co-educational schooling, adult Likbez literacy classes and Rabfak worker colleges expanding basic reading.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "culture",
+      "definition": "Early 1920s Agitprop art, Constructivist architecture and revolutionary cinema tempered by Glavlit censorship.",
+      "lesson": "lesson_2_4",
+      "key_topic": "Key Topic 2"
+    },
+    {
+      "term": "struggle for power",
+      "definition": "The fierce 1924–29 Politburo contest to replace Vladimir Lenin between Stalin, Trotsky, Zinoviev, Kamenev and Bukharin.",
+      "lesson": "lesson_3_1",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "General Secretary",
+      "definition": "Stalin’s powerful administrative post controlling Party promotions, regional bosses and Congress delegate lists.",
+      "lesson": "lesson_3_1",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Lenin’s Testament",
+      "definition": "Lenin’s secret 1922–23 letter warning comrades to remove rude Stalin and questioning Trotsky’s arrogance.",
+      "lesson": "lesson_3_1",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Socialism in One Country",
+      "definition": "Stalin’s popular 1924 slogan arguing the USSR could build socialism alone without waiting for world revolution.",
+      "lesson": "lesson_3_1",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "United Opposition",
+      "definition": "The belated 1926 alliance between Trotsky, Kamenev and Zinoviev defeated and expelled by Stalin and Bukharin.",
+      "lesson": "lesson_3_1",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "emergence",
+      "definition": "Stalin’s steady rise from overlooked Party administrator in 1924 to unchallenged supreme leader of the USSR by 1929.",
+      "lesson": "lesson_3_1",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "purges",
+      "definition": "Waves of arrests, expulsions and executions launched by Stalin in 1934–39 to wipe out real or imagined opposition.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "NKVD",
+      "definition": "The expanded Soviet secret political police directing arrests, torture, executions and Gulag camps in the 1930s.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "police state",
+      "definition": "A system where citizens lived under constant NKVD surveillance, fear of midnight arrest and neighborly denunciation.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "show trials",
+      "definition": "Three staged Moscow courtroom trials (1936–38) where Kamenev, Zinoviev and Bukharin gave coerced confessions.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "purges of the armed forces",
+      "definition": "The 1937–38 execution and arrest of Marshal Tukhachevsky and ~35,000 Red Army, Navy and Air officers.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "labour camps",
+      "definition": "Brutal forced-labour prison settlements across Siberia and the Arctic where prisoners mined gold, coal and timber.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Gulag",
+      "definition": "The Chief Administration of Corrective Labour Camps run by the NKVD across the USSR.",
+      "lesson": "lesson_3_2",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "propaganda",
+      "definition": "One-sided state posters, radio, films and press rallies designed to rally obedience and celebrate Stalinism.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "censorship",
+      "definition": "Strict state vetting by Glavlit suppressing unhappy news, foreign media and critical manuscripts.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "official culture",
+      "definition": "State-approved music, literature, architecture and art permitted only through official Communist creative unions.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "socialist realism",
+      "definition": "The compulsory 1930s Soviet artistic style demanding heroic, optimistic portrayals of workers and Party triumph.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "religion",
+      "definition": "Religious faiths—Orthodox, Muslim and Jewish—fiercely persecuted via closed temples, melted bells and atheism drives.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "New Constitution of 1936",
+      "definition": "Stalin’s showcase charter promising secret votes and free speech on paper while locking in one-party rule.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Cult of Stalin",
+      "definition": "State-orchestrated worship depicting Stalin as an infallible, caring father and genius successor to Lenin.",
+      "lesson": "lesson_3_3",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Young Pioneers",
+      "definition": "Mass Soviet youth organisation for ages 10–15 wearing red neckerchiefs to blend camping with socialist loyalty.",
+      "lesson": "lesson_3_4",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Komsomol",
+      "definition": "The Communist Youth League (ages 14–28), training ideological activists and shock workers for future Party roles.",
+      "lesson": "lesson_3_4",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Pavlik Morozov",
+      "definition": "A peasant boy glorified by Stalin’s press as a hero for allegedly denouncing his father to the secret police.",
+      "lesson": "lesson_3_4",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Short Course",
+      "definition": "The compulsory 1938 Party history textbook edited by Stalin that deleted purged rivals and elevated Stalin beside Lenin.",
+      "lesson": "lesson_3_4",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "rewriting history",
+      "definition": "Altering textbooks, library records and old photographs to erase executed leaders and invent heroic myths.",
+      "lesson": "lesson_3_4",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "Stalin’s dictatorship",
+      "definition": "Total personal authority combining NKVD terror, media censorship, official culture, career rewards and leader worship.",
+      "lesson": "lesson_3_4",
+      "key_topic": "Key Topic 3"
+    },
+    {
+      "term": "NEP",
+      "definition": "Lenin’s mixed New Economic Policy ended abruptly by Stalin in 1928–29 in favour of state planning.",
+      "lesson": "lesson_4_1",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "collectivisation",
+      "definition": "Stalin’s 1929–37 policy forcing private peasant plots, livestock and tools into giant state-controlled kolkhoz farms.",
+      "lesson": "lesson_4_1",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "mechanisation",
+      "definition": "Introducing shared tractors and combine harvesters via state Machine Tractor Stations to modernise collective farming.",
+      "lesson": "lesson_4_1",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "kulaks",
+      "definition": "Allegedly wealthy peasants targeted for \"liquidation as a class\", stripped of land and deported to Siberia or camps.",
+      "lesson": "lesson_4_1",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Famine in Ukraine",
+      "definition": "The catastrophic 1932–33 starvation (Holodomor) worsened by excessive Moscow grain quotas and border seals.",
+      "lesson": "lesson_4_1",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Kolkhoz",
+      "definition": "A Soviet collective farm where families surrendered land and met fixed state grain targets before sharing leftovers.",
+      "lesson": "lesson_4_1",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "industrialisation",
+      "definition": "Stalin’s massive 1928–41 state drive to convert the USSR rapidly from a peasant economy into an industrial giant.",
+      "lesson": "lesson_4_2",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Gosplan",
+      "definition": "The State Planning Commission setting compulsory production quotas, prices and supplies for all Soviet industry.",
+      "lesson": "lesson_4_2",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Five-Year Plans",
+      "definition": "Three sequential central economic blueprints (1928–32, 1933–37, 1938–41) targeting steel, power and arms.",
+      "lesson": "lesson_4_2",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "successes and failures",
+      "definition": "Quadrupled steel/coal and new Ural cities contrasted with shoddy consumer goods, lies and Gulag casualties.",
+      "lesson": "lesson_4_2",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Stakhanovite Movement",
+      "definition": "A 1935 propaganda campaign rewarding record-breaking workers while driving up everyday production norms.",
+      "lesson": "lesson_4_2",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Magnitogorsk",
+      "definition": "A vast planned iron-and-steel city built behind the Urals during the First Five-Year Plan.",
+      "lesson": "lesson_4_2",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "living",
+      "definition": "Everyday housing, food queues, public healthcare and leisure standards experienced across Soviet towns and villages.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "working conditions",
+      "definition": "Factory shifts, strict piecework quotas, safety hazards and tough 1938–40 penalties for lateness or job-changing.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "towns",
+      "definition": "Overcrowded urban centres whose populations doubled during 1926–39, breeding shared kommunalka rooms alongside metro palaces.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "countryside",
+      "definition": "Collectivised rural areas deprived of internal passports, regular cash wages, tarmac roads and electricity.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "social groups",
+      "definition": "Sharply ranked layers of Soviet life from privileged Party nomenklatura down to workers, peasants and Gulag prisoners.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "kommunalki",
+      "definition": "Overcrowded Soviet communal apartments where several unrelated families squeezed into one room each and shared one kitchen.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "internal passport",
+      "definition": "State identity booklet introduced in December 1932 restricting movement and denying kolkhoz peasants city residency.",
+      "lesson": "lesson_4_3",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "family life",
+      "definition": "Soviet marriage and child-rearing policies, shifting sharply from easy 1920s divorce to Stalin’s 1936 conservative Family Code.",
+      "lesson": "lesson_4_4",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "employment",
+      "definition": "Rapid entry of over 13 million women into Soviet factories, tractor teams and medicine by 1940 alongside double housework.",
+      "lesson": "lesson_4_4",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "political position of women",
+      "definition": "Women’s uneven civic role—19% in ceremonial Soviets, ~14% in Party ranks, yet zero women in Stalin’s Politburo.",
+      "lesson": "lesson_4_4",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "persecution of ethnic minorities",
+      "definition": "Cultural purges, 1938 forced Russian schooling, NKVD national shootings and mass borderland deportations (1932–41).",
+      "lesson": "lesson_4_4",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Double burden",
+      "definition": "The exhausting twin workload borne by Soviet mothers working full industrial shifts and handling all domestic chores.",
+      "lesson": "lesson_4_4",
+      "key_topic": "Key Topic 4"
+    },
+    {
+      "term": "Koreans",
+      "definition": "The 172,000 Soviet Far Eastern citizens deported en masse in 1937 across Kazakhstan and Uzbekistan on fear of spying.",
+      "lesson": "lesson_4_4",
+      "key_topic": "Key Topic 4"
+    }
+  ]
+}

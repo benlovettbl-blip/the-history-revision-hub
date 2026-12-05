@@ -24,6 +24,7 @@ export const CANONICAL_COURSES = [
   { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'gcse', badge: 'Edexcel Paper 1' },
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'Edexcel Paper 1' },
   { id: 'migrants_britain', title: 'Migrants in Britain (c800–Present & Notting Hill)', group: 'gcse', badge: 'Edexcel Paper 1' },
+  { id: 'warfare_british_society', title: 'Warfare and British society (c1250–Present & London WWII)', group: 'gcse', badge: 'Edexcel Paper 1' },
   { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'richard_and_john', title: 'King Richard I & King John (1189–1216)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'gcse', badge: 'Edexcel Paper 2' },
@@ -31,6 +32,7 @@ export const CANONICAL_COURSES = [
   { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'russia_soviet_union', title: 'Russia & the Soviet Union (1917–1941)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'aqa_germany', title: 'Germany: Democracy & Dictatorship (1890–1945)', group: 'gcse', badge: 'AQA Paper 1A' },
@@ -89,6 +91,7 @@ const UNIT_ID_ALIASES = {
   gcse_crime_punishment: 'crime_punishment',
   whitechapel: 'crime_punishment',
   weimar: 'weimar_nazi_germany',
+  russia: 'russia_soviet_union',
 };
 
 let deferredInstallPrompt = null;

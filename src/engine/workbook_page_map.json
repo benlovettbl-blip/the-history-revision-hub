@@ -2925,6 +2925,208 @@
       "lessonIndex": 11
     }
   },
+  "warfare_british_society": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 11
+    },
+    "lesson_13": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 12
+    },
+    "lesson_14": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 13
+    },
+    "lesson_15": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 14
+    },
+    "lesson_16": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 15
+    },
+    "lesson_17": {
+      "page": 4,
+      "endPage": 7,
+      "spread": "pp. 4–7",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 7,
+      "taskSpread": "pp. 5–7",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 16
+    },
+    "lesson_18": {
+      "page": 8,
+      "endPage": 11,
+      "spread": "pp. 8–11",
+      "notesPages": "p. 8",
+      "taskPage": 9,
+      "writingPage": 11,
+      "taskSpread": "pp. 9–11",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 17
+    },
+    "lesson_19": {
+      "page": 12,
+      "endPage": 15,
+      "spread": "pp. 12–15",
+      "notesPages": "p. 12",
+      "taskPage": 13,
+      "writingPage": 15,
+      "taskSpread": "pp. 13–15",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 18
+    },
+    "lesson_20": {
+      "page": 16,
+      "endPage": 19,
+      "spread": "pp. 16–19",
+      "notesPages": "p. 16",
+      "taskPage": 17,
+      "writingPage": 19,
+      "taskSpread": "pp. 17–19",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 19
+    },
+    "lesson_21": {
+      "page": 20,
+      "endPage": 23,
+      "spread": "pp. 20–23",
+      "notesPages": "p. 20",
+      "taskPage": 21,
+      "writingPage": 23,
+      "taskSpread": "pp. 21–23",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 20
+    },
+    "lesson_22": {
+      "page": 24,
+      "endPage": 27,
+      "spread": "pp. 24–27",
+      "notesPages": "p. 24",
+      "taskPage": 25,
+      "writingPage": 27,
+      "taskSpread": "pp. 25–27",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 21
+    }
+  },
   "aqa_norman_england": {
     "lesson_1": {
       "page": 2,
@@ -3029,6 +3231,200 @@
       "booklet": "3 × 8p Historic Environment Site Packs (2027 · 2028 · 2029)",
       "unitId": "aqa_norman_england",
       "lessonIndex": 12
+    }
+  },
+  "russia_soviet_union": {
+    "lesson_1_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 0
+    },
+    "lesson_1_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 1
+    },
+    "lesson_1_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 2
+    },
+    "lesson_1_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 3
+    },
+    "lesson_2_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 4
+    },
+    "lesson_2_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 5
+    },
+    "lesson_2_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 6
+    },
+    "lesson_2_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 7
+    },
+    "lesson_3_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 8
+    },
+    "lesson_3_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 9
+    },
+    "lesson_3_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 10
+    },
+    "lesson_3_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 11
+    },
+    "lesson_4_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 12
+    },
+    "lesson_4_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 13
+    },
+    "lesson_4_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 14
+    },
+    "lesson_4_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 15
     }
   }
 }

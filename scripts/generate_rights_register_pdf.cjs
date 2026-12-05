@@ -1358,35 +1358,6 @@ async function renderRegister() {
   fs.writeFileSync(outHtmlPath, html, 'utf8');
   console.log(`✅ Saved Register HTML to: ${outHtmlPath}`);
 
-  console.log('🖨️ Rendering Master PDF with Puppeteer...');
-  const browser = await puppeteer.launch({
-    headless: 'new',
-    executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-    protocolTimeout: 240000,
-    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-web-security'],
-  });
-
-  const page = await browser.newPage();
-  page.setDefaultTimeout(180000);
-  page.setDefaultNavigationTimeout(180000);
-  await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 180000 });
-  await page.evaluateHandle('document.fonts.ready');
-  await new Promise((r) => setTimeout(r, 1200));
-
-  // Render Master PDF
-  await renderPdfToFile(page, masterPdfPath);
-  // Compress object streams via pdf-lib so the Master Register stays well under Cloudflare Pages' 25 MiB single-file limit
-  try {
-    const { PDFDocument } = require('pdf-lib');
-    const doc = await PDFDocument.load(fs.readFileSync(masterPdfPath));
-    const compressed = await doc.save({ useObjectStreams: true });
-    fs.writeFileSync(masterPdfPath, compressed);
-  } catch (e) {
-    console.warn('⚠️ Optional pdf-lib compression skipped:', e.message);
-  }
-  console.log(`🎉 Successfully rendered Master PDF: ${masterPdfPath}`);
-  await page.close();
-
   const unitEqArg = process.argv.find((a) => a.startsWith('--unit='));
   const unitFlagIdx = process.argv.indexOf('--unit');
   const unitVal = unitEqArg
@@ -1394,6 +1365,42 @@ async function renderRegister() {
     : unitFlagIdx >= 0 && process.argv[unitFlagIdx + 1]
       ? process.argv[unitFlagIdx + 1]
       : '';
+  const skipMasterFlag = process.argv.includes('--skip-master');
+
+  if (!skipMasterFlag) {
+    console.log('🖨️ Rendering Master PDF with Puppeteer...');
+  }
+
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    protocolTimeout: 240000,
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-web-security'],
+  });
+
+  if (!skipMasterFlag) {
+    const page = await browser.newPage();
+    page.setDefaultTimeout(180000);
+    page.setDefaultNavigationTimeout(180000);
+    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 180000 });
+    await page.evaluateHandle('document.fonts.ready');
+    await new Promise((r) => setTimeout(r, 1200));
+
+    // Render Master PDF
+    await renderPdfToFile(page, masterPdfPath);
+    // Compress object streams via pdf-lib so the Master Register stays well under Cloudflare Pages' 25 MiB single-file limit
+    try {
+      const { PDFDocument } = require('pdf-lib');
+      const doc = await PDFDocument.load(fs.readFileSync(masterPdfPath));
+      const compressed = await doc.save({ useObjectStreams: true });
+      fs.writeFileSync(masterPdfPath, compressed);
+    } catch (e) {
+      console.warn('⚠️ Optional pdf-lib compression skipped:', e.message);
+    }
+    console.log(`🎉 Successfully rendered Master PDF: ${masterPdfPath}`);
+    await page.close();
+  }
+
   if (unitVal) {
     const targetUnits = unitVal.split(',').map((s) => s.trim()).filter(Boolean);
     for (const targetUnit of targetUnits) {
@@ -1919,6 +1926,8 @@ async function renderRegister() {
     'aqa_cold_war',
     'aqa_america_opportunity',
     'aqa_norman_england',
+    'warfare_british_society',
+    'russia_soviet_union',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

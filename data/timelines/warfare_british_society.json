@@ -1,0 +1,1251 @@
+{
+  "unitId": "warfare_british_society",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Warfare and British society, c1250–present & London in WWII, 1939–45",
+  "eyebrow": "EDEXCEL GCSE OPTION 12 (PAPER 1) • 5-ERA & 5-FACTOR LIVING TIMELINE • 30 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Strategic & Social Context",
+    "turningPoint": "2. Battlefield or Home Front Action",
+    "impact": "3. Impact & Exam Significance (Q3/Q4/Q5 & Sec A)",
+    "bridgeBadge": "🔗 Thematic & Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "weaponry_tactics",
+      "label": "Weaponry, Tactics & Command"
+    },
+    {
+      "id": "recruitment_army",
+      "label": "Recruitment, Training & Logistics"
+    },
+    {
+      "id": "civilian_impact",
+      "label": "Civilians, Tax & Home Front"
+    },
+    {
+      "id": "transport_reporting",
+      "label": "Transport, Press & Propaganda"
+    },
+    {
+      "id": "london_homefront",
+      "label": "Section A: London & WWII"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "ERA 1 • MEDIEVAL",
+      "pillLabel": "KT 1: Medieval (c1250–1500)",
+      "title": "Key Topic 1: c1250–c1500 — Medieval Warfare and English Society",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "ERA 2 • EARLY MODERN",
+      "pillLabel": "KT 2: Early Modern (1500–1700)",
+      "title": "Key Topic 2: c1500–c1700 — Early Modern Warfare and English Society",
+      "color": "#6d28d9",
+      "accent": "#7c3aed",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "ERA 3 • INDUSTRIAL",
+      "pillLabel": "KT 3: Industrial (1700–1900)",
+      "title": "Key Topic 3: c1700–c1900 — Warfare in 18th- & 19th-Century Britain",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "kt4",
+      "code": "KT 4",
+      "badge": "ERA 4 • MODERN BRITAIN",
+      "pillLabel": "KT 4: Modern (c1900–present)",
+      "title": "Key Topic 4: c1900–present — Modern Warfare and British Society",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt5",
+      "code": "KT 5",
+      "badge": "SECTION A • HISTORIC ENV",
+      "pillLabel": "KT 5: London & WWII (1939–45)",
+      "title": "Key Topic 5: London and the Second World War, 1939–45 (Historic Environment)",
+      "color": "#b91c1c",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "warfare_british_society_ms_1",
+      "era": "kt1",
+      "stream": "recruitment_army",
+      "date": "c1250–1285",
+      "shortDate": "c1250–85",
+      "shortTitle": "Feudal Levy & Assize of Arms",
+      "title": "Feudal Knight Service, Scutage & the 1285 Statute of Winchester",
+      "specTag": "KT 1.1 & 1.2 • Recruitment",
+      "enquiryQuestion": "How did the medieval feudal army recruit soldiers, and what were its limits?",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/warfare_british_society/l02_cameo_homage_feudal.jpg",
+      "imageCaption": "Medieval illumination showing feudal homage: barons pledged personal loyalty and knights’ service in return for royal estates (British Library, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Kings needed larger, more reliable field armies for Welsh and Scottish wars than the 40-day feudal knight service could supply.",
+      "turningPoint": "The Assize of Arms and Edward I’s 1285 Statute of Winchester required free men to keep weapons by wealth and serve in shire Arrays.",
+      "impact": "Created paid infantry arrays alongside mounted knights who increasingly paid scutage instead of fighting in person.",
+      "bridgeToNext": "On the battlefield, English commanders combined infantry longbows with disciplined schiltrons and cavalry.",
+      "keyAgents": [
+        "Edward I",
+        "Feudal Tenants",
+        "Commissioners of Array"
+      ],
+      "keyTerms": [
+        {
+          "term": "Medieval feudal army",
+          "definition": "Royal host raised primarily through land-holding duties owed by barons alongside unpaid shire infantry."
+        },
+        {
+          "term": "Feudal duties",
+          "definition": "Legal obligations requiring barons and knights to give forty days of unpaid military service each year for holding land."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "warfare_british_society_ms_2",
+      "era": "kt1",
+      "stream": "weaponry_tactics",
+      "date": "22 July 1298",
+      "shortDate": "1298",
+      "shortTitle": "Battle of Falkirk",
+      "title": "Edward I’s Longbowmen Break Wallace’s Schiltrons at Falkirk",
+      "specTag": "KT 1.3 • Case Study: Falkirk",
+      "enquiryQuestion": "What happened during the opening English cavalry attacks at Falkirk?",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l03_banner_falkirk_campaign.jpg",
+      "imageCaption": "Nineteenth-century historical artwork showing the Bishop of Durham’s cavalry contingent during Edward I’s assault at the Battle of Falkirk, 22 July 1298 (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "After defeat at Stirling Bridge (1297), Edward I marched north to crush William Wallace’s Scottish spear schiltrons.",
+      "turningPoint": "Impulsive English cavalry charges failed against dense hedges of 12-foot spears until Edward brought up his Welsh longbowmen to shatter the static rings.",
+      "impact": "Demonstrated the devastating power of massed archery combined with heavy cavalry against unshielded infantry.",
+      "bridgeToNext": "Over the next century, plate armour evolved while gunpowder cannon began to appear at sieges.",
+      "keyAgents": [
+        "Edward I",
+        "William Wallace",
+        "Welsh Longbowmen"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Falkirk (1298)",
+          "definition": "Crucial Scottish Wars battle on 22 July 1298 where Edward I’s longbows and cavalry broke William Wallace’s schiltrons."
+        },
+        {
+          "term": "Edward I",
+          "definition": "King of England (1272–1307) who integrated large Welsh longbow units with knights to break Scottish infantry."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "warfare_british_society_ms_3",
+      "era": "kt1",
+      "stream": "weaponry_tactics",
+      "date": "1337–1453",
+      "shortDate": "1337–1453",
+      "shortTitle": "Longbow Dominance & Gunpowder",
+      "title": "Yew Longbows, Steel Plate Armour & Early Siege Cannon",
+      "specTag": "KT 1.1 • Weapons & Decline of Knight",
+      "enquiryQuestion": "How did gunpowder and early cannon affect medieval siege warfare?",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l01_b3_mons_meg_cannon.jpg",
+      "imageCaption": "Mons Meg, forged in 1449 and capable of hurling 180-kilogram stone balls over a mile against castle curtain walls (CC BY-SA 2.0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Long campaigns in France demanded cheap missile troops who could pierce chainmail from 250 yards at high rates of fire.",
+      "turningPoint": "Yeomen firing yew longbows forced knights into costly full steel plate, while Kings invested in iron bombards for castle sieges.",
+      "impact": "Dismounted men-at-arms fighting alongside ranked archers replaced lone cavalry charges as the decisive English tactic.",
+      "bridgeToNext": "Mercenary indentures and purveyance funded and supplied these long expeditions.",
+      "keyAgents": [
+        "English Archers",
+        "Men-at-Arms",
+        "Royal Ordnance"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mounted knight",
+          "definition": "Heavily armoured noble cavalryman fighting on horseback with lance and sword, dominating medieval social rank and early tactics."
+        },
+        {
+          "term": "Schiltrons",
+          "definition": "Dense defensive circles or squares of Scottish foot soldiers bristling with twelve-foot spears to stop cavalry."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "warfare_british_society_ms_4",
+      "era": "kt1",
+      "stream": "civilian_impact",
+      "date": "c1340–1450",
+      "shortDate": "1340–1450",
+      "shortTitle": "Purveyance & Coastal Raids",
+      "title": "Purveyance, War Taxation & French Raids on South Coast Towns",
+      "specTag": "KT 1.2 • Civilian Experience",
+      "enquiryQuestion": "How did purveyance, taxes, and army plunder hurt medieval civilians?",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/warfare_british_society/l02_b3_chevauchee_plunder.jpg",
+      "imageCaption": "Illumination from Matthew Paris showing armed clashes spilling directly through medieval town streets and homes (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Feeding and shipping armies to France and Scotland required huge quantities of grain, salted meat, and coin.",
+      "turningPoint": "Royal purveyors seized food at fixed low prices while Parliament levied regular subsidies and French galleys burned Rye and Winchelsea.",
+      "impact": "Ordinary farmers and townspeople bore mounting financial strain and coastal terror even without national conscription.",
+      "bridgeToNext": "In October 1415, purveyance supplied Henry V’s battered force marching toward Calais.",
+      "keyAgents": [
+        "Royal Purveyors",
+        "County Taxpayers",
+        "Coastal Townsmen"
+      ],
+      "keyTerms": [
+        {
+          "term": "Scutage",
+          "definition": "Shield-money tax paid by knights or nobles to buy themselves out of personal feudal military service."
+        },
+        {
+          "term": "Indentures",
+          "definition": "Written contracts paying noble captains daily wages to provide fixed numbers of trained soldiers."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "warfare_british_society_ms_5",
+      "era": "kt1",
+      "stream": "weaponry_tactics",
+      "date": "25 Oct 1415",
+      "shortDate": "1415",
+      "shortTitle": "Battle of Agincourt",
+      "title": "Henry V’s Archers, Wooden Stakes & Mud Crush French Cavalry at Agincourt",
+      "specTag": "KT 1.4 • Case Study: Agincourt",
+      "enquiryQuestion": "Why did France’s proud cavalry charge fail completely at Agincourt?",
+      "lessonIndex": 3,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
+      "imageCaption": "Fifteenth-century French illumination from Vigiles du roi Charles VII showing English archers and dismounted men-at-arms engaging French knights at Agincourt (BNF, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Trapped with dysentery-hit troops between two woodland hedges after capturing Harfleur, Henry V stood his ground at Agincourt.",
+      "turningPoint": "Outnumbered heavily, 5,000 English archers hammered sharpened stakes into ploughed mud, funnelled French knights, and battered them in hand-to-hand mêlée.",
+      "impact": "Up to 6,000 French nobles fell against a few hundred English losses, cementing the fame of the medieval longbow.",
+      "bridgeToNext": "Within forty years, improved French field artillery ended English longbow supremacy at Castillon (1453).",
+      "keyAgents": [
+        "Henry V",
+        "Duke of York",
+        "Constable d’Albret"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Agincourt (1415)",
+          "definition": "Stunning English victory on 25 October 1415 during the Hundred Years’ War where ~7,000 English beat ~20,000+ French."
+        },
+        {
+          "term": "Sharpened stakes",
+          "definition": "Six-foot pointed oak poles hammered at angles before English archers to impale charging cavalry."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "warfare_british_society_ms_6",
+      "era": "kt1",
+      "stream": "transport_reporting",
+      "date": "c1450–1500",
+      "shortDate": "1450–1500",
+      "shortTitle": "Decline of the Mounted Knight",
+      "title": "Royal Artillery & End of Castle Dominance by c1500",
+      "specTag": "KT 1.1 • Shift to Early Modern",
+      "enquiryQuestion": "How far had English warfare genuinely changed between 1250 and 1500?",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/warfare_british_society/l01_banner_medieval_army.jpg",
+      "imageCaption": "Fourteenth-century miniature from Jean Froissart’s Chronicles depicting English longbowmen confronting mounted French knights at the Battle of Crécy (BNF, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Cast-bronze trunnioned cannon mounted on wheeled carriages made high vertical stone curtain walls obsolete.",
+      "turningPoint": "Kings monopolised expensive siege trains, reducing over-mighty barons’ private castles and feudal retinues.",
+      "impact": "Set the stage for gunpowder infantry—pike and musket—and royal naval power after 1500.",
+      "bridgeToNext": "Early modern warfare after 1500 centred on matchlock muskets, 18-foot pikes, and Cromwell’s standing army.",
+      "keyAgents": [
+        "Master Gunners",
+        "Tudor Crown",
+        "Baronial Retinues"
+      ],
+      "keyTerms": [
+        {
+          "term": "Schiltrons",
+          "definition": "Dense defensive circles or squares of Scottish foot soldiers bristling with twelve-foot spears to stop cavalry."
+        },
+        {
+          "term": "Bodkin arrowhead",
+          "definition": "Narrow, diamond-shaped iron arrow point forged to pierce linked chainmail rings and thin armour."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "warfare_british_society_ms_7",
+      "era": "kt2",
+      "stream": "weaponry_tactics",
+      "date": "c1540–1642",
+      "shortDate": "1540–1642",
+      "shortTitle": "Pike-and-Shot & Dragoons",
+      "title": "Matchlock Muskets, Pike Squares & Mounted Dragoons Replace Longbows",
+      "specTag": "KT 2.1 • Nature of Warfare",
+      "enquiryQuestion": "Why did early modern English armies replace the longbow with muskets?",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg",
+      "imageCaption": "Seventeenth-century matchlock musket and powder flask: bullets hit harder than arrows, though smouldering match cords failed in heavy rain (CC BY 2.0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Longbows required decades of muscle training, whereas peasants could learn basic matchlock loading and pike drill in weeks.",
+      "turningPoint": "Armies combined sleeves of slow-loading musketeers with blocks of 18-foot pikemen and mounted dragoons for scouting.",
+      "impact": "Replaced the medieval longbow by 1595 and demanded coordinated volley fire, linear tactics, and safer flintlocks.",
+      "bridgeToNext": "During the English Civil Wars, Oliver Cromwell moulded these troops into Parliament’s first standing army.",
+      "keyAgents": [
+        "Musketeers",
+        "Pikemen",
+        "Dragoons"
+      ],
+      "keyTerms": [
+        {
+          "term": "Musketeer",
+          "definition": "Foot soldier armed with a heavy smoothbore firearm, initially needing slow-match cords and a wooden forked rest."
+        },
+        {
+          "term": "Pikemen",
+          "definition": "Early modern infantry carrying sixteen-foot ash spears in tight squares to protect reloading musketeers from cavalry."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "warfare_british_society_ms_8",
+      "era": "kt2",
+      "stream": "recruitment_army",
+      "date": "Feb 1645",
+      "shortDate": "1645",
+      "shortTitle": "The New Model Army",
+      "title": "Self-Denying Ordinance & Creation of Parliament’s New Model Army",
+      "specTag": "KT 2.2 • Recruitment & Training",
+      "enquiryQuestion": "Why did Parliament establish the New Model Army in February 1645?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l06_cameo_thomas_fairfax.jpg",
+      "imageCaption": "Portrait of Sir Thomas Fairfax, appointed Lord General of the New Model Army at thirty-three in 1645 after Parliament’s reforms (Rijksmuseum, CC0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Regional Parliamentary armies failed to finish the war in 1644 because aristocratic generals hesitated to defeat the King.",
+      "turningPoint": "Parliament passed the Self-Denying Ordinance and forged a national 22,000-strong force under Sir Thomas Fairfax and Oliver Cromwell.",
+      "impact": "Regular pay, uniform red coats, strict godly discipline, and promotion by merit rather than birth created England’s first permanent army.",
+      "bridgeToNext": "Within four months, the New Model Army faced Charles I on a ridge in Northamptonshire.",
+      "keyAgents": [
+        "Sir Thomas Fairfax",
+        "Oliver Cromwell",
+        "Ironsides"
+      ],
+      "keyTerms": [
+        {
+          "term": "New Model Army",
+          "definition": "Parliament’s full-time, centrally paid national army created in 1645 under Sir Thomas Fairfax and Oliver Cromwell."
+        },
+        {
+          "term": "Trained Bands",
+          "definition": "Part-time Elizabethan and Stuart county militia units of citizen volunteers who rarely left their home shires."
+        },
+        {
+          "term": "Self-Denying Ordinance",
+          "definition": "1645 law removing MPs and aristocratic lords from army commands to end half-hearted aristocratic leadership."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "warfare_british_society_ms_9",
+      "era": "kt2",
+      "stream": "weaponry_tactics",
+      "date": "14 June 1645",
+      "shortDate": "1645",
+      "shortTitle": "Battle of Naseby",
+      "title": "Cromwell’s Disciplined Cavalry & Reserves Crush Royalists at Naseby",
+      "specTag": "KT 2.4 • Case Study: Naseby",
+      "enquiryQuestion": "Why did Parliament’s infantry struggle in the centre before cavalry arrived?",
+      "lessonIndex": 7,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l08_banner_naseby_sprigge.jpg",
+      "imageCaption": "Stone monument erected on the open Northamptonshire ridge at Naseby, commemorating the decisive clash on 14 June 1645 between Charles I and Parliament (CC BY-SA 2.0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Outnumbering Charles I by roughly 14,000 to 9,000, Fairfax chose an elevated reverse-slope ridge near Naseby.",
+      "turningPoint": "Prince Rupert’s cavalry chased loot in the baggage train while Cromwell rallied his troopers after breaking Langdale’s horse and hit exposed Royalist infantry in the flank.",
+      "impact": "Captured the King’s private correspondence, destroyed his veteran field army, and sealed Parliamentary victory.",
+      "bridgeToNext": "Yet maintaining 22,000–50,000 soldiers meant unprecedented war taxation, free quarter, and town sieges.",
+      "keyAgents": [
+        "Oliver Cromwell",
+        "Prince Rupert",
+        "Philip Skippon"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Naseby (1645)",
+          "definition": "Decisive Civil War victory on 14 June 1645 where the New Model Army shattered King Charles I’s veteran field army."
+        },
+        {
+          "term": "Prince Rupert",
+          "definition": "King Charles I’s nephew and reckless Royalist cavalry leader whose men lost Naseby by riding off to loot wagons."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "warfare_british_society_ms_10",
+      "era": "kt2",
+      "stream": "civilian_impact",
+      "date": "1642–1651",
+      "shortDate": "1642–51",
+      "shortTitle": "Free Quarter, Plunder & Clubmen",
+      "title": "Monthly Assessments, Free Quarter, Devastated Sieges & Neutralist Clubmen",
+      "specTag": "KT 2.3 • Civil War Impact",
+      "enquiryQuestion": "How did new early modern taxes fund standing wars at civilian expense?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l07_cameo_basing_house.jpg",
+      "imageCaption": "Wenceslaus Hollar’s engraving of the 1645 Siege of Basing House in Hampshire, where nearby villages were squeezed dry for taxes and food (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Sustaining huge field armies across Britain strained local harvests far worse than medieval overseas expeditions.",
+      "turningPoint": "Both sides levied weekly assessments, forced families to house soldiers under \"free quarter\", burned suburbs at Colchester and Bristol, and faced armed Clubmen.",
+      "impact": "Proportionally around 3.7% of England’s population died from war and disease—a higher casualty share than the First World War.",
+      "bridgeToNext": "After 1660, the monarchy kept a small permanent force despite deep public suspicion of military rule.",
+      "keyAgents": [
+        "Dorset Clubmen",
+        "Town Defenders",
+        "Tax Assessors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Free quarter",
+          "definition": "Hated Civil War practice forcing householders to feed and shelter billeted soldiers in return for paper IOUs."
+        },
+        {
+          "term": "Assessment tax",
+          "definition": "Heavy weekly property tax introduced by Parliament in 1643 to raise regular cash wages for armies."
+        },
+        {
+          "term": "Excise tax",
+          "definition": "Everyday wartime sales tax placed on beer, salt, soap, and meat—hitting poor urban households hard."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "warfare_british_society_ms_11",
+      "era": "kt2",
+      "stream": "transport_reporting",
+      "date": "1642–1695",
+      "shortDate": "1642–95",
+      "shortTitle": "Newsbooks & Supply Trains",
+      "title": "Civil War Newsbooks, Commissariat Carts & Naval Dockyard Expansion",
+      "specTag": "KT 2.1 & 2.3 • Reporting & Logistics",
+      "enquiryQuestion": "How did the flintlock, bayonet, and standing army transform war after 1660?",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/warfare_british_society/l05_banner_de_gheyn_musketeer.jpg",
+      "imageCaption": "Drawing by Jacob de Gheyn II from his 1607 Wapenhandelinghe manual showing a matchlock musketeer carefully clearing burning cord beside his powder pan (Rijksmuseum, CC0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Collapsing royal censorship let weekly broadsheets report every skirmish while armies needed reliable gunpowder and bread.",
+      "turningPoint": "Mercurius Aulicus and Mercurius Britanicus waged printed propaganda war as the New Model Army centralised wagon trains.",
+      "impact": "Politically engaged citizens followed military events closely while professional logistics reduced catastrophic shortages.",
+      "bridgeToNext": "By 1694, the Bank of England and national debt financed Britain’s rising permanent forces.",
+      "keyAgents": [
+        "Printers",
+        "Wagonmasters",
+        "Charles II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Flintlock musket",
+          "definition": "Safer, faster firearm striking flint against steel to ignite gunpowder reliably without glowing match cords."
+        },
+        {
+          "term": "Standing army",
+          "definition": "Permanent, full-time professional military force paid year-round even in peacetime, begun under Charles II in 1660–61."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "warfare_british_society_ms_12",
+      "era": "kt2",
+      "stream": "recruitment_army",
+      "date": "1660–1700",
+      "shortDate": "1660–1700",
+      "shortTitle": "Standing Army & 1689 Law",
+      "title": "Restoration Guards, Tangier Regiment & the 1689 Mutiny Act Balance",
+      "specTag": "KT 2.1 & 2.2 • Standing Army",
+      "enquiryQuestion": "What showed the greatest change—and continuity—between 1500 and 1700?",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/warfare_british_society/l05_banner_de_gheyn_musketeer.jpg",
+      "imageCaption": "Drawing by Jacob de Gheyn II from his 1607 Wapenhandelinghe manual showing a matchlock musketeer carefully clearing burning cord beside his powder pan (Rijksmuseum, CC0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
+      "mapCaption": "Reference Map: Medieval & Early Modern British Battlefields — Falkirk (1298), Agincourt (1415) & Naseby (1645).",
+      "catalyst": "Disbanding Cromwell’s army left Charles II needing royal protection without repeating military dictatorship.",
+      "turningPoint": "Charles II kept Lifeguards and garrison regiments, and the 1689 Bill of Rights banned standing armies without annual Parliamentary consent.",
+      "impact": "Established constitutional civilian control over a permanent professional army outfitted with flintlock muskets and ring bayonets.",
+      "bridgeToNext": "After 1700, iron factories, steam ships, and breech-loading rifles industrialised warfare.",
+      "keyAgents": [
+        "Charles II",
+        "William III",
+        "Parliament"
+      ],
+      "keyTerms": [
+        {
+          "term": "Flintlock musket",
+          "definition": "Safer, faster firearm striking flint against steel to ignite gunpowder reliably without glowing match cords."
+        },
+        {
+          "term": "Standing army",
+          "definition": "Permanent, full-time professional military force paid year-round even in peacetime, begun under Charles II in 1660–61."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "warfare_british_society_ms_13",
+      "era": "kt3",
+      "stream": "weaponry_tactics",
+      "date": "18 June 1815",
+      "shortDate": "1815",
+      "shortTitle": "Battle of Waterloo",
+      "title": "Wellington’s Reverse Slope, Squares & Prussian Relief Defeat Napoleon",
+      "specTag": "KT 3.3 • Case Study: Waterloo",
+      "enquiryQuestion": "Why couldn’t French cavalry break Wellington’s British infantry squares?",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l11_b3_scots_greys_waterloo.jpg",
+      "imageCaption": "Elizabeth Butler’s Scotland Forever! (1881): Waterloo marked the twilight glory of shock cavalry charges before modern rifles and squares proved fatal (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg",
+      "mapCaption": "Reference Map: Britain, Continental Waterloo (1815) & Crimean Balaclava Supply Lines (c1700–c1900).",
+      "catalyst": "Returning from Elba, Napoleon sought to split Wellington’s Anglo-Allied army from Blücher’s Prussians south of Brussels.",
+      "turningPoint": "Hiding infantry behind the Mont-Saint-Jean ridge, Wellington formed impenetrable squares against Ney’s unsupported cavalry while Hougoumont held until Blücher struck Napoleon’s flank.",
+      "impact": "Ended 22 years of French wars and marked the peak of smoothbore Brown Bess muskets and close-order line tactics.",
+      "bridgeToNext": "Over the next forty years, percussion caps, Minié bullets, and rifled guns rendered bright red lines lethal.",
+      "keyAgents": [
+        "Duke of Wellington",
+        "Napoleon Bonaparte",
+        "Marshal Blücher"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Waterloo (1815)",
+          "definition": "Decisive 18 June 1815 victory in Belgium where Wellington’s Allies and Blücher’s Prussians defeated Napoleon."
+        },
+        {
+          "term": "Duke of Wellington",
+          "definition": "Arthur Wellesley, calm British commander whose reverse-slope ridge defence and infantry squares halted Napoleon."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "warfare_british_society_ms_14",
+      "era": "kt3",
+      "stream": "weaponry_tactics",
+      "date": "1800–1875",
+      "shortDate": "1800–75",
+      "shortTitle": "Industrial Rifles & Maxim",
+      "title": "Minié Conical Bullets, Breech-Loaders, Bessemer Steel & Smokeless Powder",
+      "specTag": "KT 3.1 • Industrialisation",
+      "enquiryQuestion": "How did rifles, new bullets, and breech-loading transform infantry combat?",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l09_banner_woolwich_arsenal.jpg",
+      "imageCaption": "The Armstrong Gun Factory at the Royal Arsenal, Woolwich, where Victorian steam-powered lathes mass-produced steel artillery pieces (CC BY-SA 4.0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg",
+      "mapCaption": "Reference Map: Britain, Continental Waterloo (1815) & Crimean Balaclava Supply Lines (c1700–c1900).",
+      "catalyst": "Steam factories, precision machine tools, and Henry Bessemer’s cheap 1856 steel process transformed gunmaking.",
+      "turningPoint": "Enfield and Snider breech-loading rifles multiplied accurate range to 800+ yards, while Gatling and Maxim machine guns poured 600 rounds a minute.",
+      "impact": "Cavalry lances became obsolete on open battlefields, forcing scarlet tunics into camouflage khaki by 1899.",
+      "bridgeToNext": "Yet when Britain sent troops to Crimea in 1854, ancient purchase commissions led to disaster.",
+      "keyAgents": [
+        "Henry Bessemer",
+        "Hiram Maxim",
+        "Small Arms Factories"
+      ],
+      "keyTerms": [
+        {
+          "term": "Industrialisation",
+          "definition": "Rise of steam-powered factories, precision machine lathes, and cheap steel transforming how Britain built and transported weapons."
+        },
+        {
+          "term": "Mass production of weapons",
+          "definition": "Manufacturing tens of thousands of identical rifles, cartridges, and shells rapidly using factory machines rather than hand filing."
+        },
+        {
+          "term": "Rifles",
+          "definition": "Shoulder guns with spiral barrel grooves that spin bullets cleanly, tripling accuracy and killing range past 600 yards."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "warfare_british_society_ms_15",
+      "era": "kt3",
+      "stream": "transport_reporting",
+      "date": "25 Oct 1854",
+      "shortDate": "1854",
+      "shortTitle": "Balaclava & Light Brigade",
+      "title": "Thin Red Line, Heavy Brigade & the Tragic Charge at Balaclava",
+      "specTag": "KT 3.4 • Case Study: Balaclava",
+      "enquiryQuestion": "How did poor leadership and unclear orders cause the Charge?",
+      "lessonIndex": 11,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l12_cameo_lord_raglan.jpg",
+      "imageCaption": "Roger Fenton’s 1855 portrait of Lord Raglan: personal bravery failed to offset vague written commands and bitter quarrels among aristocratic generals (MET, CC0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg",
+      "mapCaption": "Reference Map: Britain, Continental Waterloo (1815) & Crimean Balaclava Supply Lines (c1700–c1900).",
+      "catalyst": "Russian forces attacked the vital British supply port of Balaclava; confusion followed between Lord Raglan on the heights and Lords Lucan and Cardigan below.",
+      "turningPoint": "While Colin Campbell’s 93rd Highlanders (\"Thin Red Line\") and Heavy Brigade won triumphs, Nolan’s vague dispatch sent the 670-strong Light Brigade straight down a 1.2-mile valley into three Russian batteries.",
+      "impact": "Outraged telegraph readers at home after William Howard Russell published his eyewitness dispatch in The Times.",
+      "bridgeToNext": "Telegraph journalism and Fenton’s camera shattered romantic myths of glorious gentleman amateurs.",
+      "keyAgents": [
+        "Lord Raglan",
+        "Lord Cardigan",
+        "W.H. Russell"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lord Raglan",
+          "definition": "British commander in Crimea whose ambiguous cliff-top written command contributed to the Light Brigade blunder."
+        },
+        {
+          "term": "Thin Red Line",
+          "definition": "Sir Colin Campbell’s 93rd Highlanders breaking Russian cavalry using long-range Minié rifles in two ranks rather than squares."
+        },
+        {
+          "term": "Heavy Brigade",
+          "definition": "800 heavy British horsemen led by General Scarlett who bravely defeated ~2,000 Russian cavalry uphill that morning."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "warfare_british_society_ms_16",
+      "era": "kt3",
+      "stream": "transport_reporting",
+      "date": "1854–1899",
+      "shortDate": "1854–99",
+      "shortTitle": "Telegraph, Rail & Photos",
+      "title": "War Correspondents, Roger Fenton’s Camera, Steamships & Supply Railways",
+      "specTag": "KT 3.1 & 3.2 • Reporting & Transport",
+      "enquiryQuestion": "How did the civilian experience of war shift between 1700 and 1900?",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l10_src_c_iln_crimean_war.jpg",
+      "imageCaption": "William Simpson’s 1855 lithograph inside Scutari hospital: vivid Crimean press pictures stirred Victorian public sympathy and volunteer nursing (Wellcome, CC BY 4.0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg",
+      "mapCaption": "Reference Map: Britain, Continental Waterloo (1815) & Crimean Balaclava Supply Lines (c1700–c1900).",
+      "catalyst": "Electric telegraph cables and railways compressed distance from months to hours, bringing battles directly to Victorian parlours.",
+      "turningPoint": "W.H. Russell exposed Crimean winter squalor, Roger Fenton brought wet-plate photography back in 1855, and steamships moved troops to empire ports in weeks.",
+      "impact": "Public shock at starvation and disease forced Whitehall into army reform and higher public scrutiny of generals.",
+      "bridgeToNext": "Between 1868 and 1874, Secretary for War Edward Cardwell dismantled the old purchase system.",
+      "keyAgents": [
+        "William Howard Russell",
+        "Roger Fenton",
+        "Florence Nightingale"
+      ],
+      "keyTerms": [
+        {
+          "term": "Purchase of commissions",
+          "definition": "Old system abolished in 1871 where rich men bought officer promotions outright regardless of training."
+        },
+        {
+          "term": "William Howard Russell",
+          "definition": "Times war correspondent whose 1854 Crimean telegrams exposed army supply failures and stirred public demands for change."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "warfare_british_society_ms_17",
+      "era": "kt3",
+      "stream": "recruitment_army",
+      "date": "1868–1881",
+      "shortDate": "1868–81",
+      "shortTitle": "Cardwell’s & Childers’ Reforms",
+      "title": "Abolition of Purchase, Short Enlistment & Linked County Regiments",
+      "specTag": "KT 3.2 • Professionalisation",
+      "enquiryQuestion": "How did Cardwell’s reforms professionalise recruitment and officer training?",
+      "lessonIndex": 9,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l10_banner_fenton_van_1855.jpg",
+      "imageCaption": "Roger Fenton’s horse-drawn Photographic Van in Crimea (1855), bringing the first wartime camera plates to British living rooms (LOC, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg",
+      "mapCaption": "Reference Map: Britain, Continental Waterloo (1815) & Crimean Balaclava Supply Lines (c1700–c1900).",
+      "catalyst": "Scandals in Crimea plus Prussia’s lightning 1870 victory over France warned Britain that aristocratic incompetence endangered the empire.",
+      "turningPoint": "Edward Cardwell abolished the purchase of commissions, ended peacetime flogging, cut enlistment to 6–12 years with paid reserves, and linked double-battalion county regiments.",
+      "impact": "Modernised army training, lifted soldiers’ barracks conditions, and raised recruitment quality ahead of the Boer War.",
+      "bridgeToNext": "Despite reform, the 1899–1902 Boer War exposed lingering fitness crises and forced khaki field tactics.",
+      "keyAgents": [
+        "Edward Cardwell",
+        "Hugh Childers",
+        "County Reserves"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cardwell’s army reforms",
+          "definition": "Major 1868–74 overhaul by War Secretary Edward Cardwell ending commission purchase, banning peacetime flogging, and creating short-service reserves."
+        },
+        {
+          "term": "Professionalisation",
+          "definition": "Turning British officer command from wealth-bought status into trained, exam-qualified careers at Sandhurst and Staff College."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "warfare_british_society_ms_18",
+      "era": "kt3",
+      "stream": "civilian_impact",
+      "date": "1870–1902",
+      "shortDate": "1870–1902",
+      "shortTitle": "Jingoism, Empire & Boer Shock",
+      "title": "Imperial Popular Nationalism, Music Hall Jingoism & Boer Health Rejections",
+      "specTag": "KT 3.2 • Public Attitudes",
+      "enquiryQuestion": "How did war reporting and photography alter attitudes in the Crimean War?",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/warfare_british_society/l10_cameo_wh_russell.jpg",
+      "imageCaption": "Roger Fenton’s 1855 portrait of Times correspondent William Howard Russell, whose blunt uncensored telegrams shocked London over Crimean incompetence (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg",
+      "mapCaption": "Reference Map: Britain, Continental Waterloo (1815) & Crimean Balaclava Supply Lines (c1700–c1900).",
+      "catalyst": "Expanded telegraph news and cheap daily papers sold thrilling imperial victories to literate working-class voters.",
+      "turningPoint": "Music hall songs celebrated \"jingoism\" during 1878–99 crises, yet 40% of urban volunteers failed Boer War medical inspections.",
+      "impact": "Sparked Liberal welfare debates on poverty while prompting Haldane’s pre-1914 British Expeditionary Force plans.",
+      "bridgeToNext": "After 1900, mechanised slaughter and aerial bombing erased the boundary between front lines and British streets.",
+      "keyAgents": [
+        "Richard Haldane",
+        "Working-Class Recruits",
+        "Fleet Street Editors"
+      ],
+      "keyTerms": [
+        {
+          "term": "William Howard Russell",
+          "definition": "Times war correspondent whose 1854 Crimean telegrams exposed army supply failures and stirred public demands for change."
+        },
+        {
+          "term": "Roger Fenton",
+          "definition": "Official 1855 Crimean war photographer whose stiff wet-plate portraits brought war photography home without showing dead bodies."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "warfare_british_society_ms_19",
+      "era": "kt4",
+      "stream": "weaponry_tactics",
+      "date": "1 July–Nov 1916",
+      "shortDate": "1916",
+      "shortTitle": "The Somme & Industrial Slaughter",
+      "title": "Machinery, Mud & 57,470 First-Day Casualties at the Battle of the Somme",
+      "specTag": "KT 4.3 • Case Study: Somme",
+      "enquiryQuestion": "Why did 1 July 1916 become the bloodiest day in British military history?",
+      "lessonIndex": 14,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l15_b3_somme_artillery.jpg",
+      "imageCaption": "Heavy 9.2-inch howitzers firing across Fricourt in August 1916: roughly 30% of early rushed British Somme shells proved useless duds (IWM Q 4408, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg",
+      "mapCaption": "Reference Map: Modern British Warfare — Somme (1916), Cold War, Falklands & Iraq (2003).",
+      "catalyst": "Seeking to relieve French forces bled white at Verdun, General Haig launched a massive Franco-British offensive north of the Somme.",
+      "turningPoint": "After 1.5 million mostly shrapnel shells failed to cut German wire or wreck deep chalk dugouts, 19,240 British men fell dead on Day One before tanks debuted at Flers-Courcelette in September.",
+      "impact": "Cost 420,000 British and Empire casualties for six miles, driving bitter debate over \"Lions led by Donkeys\" versus \"learning curve\" tactics.",
+      "bridgeToNext": "Back home, shells shortages and mounting casualties transformed Britain into a Total War state.",
+      "keyAgents": [
+        "General Haig",
+        "Henry Rawlinson",
+        "Pals Battalions"
+      ],
+      "keyTerms": [
+        {
+          "term": "Western Front",
+          "definition": "400-mile fortified line of opposing WWI trenches stretching from Belgium to Switzerland across northern France."
+        },
+        {
+          "term": "War of attrition",
+          "definition": "Strategy focused on wearing down an enemy’s manpower, ammunition, and morale through prolonged grinding battles."
+        },
+        {
+          "term": "Battle of the Somme (1916)",
+          "definition": "Five-month 1916 Allied offensive costing ~420,000 British casualties—opening with 57,470 lost on 1 July alone."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "warfare_british_society_ms_20",
+      "era": "kt4",
+      "stream": "civilian_impact",
+      "date": "1916–1945",
+      "shortDate": "1916–45",
+      "shortTitle": "Total War, Conscription & COs",
+      "title": "Compulsory Conscription, Women’s War Work & Conscientious Objectors",
+      "specTag": "KT 4.2 • Home Front Experience",
+      "enquiryQuestion": "How did the recruitment of women change British warfare between 1914 and today?",
+      "lessonIndex": 13,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l14_cameo_women_ats_gun.jpg",
+      "imageCaption": "Princess Elizabeth serving as a mechanic inside the Auxiliary Territorial Service (ATS) in 1945, part of 640,000 uniformed British servicewomen during WWII (IWM, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg",
+      "mapCaption": "Reference Map: Modern British Warfare — Somme (1916), Cold War, Falklands & Iraq (2003).",
+      "catalyst": "Voluntary recruitment collapsed under million-man trench losses while munitions factories demanded vast female labour.",
+      "turningPoint": "The 1916 Military Service Act introduced Britain’s first conscription (widened to unmarried women in 1941), while ~16,000 WW1 and ~60,000 WW2 Conscientious Objectors faced tribunals, jail, or medical service.",
+      "impact": "Permanently changed women’s economic and political status while DORA and rationing gave the state unprecedented domestic control.",
+      "bridgeToNext": "Meanwhile, armoured blitzkrieg, radar, rockets, and atomic weapons reshaped every battlefield.",
+      "keyAgents": [
+        "Munitionettes",
+        "Fenner Brockway",
+        "Ernest Bevin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Conscription",
+          "definition": "Compulsory military call-up by law—introduced for men in 1916 and 1939, and extended to single women in 1941."
+        },
+        {
+          "term": "National Service",
+          "definition": "Compulsory 18-to-24-month peacetime military service for young British men running from 1948 to 1960."
+        },
+        {
+          "term": "Conscientious Objectors",
+          "definition": "Individuals refusing combat duties on moral, religious, or political grounds (\"conchies\"), facing hostility in 1916 but calmer tribunals in 1939."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "warfare_british_society_ms_21",
+      "era": "kt4",
+      "stream": "weaponry_tactics",
+      "date": "1939–1991",
+      "shortDate": "1939–91",
+      "shortTitle": "Radar, Jets & Nuclear Fear",
+      "title": "Chain Home Radar, Rockets, Logistics Corps & Cold War Nuclear Fear",
+      "specTag": "KT 4.1 & 4.2 • High-Tech & Nuclear",
+      "enquiryQuestion": "Why did army composition shift to logistics corps and bomb disposal?",
+      "lessonIndex": 12,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l13_b3_bomb_disposal_london.jpg",
+      "imageCaption": "Edward Ardizzone’s 1940 official war artwork showing Royal Engineers UXB specialists digging out delayed-action unexploded Blitz bombs under London streets (IWM, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg",
+      "mapCaption": "Reference Map: Modern British Warfare — Somme (1916), Cold War, Falklands & Iraq (2003).",
+      "catalyst": "Industrial air war demanded electronic early warning, long-range strategic bombers, and rapid mechanical recovery.",
+      "turningPoint": "Britain built Chain Home radar (1940), REME and Special Forces, tested its atomic bomb in 1952, and lived under Cold War civil defence advice (\"Protect and Survive\").",
+      "impact": "Replaced million-man mass conscription (ended 1960–63) with smaller, highly technical all-volunteer specialist corps.",
+      "bridgeToNext": "Television coverage from Vietnam to Baghdad ensured instant scrutiny of military ethics and losses.",
+      "keyAgents": [
+        "Chain Home Operators",
+        "REME Engineers",
+        "CND Marchers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Specialised bomb disposal units",
+          "definition": "Highly trained military experts (UXB/EOD) risking death to defuse unexploded air bombs and 21st-century roadside IEDs."
+        },
+        {
+          "term": "Nuclear weapons",
+          "definition": "City-destroying atomic and hydrogen warheads built since 1945 that prevented direct world wars through deterrence."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "warfare_british_society_ms_22",
+      "era": "kt4",
+      "stream": "transport_reporting",
+      "date": "1965–2003",
+      "shortDate": "1965–2003",
+      "shortTitle": "Live TV, Press & IED War",
+      "title": "Falklands Censorship, Embedded Press & Asymmetric EOD Warfare",
+      "specTag": "KT 4.1 & 4.2 • Media & Guerrilla War",
+      "enquiryQuestion": "How has computerised high-tech warfare changed how Britain fights since 1990?",
+      "lessonIndex": 12,
+      "stageNum": 4,
+      "imageUrl": "/images/warfare_british_society/l13_b4_reaper_drone_uav.jpg",
+      "imageCaption": "MQ-9 Reaper unmanned aerial vehicle: remote crews track targets cleanly over twenty hours via satellite feeds before guiding precision missiles (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg",
+      "mapCaption": "Reference Map: Modern British Warfare — Somme (1916), Cold War, Falklands & Iraq (2003).",
+      "catalyst": "Satellite television and mobile cameras brought graphic combat footage into living rooms within hours.",
+      "turningPoint": "Ministry of Defence officials embedded journalists tightly in the Falklands (1982) and Iraq (2003), while roadside IEDs turned Royal Logistic Corps Felix bomb-disposal specialists into front-line lifesavers.",
+      "impact": "Precision technology crushed conventional forces rapidly, yet guerrilla ambushes strained public morale for years.",
+      "bridgeToNext": "This paradox defined Britain’s most controversial post-Cold War campaign in Iraq (2003).",
+      "keyAgents": [
+        "EOD Technicians",
+        "Embedded Journalists",
+        "Defence Planners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nuclear weapons",
+          "definition": "City-destroying atomic and hydrogen warheads built since 1945 that prevented direct world wars through deterrence."
+        },
+        {
+          "term": "Radar",
+          "definition": "Electronic radio-wave system developed in Britain (1935–40) detecting unseen incoming bombers miles offshore."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "warfare_british_society_ms_23",
+      "era": "kt4",
+      "stream": "weaponry_tactics",
+      "date": "March–May 2003",
+      "shortDate": "2003",
+      "shortTitle": "Iraq War Invasion & Basra",
+      "title": "Shock and Awe Precision Strikes, Basra Capture & Bitter Insurgency",
+      "specTag": "KT 4.4 • Case Study: Iraq 2003",
+      "enquiryQuestion": "How did high-tech weaponry produce \"Shock and Awe\" during March 2003?",
+      "lessonIndex": 15,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l16_b1_baghdad_2003_strikes.jpg",
+      "imageCaption": "Iraqi military outpost ahead of March 2003 strikes: outdated regular formations collapsed rapidly once Coalition stealth jets severed communications (US Army, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg",
+      "mapCaption": "Reference Map: Modern British Warfare — Somme (1916), Cold War, Falklands & Iraq (2003).",
+      "catalyst": "Joint US–UK claims over unverified Iraqi weapons of mass destruction triggered a million-strong London protest yet led to invasion in March 2003.",
+      "turningPoint": "Stealth bombers, cruise missiles, GPS tanks, and thermal sights felled Saddam’s regime in weeks, but disbanding the Iraqi army unleashed years of sectarian IED warfare around Basra.",
+      "impact": "Exposed the gap between superior western high-tech firepower and post-war counter-insurgency political rebuilding.",
+      "bridgeToNext": "Section A zooms back to London’s civilian front line during the Second World War (1939–45).",
+      "keyAgents": [
+        "Tony Blair",
+        "7th Armoured Brigade",
+        "UK EOD Teams"
+      ],
+      "keyTerms": [
+        {
+          "term": "Iraq War (2003)",
+          "definition": "US-UK invasion toppling Saddam Hussein in three weeks through high-tech airpower, followed by years of bitter insurgency."
+        },
+        {
+          "term": "High-tech weaponry",
+          "definition": "Smart laser/GPS-guided missiles, stealth bombers, thermal tank computers, and remote drones slashing conventional resistance."
+        },
+        {
+          "term": "Shock and Awe",
+          "definition": "Overwhelming opening precision bombardment in March 2003 disabling Baghdad’s command and radars rapidly."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "warfare_british_society_ms_24",
+      "era": "kt4",
+      "stream": "civilian_impact",
+      "date": "2003–2016",
+      "shortDate": "2003–16",
+      "shortTitle": "Chilcot Inquiry & Legacy",
+      "title": "15 February 2003 March, Embedded Scrutiny & 2016 Chilcot Verdict",
+      "specTag": "KT 4.4 • Public Opinion & Scrutiny",
+      "enquiryQuestion": "What were the main outcomes and lasting lessons of the 2003 Iraq War?",
+      "lessonIndex": 15,
+      "stageNum": 5,
+      "imageUrl": "/images/warfare_british_society/l16_banner_iraq_war_2003.jpg",
+      "imageCaption": "Disabled Iraqi T-72/M-84 main battle tank smashed during the swift 2003 Coalition armoured and air offensive (US DoD, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg",
+      "mapCaption": "Reference Map: Modern British Warfare — Somme (1916), Cold War, Falklands & Iraq (2003).",
+      "catalyst": "Over a million demonstrators marched through Hyde Park against invasion before intelligence on WMDs proved deeply flawed.",
+      "turningPoint": "Rising British casualties in Basra and Helmand fuelled intense parliamentary, media, and public scepticism over foreign interventions.",
+      "impact": "Sir John Chilcot’s 2016 Inquiry concluded military action was not a last resort, reshaping 21st-century war consent.",
+      "bridgeToNext": "To see how Britain’s capital survived direct total war, turn to Section A: London 1939–45.",
+      "keyAgents": [
+        "Hyde Park Marchers",
+        "Sir John Chilcot",
+        "British Families"
+      ],
+      "keyTerms": [
+        {
+          "term": "High-tech weaponry",
+          "definition": "Smart laser/GPS-guided missiles, stealth bombers, thermal tank computers, and remote drones slashing conventional resistance."
+        },
+        {
+          "term": "Surveillance techniques",
+          "definition": "All-weather spy satellites, radar-mapping planes, and uncrewed drones tracking enemy moves around the clock."
+        }
+      ]
+    },
+    {
+      "num": 25,
+      "id": "warfare_british_society_ms_25",
+      "era": "kt5",
+      "stream": "london_homefront",
+      "date": "1939–Aug 1940",
+      "shortDate": "1939–40",
+      "shortTitle": "Target London & Pied Piper",
+      "title": "Capital Docks, ARP Wardens, Gas Masks & 1939 Mass Evacuation",
+      "specTag": "KT 5.1 • Preparations",
+      "enquiryQuestion": "Why did East End industry heighten London’s exposure after June 1940?",
+      "lessonIndex": 16,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "imageCaption": "Historical GIS Atlas of Greater London showing the short bomber route from occupied Pas-de-Calais airfields straight up the Thames Estuary to East End docks.",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "mapCaption": "Reference Map: Historic Environment — London Boroughs, Docks, Shelters & Bomb Sites (1939–45).",
+      "catalyst": "As Britain’s political capital, rail hub, and eastern docks port, London was Germany’s prime bombing target—triggering pre-war fears of massive gas deaths.",
+      "turningPoint": "Operation Pied Piper evacuated 600,000+ London schoolchildren and mothers in September 1939, while ARP wardens fitted 38 million gas masks, dug Anderson garden shelters, and enforced total blackout.",
+      "impact": "When raids delayed during the Phoney War, half the evacuees drifted home before bombs began falling in earnest.",
+      "bridgeToNext": "On Saturday 7 September 1940, nearly a thousand Luftwaffe bombers darkened the East End sky.",
+      "keyAgents": [
+        "ARP Wardens",
+        "London Dockers",
+        "Evacuee Children"
+      ],
+      "keyTerms": [
+        {
+          "term": "Evacuation",
+          "definition": "Government-organised movement (Operation Pied Piper, Sept 1939) shifting children and mothers from London to safer countryside areas."
+        },
+        {
+          "term": "Phoney War",
+          "definition": "Quiet eight-month wait from September 1939 to May 1940 with no bombs on London, tempting half of evacuees back."
+        },
+        {
+          "term": "Anderson shelters",
+          "definition": "Garden shelters built of six bolted curved steel sheets buried partly underground under three feet of earth."
+        }
+      ]
+    },
+    {
+      "num": 26,
+      "id": "warfare_british_society_ms_26",
+      "era": "kt5",
+      "stream": "london_homefront",
+      "date": "7 Sept 1940–May 1941",
+      "shortDate": "1940–41",
+      "shortTitle": "Black Saturday & 57 Nights",
+      "title": "Black Saturday Dockland Fires, Incendiaries & Second Great Fire (Dec 1940)",
+      "specTag": "KT 5.1 • The Blitz",
+      "enquiryQuestion": "Why was Black Saturday (7 September 1940) such a turning point for East London?",
+      "lessonIndex": 17,
+      "stageNum": 1,
+      "imageUrl": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
+      "imageCaption": "Winston Churchill stepping through smashed East End brick terraces on 8 September 1940, the morning directly after Black Saturday’s opening raid (IWM H3978, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "mapCaption": "Reference Map: Historic Environment — London Boroughs, Docks, Shelters & Bomb Sites (1939–45).",
+      "catalyst": "Switching from RAF airfields after the Battle of Britain, Hitler ordered the Luftwaffe to break London’s transport, docks, and morale.",
+      "turningPoint": "High explosives and thousands of magnesium incendiary bombs pounded London for 57 consecutive nights (and until May 1941), climaxing on 29 December 1940 when low Thames tide starved fire hoses around St Paul’s.",
+      "impact": "Over 20,000 London civilians died in the 1940–41 Blitz and more than a million homes were destroyed or damaged.",
+      "bridgeToNext": "Families crowded into backyard Andersons, basement arches, and banned-then-opened Tube platforms.",
+      "keyAgents": [
+        "Auxiliary Fire Service",
+        "Stepney Families",
+        "Herbert Mason"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Saturday (7 September 1940)",
+          "definition": "Daylight and night Luftwaffe raid onto East End docks that launched 57 straight Blitz bombing nights on London."
+        },
+        {
+          "term": "Incendiaries",
+          "definition": "Thousands of small magnesium firebombs dropped to ignite docks and terraces, posing immense problems when water mains snapped."
+        },
+        {
+          "term": "Second Great Fire of London",
+          "definition": "Massive 29 December 1940 incendiary raid around St Paul’s during low Thames tides, burning one-third of the historic City."
+        }
+      ]
+    },
+    {
+      "num": 27,
+      "id": "warfare_british_society_ms_27",
+      "era": "kt5",
+      "stream": "london_homefront",
+      "date": "Sept 1940–Mar 1943",
+      "shortDate": "1940–43",
+      "shortTitle": "Shelters, Tube & Twin Tragedies",
+      "title": "Deep Tube Shelters, Mickey’s Shelter, South Hallsville & Bethnal Green (1943)",
+      "specTag": "KT 5.1 • Shelters & Disasters",
+      "enquiryQuestion": "What happened at South Hallsville School in 1940, and what changed?",
+      "lessonIndex": 18,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l19_b3_school_blitz_ruins.jpg",
+      "imageCaption": "Civil-defence heavy rescue team and search dog sifting through East London rubble in Poplar after bombing devastated streets near the docks (IWM D5948, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "mapCaption": "Reference Map: Historic Environment — London Boroughs, Docks, Shelters & Bomb Sites (1939–45).",
+      "catalyst": "Poor East End clay soils barred Anderson shelters while the government initially locked Tube stations fearing \"deep-shelter mentality\".",
+      "turningPoint": "Working-class crowds forced stations open with tickets and bunks; up to 5,000 packed Stepney’s \"Mickey’s Shelter\", yet South Hallsville School collapsed (10 Sept 1940) and 173 died crushed on unlit Bethnal Green stairs (3 March 1943).",
+      "impact": "Exposed deep class inequality between wealthy West End hotel cellars and overcrowded East End shelters, prompting silent official cover-ups during wartime.",
+      "bridgeToNext": "Between alerts, Londoners refused to halt offices, docks, dancehalls, and theatres.",
+      "keyAgents": [
+        "Mickey Davies",
+        "Bethnal Green Crowds",
+        "Laurence Dunne"
+      ],
+      "keyTerms": [
+        {
+          "term": "Underground stations",
+          "definition": "Deep London Tube platforms like Aldwych and Swiss Cottage claimed by citizens in 1940 and upgraded with bunks and canteens."
+        },
+        {
+          "term": "South Hallsville School (1940)",
+          "definition": "10 September 1940 East End disaster where a parachute mine hit 600+ bombed-out evacuees waiting for delayed buses."
+        },
+        {
+          "term": "Bethnal Green (1943)",
+          "definition": "3 March 1943 tragic stair crush killing 173 people inside an unlit Tube station entrance panicked by nearby rocket fire."
+        }
+      ]
+    },
+    {
+      "num": 28,
+      "id": "warfare_british_society_ms_28",
+      "era": "kt5",
+      "stream": "london_homefront",
+      "date": "1940–1944",
+      "shortDate": "1940–44",
+      "shortTitle": "War Rooms & Royal Solidarity",
+      "title": "Buckingham Palace Bombed, Churchill’s Bunker & Dig for Victory in Victoria Park",
+      "specTag": "KT 5.1 • Response & Morale",
+      "enquiryQuestion": "How did ministers and the Cabinet War Rooms rule Britain under bombs?",
+      "lessonIndex": 20,
+      "stageNum": 2,
+      "imageUrl": "/images/warfare_british_society/l21_cameo_cabinet_war_rooms.jpg",
+      "imageCaption": "Inside the secret underground Cabinet War Rooms below Whitehall, protected by a five-foot reinforced concrete \"slab\" against 500-lb German bombs (CC BY-SA 4.0).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "mapCaption": "Reference Map: Historic Environment — London Boroughs, Docks, Shelters & Bomb Sites (1939–45).",
+      "catalyst": "Keeping government functioning and public spirits steady required visible shared sacrifice alongside secure command.",
+      "turningPoint": "King George VI and Queen Elizabeth stayed through bombings (\"Now we can look the East End in the face\"), Churchill ran operations from subterranean Cabinet War Rooms, and Victoria Park and the Tower moat grew cabbages and pigs.",
+      "impact": "Combined with Myra Hess’s National Gallery concerts and BBC news, official leadership reinforced everyday civic endurance.",
+      "bridgeToNext": "Yet just after D-Day in 1944, silent pilotless V1 buzz bombs and supersonic V2 rockets struck London anew.",
+      "keyAgents": [
+        "King George VI & Queen",
+        "Winston Churchill",
+        "Myra Hess"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cabinet War Rooms",
+          "definition": "Top-secret fortified Whitehall basement bunker protected by a 5ft concrete slab where Churchill and ministers directed WWII."
+        },
+        {
+          "term": "Buckingham Palace",
+          "definition": "Royal London residence hit nine times by German bombs, cementing King George VI and Queen Elizabeth’s solidarity with the East End."
+        },
+        {
+          "term": "‘Dig for Victory’",
+          "definition": "Ministry of Agriculture drive pushing domestic allotments from 700,000 toward ~2 million across parks, moats, and gardens."
+        }
+      ]
+    },
+    {
+      "num": 29,
+      "id": "warfare_british_society_ms_29",
+      "era": "kt5",
+      "stream": "london_homefront",
+      "date": "June 1944–Mar 1945",
+      "shortDate": "1944–45",
+      "shortTitle": "V1 Bombs & Deptford V2 (1944)",
+      "title": "Pilotless V1 Flying Bombs & the Supersonic Deptford Woolworths V2 Strike",
+      "specTag": "KT 5.1 • Late War Rockets",
+      "enquiryQuestion": "Why were V2 rockets—like the 1944 Deptford attack—impossible to stop?",
+      "lessonIndex": 17,
+      "stageNum": 4,
+      "imageUrl": "/images/warfare_british_society/l18_banner_black_saturday_docks.jpg",
+      "imageCaption": "Shattered masonry and steel girders across bombed London streets following heavy German Luftwaffe high-explosive and incendiary raids in 1940 (IWM, Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "mapCaption": "Reference Map: Historic Environment — London Boroughs, Docks, Shelters & Bomb Sites (1939–45).",
+      "catalyst": "Seeking terror vengeance after Normandy D-Day, Germany launched unmanned V1 pulse-jets and 3,500 mph V2 ballistic rockets from occupied Europe.",
+      "turningPoint": "With zero siren warning, a V2 smashed New Cross Road Woolworths in Deptford on Saturday 25 November 1944, killing 168 queuing shoppers and staff.",
+      "impact": "Proved far harder to endure psychologically than the 1940–41 Blitz because civilians heard no approaching engine before impact.",
+      "bridgeToNext": "Across all six years, Ministry of Information censors filtered photos and casualty reports closely.",
+      "keyAgents": [
+        "Deptford Shoppers",
+        "Anti-Aircraft Gunners",
+        "Rescue Squads"
+      ],
+      "keyTerms": [
+        {
+          "term": "V1 flying bomb",
+          "definition": "Unmanned 400-mph jet \"Doodlebug\" launched from June 1944 whose engine cut silent seconds before crashing."
+        },
+        {
+          "term": "V2 rocket",
+          "definition": "World’s first supersonic ballistic missile falling at 3,500 mph without siren warning from September 1944 to March 1945."
+        }
+      ]
+    },
+    {
+      "num": 30,
+      "id": "warfare_british_society_ms_30",
+      "era": "kt5",
+      "stream": "london_homefront",
+      "date": "1939–1945 (Sec A)",
+      "shortDate": "1939–45",
+      "shortTitle": "Blitz Censorship & Sources",
+      "title": "Ministry of Information Censorship, Mass Observation & KT 5.2 Archival Enquiries",
+      "specTag": "KT 5.1 & 5.2 • Myth vs Reality & Archives",
+      "enquiryQuestion": "Why did ministers use press censorship alongside Blitz propaganda?",
+      "lessonIndex": 21,
+      "stageNum": 3,
+      "imageUrl": "/images/warfare_british_society/l22_b1_bbc_newsreel_camera.jpg",
+      "imageCaption": "Humorous Ministry of Food character poster (\"Potato Pete\"): Britain balanced light, friendly persuasion with firm behind-the-scenes press censorship (Public Domain).",
+      "mapUrl": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
+      "mapCaption": "Reference Map: Historic Environment — London Boroughs, Docks, Shelters & Bomb Sites (1939–45).",
+      "catalyst": "Ministers worried grim images of Bethnal Green, looting, or East End panic might shatter civilian resolve or aid German intelligence.",
+      "turningPoint": "Censors shaped St Paul’s icons and London Can Take It while hiding class friction and panic—yet Mass Observation diaries, borough ARP logs, and hospital records preserve unvarnished local reality.",
+      "impact": "Mastering cross-referencing national newsreels against local East End borough records is the key to top marks on Paper 1 Section A Q2(a) and Q2(b).",
+      "bridgeToNext": "",
+      "keyAgents": [
+        "Ministry of Information",
+        "Mass Observation",
+        "Local ARP Clerks"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nature & purpose of the Blitz",
+          "definition": "German 1940–41 and 1944–45 air raids meant to wreck East End ports and terrify Londoners into forcing British peace talks."
+        },
+        {
+          "term": "Ministry of Information (MOI)",
+          "definition": "Whitehall department directing British wartime propaganda posters, cinema newsreels, and quiet press censorship."
+        },
+        {
+          "term": "Local council records",
+          "definition": "Borough ARP committee minutes, housing lists, and colour-coded LCC Bomb Damage Maps recording neighbourhood war facts."
+        }
+      ]
+    }
+  ]
+}

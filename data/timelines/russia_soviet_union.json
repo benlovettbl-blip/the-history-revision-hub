@@ -1,0 +1,557 @@
+{
+  "unitId": "russia_soviet_union",
+  "schemaVersion": 2,
+  "courseTitle": "Russia and the Soviet Union, 1917–41",
+  "eyebrow": "Edexcel GCSE Paper 3 Option 30 • Living Chronology (1917–41)",
+  "beatLabels": {
+    "catalyst": "1. Causes & Context (12m Why)",
+    "turningPoint": "2. Key Turning Point",
+    "impact": "3. Impact & Interpretation Lens (20m Q3d)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: 1917 Revolutions",
+      "title": "Key Topic 1: The Revolutions of 1917",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Bolshevik Power (1917–24)",
+      "title": "Key Topic 2: The Bolsheviks in Power, 1917–24",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Stalin in Power (1924–41)",
+      "title": "Key Topic 3: Stalin’s Rise & Dictatorship, 1924–41",
+      "color": "#5b21b6",
+      "accent": "#7c3aed",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    },
+    {
+      "id": "kt4",
+      "code": "KT 4",
+      "badge": "KEY TOPIC 4",
+      "pillLabel": "KT 4: Economy & Society (1924–41)",
+      "title": "Key Topic 4: Economic & Social Changes, 1924–41",
+      "color": "#065f46",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "russia_soviet_union_ms_1",
+      "era": "kt1",
+      "date": "1914–FEBRUARY 1917",
+      "shortDate": "1914",
+      "shortTitle": "Growth of Opposition to the Tsar in Early 1917",
+      "title": "Growth of Opposition to the Tsar in Early 1917",
+      "specTag": "KT 1.1 • 1.1 Opposition to Tsarism",
+      "enquiryQuestion": "Why was Tsarist Russia close to collapse by February 1917?",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+      "imageCaption": "Russian soldiers retreating along the Eastern Front during the First World War, after repeated defeats and severe supply shortages (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt1_1917_revolutions.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "Russian armies suffered crushing First World War defeats at Tannenberg and Masurian Lakes, leaving millions dead, wounded, or captured while soldiers lacked rifles, boots, and artillery shells.",
+      "turningPoint": "Prices soared by 300% while factory wages lagged far behind, leaving town workers queuing in freezing streets for scarce bread and coal while railway breakdowns halted food and fuel deliveries.",
+      "impact": "Tsarina Alexandra’s German birth and reliance on the scandalous mystic Rasputin to dismiss capable ministers convinced nobles, Duma politicians, and ordinary citizens that the court was corrupt or treasonous.",
+      "bridgeToNext": "Leads directly into Enquiry 2: The February Revolution, 1917.",
+      "keyAgents": [
+        "Imperial Russian Army",
+        "Town Workers in Petrograd & Moscow"
+      ],
+      "keyTerms": [
+        "Autocracy",
+        "Commander-in-Chief",
+        "State Duma",
+        "Inflation"
+      ]
+    },
+    {
+      "num": 2,
+      "id": "russia_soviet_union_ms_2",
+      "era": "kt1",
+      "date": "23 FEB–3 MAR 1917",
+      "shortDate": "23 FEB",
+      "shortTitle": "The February Revolution, 1917",
+      "title": "The February Revolution, 1917",
+      "specTag": "KT 1.2 • 1.2 February Revolution",
+      "enquiryQuestion": "How did eight days of street protests topple three centuries of Romanov rule?",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+      "imageCaption": "Petrograd street barricades in early 1917 as Putilov engineering lockouts and bread queues turned strikes into revolution (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt1_1917_revolutions.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "When Petrograd’s giant Putilov steelworks locked out 30,000 workers and authorities announced bread rationing, International Women’s Day marches on 23 February united women and factory strikers demanding bread, peace, and an end to Tsarism.",
+      "turningPoint": "After troops reluctantly shot 40 unarmed demonstrators on 26 February, the Pavlovsky and Volynsky regiments refused further orders, shot their officers, armed workers, and joined the revolt across the city.",
+      "impact": "Trapped inside his train at Pskov, Nicholas II signed his abdication on 2 March after senior army generals joined Duma envoys in warning that only stepping down could prevent wider military collapse; his brother Mikhail refused the throne next day.",
+      "bridgeToNext": "Leads directly into Enquiry 3: The Provisional Government, Dual Control & Kornilov.",
+      "keyAgents": [
+        "Petrograd Female Textile Workers & Putilov Engineers",
+        "Pavlovsky & Volynsky Regiments of the Petrograd Garrison"
+      ],
+      "keyTerms": [
+        "International Women’s Day",
+        "Putilov",
+        "Petrograd Garrison",
+        "Mutiny"
+      ]
+    },
+    {
+      "num": 3,
+      "id": "russia_soviet_union_ms_3",
+      "era": "kt1",
+      "date": "MAR–SEP 1917",
+      "shortDate": "MAR",
+      "shortTitle": "The Provisional Government, Dual Control & Kornilov",
+      "title": "The Provisional Government, Dual Control & Kornilov",
+      "specTag": "KT 1.3 • 1.3 Provisional Govt & Kornilov",
+      "enquiryQuestion": "Why did the Provisional Government fail to keep control between March and September 1917?",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+      "imageCaption": "Official admission pass to the Imperial State Duma—whose former deputies formed the Provisional Committee in February 1917 (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt1_1917_revolutions.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
+      "turningPoint": "Ministers continued the First World War to secure Western Allied loans and delayed land redistribution for legal reasons, causing troops to desert and peasants to seize noble estates violently.",
+      "impact": "When General Kornilov marched troops toward Petrograd in August 1917, panicked Prime Minister Kerensky released jailed Bolsheviks and supplied 40,000 rifles to Red Guards, wrecking his own prestige while leaving Bolsheviks armed and popular.",
+      "bridgeToNext": "Leads directly into Enquiry 4: Lenin’s Return & the Bolshevik Seizure of Power.",
+      "keyAgents": [
+        "Prince Georgy Lvov & Alexander Kerensky",
+        "Provisional Government Ministers & Rural Peasants"
+      ],
+      "keyTerms": [
+        "Provisional Government",
+        "Dual Control",
+        "Soviet Order Number 1",
+        "Alexander Kerensky"
+      ]
+    },
+    {
+      "num": 4,
+      "id": "russia_soviet_union_ms_4",
+      "era": "kt1",
+      "date": "APR–OCT 1917",
+      "shortDate": "APR",
+      "shortTitle": "Lenin’s Return & the Bolshevik Seizure of Power",
+      "title": "Lenin’s Return & the Bolshevik Seizure of Power",
+      "specTag": "KT 1.4 • 1.4 October Bolshevik Revolution",
+      "enquiryQuestion": "How did the Bolsheviks seize power so swiftly in October 1917?",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l03_b1_lenin_finland_station.jpg",
+      "imageCaption": "Vladimir Lenin passing through Stockholm in April 1917 aboard the German-arranged journey back to Petrograd’s Finland Station (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt1_1917_revolutions.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "Returning from Swiss exile on 3 April 1917, Lenin issued his April Theses ending Bolshevik cooperation with the Provisional Government and rallying workers, peasants, and soldiers behind two sharp slogans: “Peace, Bread and Land” and “All Power to the Soviets”.",
+      "turningPoint": "Lenin secretly returned to bully doubting colleagues into voting for an immediate uprising before the All-Russian Congress of Soviets met, while Trotsky organised the troops, weapons, and tactics cleanly through the Military Revolutionary Committee.",
+      "impact": "Bolshevik success combined Provisional Government weakness, popular slogans matching peasant and soldier desires, Lenin’s decisive leadership, Trotsky’s smooth MRC coordination, and rivals’ tactical walkout from the Congress of Soviets.",
+      "bridgeToNext": "Leads directly into Enquiry 5: Early Bolshevik Rule & Brest-Litovsk.",
+      "keyAgents": [
+        "Vladimir Lenin",
+        "Vladimir Lenin & Leon Trotsky"
+      ],
+      "keyTerms": [
+        "April Theses",
+        "July Days",
+        "Leon Trotsky",
+        "Military Revolutionary Committee"
+      ]
+    },
+    {
+      "num": 5,
+      "id": "russia_soviet_union_ms_5",
+      "era": "kt2",
+      "date": "Oct 1917 – Mar 1918",
+      "shortDate": "Oct 1917",
+      "shortTitle": "Early Bolshevik Rule & Brest-Litovsk",
+      "title": "Early Bolshevik Rule & Brest-Litovsk",
+      "specTag": "KT 2.1 • Early Decrees, Assembly & Brest-Litovsk",
+      "enquiryQuestion": "How did Lenin secure Bolshevik power and end Russia’s First World War?",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+      "imageCaption": "Izvestia newspaper, 28 October 1917, publishing the Decree on Land to win immediate peasant backing (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt2_civil_war_brest_litovsk.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Governing through Sovnarkom on 26 October 1917, Lenin issued rapid decrees on peace and land legalising peasant seizures of aristocratic and Church estates, plus an eight-hour working day and unemployment insurance for workers.",
+      "turningPoint": "When Russia’s November 1917 election gave the Socialist Revolutionaries 370 seats against 175 Bolshevik seats, Lenin rejected parliamentary democracy as bourgeois and sent Red Guards to close the Tauride Palace.",
+      "impact": "Brest-Litovsk bought the Bolsheviks survival and shifted the capital to Moscow, yet angry Left SRs, Russian patriots and Western Allies reacted furiously, igniting foreign intervention and Civil War.",
+      "bridgeToNext": "Leads directly into Enquiry 6: The Civil War & Bolshevik Victory.",
+      "keyAgents": [
+        "Lenin & Sovnarkom",
+        "Red Guards & Lenin"
+      ],
+      "keyTerms": [
+        "Sovnarkom",
+        "decrees",
+        "Constituent Assembly",
+        "Cheka"
+      ]
+    },
+    {
+      "num": 6,
+      "id": "russia_soviet_union_ms_6",
+      "era": "kt2",
+      "date": "1918 – 1921",
+      "shortDate": "1918",
+      "shortTitle": "The Civil War & Bolshevik Victory",
+      "title": "The Civil War & Bolshevik Victory",
+      "specTag": "KT 2.2 • Civil War, Trotsky & Foreign Intervention",
+      "enquiryQuestion": "Why did the Reds win the Russian Civil War against the Whites and foreign powers?",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt2_civil_war_brest_litovsk.svg",
+      "imageCaption": "Cartographic synthesis showing the compact Bolshevik railway heartland encircled by divided White fronts and Allied ports, 1918–21.",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt2_civil_war_brest_litovsk.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Anger over Brest-Litovsk, closing the Constituent Assembly and grain seizures united monarchists and SRs into White armies, sparked by the Czech Legion’s railway revolt in May 1918 while peasant Greens fought both sides.",
+      "turningPoint": "As War Commissar, Trotsky expanded the Red Army to five million conscripts, forced experienced ex-tsarist officers to serve under political commissars, restored the death penalty, and rallied troops from his armoured train.",
+      "impact": "Although Wrangel’s defeat sealed Communist survival by 1921, war wrecked industry to one-fifth of 1913 output, ruined railways, halted European revolution in Poland, and forged a militarised dictatorship.",
+      "bridgeToNext": "Leads directly into Enquiry 7: Red Terror, War Communism & Kronstadt.",
+      "keyAgents": [
+        "Reds, Whites & Greens",
+        "Leon Trotsky"
+      ],
+      "keyTerms": [
+        "Civil War",
+        "Whites",
+        "foreign intervention",
+        "Red Army"
+      ]
+    },
+    {
+      "num": 7,
+      "id": "russia_soviet_union_ms_7",
+      "era": "kt2",
+      "date": "1918 – 1922",
+      "shortDate": "1918",
+      "shortTitle": "Red Terror, War Communism & Kronstadt",
+      "title": "Red Terror, War Communism & Kronstadt",
+      "specTag": "KT 2.3 • Red Terror, USSR Centralisation & War Communism",
+      "enquiryQuestion": "How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l07_b1_cheka_lubyanka_1919.jpg",
+      "imageCaption": "Archival Soviet secret police execution extract illustrating the Cheka’s sweeping summary powers during the Red Terror (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt2_civil_war_brest_litovsk.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Fearing Czech troops would rescue Tsar Nicholas II, Ural Bolsheviks executed the imperial family in July 1918; after Fanny Kaplan shot Lenin in August, Dzerzhinsky’s Cheka unleashed the Red Terror.",
+      "turningPoint": "Peasants killed livestock and sowed half as much grain rather than surrender harvests, sparking a catastrophic 1921 famine that killed five million people alongside furious strikes in starving cities.",
+      "impact": "Centralisation moved real decisions from local Soviets into the five-member Politburo and the 1921 Ban on Factions, before Moscow absorbed Ukraine and neighbour republics into the USSR in December 1922.",
+      "bridgeToNext": "Leads directly into Enquiry 8: The NEP & Bolshevik Social Change.",
+      "keyAgents": [
+        "Cheka & Ural Soviet",
+        "Peasants & Urban Workers"
+      ],
+      "keyTerms": [
+        "Red Terror",
+        "War Communism",
+        "unpopularity",
+        "Kronstadt Mutiny"
+      ]
+    },
+    {
+      "num": 8,
+      "id": "russia_soviet_union_ms_8",
+      "era": "kt2",
+      "date": "1921 – 1924",
+      "shortDate": "1921",
+      "shortTitle": "The NEP & Bolshevik Social Change",
+      "title": "The NEP & Bolshevik Social Change",
+      "specTag": "KT 2.4 • NEP & Women, Education and Culture",
+      "enquiryQuestion": "Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l07_src_b_famine_relief_1921.jpg",
+      "imageCaption": "1921 Volga famine relief appeal—widespread rural starvation after War Communism compelled Lenin to introduce the NEP tax in kind (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt2_civil_war_brest_litovsk.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Facing famine, peasant revolts and the Kronstadt Mutiny, Lenin introduced the NEP in March 1921 to restore food supplies by replacing grain seizures with a fixed tax and allowing peasants to sell surplus crops for profit.",
+      "turningPoint": "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
+      "impact": "Under Anatoly Lunacharsky, the 1920s saw bold Soviet culture—from Eisenstein’s revolutionary films and Constructivist workers’ clubs to Agitprop trains—even as the new Glavlit censorship board vetted books from 1922.",
+      "bridgeToNext": "Leads directly into Enquiry 9: The Struggle for Power & Stalin’s Rise.",
+      "keyAgents": [
+        "Vladimir Lenin",
+        "Aleksandra Kollontai & Zhenotdel"
+      ],
+      "keyTerms": [
+        "New Economic Policy",
+        "Nepmen",
+        "Scissors Crisis",
+        "social changes"
+      ]
+    },
+    {
+      "num": 9,
+      "id": "russia_soviet_union_ms_9",
+      "era": "kt3",
+      "date": "1924 – 1929",
+      "shortDate": "1924",
+      "shortTitle": "The Struggle for Power & Stalin’s Rise",
+      "title": "The Struggle for Power & Stalin’s Rise",
+      "specTag": "KT 3.1 • Lenin’s Death, Rivals & Stalin’s Rise",
+      "enquiryQuestion": "Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_lenin.jpg",
+      "imageCaption": "Vladimir Lenin: his 1922–23 Political Testament warned comrades to remove Stalin as General Secretary (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt3_stalin_terror_gulags.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Lenin left no official successor; his private Testament criticised both Trotsky’s arrogance and Stalin’s rudeness, yet Kamenev and Zinoviev persuaded the Central Committee to suppress it out of fear of Trotsky.",
+      "turningPoint": "Teaming up with Kamenev and Zinoviev, Stalin painted Trotsky’s \"Permanent Revolution\" as reckless and appealed to Russian pride with \"Socialism in One Country\", forcing Trotsky to resign as War Commissar in 1925.",
+      "impact": "In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader.",
+      "bridgeToNext": "Leads directly into Enquiry 10: Purges, Show Trials & the NKVD Police State.",
+      "keyAgents": [
+        "Politburo Leadership",
+        "Stalin, Zinoviev & Kamenev"
+      ],
+      "keyTerms": [
+        "struggle for power",
+        "General Secretary",
+        "Lenin’s Testament",
+        "Socialism in One Country"
+      ]
+    },
+    {
+      "num": 10,
+      "id": "russia_soviet_union_ms_10",
+      "era": "kt3",
+      "date": "1934 – 1939",
+      "shortDate": "1934",
+      "shortTitle": "Purges, Show Trials & the NKVD Police State",
+      "title": "Purges, Show Trials & the NKVD Police State",
+      "specTag": "KT 3.2 • Purges, NKVD, Gulag & Show Trials",
+      "enquiryQuestion": "Why did Stalin unleash the Great Terror, and how did the NKVD enforce a police state?",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_kirov.jpg",
+      "imageCaption": "Sergei Kirov: his December 1934 murder inside Smolny gave Stalin the immediate trigger for sweeping purge decrees (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt3_stalin_terror_gulags.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Stalin feared popular rival Sergei Kirov, Nazi German invasion and economic chaos; Kirov’s suspicious December 1934 murder gave Stalin the pretext to hunt imaginary \"Trotskyite traitors\" and crush any remaining independent voices.",
+      "turningPoint": "Under Nikolai Yezhov from 1936 to 1938, the NKVD operated with regional arrest and execution quotas, midnight knocks, legalised torture and network informers—making the USSR a pervasive police state.",
+      "impact": "Millions of political prisoners and minor offenders were worked to exhaustion in freezing Gulag labour camps in Siberia and Kolyma; overall, around 700,000 were shot in 1937–38 alone, leaving a silent, frightened state.",
+      "bridgeToNext": "Leads directly into Enquiry 11: Propaganda, Official Culture & the 1936 Constitution.",
+      "keyAgents": [
+        "Stalin & Sergei Kirov",
+        "Nikolai Yezhov & NKVD"
+      ],
+      "keyTerms": [
+        "purges",
+        "NKVD",
+        "police state",
+        "show trials"
+      ]
+    },
+    {
+      "num": 11,
+      "id": "russia_soviet_union_ms_11",
+      "era": "kt3",
+      "date": "1929 – 1941",
+      "shortDate": "1929",
+      "shortTitle": "Propaganda, Official Culture & the 1936 Constitution",
+      "title": "Propaganda, Official Culture & the 1936 Constitution",
+      "specTag": "KT 3.3 • Propaganda, Censorship, Culture & 1936 Constitution",
+      "enquiryQuestion": "How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+      "imageCaption": "Soviet state literacy and print propaganda—mass reading expanded alongside tight pre-publication censorship under Glavlit (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt3_stalin_terror_gulags.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Glavlit censored every book, play and broadcast before release, hiding famines and purges while state newspapers like Pravda and street loudspeakers saturated daily life with upbeat Soviet propaganda.",
+      "turningPoint": "Backed by the League of the Militant Godless, Stalin demolished Moscow’s grand Cathedral, arrested 80,000 priests and shut all but 500 Orthodox churches by 1939 alongside mosques, yet over half of citizens still admitted religious faith in 1937.",
+      "impact": "Portraits, statues, cities named Stalingrad and hymns glorifying Stalin as \"Father of Peoples\" filled every classroom; while built by censorship, real pride in industrial progress led many citizens to revere him.",
+      "bridgeToNext": "Leads directly into Enquiry 12: Education, Youth & Rewriting the Past.",
+      "keyAgents": [
+        "Glavlit & Pravda",
+        "League of the Militant Godless"
+      ],
+      "keyTerms": [
+        "propaganda",
+        "censorship",
+        "official culture",
+        "socialist realism"
+      ]
+    },
+    {
+      "num": 12,
+      "id": "russia_soviet_union_ms_12",
+      "era": "kt3",
+      "date": "1931 – 1941",
+      "shortDate": "1931",
+      "shortTitle": "Education, Youth & Rewriting the Past",
+      "title": "Education, Youth & Rewriting the Past",
+      "specTag": "KT 3.4 • Youth Control, Censorship & Consolidating Dictatorship",
+      "enquiryQuestion": "How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+      "imageCaption": "Uniformed Soviet youth wearing Pioneer neckerchiefs—classroom discipline, exams, and youth organisations trained loyal future citizens (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt3_stalin_terror_gulags.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Reversing 1920s progressive freedom, Stalin restored school uniforms, strict discipline, exams and core Russian, maths and science while saturating lessons with loyalty to the Cult of Stalin.",
+      "turningPoint": "By purging old photographs, withdrawing library books and issuing the compulsory 1938 Short Course textbook, Stalin deleted Trotsky and other purged rivals while inventing a glorious co-partnership between himself and Lenin.",
+      "impact": "Stalin’s dictatorship rested on three interlocking gears: NKVD terror and the Gulag crushed dissenters, Glavlit censorship, socialist realism and the Cult of Stalin shaped daily truth, while rapid education and promotion rewarded loyal conformists.",
+      "bridgeToNext": "Leads directly into Enquiry 13: Collectivisation, Kulaks & the Famine in Ukraine.",
+      "keyAgents": [
+        "Teachers & Commissariat of Education",
+        "Stalin & State Historians"
+      ],
+      "keyTerms": [
+        "Young Pioneers",
+        "Komsomol",
+        "Pavlik Morozov",
+        "Short Course"
+      ]
+    },
+    {
+      "num": 13,
+      "id": "russia_soviet_union_ms_13",
+      "era": "kt4",
+      "date": "1928 – 1934",
+      "shortDate": "1928",
+      "shortTitle": "Collectivisation, Kulaks & the Famine in Ukraine",
+      "title": "Collectivisation, Kulaks & the Famine in Ukraine",
+      "specTag": "KT 4.1 • Collectivisation, Mechanisation & Ukrainian Famine",
+      "enquiryQuestion": "Why did Stalin destroy private peasant farming, and at what human cost?",
+      "lessonIndex": 12,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l08_b1_nep_market_traders.jpg",
+      "imageCaption": "Private traders under the 1920s NEP—Stalin abandoned free peasant markets in 1928–29 to extract grain for industrialisation (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "Stalin ended Lenin’s NEP in 1928–29 to transform agriculture: feeding millions of city workers on cheap bread, exporting surplus wheat for Western machinery, promoting tractor mechanisation on kolkhozes, and smashing rural capitalist independence.",
+      "turningPoint": "Branding any prosperous or reluctant peasant a greedy \"kulak\", Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1.8 million families into cattle wagons bound for Siberian camps and barren settlements.",
+      "impact": "Refusing to lower impossible quotas, Stalin sealed Ukraine’s borders, sent brigades to seize even hidden soup pots, and exported wheat abroad during the 1932–33 Famine in Ukraine—killing up to seven million people while securing cheap city bread.",
+      "bridgeToNext": "Leads directly into Enquiry 14: Industrialisation, Five-Year Plans & Stakhanovites.",
+      "keyAgents": [
+        "Joseph Stalin & Politburo",
+        "OGPU Police & Rural Activists"
+      ],
+      "keyTerms": [
+        "NEP",
+        "collectivisation",
+        "mechanisation",
+        "kulaks"
+      ]
+    },
+    {
+      "num": 14,
+      "id": "russia_soviet_union_ms_14",
+      "era": "kt4",
+      "date": "1928 – 1941",
+      "shortDate": "1928",
+      "shortTitle": "Industrialisation, Five-Year Plans & Stakhanovites",
+      "title": "Industrialisation, Five-Year Plans & Stakhanovites",
+      "specTag": "KT 4.2 • Gosplan, Five-Year Plans & Stakhanovites",
+      "enquiryQuestion": "How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?",
+      "lessonIndex": 13,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "imageCaption": "Magnitostroi shock-builder badge celebrating blast furnaces at Magnitogorsk—the giant new Urals steel city built from bare steppe (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "Stalin’s motives mixed urgent defence against capitalist encirclement—warning Russia had ten years before being crushed—with socialist self-sufficiency and escaping the slow industrial failings of Lenin’s NEP.",
+      "turningPoint": "Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity jumped tenfold—forging Magnitogorsk steelworks, Kuznetsk mines, Dnieproges dam and eastern factories vital after 1941.",
+      "impact": "In 1935, Alexei Stakhanov hacked 102 tonnes of coal in a staged shift; Stalin rewarded Stakhanovites with scarce flats and bonuses while raising Gosplan production norms thirty per cent, angering ordinary shopfloors.",
+      "bridgeToNext": "Leads directly into Enquiry 15: Living & Working Conditions: Towns vs Countryside.",
+      "keyAgents": [
+        "Joseph Stalin & Gosplan",
+        "Shock Workers & Engineers"
+      ],
+      "keyTerms": [
+        "industrialisation",
+        "Gosplan",
+        "Five-Year Plans",
+        "successes and failures"
+      ]
+    },
+    {
+      "num": 15,
+      "id": "russia_soviet_union_ms_15",
+      "era": "kt4",
+      "date": "1928 – 1941",
+      "shortDate": "1928",
+      "shortTitle": "Living & Working Conditions: Towns vs Countryside",
+      "title": "Living & Working Conditions: Towns vs Countryside",
+      "specTag": "KT 4.3 • Living & Working Conditions in Towns & Countryside",
+      "enquiryQuestion": "Did living and working conditions improve or worsen for different social groups between 1928 and 1941?",
+      "lessonIndex": 14,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "imageCaption": "Magnitogorsk steel city emblem—hundreds of thousands of peasant migrants flooded into crowded barracks around such giant plants (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "Over twenty million rural migrants swelled Soviet towns far faster than flats were built, packing whole families into single kommunalka rooms or muddy barracks alongside six years of bread rationing and endless queues.",
+      "turningPoint": "Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers, sparse electricity and minimal clinics, surviving via tiny cottage garden plots.",
+      "impact": "Despite shortages, urban living improved as doctor numbers tripled by 1940, free clinics cut epidemics, factory clubs offered sports and cinema, and gleaming 1935 Moscow Metro stations created public pride.",
+      "bridgeToNext": "Leads directly into Enquiry 16: Women, Family Life & Ethnic Persecution.",
+      "keyAgents": [
+        "Urban Migrants & City Families",
+        "Kolkhoz Villagers"
+      ],
+      "keyTerms": [
+        "living",
+        "working conditions",
+        "towns",
+        "countryside"
+      ]
+    },
+    {
+      "num": 16,
+      "id": "russia_soviet_union_ms_16",
+      "era": "kt4",
+      "date": "1928 – 1941",
+      "shortDate": "1928",
+      "shortTitle": "Women, Family Life & Ethnic Persecution",
+      "title": "Women, Family Life & Ethnic Persecution",
+      "specTag": "KT 4.4 • Family Life, Women & Ethnic Minorities",
+      "enquiryQuestion": "Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?",
+      "lessonIndex": 15,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
+      "imageCaption": "Soviet women in education and training—rapidly rising female employment sat alongside unpaid housework and caring duties (Public Domain).",
+      "mapUrl": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "Worried by falling birth rates, teenage street gangs (bezprizorniki) and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
+      "turningPoint": "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936, not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure.",
+      "impact": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172,000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles, and deported Baltic elites after 1939.",
+      "bridgeToNext": "Completes the 1917–41 Edexcel Paper 3 survey on the eve of 1941.",
+      "keyAgents": [
+        "Stalin & State Lawmakers",
+        "Women Delegates & Politburo"
+      ],
+      "keyTerms": [
+        "family life",
+        "employment",
+        "political position of women",
+        "persecution of ethnic minorities"
+      ]
+    }
+  ]
+}

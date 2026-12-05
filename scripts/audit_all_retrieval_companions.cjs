@@ -253,6 +253,27 @@ const COMPANIONS_CATALOG = [
     expectedPages: 16,
     sheets: 4,
   },
+  {
+    tier: 'GCSE',
+    name: 'Edexcel 1HI0/30: Russia & the Soviet Union, 1917–41',
+    file: 'russia_soviet_union_retrieval_companion.pdf',
+    expectedPages: 24,
+    sheets: 6,
+  },
+  {
+    tier: 'GCSE',
+    name: 'Edexcel 1HI0/12: Warfare & British Society, c1250–present',
+    file: 'warfare_british_society_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
+  {
+    tier: 'GCSE',
+    name: 'Edexcel 1HI0/12: London & WWII, 1939–45 (Section A)',
+    file: 'warfare_british_society_london_ww2_retrieval_companion.pdf',
+    expectedPages: 8,
+    sheets: 2,
+  },
 ];
 
 async function runAudit() {

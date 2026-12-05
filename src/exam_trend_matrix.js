@@ -92,10 +92,19 @@ export function renderExamTrendMatrix(container, unitId = 'edexcel_medicine') {
       activeUnit = 'eee';
     else if (activeUnit && activeUnit.includes('germany')) activeUnit = 'weimar_nazi_germany';
     else if (activeUnit && activeUnit.includes('usa')) activeUnit = 'usa';
-    else activeUnit = 'edexcel_medicine';
+    else if (activeUnit && activeUnit.includes('med')) activeUnit = 'edexcel_medicine';
   }
 
   const cfg = UNIT_CONFIGS[activeUnit];
+  if (!cfg) {
+    container.innerHTML = `
+      <div style="padding: 36px; text-align: center; background: #ffffff; border-radius: 12px; border: 1.5px solid #cbd5e1; margin: 20px auto; max-width: 780px;">
+        <h2 style="color: #0f172a; margin: 0 0 10px 0; font-size: 1.25rem;">Past-Paper Trend Matrix Unavailable for This Option</h2>
+        <p style="color: #475569; margin: 0; line-height: 1.55;">Use the <strong>Mastery &amp; Mock Papers</strong> tab or the <strong>Pearson Past Papers Portal</strong> tab above to access question papers, sources booklets, and mark schemes for this specification option.</p>
+      </div>
+    `;
+    return;
+  }
 
   container.innerHTML = `
     <div style="display: flex; justify-content: center; align-items: center; min-height: 400px; color: #64748b;">
@@ -609,7 +618,7 @@ function constructRadarPracticeQuestion(params = {}) {
       type = 'consequence';
       questionStem = `Explain one consequence of ${cleanPoint.replace(/\.$/, '')}.`;
     }
-  } else if (unitId === 'weimar_nazi_germany' || unitId === 'usa') {
+  } else if (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union') {
     if (
       cleanPoint.toLowerCase().includes('situation') ||
       cleanPoint.toLowerCase().includes('reasons') ||
@@ -863,7 +872,7 @@ function buildTrendMatrixUI(container, pastData, trendData, unitId, cfg) {
     },
   ];
 
-  const isPaper3 = unitId === 'weimar_nazi_germany' || unitId === 'usa';
+  const isPaper3 = unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union';
   const isSecBExpanded = !!window._etm_secb_expanded;
 
   const questionRowsGermanyCollapsed = [

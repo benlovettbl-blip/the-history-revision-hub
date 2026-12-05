@@ -57,6 +57,7 @@ const UNIT_ID_ALIASES = {
   early_elizabethan_england: 'eee',
   gcse_eee: 'eee',
   weimar: 'weimar_nazi_germany',
+  russia: 'russia_soviet_union',
 };
 
 let activeInstance = null;
@@ -276,6 +277,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
   if (
     [
       'weimar_nazi_germany',
+      'russia_soviet_union',
       'american_west',
       'anglo_saxon_norman',
       'richard_and_john',
@@ -287,6 +289,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
       'crime_punishment',
       'edexcel_medicine',
       'migrants_britain',
+      'warfare_british_society',
       'ocr_persian_empire',
       'ocr_alexander',
       'ocr_foundations_of_rome',

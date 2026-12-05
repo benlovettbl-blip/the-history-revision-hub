@@ -173,6 +173,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'warfare_british_society',
+    slug: 'gcse-warfare-and-british-society-london-ww2',
+    aliases: ['edexcel-warfare-and-british-society', 'warfare-and-british-society-c1250-present', 'london-second-world-war-1939-45'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 1 • Option 12)',
+    heading: 'Warfare and British society, c1250–present & London and the Second World War, 1939–45',
+    seoTitle:
+      'Warfare and British Society (c1250–Present) & London WWII | Edexcel GCSE History Paper 1 | The History Revision Hub',
+    metaDescription:
+      'Complete Pearson Edexcel GCSE (9–1) History Paper 1 Option 12 revision and classroom lessons for Warfare and British society, c1250–present and London and the Second World War, 1939–45: Falkirk, Agincourt, New Model Army, Naseby, Waterloo, Balaclava, Cardwell, the Somme, Iraq 2003, and the London Blitz.',
+    priority: '0.9',
+  },
+  {
     unitId: 'henry_viii_ministers',
     slug: 'gcse-henry-viii-and-his-ministers-1509-1540',
     aliases: ['edexcel-henry-viii-ministers', 'henry-viii-and-his-ministers-1509-40'],
@@ -248,6 +261,19 @@ export const SEO_UNIT_ROUTES = [
       'Conflict in the Middle East (1945–95) | Edexcel GCSE History Revision & Lessons | The History Revision Hub',
     metaDescription:
       'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Period Study revision and classroom lessons for Conflict in the Middle East, 1945–95: birth of Israel, Suez Crisis, Six-Day War, Yom Kippur, Camp David, and the Oslo Peace Accords.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'russia_soviet_union',
+    slug: 'russia-and-the-soviet-union',
+    aliases: ['russia-soviet-union-1917-1941'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 3)',
+    heading: 'Russia and the Soviet Union, 1917–41',
+    seoTitle:
+      'Russia & Soviet Union (1917–41) | Edexcel GCSE History Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Interactive Pearson Edexcel GCSE (9–1) History Paper 3 Modern Depth Study revision and lessons for Russia and the Soviet Union, 1917–41: 1917 revolutions, Civil War, NEP, Stalin’s purges, collectivisation, and Five-Year Plans.',
     priority: '0.9',
   },
   {

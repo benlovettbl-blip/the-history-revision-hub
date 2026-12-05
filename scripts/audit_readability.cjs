@@ -47,9 +47,11 @@ const GCSE_IDS = new Set([
   'henry_viii_ministers',
   'richard_and_john',
   'migrants_britain',
+  'warfare_british_society',
   'gcse_cold_war',
   'usa',
   'weimar_nazi_germany',
+  'russia_soviet_union',
 ]);
 
 const BANNED_TIER2_RE =

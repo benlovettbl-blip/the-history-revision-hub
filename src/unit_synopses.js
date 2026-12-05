@@ -183,6 +183,18 @@ export const unitSynopses = {
       'Fleming & Penicillin',
     ],
   },
+  russia_soviet_union: {
+    period: '1917 – 1941',
+    synopsis:
+      'Trace Russia’s seismic transformation across twenty-four tumultuous years—from wartime strikes and the abdication of Tsar Nicholas II through the February and October Revolutions of 1917 to brutal Civil War survival under Lenin and Trotsky. Explore how Joseph Stalin outmanoeuvred his Politburo rivals, unleashed forced collectivisation and the Five-Year Plans, and ruled a fearful police state via NKVD purges, socialist realism, and his towering Cult of Personality.',
+    tags: [
+      'February & October 1917',
+      'Civil War & NEP',
+      'Great Terror & Purges',
+      'Collectivisation & Ukraine Famine',
+      'Five-Year Plans & Stakhanovites',
+    ],
+  },
   weimar_nazi_germany: {
     period: '1918 – 1939',
     synopsis:
@@ -301,6 +313,18 @@ export const unitSynopses = {
       'Irish Liverpool & Jewish East End',
       'Bristol (1963), Leicester & Immigration Acts',
       'Notting Hill (c1948–70): Carnival & Mangrove Nine',
+    ],
+  },
+  warfare_british_society: {
+    period: 'c1250 – Present & London WWII (1939–45)',
+    synopsis:
+      'Eight centuries of British warfare transformed weapons, recruitment, tax burdens, and the boundary between battlefield and home front. Trace longbows and the decline of the knight at Falkirk (1298) and Agincourt (1415), Cromwell’s New Model Army and Naseby (1645), Waterloo (1815), Balaclava (1854), Cardwell’s reforms, industrial total war at the Somme (1916), and Iraq (2003)—paired with a Historic Environment study of Londoners’ survival, Tube shelters, V1/V2 strikes, propaganda, and censorship during the Second World War (1939–45).',
+    tags: [
+      'Longbows, Falkirk (1298) & Agincourt (1415)',
+      'Pike-and-Shot, New Model Army & Naseby (1645)',
+      'Waterloo (1815), Balaclava (1854) & Cardwell',
+      'Total War, the Somme (1916) & Iraq (2003)',
+      'London WWII (1939–45): Blitz, Shelters & Censorship',
     ],
   },
   henry_viii_ministers: {
@@ -624,6 +648,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace a thousand years of British justice from Anglo-Saxon wergild and trial by ordeal to Robert Peel’s police, Pentonville, and DNA profiling. Includes a street-level Historic Environment study of Victorian Whitechapel (c1870–c1900).',
   edexcel_medicine:
     'Follow a thousand-year struggle from medieval humoral theory and Renaissance anatomy to germ theory, penicillin, and DNA. Includes a frontline Historic Environment investigation into surgery and evacuation on the Western Front.',
+  russia_soviet_union:
+    'Follow Russia from the 1917 overthrow of Tsar Nicholas II and the Bolshevik Revolution through Civil War, War Communism, and Lenin’s NEP to Stalin’s Five-Year Plans, forced collectivisation, Great Terror, and everyday Soviet life through 1941.',
   weimar_nazi_germany:
     'Trace Germany’s fragile Weimar democracy from Versailles and hyperinflation through its Golden Age to the 1929 Depression. Examine how Hitler dismantled democracy and reshaped German life through terror, propaganda, and conformity.',
   eee:
@@ -644,6 +670,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace 1066 claimants, Stamford Bridge, Hastings, castles, Harrying of the North, and William II Rufus (c1066–c1100) alongside feudalism, Domesday Book, peasant continuity, Lanfranc, Anselm, and Cluniac monasticism—plus 2027, 2028 & 2029 Historic Environment site packs.',
   migrants_britain:
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
+  warfare_british_society:
+    'Trace eight centuries of war and society—from Falkirk and Agincourt longbows, Cromwell’s New Model Army, Waterloo, Balaclava, and Cardwell’s reforms to the Somme, Conscientious Objectors, and Iraq (2003)—alongside London in the Second World War (1939–45).',
   henry_viii_ministers:
     'Investigate how Henry VIII and two common-born chief ministers—Cardinal Wolsey and Thomas Cromwell—rebuilt the English state. Track the Great Matter, the Break with Rome, the Dissolution of the Monasteries, and the Pilgrimage of Grace.',
   richard_and_john:

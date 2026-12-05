@@ -99,6 +99,32 @@ const GCSE_WORKBOOKS = [
     pdf: 'public/pdfs/weimar_nazi_germany_pupil_workbook_KT4.pdf',
   },
 
+  // Russia and the Soviet Union, 1917–41 (Option 30 / 1HI0/30)
+  {
+    unit: 'russia_soviet_union',
+    name: 'KT1 Revolutions of 1917',
+    html: 'public/units/russia_soviet_union/pupil_workbook_KT1.html',
+    pdf: 'public/pdfs/russia_soviet_union_pupil_workbook_KT1.pdf',
+  },
+  {
+    unit: 'russia_soviet_union',
+    name: 'KT2 Bolsheviks in Power 1917–24',
+    html: 'public/units/russia_soviet_union/pupil_workbook_KT2.html',
+    pdf: 'public/pdfs/russia_soviet_union_pupil_workbook_KT2.pdf',
+  },
+  {
+    unit: 'russia_soviet_union',
+    name: 'KT3 Stalin’s Rise & Dictatorship 1924–41',
+    html: 'public/units/russia_soviet_union/pupil_workbook_KT3.html',
+    pdf: 'public/pdfs/russia_soviet_union_pupil_workbook_KT3.pdf',
+  },
+  {
+    unit: 'russia_soviet_union',
+    name: 'KT4 Economic & Social Changes 1924–41',
+    html: 'public/units/russia_soviet_union/pupil_workbook_KT4.html',
+    pdf: 'public/pdfs/russia_soviet_union_pupil_workbook_KT4.pdf',
+  },
+
   // Early Elizabethan England
   {
     unit: 'eee',

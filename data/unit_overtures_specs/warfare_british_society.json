@@ -1,0 +1,139 @@
+{
+  "unitId": "warfare_british_society",
+  "id": "warfare_british_society_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "warfare_british_society_unit_cover"
+  ],
+  "title": "Warfare & British Society and London in WWII — The Big Story (c1250–present)",
+  "eyebrow": "UNIT OVERTURE • c1250–PRESENT",
+  "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
+  "credit": "Archival plates: Agincourt Chronicle (BNF, Public Domain), Civil War New Model Troops (CC BY-SA 2.0), Waterloo by Sadler (Public Domain), Fenton’s Van 1855 (LOC), Mark IV Tank 1917 (IWM), London Blitz Damage 1940 (IWM), 2003 London Demonstration (CC BY 2.0) • Public Domain / CC BY 2.0",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 1 OPTION 12 • c1250–PRESENT",
+    "title": "Warfare and British society & London in WWII",
+    "subtitle": "How did weapons, recruitment, and war’s impact on British civilians transform from the longbow to stealth drones?"
+  },
+  "closingTitle": {
+    "eyebrow": "WARFARE & BRITISH SOCIETY • c1250–PRESENT",
+    "title": "What drove seven hundred years of military change—new weapons, money, or public pressure?",
+    "tagline": "Four Thematic Eras & London 1939–45 • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore charting British military history from medieval fields to the London Blitz and modern times. Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring explosion sound effects. Dignified solo cello, crisp chamber strings, quiet brass French horn swells, and a steady restrained field snare-and-frame pulse at 72 BPM in D minor moving toward noble resolve. Mixed gently for British Radio 4 voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What transformed British warfare and civilian life most across c1250 to the present—technological breakthroughs, government taxation and conscription, or public attitudes?",
+    "tip": "Contrast two moments from the trailer—for example paid medieval longbowmen at Agincourt and citizens sleeping inside bombed London—and give your partner a 60-second hypothesis.",
+    "bookendNote": "Day 1: lock in your opening argument. Final lesson: replay this overture and test how your verdict evolved.",
+    "keyTopics": [
+      { "index": 0, "num": "KT1", "title": "Medieval Warfare (c1250–c1500)" },
+      { "index": 4, "num": "KT2", "title": "Early Modern Warfare (c1500–c1700)" },
+      { "index": 8, "num": "KT3", "title": "18th & 19th Century (c1700–c1900)" },
+      { "index": 12, "num": "KT4", "title": "Modern Warfare (c1900–present)" },
+      { "index": 16, "num": "HE", "title": "London & WWII (1939–45)" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Yew Bows vs Knights",
+      "eraBadge": "MEDIEVAL • c1250–1500",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 46,
+      "originY": 52,
+      "text": "On medieval battlefields from Falkirk to Agincourt, cheap six-foot yew longbows and forged iron cannon overturned the dominance of the mounted feudal knight."
+    },
+    {
+      "id": "b2",
+      "label": "2. Redcoats & Discipline",
+      "eraBadge": "EARLY MODERN • c1500–1700",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l06_banner_new_model_army.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.21,
+      "originX": 50,
+      "originY": 48,
+      "text": "During England’s Civil Wars, matchlocks and pikes gave birth to Parliament’s salaried New Model Army—while heavy taxes and free quarter strained every rural parish."
+    },
+    {
+      "id": "b3",
+      "label": "3. Squares, Steel & Telegrams",
+      "eraBadge": "INDUSTRIAL • c1700–1860",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l11_banner_waterloo_sadler.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.04,
+      "scale": 1.2,
+      "originX": 48,
+      "originY": 52,
+      "text": "At Waterloo in 1815, redcoat bayonet squares resisted French cavalry, yet industrial Bessemer steel, rifled barrels, and steam railways soon transformed how wars were fought."
+    },
+    {
+      "id": "b4",
+      "label": "4. Cameras & Army Reform",
+      "eraBadge": "VICTORIAN • 1854–1881",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l10_banner_fenton_van_1855.jpg",
+      "objectPosition": "50% 50%",
+      "scale": 1.24,
+      "originX": 52,
+      "originY": 50,
+      "text": "When war reporting and glass-plate cameras exposed Crimean blunders, public pressure helped Edward Cardwell end rank-buying purchase and peacetime flogging."
+    },
+    {
+      "id": "b5",
+      "label": "5. Machines of Total War",
+      "eraBadge": "MODERN • 1914–1945",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l13_banner_mark_iv_tank.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 52,
+      "text": "Twentieth-century total war forged tanks, radar, and compulsory conscription for men and women—blurring the boundary between frontline soldier and home-front civilian."
+    },
+    {
+      "id": "b6",
+      "label": "6. Frontline London, 1939–45",
+      "eraBadge": "HISTORIC ENVIRONMENT • 1939–45",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l18_banner_black_saturday_docks.jpg",
+      "objectPosition": "50% 50%",
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 50,
+      "text": "Nowhere felt that civilian front line harder than London during the Blitz—where dockland firestorms, Tube station shelters, and censorship tested daily resilience."
+    },
+    {
+      "id": "b7",
+      "label": "7. High-Tech War & Public Voice",
+      "eraBadge": "CONTEMPORARY • 2003–PRESENT",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/warfare_british_society/l16_src_a_london_antiwar_2003.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 46,
+      "text": "In the twenty-first century, satellite drones and twenty-four-hour television shrank professional armies while bringing live debate into millions of British homes."
+    }
+  ]
+}

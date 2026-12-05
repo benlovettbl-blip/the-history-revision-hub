@@ -252,6 +252,7 @@ export function renderDashboard() {
     crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
     edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
     migrants_britain: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
+    warfare_british_society: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
     anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
     richard_and_john: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
     henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
@@ -260,6 +261,7 @@ export function renderDashboard() {
     gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
     cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
     weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
+    russia_soviet_union: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
     usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
   };
   const gcseOrder = Object.keys(gcseMeta);
@@ -381,6 +383,7 @@ export function renderDashboard() {
       great_war_part2: 'center 18%',
       australia: 'center 70%',
       weimar_nazi_germany: 'center 20%',
+      russia_soviet_union: 'center 25%',
       usa: 'center 25%',
       cold_war: 'center 25%',
       post_war_britain: 'center 20%',
@@ -2882,6 +2885,69 @@ function getHubTimingStrategyRows(unitId) {
         actionLabel: '16+4 SPaG Essay (31m)',
       },
     ];
+  } else if (unitId === 'warfare_british_society') {
+    rows = [
+      {
+        tariff: '4 Marks (2 × 2m)',
+        type: 'Describe two features of... (Sec A: London & WWII - Q1)',
+        totalTime: '5 mins total',
+        planSplit: '<strong>30s</strong> recall 2 distinct London 1939–45 features',
+        writeSplit:
+          '<strong>4.5 mins</strong> 2 × 2-sentence features (feature + specific London shelter, bomb, morale, or evacuation detail)',
+        actionMins: 5,
+        actionLabel: '4-Mark Two Features (5m)',
+      },
+      {
+        tariff: '8 Marks',
+        type: 'How useful are Sources A and B for an enquiry into... (Sec A: Q2a)',
+        totalTime: '14 mins',
+        planSplit: '<strong>2 mins</strong> annotate provenance (NOP) + London 1939–45 context',
+        writeSplit:
+          '<strong>12 mins</strong> 2 balanced paragraphs evaluating utility on content, NOP, and own knowledge',
+        actionMins: 14,
+        actionLabel: '8-Mark Utility (14m)',
+      },
+      {
+        tariff: '4 Marks',
+        type: 'How could you follow up Source A/B... (Sec A: Q2b Table)',
+        totalTime: '6 mins',
+        planSplit: '<strong>1 min</strong> pick specific detail from Source A/B to investigate',
+        writeSplit:
+          '<strong>5 mins</strong> 4-step table: detail, question, contemporary London / national wartime record, how it helps',
+        actionMins: 6,
+        actionLabel: '4-Mark Follow-up (6m)',
+      },
+      {
+        tariff: '4 Marks',
+        type: 'Explain one similarity or difference between two eras (Sec B: Q3)',
+        totalTime: '6 mins',
+        planSplit:
+          '<strong>1 min</strong> identify precise historical criteria across both periods',
+        writeSplit:
+          '<strong>5 mins</strong> single sustained comparative paragraph with cross-era evidence',
+        actionMins: 6,
+        actionLabel: '4-Mark Comparison (6m)',
+      },
+      {
+        tariff: '12 Marks',
+        type: 'Explain why... (Causation / Analytical Account - Sec B: Q4)',
+        totalTime: '18 mins',
+        planSplit: '<strong>3 mins</strong> select 3 distinct factors (2 stimulus + 1 own point)',
+        writeSplit: '<strong>15 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
+        actionMins: 18,
+        actionLabel: '12-Mark Causation (18m)',
+      },
+      {
+        tariff: '16 Marks + 4 SPaG',
+        type: 'Statement Evaluation Essay ("How far do you agree?" - Sec B: Q5 or Q6)',
+        totalTime: '31 mins',
+        planSplit: '<strong>5 mins</strong> define criteria + balance factors + reach judgement',
+        writeSplit:
+          '<strong>26 mins</strong> Intro + Agree + Counter + 3rd Factor (mini-judgement per body paragraph) + Sustained Judgement (SPaG)',
+        actionMins: 31,
+        actionLabel: '16+4 SPaG Essay (31m)',
+      },
+    ];
   } else if (unitId === 'crime_punishment') {
     rows = [
       {
@@ -3100,6 +3166,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 1: Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     searchHint: 'Select Paper 1 Option 13 (1HI0/13) for Question Papers, Mark Schemes, and Examiner Reports.',
   },
+  warfare_british_society: {
+    paperCode: '1HI0/12',
+    paperName: 'Paper 1: Warfare and British society, c1250–present & London and WWII, 1939–45',
+    searchHint: 'Select Paper 1 Option 12 (1HI0/12) for Question Papers, Sources Booklets, Mark Schemes, and Examiner Reports.',
+  },
   crime_punishment: {
     paperCode: '1HI0/10',
     paperName: 'Paper 1: Crime and punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
@@ -3149,6 +3220,11 @@ const PEARSON_PORTAL_UNITS = {
     paperCode: '1HI0/31',
     paperName: 'Paper 3: Weimar and Nazi Germany, 1918–39',
     searchHint: 'Select Paper 3 Option 31 (1HI0/31) for Question Papers, Sources Booklets, Mark Schemes, and Examiner Reports.',
+  },
+  russia_soviet_union: {
+    paperCode: '1HI0/30',
+    paperName: 'Paper 3: Russia and the Soviet Union, 1917–41',
+    searchHint: 'Select Paper 3 Option 30 (1HI0/30) for Question Papers, Sources Booklets, Mark Schemes, and Examiner Reports.',
   },
   usa: {
     paperCode: '1HI0/33',
@@ -3369,6 +3445,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary =
       'Section A: 30 mins (Q1 6m, Q2 24m) &bull; Section B: 60 mins (Q3a 14m, Q3b 6m, Q3c 6m, Q3d 34m)';
+  } else if (unitId === 'russia_soviet_union') {
+    specTitle = 'Paper 3: Russia and the Soviet Union, 1917–1941';
+    specPaperRef = '1HI0/30';
+    defaultTime = '1 Hour 30 Mins';
+    defaultMarks = '52 Marks + 4 SPaG';
+    pacingSummary =
+      'Section A: 30 mins (Q1 6m, Q2 24m) &bull; Section B: 60 mins (Q3a 14m, Q3b 6m, Q3c 6m, Q3d 34m)';
   } else if (unitId === 'anglo_saxon_norman') {
     specTitle = 'Paper 2: Anglo-Saxon and Norman England, c1060–88';
     specPaperRef = '1HI0/B1';
@@ -3403,6 +3486,12 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultTime = '1 Hour 20 Mins';
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary = 'Section A (Notting Hill): 25 mins &bull; Section B (Thematic Study): 55 mins';
+  } else if (unitId === 'warfare_british_society') {
+    specTitle = 'Paper 1: Warfare and British society, c1250–present & London and WWII, 1939–45';
+    specPaperRef = '1HI0/12';
+    defaultTime = '1 Hour 20 Mins';
+    defaultMarks = '52 Marks + 4 SPaG';
+    pacingSummary = 'Section A (London & WWII): 25 mins &bull; Section B (Thematic Study): 55 mins';
   } else if (unitId === 'crime_punishment') {
     specTitle = 'Paper 1: Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900';
     specPaperRef = '1HI0/10';
@@ -3460,7 +3549,6 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       defaultMarks = '40 Marks (0 SPaG)';
     }
     defaultTime = '60 Minutes';
-    defaultMarks = unitId === 'aqa_health_people' ? '40 Marks + 4 SPaG' : '40 Marks (0 SPaG)';
     pacingSummary = 'Single Section Duration: 60 mins &bull; Q1 (8m) &bull; Q2 (8m) &bull; Q3 (8m) &bull; Q4 (16m)';
   }
 
@@ -3613,9 +3701,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
         <button id="tab-btn-official-past-papers" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
           <i class="fa-solid fa-arrow-up-right-from-square"></i> ${String(unitId || '').startsWith('aqa_') ? 'AQA Past Papers Portal' : 'Pearson Past Papers Portal'}
         </button>
-        <button id="tab-btn-trend-radar" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
+        ${
+          ['edexcel_medicine', 'eee', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)
+            ? `<button id="tab-btn-trend-radar" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
           <i class="fa-solid fa-chart-line"></i> Topic Trend Matrix &amp; Overdue Radar (2018–2025)
-        </button>
+        </button>`
+            : ''
+        }
       </div>
 
       <div id="mock-papers-wrapper">
@@ -3706,6 +3798,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       mock.has_mark_scheme ||
       mock.mark_scheme_url ||
       unitId === 'weimar_nazi_germany' ||
+      unitId === 'russia_soviet_union' ||
       unitId === 'eee' ||
       unitId === 'anglo_saxon_norman' ||
       unitId === 'richard_and_john' ||
@@ -3716,6 +3809,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'cold_war' ||
       unitId === 'crime_punishment' ||
       unitId === 'migrants_britain' ||
+      unitId === 'warfare_british_society' ||
       String(unitId || '').startsWith('aqa_') ||
       (unitId === 'edexcel_medicine' && mock.id !== 'mock_2025_clone'),
     );
@@ -3726,7 +3820,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     const modelAnswersPdfUrl = mock.model_answers_pdf_url || '';
 
     const hasSeparateBooklets =
-      unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain';
+      unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'warfare_british_society';
     const isRadarMock =
       mock.title.includes('Radar') ||
       mock.title.includes('Heat Map') ||
@@ -3966,7 +4060,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
+  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

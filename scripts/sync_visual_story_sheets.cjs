@@ -1410,6 +1410,7 @@ function main() {
       'anglo_saxon_norman.json',
       'henry_viii_ministers.json',
       'migrants_britain.json',
+      'warfare_british_society.json',
       'database.json',
       'curriculum_facts_manifest.json',
       'temp_water_backup.json',

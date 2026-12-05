@@ -101,7 +101,7 @@ function pickGcseQuestions(lesson) {
 function getStageMeta(unitData, unitId) {
   const isGcse =
     String(unitData.keyStage || unitData.key_stage || unitData.category || '').toUpperCase().includes('GCSE') ||
-    /^(edexcel_|gcse_|aqa_|ocr_|eee|cme_new|weimar_nazi_germany|usa|crime_punishment|migrants_britain|henry_viii_ministers|anglo_saxon_norman|american_west)/.test(
+    /^(edexcel_|gcse_|aqa_|ocr_|eee|cme_new|weimar_nazi_germany|usa|crime_punishment|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|american_west)/.test(
       unitId,
     );
   const board = String(unitData.exam_board || unitData.subtitle || unitData.edition || '').trim();

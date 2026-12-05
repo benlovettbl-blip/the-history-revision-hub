@@ -98,462 +98,6 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 11
     }
   },
-  "migrants_britain": {
-    "lesson_1": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Medieval Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 0
-    },
-    "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Medieval Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 1
-    },
-    "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Medieval Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 2
-    },
-    "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Medieval Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 3
-    },
-    "lesson_5": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Early Modern Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 4
-    },
-    "lesson_6": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Early Modern Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 5
-    },
-    "lesson_7": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Early Modern Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 6
-    },
-    "lesson_8": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Early Modern Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 7
-    },
-    "lesson_9": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "18th & 19th C. Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 8
-    },
-    "lesson_10": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "18th & 19th C. Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 9
-    },
-    "lesson_11": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "18th & 19th C. Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 10
-    },
-    "lesson_12": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "18th & 19th C. Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 11
-    },
-    "lesson_13": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Modern Britain Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 12
-    },
-    "lesson_14": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Modern Britain Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 13
-    },
-    "lesson_15": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Modern Britain Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 14
-    },
-    "lesson_16": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Modern Britain Booklet (16p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 15
-    },
-    "lesson_17": {
-      "page": 4,
-      "endPage": 7,
-      "spread": "pp. 4–7",
-      "booklet": "Notting Hill Booklet (20p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 16
-    },
-    "lesson_18": {
-      "page": 8,
-      "endPage": 11,
-      "spread": "pp. 8–11",
-      "booklet": "Notting Hill Booklet (20p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 17
-    },
-    "lesson_19": {
-      "page": 12,
-      "endPage": 15,
-      "spread": "pp. 12–15",
-      "booklet": "Notting Hill Booklet (20p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 18
-    },
-    "lesson_20": {
-      "page": 16,
-      "endPage": 19,
-      "spread": "pp. 16–19",
-      "booklet": "Notting Hill Booklet (20p)",
-      "unitId": "migrants_britain",
-      "lessonIndex": 19
-    }
-  },
-  "henry_viii_ministers": {
-    "lesson_1": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 0
-    },
-    "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 1
-    },
-    "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 2
-    },
-    "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 3
-    },
-    "lesson_5": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 4
-    },
-    "lesson_6": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 5
-    },
-    "lesson_7": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 6
-    },
-    "lesson_8": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 7
-    },
-    "lesson_9": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 8
-    },
-    "lesson_10": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 9
-    },
-    "lesson_11": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 10
-    },
-    "lesson_12": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "henry_viii_ministers",
-      "lessonIndex": 11
-    }
-  },
-  "anglo_saxon_norman": {
-    "lesson_1": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 0
-    },
-    "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 1
-    },
-    "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 2
-    },
-    "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 3
-    },
-    "lesson_5": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 4
-    },
-    "lesson_6": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 5
-    },
-    "lesson_7": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 6
-    },
-    "lesson_8": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 7
-    },
-    "lesson_9": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 8
-    },
-    "lesson_10": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 9
-    },
-    "lesson_11": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 10
-    },
-    "lesson_12": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "anglo_saxon_norman",
-      "lessonIndex": 11
-    }
-  },
-  "richard_and_john": {
-    "lesson_1": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 0
-    },
-    "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 1
-    },
-    "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 2
-    },
-    "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 1 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 3
-    },
-    "lesson_5": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 4
-    },
-    "lesson_6": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 5
-    },
-    "lesson_7": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 6
-    },
-    "lesson_8": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 2 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 7
-    },
-    "lesson_9": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 8
-    },
-    "lesson_10": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 9
-    },
-    "lesson_11": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 10
-    },
-    "lesson_12": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Key Topic 3 Booklet (16p)",
-      "unitId": "richard_and_john",
-      "lessonIndex": 11
-    }
-  },
   "australia": {
     "lesson_1": {
       "page": 2,
@@ -1069,7 +613,7 @@ export const WORKBOOK_PAGE_MAP = {
       "taskPage": 4,
       "writingPage": 5,
       "taskSpread": "pp. 4–5",
-      "booklet": "Pupil Workbook (36p)",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_01_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
@@ -1083,7 +627,7 @@ export const WORKBOOK_PAGE_MAP = {
       "taskPage": 8,
       "writingPage": 9,
       "taskSpread": "pp. 8–9",
-      "booklet": "Pupil Workbook (36p)",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_02_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
@@ -1097,7 +641,7 @@ export const WORKBOOK_PAGE_MAP = {
       "taskPage": 12,
       "writingPage": 13,
       "taskSpread": "pp. 12–13",
-      "booklet": "Pupil Workbook (36p)",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_03_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
@@ -1111,49 +655,49 @@ export const WORKBOOK_PAGE_MAP = {
       "taskPage": 16,
       "writingPage": 17,
       "taskSpread": "pp. 16–17",
-      "booklet": "Pupil Workbook (36p)",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_04_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 20,
-      "endPage": 23,
-      "spread": "pp. 20–23",
-      "notesPages": "pp. 20–21",
-      "taskPage": 22,
-      "writingPage": 23,
-      "taskSpread": "pp. 22–23",
-      "booklet": "Pupil Workbook (36p)",
+      "page": 18,
+      "endPage": 21,
+      "spread": "pp. 18–21",
+      "notesPages": "pp. 18–19",
+      "taskPage": 20,
+      "writingPage": 21,
+      "taskSpread": "pp. 20–21",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_05_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 4
     },
     "lesson_6": {
-      "page": 24,
-      "endPage": 27,
-      "spread": "pp. 24–27",
-      "notesPages": "pp. 24–25",
-      "taskPage": 26,
-      "writingPage": 27,
-      "taskSpread": "pp. 26–27",
-      "booklet": "Pupil Workbook (36p)",
+      "page": 22,
+      "endPage": 25,
+      "spread": "pp. 22–25",
+      "notesPages": "pp. 22–23",
+      "taskPage": 24,
+      "writingPage": 25,
+      "taskSpread": "pp. 24–25",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_06_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 5
     },
     "lesson_7": {
-      "page": 28,
-      "endPage": 31,
-      "spread": "pp. 28–31",
-      "notesPages": "pp. 28–29",
-      "taskPage": 30,
-      "writingPage": 31,
-      "taskSpread": "pp. 30–31",
-      "booklet": "Pupil Workbook (36p)",
+      "page": 26,
+      "endPage": 29,
+      "spread": "pp. 26–29",
+      "notesPages": "pp. 26–27",
+      "taskPage": 28,
+      "writingPage": 29,
+      "taskSpread": "pp. 28–29",
+      "booklet": "Pupil Workbook (32p)",
       "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_07_workbook.pdf",
       "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
@@ -2161,56 +1705,41 @@ export const WORKBOOK_PAGE_MAP = {
   "second_british_empire": {
     "lesson_1": {
       "page": 2,
-      "endPage": 5,
-      "spread": "pp. 2–5",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/second_british_empire/second_british_empire_lesson_01_workbook.pdf",
-      "unitPdf": "/pdfs/second_british_empire_pupil_workbook.pdf",
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Pupil Workbook",
       "unitId": "second_british_empire",
       "lessonIndex": 0
     },
     "lesson_2": {
-      "page": 6,
-      "endPage": 9,
-      "spread": "pp. 6–9",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/second_british_empire/second_british_empire_lesson_02_workbook.pdf",
-      "unitPdf": "/pdfs/second_british_empire_pupil_workbook.pdf",
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Pupil Workbook",
       "unitId": "second_british_empire",
       "lessonIndex": 1
     },
     "lesson_3": {
-      "page": 10,
-      "endPage": 13,
-      "spread": "pp. 10–13",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/second_british_empire/second_british_empire_lesson_03_workbook.pdf",
-      "unitPdf": "/pdfs/second_british_empire_pupil_workbook.pdf",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Pupil Workbook",
       "unitId": "second_british_empire",
       "lessonIndex": 2
     },
     "lesson_4": {
-      "page": 16,
-      "endPage": 19,
-      "spread": "pp. 16–19",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/second_british_empire/second_british_empire_lesson_04_workbook.pdf",
-      "unitPdf": "/pdfs/second_british_empire_pupil_workbook.pdf",
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Pupil Workbook",
       "unitId": "second_british_empire",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 20,
-      "endPage": 23,
-      "spread": "pp. 20–23",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/second_british_empire/second_british_empire_lesson_05_workbook.pdf",
-      "unitPdf": "/pdfs/second_british_empire_pupil_workbook.pdf",
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Pupil Workbook",
       "unitId": "second_british_empire",
       "lessonIndex": 4
     }
@@ -2406,66 +1935,49 @@ export const WORKBOOK_PAGE_MAP = {
   "water_and_sanitation": {
     "lesson_1": {
       "page": 2,
-      "endPage": 5,
-      "spread": "pp. 2–5",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_01_workbook.pdf",
-      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Pupil Workbook",
       "unitId": "water_and_sanitation",
       "lessonIndex": 0
     },
     "lesson_2": {
-      "page": 6,
-      "endPage": 9,
-      "spread": "pp. 6–9",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_02_workbook.pdf",
-      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Pupil Workbook",
       "unitId": "water_and_sanitation",
       "lessonIndex": 1
     },
     "lesson_3": {
-      "page": 10,
-      "endPage": 13,
-      "spread": "pp. 10–13",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_03_workbook.pdf",
-      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Pupil Workbook",
       "unitId": "water_and_sanitation",
       "lessonIndex": 2
     },
     "lesson_4": {
-      "page": 16,
-      "endPage": 19,
-      "spread": "pp. 16–19",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_04_workbook.pdf",
-      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Pupil Workbook",
       "unitId": "water_and_sanitation",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 20,
-      "endPage": 23,
-      "spread": "pp. 20–23",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_05_workbook.pdf",
-      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Pupil Workbook",
       "unitId": "water_and_sanitation",
       "lessonIndex": 4
     },
     "lesson_6": {
-      "page": 24,
-      "endPage": 27,
-      "spread": "pp. 24–27",
-      "booklet": "28p Pupil Workbook",
-      "unitPageCount": 28,
-      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Pupil Workbook",
       "unitId": "water_and_sanitation",
       "lessonIndex": 5
     }
@@ -2600,397 +2112,1321 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 15
     }
   },
-  "crime_punishment": {
-    "lesson_1_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 0 },
-    "lesson_1_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 1 },
-    "lesson_1_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 2 },
-    "lesson_1_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 3 },
-    "lesson_2_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 4 },
-    "lesson_2_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 5 },
-    "lesson_2_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 6 },
-    "lesson_2_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 7 },
-    "lesson_3_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 8 },
-    "lesson_3_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 9 },
-    "lesson_3_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 10 },
-    "lesson_3_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 11 },
-    "lesson_4_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 12 },
-    "lesson_4_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 13 },
-    "lesson_4_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 14 },
-    "lesson_4_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 15 },
-    "lesson_5_1": { "page": 4, "endPage": 7, "spread": "pp. 4–7", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 16 },
-    "lesson_5_2": { "page": 8, "endPage": 11, "spread": "pp. 8–11", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 17 },
-    "lesson_5_3": { "page": 12, "endPage": 15, "spread": "pp. 12–15", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 18 },
-    "lesson_5_4": { "page": 16, "endPage": 19, "spread": "pp. 16–19", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 19 }
-  },
-  "aqa_health_people": {
+  "anglo_saxon_norman": {
     "lesson_1": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Part 1: Medicine Stands Still (16p)",
-      "unitId": "aqa_health_people",
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 0
     },
     "lesson_2": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Part 1: Medicine Stands Still (16p)",
-      "unitId": "aqa_health_people",
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 1
     },
     "lesson_3": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Part 1: Medicine Stands Still (16p)",
-      "unitId": "aqa_health_people",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 2
     },
     "lesson_4": {
       "page": 10,
       "endPage": 11,
       "spread": "pp. 10–11",
-      "booklet": "Part 1: Medicine Stands Still (16p)",
-      "unitId": "aqa_health_people",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Part 2: Beginnings of Change (16p)",
-      "unitId": "aqa_health_people",
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 4
     },
     "lesson_6": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Part 2: Beginnings of Change (16p)",
-      "unitId": "aqa_health_people",
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 5
     },
     "lesson_7": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Part 2: Beginnings of Change (16p)",
-      "unitId": "aqa_health_people",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 6
     },
     "lesson_8": {
       "page": 10,
       "endPage": 11,
       "spread": "pp. 10–11",
-      "booklet": "Part 2: Beginnings of Change (16p)",
-      "unitId": "aqa_health_people",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 7
     },
     "lesson_9": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Part 3: Revolution in Medicine (16p)",
-      "unitId": "aqa_health_people",
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 8
     },
     "lesson_10": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Part 3: Revolution in Medicine (16p)",
-      "unitId": "aqa_health_people",
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 9
     },
     "lesson_11": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Part 3: Revolution in Medicine (16p)",
-      "unitId": "aqa_health_people",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 10
     },
     "lesson_12": {
       "page": 10,
       "endPage": 11,
       "spread": "pp. 10–11",
-      "booklet": "Part 3: Revolution in Medicine (16p)",
-      "unitId": "aqa_health_people",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "anglo_saxon_norman",
       "lessonIndex": 11
+    }
+  },
+  "richard_and_john": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 0
     },
-    "lesson_13": {
+    "lesson_2": {
       "page": 4,
       "endPage": 5,
       "spread": "pp. 4–5",
-      "booklet": "Part 4: Modern Medicine & NHS (16p)",
-      "unitId": "aqa_health_people",
-      "lessonIndex": 12
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 1
     },
-    "lesson_14": {
+    "lesson_3": {
       "page": 6,
       "endPage": 7,
       "spread": "pp. 6–7",
-      "booklet": "Part 4: Modern Medicine & NHS (16p)",
-      "unitId": "aqa_health_people",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "richard_and_john",
+      "lessonIndex": 11
+    }
+  },
+  "crime_punishment": {
+    "lesson_1_1": {
+      "page": 2,
+      "endPage": 4,
+      "spread": "pp. 2–4",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 0
+    },
+    "lesson_1_2": {
+      "page": 5,
+      "endPage": 7,
+      "spread": "pp. 5–7",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 1
+    },
+    "lesson_1_3": {
+      "page": 8,
+      "endPage": 10,
+      "spread": "pp. 8–10",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 2
+    },
+    "lesson_1_4": {
+      "page": 11,
+      "endPage": 13,
+      "spread": "pp. 11–13",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 3
+    },
+    "lesson_2_1": {
+      "page": 2,
+      "endPage": 4,
+      "spread": "pp. 2–4",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 4
+    },
+    "lesson_2_2": {
+      "page": 5,
+      "endPage": 7,
+      "spread": "pp. 5–7",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 5
+    },
+    "lesson_2_3": {
+      "page": 8,
+      "endPage": 10,
+      "spread": "pp. 8–10",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 6
+    },
+    "lesson_2_4": {
+      "page": 11,
+      "endPage": 13,
+      "spread": "pp. 11–13",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 7
+    },
+    "lesson_3_1": {
+      "page": 2,
+      "endPage": 4,
+      "spread": "pp. 2–4",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 8
+    },
+    "lesson_3_2": {
+      "page": 5,
+      "endPage": 7,
+      "spread": "pp. 5–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 9
+    },
+    "lesson_3_3": {
+      "page": 8,
+      "endPage": 10,
+      "spread": "pp. 8–10",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 10
+    },
+    "lesson_3_4": {
+      "page": 11,
+      "endPage": 13,
+      "spread": "pp. 11–13",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 11
+    },
+    "lesson_4_1": {
+      "page": 2,
+      "endPage": 4,
+      "spread": "pp. 2–4",
+      "booklet": "Key Topic 4 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 12
+    },
+    "lesson_4_2": {
+      "page": 5,
+      "endPage": 7,
+      "spread": "pp. 5–7",
+      "booklet": "Key Topic 4 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 13
+    },
+    "lesson_4_3": {
+      "page": 8,
+      "endPage": 10,
+      "spread": "pp. 8–10",
+      "booklet": "Key Topic 4 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 14
+    },
+    "lesson_4_4": {
+      "page": 11,
+      "endPage": 13,
+      "spread": "pp. 11–13",
+      "booklet": "Key Topic 4 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 15
+    },
+    "lesson_5_1": {
+      "page": 2,
+      "endPage": 4,
+      "spread": "pp. 2–4",
+      "booklet": "Key Topic 5 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 16
+    },
+    "lesson_5_2": {
+      "page": 5,
+      "endPage": 7,
+      "spread": "pp. 5–7",
+      "booklet": "Key Topic 5 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 17
+    },
+    "lesson_5_3": {
+      "page": 8,
+      "endPage": 10,
+      "spread": "pp. 8–10",
+      "booklet": "Key Topic 5 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 18
+    },
+    "lesson_5_4": {
+      "page": 11,
+      "endPage": 13,
+      "spread": "pp. 11–13",
+      "booklet": "Key Topic 5 Booklet (16p)",
+      "unitId": "crime_punishment",
+      "lessonIndex": 19
+    }
+  },
+  "henry_viii_ministers": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 11
+    }
+  },
+  "migrants_britain": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 11
+    },
+    "lesson_13": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 12
+    },
+    "lesson_14": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
       "lessonIndex": 13
     },
     "lesson_15": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Part 4: Modern Medicine & NHS (16p)",
-      "unitId": "aqa_health_people",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
       "lessonIndex": 14
     },
     "lesson_16": {
       "page": 10,
       "endPage": 11,
       "spread": "pp. 10–11",
-      "booklet": "Part 4: Modern Medicine & NHS (16p)",
-      "unitId": "aqa_health_people",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
       "lessonIndex": 15
+    },
+    "lesson_17": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 16
+    },
+    "lesson_18": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 17
+    },
+    "lesson_19": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 18
+    },
+    "lesson_20": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 19
     }
   },
-  "aqa_elizabethan_england": {
-      "lesson_1": {
-          "page": 2,
-          "endPage": 3,
-          "spread": "pp. 2–3",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 0
-      },
-      "lesson_2": {
-          "page": 4,
-          "endPage": 5,
-          "spread": "pp. 4–5",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 1
-      },
-      "lesson_3": {
-          "page": 6,
-          "endPage": 7,
-          "spread": "pp. 6–7",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 2
-      },
-      "lesson_4": {
-          "page": 8,
-          "endPage": 9,
-          "spread": "pp. 8–9",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 3
-      },
-      "lesson_5": {
-          "page": 10,
-          "endPage": 11,
-          "spread": "pp. 10–11",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 4
-      },
-      "lesson_6": {
-          "page": 12,
-          "endPage": 13,
-          "spread": "pp. 12–13",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 5
-      },
-      "lesson_7": {
-          "page": 14,
-          "endPage": 15,
-          "spread": "pp. 14–15",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 6
-      },
-      "lesson_8": {
-          "page": 16,
-          "endPage": 17,
-          "spread": "pp. 16–17",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 7
-      },
-      "lesson_9": {
-          "page": 18,
-          "endPage": 19,
-          "spread": "pp. 18–19",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 8
-      },
-      "lesson_10": {
-          "page": 20,
-          "endPage": 21,
-          "spread": "pp. 20–21",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 9
-      },
-      "lesson_11": {
-          "page": 22,
-          "endPage": 23,
-          "spread": "pp. 22–23",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 10
-      },
-      "lesson_12": {
-          "page": 24,
-          "endPage": 25,
-          "spread": "pp. 24–25",
-          "booklet": "Elizabethan England Workbook (32p)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 11
-      },
-      "lesson_13": {
-          "page": 1,
-          "endPage": 8,
-          "spread": "pp. 1–8",
-          "booklet": "3 × 8p Historic Environment Site Packs (2027 · 2028 · 2029)",
-          "unitId": "aqa_elizabethan_england",
-          "lessonIndex": 12
-      }
-  },
-  "aqa_norman_england": {
-      "lesson_1": {
-          "page": 2,
-          "endPage": 3,
-          "spread": "pp. 2–3",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 0
-      },
-      "lesson_2": {
-          "page": 4,
-          "endPage": 5,
-          "spread": "pp. 4–5",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 1
-      },
-      "lesson_3": {
-          "page": 6,
-          "endPage": 7,
-          "spread": "pp. 6–7",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 2
-      },
-      "lesson_4": {
-          "page": 8,
-          "endPage": 9,
-          "spread": "pp. 8–9",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 3
-      },
-      "lesson_5": {
-          "page": 10,
-          "endPage": 11,
-          "spread": "pp. 10–11",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 4
-      },
-      "lesson_6": {
-          "page": 12,
-          "endPage": 13,
-          "spread": "pp. 12–13",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 5
-      },
-      "lesson_7": {
-          "page": 14,
-          "endPage": 15,
-          "spread": "pp. 14–15",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 6
-      },
-      "lesson_8": {
-          "page": 16,
-          "endPage": 17,
-          "spread": "pp. 16–17",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 7
-      },
-      "lesson_9": {
-          "page": 18,
-          "endPage": 19,
-          "spread": "pp. 18–19",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 8
-      },
-      "lesson_10": {
-          "page": 20,
-          "endPage": 21,
-          "spread": "pp. 20–21",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 9
-      },
-      "lesson_11": {
-          "page": 22,
-          "endPage": 23,
-          "spread": "pp. 22–23",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 10
-      },
-      "lesson_12": {
-          "page": 24,
-          "endPage": 25,
-          "spread": "pp. 24–25",
-          "booklet": "Norman England Workbook (32p)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 11
-      },
-      "lesson_13": {
-          "page": 1,
-          "endPage": 8,
-          "spread": "pp. 1–8",
-          "booklet": "3 × 8p Historic Environment Site Packs (2027 · 2028 · 2029)",
-          "unitId": "aqa_norman_england",
-          "lessonIndex": 12
-      }
-  },
   "aqa_cold_war": {
-      "lesson_1": { "page": 2, "endPage": 3, "spread": "pp. 2–3", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 0 },
-      "lesson_2": { "page": 4, "endPage": 5, "spread": "pp. 4–5", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 1 },
-      "lesson_3": { "page": 6, "endPage": 7, "spread": "pp. 6–7", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 2 },
-      "lesson_4": { "page": 8, "endPage": 9, "spread": "pp. 8–9", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 3 },
-      "lesson_5": { "page": 10, "endPage": 11, "spread": "pp. 10–11", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 4 },
-      "lesson_6": { "page": 12, "endPage": 13, "spread": "pp. 12–13", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 5 },
-      "lesson_7": { "page": 14, "endPage": 15, "spread": "pp. 14–15", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 6 },
-      "lesson_8": { "page": 16, "endPage": 17, "spread": "pp. 16–17", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 7 },
-      "lesson_9": { "page": 18, "endPage": 19, "spread": "pp. 18–19", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 8 },
-      "lesson_10": { "page": 20, "endPage": 21, "spread": "pp. 20–21", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 9 },
-      "lesson_11": { "page": 22, "endPage": 23, "spread": "pp. 22–23", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 10 },
-      "lesson_12": { "page": 24, "endPage": 25, "spread": "pp. 24–25", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 11 }
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "East & West Cold War Workbook (32p)",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 11
+    }
   },
   "aqa_america_opportunity": {
-      "aqa_america_opportunity_l01": { "page": 2, "endPage": 3, "spread": "pp. 2–3", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 0 },
-      "aqa_america_opportunity_l02": { "page": 4, "endPage": 5, "spread": "pp. 4–5", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 1 },
-      "aqa_america_opportunity_l03": { "page": 6, "endPage": 7, "spread": "pp. 6–7", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 2 },
-      "aqa_america_opportunity_l04": { "page": 8, "endPage": 9, "spread": "pp. 8–9", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 3 },
-      "aqa_america_opportunity_l05": { "page": 10, "endPage": 11, "spread": "pp. 10–11", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 4 },
-      "aqa_america_opportunity_l06": { "page": 12, "endPage": 13, "spread": "pp. 12–13", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 5 },
-      "aqa_america_opportunity_l07": { "page": 14, "endPage": 15, "spread": "pp. 14–15", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 6 },
-      "aqa_america_opportunity_l08": { "page": 16, "endPage": 17, "spread": "pp. 16–17", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 7 },
-      "aqa_america_opportunity_l09": { "page": 18, "endPage": 19, "spread": "pp. 18–19", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 8 },
-      "aqa_america_opportunity_l10": { "page": 20, "endPage": 21, "spread": "pp. 20–21", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 9 },
-      "aqa_america_opportunity_l11": { "page": 22, "endPage": 23, "spread": "pp. 22–23", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 10 },
-      "aqa_america_opportunity_l12": { "page": 24, "endPage": 25, "spread": "pp. 24–25", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 11 }
+    "aqa_america_opportunity_l01": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 0
+    },
+    "aqa_america_opportunity_l02": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 1
+    },
+    "aqa_america_opportunity_l03": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 2
+    },
+    "aqa_america_opportunity_l04": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 3
+    },
+    "aqa_america_opportunity_l05": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 4
+    },
+    "aqa_america_opportunity_l06": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 5
+    },
+    "aqa_america_opportunity_l07": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 6
+    },
+    "aqa_america_opportunity_l08": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 7
+    },
+    "aqa_america_opportunity_l09": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 8
+    },
+    "aqa_america_opportunity_l10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 9
+    },
+    "aqa_america_opportunity_l11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 10
+    },
+    "aqa_america_opportunity_l12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "AQA America Opportunity & Inequality Workbook (32p)",
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 11
+    }
+  },
+  "warfare_british_society": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Medieval Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Early Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "18th & 19th C. Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 11
+    },
+    "lesson_13": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 12
+    },
+    "lesson_14": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 13
+    },
+    "lesson_15": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 14
+    },
+    "lesson_16": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Modern Warfare Booklet (16p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 15
+    },
+    "lesson_17": {
+      "page": 4,
+      "endPage": 7,
+      "spread": "pp. 4–7",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 7,
+      "taskSpread": "pp. 5–7",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 16
+    },
+    "lesson_18": {
+      "page": 8,
+      "endPage": 11,
+      "spread": "pp. 8–11",
+      "notesPages": "p. 8",
+      "taskPage": 9,
+      "writingPage": 11,
+      "taskSpread": "pp. 9–11",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 17
+    },
+    "lesson_19": {
+      "page": 12,
+      "endPage": 15,
+      "spread": "pp. 12–15",
+      "notesPages": "p. 12",
+      "taskPage": 13,
+      "writingPage": 15,
+      "taskSpread": "pp. 13–15",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 18
+    },
+    "lesson_20": {
+      "page": 16,
+      "endPage": 19,
+      "spread": "pp. 16–19",
+      "notesPages": "p. 16",
+      "taskPage": 17,
+      "writingPage": 19,
+      "taskSpread": "pp. 17–19",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 19
+    },
+    "lesson_21": {
+      "page": 20,
+      "endPage": 23,
+      "spread": "pp. 20–23",
+      "notesPages": "p. 20",
+      "taskPage": 21,
+      "writingPage": 23,
+      "taskSpread": "pp. 21–23",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 20
+    },
+    "lesson_22": {
+      "page": 24,
+      "endPage": 27,
+      "spread": "pp. 24–27",
+      "notesPages": "p. 24",
+      "taskPage": 25,
+      "writingPage": 27,
+      "taskSpread": "pp. 25–27",
+      "booklet": "London & WWII Booklet (28p)",
+      "unitId": "warfare_british_society",
+      "lessonIndex": 21
+    }
+  },
+  "aqa_norman_england": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Norman England Workbook (32p)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 11
+    },
+    "lesson_13": {
+      "page": 1,
+      "endPage": 8,
+      "spread": "pp. 1–8",
+      "booklet": "3 × 8p Historic Environment Site Packs (2027 · 2028 · 2029)",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 12
+    }
+  },
+  "russia_soviet_union": {
+    "lesson_1_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 0
+    },
+    "lesson_1_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 1
+    },
+    "lesson_1_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 2
+    },
+    "lesson_1_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 3
+    },
+    "lesson_2_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 4
+    },
+    "lesson_2_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 5
+    },
+    "lesson_2_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 6
+    },
+    "lesson_2_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 7
+    },
+    "lesson_3_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 8
+    },
+    "lesson_3_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 9
+    },
+    "lesson_3_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 10
+    },
+    "lesson_3_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 11
+    },
+    "lesson_4_1": {
+      "page": 4,
+      "endPage": 6,
+      "spread": "pp. 4–6",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 6,
+      "taskSpread": "pp. 5–6",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 12
+    },
+    "lesson_4_2": {
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
+      "notesPages": "p. 7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 13
+    },
+    "lesson_4_3": {
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 11–12",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 14
+    },
+    "lesson_4_4": {
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
+      "notesPages": "p. 13",
+      "taskPage": 14,
+      "writingPage": 15,
+      "taskSpread": "pp. 14–15",
+      "booklet": "Key Topic 4 Booklet (20p)",
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 15
+    }
   }
 };
 
@@ -3027,6 +3463,7 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     'eee',
     'gcse_cold_war',
     'usa',
+    'russia_soviet_union',
     'weimar_nazi_germany',
   ].includes(unitId);
   const spreadLabel =

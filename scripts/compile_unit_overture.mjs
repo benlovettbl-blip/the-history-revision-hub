@@ -73,6 +73,107 @@ function validateOvertureSpec(unitId, spec) {
   });
 }
 
+function ensureRiffWavBuffer(rawBuf) {
+  if (rawBuf.length >= 12 && rawBuf.subarray(0, 4).toString('ascii') === 'RIFF') {
+    return rawBuf;
+  }
+  // Gemini Batch TTS returns raw 24kHz 16-bit mono PCM; wrap in standard 44-byte RIFF header
+  const header = Buffer.alloc(44);
+  const dataSize = rawBuf.length;
+  header.write('RIFF', 0);
+  header.writeUInt32LE(36 + dataSize, 4);
+  header.write('WAVE', 8);
+  header.write('fmt ', 12);
+  header.writeUInt32LE(16, 16); // PCM chunk size
+  header.writeUInt16LE(1, 20); // PCM format
+  header.writeUInt16LE(1, 22); // mono
+  header.writeUInt32LE(24000, 24); // sample rate
+  header.writeUInt32LE(48000, 28); // byte rate
+  header.writeUInt16LE(2, 32); // block align
+  header.writeUInt16LE(16, 34); // bits per sample
+  header.write('data', 36);
+  header.writeUInt32LE(dataSize, 40);
+  return Buffer.concat([header, rawBuf]);
+}
+
+async function synthesizeBatchBeats(apiKey, voiceId, jobs, labelPrefix = 'overture') {
+  if (!jobs.length) return;
+  const inlineRequests = jobs.map((j) => ({
+    request: {
+      contents: [
+        {
+          role: 'user',
+          parts: [{ text: j.spokenText, speech_metadata: { style: j.style } }],
+        },
+      ],
+      generationConfig: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          voiceConfig: { prebuiltVoiceConfig: { voiceName: voiceId } },
+        },
+      },
+    },
+  }));
+
+  let batchName = null;
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    const createRes = await fetch(
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:batchGenerateContent',
+      {
+        method: 'POST',
+        headers: { 'x-goog-api-key': apiKey, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          batch: {
+            display_name: `hrh-overture-${labelPrefix}-${Date.now()}`,
+            input_config: { requests: { requests: inlineRequests } },
+          },
+        }),
+      }
+    );
+    if (createRes.ok) {
+      const created = await createRes.json();
+      batchName = created.name;
+      break;
+    }
+    const errTxt = (await createRes.text()).slice(0, 260);
+    if (attempt === 5) throw new Error(`Overture Batch create failed (${createRes.status}): ${errTxt}`);
+    console.warn(`   ⚠️ Batch overture retry ${attempt} (${createRes.status}) in ${attempt * 8}s...`);
+    await new Promise((r) => setTimeout(r, attempt * 8000));
+  }
+
+  console.log(`   📦 Submitted Overture Batch ${batchName} (${jobs.length} beat(s) · 50% discount)...`);
+  for (let poll = 1; poll <= 240; poll++) {
+    await new Promise((r) => setTimeout(r, 6000));
+    const pollRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/${batchName}`, {
+      headers: { 'x-goog-api-key': apiKey },
+    }).catch(() => null);
+    if (!pollRes || !pollRes.ok) continue;
+    const pollJson = await pollRes.json();
+    const state = pollJson.metadata?.state || '';
+    if (state === 'BATCH_STATE_SUCCEEDED') {
+      const responses =
+        pollJson.response?.inlinedResponses?.inlinedResponses ||
+        pollJson.response?.inlinedResponses ||
+        [];
+      responses.forEach((entry, idx) => {
+        const job = jobs[idx];
+        if (!job) return;
+        const b64 = entry?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)?.inlineData?.data;
+        if (!b64) {
+          throw new Error(`Missing audio in overture batch ${batchName} for beat ${job.id}`);
+        }
+        fs.mkdirSync(path.dirname(job.outWavPath), { recursive: true });
+        fs.writeFileSync(job.outWavPath, ensureRiffWavBuffer(Buffer.from(b64, 'base64')));
+      });
+      return;
+    }
+    if (state === 'BATCH_STATE_FAILED' || state === 'BATCH_STATE_CANCELLED') {
+      throw new Error(`Overture Batch ${batchName} ended in ${state}: ${JSON.stringify(pollJson.error || {})}`);
+    }
+  }
+  throw new Error(`Timed out polling Overture Batch ${batchName}`);
+}
+
 async function synthesizeBeatWav(apiKey, voiceId, stylePrompt, text, outWavPath) {
   const spoken = expandBritishDatesForSpeech(text);
   for (const modelName of ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts']) {
@@ -232,11 +333,10 @@ async function compileUnitOverture(unitId) {
 
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), `hrh-overture-${unitId}-`));
   try {
-    // 1. Synthesize / cache each voice beat WAV
+    // 1. Synthesize / cache each voice beat WAV (with Batch-TTS fallback on HTTP 429)
     const rawTrimmedWavs = [];
     const speechDurs = [];
-    for (let i = 0; i < spec.beats.length; i++) {
-      const b = spec.beats[i];
+    const beatJobs = spec.beats.map((b, i) => {
       const vId = voiceIds[b.voiceKey];
       const hash = crypto
         .createHash('sha256')
@@ -244,20 +344,42 @@ async function compileUnitOverture(unitId) {
         .digest('hex')
         .slice(0, 16);
       const cachedWav = path.join(BEAT_CACHE_DIR, `${spec.id}_${b.id}_${hash}.wav`);
-      if (!fs.existsSync(cachedWav)) {
-        console.log(`   🎙️ Synthesizing beat ${i + 1}/${spec.beats.length} (${b.id} · ${b.voiceKey})...`);
-        await synthesizeBeatWav(apiKey, vId, b.style, b.text, cachedWav);
-      } else {
-        console.log(`   ⚡ Cached beat ${i + 1}/${spec.beats.length} (${b.id})`);
-      }
+      return {
+        index: i,
+        id: b.id,
+        voiceKey: b.voiceKey,
+        voiceId: vId,
+        style: b.style,
+        text: b.text,
+        spokenText: expandBritishDatesForSpeech(b.text),
+        outWavPath: cachedWav,
+      };
+    });
 
+    const missingJobs = beatJobs.filter((j) => !fs.existsSync(j.outWavPath));
+    if (missingJobs.length > 0) {
+      const byVoice = new Map();
+      for (const j of missingJobs) {
+        if (!byVoice.has(j.voiceId)) byVoice.set(j.voiceId, []);
+        byVoice.get(j.voiceId).push(j);
+      }
+      await Promise.all(
+        Array.from(byVoice.entries()).map(([vId, jobs]) =>
+          synthesizeBatchBeats(apiKey, vId, jobs, `${unitId}-${jobs[0].voiceKey}`)
+        )
+      );
+    }
+
+    for (let i = 0; i < beatJobs.length; i++) {
+      const j = beatJobs[i];
+      console.log(`   ⚡ Ready beat ${i + 1}/${beatJobs.length} (${j.id})`);
       const cleanWav = path.join(tmpDir, `beat_${i}.wav`);
       execFileSync(
         'ffmpeg',
         [
           '-y',
           '-i',
-          cachedWav,
+          j.outWavPath,
           '-af',
           'highpass=f=75,silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB,areverse',
           '-ar',

@@ -688,6 +688,13 @@ export const ERA_PRIORITY_CALLSIGNS = {
     'Vaclav Havel',
     'Lech Walesa',
   ],
+  russia_soviet_union: [
+    'The Petrograd Railman',
+    'The Finland Station Courier',
+    'The Dnieproges Engineer',
+    'Anna Akhmatova',
+    'Maria Bochkareva',
+  ],
   weimar_nazi_germany: [
     'The Golden Stresemann',
     'The White Rose',
@@ -797,6 +804,20 @@ export const ERA_PRIORITY_CALLSIGNS = {
     'Ivory Bangle Lady',
     'The Empire Windrush Pioneer',
     'The Huguenot Master Silk-Weaver',
+  ],
+  warfare_british_society: [
+    'Edward I',
+    'William Wallace',
+    'Henry V',
+    'Oliver Cromwell',
+    'Duke of Wellington',
+    'William Howard Russell',
+    'Roger Fenton',
+    'Edward Cardwell',
+    'General Sir Douglas Haig',
+    'Mickey Davies',
+    'Dame Myra Hess',
+    'Herbert Mason',
   ],
 };
 

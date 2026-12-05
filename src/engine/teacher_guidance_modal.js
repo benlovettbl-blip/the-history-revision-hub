@@ -24,6 +24,7 @@ const GCSE_UNIT_IDS = new Set([
   'richard_and_john',
   'henry_viii_ministers',
   'migrants_britain',
+  'warfare_british_society',
   'aqa_germany',
   'aqa_america_opportunity',
   'aqa_conflict_interwar',
@@ -36,6 +37,7 @@ const GCSE_UNIT_IDS = new Set([
   'crime_punishment',
   'edexcel_medicine',
   'usa',
+  'russia_soviet_union',
   'weimar_nazi_germany',
 ]);
 

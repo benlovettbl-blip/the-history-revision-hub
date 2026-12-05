@@ -279,6 +279,7 @@ async function main() {
     targetUnits = [
       'crime_punishment',
       'migrants_britain',
+      'warfare_british_society',
       'american_west',
       'anglo_saxon_norman',
       'henry_viii_ministers',

@@ -893,36 +893,70 @@ export function initKeyIndividualsTask(
 
   const grouped = Boolean(keyIndividualsData.length > 0 && keyIndividualsData[0].group);
 
-  const bannerMap = {
-    'Key Topic 1': {
-      title: 'Key Topic 1: The Weimar Republic (1918-29)',
-      image: 'images/weimar_kt1_cover.jpg',
-      gradient: 'linear-gradient(135deg, #1e3a8a, #3b82f6)',
-      border: '#3b82f6',
-      enquiry: 'To what extent did the Weimar Republic recover from its early crises?',
-    },
-    'Key Topic 2': {
-      title: "Key Topic 2: Hitler's Rise to Power, 1919-33",
-      image: 'images/weimar_kt2_cover.jpg',
-      gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
-      border: '#dc2626',
-      enquiry: 'How did a tiny obscure political group transform?',
-    },
-    'Key Topic 3': {
-      title: 'Key Topic 3: Nazi Control and Dictatorship',
-      image: 'images/weimar_kt3_cover.jpg',
-      gradient: 'linear-gradient(135deg, #4b5563, #1f2937)',
-      border: '#1f2937',
-      enquiry: 'From chains to absolute control',
-    },
-    'Key Topic 4': {
-      title: 'Key Topic 4: Life in Nazi Germany, 1933-39',
-      image: 'images/weimar_kt4_cover.jpg',
-      gradient: 'linear-gradient(135deg, #4d7c0f, #65a30d)',
-      border: '#65a30d',
-      enquiry: 'Did life improve under the Nazis?',
-    },
-  };
+  const bannerMap =
+    activeUnitId === 'russia_soviet_union'
+      ? {
+          'Key Topic 1': {
+            title: 'Key Topic 1: The Revolutions of 1917',
+            image: 'images/russia_soviet_union/cover_kt1_1917_revolution.jpg',
+            gradient: 'linear-gradient(135deg, #1e3a8a, #3b82f6)',
+            border: '#3b82f6',
+            enquiry: 'Why did two revolutions topple both Tsarist autocracy and the Provisional Government in 1917?',
+          },
+          'Key Topic 2': {
+            title: 'Key Topic 2: The Bolsheviks in Power (1917–24)',
+            image: 'images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg',
+            gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+            border: '#dc2626',
+            enquiry: 'How did the Bolsheviks survive Civil War, terror and economic collapse by 1924?',
+          },
+          'Key Topic 3': {
+            title: 'Key Topic 3: Stalin in Power (1924–41)',
+            image: 'images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg',
+            gradient: 'linear-gradient(135deg, #4b5563, #1f2937)',
+            border: '#1f2937',
+            enquiry: 'How did Stalin outmanoeuvre all rivals and enforce a totalitarian police state?',
+          },
+          'Key Topic 4': {
+            title: 'Key Topic 4: Economy and Society (1924–41)',
+            image: 'images/russia_soviet_union/cover_kt4_economy_society.jpg',
+            gradient: 'linear-gradient(135deg, #065f46, #059669)',
+            border: '#059669',
+            enquiry: 'How far did Five-Year Plans and collectivisation transform Soviet life by 1941?',
+          },
+        }
+      : activeUnitId === 'weimar_nazi_germany'
+        ? {
+            'Key Topic 1': {
+              title: 'Key Topic 1: The Weimar Republic (1918-29)',
+              image: 'images/weimar_kt1_cover.jpg',
+              gradient: 'linear-gradient(135deg, #1e3a8a, #3b82f6)',
+              border: '#3b82f6',
+              enquiry: 'To what extent did the Weimar Republic recover from its early crises?',
+            },
+            'Key Topic 2': {
+              title: "Key Topic 2: Hitler's Rise to Power, 1919-33",
+              image: 'images/weimar_kt2_cover.jpg',
+              gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+              border: '#dc2626',
+              enquiry: 'How did a tiny obscure political group transform?',
+            },
+            'Key Topic 3': {
+              title: 'Key Topic 3: Nazi Control and Dictatorship',
+              image: 'images/weimar_kt3_cover.jpg',
+              gradient: 'linear-gradient(135deg, #4b5563, #1f2937)',
+              border: '#1f2937',
+              enquiry: 'From chains to absolute control',
+            },
+            'Key Topic 4': {
+              title: 'Key Topic 4: Life in Nazi Germany, 1933-39',
+              image: 'images/weimar_kt4_cover.jpg',
+              gradient: 'linear-gradient(135deg, #4d7c0f, #65a30d)',
+              border: '#65a30d',
+              enquiry: 'Did life improve under the Nazis?',
+            },
+          }
+        : {};
 
   if (grouped) {
     const groupOrder = [];

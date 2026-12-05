@@ -16,6 +16,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'migrants_britain', title: 'Migrants in Britain (c800–Present & Notting Hill)', group: 'GCSE', track: 'edexcel_gcse' },
+  { id: 'warfare_british_society', title: 'Warfare and British society (c1250–Present & London WWII)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'richard_and_john', title: 'King Richard I & King John (1189–1216)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'GCSE', track: 'edexcel_gcse' },
@@ -23,6 +24,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'GCSE', track: 'edexcel_gcse' },
+  { id: 'russia_soviet_union', title: 'Russia & the Soviet Union (1917–1941)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'GCSE', track: 'edexcel_gcse' },
   // OCR GCSE Track

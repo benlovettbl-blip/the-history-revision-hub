@@ -92,9 +92,11 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'richard_and_john', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'King Richard I & King John (1189–1216)' },
   { unitId: 'henry_viii_ministers', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Henry VIII & his Ministers (1509–40)' },
   { unitId: 'migrants_britain', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Migrants in Britain (c800–Present & Notting Hill)' },
+  { unitId: 'warfare_british_society', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Warfare and British society (c1250–Present & London WWII)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
+  { unitId: 'russia_soviet_union', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Russia & the Soviet Union (1917–1941)' },
   { unitId: 'weimar_nazi_germany', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Weimar & Nazi Germany (1918–1939)' },
   { unitId: 'usa', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'The USA: Civil Rights & Vietnam (1954–1975)' },
 ];
@@ -977,6 +979,37 @@ const UNIT_THEMATIC_STRANDS = {
     },
   ],
 
+  russia_soviet_union: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Autocracy & Dual Control to Stalin’s One-Party Police State',
+      color: '#1e3a8a',
+      trajectory: 'Feb & Oct 1917 Revolutions → Closing Constituent Assembly & Politburo Centralisation → NKVD Great Terror & 1936 Constitution (KT1–KT3)',
+      lessonsCovered: [1, 2, 3],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'War Communism & NEP to Five-Year Plans & Collectivisation',
+      color: '#0369a1',
+      trajectory: '1918–21 Grain Requisitioning → 1921 NEP Recovery → 1929 Collectivisation, Mechanisation & Gosplan Industrialisation (KT2, KT4)',
+      lessonsCovered: [2, 4],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Bolshevik Agitprop to Socialist Realism, Religion & Cult of Stalin',
+      color: '#b91c1c',
+      trajectory: 'Lenin’s April Theses & Likbez → Glavlit Censorship, Anti-Religious Drives, Pioneers & 1938 Short Course (KT1–KT3)',
+      lessonsCovered: [1, 2, 3],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Peasant Opposition, Women’s Roles & Minority Persecution',
+      color: '#15803d',
+      trajectory: '1921 Kronstadt & Zhenotdel → Dekulakisation & 1932–33 Ukrainian Famine → 1936 Family Code & 1937–41 Border Deportations (KT2, KT4)',
+      lessonsCovered: [2, 4],
+    },
+  ],
+
   weimar_nazi_germany: [
     {
       id: 'sovereignty_state_power',
@@ -1067,6 +1100,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'John Blanke, Equiano & Mary Seacole → 1963 Bristol Bus Boycott → Notting Hill ‘pardner’ schemes, Claudia Jones, West Indian Gazette, British Black Panthers & the 1970 Mangrove Nine (L5, L9, L15, L17, L18, L19, L20)',
       lessonsCovered: [5, 9, 15, 17, 18, 19, 20],
+    },
+  ],
+
+  warfare_british_society: [
+    {
+      id: 'weaponry_tactics_command',
+      title: 'Weaponry, Tactics & Command Evolution',
+      color: '#b91c1c',
+      trajectory: 'Longbow & steel plate (Falkirk 1298, Agincourt 1415) → Pike-and-shot & Naseby cavalry (1645) → Smoothbore squares at Waterloo (1815) & Minié rifles → Tanks, precision GPS & asymmetric IEDs (L1, L3, L4, L5, L8, L9, L11, L13, L15, L16)',
+      lessonsCovered: [1, 3, 4, 5, 8, 9, 11, 13, 15, 16],
+    },
+    {
+      id: 'recruitment_training_logistics',
+      title: 'Recruitment, Training & Professional Standing Forces',
+      color: '#1e3a8a',
+      trajectory: 'Feudal knight service & Statute of Winchester → New Model Army (1645) & 1689 Bill of Rights → Cardwell’s purchase abolition (1868–81) → Total War conscription (1916/1941) & all-volunteer specialist corps (L2, L6, L10, L13, L14)',
+      lessonsCovered: [2, 6, 10, 13, 14],
+    },
+    {
+      id: 'civilian_tax_homefront',
+      title: 'Civilian Impact, War Taxation & Home Front Survival',
+      color: '#0369a1',
+      trajectory: 'Purveyance & French coastal raids → Civil War assessments, free quarter & Clubmen → DORA, rationing & Conscientious Objectors → Blitz London evacuation, Anderson/Tube shelters, South Hallsville & Bethnal Green (L2, L7, L14, L17, L18, L19, L20, L21)',
+      lessonsCovered: [2, 7, 14, 17, 18, 19, 20, 21],
+    },
+    {
+      id: 'reporting_propaganda_sources',
+      title: 'Media Reporting, Censorship & Public Attitudes',
+      color: '#15803d',
+      trajectory: 'Civil War newsbooks → W.H. Russell’s Crimean telegraph & Fenton’s photos → Falklands & embedded Iraq correspondents → MOI censorship, Mass Observation & London Can Take It (L7, L10, L12, L16, L22)',
+      lessonsCovered: [7, 10, 12, 16, 22],
     },
   ],
 

@@ -40,6 +40,7 @@ export const HERO_POSITION_FALLBACKS = {
   cme_new: 'center 20%',
   great_war_part2: 'center 18%',
   australia: 'center 70%',
+  russia_soviet_union: 'center 25%',
   weimar_nazi_germany: 'center 20%',
   usa: 'center 25%',
   aqa_cold_war: 'center 28%',
@@ -86,7 +87,7 @@ function resolveUnitHeroEyebrow(unitId, data) {
   const isGcse =
     Boolean(data?.exam_board) ||
     data?.level === 'GCSE' ||
-    /^(crime_punishment|edexcel_medicine|weimar_nazi_germany|eee|aqa_|migrants_britain|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
+    /^(crime_punishment|edexcel_medicine|russia_soviet_union|weimar_nazi_germany|eee|aqa_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
       idStr,
     );
   const stageLabel = isKs2 ? 'KS2 UNIT' : isGcse ? 'GCSE UNIT' : 'KS3 UNIT';
@@ -614,7 +615,7 @@ export function renderSidebar() {
 
   const activeSelId = String(appStore.state.selectedUnitId || window.currentUnitId || '');
   const isGcseActiveUnit =
-    ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
+    ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'warfare_british_society', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
     activeSelId.startsWith('ocr_') ||
     activeSelId.startsWith('aqa_');
   if (!isGcseActiveUnit && appStore.state.activeUnitData.guided_reading) {

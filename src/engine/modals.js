@@ -3529,6 +3529,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       group: 'GCSE History',
     },
     {
+      id: 'warfare_british_society',
+      title: 'Paper 1: Warfare and British society (c1250–Present & London WWII)',
+      group: 'GCSE History',
+    },
+    {
       id: 'henry_viii_ministers',
       title: 'Paper 2: Henry VIII and his Ministers (1509–40)',
       group: 'GCSE History',
@@ -3542,6 +3547,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
     {
       id: 'gcse_cold_war',
       title: 'Paper 2: Superpower Relations & the Cold War (1941–1991)',
+      group: 'GCSE History',
+    },
+    {
+      id: 'russia_soviet_union',
+      title: 'Paper 3: Russia & Soviet Union (1917–1941)',
       group: 'GCSE History',
     },
     {

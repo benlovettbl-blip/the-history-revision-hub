@@ -185,6 +185,7 @@ export function resolvePrologueCast(unitId) {
     'usa',
     'crime_punishment',
     'migrants_britain',
+    'warfare_british_society',
     'american_west',
     'anglo_saxon_norman',
     'richard_and_john',

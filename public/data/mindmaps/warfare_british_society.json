@@ -1,0 +1,3184 @@
+{
+  "unitId": "warfare_british_society",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/12",
+  "paperType": "Paper 1",
+  "paperLabel": "Paper 1 · Option 12 (Thematic Study & Historic Environment)",
+  "courseTitle": "Warfare and British society, c1250–present and London and the Second World War, 1939–45",
+  "examDateBoundary": "c1250–present & London 1939–45",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/12). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Section A examines ONLY London and the Second World War, 1939–45 (Q1, Q2a, Q2b); Section B examines thematic change and continuity across c1250–present (Q3, Q4, Q5/Q6).",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Warfare & British society, c1250–present",
+    "subLabel": "Edexcel Option 12 + London WWII",
+    "dateChip": "c1250–present",
+    "gloss": "Eight centuries of British warfare across Medieval, Early Modern, Industrial, and Modern eras alongside London and the Second World War (1939–45).",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#92400e",
+        "label": "KT1: Medieval (c1250–1500)",
+        "dateChip": "c1250–1500",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Longbow",
+        "gloss": "c1250–c1500: Medieval warfare and English society — 1. The nature of warfare: Composition of the army the roles of the infantry, archer & the mounted knight; link between social structure & army command; Impact on warfare strategy, tactics & combat of new weapons & formations the longbow & schiltrons; gunpowder & the development of cannon; decline of the mounted knight | 2. The experience of war: Recruitment & training of combatants in the medieval feudal army; Impact of war on civilians feudal duties & army plunder on civilian lives | 3. Case studies: The Battle of Falkirk 1298: reasons for its outcome; the roles of William Wallace & Edward I; The Battle of Agincourt 1415: reasons for its outcome; Henry V",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1.1 The nature of warfare",
+            "dateChip": "c1250–c1500",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Composition of the army",
+            "q2Chain": "Social Structure & → Infantry, the Longbow → Gunpowder & the Develo",
+            "gloss": "1. The nature of warfare: Composition of the army the roles of the infantry, archer & the mounted knight; link between social structure & army command; Impact on warfare strategy, tactics & combat of new weapons & formations the longbow & schiltrons; gunpowder & the development of cannon; decline of the mounted knight",
+            "children": [
+              {
+                "id": "kt1_1_l1a",
+                "tier": 3,
+                "label": "Social Structure & Army Command &",
+                "dateChip": "c1250–1300",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Composition of the army",
+                "gloss": "Wealthy barons and the mounted knight dominated army command because high social structure brought warhorses and steel armour, leaving peasants as poorly equipped infantry and archers. Welsh-style six-foot yew longbows fired 10–15 armour-piercing arrows a minute at up to 200 yards, while Scottish schiltrons formed bristling walls of spears that halted charging knights.",
+                "children": [
+                  {
+                    "id": "kt1_1_l1a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Social Structure & Army Command",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "composition of the army",
+                    "gloss": "Feudal Landholding Hierarchy, tying military rank directly to social status. Placed wealthy landowners in saddle-born command over larger masses of poorly armed peasant foot soldiers.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1a_c1_t1",
+                        "tier": 5,
+                        "label": "composition of the army: Feudal Landholding",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "composition of the army",
+                        "gloss": "composition of the army: Feudal Landholding"
+                      },
+                      {
+                        "id": "kt1_1_l1a_c1_t2",
+                        "tier": 5,
+                        "label": "social structure: Placed wealthy landowners",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "infantry",
+                        "gloss": "social structure: Placed wealthy landowners"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l1a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Infantry, the Longbow & Scottish Schiltrons",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "strategy",
+                    "gloss": "Six-Foot Yew Longbows & Dense Pike Rings, stopping heavy cavalry charges. Turned disciplined foot soldiers armed with six-foot bows and long spears into decisive battle winners.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1a_c2_t1",
+                        "tier": 5,
+                        "label": "archer: Six-Foot Yew Longbows & Dense Pike",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "strategy",
+                        "gloss": "archer: Six-Foot Yew Longbows & Dense Pike"
+                      },
+                      {
+                        "id": "kt1_1_l1a_c2_t2",
+                        "tier": 5,
+                        "label": "infantry: Turned disciplined foot soldiers",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "formations",
+                        "gloss": "infantry: Turned disciplined foot soldiers"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_l1b",
+                "tier": 3,
+                "label": "Gunpowder & the Development of Cannon",
+                "dateChip": "1320–1500",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Composition of the army",
+                "gloss": "Gunpowder cannon initially misfired and moved slowly, but by 1450 large iron bombards like Mons Meg shattered tall stone castle walls and sped up sieges. Heavy casualties among expensive warhorses under longbow volleys caused the decline of the mounted knight, so commanders dismounted nobles to stiffen infantry lines. Combat changed sharply as longbows, schiltrons, and cannon cut cavalry ratios from one-quarter to roughly one-tenth, though feudal social hierarchy still kept noble lords in command.",
+                "children": [
+                  {
+                    "id": "kt1_1_l1b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Gunpowder & the Development of Cannon",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "gunpowder",
+                    "gloss": "Saltpetre, Charcoal & Sulphur Mix, smashing stone castle curtains. Made stone curtain walls vulnerable to heavy iron and stone shot fired from bombards.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1b_c1_t1",
+                        "tier": 5,
+                        "label": "gunpowder: Saltpetre",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "gunpowder",
+                        "gloss": "gunpowder: Saltpetre"
+                      },
+                      {
+                        "id": "kt1_1_l1b_c1_t2",
+                        "tier": 5,
+                        "label": "development of cannon: Made stone curtain",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "development of cannon",
+                        "gloss": "development of cannon: Made stone curtain"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l1b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Decline of the Mounted Knight in Combat",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "decline of the mounted knight",
+                    "gloss": "Arrow Volleys & Muddy Terrain, punishing expensive horseback charges. Forced noble knights out of the saddle to fight alongside peasant infantrymen on foot.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1b_c2_t1",
+                        "tier": 5,
+                        "label": "decline of the mounted knight: Arrow",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "decline of the mounted knight",
+                        "gloss": "decline of the mounted knight: Arrow"
+                      },
+                      {
+                        "id": "kt1_1_l1b_c2_t2",
+                        "tier": 5,
+                        "label": "dismounted knights: Forced noble knights",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "decline of the mounted knight",
+                        "gloss": "dismounted knights: Forced noble knights"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l1b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Weighing Continuity & Change by 1500",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "combat",
+                    "gloss": "Infantry Dominance Over Cavalry, reshaping army ratios permanently. Left infantry and archers numbering nearly four to one over nobles while social rank still ruled command.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1b_c3_t1",
+                        "tier": 5,
+                        "label": "continuity & change: Infantry Dominance",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "combat",
+                        "gloss": "continuity & change: Infantry Dominance"
+                      },
+                      {
+                        "id": "kt1_1_l1b_c3_t2",
+                        "tier": 5,
+                        "label": "infantry: Left infantry and archers",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "combat",
+                        "gloss": "infantry: Left infantry and archers"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "1.2 The experience of war",
+            "dateChip": "c1250–c1500",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Medieval feudal army",
+            "q2Chain": "Recruitment in the → From Feudal Levy to → Training Combatants",
+            "gloss": "2. The experience of war: Recruitment & training of combatants in the medieval feudal army; Impact of war on civilians feudal duties & army plunder on civilian lives",
+            "children": [
+              {
+                "id": "kt1_2_l2a",
+                "tier": 3,
+                "label": "Recruitment in the Medieval Feudal",
+                "dateChip": "1250–1320",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Medieval feudal army",
+                "gloss": "Knights owed forty days of unpaid service via feudal duties or paid scutage shield-money, while Commissioners of Array picked reluctant peasants who often deserted early. Using scutage cash and parliament taxes, kings signed written indentures paying captains and archers steady daily wages so armies stayed disciplined abroad all year.",
+                "children": [
+                  {
+                    "id": "kt1_2_l2a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Recruitment in the Medieval Feudal Army",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "medieval feudal army",
+                    "gloss": "Forty-Day Service Limits, failing to sustain long Scottish and French wars. Left kings short of reliable troops once distant wars stretched far beyond six weeks.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l2a_c1_t1",
+                        "tier": 5,
+                        "label": "medieval feudal army: Forty-Day Service",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "medieval feudal army",
+                        "gloss": "medieval feudal army: Forty-Day Service"
+                      },
+                      {
+                        "id": "kt1_2_l2a_c1_t2",
+                        "tier": 5,
+                        "label": "recruitment: Left kings short of reliable",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "feudal duties",
+                        "gloss": "recruitment: Left kings short of reliable"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_l2a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "From Feudal Levy to Paid Indenture & Militia",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "recruitment",
+                    "gloss": "Hundred Years’ War Indentures, hiring professional soldiers on written wages. Replaced reluctant forty-day amateurs with paid veteran retinues serving for full campaign seasons.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l2a_c2_t1",
+                        "tier": 5,
+                        "label": "recruitment: Hundred Years’ War Indentures",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "recruitment",
+                        "gloss": "recruitment: Hundred Years’ War Indentures"
+                      },
+                      {
+                        "id": "kt1_2_l2a_c2_t2",
+                        "tier": 5,
+                        "label": "indentures: Replaced reluctant forty-day",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "recruitment",
+                        "gloss": "indentures: Replaced reluctant forty-day"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_l2b",
+                "tier": 3,
+                "label": "Training Combatants Without Formal",
+                "dateChip": "1285–1500",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Medieval feudal army",
+                "gloss": "No formal army training camps existed: knights trained at jousts and hunting, while Edward III ordered every village man to practise at Sunday archery butts and banned football. Royal officials seized carts and crops under purveyance, Parliament levied heavy wool and poll taxes, and marching forces burned crops and looted towns through deliberate army plunder. While border villagers lost livestock and coastal towns were raided, armourers, bowyers, merchant shippers, and lucky soldiers profited from royal orders and ransoms.",
+                "children": [
+                  {
+                    "id": "kt1_2_l2b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Training Combatants Without Formal Boot",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "training of combatants",
+                    "gloss": "Statute of Winchester & 1363 Archery Order, banning other pastimes. Turned village greens and noble jousting yards into lifelong informal military classrooms.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l2b_c1_t1",
+                        "tier": 5,
+                        "label": "training of combatants: Statute of",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "training of combatants",
+                        "gloss": "training of combatants: Statute of"
+                      },
+                      {
+                        "id": "kt1_2_l2b_c1_t2",
+                        "tier": 5,
+                        "label": "Statute of Winchester: Turned village",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "training of combatants",
+                        "gloss": "Statute of Winchester: Turned village"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_l2b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Purveyance, Taxation & Army Plunder on",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "army plunder",
+                    "gloss": "Purveyance Seizures & Chevauchée Raids, ruining crops and coastal towns. Turned ordinary villages and French or Scottish borders into burnt supply zones even far from battles.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l2b_c2_t1",
+                        "tier": 5,
+                        "label": "impact of war on civilians: Purveyance",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "army plunder",
+                        "gloss": "impact of war on civilians: Purveyance"
+                      },
+                      {
+                        "id": "kt1_2_l2b_c2_t2",
+                        "tier": 5,
+                        "label": "feudal duties: Turned ordinary villages and",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "army plunder",
+                        "gloss": "feudal duties: Turned ordinary villages and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_l2b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Opportunities, Losses & Civic Defence",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "walled towns",
+                    "gloss": "Town Walls & Royal Orders, mixing local peril with war trade. Forced townsfolk into nightly watch duties while enriching blacksmiths, weavers, and ransom captains.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l2b_c3_t1",
+                        "tier": 5,
+                        "label": "walled towns: Town Walls & Royal Orders",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Opportunities, Losses & Civic Defence",
+                        "gloss": "walled towns: Town Walls & Royal Orders"
+                      },
+                      {
+                        "id": "kt1_2_l2b_c3_t2",
+                        "tier": 5,
+                        "label": "ransom: Forced townsfolk into nightly watch",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Opportunities, Losses & Civic Defence",
+                        "gloss": "ransom: Forced townsfolk into nightly watch"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "1.3 Case studies",
+            "dateChip": "22 July 1298",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Battle of Falkirk (1298)",
+            "q2Chain": "Road to Falkirk & → Wallace’s Terrain & → Impatient English",
+            "gloss": "3. Case studies: The Battle of Falkirk 1298: reasons for its outcome; the roles of William Wallace & Edward I; The Battle of Agincourt 1415: reasons for its outcome; Henry V",
+            "children": [
+              {
+                "id": "kt1_3_l3",
+                "tier": 3,
+                "label": "The Battle of Falkirk",
+                "dateChip": "1297–July 1298",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Falkirk (1298)",
+                "gloss": "After Wallace beat the English at Stirling Bridge (1297), Edward I marched north with ~12,500 infantry and ~2,500 cavalry, cornering Wallace’s smaller ~6,000-man army near Falkirk. Impatient English knights ignored Edward’s wait orders, circled the marsh, routed Wallace’s tiny cavalry and archers, yet failed completely to pierce the dense schiltrons. Victory resulted from Edward’s three-to-one size advantage, Scottish cavalry desertion, and his combined use of Welsh longbowmen with cavalry to smash Wallace’s static schiltrons.",
+                "children": [
+                  {
+                    "id": "kt1_3_l3_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Road to Falkirk & Opposing Forces",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "William Wallace",
+                    "gloss": "Stirling Bridge, forcing Edward I north with roughly 15,000 soldiers. Put Wallace on the defensive on a Scottish hillside facing an English host twice his size.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l3_c1_t1",
+                        "tier": 5,
+                        "label": "Battle of Falkirk: Stirling Bridge",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "William Wallace",
+                        "gloss": "Battle of Falkirk: Stirling Bridge"
+                      },
+                      {
+                        "id": "kt1_3_l3_c1_t2",
+                        "tier": 5,
+                        "label": "Edward I: Put Wallace on the defensive on a",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Edward I",
+                        "gloss": "Edward I: Put Wallace on the defensive on a"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l3_c2",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Impatient English Cavalry & Scottish",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "schiltrons",
+                    "gloss": "Divided Cavalry Wings, charging rashly around the bog without orders. Cleared Scotland’s minor horsemen and archers yet bounced harmlessly off intact schiltrons.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l3_c2_t1",
+                        "tier": 5,
+                        "label": "cavalry failure: Divided Cavalry Wings",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "schiltrons",
+                        "gloss": "cavalry failure: Divided Cavalry Wings"
+                      },
+                      {
+                        "id": "kt1_3_l3_c2_t2",
+                        "tier": 5,
+                        "label": "Scottish knights flee: Cleared Scotland’s",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "schiltrons",
+                        "gloss": "Scottish knights flee: Cleared Scotland’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l3_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Outcome, Leadership Verdict & Wider Lesson",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Battle of Falkirk",
+                    "gloss": "Superior Numbers, Combined Arms & Noble Betrayal, ending Wallace’s open-field threat. Revealed that combined archery and cavalry beat static spear walls whenever horsemen lost discipline.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l3_c3_t1",
+                        "tier": 5,
+                        "label": "reasons for outcome: Superior Numbers",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Battle of Falkirk",
+                        "gloss": "reasons for outcome: Superior Numbers"
+                      },
+                      {
+                        "id": "kt1_3_l3_c3_t2",
+                        "tier": 5,
+                        "label": "Wallace resignation: Revealed that combined",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "reasons for its outcome",
+                        "gloss": "Wallace resignation: Revealed that combined"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_l4",
+                "tier": 3,
+                "label": "The Battle of Agincourt",
+                "dateChip": "Aug–Oct 1415",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Agincourt (1415)",
+                "gloss": "Dysentery during the five-week siege of Harfleur cut Henry V’s army sharply, leaving roughly 6,000 archers and 1,000 men-at-arms starving on a 150-mile march toward Calais. When Henry marched forward within 250 yards and opened arrow fire, furious French knights charged on heavy horses, bogged down in mud, crashed onto sharpened stakes, and panicked backwards. Over 6,000 French died against barely 400 English because Henry combined muddy funnel terrain, wooden stakes, rapid longbows, and strict unity against divided French arrogance.",
+                "children": [
+                  {
+                    "id": "kt1_3_l4_c1",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Harfleur Siege & the Exhausting March to",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Henry V",
+                    "gloss": "Siege of Harfleur Losses, trapping ~7,000 hungry men facing ~20,000 French. Put a starving, outnumbered English army on a wet narrow track blocked near Agincourt.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4_c1_t1",
+                        "tier": 5,
+                        "label": "Henry V: Siege of Harfleur Losses",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Henry V",
+                        "gloss": "Henry V: Siege of Harfleur Losses"
+                      },
+                      {
+                        "id": "kt1_3_l4_c1_t2",
+                        "tier": 5,
+                        "label": "Harfleur: Put a starving",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Agincourt",
+                        "gloss": "Harfleur: Put a starving"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l4_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Provoking the French Charge & Longbow Storms",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Sir Thomas Erpingham",
+                    "gloss": "Advance to 250 Yards, baiting impatient French lords into a fatal trap. Tempted impatient French knights to gallop uphill into stakes under blinding arrow hail.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4_c2_t1",
+                        "tier": 5,
+                        "label": "Sir Thomas Erpingham: Advance to 250 Yards",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Provoking the French Charge & Longbow Storms",
+                        "gloss": "Sir Thomas Erpingham: Advance to 250 Yards"
+                      },
+                      {
+                        "id": "kt1_3_l4_c2_t2",
+                        "tier": 5,
+                        "label": "longbow: Tempted impatient French knights",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Provoking the French Charge & Longbow Storms",
+                        "gloss": "longbow: Tempted impatient French knights"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l4_c3",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Casualties, Prisoner Order & Historical",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "reasons for its outcome",
+                    "gloss": "Fears of French Rear Assault, leading Henry to execute prisoners. Sealed England’s most lopsided medieval triumph while proving French chivalry broken without unity.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4_c3_t1",
+                        "tier": 5,
+                        "label": "reasons for outcome: Fears of French Rear",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "reasons for its outcome",
+                        "gloss": "reasons for outcome: Fears of French Rear"
+                      },
+                      {
+                        "id": "kt1_3_l4_c3_t2",
+                        "tier": 5,
+                        "label": "Agincourt casualties: Sealed England’s most",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Henry V",
+                        "gloss": "Agincourt casualties: Sealed England’s most"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#6d28d9",
+        "label": "KT2: Early Modern (1500–1700)",
+        "dateChip": "c1500–1700",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "New Model Army",
+        "gloss": "c1500–c1700: Warfare and English society in the early modern period — 1. The nature of warfare: Continuity & change: the composition of the army in the sixteenth & seventeenth centuries musketeer, pikemen, dragoons & the cavalry; development of a standing army; Impact on warfare of developments in weaponry new muskets & pistols | 2. The experience of war: Recruitment & training of combatants the New Model Army; Impact of war on civilians recruitment & requisitioning | 3. Case study: The Battle of Naseby 1645: reasons for its outcome; Oliver Cromwell",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "2.1 The nature of warfare",
+            "dateChip": "c1500–c1700",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Musketeer",
+            "q2Chain": "From Longbow to Matchl → Combined Tactics → Continuity & Change",
+            "gloss": "1. The nature of warfare: Continuity & change: the composition of the army in the sixteenth & seventeenth centuries musketeer, pikemen, dragoons & the cavalry; development of a standing army; Impact on warfare of developments in weaponry new muskets & pistols",
+            "children": [
+              {
+                "id": "kt2_1_l5a",
+                "tier": 3,
+                "label": "From Longbow to Matchlock Musket &",
+                "dateChip": "1500–1640",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Musketeer",
+                "gloss": "Even though matchlock muskets shot slower than longbows, governments replaced bows officially by 1595 because recruits learned gun drill in weeks and lead bullets penetrated plate armour. While musketeers took a full minute to reload after firing, pikemen stood in tight squares with sixteen-foot ash spears to protect defenceless gunners from charging enemy cavalry.",
+                "children": [
+                  {
+                    "id": "kt2_1_l5a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "From Longbow to Matchlock Musket & Reload",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "warfare",
+                    "gloss": "Replacing Yew Bows, arming footmen with cheap mass-trained firearms. Replaced decades of boyhood archery practice with drills anyone could learn in weeks.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5a_c1_t1",
+                        "tier": 5,
+                        "label": "musketeer: Replacing Yew Bows",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "warfare",
+                        "gloss": "musketeer: Replacing Yew Bows"
+                      },
+                      {
+                        "id": "kt2_1_l5a_c1_t2",
+                        "tier": 5,
+                        "label": "new muskets: Replaced decades of boyhood",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "new muskets",
+                        "gloss": "new muskets: Replaced decades of boyhood"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_l5a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Combined Tactics: Pikemen & Musketeers",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "musketeer",
+                    "gloss": "Slow Musket Reloading, forcing 16-foot pikemen to shield gunners. Paired blocks of sixteen-foot spears directly alongside musket sleeves so horse charges failed.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5a_c2_t1",
+                        "tier": 5,
+                        "label": "pikemen: Slow Musket Reloading",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "musketeer",
+                        "gloss": "pikemen: Slow Musket Reloading"
+                      },
+                      {
+                        "id": "kt2_1_l5a_c2_t2",
+                        "tier": 5,
+                        "label": "musketeer: Paired blocks of sixteen-foot",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "pikemen",
+                        "gloss": "musketeer: Paired blocks of sixteen-foot"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_l5b",
+                "tier": 3,
+                "label": "Continuity & Change: Cavalry &",
+                "dateChip": "1580–1690",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Musketeer",
+                "gloss": "Heavy plate lancers vanished; faster cavalry fought at the gallop with swords and pistols, while dragoons were mounted infantry who rode ponies to hedges then dismounted to shoot. Flintlock muskets doubled fire speed safely using steel sparks, socket bayonets turned every musketeer into his own pikeman by 1700, and Charles II retained a small permanent standing army. Longbows and pikes gave way completely to flintlock muskets, bayonets, and a permanent standing army, though noble birth still dominated high officer commissions and cavalry kept vital shock roles.",
+                "children": [
+                  {
+                    "id": "kt2_1_l5b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Continuity & Change: Cavalry & Dragoons",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "cavalry",
+                    "gloss": "Lightweight Firearms on Horseback, shifting cavalry roles. Turned heavy knightly lancers into agile sword-and-pistol troopers alongside fast dragoons.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5b_c1_t1",
+                        "tier": 5,
+                        "label": "cavalry: Lightweight Firearms on Horseback",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "cavalry",
+                        "gloss": "cavalry: Lightweight Firearms on Horseback"
+                      },
+                      {
+                        "id": "kt2_1_l5b_c1_t2",
+                        "tier": 5,
+                        "label": "dragoons: Turned heavy knightly lancers",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "pistols",
+                        "gloss": "dragoons: Turned heavy knightly lancers"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_l5b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Flintlock Muskets, Bayonets & the Standing",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "new muskets",
+                    "gloss": "Coldstream Guards & Flintlock-Bayonet Pairing, ending pike squares. Replaced temporary Civil War musters and unwieldy pikes with England’s first permanent army.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5b_c2_t1",
+                        "tier": 5,
+                        "label": "new muskets: Coldstream Guards &",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "new muskets",
+                        "gloss": "new muskets: Coldstream Guards &"
+                      },
+                      {
+                        "id": "kt2_1_l5b_c2_t2",
+                        "tier": 5,
+                        "label": "flintlock: Replaced temporary Civil War",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "development of a standing army",
+                        "gloss": "flintlock: Replaced temporary Civil War"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_l5b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Weighing Continuity & Change Across Two",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "composition",
+                    "gloss": "State Finance & Royal Ordnance, sustaining 40,000+ regulars by 1697. Turned seasonal medieval levies into permanently uniformed, bayonet-armed redcoats backed by mobile artillery.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5b_c3_t1",
+                        "tier": 5,
+                        "label": "continuity & change: State Finance & Royal",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "composition",
+                        "gloss": "continuity & change: State Finance & Royal"
+                      },
+                      {
+                        "id": "kt2_1_l5b_c3_t2",
+                        "tier": 5,
+                        "label": "field artillery: Turned seasonal medieval",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "cavalry",
+                        "gloss": "field artillery: Turned seasonal medieval"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 The experience of war",
+            "dateChip": "c1500–c1700",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "New Model Army",
+            "q2Chain": "Elizabethan Musters & → Deadlock & Founding → Promotion on Merit &",
+            "gloss": "2. The experience of war: Recruitment & training of combatants the New Model Army; Impact of war on civilians recruitment & requisitioning",
+            "children": [
+              {
+                "id": "kt2_2_l6",
+                "tier": 3,
+                "label": "Recruitment, Training & the New Model",
+                "dateChip": "1558–1642",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "New Model Army",
+                "gloss": "Under the 1558 Militia Act, Lords Lieutenant called monthly musters, forming elite county Trained Bands after 1573, though poor men bribed officers or marched half-trained. Fairfax and Cromwell promoted captains on merit rather than noble birth, paid 8d a day regularly, dressed footmen in Venetian red coats, and flogged deserters or plunderers. Even after Cromwell’s death and 1660 disbandment, the New Model Army set the template for national funding, red uniforms, formal drill, and disciplined regular regiments.",
+                "children": [
+                  {
+                    "id": "kt2_2_l6_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Elizabethan Musters & Stuart Trained Bands",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Trained Bands",
+                    "gloss": "1558 Militia Act, replacing feudal array with shire Trained Bands. Gave England local county part-timers who trained poorly and refused marching abroad.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6_c1_t1",
+                        "tier": 5,
+                        "label": "Trained Bands: 1558 Militia Act",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Trained Bands",
+                        "gloss": "Trained Bands: 1558 Militia Act"
+                      },
+                      {
+                        "id": "kt2_2_l6_c1_t2",
+                        "tier": 5,
+                        "label": "Elizabethan militia: Gave England local",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Trained Bands",
+                        "gloss": "Elizabethan militia: Gave England local"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l6_c2",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Promotion on Merit & Puritan Redcoat",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "New Model Army",
+                    "gloss": "Cromwell’s Promotion Rule, choosing brave godly soldiers ahead of aristocrats. Put skilled tradesmen, butchers, and yeomen into officer sashes while banning camp vices.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6_c2_t1",
+                        "tier": 5,
+                        "label": "promotion on merit: Cromwell’s Promotion",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "New Model Army",
+                        "gloss": "promotion on merit: Cromwell’s Promotion"
+                      },
+                      {
+                        "id": "kt2_2_l6_c2_t2",
+                        "tier": 5,
+                        "label": "discipline: Put skilled tradesmen",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "New Model Army",
+                        "gloss": "discipline: Put skilled tradesmen"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l6_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Political Radicals & Lasting Army Legacy",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "New Model Army",
+                    "gloss": "Unpaid Arrears, sparking England’s first democratic soldier debates at Putney. Showed trained common soldiers could enter national politics—and left blueprints for Britain’s later army.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6_c3_t1",
+                        "tier": 5,
+                        "label": "Putney Debates: Unpaid Arrears",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "New Model Army",
+                        "gloss": "Putney Debates: Unpaid Arrears"
+                      },
+                      {
+                        "id": "kt2_2_l6_c3_t2",
+                        "tier": 5,
+                        "label": "New Model legacy: Showed trained common",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "New Model Army",
+                        "gloss": "New Model legacy: Showed trained common"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_l7",
+                "tier": 3,
+                "label": "Civil War’s Impact on Civilians",
+                "dateChip": "1642–1648",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Requisitioning",
+                "gloss": "Unlike Tudor battles abroad, the Civil Wars raged inside England itself, pressing roughly a quarter of all adult men into competing forces and costing ~200,000 lives—proportionately worse than WWI. Under military requisitioning, captains seized carts, horses, iron, and grain, while unpaid soldiers forced families into \"free quarter\" by sleeping in cottages and demanding free meals for worthless paper IOUs. After the Civil Wars ended, battles moved back overseas to Ireland and Flanders; the 1689 Bill of Rights curbed forced billeting in homes, leaving high national taxes as civilians’ main burden.",
+                "children": [
+                  {
+                    "id": "kt2_2_l7_c1",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Recruitment & Compulsory Disruption at Home",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "impact of war on civilians",
+                    "gloss": "Fighting Across English Shires, taking 1 in 4 adult men into uniform. Put armies directly into English market towns, stripping villages of farmhands and sons.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l7_c1_t1",
+                        "tier": 5,
+                        "label": "impact of war on civilians: Fighting Across",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Recruitment & Compulsory Disruption at Home",
+                        "gloss": "impact of war on civilians: Fighting Across"
+                      },
+                      {
+                        "id": "kt2_2_l7_c1_t2",
+                        "tier": 5,
+                        "label": "recruitment: Put armies directly into",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Recruitment & Compulsory Disruption at Home",
+                        "gloss": "recruitment: Put armies directly into"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l7_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Requisitioning, Plunder & \"Free Quarter\"",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "requisitioning",
+                    "gloss": "Free Quarter & Supply Warrants, forcing cottage families to lodge and feed soldiers. Replaced paid army markets with unpaid paper chits while horses trampled standing wheat.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l7_c2_t1",
+                        "tier": 5,
+                        "label": "requisitioning: Free Quarter & Supply",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "requisitioning",
+                        "gloss": "requisitioning: Free Quarter & Supply"
+                      },
+                      {
+                        "id": "kt2_2_l7_c2_t2",
+                        "tier": 5,
+                        "label": "free quarter: Replaced paid army markets",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "requisitioning",
+                        "gloss": "free quarter: Replaced paid army markets"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l7_c3",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Post-1660 Relief, Widows & the Birth of",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "1660–1700 shift",
+                    "gloss": "Wars Moving Overseas Again, shifting war costs from home loot to state taxes. Ended free quarter on English soil after 1689 while replacing physical raids with steady national taxes.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l7_c3_t1",
+                        "tier": 5,
+                        "label": "1660–1700 shift: Wars Moving Overseas Again",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Post-1660 Relief, Widows & the Birth of Taxation War",
+                        "gloss": "1660–1700 shift: Wars Moving Overseas Again"
+                      },
+                      {
+                        "id": "kt2_2_l7_c3_t2",
+                        "tier": 5,
+                        "label": "overseas wars: Ended free quarter on",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Post-1660 Relief, Widows & the Birth of Taxation War",
+                        "gloss": "overseas wars: Ended free quarter on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "2.3 Case study",
+            "dateChip": "14 June 1645",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Battle of Naseby (1645)",
+            "q2Chain": "Fairfax’s Ridge, Drago → Rupert’s Wild Charge → Centre Infantry Salvo",
+            "gloss": "3. Case study: The Battle of Naseby 1645: reasons for its outcome; Oliver Cromwell",
+            "children": [
+              {
+                "id": "kt2_3_l8a",
+                "tier": 3,
+                "label": "Fairfax’s Ridge, Dragoons & Opposing",
+                "dateChip": "Morning, 14 June 1645",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Naseby (1645)",
+                "gloss": "Fairfax and Cromwell arrayed ~14,000 New Model troops on a slightly higher ridge behind boggy ground and hedged flanks guarded by Colonel Okey’s dismounted dragoons against ~9,000 Royalists. Although Prince Rupert smashed Ireton’s cavalry on Parliament’s left wing, his riders lost control and rode off to loot baggage wagons instead of returning to protect Royalist footmen.",
+                "children": [
+                  {
+                    "id": "kt2_3_l8a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Fairfax’s Ridge, Dragoons & Opposing Numbers",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Oliver Cromwell",
+                    "gloss": "14,000 New Model Troops on Higher Ground, outnumbering ~9,000 Royalists. Gave Parliament superior numbers, hidden reserve depth, and hedged flanks manned by dragoons.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8a_c1_t1",
+                        "tier": 5,
+                        "label": "Battle of Naseby: 14",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Oliver Cromwell",
+                        "gloss": "Battle of Naseby: 14"
+                      },
+                      {
+                        "id": "kt2_3_l8a_c1_t2",
+                        "tier": 5,
+                        "label": "forces: Gave Parliament superior numbers",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Oliver Cromwell",
+                        "gloss": "forces: Gave Parliament superior numbers"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l8a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Rupert’s Wild Charge & Baggage Train Mistake",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Prince Rupert",
+                    "gloss": "Rupert Scatters Ireton’s Horse, then rides away to loot Parliament’s wagons. Deprived Charles I’s outnumbered infantry of their best horsemen for one critical hour.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8a_c2_t1",
+                        "tier": 5,
+                        "label": "Prince Rupert: Rupert Scatters Ireton’s",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Rupert’s Wild Charge & Baggage Train Mistake",
+                        "gloss": "Prince Rupert: Rupert Scatters Ireton’s"
+                      },
+                      {
+                        "id": "kt2_3_l8a_c2_t2",
+                        "tier": 5,
+                        "label": "baggage train plunder: Deprived Charles I’s",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Rupert’s Wild Charge & Baggage Train Mistake",
+                        "gloss": "baggage train plunder: Deprived Charles I’s"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_l8b",
+                "tier": 3,
+                "label": "Centre Infantry Salvo & \"Push of",
+                "dateChip": "10:30am, 14 June 1645",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Battle of Naseby (1645)",
+                "gloss": "Outnumbered Royalist infantry were battle-hardened veterans who fired one salvo, clubbed muskets, and pushed Fairfax’s greener first line backwards until second-line reserves held firm. After routing Royalist left-wing cavalry, Oliver Cromwell kept strict control over half his Ironsides, halted pursuit cleanly, and charged straight into the unprotected flanks of Charles’s infantry. Around 1,000 Royalists died and 5,000 foot veterans were captured alongside Charles I’s private letters (\"The King’s Cabinet Opened\"), destroying his last strong field army and turning public opinion against him.",
+                "children": [
+                  {
+                    "id": "kt2_3_l8b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Centre Infantry Salvo & \"Push of Pike\"",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "infantry push",
+                    "gloss": "Hillside Proximity, allowing only one volley before brutal close fighting. Nearly broke Parliament’s centre line until second-line reserves steadied the slope.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8b_c1_t1",
+                        "tier": 5,
+                        "label": "infantry push: Hillside Proximity",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Centre Infantry Salvo & \"Push of Pike\"",
+                        "gloss": "infantry push: Hillside Proximity"
+                      },
+                      {
+                        "id": "kt2_3_l8b_c1_t2",
+                        "tier": 5,
+                        "label": "Royalist veterans: Nearly broke",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Centre Infantry Salvo & \"Push of Pike\"",
+                        "gloss": "Royalist veterans: Nearly broke"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l8b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Oliver Cromwell’s Ironsides Decide Victory",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Oliver Cromwell",
+                    "gloss": "Cromwell Halts Pursuit, swinging Ironsides cleanly into exposed Royalist flanks. Crushed Charles’s trapped veterans while Rupert’s horsemen finally jogged back far too late.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8b_c2_t1",
+                        "tier": 5,
+                        "label": "Oliver Cromwell: Cromwell Halts Pursuit",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Oliver Cromwell",
+                        "gloss": "Oliver Cromwell: Cromwell Halts Pursuit"
+                      },
+                      {
+                        "id": "kt2_3_l8b_c2_t2",
+                        "tier": 5,
+                        "label": "Ironsides: Crushed Charles’s trapped",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Oliver Cromwell",
+                        "gloss": "Ironsides: Crushed Charles’s trapped"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l8b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Destruction of Charles I’s Army & Captured",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "reasons for outcome",
+                    "gloss": "Total Infantry Loss & King’s Cabinet Opened, ending Royalist hopes in England. Left King Charles without a main field army—and exposed his secret plans for foreign invasions.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8b_c3_t1",
+                        "tier": 5,
+                        "label": "reasons for outcome: Total Infantry Loss &",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Destruction of Charles I’s Army & Captured Letters",
+                        "gloss": "reasons for outcome: Total Infantry Loss &"
+                      },
+                      {
+                        "id": "kt2_3_l8b_c3_t2",
+                        "tier": 5,
+                        "label": "Naseby aftermath: Left King Charles without",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Destruction of Charles I’s Army & Captured Letters",
+                        "gloss": "Naseby aftermath: Left King Charles without"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT3: Industrial (1700–1900)",
+        "dateChip": "c1700–1900",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Cardwell",
+        "gloss": "c1700–c1900: Warfare and British society in the eighteenth and nineteenth centuries — 1. The nature of warfare: Continuity & change: the composition of the army the decline of the cavalry; Impact on warfare of changes in weaponry rifles & bullets & the development of field guns & heavy artillery; impact on warfare of industrialisationsteam- powered transport & the mass production of weapons | 2. The experience of war: Recruitment & training of combatants Cardwell’s army reforms & professionalisation; Impact of war on civilians recruitment & requisitioning; impact on popular attitudes of the growth of newspaper reporting & photography in the nineteenth century, exemplified in the Crimean & Boer Wars | 3. Case studies: The Battle of Waterloo 1815: reasons for its outcome; Duke of Wellington; The Battle of Balaclava 1854: reasons for its outcome; Lord Raglan",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "3.1 The nature of warfare",
+            "dateChip": "c1700–c1900",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Industrialisation",
+            "q2Chain": "Industrialisation & → Rifles, Bullets & → Rifled Field Guns &",
+            "gloss": "1. The nature of warfare: Continuity & change: the composition of the army the decline of the cavalry; Impact on warfare of changes in weaponry rifles & bullets & the development of field guns & heavy artillery; impact on warfare of industrialisationsteam- powered transport & the mass production of weapons",
+            "children": [
+              {
+                "id": "kt3_1_l9a",
+                "tier": 3,
+                "label": "Industrialisation & the Mass",
+                "dateChip": "1750–1860",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Industrialisation",
+                "gloss": "Industrialisation introduced steam-driven machinery at Woolwich and Enfield for the mass production of weapons with identical parts, while Henry Bessemer’s 1856 process forged stronger cast steel. Spiral-grooved rifles teamed with hollow Minié bullets doubled range accurately to 600 yards, while 1860s brass cartridges and breech-loading Snider-Enfields let prone infantry shoot cleanly in rain.",
+                "children": [
+                  {
+                    "id": "kt3_1_l9a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Industrialisation & the Mass Production of",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "industrialisation",
+                    "gloss": "Steam Lathes & Bessemer Steel, standardising interchangeable gun parts. Replaced slow hand-forging with identical precision barrels poured cheaply from blast furnaces.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9a_c1_t1",
+                        "tier": 5,
+                        "label": "industrialisation: Steam Lathes & Bessemer",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "industrialisation",
+                        "gloss": "industrialisation: Steam Lathes & Bessemer"
+                      },
+                      {
+                        "id": "kt3_1_l9a_c1_t2",
+                        "tier": 5,
+                        "label": "mass production of weapons: Replaced slow",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "mass production of weapons",
+                        "gloss": "mass production of weapons: Replaced slow"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_l9a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Rifles, Bullets & Breech-Loading Rapid Fire",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "rifles",
+                    "gloss": "Minié Conical Bullet & Brass Cartridges, tripling lethal infantry range. Put 600-yard pinpoint accuracy and six-round-a-minute breech speed in ordinary soldiers’ hands.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9a_c2_t1",
+                        "tier": 5,
+                        "label": "rifles: Minié Conical Bullet & Brass",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "rifles",
+                        "gloss": "rifles: Minié Conical Bullet & Brass"
+                      },
+                      {
+                        "id": "kt3_1_l9a_c2_t2",
+                        "tier": 5,
+                        "label": "bullets: Put 600-yard pinpoint accuracy and",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "bullets",
+                        "gloss": "bullets: Put 600-yard pinpoint accuracy and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_l9b",
+                "tier": 3,
+                "label": "Rifled Field Guns & Heavy Artillery",
+                "dateChip": "1855–1900",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Industrialisation",
+                "gloss": "Cast steel barrels, rifled bores, breech-loading mechanisms like William Armstrong’s 1855 gun, recoil buffers, and explosive shells extended heavy artillery range from under a mile to ten kilometres. Steamships carried reinforcements to Crimea in two weeks regardless of headwinds, while railways like the 1855 Grand Crimean Central Railway hauled heavy siege artillery and winter rations rapidly inland. Although cavalry lasted in small numbers for reconnaissance and colonial charges, longer-range Minié rifles, breech-loaders, heavy artillery, and Maxim machine guns caused the decline of the cavalry as battle winners.",
+                "children": [
+                  {
+                    "id": "kt3_1_l9b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Rifled Field Guns & Heavy Artillery",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "field guns",
+                    "gloss": "Rifled Steel Barrels & Smokeless Powder, firing explosive shells miles unseen. Turned close-range solid cannonballs into indirect ten-kilometre explosive bombardments.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9b_c1_t1",
+                        "tier": 5,
+                        "label": "field guns: Rifled Steel Barrels &",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "field guns",
+                        "gloss": "field guns: Rifled Steel Barrels &"
+                      },
+                      {
+                        "id": "kt3_1_l9b_c1_t2",
+                        "tier": 5,
+                        "label": "heavy artillery: Turned close-range solid",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "heavy artillery",
+                        "gloss": "heavy artillery: Turned close-range solid"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_l9b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Steam-Powered Transport & Industrial Supply",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "steam-powered transport",
+                    "gloss": "Steamships & Military Railways, pouring troops and munitions rapidly overland. Cut ocean supply voyages from months to weeks and hauled heavy shells straight to front camps.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9b_c2_t1",
+                        "tier": 5,
+                        "label": "steam-powered transport: Steamships &",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "steam-powered transport",
+                        "gloss": "steam-powered transport: Steamships &"
+                      },
+                      {
+                        "id": "kt3_1_l9b_c2_t2",
+                        "tier": 5,
+                        "label": "Balaclava railway: Cut ocean supply voyages",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "steam-powered transport",
+                        "gloss": "Balaclava railway: Cut ocean supply voyages"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_l9b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Composition Shift & the Decline of the",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "continuity & change",
+                    "gloss": "Rifled Firepower & Maxim Guns, making mounted horse charges suicidal. Shrunk horsemen from decisive battle winners into vulnerable scouts dismounting to fight.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9b_c3_t1",
+                        "tier": 5,
+                        "label": "continuity & change: Rifled Firepower &",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "continuity & change",
+                        "gloss": "continuity & change: Rifled Firepower &"
+                      },
+                      {
+                        "id": "kt3_1_l9b_c3_t2",
+                        "tier": 5,
+                        "label": "composition of the army: Shrunk horsemen",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "composition of the army",
+                        "gloss": "composition of the army: Shrunk horsemen"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "3.2 The experience of war",
+            "dateChip": "c1700–c1900",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Cardwell’s army reforms",
+            "q2Chain": "Volunteer Recruitment → Cardwell’s Army Reform → Impact on Civilians",
+            "gloss": "2. The experience of war: Recruitment & training of combatants Cardwell’s army reforms & professionalisation; Impact of war on civilians recruitment & requisitioning; impact on popular attitudes of the growth of newspaper reporting & photography in the nineteenth century, exemplified in the Crimean & Boer Wars",
+            "children": [
+              {
+                "id": "kt3_2_l10a",
+                "tier": 3,
+                "label": "Volunteer Recruitment, Harsh",
+                "dateChip": "1700–1868",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Cardwell’s army reforms",
+                "gloss": "Before 1870, poor soldiers tricked into taking the King’s Shilling signed up for twenty-one years on low pay under brutal flogging, while untrained aristocrats bought senior officer commissions with cash. Cardwell’s army reforms abolished peacetime flogging (1868) and purchase of commissions (1871), cut enlistment to six years active plus six in reserve, and tied twin battalions to county depots.",
+                "children": [
+                  {
+                    "id": "kt3_2_l10a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Volunteer Recruitment, Harsh Discipline &",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "recruitment",
+                    "gloss": "Crimean Humiliation & Indian Mutiny, exposing poorly run amateur command. Kept redcoat conditions miserable while letting wealthy dukes buy officer ranks outright.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10a_c1_t1",
+                        "tier": 5,
+                        "label": "pre-Cardwell recruitment: Crimean",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "recruitment",
+                        "gloss": "pre-Cardwell recruitment: Crimean"
+                      },
+                      {
+                        "id": "kt3_2_l10a_c1_t2",
+                        "tier": 5,
+                        "label": "purchase of commissions: Kept redcoat",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "recruitment",
+                        "gloss": "purchase of commissions: Kept redcoat"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_l10a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Cardwell’s Army Reforms &",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Cardwell’s army reforms",
+                    "gloss": "1870 Enlistment & 1871 Purchase Abolition, building trained county reserves. Made soldiering respectable, ended bought promotions, and linked regiments to local county depots.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10a_c2_t1",
+                        "tier": 5,
+                        "label": "Cardwell’s army reforms: 1870 Enlistment &",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Cardwell’s army reforms",
+                        "gloss": "Cardwell’s army reforms: 1870 Enlistment &"
+                      },
+                      {
+                        "id": "kt3_2_l10a_c2_t2",
+                        "tier": 5,
+                        "label": "professionalisation: Made soldiering",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "professionalisation",
+                        "gloss": "professionalisation: Made soldiering"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_l10b",
+                "tier": 3,
+                "label": "Impact on Civilians: Indirect Tax &",
+                "dateChip": "1700–1900",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Cardwell’s army reforms",
+                "gloss": "Apart from Jacobite clashes ending at Culloden (1746), Britain escaped battles on home soil; civilians felt war mainly through William Pitt’s 1799 Income Tax, Napoleonic militia ballots, and war-industry wages. Times reporter William Howard Russell telegraphed uncensored horrors of starving, cold troops from Crimea, sparking fury that forced Prime Minister Aberdeen out and backed Florence Nightingale’s nurses, while Fenton’s photos omitted dead bodies. Mass-market penny papers like the Daily Mail first stoked loud pro-war jingoism over Mafeking’s relief (1900), yet Emily Hobhouse’s stark camp testimonies and photos horrified voters over 28,000 dead Boer civilians.",
+                "children": [
+                  {
+                    "id": "kt3_2_l10b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Impact on Civilians: Indirect Tax &",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "requisitioning",
+                    "gloss": "1799 Income Tax & Militia Ballots, keeping French fighting mostly off British shores. Spared mainland homes direct battle plunder while introducing Income Tax and French invasion alerts.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10b_c1_t1",
+                        "tier": 5,
+                        "label": "impact on civilians: 1799 Income Tax &",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "requisitioning",
+                        "gloss": "impact on civilians: 1799 Income Tax &"
+                      },
+                      {
+                        "id": "kt3_2_l10b_c1_t2",
+                        "tier": 5,
+                        "label": "recruitment: Spared mainland homes direct",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "requisitioning",
+                        "gloss": "recruitment: Spared mainland homes direct"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_l10b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Crimean War Reporting & Roger Fenton’s",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "newspaper reporting",
+                    "gloss": "Electric Telegraph & Newspapers, exposing frozen, neglected troops at home. Forced ministers to resign by showing middle-class readers raw failure behind heroic victories.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10b_c2_t1",
+                        "tier": 5,
+                        "label": "newspaper reporting: Electric Telegraph &",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Crimean War Reporting & Roger Fenton’s Camera",
+                        "gloss": "newspaper reporting: Electric Telegraph &"
+                      },
+                      {
+                        "id": "kt3_2_l10b_c2_t2",
+                        "tier": 5,
+                        "label": "photography: Forced ministers to resign by",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Crimean War Reporting & Roger Fenton’s Camera",
+                        "gloss": "photography: Forced ministers to resign by"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_l10b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Jingoism to Shock: Newspaper Reporting in",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Boer War",
+                    "gloss": "Mass Penny Newspapers & Kodak Cameras, shifting patriotism into moral shame. Whipped up street jingoism at outbreak before exposing British concentration camp deaths.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10b_c3_t1",
+                        "tier": 5,
+                        "label": "Boer War: Mass Penny Newspapers & Kodak",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Jingoism to Shock: Newspaper Reporting in the Boer War",
+                        "gloss": "Boer War: Mass Penny Newspapers & Kodak"
+                      },
+                      {
+                        "id": "kt3_2_l10b_c3_t2",
+                        "tier": 5,
+                        "label": "popular attitudes: Whipped up street",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Jingoism to Shock: Newspaper Reporting in the Boer War",
+                        "gloss": "popular attitudes: Whipped up street"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 Case studies",
+            "dateChip": "18 June 1815",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Battle of Waterloo (1815)",
+            "q2Chain": "Wellington’s Ridge & → Hougoumont, Artillery → Infantry Squares Shatt",
+            "gloss": "3. Case studies: The Battle of Waterloo 1815: reasons for its outcome; Duke of Wellington; The Battle of Balaclava 1854: reasons for its outcome; Lord Raglan",
+            "children": [
+              {
+                "id": "kt3_3_l11",
+                "tier": 3,
+                "label": "The Battle of Waterloo",
+                "dateChip": "11:30am, 18 June 1815",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Waterloo (1815)",
+                "gloss": "Heavy night rain delayed Napoleon’s artillery start until 11:30am, while Duke of Wellington hid his 68,000 Allied troops safely behind the Mont-Saint-Jean reverse slope out of direct cannon view. Mistaking British stretcher evacuations for retreat, Marshal Ney hurled twelve unsupported waves of heavy French cavalry uphill—which horses refused to pierce against four-deep Brown Bess infantry squares bristling with bayonets. Wellington’s reverse-slope tactics and calm stamina held Napoleon off long enough for Blücher’s 48,000 Prussians to trap the French—ending Napoleon’s rule at the price of ~50,000 casualties.",
+                "children": [
+                  {
+                    "id": "kt3_3_l11_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Wellington’s Ridge & Delay by Heavy Rain",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Duke of Wellington",
+                    "gloss": "Sodden Clay Soil & Reverse Slope, hiding Wellington’s redcoats from French guns. Bought crucial daylight hours for Field Marshal Blücher’s Prussian army to march across.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l11_c1_t1",
+                        "tier": 5,
+                        "label": "Battle of Waterloo: Sodden Clay Soil &",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Duke of Wellington",
+                        "gloss": "Battle of Waterloo: Sodden Clay Soil &"
+                      },
+                      {
+                        "id": "kt3_3_l11_c1_t2",
+                        "tier": 5,
+                        "label": "Duke of Wellington: Bought crucial daylight",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Duke of Wellington",
+                        "gloss": "Duke of Wellington: Bought crucial daylight"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l11_c2",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Infantry Squares Shatter Marshal Ney’s",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "infantry squares",
+                    "gloss": "Hollow 20-Square Formation, repelling twelve French massed cavalry waves. Left French cavalry milling harmlessly round steel squares without infantry or artillery backup.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l11_c2_t1",
+                        "tier": 5,
+                        "label": "infantry squares: Hollow 20-Square Formation",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "infantry squares",
+                        "gloss": "infantry squares: Hollow 20-Square Formation"
+                      },
+                      {
+                        "id": "kt3_3_l11_c2_t2",
+                        "tier": 5,
+                        "label": "bayonet: Left French cavalry milling",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "infantry squares",
+                        "gloss": "bayonet: Left French cavalry milling"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l11_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Wellington’s Verdict, Cost & Waterloo’s",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "reasons for its outcome",
+                    "gloss": "50,000 Total Casualties & Exile to St Helena, ending Napoleonic Wars. Sent Napoleon permanently into exile while proving calm defensive tactics beat reckless French columns.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l11_c3_t1",
+                        "tier": 5,
+                        "label": "reasons for outcome: 50",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "reasons for its outcome",
+                        "gloss": "reasons for outcome: 50"
+                      },
+                      {
+                        "id": "kt3_3_l11_c3_t2",
+                        "tier": 5,
+                        "label": "Waterloo casualties: Sent Napoleon",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "reasons for its outcome",
+                        "gloss": "Waterloo casualties: Sent Napoleon"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_l12",
+                "tier": 3,
+                "label": "The Battle of Balaclava",
+                "dateChip": "Autumn 1854",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Balaclava (1854)",
+                "gloss": "Balaclava was the vital supply port feeding Britain’s siege of Sevastopol, while Commander Lord Raglan sat 600 feet high on Sapouné Ridge seeing both valleys clearly—unlike cavalry chiefs down in flat dips. Watching Russians drag off British guns atop Causeway Heights, Raglan sent a vague ink order with hostile Captain Nolan to Lucan, who hated brother-in-law Cardigan and ordered him down North Valley instead. Tactically Balaclava was a bloody stalemate—Allies saved Balaclava docks, yet Russia kept Causeway Heights and guns—exposing how purchased commissions and poor orders caused tragic loss.",
+                "children": [
+                  {
+                    "id": "kt3_3_l12_c1",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Supply Port Danger & Lord Raglan’s Divided",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Balaclava",
+                    "gloss": "Russian Raid on Balaclava Port, catching weakly fortified Turkish redoubts. Endangered Britain’s vital supply dock while splitting Raglan on high cliffs far above the valley.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l12_c1_t1",
+                        "tier": 5,
+                        "label": "Battle of Balaclava: Russian Raid on",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Balaclava",
+                        "gloss": "Battle of Balaclava: Russian Raid on"
+                      },
+                      {
+                        "id": "kt3_3_l12_c1_t2",
+                        "tier": 5,
+                        "label": "Lord Raglan: Endangered Britain’s vital",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Lord Raglan",
+                        "gloss": "Lord Raglan: Endangered Britain’s vital"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l12_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Lord Raglan’s Ambiguous Order & Rival",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Lord Raglan",
+                    "gloss": "Vague Cliff-Top Command & Personal Feuds, pointing riders toward the wrong guns. Sent 670 Light Horsemen galloping down the wrong death valley instead of Causeway Heights.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l12_c2_t1",
+                        "tier": 5,
+                        "label": "Lord Raglan: Vague Cliff-Top Command &",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Lord Raglan",
+                        "gloss": "Lord Raglan: Vague Cliff-Top Command &"
+                      },
+                      {
+                        "id": "kt3_3_l12_c2_t2",
+                        "tier": 5,
+                        "label": "Captain Nolan: Sent 670 Light Horsemen",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Lord Raglan",
+                        "gloss": "Captain Nolan: Sent 670 Light Horsemen"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l12_c3",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Outcome, Blame & Impact on Reform and",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "Battle of Balaclava",
+                    "gloss": "Press Outrage & Draw Verdict, exposing aristocratic purchase failure to Parliament. Saved Balaclava port tactically while discrediting commission-buying in British public eyes.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l12_c3_t1",
+                        "tier": 5,
+                        "label": "reasons for outcome: Press Outrage & Draw",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Battle of Balaclava",
+                        "gloss": "reasons for outcome: Press Outrage & Draw"
+                      },
+                      {
+                        "id": "kt3_3_l12_c3_t2",
+                        "tier": 5,
+                        "label": "stalemate: Saved Balaclava port tactically",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Battle of Balaclava",
+                        "gloss": "stalemate: Saved Balaclava port tactically"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#1d4ed8",
+        "label": "KT4: Modern (c1900–present)",
+        "dateChip": "c1900–present",
+        "lessonIndex": 12,
+        "stageIndex": 0,
+        "searchTerm": "Somme",
+        "gloss": "c1900–present: Warfare and British society in the modern era — 1. The nature of warfare: Continuity & change: the composition of the army the growth of a logistics corps & specialised bomb disposal units; Impact on warfare of developments in weaponry, transport & surveillance machine guns, tanks, chemical & nuclear weapons, the use of radar & aircraft; impact of computerised high-tech warfare; increasing use of motor & air transport & aerial support; Dealing with guerrilla warfare in the twenty-first century | 2. The experience of war: Recruitment & training of combatants introducing conscription, national service, the recruitment of women & the development of a professional army; Impact of war on civilians recruitment & the organisation of a Home Front during the First & Second World Wars & fear of nuclear war post-1945; Attitudes to Conscientious Objectors; influence of war reporting in the period on attitudesincreased concern for casualties; Government use of censorship & propaganda in wartime | 3. Case studies: The Western Front during the First World War & the Battle of the Somme 1916: the nature of trench warfare & war of attrition; Causes of outcome of the Somme; role of General Haig; The Iraq War 2003: reasons for its outcome; use of high-tech weaponry & surveillance techniques",
+        "children": [
+          {
+            "id": "kt4_1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "4.1 The nature of warfare",
+            "dateChip": "c1900–present",
+            "lessonIndex": 12,
+            "stageIndex": 0,
+            "searchTerm": "Logistics corps",
+            "q2Chain": "Machine Guns, Tanks → Logistics Corps, Motor → Radar, Jet Aircraft &",
+            "gloss": "1. The nature of warfare: Continuity & change: the composition of the army the growth of a logistics corps & specialised bomb disposal units; Impact on warfare of developments in weaponry, transport & surveillance machine guns, tanks, chemical & nuclear weapons, the use of radar & aircraft; impact of computerised high-tech warfare; increasing use of motor & air transport & aerial support; Dealing with guerrilla warfare in the twenty-first century",
+            "children": [
+              {
+                "id": "kt4_1_l13a",
+                "tier": 3,
+                "label": "Machine Guns, Tanks, Chemical Weapons",
+                "dateChip": "1914–1945",
+                "lessonIndex": 12,
+                "stageIndex": 0,
+                "searchTerm": "Logistics corps",
+                "gloss": "Vickers machine guns caused stalemate in 1914; armies responded with deadly chemical weapons (chlorine and mustard gas), caterpillar-tracked tanks crushing wire, and aircraft spotting artillery before bombing. Modern mechanised units needed constant fuel, shells, and food moved via motor and air transport by massive logistics corps, while Blitz bombs and later IEDs created specialised bomb disposal units.",
+                "children": [
+                  {
+                    "id": "kt4_1_l13a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Machine Guns, Tanks, Chemical Weapons &",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "machine gun",
+                    "gloss": "1914–18 Industrial Deadlock, turning to gas, tanks, and warplanes. Replaced slow trench stalemate with combined armoured tanks, aircraft reconnaissance, and lethal chemistry.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13a_c1_t1",
+                        "tier": 5,
+                        "label": "machine guns: 1914–18 Industrial Deadlock",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "machine gun",
+                        "gloss": "machine guns: 1914–18 Industrial Deadlock"
+                      },
+                      {
+                        "id": "kt4_1_l13a_c1_t2",
+                        "tier": 5,
+                        "label": "tanks: Replaced slow trench stalemate with",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "chemical weapons",
+                        "gloss": "tanks: Replaced slow trench stalemate with"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_l13a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Logistics Corps, Motor Transport & Bomb",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "composition of the army",
+                    "gloss": "Millions of Tons of Shells & Unexploded Bombs, demanding specialist support branches. Put more uniformed personnel behind steering wheels, supply depots, and bomb probes than rifles.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13a_c2_t1",
+                        "tier": 5,
+                        "label": "composition of the army: Millions of Tons",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "composition of the army",
+                        "gloss": "composition of the army: Millions of Tons"
+                      },
+                      {
+                        "id": "kt4_1_l13a_c2_t2",
+                        "tier": 5,
+                        "label": "logistics corps: Put more uniformed",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "logistics corps",
+                        "gloss": "logistics corps: Put more uniformed"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_l13b",
+                "tier": 3,
+                "label": "Radar, Jet Aircraft & Nuclear Weapons",
+                "dateChip": "1935–1990",
+                "lessonIndex": 12,
+                "stageIndex": 2,
+                "searchTerm": "Logistics corps",
+                "gloss": "Robert Watson-Watt’s Chain Home radar warned RAF fighters of incoming German bombers in 1940, while 1945 nuclear weapons created Cold War deterrence where superpowers feared mutual nuclear ruin. Computerised high-tech warfare linked GPS satellites, radar-evading Stealth bombers, laser-guided precision missiles, night vision, and unmanned drones providing 24-hour surveillance and accurate strikes. Dealing with guerrilla warfare in the twenty-first century proved hard because insurgents blended into crowded civilians without uniforms, planted cheap homemade IEDs, and used internet propaganda.",
+                "children": [
+                  {
+                    "id": "kt4_1_l13b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Radar, Jet Aircraft & Nuclear Weapons",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "radar",
+                    "gloss": "1935 Chain Home Radar & 1945 Atomic Bombs, ending old mass-battle assumptions. Replaced human skyline spotters with radio waves and hung city-wiping warheads over politics.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13b_c1_t1",
+                        "tier": 5,
+                        "label": "radar: 1935 Chain Home Radar & 1945 Atomic",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "radar",
+                        "gloss": "radar: 1935 Chain Home Radar & 1945 Atomic"
+                      },
+                      {
+                        "id": "kt4_1_l13b_c1_t2",
+                        "tier": 5,
+                        "label": "aircraft: Replaced human skyline spotters",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "nuclear weapons",
+                        "gloss": "aircraft: Replaced human skyline spotters"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_l13b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Computerised High-Tech Warfare & Unmanned",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "computerised high-tech warfare",
+                    "gloss": "GPS Satellites, Microchips & Drones, cutting friendly losses cleanly. Replaced blind carpet-bombing with laser-guided bombs and remote pilotless Reaper surveillance.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13b_c2_t1",
+                        "tier": 5,
+                        "label": "computerised high-tech warfare: GPS",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "computerised high-tech warfare",
+                        "gloss": "computerised high-tech warfare: GPS"
+                      },
+                      {
+                        "id": "kt4_1_l13b_c2_t2",
+                        "tier": 5,
+                        "label": "satellites: Replaced blind carpet-bombing",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "computerised high-tech warfare",
+                        "gloss": "satellites: Replaced blind carpet-bombing"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_l13b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Limits of Tech: Dealing With 21st-Century",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "guerrilla warfare",
+                    "gloss": "Post-Invasion Insurgencies & IEDs, blunting high-tech edge in urban streets. Forced armies back onto foot patrols, local trust-building, and bomb-disposal robotics.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13b_c3_t1",
+                        "tier": 5,
+                        "label": "guerrilla warfare: Post-Invasion",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "Limits of Tech: Dealing With 21st-Century Guerrilla Warfare",
+                        "gloss": "guerrilla warfare: Post-Invasion"
+                      },
+                      {
+                        "id": "kt4_1_l13b_c3_t2",
+                        "tier": 5,
+                        "label": "twenty-first century: Forced armies back",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "Limits of Tech: Dealing With 21st-Century Guerrilla Warfare",
+                        "gloss": "twenty-first century: Forced armies back"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "4.2 The experience of war",
+            "dateChip": "c1900–present",
+            "lessonIndex": 13,
+            "stageIndex": 0,
+            "searchTerm": "Conscription",
+            "q2Chain": "Conscription, National → The Recruitment of → Conscientious Objector",
+            "gloss": "2. The experience of war: Recruitment & training of combatants introducing conscription, national service, the recruitment of women & the development of a professional army; Impact of war on civilians recruitment & the organisation of a Home Front during the First & Second World Wars & fear of nuclear war post-1945; Attitudes to Conscientious Objectors; influence of war reporting in the period on attitudesincreased concern for casualties; Government use of censorship & propaganda in wartime",
+            "children": [
+              {
+                "id": "kt4_2_l14a",
+                "tier": 3,
+                "label": "Conscription, National Service & Back",
+                "dateChip": "1914–present",
+                "lessonIndex": 13,
+                "stageIndex": 0,
+                "searchTerm": "Conscription",
+                "gloss": "When 1914 volunteers fell short of massive WWI losses, Britain passed Military Service Acts introducing conscription in 1916 and again in 1939, kept peacetime national service (1948–60), then moved to a smaller professional army. In WWI women worked munitions and WAAC logistics behind lines; in WWII ~640,000 women joined uniformed services (ATS/WAAF/WRNS), before Britain lifted bans on women serving in front-line combat in 2016–18.",
+                "children": [
+                  {
+                    "id": "kt4_2_l14a_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Conscription, National Service & Back to a",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "introducing conscription",
+                    "gloss": "Colossal WWI Losses, launching peacetime & wartime conscription. Swung Britain from voluntary Pals battalions through compulsory drafts before returning to full-time volunteers.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14a_c1_t1",
+                        "tier": 5,
+                        "label": "introducing conscription: Colossal WWI",
+                        "lessonIndex": 13,
+                        "stageIndex": 0,
+                        "searchTerm": "introducing conscription",
+                        "gloss": "introducing conscription: Colossal WWI"
+                      },
+                      {
+                        "id": "kt4_2_l14a_c1_t2",
+                        "tier": 5,
+                        "label": "national service: Swung Britain from",
+                        "lessonIndex": 13,
+                        "stageIndex": 0,
+                        "searchTerm": "national service",
+                        "gloss": "national service: Swung Britain from"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_l14a_c2",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "The Recruitment of Women in War & Combat",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "recruitment of women",
+                    "gloss": "Male Frontline Shortages, opening non-combat corps before full 2018 equality. Grew from factory shell-makers and auxiliary drivers into front-line pilots and infantry.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14a_c2_t1",
+                        "tier": 5,
+                        "label": "recruitment of women: Male Frontline",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "recruitment of women",
+                        "gloss": "recruitment of women: Male Frontline"
+                      },
+                      {
+                        "id": "kt4_2_l14a_c2_t2",
+                        "tier": 5,
+                        "label": "ATS/WAAF/WRNS: Grew from factory",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "recruitment of women",
+                        "gloss": "ATS/WAAF/WRNS: Grew from factory"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_l14b",
+                "tier": 3,
+                "label": "Conscientious Objectors: Changing",
+                "dateChip": "1916–1945",
+                "lessonIndex": 13,
+                "stageIndex": 2,
+                "searchTerm": "Conscription",
+                "gloss": "In WWI ~16,500 Conscientious Objectors faced harsh tribunal mocking, white feathers of cowardice, and Dartmoor/prison torture; by WWII ~60,000 were treated more calmly and given vital farm, ambulance, or hospital work. During the First and Second World Wars, DORA and total mobilisation brought rationing, blackout, evacuation, and city bombings on the Home Front, followed post-1945 by deep fear of nuclear war and CND protests. In WWI and WWII heavy censorship and Ministry of Information propaganda kept morale firm; since 1960s television and live digital reporting, instant casualty images sparked increased concern for casualties and massive protests like 2003 Iraq.",
+                "children": [
+                  {
+                    "id": "kt4_2_l14b_c1",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Conscientious Objectors: Changing Public &",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "Attitudes to Conscientious Objectors",
+                    "gloss": "White Feathers & 1916 Prison Brutality vs Fairer WWII Tribunals. Shifted from vicious WWI street scorn and brutal jailings to respectful WWII civilian work options.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14b_c1_t1",
+                        "tier": 5,
+                        "label": "Attitudes to Conscientious Objectors: White",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "Attitudes to Conscientious Objectors",
+                        "gloss": "Attitudes to Conscientious Objectors: White"
+                      },
+                      {
+                        "id": "kt4_2_l14b_c1_t2",
+                        "tier": 5,
+                        "label": "white feathers: Shifted from vicious WWI",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "Attitudes to Conscientious Objectors",
+                        "gloss": "white feathers: Shifted from vicious WWI"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_l14b_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Organising Home Fronts & Cold War Fear of",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "fear of nuclear war post-1945",
+                    "gloss": "Zeppelins, Blitz Rationing & 1950s H-Bombs, turning whole kitchens into front lines. Subjected civilian menus, windows, and factories to state law before hanging nuclear extinction over cities.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14b_c2_t1",
+                        "tier": 5,
+                        "label": "Home Front: Zeppelins",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "fear of nuclear war post-1945",
+                        "gloss": "Home Front: Zeppelins"
+                      },
+                      {
+                        "id": "kt4_2_l14b_c2_t2",
+                        "tier": 5,
+                        "label": "First & Second World Wars: Subjected",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "fear of nuclear war post-1945",
+                        "gloss": "First & Second World Wars: Subjected"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_l14b_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Propaganda, Censorship & Modern War",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "influence of war reporting",
+                    "gloss": "Satellite Television & Iraq Protests, curbing state secrecy. Moved from tight WWI/WWII state censorship toward instant live television showing body-bags and protests.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14b_c3_t1",
+                        "tier": 5,
+                        "label": "war reporting: Satellite Television & Iraq",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "influence of war reporting",
+                        "gloss": "war reporting: Satellite Television & Iraq"
+                      },
+                      {
+                        "id": "kt4_2_l14b_c3_t2",
+                        "tier": 5,
+                        "label": "increased concern for casualties: Moved",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "increased concern for casualties",
+                        "gloss": "increased concern for casualties: Moved"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "4.3 Case studies",
+            "dateChip": "July–Nov 1916",
+            "lessonIndex": 14,
+            "stageIndex": 0,
+            "searchTerm": "Western Front",
+            "q2Chain": "The Western Front → Why the Week-Long → Adapting Mid-Battle",
+            "gloss": "3. Case studies: The Western Front during the First World War & the Battle of the Somme 1916: the nature of trench warfare & war of attrition; Causes of outcome of the Somme; role of General Haig; The Iraq War 2003: reasons for its outcome; use of high-tech weaponry & surveillance techniques",
+            "children": [
+              {
+                "id": "kt4_3_l15",
+                "tier": 3,
+                "label": "The Western Front & Battle of the",
+                "dateChip": "1914–June 1916",
+                "lessonIndex": 14,
+                "stageIndex": 0,
+                "searchTerm": "Western Front",
+                "gloss": "Modern machine guns and quick-firing artillery forced armies underground into 400-mile trench lines behind deep wire; after Germany bled France at Verdun, Haig launched the Somme to wear enemy manpower down in a war of attrition. By September 1916 at Flers-Courcelette, British commanders timed deadly \"creeping barrage\" artillery walls just yards ahead of advancing troops and unveiled the world’s first Mark I tanks. Local mourning over wiped-out Pals streets ended regional town battalions forever, cinema crowds wept watching The Battle of the Somme documentary, and hard Somme lessons underpinned Britain’s decisive 1918 combined-arms victory.",
+                "children": [
+                  {
+                    "id": "kt4_3_l15_c1",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "The Western Front, Trench Warfare & War of",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "Western Front",
+                    "gloss": "Verdun Bleeding Crisis, launching a huge British Somme offensive. Locked opposing millions into zig-zag concrete dugouts behind barbed wire and machine guns.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l15_c1_t1",
+                        "tier": 5,
+                        "label": "Western Front: Verdun Bleeding Crisis",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "Western Front",
+                        "gloss": "Western Front: Verdun Bleeding Crisis"
+                      },
+                      {
+                        "id": "kt4_3_l15_c1_t2",
+                        "tier": 5,
+                        "label": "trench warfare: Locked opposing millions",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "war of attrition",
+                        "gloss": "trench warfare: Locked opposing millions"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l15_c2",
+                    "tier": 4,
+                    "tag": "Civilians",
+                    "label": "Adapting Mid-Battle: Creeping Barrage &",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "creeping barrage",
+                    "gloss": "Day 1 Catastrophe, pushing Rawlinson and Haig to adopt modern tactics. Replaced slow blind walking waves with moving artillery curtains and armoured caterpillar tanks.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l15_c2_t1",
+                        "tier": 5,
+                        "label": "creeping barrage: Day 1 Catastrophe",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "Adapting Mid-Battle: Creeping Barrage & First Tanks",
+                        "gloss": "creeping barrage: Day 1 Catastrophe"
+                      },
+                      {
+                        "id": "kt4_3_l15_c2_t2",
+                        "tier": 5,
+                        "label": "Mark I tanks: Replaced slow blind walking",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "Adapting Mid-Battle: Creeping Barrage & First Tanks",
+                        "gloss": "Mark I tanks: Replaced slow blind walking"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l15_c3",
+                    "tier": 4,
+                    "tag": "Weaponry",
+                    "label": "Home Front Shock & Somme’s Strategic Legacy",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "Somme aftermath",
+                    "gloss": "Pals Lists & Cinematic Film, shattering innocent Edwardian myths. Taught Britain never to bunch hometown Pals again while breeding 1918 combined-arms mastery.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l15_c3_t1",
+                        "tier": 5,
+                        "label": "Somme aftermath: Pals Lists & Cinematic Film",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "Home Front Shock & Somme’s Strategic Legacy",
+                        "gloss": "Somme aftermath: Pals Lists & Cinematic Film"
+                      },
+                      {
+                        "id": "kt4_3_l15_c3_t2",
+                        "tier": 5,
+                        "label": "Pals battalions: Taught Britain never to",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "Home Front Shock & Somme’s Strategic Legacy",
+                        "gloss": "Pals battalions: Taught Britain never to"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_l16",
+                "tier": 3,
+                "label": "The Iraq War",
+                "dateChip": "March 2003",
+                "lessonIndex": 15,
+                "stageIndex": 0,
+                "searchTerm": "Iraq War (2003)",
+                "gloss": "Claiming Saddam Hussein hid Weapons of Mass Destruction, PM Tony Blair sent ~46,000 professional British troops (Operation Telic) to seize southern Basra while US divisions raced to Baghdad. Spy satellites, radar-mapping J-STARS aircraft, and unmanned Predator drones watched Iraqi tank movements around the clock even through blinding desert sandstorms, directing smart strikes in minutes. High-tech weaponry and surveillance swiftly defeated Saddam’s conventional forces in three weeks, yet lacking post-war reconstruction and anti-IED protection dragged Britain into costly urban insurgency and scarred public trust.",
+                "children": [
+                  {
+                    "id": "kt4_3_l16_c1",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Context & Britain’s Operation Telic Into",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "Iraq War",
+                    "gloss": "WMD Claims & UN Split, sending 46,000 British troops into Iraq. Put 46,000 British professionals alongside 250,000 US troops facing Saddam’s larger yet outdated forces.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l16_c1_t1",
+                        "tier": 5,
+                        "label": "Iraq War: WMD Claims & UN Split",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "Context & Britain’s Operation Telic Into Southern Iraq",
+                        "gloss": "Iraq War: WMD Claims & UN Split"
+                      },
+                      {
+                        "id": "kt4_3_l16_c1_t2",
+                        "tier": 5,
+                        "label": "Tony Blair: Put 46",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "Context & Britain’s Operation Telic Into Southern Iraq",
+                        "gloss": "Tony Blair: Put 46"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l16_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Surveillance Satellites, Unmanned Drones &",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "surveillance techniques",
+                    "gloss": "Orbital Spying & Unmanned Drones, guiding troops instantly through sandstorms. Eliminated blind ambush zones so commanders tracked Iraqi tank columns continuously from the sky.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l16_c2_t1",
+                        "tier": 5,
+                        "label": "surveillance techniques: Orbital Spying &",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "surveillance techniques",
+                        "gloss": "surveillance techniques: Orbital Spying &"
+                      },
+                      {
+                        "id": "kt4_3_l16_c2_t2",
+                        "tier": 5,
+                        "label": "satellites: Eliminated blind ambush zones",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "surveillance techniques",
+                        "gloss": "satellites: Eliminated blind ambush zones"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l16_c3",
+                    "tier": 4,
+                    "tag": "Recruitment",
+                    "label": "Iraq 2003 Verdict & Lessons for Modern",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "reasons for its outcome",
+                    "gloss": "2016 Chilcot Inquiry & Light-Patrol Lessons, reshaping future doctrine. Taught Britain that tech wins open battles quickly—yet never solves political reconstruction alone.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l16_c3_t1",
+                        "tier": 5,
+                        "label": "Iraq War outcome: 2016 Chilcot Inquiry &",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "reasons for its outcome",
+                        "gloss": "Iraq War outcome: 2016 Chilcot Inquiry &"
+                      },
+                      {
+                        "id": "kt4_3_l16_c3_t2",
+                        "tier": 5,
+                        "label": "media scrutiny: Taught Britain that tech",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "high-tech weaponry",
+                        "gloss": "media scrutiny: Taught Britain that tech"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "left",
+        "color": "#b91c1c",
+        "label": "KT5: London & WWII (1939–45)",
+        "dateChip": "1939–1945",
+        "lessonIndex": 16,
+        "stageIndex": 0,
+        "searchTerm": "Blitz",
+        "gloss": "Historic Environment: London and the Second World War, 1939–45 — 1. London and the Second World War, 1939–45: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz | 2. Knowledge, selection and use of sources for historical enquiries: Local source types: personal accounts & photographs, local newspapers, local council records; National source types: government records, newspapers, Mass Observation reports, newsreels, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations",
+        "children": [
+          {
+            "id": "kt5_1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "5.1 London and the Second World War",
+            "dateChip": "1939–1940",
+            "lessonIndex": 16,
+            "stageIndex": 0,
+            "searchTerm": "Evacuation",
+            "q2Chain": "National Government & → Port, Industrial Centr → Implementation of",
+            "gloss": "1. London and the Second World War, 1939–45: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz",
+            "children": [
+              {
+                "id": "kt5_1_l17",
+                "tier": 3,
+                "label": "Target London — Capital Role, Docks &",
+                "dateChip": "1939–1940",
+                "lessonIndex": 16,
+                "stageIndex": 0,
+                "searchTerm": "Evacuation",
+                "gloss": "Housing Britain’s Parliament, Whitehall ministries, the Bank of England, and the Royal Family, plus 8.6 million residents, London’s significance as a target lay in breaking British command and civilian morale. Government implementation of plans for evacuation (Operation Pied Piper) moved ~600,000 London children safely away from 1 Sept 1939, though homesickness and the quiet Phoney War brought half back before bombs fell. While 1939 blackouts, barrage balloons, Anderson shelters, and ARP fire squads laid solid foundations, returned evacuees and thin mortar-brick street shelters left poor East End families badly exposed.",
+                "children": [
+                  {
+                    "id": "kt5_1_l17_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "National Government & Target Significance",
+                    "lessonIndex": 16,
+                    "stageIndex": 0,
+                    "searchTerm": "national government",
+                    "gloss": "Outbreak of WWII, placing Britain’s capital on the aerial frontline. Put Whitehall ministries, Buckingham Palace, and London’s huge population squarely in German bomb sights.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l17_c1_t1",
+                        "tier": 5,
+                        "label": "national government: Outbreak of WWII",
+                        "lessonIndex": 16,
+                        "stageIndex": 0,
+                        "searchTerm": "national government",
+                        "gloss": "national government: Outbreak of WWII"
+                      },
+                      {
+                        "id": "kt5_1_l17_c1_t2",
+                        "tier": 5,
+                        "label": "significance as a target: Put Whitehall",
+                        "lessonIndex": 16,
+                        "stageIndex": 0,
+                        "searchTerm": "significance as a target",
+                        "gloss": "significance as a target: Put Whitehall"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l17_c2",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "Implementation of Plans for Evacuation",
+                    "lessonIndex": 16,
+                    "stageIndex": 2,
+                    "searchTerm": "implementation of plans for evacuation",
+                    "gloss": "1 September 1939 Evacuation Start, moving city children safely to rural hosts. Shifted hundreds of thousands out safely before boring quiet months tempted half home again.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l17_c2_t1",
+                        "tier": 5,
+                        "label": "evacuation: 1 September 1939 Evacuation",
+                        "lessonIndex": 16,
+                        "stageIndex": 2,
+                        "searchTerm": "implementation of plans for evacuation",
+                        "gloss": "evacuation: 1 September 1939 Evacuation"
+                      },
+                      {
+                        "id": "kt5_1_l17_c2_t2",
+                        "tier": 5,
+                        "label": "Operation Pied Piper: Shifted hundreds of",
+                        "lessonIndex": 16,
+                        "stageIndex": 2,
+                        "searchTerm": "implementation of plans for evacuation",
+                        "gloss": "Operation Pied Piper: Shifted hundreds of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l17_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "London on the Eve of Black Saturday",
+                    "lessonIndex": 16,
+                    "stageIndex": 4,
+                    "searchTerm": "Brick surface shelters",
+                    "gloss": "Uncertain Patchwork of Surface Shelters, leaving poor East London poorly shielded. Left inner-city docks armed with gas masks and wardens—yet dangerously short of deep safe refuges.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l17_c3_t1",
+                        "tier": 5,
+                        "label": "Brick surface shelters: Uncertain Patchwork",
+                        "lessonIndex": 16,
+                        "stageIndex": 4,
+                        "searchTerm": "London on the Eve of Black Saturday",
+                        "gloss": "Brick surface shelters: Uncertain Patchwork"
+                      },
+                      {
+                        "id": "kt5_1_l17_c3_t2",
+                        "tier": 5,
+                        "label": "blackout: Left inner-city docks armed with",
+                        "lessonIndex": 16,
+                        "stageIndex": 4,
+                        "searchTerm": "London on the Eve of Black Saturday",
+                        "gloss": "blackout: Left inner-city docks armed with"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_l18",
+                "tier": 3,
+                "label": "Nature of Attacks — Black Saturday",
+                "dateChip": "7 September 1940",
+                "lessonIndex": 17,
+                "stageIndex": 0,
+                "searchTerm": "Black Saturday (7 September 1940)",
+                "gloss": "On Black Saturday (7 September 1940), nearly 1,000 German planes hit the East End docks and gasworks in daylight and firelit dark, killing ~436 Londoners and launching 57 straight bombing nights. After the early 1944 Little Blitz, Hitler launched ~2,400 pilotless V1 \"Doodlebug\" flying bombs onto London from June 1944; once their loud buzzing engine stopped mid-air, Londoners had seconds before a one-ton blast hit. Between Sept 1940 and March 1945, attacks killed ~30,000 Londoners, badly wounded 50,000+, destroyed or damaged over a million Greater London buildings—especially in Stepney, Poplar, Bermondsey, and the City.",
+                "children": [
+                  {
+                    "id": "kt5_1_l18_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Black Saturday & Attacks on the East End",
+                    "lessonIndex": 17,
+                    "stageIndex": 0,
+                    "searchTerm": "Black Saturday",
+                    "gloss": "Black Saturday, shifting German focus from RAF airfields onto London. Ignited fifty-seven consecutive nights of heavy raids, killing over 430 on day one.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l18_c1_t1",
+                        "tier": 5,
+                        "label": "Black Saturday: Black Saturday",
+                        "lessonIndex": 17,
+                        "stageIndex": 0,
+                        "searchTerm": "Black Saturday",
+                        "gloss": "Black Saturday: Black Saturday"
+                      },
+                      {
+                        "id": "kt5_1_l18_c1_t2",
+                        "tier": 5,
+                        "label": "docks & industries of the East End: Ignited",
+                        "lessonIndex": 17,
+                        "stageIndex": 0,
+                        "searchTerm": "Black Saturday",
+                        "gloss": "docks & industries of the East End: Ignited"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l18_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "The \"Baby Blitz\" & Unmanned V1 Flying Bombs",
+                    "lessonIndex": 17,
+                    "stageIndex": 2,
+                    "searchTerm": "V1",
+                    "gloss": "June 1944 V1 Launch After D-Day, restarting random daytime terror. Tested exhausted morale again when pilotless pulse-jets buzzed overhead before silence signalled impact.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l18_c2_t1",
+                        "tier": 5,
+                        "label": "V1 rockets: June 1944 V1 Launch After D-Day",
+                        "lessonIndex": 17,
+                        "stageIndex": 2,
+                        "searchTerm": "V1",
+                        "gloss": "V1 rockets: June 1944 V1 Launch After D-Day"
+                      },
+                      {
+                        "id": "kt5_1_l18_c2_t2",
+                        "tier": 5,
+                        "label": "1944–45: Tested exhausted morale again when",
+                        "lessonIndex": 17,
+                        "stageIndex": 2,
+                        "searchTerm": "V1",
+                        "gloss": "1944–45: Tested exhausted morale again when"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l18_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Scale of Attack & Extent of Devastation",
+                    "lessonIndex": 17,
+                    "stageIndex": 4,
+                    "searchTerm": "scale of attack",
+                    "gloss": "Over 30,000 London Deaths, reshaping East End and City streets for decades. Left a million houses ruined and transformed East London’s docks and housing maps permanently.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l18_c3_t1",
+                        "tier": 5,
+                        "label": "scale of attack: Over 30",
+                        "lessonIndex": 17,
+                        "stageIndex": 4,
+                        "searchTerm": "Scale of Attack & Extent of Devastation Across London",
+                        "gloss": "scale of attack: Over 30"
+                      },
+                      {
+                        "id": "kt5_1_l18_c3_t2",
+                        "tier": 5,
+                        "label": "extent of devastation: Left a million",
+                        "lessonIndex": 17,
+                        "stageIndex": 4,
+                        "searchTerm": "Scale of Attack & Extent of Devastation Across London",
+                        "gloss": "extent of devastation: Left a million"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_l19",
+                "tier": 3,
+                "label": "Blitz Shelters & Disasters — The",
+                "dateChip": "Sept–Oct 1940",
+                "lessonIndex": 18,
+                "stageIndex": 0,
+                "searchTerm": "Underground stations",
+                "gloss": "Distrusting leaky brick surface shelters, thousands bought penny platform tickets and refused to leave underground stations like Aldwych, forcing the government to install three-tier bunks, toilets, medical posts, and ticketing—plus indoor steel Morrison shelters in 1941. On 10 September 1940 a German parachute mine struck South Hallsville School near Royal Victoria Docks where 600+ bombed-out families awaited delayed evacuation buses; 77 bodies were recovered (hundreds feared buried), prompting better Rest Centres while press reports were censored. Pressure from Mickey’s Shelter and Tube sit-ins plus shocks at South Hallsville and Bethnal Green forced ministers Herbert Morrison and Ellen Wilkinson to fund deep shelters, bunks, warm Rest Centres, and steel stair barriers.",
+                "children": [
+                  {
+                    "id": "kt5_1_l19_c1",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "Air-Raid Precautions: Londoners Open the",
+                    "lessonIndex": 18,
+                    "stageIndex": 0,
+                    "searchTerm": "underground stations",
+                    "gloss": "Black Saturday Panic & Closed Tubes, sparking mass platform sit-ins. Forced Whitehall ministers to install bunks, chemical toilets, and WVS tea canteens below ground.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l19_c1_t1",
+                        "tier": 5,
+                        "label": "air-raid precautions: Black Saturday Panic",
+                        "lessonIndex": 18,
+                        "stageIndex": 0,
+                        "searchTerm": "underground stations",
+                        "gloss": "air-raid precautions: Black Saturday Panic"
+                      },
+                      {
+                        "id": "kt5_1_l19_c1_t2",
+                        "tier": 5,
+                        "label": "underground stations: Forced Whitehall",
+                        "lessonIndex": 18,
+                        "stageIndex": 0,
+                        "searchTerm": "air-raid precautions",
+                        "gloss": "underground stations: Forced Whitehall"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l19_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "The South Hallsville School Disaster",
+                    "lessonIndex": 18,
+                    "stageIndex": 2,
+                    "searchTerm": "South Hallsville School",
+                    "gloss": "Parachute Mine Strike on Unreinforced School, burying 600+. Exposed broken evacuation transport for bombed families—while official news hid true deaths.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l19_c2_t1",
+                        "tier": 5,
+                        "label": "South Hallsville School: Parachute Mine",
+                        "lessonIndex": 18,
+                        "stageIndex": 2,
+                        "searchTerm": "South Hallsville School",
+                        "gloss": "South Hallsville School: Parachute Mine"
+                      },
+                      {
+                        "id": "kt5_1_l19_c2_t2",
+                        "tier": 5,
+                        "label": "parachute mine: Exposed broken evacuation",
+                        "lessonIndex": 18,
+                        "stageIndex": 2,
+                        "searchTerm": "South Hallsville School",
+                        "gloss": "parachute mine: Exposed broken evacuation"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l19_c3",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "Impact on Shelter Policy & East End",
+                    "lessonIndex": 18,
+                    "stageIndex": 4,
+                    "searchTerm": "air-raid precautions",
+                    "gloss": "Disasters & Grassroots Committees, lifting government shelter standards permanently. Moved civil defence from cheap brick sheds toward healthy deep shelters, Rest Centres, and steel barriers.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l19_c3_t1",
+                        "tier": 5,
+                        "label": "impact of disasters: Disasters & Grassroots",
+                        "lessonIndex": 18,
+                        "stageIndex": 4,
+                        "searchTerm": "air-raid precautions",
+                        "gloss": "impact of disasters: Disasters & Grassroots"
+                      },
+                      {
+                        "id": "kt5_1_l19_c3_t2",
+                        "tier": 5,
+                        "label": "Lord Horder: Moved civil defence from cheap",
+                        "lessonIndex": 18,
+                        "stageIndex": 4,
+                        "searchTerm": "air-raid precautions",
+                        "gloss": "Lord Horder: Moved civil defence from cheap"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_l20",
+                "tier": 3,
+                "label": "Everyday Survival — Work Disruption",
+                "dateChip": "1940–1944",
+                "lessonIndex": 19,
+                "stageIndex": 0,
+                "searchTerm": "Disruption to daily life & work",
+                "gloss": "Bombs flooded Balham Tube, closed bridges, smashed power and gas mains, and forced early-evening business closing; Bank of England branches evacuated to Hampshire, while remaining commuters walked and hitchhiked over glass. After brief 1939 shutdowns, Londoners flocked to cinemas for patriotic films and newsreels, cheered comedies like Noël Coward’s Blithe Spirit and Windmill revues (\"We Never Closed\"), and packed Myra Hess’s National Gallery piano concerts. Though Londoners never broke into mass surrender as pre-war fears predicted, Home Intelligence and Mass Observation reports showed real morale cracks: exhaustion, bitter anger at poor East End shelters, black-market buying, and blackout looting.",
+                "children": [
+                  {
+                    "id": "kt5_1_l20_c1",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Scale of Disruption to Transport",
+                    "lessonIndex": 19,
+                    "stageIndex": 0,
+                    "searchTerm": "disruption to daily life & work",
+                    "gloss": "Shattered Rails, Gas Mains & Balham Crater, turning daily work into obstacle runs. Forced firms to relocate vital banks outside London while clerks hitchhiked past flaming gas mains.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l20_c1_t1",
+                        "tier": 5,
+                        "label": "disruption to daily life & work: Shattered",
+                        "lessonIndex": 19,
+                        "stageIndex": 0,
+                        "searchTerm": "Scale of Disruption to Transport, Businesses & Work",
+                        "gloss": "disruption to daily life & work: Shattered"
+                      },
+                      {
+                        "id": "kt5_1_l20_c1_t2",
+                        "tier": 5,
+                        "label": "Balham crater: Forced firms to relocate",
+                        "lessonIndex": 19,
+                        "stageIndex": 0,
+                        "searchTerm": "Scale of Disruption to Transport, Businesses & Work",
+                        "gloss": "Balham crater: Forced firms to relocate"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l20_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Continuance of Leisure: Cinemas, Theatres &",
+                    "lessonIndex": 19,
+                    "stageIndex": 2,
+                    "searchTerm": "theatre",
+                    "gloss": "Reopening Cinemas & Theatres, offering escape from dark anxieties. Used wartime comedies, Shakespeare, and lunchtime concerts to steady stressed civilian nerves.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l20_c2_t1",
+                        "tier": 5,
+                        "label": "leisure activities: Reopening Cinemas &",
+                        "lessonIndex": 19,
+                        "stageIndex": 2,
+                        "searchTerm": "theatre",
+                        "gloss": "leisure activities: Reopening Cinemas &"
+                      },
+                      {
+                        "id": "kt5_1_l20_c2_t2",
+                        "tier": 5,
+                        "label": "theatre: Used wartime comedies",
+                        "lessonIndex": 19,
+                        "stageIndex": 2,
+                        "searchTerm": "theatre",
+                        "gloss": "theatre: Used wartime comedies"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l20_c3",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Government Concerns About Morale: Myth vs",
+                    "lessonIndex": 19,
+                    "stageIndex": 4,
+                    "searchTerm": "government concerns about morale",
+                    "gloss": "Black Market, Looting & Exhaustion Reports, worrying Whitehall behind public cheer. Exposed genuine cracks in endurance—showing Londoners coped overall yet rarely smiled effortlessly.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l20_c3_t1",
+                        "tier": 5,
+                        "label": "government concerns about morale: Black",
+                        "lessonIndex": 19,
+                        "stageIndex": 4,
+                        "searchTerm": "government concerns about morale",
+                        "gloss": "government concerns about morale: Black"
+                      },
+                      {
+                        "id": "kt5_1_l20_c3_t2",
+                        "tier": 5,
+                        "label": "Blitz Spirit myth: Exposed genuine cracks",
+                        "lessonIndex": 19,
+                        "stageIndex": 4,
+                        "searchTerm": "government concerns about morale",
+                        "gloss": "Blitz Spirit myth: Exposed genuine cracks"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_l21",
+                "tier": 3,
+                "label": "London’s Response — The Royal Family",
+                "dateChip": "1939–1941",
+                "lessonIndex": 20,
+                "stageIndex": 0,
+                "searchTerm": "Cabinet War Rooms",
+                "gloss": "Rejecting secret plans to flee to Canada (sending only princesses safely to Windsor), King George VI and Queen Elizabeth stayed at Buckingham Palace—surviving nine palace bomb hits so Queen Elizabeth said she could \"look the East End in the face.\" To beat German U-boat food shortages, ‘Dig for Victory’ doubled UK allotments toward 2 million—ploughing Victoria Park into allotments and a pig farm, digging Kensington Gardens and the Tower of London moat for potatoes and carrots. Staying Royal Family and Cabinet War Rooms preserved vital authority and symbolic equality of sacrifice, while practical ‘Dig for Victory’ use of parks, moats, and bomb sites saved shipping space and sustained working morale.",
+                "children": [
+                  {
+                    "id": "kt5_1_l21_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Continued Presence of the Royal Family in",
+                    "lessonIndex": 20,
+                    "stageIndex": 0,
+                    "searchTerm": "Royal Family",
+                    "gloss": "Sixth Night Bomb on Buckingham Palace, proving shared danger. Turned East End tour scepticism into warm solidarity once Palace stone shattered too.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l21_c1_t1",
+                        "tier": 5,
+                        "label": "Royal Family: Sixth Night Bomb on",
+                        "lessonIndex": 20,
+                        "stageIndex": 0,
+                        "searchTerm": "Continued Presence of the Royal Family in London",
+                        "gloss": "Royal Family: Sixth Night Bomb on"
+                      },
+                      {
+                        "id": "kt5_1_l21_c1_t2",
+                        "tier": 5,
+                        "label": "Buckingham Palace: Turned East End tour",
+                        "lessonIndex": 20,
+                        "stageIndex": 0,
+                        "searchTerm": "Continued Presence of the Royal Family in London",
+                        "gloss": "Buckingham Palace: Turned East End tour"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l21_c2",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "‘Dig for Victory’: Turning Royal & Public",
+                    "lessonIndex": 20,
+                    "stageIndex": 2,
+                    "searchTerm": "‘Dig for Victory’",
+                    "gloss": "U-Boat Food Blockade, demanding 2 million domestic vegetable allotments. Ploughed historic park lawns, palace flowerbeds, and fortress moats into thriving cabbage patches.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l21_c2_t1",
+                        "tier": 5,
+                        "label": "use of public spaces: U-Boat Food Blockade",
+                        "lessonIndex": 20,
+                        "stageIndex": 2,
+                        "searchTerm": "‘Dig for Victory’",
+                        "gloss": "use of public spaces: U-Boat Food Blockade"
+                      },
+                      {
+                        "id": "kt5_1_l21_c2_t2",
+                        "tier": 5,
+                        "label": "Tower of London moat: Ploughed historic",
+                        "lessonIndex": 20,
+                        "stageIndex": 2,
+                        "searchTerm": "use of public spaces",
+                        "gloss": "Tower of London moat: Ploughed historic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l21_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Judging London’s Official & Grassroots",
+                    "lessonIndex": 20,
+                    "stageIndex": 4,
+                    "searchTerm": "Cabinet War Rooms",
+                    "gloss": "Visible Solidarity & Practical Action, defeating German invasion and blockade goals. United symbolic leadership with gritty everyday calorie production until VE Day celebrations.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l21_c3_t1",
+                        "tier": 5,
+                        "label": "response evaluation: Visible Solidarity &",
+                        "lessonIndex": 20,
+                        "stageIndex": 4,
+                        "searchTerm": "Cabinet War Rooms",
+                        "gloss": "response evaluation: Visible Solidarity &"
+                      },
+                      {
+                        "id": "kt5_1_l21_c3_t2",
+                        "tier": 5,
+                        "label": "symbolism vs practical survival: United",
+                        "lessonIndex": 20,
+                        "stageIndex": 4,
+                        "searchTerm": "Cabinet War Rooms",
+                        "gloss": "symbolism vs practical survival: United"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt5_2",
+            "code": "5.2",
+            "tier": 2,
+            "label": "5.2 Knowledge, selection and use of",
+            "dateChip": "1939–1945",
+            "lessonIndex": 21,
+            "stageIndex": 0,
+            "searchTerm": "Nature & purpose of the Blitz",
+            "q2Chain": "Historical Context → Government Propaganda → Wartime Censorship",
+            "gloss": "2. Knowledge, selection and use of sources for historical enquiries: Local source types: personal accounts & photographs, local newspapers, local council records; National source types: government records, newspapers, Mass Observation reports, newsreels, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations",
+            "children": [
+              {
+                "id": "kt5_2_l22a",
+                "tier": 3,
+                "label": "Historical Context: Nature & Purpose",
+                "dateChip": "1940–1945",
+                "lessonIndex": 21,
+                "stageIndex": 0,
+                "searchTerm": "Nature & purpose of the Blitz",
+                "gloss": "Unable to smash RAF Fighter Command ahead of Operation Sealion invasion, Germany launched the 1940–41 Blitz to wreck East End ports and terrify Londoners into begging for peace—and returned with V1/V2 vengeance bombs in 1944 to punish Britain. Britain’s Ministry of Information shaped attitudes through uplifting \"Carry On London\" posters, staged photos like the calm London milkman walking past rubble, upbeat radio talks, and self-censored cinema newsreels.",
+                "children": [
+                  {
+                    "id": "kt5_2_l22a_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Historical Context: Nature & Purpose of the",
+                    "lessonIndex": 21,
+                    "stageIndex": 0,
+                    "searchTerm": "nature & purpose of the Blitz",
+                    "gloss": "Battle of Britain Stalemate, shifting bombs onto cities to break will. Replaced failing daylight RAF dogfights with city terror designed to force a British surrender.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l22a_c1_t1",
+                        "tier": 5,
+                        "label": "nature & purpose of the Blitz: Battle of",
+                        "lessonIndex": 21,
+                        "stageIndex": 0,
+                        "searchTerm": "Historical Context: Nature & Purpose of the Blitz",
+                        "gloss": "nature & purpose of the Blitz: Battle of"
+                      },
+                      {
+                        "id": "kt5_2_l22a_c1_t2",
+                        "tier": 5,
+                        "label": "Operation Sealion: Replaced failing",
+                        "lessonIndex": 21,
+                        "stageIndex": 0,
+                        "searchTerm": "Historical Context: Nature & Purpose of the Blitz",
+                        "gloss": "Operation Sealion: Replaced failing"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_l22a_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Government Propaganda: Influencing",
+                    "lessonIndex": 21,
+                    "stageIndex": 1,
+                    "searchTerm": "newsreels",
+                    "gloss": "MOI Uplift Campaigns, framing ordinary grit as patriotic duty. Turned bomb survival into catchy slogans, brave milkman photos, and roaring cinema reels.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l22a_c2_t1",
+                        "tier": 5,
+                        "label": "government use of propaganda: MOI Uplift",
+                        "lessonIndex": 21,
+                        "stageIndex": 1,
+                        "searchTerm": "newsreels",
+                        "gloss": "government use of propaganda: MOI Uplift"
+                      },
+                      {
+                        "id": "kt5_2_l22a_c2_t2",
+                        "tier": 5,
+                        "label": "Keep Calm: Turned bomb survival into catchy",
+                        "lessonIndex": 21,
+                        "stageIndex": 1,
+                        "searchTerm": "newsreels",
+                        "gloss": "Keep Calm: Turned bomb survival into catchy"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_2_l22b",
+                "tier": 3,
+                "label": "Wartime Censorship: Hiding Bad News &",
+                "dateChip": "1939–1945",
+                "lessonIndex": 21,
+                "stageIndex": 2,
+                "searchTerm": "Nature & purpose of the Blitz",
+                "gloss": "Instead of clumsy arrests, Britain used voluntary press self-censorship and D-Notices hiding disaster sites like South Hallsville (1940), Bethnal Green (1943), and exact 1944 V2 street coordinates so neither enemy aim nor public morale benefited. Edexcel KT5.2 local sources include personal accounts, photographs, local newspapers, and local council records (LCC damage maps, ARP logs); national sources include government records, national newspapers, Mass Observation reports, newsreels, and memoirs. For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail -> targeted question -> named local/national archive -> concrete evidence expected.",
+                "children": [
+                  {
+                    "id": "kt5_2_l22b_c1",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "Wartime Censorship: Hiding Bad News &",
+                    "lessonIndex": 21,
+                    "stageIndex": 2,
+                    "searchTerm": "censorship",
+                    "gloss": "Voluntary Press Self-Censorship, deleting South Hallsville and V2 locations. Kept German spies blind and hid panicked crushes—yet sometimes backfired into angry rumours.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l22b_c1_t1",
+                        "tier": 5,
+                        "label": "government use of censorship: Voluntary",
+                        "lessonIndex": 21,
+                        "stageIndex": 2,
+                        "searchTerm": "censorship",
+                        "gloss": "government use of censorship: Voluntary"
+                      },
+                      {
+                        "id": "kt5_2_l22b_c1_t2",
+                        "tier": 5,
+                        "label": "self-censorship: Kept German spies blind",
+                        "lessonIndex": 21,
+                        "stageIndex": 2,
+                        "searchTerm": "South Hallsville School",
+                        "gloss": "self-censorship: Kept German spies blind"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_l22b_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Local Source Types vs National Source Types",
+                    "lessonIndex": 21,
+                    "stageIndex": 3,
+                    "searchTerm": "local source types",
+                    "gloss": "Choosing Authentic Local & National Archives cleanly for Q2 Follow-Up. Matched specific local council or street details directly to precise archival files.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l22b_c2_t1",
+                        "tier": 5,
+                        "label": "local source types: Choosing Authentic",
+                        "lessonIndex": 21,
+                        "stageIndex": 3,
+                        "searchTerm": "local source types",
+                        "gloss": "local source types: Choosing Authentic"
+                      },
+                      {
+                        "id": "kt5_2_l22b_c2_t2",
+                        "tier": 5,
+                        "label": "national source types: Matched specific",
+                        "lessonIndex": 21,
+                        "stageIndex": 3,
+                        "searchTerm": "national source types",
+                        "gloss": "national source types: Matched specific"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_l22b_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Mastering Section A Exam Technique: Q1, Q2",
+                    "lessonIndex": 21,
+                    "stageIndex": 4,
+                    "searchTerm": "evaluating strengths & limitations",
+                    "gloss": "Four-Step Q2 Chain & Dual-Source Utility, locking 16/16 marks cleanly. Turns archival knowledge into crystal-clear Content-Context-Provenance paragraphs and airtight 4-row follow-ups.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l22b_c3_t1",
+                        "tier": 5,
+                        "label": "evaluating strengths & limitations",
+                        "lessonIndex": 21,
+                        "stageIndex": 4,
+                        "searchTerm": "Mastering Section A Exam Technique: Q1, Q2(a) & Q2(b)",
+                        "gloss": "evaluating strengths & limitations"
+                      },
+                      {
+                        "id": "kt5_2_l22b_c3_t2",
+                        "tier": 5,
+                        "label": "targeted follow-up questions: Turns",
+                        "lessonIndex": 21,
+                        "stageIndex": 4,
+                        "searchTerm": "Mastering Section A Exam Technique: Q1, Q2(a) & Q2(b)",
+                        "gloss": "targeted follow-up questions: Turns"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

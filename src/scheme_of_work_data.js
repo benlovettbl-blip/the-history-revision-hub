@@ -459,7 +459,7 @@ export const SCHEMES_OF_WORK_DATA = {
         "title": "What powered the Industrial Revolution, and how did a Fareham ironmaster change the world?",
         "enquiryQuestion": "How did Henry Cort’s puddling process at Funtley eliminate foreign import dependency and power industrial Britain?",
         "disciplinaryFocus": "Technological Causation & Strategic Innovation",
-        "sources": "De Loutherbourg (Coalbrookdale by Night, 1801); Henry Cort 1783–84 Patent Drawings (Funtley Ironworks); 1787 Portsmouth Dockyard Naval Trial Records",
+        "sources": "De Loutherbourg (Coalbrookdale by Night, 1801); 1873 Reverberatory Furnace Cutaway & Henry Cort’s 1783–84 Funtley Patents; 1787 Portsmouth Dockyard Naval Trial Records",
         "keyFigure": "Henry Cort",
         "figureRole": "Fareham Ironmaster & Metallurgical Pioneer",
         "vocabulary": [
@@ -5850,6 +5850,858 @@ export const SCHEMES_OF_WORK_DATA = {
           "Answering Paper 2B Question 4 & Launching the Studio"
         ],
         "examFocus": "AQA Paper 2B Q4: Historic Environment Specified Site Essay (16m, 0 SPaG: 2027 Battle of Hastings / 2028 White Tower / 2029 Castle Acre Priory)"
+      }
+    ]
+  },
+  "warfare_british_society": {
+    "unitId": "warfare_british_society",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 1 (Option 12): Warfare and British society, c1250–present & London and the Second World War, 1939–45",
+    "subtitle": "Medieval Longbows & Falkirk/Agincourt, New Model Army & Naseby, Waterloo/Balaclava & Cardwell, Somme, Iraq 2003 & London Blitz (1HI0/12)",
+    "overarchingEnquiry": "How has the nature and experience of warfare in Britain changed from c1250 to the present, and how did Londoners experience the Second World War (1939–45)?",
+    "textbookPdf": "/pdfs/warfare_british_society_textbook_medieval.pdf",
+    "workbookPdf": "/pdfs/warfare_british_society_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500",
+        "enquiryQuestion": "Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Medieval Manuscript Illuminating Royal Siege Operations; Source B: Jean Froissart Describes English Longbows at Crécy (1346); Source C: Excavated Medieval Iron Bodkin Arrowhead",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval Warfare (c1250–c1500)",
+        "vocabulary": [
+          "Composition of the army",
+          "Mounted knight",
+          "Longbow",
+          "Schiltrons",
+          "Bodkin arrowhead",
+          "Gunpowder"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Feudal Recruitment, Training & Impact on Civilians, c1250–c1500",
+        "enquiryQuestion": "How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Medieval Walled Defences of Caernarfon (c1283–1330); Source B: King Edward III Orders Compulsory Sunday Archery (1363); Source C: Northern English Villagers Petition Against Purveyance (1339)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval Warfare (c1250–c1500)",
+        "vocabulary": [
+          "Medieval feudal army",
+          "Feudal duties",
+          "Scutage",
+          "Indentures",
+          "Purveyance",
+          "Army plunder"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Case Study — The Battle of Falkirk (22 July 1298)",
+        "enquiryQuestion": "Why did Edward I’s English army defeat William Wallace’s Scots at the Battle of Falkirk in 1298?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Walter of Guisborough’s Chronicle on Edward’s Strategy (c1300); Source B: Memorial Statue of Guardian William Wallace; Source C: John of Fordun Blames Scottish Noble Treachery (c1380)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval Warfare (c1250–c1500)",
+        "vocabulary": [
+          "Battle of Falkirk (1298)",
+          "William Wallace",
+          "Edward I",
+          "Combined arms",
+          "Stalemate",
+          "Scorched earth"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Case Study — The Battle of Agincourt (25 October 1415)",
+        "enquiryQuestion": "How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: St. Albans Chronicle Depicting Agincourt Longbows & Stakes (c1420); Source B: French Eyewitness Jehan de Waurin on French Overcrowding (c1450); Source C: Memorial Stone on the Narrow Agincourt Battlefield Plain",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval Warfare (c1250–c1500)",
+        "vocabulary": [
+          "Battle of Agincourt (1415)",
+          "Henry V",
+          "Harfleur",
+          "Sharpened stakes",
+          "Chivalry",
+          "Men-at-arms"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700",
+        "enquiryQuestion": "How far did early modern weaponry and the development of a standing army transform English warfare by 1700?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Seventeenth-Century Siege Cannon & Artillery Carriage Woodcut; Source B: Humfrey Barwick Explains Why Muskets Beat Longbows (1594); Source C: King Charles II’s Royal Warrant for the Guards (1661)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern Warfare (c1500–c1700)",
+        "vocabulary": [
+          "Musketeer",
+          "Pikemen",
+          "Dragoons",
+          "Flintlock musket",
+          "Standing army",
+          "Socket bayonet"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Recruitment, Training & the New Model Army (c1500–c1700)",
+        "enquiryQuestion": "Why was Parliament’s New Model Army created in 1645, and how did it change recruitment and training?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: An Agreement of the People — Putney Soldier Demands (1647); Source B: Oliver Cromwell Defends Merit-Based Officers (September 1643); Source C: The Souldiers Pocket Bible Issued to Troops (1643)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern Warfare (c1500–c1700)",
+        "vocabulary": [
+          "New Model Army",
+          "Trained Bands",
+          "Self-Denying Ordinance",
+          "Ironsides",
+          "Promotion on merit",
+          "Putney Debates"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700",
+        "enquiryQuestion": "Why did the English Civil Wars inflict heavier disruption, taxes, and requisitioning on civilians than earlier wars?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Wenceslaus Hollar’s Panorama of London Under Wartime Fortification (1647); Source B: Dorset Clubmen Petition Protesting Both Armies (1645); Source C: Mary Moore, Colchester Civilian Inside the 1648 Siege (1648)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern Warfare (c1500–c1700)",
+        "vocabulary": [
+          "Requisitioning",
+          "Free quarter",
+          "Assessment tax",
+          "Excise tax",
+          "Clubmen",
+          "Billeting"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Case Study — The Battle of Naseby (14 June 1645)",
+        "enquiryQuestion": "Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: State Manuscript Letters — Analogous Evidence of Intercepted Intelligence; Source B: Sir Edward Walker (Royalist) on Hand-to-Hand Combat at Naseby (1645); Source C: Anthony van Dyck’s Triple Portrait of King Charles I",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern Warfare (c1500–c1700)",
+        "vocabulary": [
+          "Battle of Naseby (1645)",
+          "Oliver Cromwell",
+          "Prince Rupert",
+          "Baggage train",
+          "The King’s Cabinet Opened",
+          "Sir Thomas Fairfax"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900",
+        "enquiryQuestion": "How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Engineering Diagram of Hiram Maxim’s Automatic Gun (c1884–1911); Source B: Sir William Howard Russell Reports Rifled Firepower at Balaclava (1854); Source C: British War Office Inquiry on Army Transport in Crimea (1855)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Warfare (c1700–c1900)",
+        "vocabulary": [
+          "Industrialisation",
+          "Mass production of weapons",
+          "Rifles",
+          "Minié bullet",
+          "Heavy artillery",
+          "Decline of the cavalry"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900",
+        "enquiryQuestion": "How did Cardwell’s reforms professionalise the Victorian army, and how did newspaper reporting and photography change public attitudes?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: British Infantry Digging Trenches During the Boer War (c1900); Source B: William Howard Russell Exposed Crimean Winter Neglect (Dec 1854); Source C: House of Commons Debate on Abolishing Commission Purchase (1871)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Warfare (c1700–c1900)",
+        "vocabulary": [
+          "Cardwell’s army reforms",
+          "Professionalisation",
+          "Purchase of commissions",
+          "William Howard Russell",
+          "Roger Fenton",
+          "Jingoism"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Case Study — The Battle of Waterloo (18 June 1815)",
+        "enquiryQuestion": "Why did the Duke of Wellington’s Allied army and Prussian allies defeat Napoleon at Waterloo in 1815?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Elizabeth Butler’s Painting of the 28th Foot in Square at Quatre Bras (1875); Source B: Ensign Rees Gronow Describes Life Inside a Waterloo Square (1815); Source C: Jacques-Louis David’s Portrait of Emperor Napoleon Bonaparte",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Warfare (c1700–c1900)",
+        "vocabulary": [
+          "Battle of Waterloo (1815)",
+          "Duke of Wellington",
+          "Reverse slope",
+          "Infantry square",
+          "Hougoumont",
+          "Marshal Blücher"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Case Study — The Battle of Balaclava (25 October 1854)",
+        "enquiryQuestion": "Why did the Battle of Balaclava (1854) bring mixed triumph and the tragic Charge of the Light Brigade?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: William Simpson’s Panorama Showing British Dead & Sick at Balaclava (1855); Source B: Lord Raglan’s Exact Written Fourth Order (25 October 1854); Source C: Portrait of Light Brigade Leader Lord Cardigan",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Warfare (c1700–c1900)",
+        "vocabulary": [
+          "Battle of Balaclava (1854)",
+          "Lord Raglan",
+          "Thin Red Line",
+          "Heavy Brigade",
+          "Charge of the Light Brigade",
+          "Purchase of commissions"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present",
+        "enquiryQuestion": "How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Operation Trinity Atomic Test Fireball, July 1945; Source B: RAF Pilot Describes Channel Radar Guidance in 1940; Source C: British Army Bomb Disposal Officer in Helmand / Iraq (2007)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Warfare (c1900–present)",
+        "vocabulary": [
+          "Logistics corps",
+          "Specialised bomb disposal units",
+          "Chemical weapons",
+          "Nuclear weapons",
+          "Radar",
+          "Guerrilla warfare"
+        ]
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present",
+        "enquiryQuestion": "Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: WWI Conscientious Objectors Breaking Granite at Dyce Work Camp (1916); Source B: Munitions Worker Lilian Miles Recalls WWI Shell Filling (1917); Source C: Cold War Civil Defence Booklet — Protect and Survive (1980)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Warfare (c1900–present)",
+        "vocabulary": [
+          "Conscription",
+          "National Service",
+          "Conscientious Objectors",
+          "Home Front",
+          "Censorship",
+          "Propaganda"
+        ]
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3: Case Study — The Western Front & Battle of the Somme (1916)",
+        "enquiryQuestion": "Why did the Battle of the Somme (1916) become the deadliest British battle in history, and how far was General Haig to blame?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Soldier Wading Through Shell-Cratered Somme / Passchendaele Mud; Source B: Sergeant Charles Bartram’s Letter on the First Minute Over the Top (July 1916); Source C: Field Marshal Haig’s Diary Defending Somme Pressure (July–Nov 1916)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Warfare (c1900–present)",
+        "vocabulary": [
+          "Western Front",
+          "War of attrition",
+          "Battle of the Somme (1916)",
+          "General Haig",
+          "Creeping barrage",
+          "Pals battalions"
+        ]
+      },
+      {
+        "num": 16,
+        "title": "KT 4.4: Case Study — The Iraq War (2003)",
+        "enquiryQuestion": "How did high-tech weaponry and surveillance win the 2003 Iraq invasion swiftly, yet struggle during the post-war occupation?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Stop the War Anti-Iraq Demonstration in Central London (15 Feb 2003); Source B: US-UK Briefing on GPS-Guided Precision Strikes (March 2003); Source C: Tracked Bomb-Disposal Robot Inspecting an Iraq Roadside IED (c2005)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Warfare (c1900–present)",
+        "vocabulary": [
+          "Iraq War (2003)",
+          "Operation Telic",
+          "High-tech weaponry",
+          "Surveillance techniques",
+          "Shock and Awe",
+          "Chilcot Inquiry"
+        ]
+      },
+      {
+        "num": 17,
+        "title": "KT 5.1: Target London — Capital Role, Docks & 1939 Preparations",
+        "enquiryQuestion": "Why was London a prime German target in 1939, and how effectively did the government prepare citizens?",
+        "disciplinaryFocus": "Paper 1 Section A Historic Environment (Q1 4m Features, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: ARP Fitting Gas Masks on London Schoolchildren (1939); Source B: Evacuee Peggy Terry Recalls Arrival in Rural Oxfordshire (Sept 1939); Source C: Poplar Council Air Raid Precautions Report on Surface Shelters (Aug 1940)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Section A: London & WWII (1939–45)",
+        "vocabulary": [
+          "Evacuation",
+          "Phoney War",
+          "Anderson shelters",
+          "Gas masks",
+          "Port & industrial centre",
+          "Blackout"
+        ]
+      },
+      {
+        "num": 18,
+        "title": "KT 5.2: Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45)",
+        "enquiryQuestion": "How did German bombing tactics against London evolve from Black Saturday (1940) to the Deptford V2 attack (1944)?",
+        "disciplinaryFocus": "Paper 1 Section A Historic Environment (Q1 4m Features, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Aerial V2 Bomb Devastation Across East/South London Terraces (1945); Source B: Auxiliary Firefighter Len Reynolds Recalls Black Saturday (7 Sept 1940); Source C: Thirteen-Year-Old June Gaida Remembers the Deptford V2 Strike (Nov 1944)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Section A: London & WWII (1939–45)",
+        "vocabulary": [
+          "Black Saturday (7 September 1940)",
+          "Incendiaries",
+          "Second Great Fire of London",
+          "V1 flying bomb",
+          "V2 rocket",
+          "Deptford V2 attack (1944)"
+        ]
+      },
+      {
+        "num": 19,
+        "title": "KT 5.3a: Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green",
+        "enquiryQuestion": "How did Londoners shelter from the Blitz, and what lessons came out of tragedies at South Hallsville and Bethnal Green?",
+        "disciplinaryFocus": "Paper 1 Section A Historic Environment (Q1 4m Features, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Bethnal Green Underground Station Entrance Stairs Today (2009); Source B: Ministry of Health Progress Report on Poplar Shelters (Late 1940); Source C: Daily Record Report on Bombed East London School (11 Sept 1940)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Section A: London & WWII (1939–45)",
+        "vocabulary": [
+          "Underground stations",
+          "‘Mickey’s shelter’",
+          "South Hallsville School (1940)",
+          "Bethnal Green (1943)",
+          "Morrison shelter",
+          "Mass Observation reports"
+        ]
+      },
+      {
+        "num": 20,
+        "title": "KT 5.3b: Everyday Survival — Work Disruption, Leisure & Morale (1939–45)",
+        "enquiryQuestion": "How far did Londoners carry on work, dancehalls, and theatres as normal—and how justified were government worries about morale?",
+        "disciplinaryFocus": "Paper 1 Section A Historic Environment (Q1 4m Features, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Bomb Damage at Holland House Library, Kensington (October 1940); Source B: Secret Woman Worker’s Diary on Walking Past Blitz Rubble (9 Sept 1940); Source C: Ministry of Home Security Home Intelligence Morale Report (Oct 1940)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Section A: London & WWII (1939–45)",
+        "vocabulary": [
+          "Disruption to daily life & work",
+          "Balham Tube disaster (14 Oct 1940)",
+          "Leisure activities",
+          "Café de Paris (8 March 1941)",
+          "Morale",
+          "Home Intelligence"
+        ]
+      },
+      {
+        "num": 21,
+        "title": "KT 5.4: London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’",
+        "enquiryQuestion": "How did the Royal Family, Cabinet War Rooms, and public spaces like Victoria Park and the Tower moat rally London’s war response?",
+        "disciplinaryFocus": "Paper 1 Section A Historic Environment (Q1 4m Features, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Ministry of Agriculture \"Dig for Victory\" Poster (c1941); Source B: Sir John Colville’s Diary on Secret Abandonment of Royal Evacuation (1940); Source C: Mass Observation Visit to Hyde Park Demonstration Garden (1942)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Section A: London & WWII (1939–45)",
+        "vocabulary": [
+          "Cabinet War Rooms",
+          "Buckingham Palace",
+          "‘Dig for Victory’",
+          "Victoria Park",
+          "Tower of London moat",
+          "Church House"
+        ]
+      },
+      {
+        "num": 22,
+        "title": "KT 5.5: Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries",
+        "enquiryQuestion": "Why did Germany launch the Blitz, how did propaganda and censorship shape attitudes, and how do historians investigate sources on WWII London?",
+        "disciplinaryFocus": "Paper 1 Section A Historic Environment (Q1 4m Features, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Wartime British Food & Public Information Broadsheet (1941); Source B: Mass Observation Report on Attitudes to Newsreel Propaganda (7 Oct 1940); Source C: Former MOI Press Censor Memoirs on Voluntary Newspaper Rules (1962)",
+        "keyFigure": "Commanders, Soldiers & Civilians",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Section A: London & WWII (1939–45)",
+        "vocabulary": [
+          "Nature & purpose of the Blitz",
+          "Ministry of Information (MOI)",
+          "Newsreels",
+          "Local council records",
+          "Memoirs",
+          "Self-censorship"
+        ]
+      }
+    ]
+  },
+  "russia_soviet_union": {
+    "unitId": "russia_soviet_union",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Russia and the Soviet Union, 1917–41",
+    "specCode": "Pearson Edexcel GCSE Paper 3 • Option 30 (1HI0/30)",
+    "overarchingEnquiry": "How and why did Tsarism collapse in 1917, and how did Lenin and Stalin build a Communist dictatorship across Russia and the Soviet Union by 1941?",
+    "textbookPdf": "/pdfs/russia_soviet_union_28p_master_textbook.pdf",
+    "workbookPdf": "/pdfs/russia_soviet_union_pupil_workbook_MASTER.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Growth of Opposition to the Tsar in Early 1917",
+        "keyTopic": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Imperial State Duma Admission Ticket (Original Entry Pass #39); Source: Source B: Secret Petrograd Okhrana Police Report on Bread Queues (October 1916); Source: Source C: “The Russian Ruling House” — Satirical Caricature of Rasputin, Nicholas II & Alexandra (1916); Source: Source D: Letter from Tsarina Alexandra to Tsar Nicholas II at Mogilev (December 1916); Source: Source E: From an Infantryman’s Unsent Trench Letter, Russian South-Western Front (January 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "stages": [
+          "Military Defeats in the First World War",
+          "Rural Strain and Growing Peasant Discontent",
+          "Economic Crisis and Town Worker Strikes",
+          "The Tsar as Commander-in-Chief",
+          "Alexandra, Rasputin, and Royal Isolation"
+        ],
+        "vocabulary": [
+          "Autocracy",
+          "Commander-in-Chief",
+          "State Duma",
+          "Inflation",
+          "Rasputin",
+          "Mogilev"
+        ],
+        "workbookPages": "KT1 pp. 2–5",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 2,
+        "title": "The February Revolution, 1917",
+        "keyTopic": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917); Source: Source B: Account by Menshevik Witness Nikolai Sukhanov on International Women’s Day (23 February 1917); Source: Source C: Urgent Telegram from Duma President Mikhail Rodzianko to Tsar Nicholas II (26 February 1917); Source: Source D: From Sergeant Timofei Kirpichnikov’s Recollection of the Volynsky Regiment Mutiny (27 February 1917); Source: Source E: Official Instrument of Abdication Signed by Tsar Nicholas II at Pskov (2 March 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "stages": [
+          "Putilov Strikes and International Women’s Day",
+          "General Strike Paralyses the Capital",
+          "Fatal Orders and the Garrison Mutiny",
+          "The Tsar’s Absence and Twin Centres of Power",
+          "Abdication at Pskov and End of the Romanovs"
+        ],
+        "vocabulary": [
+          "International Women’s Day",
+          "Putilov",
+          "Petrograd Garrison",
+          "Mutiny",
+          "Pskov",
+          "Abdication"
+        ],
+        "workbookPages": "KT1 pp. 6–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 3,
+        "title": "The Provisional Government, Dual Control & Kornilov",
+        "keyTopic": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Soviet Order Number 1 Issued by the Petrograd Soviet (1 March 1917); Source: Source B: Declaration by the Provisional Government on Land Reform (19 March 1917); Source: Source C: Proclamation by General Lavr Kornilov During His Advance on Petrograd (27 August 1917); Source: Source D: Bolshevik Demonstration in Petrograd Bearing Slogans Against “Capitalist Ministers” (18 June 1917); Source: Source E: From British Ambassador Sir George Buchanan’s Diary on the Aftermath of Kornilov (September 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "stages": [
+          "Establishment of the Provisional Government",
+          "Dual Control and Soviet Order Number 1",
+          "Weaknesses Over War and the Land Question",
+          "Kerensky and the Disastrous June Offensive",
+          "Significance of the Kornilov Revolt"
+        ],
+        "vocabulary": [
+          "Provisional Government",
+          "Dual Control",
+          "Soviet Order Number 1",
+          "Alexander Kerensky",
+          "June Offensive",
+          "Kornilov Revolt"
+        ],
+        "workbookPages": "KT1 pp. 10–13",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 4,
+        "title": "Lenin’s Return & the Bolshevik Seizure of Power",
+        "keyTopic": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: From Vladimir Lenin’s April Theses, Published in Pravda (7 April 1917); Source: Source B: Leon Trotsky Inspecting Armed Red Detachments on Red Square (1917–18); Source: Source C: John Reed’s Eyewitness Account of Guards and Citizens Outside the Winter Palace (25 October 1917); Source: Source D: Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917); Source: Source E: Protest Letter from Menshevik Leader Julius Martov Leaving the Soviet Congress (25 October 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): The Revolutions of 1917",
+        "stages": [
+          "Lenin’s Return and the April Theses",
+          "The July Days Setback and Autumn Soviet Surge",
+          "Roles of Lenin and Trotsky Before the Coup",
+          "The Bolshevik Seizure of Power",
+          "Reasons for Bolshevik Victory in October"
+        ],
+        "vocabulary": [
+          "April Theses",
+          "July Days",
+          "Leon Trotsky",
+          "Military Revolutionary Committee",
+          "Aurora",
+          "Sovnarkom"
+        ],
+        "workbookPages": "KT1 pp. 14–17",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 5,
+        "title": "Early Bolshevik Rule & Brest-Litovsk",
+        "keyTopic": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Map of Territory Ceded under the Treaty of Brest-Litovsk (1918); Source: Source B: Pro-Constituent Assembly Demonstration in Petrograd (January 1918); Source: Source C: The Bolshevik Decree on Land (26 October 1917); Source: Source D: Lenin’s Address to the Bolshevik Central Committee on Peace (February 1918); Source: Source E: Peasant Soldier’s Letter Home on Returning from the Front (Early 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "stages": [
+          "Popular Bolshevik Decrees & Sovnarkom",
+          "Coercion, Press Bans & First Restrictions",
+          "Closing the Constituent Assembly",
+          "Treaty of Brest-Litovsk: Reasons & Terms",
+          "Significance & Hostile Reactions to the Treaty"
+        ],
+        "vocabulary": [
+          "Sovnarkom",
+          "decrees",
+          "Constituent Assembly",
+          "Cheka",
+          "Treaty of Brest-Litovsk",
+          "reparations"
+        ],
+        "workbookPages": "KT2 pp. 2–5",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 6,
+        "title": "The Civil War & Bolshevik Victory",
+        "keyTopic": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Bolshevik Propaganda Poster: “Have You Volunteered?” (1920); Source: Source B: White Army Propaganda Poster Depicting Trotsky (1919); Source: Source C: Trotsky’s Order on Deserters and Commanders (1918); Source: Source D: Report on White Rule in Southern Russia by General Wrangel (1919); Source: Source E: Winston Churchill on British Aid and Withdrawal (1919–20)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "stages": [
+          "Causes & Rival Factions of the Civil War",
+          "Nature of Fighting & Foreign Intervention",
+          "Leon Trotsky & the Red Army Machine",
+          "Bolshevik Strengths vs White Defeat",
+          "Consequences of the Civil War"
+        ],
+        "vocabulary": [
+          "Civil War",
+          "Whites",
+          "foreign intervention",
+          "Red Army",
+          "political commissar",
+          "pogrom"
+        ],
+        "workbookPages": "KT2 pp. 6–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 7,
+        "title": "Red Terror, War Communism & Kronstadt",
+        "keyTopic": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Tsar Nicholas II and His Children in Captivity at Tobolsk (1917–18); Source: Source B: Save the Children Relief Photograph from the 1921 Volga Famine; Source: Source C: Felix Dzerzhinsky Explaining Cheka Methods (June 1918); Source: Source D: Demands of the Kronstadt Sailors’ Committee (1 March 1921); Source: Source E: Lenin Admitting Retreat at the Tenth Party Congress (March 1921)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "stages": [
+          "The Red Terror & Execution of the Romanovs",
+          "War Communism: Reasons & Key Policies",
+          "Effects, Famine & Unpopularity of War Communism",
+          "The Kronstadt Naval Mutiny",
+          "Centralisation, the Politburo & Creation of the USSR"
+        ],
+        "vocabulary": [
+          "Red Terror",
+          "War Communism",
+          "unpopularity",
+          "Kronstadt Mutiny",
+          "centralisation",
+          "Politburo"
+        ],
+        "workbookPages": "KT2 pp. 10–13",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 8,
+        "title": "The NEP & Bolshevik Social Change",
+        "keyTopic": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Vladimir Lenin Defending the NEP at the Tenth Party Congress (March 1921); Source: Source B: Young Pioneers Troop at a Soviet Camp (Mid-1920s); Source: Source C: Aleksandra Kollontai on Family Equality and Women’s Liberation (1920); Source: Source D: Moscow Worker’s Reaction to Nepmen Prosperity (1923); Source: Source E: Decree on the Liquidation of Illiteracy (December 1919)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): The Bolsheviks in Power, 1917–24",
+        "stages": [
+          "The New Economic Policy: Reasons & Terms",
+          "Effects of the NEP: Recovery & the Scissors Crisis",
+          "Social Changes for Women & Family Life",
+          "Education, Literacy Drives & Youth Organisations",
+          "Agitprop, Cinema & Experimental Culture"
+        ],
+        "vocabulary": [
+          "New Economic Policy",
+          "Nepmen",
+          "Scissors Crisis",
+          "social changes",
+          "women",
+          "education"
+        ],
+        "workbookPages": "KT2 pp. 14–17",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 9,
+        "title": "The Struggle for Power & Stalin’s Rise",
+        "keyTopic": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Vladimir Lenin and Joseph Stalin at Gorki (1922); Source: Source B: Leon Trotsky Working at His Desk in Exile (Coyoacán, Mexico); Source: Source C: Extracts from Lenin’s Secret Political Testament (December 1922 – January 1923); Source: Source D: Nikolai Bukharin’s Secret Warning to Lev Kamenev (July 1928); Source: Source E: Stalin’s Speech Defending “Socialism in One Country” (December 1924)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "stages": [
+          "Lenin’s Death & His Suppressed Testament",
+          "Stalin vs His Rivals: Strengths & Weaknesses",
+          "Isolating Trotsky: Permanent Revolution vs One Country",
+          "Crushing the United Opposition",
+          "Defeating Bukharin & Stalin’s Emergence as Leader"
+        ],
+        "vocabulary": [
+          "struggle for power",
+          "General Secretary",
+          "Lenin’s Testament",
+          "Socialism in One Country",
+          "United Opposition",
+          "emergence"
+        ],
+        "workbookPages": "KT3 pp. 2–5",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 10,
+        "title": "Purges, Show Trials & the NKVD Police State",
+        "keyTopic": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Stalin Walking with NKVD Chief Nikolai Yezhov along the Moscow–Volga Canal (1937); Source: Source B: NKVD Troika Execution Order Stamped “Execute” (1937); Source: Source C: Poet Anna Akhmatova Remembering Queues Outside Leningrad’s Prison (Late 1930s); Source: Source D: Andrei Vyshinsky’s Closing Speech at the First Moscow Show Trial (August 1936); Source: Source E: Kolyma Gulag Survivor Varlam Shalamov on Camp Survival (1937–39)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "stages": [
+          "Reasons for the Purges & Kirov’s Murder",
+          "The Moscow Show Trials & Old Bolsheviks",
+          "Yezhov’s NKVD & the Police State",
+          "Purges of the Red Army & Armed Forces",
+          "Labour Camps (the Gulag) & Lasting Consequences"
+        ],
+        "vocabulary": [
+          "purges",
+          "NKVD",
+          "police state",
+          "show trials",
+          "purges of the armed forces",
+          "labour camps"
+        ],
+        "workbookPages": "KT3 pp. 6–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 11,
+        "title": "Propaganda, Official Culture & the 1936 Constitution",
+        "keyTopic": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s); Source: Source B: Planned Architectural Model of the Palace of Soviets (1930s); Source: Source C: Rules of Socialist Realism at the First Congress of Soviet Writers (1934); Source: Source D: Alexander Solzhenitsyn Describing Forced Standing Ovations (Late 1930s); Source: Source E: Article 125 & Article 126 of the New Constitution of the USSR (1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "stages": [
+          "Propaganda, Censorship & Control of the Media",
+          "Official Culture & Socialist Realism",
+          "Control over Religion: Churches, Mosques & Atheism",
+          "The New Constitution of 1936: Paper Democracy",
+          "The Cult of Stalin: Building a Secular God"
+        ],
+        "vocabulary": [
+          "propaganda",
+          "censorship",
+          "official culture",
+          "socialist realism",
+          "religion",
+          "New Constitution of 1936"
+        ],
+        "workbookPages": "KT3 pp. 10–13",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 12,
+        "title": "Education, Youth & Rewriting the Past",
+        "keyTopic": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Joseph Stalin Carrying Daughter Svetlana at a State Event (1935); Source: Source B: Soviet Adult & Youth Literacy Propaganda Poster (Interwar Era); Source: Source C: Extracts from Stalin’s Short Course Party History (1938); Source: Source D: Moscow Student Nina Lugovskaya’s Secret Diary Entry (Mid-1930s); Source: Source E: Teacher Instructions for Ink-Erasing Disgraced Officials from Schoolbooks (1937)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): Stalin’s Rise to Power and Dictatorship, 1924–41",
+        "stages": [
+          "Strict Discipline, Exams & Political Schools",
+          "Pioneers, Komsomol & Pavlik Morozov",
+          "Rewriting History & the 1938 Short Course",
+          "Everyday Conformity, Private Doubts & Survival",
+          "Synthesis: How Stalin’s Dictatorship Held Together"
+        ],
+        "vocabulary": [
+          "Young Pioneers",
+          "Komsomol",
+          "Pavlik Morozov",
+          "Short Course",
+          "rewriting history",
+          "Stalin’s dictatorship"
+        ],
+        "workbookPages": "KT3 pp. 14–17",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 13,
+        "title": "Collectivisation, Kulaks & the Famine in Ukraine",
+        "keyTopic": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Soviet State Grain Procurement vs Total Harvest Chart (1928–33); Source: Source B: Ukrainian Anti-Kulak & Anti-Religious Kolkhoz Poster (1930s); Source: Source C: Stalin Explaining Forced Collectivisation & Industrial Speed (December 1929); Source: Source D: Lev Kopelev Remembering Grain Requisition Squads in Ukraine (1932–33); Source: Source E: Notice Under the “Law of Five Ears of Grain” (August 1932)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "stages": [
+          "Reasons for Ending the NEP & Collectivisation",
+          "Nature of Collective Farms & Tractor Stations",
+          "“Liquidation of the Kulaks as a Class”",
+          "Peasant Resistance & Livestock Slaughter",
+          "The Famine in Ukraine (Holodomor) & Overall Impact"
+        ],
+        "vocabulary": [
+          "NEP",
+          "collectivisation",
+          "mechanisation",
+          "kulaks",
+          "Famine in Ukraine",
+          "Kolkhoz"
+        ],
+        "workbookPages": "KT4 pp. 2–5",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 14,
+        "title": "Industrialisation, Five-Year Plans & Stakhanovites",
+        "keyTopic": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s); Source: Source B: “Stakhanovites of Socialist Production” Painting by Tikhov (1930s); Source: Source C: Joseph Stalin’s Warning to Factory Managers (February 1931); Source: Source D: American Volunteer John Scott Describing Magnitogorsk Blast Furnaces (1932); Source: Source E: Anonymous Factory Worker’s Letter Complaining About Stakhanovite Quotas (1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "stages": [
+          "Reasons for Stalin’s Rapid Industrialisation Drive",
+          "Gosplan & the Three Five-Year Plans",
+          "Spectacular Industrial Successes",
+          "Failures, Botched Quality & Slave Labour",
+          "The Stakhanovite Movement & Piece-Rate Pressure"
+        ],
+        "vocabulary": [
+          "industrialisation",
+          "Gosplan",
+          "Five-Year Plans",
+          "successes and failures",
+          "Stakhanovite Movement",
+          "Magnitogorsk"
+        ],
+        "workbookPages": "KT4 pp. 6–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 15,
+        "title": "Living & Working Conditions: Towns vs Countryside",
+        "keyTopic": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Official Soviet Internal Identity Passport Format (Continuing the 1932 System); Source: Source B: Moscow Workers’ Club Sports and Leisure Facilities (1930s); Source: Source C: Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s); Source: Source D: Resident’s Account of Life Inside a Moscow Kommunalka (Mid-1930s); Source: Source E: Supreme Soviet Work-Discipline Decree (26 June 1940)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "stages": [
+          "Living Conditions in Booming Soviet Towns",
+          "Working Conditions, Discipline & Internal Passports",
+          "Living & Working Conditions in the Countryside",
+          "Sharp Inequality Among Soviet Social Groups",
+          "Genuine Gains: Metro Palaces, Health & Welfare"
+        ],
+        "vocabulary": [
+          "living",
+          "working conditions",
+          "towns",
+          "countryside",
+          "social groups",
+          "kommunalki"
+        ],
+        "workbookPages": "KT4 pp. 10–13",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 16,
+        "title": "Women, Family Life & Ethnic Persecution",
+        "keyTopic": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935); Source: Source B: Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s); Source: Source C: Extracts from the Decree Protecting Motherhood and Childhood (27 June 1936); Source: Source D: NKVD Secret Order Deporting Soviet Koreans from the Far East (August 1937); Source: Source E: Working Mother’s Complaint Printed in Rabotnitsa Magazine (Late 1930s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Economic and Social Changes, 1924–41",
+        "stages": [
+          "The “Great Retreat” & 1936 Family Code",
+          "Women’s Employment & the “Double Burden”",
+          "The Political Position of Women",
+          "From National Tolerance to Russification & Purges",
+          "Ethnic Operations & Mass Borderland Deportations"
+        ],
+        "vocabulary": [
+          "family life",
+          "employment",
+          "political position of women",
+          "persecution of ethnic minorities",
+          "Double burden",
+          "Koreans"
+        ],
+        "workbookPages": "KT4 pp. 14–17",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
       }
     ]
   }

@@ -1013,7 +1013,7 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
       <div class="rfb-prize-banner">
         <span class="rfb-prize-choc">🍫</span>
         <div>
-          <strong style="color:#fde68a;">END-OF-TERM SEASON PRIZE:</strong> Highest score holding <strong>#1 on the Season Rankings on the last day of term</strong> wins a <strong>Large Chocolate Bar</strong> from their teacher (keep your 4-digit Claim PIN to claim!).
+          <strong style="color:#fde68a;">END-OF-TERM SEASON PRIZE:</strong> Highest score holding <strong>#1 on the Season Rankings on the last day of term</strong> wins <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher (keep your 4-digit Claim PIN to claim!).
         </div>
       </div>
       <div class="rfb-house-strip">${houseHtml}</div>

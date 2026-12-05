@@ -1339,6 +1339,11 @@ export default defineConfig({
               priority: 82,
             },
             {
+              name: 'exam-bank-russia',
+              test: /src[\\/]engine[\\/]mock_exam_bank_russia_soviet_union\.js/,
+              priority: 81,
+            },
+            {
               name: 'exam-bank-p3',
               test: /src[\\/]engine[\\/](mock_exam_bank_p3|mock_exam_bank_cold_war|mock_exam_bank_data)\.js/,
               priority: 80,
@@ -1372,6 +1377,11 @@ export default defineConfig({
               name: 'arena-corners-p1',
               test: /src[\\/]engine[\\/]arena_corners[\\/](crime_punishment|edexcel_medicine)\.js/,
               priority: 70.5,
+            },
+            {
+              name: 'arena-corners-p3',
+              test: /src[\\/]engine[\\/]arena_corners[\\/](weimar_nazi_germany|usa|russia_soviet_union)\.js/,
+              priority: 70.4,
             },
             {
               name: 'arena-corners',

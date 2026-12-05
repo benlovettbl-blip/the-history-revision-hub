@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hub Summative Mock Paper 1 — Warfare &amp; British Society (1HI0/12)</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e5e7eb;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+    }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #fff;
+      margin: 0 auto 14px auto;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+    .page:last-of-type { page-break-after: auto; break-after: auto; }
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; }
+    }
+    .corner-reg-mark {
+      position: absolute;
+      top: 10mm;
+      left: 10mm;
+      width: 4.5mm;
+      height: 4.5mm;
+      background: #000;
+    }
+    .scanner-margin-zone {
+      position: absolute;
+      left: 0;
+      top: 25mm;
+      bottom: 25mm;
+      width: 14mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+      pointer-events: none;
+    }
+    .scanner-text {
+      transform: rotate(-90deg);
+      white-space: nowrap;
+      font-size: 7pt;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      color: #3f3f46;
+    }
+    .pearson-frame {
+      position: absolute;
+      top: 14mm;
+      left: 17mm;
+      right: 14mm;
+      bottom: 20mm;
+      display: flex;
+      flex-direction: column;
+    }
+    .cover-header {
+      border-bottom: 3.5px solid #000;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .pearson-title-black { font-size: 16pt; font-weight: 900; letter-spacing: -0.2px; }
+    .hub-subtitle { font-size: 9pt; font-weight: 700; color: #3f3f46; margin-top: 2px; }
+    .candidate-box {
+      border: 1.8px solid #000;
+      margin-bottom: 10px;
+    }
+    .candidate-row {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      border-bottom: 1.2px solid #000;
+    }
+    .candidate-row:last-child { border-bottom: none; }
+    .candidate-cell {
+      padding: 6px 8px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      border-right: 1.2px solid #000;
+      min-height: 11mm;
+    }
+    .candidate-cell:last-child { border-right: none; }
+    .box-line {
+      display: flex;
+      gap: 4px;
+      margin-top: 3px;
+    }
+    .char-box {
+      width: 6.5mm;
+      height: 7.5mm;
+      border: 1px solid #000;
+      display: inline-block;
+    }
+    .paper-banner {
+      background: #18181b;
+      color: #fff;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .instr-box {
+      border: 1.4px solid #000;
+      padding: 9px 12px;
+      margin-bottom: 9px;
+      font-size: 8.8pt;
+      line-height: 1.38;
+    }
+    .instr-title {
+      font-size: 9.2pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      border-bottom: 1px solid #d4d4d8;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+    }
+    .ruled-line {
+      border-bottom: 1px dotted #52525b;
+      height: 9.2mm;
+      width: 100%;
+    }
+    .tick-box {
+      display: inline-block;
+      width: 4.5mm;
+      height: 4.5mm;
+      border: 1.4px solid #000;
+      vertical-align: middle;
+      margin-left: 4px;
+    }
+    .pearson-page-footer {
+      position: absolute;
+      bottom: 6mm;
+      left: 17mm;
+      right: 14mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .pearson-page-num { font-size: 10pt; font-weight: 800; }
+    .pearson-turn-over { font-size: 9.5pt; font-weight: 800; }
+    .reg-squares { font-size: 10pt; letter-spacing: 3px; }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1: OFFICIAL EXAM PAPER COVER -->
+  <div class="page">
+    <div class="corner-reg-mark"></div>
+    <div class="scanner-margin-zone">
+      <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+    </div>
+    <div class="pearson-frame" data-department-name="The History Department">
+      <div class="cover-header">
+        <div>
+          <div style="font-size: 9pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">
+            <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+          </div>
+          <div class="pearson-title-black">History &mdash; Summative Assessment Booklet</div>
+          <div class="hub-subtitle">Hub Summative Mock Paper 1: London 1939–40 Shelters &amp; Docks, Medieval/Early Modern Civilians, Falkirk/Agincourt &amp; Weapons vs Reform</div>
+        </div>
+        <div style="text-align: right;">
+          <div style="font-size: 14pt; font-weight: 900; border: 2px solid #000; padding: 4px 10px;">1HI0/12</div>
+          <div style="font-size: 7.5pt; font-weight: 700; margin-top: 3px;">Paper 1 Reference</div>
+        </div>
+      </div>
+
+      <div class="candidate-box">
+        <div class="candidate-row">
+          <div class="candidate-cell">Surname<div style="height: 5mm;"></div></div>
+          <div class="candidate-cell">Other names<div style="height: 5mm;"></div></div>
+        </div>
+        <div class="candidate-row">
+          <div class="candidate-cell">
+            Centre Number
+            <div class="box-line"><span class="char-box"></span><span class="char-box"></span><span class="char-box"></span><span class="char-box"></span><span class="char-box"></span></div>
+          </div>
+          <div class="candidate-cell">
+            Candidate Number
+            <div class="box-line"><span class="char-box"></span><span class="char-box"></span><span class="char-box"></span><span class="char-box"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="paper-banner">
+        <div>
+          <div style="font-size: 9pt; font-weight: 700; letter-spacing: 0.6px;">PAPER 1: Thematic study and historic environment</div>
+          <div style="font-size: 12.5pt; font-weight: 900; margin-top: 2px;">Option 12: Warfare and British society, c1250–present</div>
+          <div style="font-size: 9.5pt; font-weight: 700; margin-top: 2px;">and London and the Second World War, 1939–45</div>
+        </div>
+        <div style="text-align: right; border-left: 1.5px solid #52525b; padding-left: 12px;">
+          <div style="font-size: 8.5pt; font-weight: 700;">Time allowance</div>
+          <div style="font-size: 13pt; font-weight: 900;">1 hr 20 mins</div>
+        </div>
+      </div>
+
+      <div style="border: 1.5px solid #000; padding: 8px 12px; margin-bottom: 9px; font-size: 8.8pt;">
+        <strong>You must have:</strong> Section A Sources Booklet (printed inside Page 2 of this paper) &bull; Black ink or black ball-point pen.
+      </div>
+
+      <div class="instr-box">
+        <div class="instr-title">Instructions</div>
+        <ul style="margin: 0; padding-left: 18px;">
+          <li>Use black ink or ball-point pen.</li>
+          <li>Fill in the boxes at the top of this page with your name and class details.</li>
+          <li>There are two sections in this question paper:
+            <strong>Answer ALL questions in Section A (Q1, Q2(a), Q2(b))</strong> and
+            <strong>Answer Questions 3 and 4, and EITHER Question 5 OR Question 6 in Section B</strong>.</li>
+          <li>Answer the questions in the spaces provided &mdash; there may be more space than you need.</li>
+        </ul>
+      </div>
+
+      <div class="instr-box">
+        <div class="instr-title">Information</div>
+        <ul style="margin: 0; padding-left: 18px;">
+          <li>The total mark for this paper is <strong>56</strong> (52 marks + <strong>4 marks for SPaG</strong> on Question 5 or Question 6).</li>
+          <li>The marks for each question are shown in brackets &mdash; use this as a guide as to how much time to spend on each question (<strong>Section A: ~25 mins; Section B: ~55 mins</strong>).</li>
+        </ul>
+      </div>
+
+      <div class="instr-box" style="margin-bottom: auto;">
+        <div class="instr-title">Advice</div>
+        <ul style="margin: 0; padding-left: 18px;">
+          <li>Read each question carefully before you start to answer it.</li>
+          <li>Keep an eye on the time; leave 5 minutes to proofread your Section B extended essay for specialist military vocabulary and accurate SPaG.</li>
+        </ul>
+      </div>
+
+      <div style="font-size: 7.4pt; color: #3f3f46; display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #d4d4d8; padding-top: 5px;">
+        <span>Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial mock by The History Revision Hub.</span>
+        <span style="font-weight: 800;">Turn over &#9654;</span>
+      </div>
+    </div>
+    <div class="pearson-page-footer">
+      <div class="pearson-page-num">1</div>
+      <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+      <div class="pearson-footer-right"><span class="reg-squares">&#9632; &#9632; &#9632;</span></div>
+    </div>
+  </div>
+
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="border-bottom: 2px solid #000; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline;">
+        <span style="font-size: 11pt; font-weight: 900; text-transform: uppercase;">Sources Booklet &bull; Section A: London and the Second World War, 1939–45</span>
+        <span style="font-size: 8.5pt; font-weight: 700;">For use with Question 2(a) and Question 2(b)</span>
+      </div>
+      <div style="border: 1.5px solid #000; border-radius: 6px; padding: 11px 14px; margin-bottom: 14px; background: #fafafa;">
+        <div style="font-size: 9pt; font-weight: 700; margin-bottom: 6px; line-height: 1.35;">Source A: From the logbook of an Auxiliary Fire Service officer stationed at Surrey Commercial Docks in Bermondsey on Black Saturday, 7 September 1940.</div>
+        <div style="font-family: Georgia, serif; font-size: 9.8pt; line-height: 1.52; border-top: 1px solid #cbd5e1; padding-top: 7px;">At five o’clock three hundred German bombers roared straight up the sunlit Thames bends, tipping high-explosive bombs and magnesium incendiaries over stacked Baltic pine, rubber warehouses, and sugar stores. Heat cracked our hose brass while blazing oil poured off barges into the river, turning the whole East End skyline crimson so night crews steered simply by following the glare from twenty miles outside London.</div>
+      </div>
+      <div style="border: 1.5px solid #000; border-radius: 6px; padding: 11px 14px; background: #fafafa;">
+        <div style="font-size: 9pt; font-weight: 700; margin-bottom: 6px; line-height: 1.35;">Source B: From a Stepney resident’s diary describing Tube station platform nights during the second week of September 1940.</div>
+        <div style="font-family: Georgia, serif; font-size: 9.8pt; line-height: 1.52; border-top: 1px solid #cbd5e1; padding-top: 7px;">Ministers insisted deep Tube platforms must stay clear for trains, yet after three sleepless nights watching street bricks crumble we queued with rolled blankets at Liverpool Street station, bought a 1½d penny platform ticket at the barrier, and refused to climb back up until dawn—laying our children side by side beside the live rail while trains still brushed past.</div>
+      </div>
+      <div style="margin-top: auto; font-size: 8.2pt; font-style: italic; color: #3f3f46; text-align: center;">
+        Keep these two sources in view alongside your own knowledge of London and the Second World War (1939–45) when answering Questions 2(a) and 2(b).
+      </div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">2</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="background: #18181b; color: #fff; padding: 6px 12px; border-radius: 4px; font-size: 9.5pt; font-weight: 800; text-transform: uppercase; margin-bottom: 10px;">
+        SECTION A: London and the Second World War, 1939–45 &bull; Answer Questions 1, 2(a) and 2(b) (16 Marks)
+      </div>
+      <div style="font-size: 10pt; font-weight: 700; margin-bottom: 10px;">
+        <strong>1</strong> &nbsp;Describe <strong>two</strong> features of London and the Second World War, 1939–45.
+      </div>
+      <div style="margin-bottom: 14px;">
+        <div style="display: flex; justify-content: space-between; font-size: 9.5pt; font-weight: 700; margin-bottom: 4px;">
+          <span>(a) Describe one feature of the evacuation of London children in September 1939.</span>
+          <span style="white-space: nowrap; margin-left: 8px;">(2)</span>
+        </div>
+        <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      </div>
+      <div>
+        <div style="display: flex; justify-content: space-between; font-size: 9.5pt; font-weight: 700; margin-bottom: 4px;">
+          <span>(b) Describe one feature of Anderson shelters provided for London households before the Blitz.</span>
+          <span style="white-space: nowrap; margin-left: 8px;">(2)</span>
+        </div>
+        <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      </div>
+      <div style="margin-top: auto; text-align: right; font-size: 8.5pt; font-weight: 700;">(Total for Question 1 = 4 marks)</div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">3</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="display: flex; justify-content: space-between; font-size: 10pt; font-weight: 700; margin-bottom: 6px; line-height: 1.38;">
+        <span><strong>2 (a)</strong> Study Sources A and B on Page 2.<br>How useful are Sources A and B for an enquiry into the impact of bombing on East London docks and early shelter use during September 1940? Explain your answer, using Sources A and B and your knowledge of the historical context.</span>
+        <span style="white-space: nowrap; margin-left: 12px;">(8)</span>
+      </div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">4</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="font-size: 8.8pt; font-weight: 700; color: #52525b; margin-bottom: 4px;">Question 2(a) continued &mdash; Source Utility (Sources A &amp; B)</div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      <div style="margin-top: auto; text-align: right; font-size: 8.5pt; font-weight: 700;">(Total for Question 2(a) = 8 marks)</div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">5</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="display: flex; justify-content: space-between; font-size: 10pt; font-weight: 700; margin-bottom: 10px; line-height: 1.38;">
+        <span><strong>2 (b)</strong> Study Source B.<br>How could you follow up Source B to find out more about conditions inside London Underground station shelters during the 1940–41 Blitz?<br>In your answer, you must give the question you would ask and the type of source you could use.</span>
+        <span style="white-space: nowrap; margin-left: 12px;">(4)</span>
+      </div>
+      <div style="margin-bottom: 12px;">
+        <div style="font-size: 9.2pt; font-weight: 700; margin-bottom: 3px;">Detail in Source B that I would follow up:</div>
+        <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      </div>
+      <div style="margin-bottom: 12px;">
+        <div style="font-size: 9.2pt; font-weight: 700; margin-bottom: 3px;">Question I would ask:</div>
+        <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      </div>
+      <div style="margin-bottom: 12px;">
+        <div style="font-size: 9.2pt; font-weight: 700; margin-bottom: 3px;">What type of source I could use:</div>
+        <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      </div>
+      <div style="margin-bottom: 10px;">
+        <div style="font-size: 9.2pt; font-weight: 700; margin-bottom: 3px;">How this might help answer my question:</div>
+        <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      </div>
+      <div style="margin-top: auto; display: flex; justify-content: space-between; font-size: 8.5pt; font-weight: 700; border-top: 1.5px solid #000; padding-top: 6px;">
+        <span>(Total for Question 2(b) = 4 marks)</span>
+        <span>TOTAL FOR SECTION A = 16 MARKS</span>
+      </div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">6</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="background: #18181b; color: #fff; padding: 6px 12px; border-radius: 4px; font-size: 9.5pt; font-weight: 800; text-transform: uppercase; margin-bottom: 10px;">
+        SECTION B: Warfare and British society, c1250–present &bull; Answer Questions 3, 4 and EITHER 5 OR 6 (40 Marks)
+      </div>
+      <div style="display: flex; justify-content: space-between; font-size: 10pt; font-weight: 700; margin-bottom: 10px; line-height: 1.4;">
+        <span><strong>3</strong> &nbsp;Explain one way in which the impact of warfare on civilians in the medieval period (c1250–c1500) was similar to that in the early modern period (c1500–c1700).</span>
+        <span style="white-space: nowrap; margin-left: 12px;">(4)</span>
+      </div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      <div style="margin-top: auto; text-align: right; font-size: 8.5pt; font-weight: 700;">(Total for Question 3 = 4 marks)</div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">7</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="display: flex; justify-content: space-between; font-size: 10pt; font-weight: 700; margin-bottom: 6px; line-height: 1.38;">
+        <span><strong>4</strong> &nbsp;Explain why English armies achieved decisive victories at the Battles of Falkirk (1298) and Agincourt (1415).</span>
+        <span style="white-space: nowrap; margin-left: 12px;">(12)</span>
+      </div>
+      <div style="border: 1.2px solid #000; padding: 8px 12px; margin-bottom: 10px; background: #f9fafb; font-size: 9pt;">
+        <div style="font-weight: 700; margin-bottom: 4px;">You may use the following in your answer:</div>
+        <ul style="margin: 0 0 4px 18px; padding: 0;">
+          <li>tactical use of the longbow</li>
+          <li>choice of terrain and enemy mistakes</li>
+        </ul>
+        <div style="font-weight: 700;">You must also use information of your own.</div>
+      </div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">8</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="font-size: 8.8pt; font-weight: 700; color: #52525b; margin-bottom: 4px;">Question 4 continued &mdash; Explain Why (12 Marks)</div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      <div style="margin-top: auto; text-align: right; font-size: 8.5pt; font-weight: 700;">(Total for Question 4 = 12 marks)</div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">9</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="background: #f4f4f5; border: 1.5px solid #000; padding: 7px 10px; font-size: 9.2pt; font-weight: 800; text-align: center; text-transform: uppercase; margin-bottom: 8px;">
+        Answer EITHER Question 5 OR Question 6 &bull; Spelling, Punctuation &amp; Grammar (SPaG) Assessed (4 Marks)
+      </div>
+      <div style="border: 1.2px solid #000; padding: 8px 12px; margin-bottom: 8px; background: #fff;">
+        <div style="font-weight: 800; text-transform: uppercase; font-size: 8.5pt; margin-bottom: 3px;">EITHER</div>
+        <div style="display: flex; justify-content: space-between; font-size: 9.6pt; font-weight: 700; margin-bottom: 4px; line-height: 1.32;">
+          <span><strong>5</strong> &nbsp;‘Changes in weaponry were the main reason why the nature of warfare changed in the period c1700–present.’ How far do you agree? Explain your answer.</span>
+          <span style="white-space: nowrap; margin-left: 10px;">(16 + 4 SPaG)</span>
+        </div>
+        <div style="font-size: 8.6pt; padding-left: 14px;">
+          You may use: &bull; Minié rifles, machine guns, tanks and precision weapons &nbsp;&bull;&nbsp; transport, communications and command reforms &mdash; <strong>You must also use information of your own.</strong>
+        </div>
+      </div>
+      <div style="border: 1.2px solid #000; padding: 8px 12px; margin-bottom: 10px; background: #fff;">
+        <div style="font-weight: 800; text-transform: uppercase; font-size: 8.5pt; margin-bottom: 3px;">OR</div>
+        <div style="display: flex; justify-content: space-between; font-size: 9.6pt; font-weight: 700; margin-bottom: 4px; line-height: 1.32;">
+          <span><strong>6</strong> &nbsp;‘Edward Cardwell’s army reforms (1868–81) were the most significant turning point in how British soldiers were recruited and trained in the years c1250–present.’ How far do you agree? Explain your answer.</span>
+          <span style="white-space: nowrap; margin-left: 10px;">(16 + 4 SPaG)</span>
+        </div>
+        <div style="font-size: 8.6pt; padding-left: 14px;">
+          You may use: &bull; abolishing purchase and introducing short service (1871) &nbsp;&bull;&nbsp; conscription and the New Model Army &mdash; <strong>You must also use information of your own.</strong>
+        </div>
+      </div>
+      <div style="font-size: 8.8pt; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 14px;">
+        <span>Indicate which question you are answering by ticking a box:</span>
+        <span>Question 5 <span class="tick-box"></span></span>
+        <span>Question 6 <span class="tick-box"></span></span>
+      </div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">10</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame"><div style="font-size: 8.8pt; font-weight: 700; color: #52525b; margin-bottom: 4px;">Question 5 / Question 6 continued &mdash; Evaluative Essay (16 Marks + 4 SPaG)</div>
+       <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+       </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">11</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame"><div style="font-size: 8.8pt; font-weight: 700; color: #52525b; margin-bottom: 4px;">Question 5 / Question 6 continued &mdash; Evaluative Essay (16 Marks + 4 SPaG)</div>
+       <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+       </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">12</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame"><div style="font-size: 8.8pt; font-weight: 700; color: #52525b; margin-bottom: 4px;">Question 5 / Question 6 continued &mdash; Evaluative Essay (16 Marks + 4 SPaG)</div>
+       <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+       </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">13</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame"><div style="font-size: 8.8pt; font-weight: 700; color: #52525b; margin-bottom: 4px;">Question 5 / Question 6 continued &mdash; Evaluative Essay (16 Marks + 4 SPaG)</div>
+       <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+       <div style="margin-top: auto; text-align: right; font-size: 8.5pt; font-weight: 700;">(Total for Question 5 or Question 6 = 20 marks)</div></div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">14</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="font-size: 9pt; font-weight: 800; text-transform: uppercase; border-bottom: 1.5px solid #000; padding-bottom: 4px; margin-bottom: 6px;">
+        ADDITIONAL SPACE (Write the Question Number clearly in the margin)
+      </div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">15</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="pearson-turn-over">Turn over &#9654;</span>
+        </div>
+      </div>
+    </div>
+  
+    <div class="page">
+      <div class="corner-reg-mark"></div>
+      <div class="scanner-margin-zone">
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
+      </div>
+      <div class="pearson-frame">
+      <div style="border-bottom: 2px solid #000; padding-bottom: 8px; margin-bottom: 16px; font-weight: 900; font-size: 11pt; text-transform: uppercase;">
+        BLANK PAGE / SPaG &amp; END-OF-PAPER REVIEW CHECKLIST
+      </div>
+      <div style="border: 1.5px solid #000; border-radius: 6px; padding: 14px 16px; background: #fafafa; font-size: 9.2pt; line-height: 1.55;">
+        <div style="font-weight: 800; margin-bottom: 6px; text-transform: uppercase;">Before Handing In Your Booklet (4 SPaG Marks Available on Q5/Q6):</div>
+        <ul style="margin: 0; padding-left: 18px;">
+          <li><strong>Q1 (4m):</strong> Did you include one clear feature + one specific historical London WWII detail for BOTH (a) and (b)?</li>
+          <li><strong>Q2(a) (8m):</strong> Did you evaluate <em>how useful</em> BOTH Sources A and B are using Content + Provenance (NOP) + Own Knowledge?</li>
+          <li><strong>Q2(b) (4m):</strong> Did you pick a quote, write a matched question, name a genuine 1939–45 archive (e.g. TNA HO 186 / INF 1 / Mass Observation), and explain how it helps?</li>
+          <li><strong>Q3 (4m):</strong> Did you compare BOTH eras inside one clear theme/criterion with specific detail from each period?</li>
+          <li><strong>Q4 (12m):</strong> Did you write three PEEL causal paragraphs adding independent knowledge beyond the two stimulus bullets?</li>
+          <li><strong>Q5/Q6 (16m + 4 SPaG):</strong> Did you weigh the stated factor against rival factors across the named period and reach a sustained final judgement?</li>
+        </ul>
+      </div>
+      <div style="margin: auto 0; text-align: center; font-weight: 900; font-size: 11.5pt; letter-spacing: 0.8px; border: 2px solid #000; padding: 10px;">
+        TOTAL FOR SECTION B = 40 MARKS &nbsp;&bull;&nbsp; TOTAL FOR PAPER = 56 MARKS
+      </div>
+      <div style="margin-top: auto; font-size: 7.8pt; color: #52525b; text-align: center;">
+        Pearson Edexcel is a registered trademark of Pearson Education Ltd. Independent classroom mock created by The History Revision Hub; not endorsed by Pearson.
+      </div>
+    </div>
+      <div class="pearson-page-footer">
+        <div class="pearson-page-num">16</div>
+        <div class="pearson-barcode-block">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
+    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
+      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
+      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
+      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
+      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
+      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
+      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
+      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
+    </svg>
+    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
+      H R H - 1 H I 0 - 1 2 - M O C K
+    </div>
+  </div></div>
+        <div class="pearson-footer-right">
+          <span class="reg-squares">&#9632; &#9632; &#9632;</span>
+        </div>
+      </div>
+    </div>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var s = params.get('school') || params.get('dept');
+      if (s) {
+        document.querySelectorAll('.school-brand-target').forEach(function (el) {
+          el.textContent = s;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

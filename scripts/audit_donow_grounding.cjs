@@ -47,9 +47,11 @@ const CANONICAL_UNITS = [
   'ocr_foundations_of_rome',
   'ocr_persian_empire',
   'post_war_britain',
+  'russia_soviet_union',
   'second_british_empire',
   'the_shoah',
   'usa',
+  'warfare_british_society',
   'water_and_sanitation',
   'weimar_nazi_germany',
 ];

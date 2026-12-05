@@ -20,8 +20,10 @@ import { ANGLO_SAXON_NORMAN_CORNERS } from './arena_corners/anglo_saxon_norman.j
 import { RICHARD_AND_JOHN_CORNERS } from './arena_corners/richard_and_john.js';
 import { HENRY_VIII_MINISTERS_CORNERS } from './arena_corners/henry_viii_ministers.js';
 import { MIGRANTS_BRITAIN_CORNERS } from './arena_corners/migrants_britain.js';
+import { WARFARE_BRITISH_SOCIETY_CORNERS } from './arena_corners/warfare_british_society.js';
 import { THE_SHOAH_CORNERS } from './arena_corners/the_shoah.js';
 import { COLD_WAR_CORNERS } from './arena_corners/cold_war.js';
+import { RUSSIA_SOVIET_UNION_CORNERS } from './arena_corners/russia_soviet_union.js';
 import { WEIMAR_NAZI_GERMANY_CORNERS } from './arena_corners/weimar_nazi_germany.js';
 import { EEE_CORNERS } from './arena_corners/eee.js';
 import { USA_CORNERS } from './arena_corners/usa.js';
@@ -69,8 +71,10 @@ export const ARENA_CORNERS_REGISTRY = {
   richard_and_john: RICHARD_AND_JOHN_CORNERS,
   henry_viii_ministers: HENRY_VIII_MINISTERS_CORNERS,
   migrants_britain: MIGRANTS_BRITAIN_CORNERS,
+  warfare_british_society: WARFARE_BRITISH_SOCIETY_CORNERS,
   the_shoah: THE_SHOAH_CORNERS,
   cold_war: COLD_WAR_CORNERS,
+  russia_soviet_union: RUSSIA_SOVIET_UNION_CORNERS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_CORNERS,
   eee: EEE_CORNERS,
   usa: USA_CORNERS,

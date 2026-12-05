@@ -1,0 +1,2235 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Russia and the Soviet Union, 1917–41 • Walk-In Teacher Guide &amp; Scheme of Work (17 Pages) | The History Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #991b1b;
+      --accent-dark: #7f1d1d;
+      --accent-soft: #fef2f2;
+      --accent-border: #fca5a5;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+    body {
+      background: #cbd5e1;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .screen-toolbar-actions a,
+    .screen-toolbar-actions button {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border: 1px solid #fbbf24;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      margin-left: 6px;
+    }
+    .page.sow-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 7mm auto;
+      padding: 8mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+    }
+    .page-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+      min-height: 0;
+    }
+    .sow-masthead,
+    .sow-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 1.1mm;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .sow-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #cbd5e1;
+      padding-top: 1.2mm;
+      margin-top: 1.4mm;
+      font-size: 8.2pt;
+      color: #475569;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sow-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 8.2pt;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 3.0mm 4.0mm;
+      border-bottom: 2.5px solid #f59e0b;
+    }
+    .hero-kicker {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #fde68a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #fef3c7;
+      padding: 0.5mm 2.2mm;
+      border-radius: 3px;
+      font-size: 8.2pt;
+      font-weight: 700;
+    }
+    .hero-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 13.2pt;
+      line-height: 1.16;
+      margin-top: 0.8mm;
+      color: #ffffff;
+    }
+    .matrix-bar {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1.1mm 2.4mm;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .enquiry-banner {
+      background: var(--accent-soft);
+      border: 1.2px solid var(--accent-border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 5px;
+      padding: 2.0mm 3.0mm;
+    }
+    .enquiry-title-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .enquiry-code-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.5mm 2.0mm;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .enquiry-h2 {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.18;
+    }
+    .enquiry-eq-line {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.0pt;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-top: 0.7mm;
+    }
+    .two-col-grid {
+      display: grid;
+      gap: 2.2mm;
+    }
+    .crib-card {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.8mm 2.6mm;
+      background: #ffffff;
+    }
+    .card-heading {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8mm;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.5mm;
+    }
+    .body-copy {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .crib-ul {
+      padding-left: 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .phase-row {
+      margin-bottom: 0.7mm;
+    }
+    .phase-row:last-child {
+      margin-bottom: 0;
+    }
+    .time-chip {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 8.2pt;
+      padding: 0 1.3mm;
+      border-radius: 2px;
+      margin-right: 0.6mm;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .screen-toolbar {
+        display: none !important;
+      }
+      .page.sow-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .page.sow-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+      .crib-card,
+      .enquiry-banner,
+      .hero-banner,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>
+      <strong style="font-size:9.2pt;">Russia and the Soviet Union, 1917–41 &bull; Walk-In Teacher Guide &amp; SOW</strong>
+      <span style="margin-left:8px;font-size:8pt;color:#fde68a;font-weight:700;">Staff Planning Pack &bull; 17 Pages (A4 Portrait &bull; Corner Staple)</span>
+    </div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=russia_soviet_union">&larr; Back to Unit Hub</a>
+      <a href="/pdfs/russia_soviet_union_scheme_of_work.pdf" download>&darr; Download PDF (17p)</a>
+      <button type="button" onclick="window.print()">&#128424; Print Teacher Guide</button>
+    </div>
+  </div>
+
+  
+  <section class="page sow-page" data-page="1" data-page-kind="overview">
+    <div class="page-inner">
+      <div class="sow-masthead">
+        <span>THE HISTORY REVISION HUB &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="hero-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; flex-wrap:wrap;">
+          <span class="hero-kicker">Pearson Edexcel GCSE (9–1) • Paper 3 Modern Depth Option 30 (1HI0/30)</span>
+          <span class="hero-pill">Staff Guide &bull; 16 Enquiries &bull; 17 Pages A4</span>
+        </div>
+        <h1 class="hero-title">Russia and the Soviet Union, 1917–41</h1>
+        <div class="body-copy" style="color:#f1f5f9; margin-top:0.7mm;">
+          <strong>Curriculum Specification:</strong> Pearson Edexcel GCSE (9–1) History Paper 3 Option 30: Russia and the Soviet Union, 1917–41.
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.22fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Non-Specialist Executive Summary &amp; Core Threads</div>
+          <p class="body-copy" style="margin-bottom:1mm;">A 16-enquiry Modern Depth Study tracing the collapse of Nicholas II’s autocracy in February 1917, the Bolshevik Revolution and Civil War, Lenin’s NEP retreat, Stalin’s rise and Great Terror, and the sweeping economic and social…</p>
+          <div class="body-copy" style="padding-top:0.8mm; border-top:1px dashed #cbd5e1;">
+            <strong style="color:var(--accent-dark);">Disciplinary Threads:</strong> Source Inference (4m), Causation Explain Why (12m), Source Utility (8m), Interpretations Difference &amp; Why (4m + 4m), and Evaluate…
+          </div>
+        </div>
+        <div class="crib-card" style="background:var(--accent-soft); border-left-color:var(--accent);">
+          <div class="card-heading">Curricular Pillar Reprographics Map</div>
+          <div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Classroom Textbook:</strong> 28p Master / 12p KT • Pure reading narrative</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Pupil Workbook:</strong> 4 × 20p (80p Master) • 5-Stage Spine + Tasks + Staff Mark Scheme</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Retrieval Companion:</strong> 128 Qs • 24 Pages + Rear Marking Bank</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Mastery Exam Pack:</strong> 19–79 Pages • Exam Papers &amp; WAGOLLs</div>
+        </div>
+      </div>
+
+      
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.6mm 2.6mm;">
+      <div class="body-copy" style="color:#78350f;">
+        <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
+        Specification Boundary &amp; Pastoral Dignity Note: Anchor all Paper 3 content strictly within 1917–41 (zero post-1941 Eastern Front WWII battles or Cold War).
+      </div>
+    </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>SCHEME OF WORK OVERVIEW MATRIX (ALL 16 ENQUIRIES)</span>
+          <span>2 &times; 50 MIN DELIVERY SEQUENCE PER ENQUIRY</span>
+        </div>
+        
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f172a; color:#ffffff;">
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:13mm; font-weight:800;">Enq #</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:86mm; font-weight:800;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:52mm; font-weight:800;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:38mm; font-weight:800;">Assessment / Exam Tariff</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Growth of Opposition to the Tsar in Early 1917</strong>
+          <span style="color:#475569; font-style:italic;"> — Why was Tsarist Russia close to collapse by February 1917?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.1: KT1.1 • Growing discontent among peasants and town workers…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The February Revolution, 1917</strong>
+          <span style="color:#475569; font-style:italic;"> — How did eight days of street protests topple three centuries of Romanov…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.2: KT1.2 • Immediate reasons for the February Revolution: events in…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Provisional Government, Dual Control &amp; Kornilov</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the Provisional Government fail to keep control between March and…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.3: KT1.3 • Establishment of the Provisional Government and the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Lenin’s Return &amp; the Bolshevik Seizure of Power</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the Bolsheviks seize power so swiftly in October 1917?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.4: KT1.4 • Lenin’s return and activities (including the April Theses…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Early Bolshevik Rule &amp; Brest-Litovsk</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Lenin secure Bolshevik power and end Russia’s First World War?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.1: Early Bolshevik rule: decrees, the closing of the Constituent…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Civil War &amp; Bolshevik Victory</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the Reds win the Russian Civil War against the Whites and foreign…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.2: The causes, nature and consequences of the Civil War, including…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Red Terror, War Communism &amp; Kronstadt</strong>
+          <span style="color:#475569; font-style:italic;"> — How did terror, War Communism and the Kronstadt Mutiny transform Soviet…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.3: Red Terror, Cheka, execution of Tsar Nicholas II and his family…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The NEP &amp; Bolshevik Social Change</strong>
+          <span style="color:#475569; font-style:italic;"> — Did Lenin’s New Economic Policy and social reforms transform or betray the…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.4: The New Economic Policy (NEP): reasons for, and effects of…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Struggle for Power &amp; Stalin’s Rise</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.1: The struggle for power following the death of Lenin, including…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Purges, Show Trials &amp; the NKVD Police State</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Stalin unleash the Great Terror, and how did the NKVD enforce a…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.2: The use of terror in the 1930s: reasons for, nature and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Propaganda, Official Culture &amp; the 1936 Constitution</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Stalin use propaganda, socialist realism, anti-religious…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.3: Propaganda, censorship and the media, including control over the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Education, Youth &amp; Rewriting the Past</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Stalin’s dictatorship reshape schools, youth movements and Soviet…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.4: Consolidating Stalin’s dictatorship (KT3 synthesis): propaganda…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Collectivisation, Kulaks &amp; the Famine in Ukraine</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Stalin destroy private peasant farming, and at what human cost?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.1: Reasons for, nature and impact of collectivisation, including the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Industrialisation, Five-Year Plans &amp; Stakhanovites</strong>
+          <span style="color:#475569; font-style:italic;"> — How far did Stalin’s Five-Year Plans transform the USSR into an industrial…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.2: Reasons for, nature and impact of industrialisation, including…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Living &amp; Working Conditions: Towns vs Countryside</strong>
+          <span style="color:#475569; font-style:italic;"> — Did living and working conditions improve or worsen for different social…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.3: Living and working conditions in towns and the countryside…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Women, Family Life &amp; Ethnic Persecution</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Stalin retreat to traditional family life while expanding women’s…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.4: State policies on family life, employment and the political…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      </tbody>
+    </table>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (GCSE)</span>
+      <span class="sow-pill">Page 1 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="2" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 1 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.1</span>
+            <h2 class="enquiry-h2">Growth of Opposition to the Tsar in Early 1917</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why was Tsarist Russia close to collapse by February 1917?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.1: KT1.1 • Growing discontent among peasants and town workers; impact of the First World War (military defeats, economic, political &amp; social effects, Tsar as…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Analyse how First World War defeats, economic hardship, and political mismanagement eroded Tsar Nicholas II’s autocratic authority by early 1917. Core specification alignment: KT1.1 • Growing discontent among peasants and town workers; impact of the First World War (military defeats, economic, political &amp; social effects, Tsar as commander-in-chief); Rasputin.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">How did First World War military defeats weaken Russia by 1916?</li><li class="body-copy">Why did peasant discontent grow between 1915 and 1917?</li><li class="body-copy">What social and economic effects hit town workers in early 1917?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Military Defeats in the First World War to Economic Crisis and Town…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The Tsar as Commander-in-Chief &amp; Alexandra, Rasputin, and Royal…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What social and economic effects hit town workers in early 1917?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Prices soared by 300% while factory wages lagged far behind, leaving town workers queuing in freezing streets for scarce bread and coal while railway breakdowns halted food and fuel deliveries.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Why Did Tsarism Lose Legitimacy Before February…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The State Duma — a parliament whose powers… • Q2: Britain and France. • Q3: Overcrowded barracks, unsafe long shifts, low…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> The official pass confirms that Russia possessed a formal State Duma parliament with…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Because the Okhrana wrote confidentially to warn the Interior Ministry of real unrest…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> The artist makes Rasputin tower ominously above the crown while shrinking Tsar Nicholas II…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Written two days before Rasputin’s murder, Alexandra’s private letter explicitly urges…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> First, front-line troops suffered extreme equipment shortages and exhaustion, sharing two…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 2 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="3" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 2 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.2</span>
+            <h2 class="enquiry-h2">The February Revolution, 1917</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did eight days of street protests topple three centuries of Romanov rule?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.2: KT1.2 • Immediate reasons for the February Revolution: events in Petrograd in February 1917 (including strikes and the mutiny in the army); the Tsar’s…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Trace the eight-day escalation in Petrograd from Putilov lockouts and Women’s Day marches to the garrison mutiny and Nicholas II’s abdication. Core specification alignment: KT1.2 • Immediate reasons for the February Revolution: events in Petrograd in February 1917 (including strikes and the mutiny in the army); the Tsar’s absence and abdication.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">How did immediate strikes ignite the February Revolution in Petrograd?</li><li class="body-copy">Why did street protests grow unstoppable on 24–25 February 1917?</li><li class="body-copy">Why did the mutiny in the Petrograd Garrison decide the February Revolution?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Putilov Strikes and International Women’s Day to Fatal Orders and…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The Tsar’s Absence and Twin Centres of Power &amp; Abdication at Pskov…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the mutiny in the Petrograd Garrison decide the February Revolution?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> After troops reluctantly shot 40 unarmed demonstrators on 26 February, the Pavlovsky and Volynsky regiments refused further orders, shot their officers, armed workers, and joined the revolt…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“What Delivered the Fatal Blow on 27 Feb–2 Mar 1917?”).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Mogilev (Stavka Imperial Army Headquarters). • Q2: Printed paper roubles lost buying power, so… • Q3: Bloody Sunday (January 1905).
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> You can infer that ordinary soldiers seized both armed force and city transport, shown by…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Sukhanov is highly useful because as an experienced socialist journalist living inside…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Rodzianko’s purpose was to frighten Nicholas II out of his complacency at Mogilev and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Kirpichnikov explains that being ordered to shoot unarmed neighbours on Sunday left…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Nicholas framed his abdication as a noble wartime sacrifice made “in agreement with the…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 3 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="4" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 3 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.3</span>
+            <h2 class="enquiry-h2">The Provisional Government, Dual Control &amp; Kornilov</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the Provisional Government fail to keep control between March and September 1917?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.3: KT1.3 • Establishment of the Provisional Government and the problems it faced (including Dual Control and Soviet Order Number 1); Kerensky; weaknesses and…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Evaluate how Dual Control, Soviet Order Number 1, the decision to continue WWI, and the Kornilov Revolt destroyed the Provisional Government’s authority. Core specification alignment: KT1.3 • Establishment of the Provisional Government and the problems it faced (including Dual Control and Soviet Order Number 1); Kerensky; weaknesses and failures; significance of the Kornilov Revolt.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">What problems did the newly formed Provisional Government face in March 1917?</li><li class="body-copy">How did Dual Control and Soviet Order Number 1 weaken the government?</li><li class="body-copy">Why were the Provisional Government’s policies on war and land failures?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Establishment of the Provisional Government to Weaknesses Over War…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Kerensky and the Disastrous June Offensive &amp; Significance of the…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why were the Provisional Government’s policies on war and land failures?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Ministers continued the First World War to secure Western Allied loans and delayed land redistribution for legal reasons, causing troops to desert and peasants to seize noble estates violently.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was the Provisional Government Doomed from March, or…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Tauride Palace. • Q2: Mikhail refused to accept the crown unless… • Q3: Rapid population growth left peasant plots…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> First, you can infer that officers and Duma ministers lost independent command, since…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Ministers wanted to stop angry peasants raiding noble estates and maintain legal property…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Kornilov issued this telegram as political propaganda to justify marching troops onto…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> The banners reading “Down with the Capitalist Ministers” and “All Land to the People”…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Buchanan confirms that defeating Kornilov destroyed Kerensky’s support on both sides…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 4 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="5" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 4 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.4</span>
+            <h2 class="enquiry-h2">Lenin’s Return &amp; the Bolshevik Seizure of Power</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the Bolsheviks seize power so swiftly in October 1917?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.4: KT1.4 • Lenin’s return and activities (including the April Theses and the growth in support for the Bolshevik Party); the July Days; the Bolshevik seizure…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain how Lenin’s April Theses, recovery after the July Days, and Trotsky’s Military Revolutionary Committee enabled the Bolshevik seizure of power in October 1917. Core specification alignment: KT1.4 • Lenin’s return and activities (including the April Theses and the growth in support for the Bolshevik Party); the July Days; the Bolshevik seizure of power in October 1917; reasons for their success; roles of Trotsky and Lenin.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">How did Lenin’s return and April Theses transform Bolshevik policy in April 1917?</li><li class="body-copy">How did the Bolsheviks recover from the July Days by September 1917?</li><li class="body-copy">What distinct roles did Lenin and Trotsky play in planning October 1917?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Lenin’s Return and the April Theses to Roles of Lenin and Trotsky…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The Bolshevik Seizure of Power &amp; Reasons for Bolshevik Victory in…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What distinct roles did Lenin and Trotsky play in planning October 1917?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Lenin secretly returned to bully doubting colleagues into voting for an immediate uprising before the All-Russian Congress of Soviets met, while Trotsky organised the troops, weapons, and…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was October 1917 Lenin &amp; Trotsky’s Triumph or…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: To defend Petrograd against General Lavr Kornilo… • Q2: Soldiers only obeyed Provisional Government… • Q3: Kronstadt Naval Base.
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> First, you can infer that Lenin won over tired soldiers by uniquely refusing any support…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> The photograph suggests that Trotsky projected military authority and direct command over…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Reed’s eyewitness report is highly useful because it shows ordinary city life (trams and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Printing the Decree on Land immediately proved to millions of peasants that the new Soviet…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Martov’s speech reveals that moderate socialists angrily condemned the takeover as a…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 5 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="6" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 5 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.1</span>
+            <h2 class="enquiry-h2">Early Bolshevik Rule &amp; Brest-Litovsk</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Lenin secure Bolshevik power and end Russia’s First World War?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.1: Early Bolshevik rule: decrees, the closing of the Constituent Assembly; Treaty of Brest-Litovsk: reasons for, terms, significance and reactions.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain how early Bolshevik decrees built support, why Lenin shut down the Constituent Assembly, and why the Treaty of Brest-Litovsk divided Russia. Core specification alignment: Early Bolshevik rule: decrees, the closing of the Constituent Assembly; Treaty of Brest-Litovsk: reasons for, terms, significance and reactions.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">How did early Bolshevik decrees strengthen Lenin’s grip on power in 1917?</li><li class="body-copy">How did the Bolsheviks weaken political opposition before winter 1917?</li><li class="body-copy">Why did Lenin shut down the Constituent Assembly after only one day?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Popular Bolshevik Decrees &amp; Sovnarkom to Closing the Constituent…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Treaty of Brest-Litovsk: Reasons &amp; Terms &amp; Significance &amp; Hostile…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Lenin shut down the Constituent Assembly after only one day?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> When Russia’s November 1917 election gave the Socialist Revolutionaries 370 seats against 175 Bolshevik seats, Lenin rejected parliamentary democracy as bourgeois and sent Red Guards to close…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was Brest-Litovsk Wise Realism or National…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Army mutinies, the failed June Offensive, and… • Q2: Immediate peace without annexations, peasant… • Q3: Food shortages, cold weather, Petrograd strikes…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reveals that Russia surrendered its entire western industrial and agricultural…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B is very useful because it captures organised, large-scale urban opposition…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Lenin adopted peasant land seizures because the Bolsheviks had very little rural following…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals sharp disagreement inside the leadership, showing Lenin valued preserving…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E strongly confirms Lenin’s warning in Source D by showing that ordinary peasant…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 6 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="7" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 6 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.2</span>
+            <h2 class="enquiry-h2">The Civil War &amp; Bolshevik Victory</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the Reds win the Russian Civil War against the Whites and foreign powers?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.2: The causes, nature and consequences of the Civil War, including the roles of Trotsky and foreign intervention; reasons for Bolshevik victory and White…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Analyse the causes and nature of the Civil War, evaluate Trotsky’s Red Army leadership and foreign intervention, and explain why the Reds defeated the Whites. Core specification alignment: The causes, nature and consequences of the Civil War, including the roles of Trotsky and foreign intervention; reasons for Bolshevik victory and White defeat.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">What were the main causes of the Civil War and who fought in it?</li><li class="body-copy">What was the nature of the Civil War and why did foreign intervention fail?</li><li class="body-copy">How did Leon Trotsky turn the Red Army into a disciplined winning force?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Causes &amp; Rival Factions of the Civil War to Leon Trotsky &amp; the Red…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Bolshevik Strengths vs White Defeat &amp; Consequences of the Civil War…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did Leon Trotsky turn the Red Army into a disciplined winning force?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> As War Commissar, Trotsky expanded the Red Army to five million conscripts, forced experienced ex-tsarist officers to serve under political commissars, restored the death penalty, and rallied…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Did the Reds Win the Civil War, or Did the Whites…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Officers felt Russia had betrayed the nation by… • Q2: Bolshevik Red Guards closed it after one sitting… • Q3: Railway workers blocked his trains and Bolshevik…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Moor showed a Red Army soldier pointing straight at the viewer against smoking factory…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B sought to terrify Russians by blaming Trotsky and Jewish or &quot;alien&quot; Bolsheviks for…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C reveals that Trotsky enforced absolute obedience through fear of instant…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D is highly useful because it comes from a senior White general admitting privately…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows Allied intervention was half-hearted and inconsistent—Britain and its…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 7 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="8" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 7 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.3</span>
+            <h2 class="enquiry-h2">Red Terror, War Communism &amp; Kronstadt</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.3: Red Terror, Cheka, execution of Tsar Nicholas II and his family, Kronstadt Mutiny; centralisation, Politburo, creation of the USSR; War Communism: reasons…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the Red Terror and execution of the Romanovs, analyse War Communism’s effects and unpopularity, and evaluate why the Kronstadt Mutiny and Politburo centralisation reshaped Soviet power. Core specification alignment: Red Terror, Cheka, execution of Tsar Nicholas II and his family, Kronstadt Mutiny; centralisation, Politburo, creation of the USSR; War Communism: reasons, effects and unpopularity.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Why did the Bolsheviks kill Nicholas II and launch the Red Terror in 1918?</li><li class="body-copy">What were the reasons for War Communism and what harsh policies did it impose?</li><li class="body-copy">What were the effects and unpopularity of War Communism by 1921?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The Red Terror &amp; Execution of the Romanovs to Effects, Famine &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The Kronstadt Naval Mutiny &amp; Centralisation, the Politburo &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What were the effects and unpopularity of War Communism by 1921?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Peasants killed livestock and sowed half as much grain rather than surrender harvests, sparking a catastrophic 1921 famine that killed five million people alongside furious strikes in starving…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was War Communism Necessary Military Survival or…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Radical Bolsheviks distrusted aristocratic… • Q2: White commanders returned seized land to former… • Q3: Lenin created the Cheka under Felix Dzerzhinsky…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A captures the stark contrast between former imperial majesty and captivity: dressed…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B is very useful because it reveals the international scale of childhood starvation…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Dzerzhinsky spoke bluntly to intimidate potential anti-Bolshevik conspirators with the…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals the sailors were not monarchists trying to bring back the Tsar; instead…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Although Red Army troops crushed the Kronstadt rebels physically, Source E proves their…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 8 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="9" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 8 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.4</span>
+            <h2 class="enquiry-h2">The NEP &amp; Bolshevik Social Change</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.4: The New Economic Policy (NEP): reasons for, and effects of, policies. Social changes under the Bolsheviks: women, education and culture.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Evaluate the reasons for and effects of the New Economic Policy, and assess how far Bolshevik policies transformed the lives of women, education and culture by 1924. Core specification alignment: The New Economic Policy (NEP): reasons for, and effects of, policies. Social changes under the Bolsheviks: women, education and culture.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">What were Lenin’s reasons for introducing the New Economic Policy in 1921?</li><li class="body-copy">What were the economic effects of the NEP on farms, shops and factories?</li><li class="body-copy">How far did Bolshevik social changes improve the lives of women by 1924?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The New Economic Policy: Reasons &amp; Terms to Social Changes for…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Education, Literacy Drives &amp; Youth Organisations &amp; Agitprop, Cinema…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How far did Bolshevik social changes improve the lives of women by 1924?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Did the NEP &amp; 1920s Culture Fulfil or Betray the 1917…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Loyal sailors mutinied over starving cities and… • Q2: Power concentrated inside a small five-member… • Q3: Years of Civil War destruction, broken railways…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Lenin frames the NEP not as surrendering socialism, but as a temporary tactical deal with…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows boys and girls dressed in matching Pioneer uniforms beneath collective…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C expresses Kollontai’s genuine radical ambition, yet it reflects an ideal rather…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D is highly useful for capturing authentic class bitterness among urban militants…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves the Bolshevik state treated literacy as both an obligation and a funded…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 9 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="10" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 9 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.1</span>
+            <h2 class="enquiry-h2">The Struggle for Power &amp; Stalin’s Rise</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.1: The struggle for power following the death of Lenin, including the strengths and weaknesses of Stalin and his rivals (Trotsky, Kamenev, Zinoviev, Bukharin).
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Compare the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev and Bukharin, and explain how Stalin outmanoeuvred every rival to emerge as sole leader by 1929. Core specification alignment: The struggle for power following the death of Lenin, including the strengths and weaknesses of Stalin and his rivals (Trotsky, Kamenev, Zinoviev, Bukharin). The emergence of Stalin as leader of the USSR.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Why did Lenin’s death in 1924 create a dangerous struggle for power?</li><li class="body-copy">What strengths and weaknesses divided Stalin and his Politburo rivals?</li><li class="body-copy">How did Stalin’s “Socialism in One Country” help defeat Trotsky by 1925?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Lenin’s Death &amp; His Suppressed Testament to Isolating Trotsky…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Crushing the United Opposition &amp; Defeating Bukharin &amp; Stalin’s…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did Stalin’s “Socialism in One Country” help defeat Trotsky by 1925?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Teaming up with Kamenev and Zinoviev, Stalin painted Trotsky’s &quot;Permanent Revolution&quot; as reckless and appealed to Russian pride with &quot;Socialism in One Country&quot;, forcing Trotsky to resign as War…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Did Stalin Win Power by Skill, or Did Rivals Hand It…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: They hated seeing private Nepmen traders and… • Q2: Real power lay inside the central Party leadersh… • Q3: Trotsky built and led the Red Army to victory…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A captures real warmth in summer 1922 and was heavily reprinted by Stalin to portray…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows Trotsky reduced from commanding the five-million Red Army to a lone writer…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows Lenin clearly recognised Stalin’s General Secretary post gave him dangerous…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D is highly revealing because it was recorded secretly by a bitter rival speaking to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves Stalin knew how to craft optimistic patriotic slogans—making Russian…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 10 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="11" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 10 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.2</span>
+            <h2 class="enquiry-h2">Purges, Show Trials &amp; the NKVD Police State</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Stalin unleash the Great Terror, and how did the NKVD enforce a police state?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.2: The use of terror in the 1930s: reasons for, nature and consequences of the purges, including the purges of the armed forces; the NKVD, police state, labour…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the reasons for and nature of the 1930s purges, analyse the NKVD, Gulag labour camps, show trials and purges of the armed forces, and evaluate their devastating consequences. Core specification alignment: The use of terror in the 1930s: reasons for, nature and consequences of the purges, including the purges of the armed forces; the NKVD, police state, labour camps (the Gulag) and the show trials.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Why did Stalin launch his 1930s purges after Sergei Kirov’s murder?</li><li class="body-copy">What was the nature and purpose of the Moscow Show Trials between 1936 and 1938?</li><li class="body-copy">How did the NKVD operate as a terrifying police state during Yezhov’s peak years?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Reasons for the Purges &amp; Kirov’s Murder to Yezhov’s NKVD &amp; the…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Purges of the Red Army &amp; Armed Forces &amp; Labour Camps (the Gulag) &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did the NKVD operate as a terrifying police state during Yezhov’s peak years?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Under Nikolai Yezhov from 1936 to 1938, the NKVD operated with regional arrest and execution quotas, midnight knocks, legalised torture and network informers—making the USSR a pervasive police…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was the Great Terror Driven Chiefly by Stalin’s Will…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Stalin outmanoeuvred them using the Ban on… • Q2: The Cheka, which arrested and executed suspected… • Q3: Trotsky had recruited 50,000 experienced ex-tsar…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows Yezhov walking as a trusted insider beside Stalin at the height of the 1937…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B is extremely useful because it demonstrates the bureaucratic, assembly-line…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C conveys the silent, freezing agony of mothers and wives queueing month after month…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Vyshinsky’s theatrical fury aimed to convince terrified Soviet listeners and foreign…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> While Source B shows instant execution verdicts, Source E proves even prisoners spared…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 11 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="12" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 11 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.3</span>
+            <h2 class="enquiry-h2">Propaganda, Official Culture &amp; the 1936 Constitution</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.3: Propaganda, censorship and the media, including control over the arts and religion; official culture, including socialist realism; the New Constitution of…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Examine how Stalin’s regime controlled media, arts and religion via censorship and socialist realism, analyse the New Constitution of 1936, and assess the Cult of Stalin. Core specification alignment: Propaganda, censorship and the media, including control over the arts and religion; official culture, including socialist realism; the New Constitution of 1936; the Cult of Stalin.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">How did propaganda and censorship control Soviet media and citizens?</li><li class="body-copy">How did official culture and socialist realism reshape arts after 1932?</li><li class="body-copy">How harshly did Stalin attack religion and how did believers respond?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Propaganda, Censorship &amp; Control of the Media to Control over…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The New Constitution of 1936: Paper Democracy &amp; The Cult of Stalin…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How harshly did Stalin attack religion and how did believers respond?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Backed by the League of the Militant Godless, Stalin demolished Moscow’s grand Cathedral, arrested 80,000 priests and shut all but 500 Orthodox churches by 1939 alongside mosques, yet over half…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was Stalin’s Popularity Sincere Devotion or Terrified…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: To publicly humiliate and destroy Lenin’s Old… • Q2: The state censorship agency established to vet… • Q3: The 1920s welcomed experimental avant-garde…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Moor mocks Christian teaching as hypocritical—depicting priests blessing weapons and wealth…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B reveals Stalin’s obsession with monumental socialist grandeur—planning to dwarf…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C is very useful because its official definition forced writers and painters to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that much of the ecstatic applause celebrating Stalin was driven by sheer…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> While Article 125 loudly proclaimed democratic speech freedoms, Article 126 guaranteed a…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 12 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="13" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 12 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.4</span>
+            <h2 class="enquiry-h2">Education, Youth &amp; Rewriting the Past</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.4: Consolidating Stalin’s dictatorship (KT3 synthesis): propaganda, censorship and official culture in schools and youth; rewriting history, Short Course and…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain how 1930s schools returned to strict discipline and state propaganda, assess youth groups like Pioneers and Komsomol, and examine how Stalin rewrote Soviet history. Core specification alignment: Consolidating Stalin’s dictatorship (KT3 synthesis): propaganda, censorship and official culture in schools and youth; rewriting history, Short Course and the Cult of Stalin.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">How did Stalin turn 1930s Soviet schools into strict political training?</li><li class="body-copy">How did Pioneers and Komsomol mobilise Soviet youth under Stalin?</li><li class="body-copy">Why did Stalin invest enormous effort in rewriting Soviet history by 1938?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Strict Discipline, Exams &amp; Political Schools to Rewriting History &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Everyday Conformity, Private Doubts &amp; Survival &amp; Synthesis: How…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Stalin invest enormous effort in rewriting Soviet history by 1938?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> By purging old photographs, withdrawing library books and issuing the compulsory 1938 Short Course textbook, Stalin deleted Trotsky and other purged rivals while inventing a glorious…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was 1930s Soviet Youth Indoctrination Successful…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: It promised secret votes, free speech and civil… • Q2: Art had to portray cheerful, heroic workers and… • Q3: Early Bolshevik schools scrapped formal exams…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Circulation of warm images like Source A softened Stalin’s ruthless image into a gentle…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B is very useful because it captures the empowering pride of learning to read while…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C is completely unreliable about 1918, since Trotsky actually commanded the Red Army…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D proves that school slogans failed to convince every pupil—observing food queues…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Together, Sources C and E prove state control operated both destructively and…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 13 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="14" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 13 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.1</span>
+            <h2 class="enquiry-h2">Collectivisation, Kulaks &amp; the Famine in Ukraine</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Stalin destroy private peasant farming, and at what human cost?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.1: Reasons for, nature and impact of collectivisation, including the end of the NEP, mechanisation and attacks on the kulaks. The Famine in Ukraine, 1932–33.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain why Stalin ended the NEP for collectivisation and mechanisation, analyse the brutal war on kulaks, and evaluate the 1932–33 Famine in Ukraine. Core specification alignment: Reasons for, nature and impact of collectivisation, including the end of the NEP, mechanisation and attacks on the kulaks. The Famine in Ukraine, 1932–33.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Why did Stalin end the NEP and launch collective farming in 1929?</li><li class="body-copy">How were collectives organised and controlled through tractor stations?</li><li class="body-copy">How did the attack on the kulaks harm farming during collectivisation?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Reasons for Ending the NEP &amp; Collectivisation to “Liquidation of…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Peasant Resistance &amp; Livestock Slaughter &amp; The Famine in Ukraine…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did the attack on the kulaks harm farming during collectivisation?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Branding any prosperous or reluctant peasant a greedy &quot;kulak&quot;, Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1.8 million families into cattle wagons bound for Siberian camps…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Was Collectivisation a Brutal Success or an…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Komsomol shock brigades raided hidden grain… • Q2: Peasants withheld grain over low state prices… • Q3: It ended grain requisitioning, set a fixed tax…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A proves the famine was heavily state-driven: even when overall grain harvests…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B caricatures richer farmers (&quot;kulaks&quot;) and village priests as lazy, selfish…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Stalin frames small private farms as incompatible with rapid industrial survival, arguing…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D is deeply useful because an eyewitness brigade member confesses how ideological…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves the Soviet state criminalised even gleaning leftover fallen stalks on…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 14 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="15" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 14 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.2</span>
+            <h2 class="enquiry-h2">Industrialisation, Five-Year Plans &amp; Stakhanovites</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.2: Reasons for, nature and impact of industrialisation, including the role of Gosplan, the Five-Year Plans (successes and failures) and the Stakhanovite…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Analyse the reasons for rapid industrialisation, explain how Gosplan directed three Five-Year Plans, weigh genuine successes against serious failures, and evaluate the Stakhanovite Movement. Core specification alignment: Reasons for, nature and impact of industrialisation, including the role of Gosplan, the Five-Year Plans (successes and failures) and the Stakhanovite Movement.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Why did Stalin launch rapid industrialisation and replace the NEP?</li><li class="body-copy">How did Gosplan steer the three Five-Year Plans between 1928 and 1941?</li><li class="body-copy">What major successes did Stalin’s Five-Year Plans achieve by 1941?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Reasons for Stalin’s Rapid Industrialisation Drive to Spectacular…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Failures, Botched Quality &amp; Slave Labour &amp; The Stakhanovite…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What major successes did Stalin’s Five-Year Plans achieve by 1941?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity jumped tenfold—forging Magnitogorsk steelworks, Kuznetsk mines, Dnieproges dam and…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Were the Five-Year Plans Worth the Terrible Human…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Collectivisation doubled state grain deliveries… • Q2: Factory managers, engineers and specialists… • Q3: Lack of capital investment, damaged wartime…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A is very useful for showing the authentic, massive scale of Soviet heavy electrical…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B is unreliable as an average view because it is pure socialist realism propaganda…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Stalin framed rapid targets as national life-or-death survival—exactly ten years before…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D captures the astonishing paradox of Stalinist industrialisation: untrained…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Whereas Source B portrays cheerful workers celebrating Stakhanovite glory, Source E reveals…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 15 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="16" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 15 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.3</span>
+            <h2 class="enquiry-h2">Living &amp; Working Conditions: Towns vs Countryside</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Did living and working conditions improve or worsen for different social groups between 1928 and 1941?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.3: Living and working conditions in towns and the countryside, including the impact on different social groups.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Compare living and working conditions in rapidly growing Soviet towns and collective-farm countryside, and evaluate how Stalinist policies affected distinct social groups. Core specification alignment: Living and working conditions in towns and the countryside, including the impact on different social groups.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">What were daily living conditions like inside overcrowded 1930s towns?</li><li class="body-copy">How did factory working conditions and discipline tighten between 1930 and 1940?</li><li class="body-copy">Why were living conditions much harsher in the countryside than in towns?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Living Conditions in Booming Soviet Towns to Living &amp; Working…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Sharp Inequality Among Soviet Social Groups &amp; Genuine Gains: Metro…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why were living conditions much harsher in the countryside than in towns?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers, sparse electricity and minimal…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Did Ordinary Soviet Workers Benefit Overall from Life…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Champion Stakhanovites won bonus wages, luxury… • Q2: Kolkhoz wages barely paid families, so cottage… • Q3: Guaranteed employment, free healthcare, rest…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows Soviet citizens needed official state identity booklets recording exact…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B is very useful because it highlights genuine collective benefits—subsidised sports…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C exposes the stark misery endured by deported peasant families—children trapped in…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D is highly useful because it captures vivid everyday stress invisible in steel…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Together, Sources A and E demonstrate escalating state restriction over workers’ everyday…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 16 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="17" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 16 OF 16</span>
+        <span>Russia and the Soviet Union, 1917–41</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.4</span>
+            <h2 class="enquiry-h2">Women, Family Life &amp; Ethnic Persecution</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.4: State policies on family life, employment and the political position of women. The persecution of ethnic minorities.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle famine, Red Terror, purges and NKVD execution quotas with solemn academic dignity and verified archival captions without graphic sensationalism.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain why Stalin reversed 1920s radical policies via the 1936 Family Code, evaluate changes in women’s employment and political position, and examine persecution of ethnic minorities up to 1941. Core specification alignment: State policies on family life, employment and the political position of women. The persecution of ethnic minorities.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?</li><li class="body-copy">How did the Five-Year Plans change women’s work and create a double burden?</li><li class="body-copy">Why did women’s real political power remain weak inside Stalin’s USSR?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The “Great Retreat” &amp; 1936 Family Code to The Political Position of…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Spaced Retrieval Starter:</strong> Display Do Now starter on board (3 retrieval checks).</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Narrative Exposition:</strong> Model highlighting causal links for Stages 1–3 on the Verso workbook spine.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Source Enquiry:</strong> Probe accuracy before releasing students into Recto workbook tasks 1–2.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Consolidation Check:</strong> Check misconception gaps before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: From National Tolerance to Russification &amp; Purges &amp; Ethnic…</div>
+          <div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Vocab Cloze Recall:</strong> Check exact spelling of key specification terms.</div><div class="body-copy phase-row"><span class="time-chip">14m</span> <strong>Concluding Narrative:</strong> Examine Sources D–E cross-referencing exercise.</div><div class="body-copy phase-row"><span class="time-chip">22m</span> <strong>Paper 3 Exam Task:</strong> Circulate and annotate live WAGOLL paragraphs under visualiser.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Retrieval Quiz:</strong> Record misconception items for next lesson Do Now.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did women’s real political power remain weak inside Stalin’s USSR?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936, not a single woman sat on Stalin’s Politburo or commanded real state…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pair the Verso 5-Stage Chronological Spine with Layer 2 Single-Card Tappable Steppers and Spotlight sentence stems before releasing independent Recto writing.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh structural weaknesses against human agency using the Plenary Arena Standoff (“Did Stalinism Advance or Betray Women’s Equality by…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: They replaced Church weddings with simple civil… • Q2: Stalin feared Ukrainian cultural and peasant… • Q3: Mandatory internal passports recorded nationalit…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A is useful for showing how state factories recruited millions of young single women…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows Moscow pushing public rallies to overturn centuries-old Muslim female dress…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Alarmed by plunging Soviet birth rates, rising street orphans and approaching European war…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D proves Moscow moved from punishing individual &quot;suspects&quot; to deporting an entire…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E reconciles Source A and Source C by proving women really did gain industrial…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 17 of 17</span>
+    </div>
+  </section>
+
+  
+  <script>
+    (function () {
+      // 1. Commercial School Cover Customizer (?school=School+Name)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var customSchool = (params.get('school') || '').trim();
+        if (customSchool) {
+          var targets = document.querySelectorAll('.school-brand-target');
+          for (var i = 0; i < targets.length; i++) {
+            targets[i].textContent = customSchool;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Zero-Overflow A4 Portrait Auto-Fit Engine (Strictly preserves body prose >= 8.2pt!)
+      window.autoFitPages = function () {
+        var pages = document.querySelectorAll('.page');
+        for (var p = 0; p < pages.length; p++) {
+          var page = pages[p];
+          var inner = page.querySelector('.page-inner');
+          var bodyEls = page.querySelectorAll('.body-copy');
+          var cards = page.querySelectorAll('.crib-card, .enquiry-banner, .hero-banner');
+          var grids = page.querySelectorAll('.two-col-grid');
+          var cells = page.querySelectorAll('.sow-matrix-table td, .sow-matrix-table th');
+          var headings = page.querySelectorAll('.card-heading');
+
+          var bodyPt = 8.5;
+          var bodyLh = 1.25;
+          var gapMm = 2.1;
+          var padY = 8.0;
+          var guard = 0;
+
+          while (page.scrollHeight > page.clientHeight && guard < 36) {
+            guard++;
+            if (guard <= 10) {
+              // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
+              gapMm = Math.max(1.0, gapMm - 0.12);
+              if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
+              for (var g = 0; g < grids.length; g++) {
+                grids[g].style.gap = Math.max(1.2, gapMm).toFixed(2) + 'mm';
+              }
+              var cardPadY = Math.max(1.0, 1.8 - guard * 0.08);
+              for (var c = 0; c < cards.length; c++) {
+                cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
+                cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
+              }
+              var cellPadY = Math.max(0.65, 1.2 - guard * 0.055);
+              for (var td = 0; td < cells.length; td++) {
+                cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
+                cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
+              }
+            } else if (guard <= 20) {
+              // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
+              bodyPt = Math.max(8.2, bodyPt - 0.03);
+              bodyLh = Math.max(1.16, bodyLh - 0.009);
+              for (var b = 0; b < bodyEls.length; b++) {
+                bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
+                bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
+              }
+            } else {
+              // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
+              padY = Math.max(5.5, padY - 0.2);
+              page.style.paddingTop = padY.toFixed(2) + 'mm';
+              page.style.paddingBottom = padY.toFixed(2) + 'mm';
+              bodyLh = Math.max(1.13, bodyLh - 0.004);
+              for (var b2 = 0; b2 < bodyEls.length; b2++) {
+                bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
+              }
+              for (var h = 0; h < headings.length; h++) {
+                headings[h].style.fontSize = '8.25pt';
+                headings[h].style.marginBottom = '0.4mm';
+                headings[h].style.paddingBottom = '0.3mm';
+              }
+              var foot = page.querySelector('.sow-foot');
+              if (foot) {
+                foot.style.marginTop = '0.8mm';
+                foot.style.paddingTop = '0.8mm';
+              }
+            }
+          }
+        }
+      };
+
+      if (document.readyState === 'complete') {
+        window.autoFitPages();
+      } else {
+        window.addEventListener('load', window.autoFitPages);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(window.autoFitPages);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-05T19:50:42.055Z",
+  "updatedAt": "2026-12-05T20:00:21.172Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -71179,6 +71179,1609 @@
       "mtimeMs": 1796496533501,
       "uploadedAt": "2026-12-05T18:55:39.589Z"
     },
+    "audio/lessons/russia_soviet_union/lesson_1_2_b1.mp3": {
+      "sha256": "805db4c70872eeb072d4ae46367b9fc4c03e09ed17dfaa162b760ee97daf0bbf",
+      "md5": "751414cd91d2de614720b6e3091a1018",
+      "bytes": 219692,
+      "mtimeMs": 1796497028873,
+      "uploadedAt": "2026-12-05T19:08:13.241Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_2_b3.mp3": {
+      "sha256": "93644a190a528d8b3acaa1c3470fc5cf4667fa51045e20791b91423e8918ef13",
+      "md5": "ad63dc2be04328518b0a5c5e27e55808",
+      "bytes": 218348,
+      "mtimeMs": 1796497035680,
+      "uploadedAt": "2026-12-05T19:08:13.286Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_1_prologue.mp3": {
+      "sha256": "503a509734b11e794a3c3af585cbf27624a6c2d6e6589f518d6bf9cad776bf84",
+      "md5": "cc6e344ac69cb5322927458c613ed594",
+      "bytes": 51500,
+      "mtimeMs": 1796497476236,
+      "uploadedAt": "2026-12-05T19:08:13.291Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_1_b1.mp3": {
+      "sha256": "218c0d9b8d4fb3755c824a274af0956e3d426bfb6ab5e5c3e548acd3160477cb",
+      "md5": "cc2228b342fa82aef5757275d7e5c3bd",
+      "bytes": 215372,
+      "mtimeMs": 1796497009502,
+      "uploadedAt": "2026-12-05T19:08:13.307Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_1_b5.mp3": {
+      "sha256": "1970f8770c2488b10b1ca646a59b9a9fa8470c9c541f8bf108182bee5f14fe06",
+      "md5": "877cd6faabccb6f8986dfbd87181c13f",
+      "bytes": 193004,
+      "mtimeMs": 1796497026571,
+      "uploadedAt": "2026-12-05T19:08:13.321Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_1_b4.mp3": {
+      "sha256": "138a80a67c93aee6aa6c53689c3e435659f0f471de39d8ed6a958972c8b3fde2",
+      "md5": "106c56160452ce1d29d15cd6dbe16f7d",
+      "bytes": 186860,
+      "mtimeMs": 1796497021634,
+      "uploadedAt": "2026-12-05T19:08:13.374Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_2_prologue.mp3": {
+      "sha256": "80bc90f863756ada2aac7ab0a2ab94145367deab86e8cd0ab50e23b3df4c8a55",
+      "md5": "1e5b1e76dff156c98277199bb5b93f94",
+      "bytes": 55148,
+      "mtimeMs": 1796497477800,
+      "uploadedAt": "2026-12-05T19:08:13.404Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_2_b4.mp3": {
+      "sha256": "3f04cdd9c0df345c1631775a16ae87690deaad5c19f2058344e27f3998446dd9",
+      "md5": "d87339e6dd36189e416ab5a0ab7e4064",
+      "bytes": 211148,
+      "mtimeMs": 1796497045171,
+      "uploadedAt": "2026-12-05T19:08:13.419Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_3_b1.mp3": {
+      "sha256": "e96db499d47f89c36f70e767d8a1036ef7abc5754e73065984e83ef33246f250",
+      "md5": "7279c6448eb8b8c25d368a7a951063b6",
+      "bytes": 203084,
+      "mtimeMs": 1796497049225,
+      "uploadedAt": "2026-12-05T19:08:13.424Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_3_b3.mp3": {
+      "sha256": "f1cb3740d2d96cd9be7b7bc1c0db5f7c3828dabf549ede014c93b1531ad8a49e",
+      "md5": "a09c801eda582a9452216fdf09c99128",
+      "bytes": 195020,
+      "mtimeMs": 1796497053211,
+      "uploadedAt": "2026-12-05T19:08:13.440Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_2_b2.mp3": {
+      "sha256": "0e7053ccb6f9c713fd0d613ee263fff607d9a28e428f3c3b6f01ae1b985d679a",
+      "md5": "a1a3b88cf97d7903bfc6b7068548e613",
+      "bytes": 196556,
+      "mtimeMs": 1796497032785,
+      "uploadedAt": "2026-12-05T19:08:13.443Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_1_b3.mp3": {
+      "sha256": "be1726a8e20fc5be8ea056685d0ef01f03879e2d072807bd42e279c9ed2b9b1a",
+      "md5": "55f375911126061f0d593eff95ae7586",
+      "bytes": 220268,
+      "mtimeMs": 1796497019467,
+      "uploadedAt": "2026-12-05T19:08:13.455Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_3_b2.mp3": {
+      "sha256": "975ab50ca34608b88ef38deeaeafdda8982f924682a9725744e57a054616f58e",
+      "md5": "06d18233807aac68811a2747a11db136",
+      "bytes": 193772,
+      "mtimeMs": 1796497051056,
+      "uploadedAt": "2026-12-05T19:08:13.460Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_2_b5.mp3": {
+      "sha256": "d6876ad555758c34af9ce2bb53c03f7c4dabbce098a4c7d545c8046879cfc002",
+      "md5": "5e0cb98b384ce06e20e7177d44c78919",
+      "bytes": 196364,
+      "mtimeMs": 1796497046678,
+      "uploadedAt": "2026-12-05T19:08:13.474Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_1_b2.mp3": {
+      "sha256": "0f95f5c414b39423647bd939840678b5d69f9bfa96a5fc27f8946c1d8f97fbf8",
+      "md5": "415b6c93dca89df167e4fd7e850a18a6",
+      "bytes": 187916,
+      "mtimeMs": 1796497015570,
+      "uploadedAt": "2026-12-05T19:08:13.476Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_3_b4.mp3": {
+      "sha256": "efbe480ba2bfa954da072800e2abbb134890a89d9a78116c1697ef76ef4993dc",
+      "md5": "49f7c2ca03a5c8e652e0b0fdb494f970",
+      "bytes": 198860,
+      "mtimeMs": 1796497054792,
+      "uploadedAt": "2026-12-05T19:08:13.490Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_4_b4.mp3": {
+      "sha256": "0fff5036e5e422a27550d240bd7809d1ee8ed918524c8361b37d0ef7dd9db18e",
+      "md5": "ccde08adadc4f44ec92c25d4fb161585",
+      "bytes": 197804,
+      "mtimeMs": 1796497060710,
+      "uploadedAt": "2026-12-05T19:08:13.590Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_4_b3.mp3": {
+      "sha256": "51ec5399443321a2d135dc1c4efc0c206f062ac605cdc4c04a1f19fbfe6520f6",
+      "md5": "2bf6a052ceba7b88067d7aa1544ca5ce",
+      "bytes": 211916,
+      "mtimeMs": 1796497059523,
+      "uploadedAt": "2026-12-05T19:08:13.656Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_1_prologue.mp3": {
+      "sha256": "f8f83ae84159fb58cb13ae10d18e685b828aa99cefdfb2f6821c05893a764f3b",
+      "md5": "1f3df383e4416dcb75878894af8e2b3c",
+      "bytes": 51596,
+      "mtimeMs": 1796497496608,
+      "uploadedAt": "2026-12-05T19:08:13.673Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_1_b5.mp3": {
+      "sha256": "04436d43f4294bac1a66b65f9d15575e98077474074f5f0ec926c96da0d92c9a",
+      "md5": "d4f0727bcf2a7c2fcfe9ba2b947403cd",
+      "bytes": 176300,
+      "mtimeMs": 1796497079162,
+      "uploadedAt": "2026-12-05T19:08:13.678Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_4_b5.mp3": {
+      "sha256": "138dcaf770748c04791f9db0179f8f0e025e94b382c09f0dcbff4bdd971cf2e3",
+      "md5": "f33878521456cb41b4ce65323910c68d",
+      "bytes": 212492,
+      "mtimeMs": 1796497061808,
+      "uploadedAt": "2026-12-05T19:08:13.681Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_4_prologue.mp3": {
+      "sha256": "d5360350dc402ed5fd5fcc150ec7a3c1d7a0131b2696f3a57e811ff378a3bd19",
+      "md5": "a0680bb7e751837c0f1375e43064eff1",
+      "bytes": 45740,
+      "mtimeMs": 1796497492098,
+      "uploadedAt": "2026-12-05T19:08:13.685Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_2_b1.mp3": {
+      "sha256": "ef404ec1872172c326522118c0d3808e8c31f096bd482ae811591abedf5bb69e",
+      "md5": "201265dec4f66379ea59a17f0b5dce24",
+      "bytes": 253196,
+      "mtimeMs": 1796497080628,
+      "uploadedAt": "2026-12-05T19:08:13.701Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_1_b1.mp3": {
+      "sha256": "bbd22d6744de54bf4fe72e57c9bc4a2e6fe7c038cfc34155b5c50d9daf158d1e",
+      "md5": "ee0919496d788a8ea4fd28b19d02a8b2",
+      "bytes": 199916,
+      "mtimeMs": 1796497062761,
+      "uploadedAt": "2026-12-05T19:08:13.767Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_3_prologue.mp3": {
+      "sha256": "242b14ffdd9c1db5a2689aad7de9157374b7b3d864e94bc7bf3931cdb62ce824",
+      "md5": "50a4f7950735e4a07f6ed4b878e5b39e",
+      "bytes": 52748,
+      "mtimeMs": 1796497482182,
+      "uploadedAt": "2026-12-05T19:08:13.772Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_2_b2.mp3": {
+      "sha256": "80c69854e7ce6b003344ca7fa9d451f475119881689a05323756bd3263bb3a96",
+      "md5": "46fb03ff3ebecbc90d16dffe6155fcfc",
+      "bytes": 240428,
+      "mtimeMs": 1796497082426,
+      "uploadedAt": "2026-12-05T19:08:13.807Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_2_b3.mp3": {
+      "sha256": "2ddfcfe0735fb78ef8409eec7c34bd8b71f9600d284a491c64afc0c402deaa11",
+      "md5": "c9525f62196ddd77bbc01fedde80c0fa",
+      "bytes": 230828,
+      "mtimeMs": 1796497084654,
+      "uploadedAt": "2026-12-05T19:08:13.809Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_4_b1.mp3": {
+      "sha256": "ad3ca2e057a6ce60b60858b83686dae540e3a24e748c4d0e2894e9d87cec4ca6",
+      "md5": "62e2245e82e199d03167892716750772",
+      "bytes": 207404,
+      "mtimeMs": 1796497057325,
+      "uploadedAt": "2026-12-05T19:08:13.820Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_1_b3.mp3": {
+      "sha256": "9d76ef4d91e7f14a90c6119ae258bc75efa81efe0af6bf455d0be820fa035964",
+      "md5": "769937e67ee4cf79c6d9ec0607a27a7d",
+      "bytes": 232940,
+      "mtimeMs": 1796497066393,
+      "uploadedAt": "2026-12-05T19:08:13.826Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_1_b2.mp3": {
+      "sha256": "c1cd6e508ec4a9aa93dd8a2b0a2e5a23235bd21da7eab8c20c830fed080f1307",
+      "md5": "c12a54fd622bd17d618718667fddead1",
+      "bytes": 180908,
+      "mtimeMs": 1796497064365,
+      "uploadedAt": "2026-12-05T19:08:13.832Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_3_b5.mp3": {
+      "sha256": "3066b8d1c89598860bf4ffdd14068244669bfdee36eab3345d4d13483fc84272",
+      "md5": "15bcc495ea62c41467836148e7ae00b1",
+      "bytes": 215180,
+      "mtimeMs": 1796497055978,
+      "uploadedAt": "2026-12-05T19:08:13.836Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_1_b4.mp3": {
+      "sha256": "f730c5fa5c6e205bcbc4269b33315889afe37d7656db9779ef606ffb7fb7910e",
+      "md5": "fe75b3f68e6685522ba7b63b6aa23ace",
+      "bytes": 210668,
+      "mtimeMs": 1796497077795,
+      "uploadedAt": "2026-12-05T19:08:13.872Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_2_b5.mp3": {
+      "sha256": "91e68073f61b90762136c5627a09658c8f16053e382dc57b4d54b665b9390b47",
+      "md5": "419b1c8d8382b6411052eb97beb626b9",
+      "bytes": 211820,
+      "mtimeMs": 1796497091596,
+      "uploadedAt": "2026-12-05T19:08:13.874Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_3_b1.mp3": {
+      "sha256": "f71c2f5b11663e4b88a77c5a2551bc323d5b108ca0b4aeb2e2d47f9496891e7c",
+      "md5": "9079a377d13d32b8ddaf4c24ec3abacd",
+      "bytes": 210380,
+      "mtimeMs": 1796497097301,
+      "uploadedAt": "2026-12-05T19:08:13.889Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_2_prologue.mp3": {
+      "sha256": "d40986feca1423f13d08250ec28a835ad49f53870e750043ed7e4c0d5e2c15ec",
+      "md5": "024ebea3700b5f2fdeed7a343873ef57",
+      "bytes": 47948,
+      "mtimeMs": 1796497419168,
+      "uploadedAt": "2026-12-05T19:08:13.893Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_3_b2.mp3": {
+      "sha256": "a3a72168ac31f6f7a898c08fe5bf8e1ab8843c869e35e0c8712be80e2de4e315",
+      "md5": "8b440e9d5702981f32d94583ecc946dd",
+      "bytes": 190508,
+      "mtimeMs": 1796497100949,
+      "uploadedAt": "2026-12-05T19:08:13.900Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_2_b4.mp3": {
+      "sha256": "b69635a77fd1175e9462e42a9f8c4c3c1bb1b7580b3a7cbcad137dfc37e1c2c3",
+      "md5": "7deaf1482cd570348f7d69e78b7d4fb1",
+      "bytes": 217196,
+      "mtimeMs": 1796497086601,
+      "uploadedAt": "2026-12-05T19:08:13.922Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_3_b3.mp3": {
+      "sha256": "a8148a3f8532cf0e4bd81f61b2b67ab535f90a6d82a62b4402900b0e67263a0d",
+      "md5": "aab51b4bf5e81f36421892863cdf2cfa",
+      "bytes": 171308,
+      "mtimeMs": 1796497102955,
+      "uploadedAt": "2026-12-05T19:08:13.932Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_1_4_b2.mp3": {
+      "sha256": "7c61f805e9b75878feaee343b792e2ca974f1c37fd1d454c9e6e864b6e206639",
+      "md5": "42ad4ee974fead43bf224b9612e11112",
+      "bytes": 223916,
+      "mtimeMs": 1796497058456,
+      "uploadedAt": "2026-12-05T19:08:13.979Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_3_prologue.mp3": {
+      "sha256": "808e996a5f1ab28103f0b64230456046d06f160a4390ec7db71aa69831081ad5",
+      "md5": "aab4b610838fb9a7dba4ae2517d4adc3",
+      "bytes": 60236,
+      "mtimeMs": 1796497421460,
+      "uploadedAt": "2026-12-05T19:08:14.024Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_4_b3.mp3": {
+      "sha256": "fde42fb4de0be1fb598350767ae68cd09bfb04411a829d117ca39e5265e446f7",
+      "md5": "e5dde45253da1f13d90587f8264ef242",
+      "bytes": 206060,
+      "mtimeMs": 1796497121274,
+      "uploadedAt": "2026-12-05T19:08:14.030Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_3_b5.mp3": {
+      "sha256": "19261a1fcdb68e401f531995505b89cf2d28a7e4a602f39dd069eb417097eddc",
+      "md5": "9b0fcf4fd52de59d798dcac87dab1abc",
+      "bytes": 217196,
+      "mtimeMs": 1796497113800,
+      "uploadedAt": "2026-12-05T19:08:14.035Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_4_b2.mp3": {
+      "sha256": "6e4a3776724865245248e59e05da5484ace72f119e0531afe1a38419542f8923",
+      "md5": "8eafb08f9b70cc24a7cc54bb5f715b22",
+      "bytes": 222860,
+      "mtimeMs": 1796497119040,
+      "uploadedAt": "2026-12-05T19:08:14.042Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_4_b5.mp3": {
+      "sha256": "ffcef2ca9a042fea0e464b4c18022402c0ed3513555736aae5cf77be5ae0269e",
+      "md5": "7d3d305e015195c2ec71d9405ef8ca23",
+      "bytes": 192140,
+      "mtimeMs": 1796497128791,
+      "uploadedAt": "2026-12-05T19:08:14.052Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_3_b4.mp3": {
+      "sha256": "331a0ca33f2e859570dc52199a625d5fa43d328e37156d8912d953eb822ae9ab",
+      "md5": "5f7d365f1e4e3950eb0a922fdc300b65",
+      "bytes": 201356,
+      "mtimeMs": 1796497107728,
+      "uploadedAt": "2026-12-05T19:08:14.057Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_4_b1.mp3": {
+      "sha256": "42a66a6c59f0dd72924a92fa0d6d2acfa2b7896d774e0e13cf1b96a00e1d1882",
+      "md5": "89ec0c0cb7f7a145b7e00bd147a8976f",
+      "bytes": 230060,
+      "mtimeMs": 1796497117070,
+      "uploadedAt": "2026-12-05T19:08:14.062Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_4_b4.mp3": {
+      "sha256": "4ed2dedda7f2aa6475737ad5dd9a0319f8e5aec1237681684490a5d95350104d",
+      "md5": "f57835ecfd9c1143f6c6f4b23ae8f294",
+      "bytes": 195020,
+      "mtimeMs": 1796497127922,
+      "uploadedAt": "2026-12-05T19:08:14.068Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_1_b4.mp3": {
+      "sha256": "3b6bb501621a0623d72cecb213a0abab357683c12c5534ce676b4e09690e79cb",
+      "md5": "8476e68a862bea69b064a62e86eea78a",
+      "bytes": 215084,
+      "mtimeMs": 1796497133795,
+      "uploadedAt": "2026-12-05T19:08:14.073Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_1_b1.mp3": {
+      "sha256": "6ab7a574c3cf5d7d9a9158e66dab948757f3d91a4916ad2578f5a131d7fb87b9",
+      "md5": "7038aac6d4e12edc4fb079833c47145f",
+      "bytes": 205484,
+      "mtimeMs": 1796497129819,
+      "uploadedAt": "2026-12-05T19:08:14.082Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_2_4_prologue.mp3": {
+      "sha256": "06e9e75091934f95885f69b13c4c99cedbd920fde1c3b1b30ccfd8c158268482",
+      "md5": "83b394c266d3ec3ca7e4e8187d527601",
+      "bytes": 52748,
+      "mtimeMs": 1796497426640,
+      "uploadedAt": "2026-12-05T19:08:14.096Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_1_b3.mp3": {
+      "sha256": "0e7436c70d503e04ae31c1a981e778c6290cb788cfb31061a9c7769fed352b9c",
+      "md5": "670c73d472118b3f5b7e613aac281f99",
+      "bytes": 240236,
+      "mtimeMs": 1796497131983,
+      "uploadedAt": "2026-12-05T19:08:14.107Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_1_b2.mp3": {
+      "sha256": "cd3b2eaebf23a675aacbd4273500b3192bd4e42bdca1f50dd6c428aa3594920b",
+      "md5": "f16da35ea1df5e2af797c14aadbf03b1",
+      "bytes": 221420,
+      "mtimeMs": 1796497130884,
+      "uploadedAt": "2026-12-05T19:08:14.137Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_2_b1.mp3": {
+      "sha256": "d1652cdcb585d17cca775bae6be9722d8b35b1ef3f2221f0b5c6811e8c89e70a",
+      "md5": "eb6f80b26eae09749efbbcbb56de946d",
+      "bytes": 202316,
+      "mtimeMs": 1796497137837,
+      "uploadedAt": "2026-12-05T19:08:14.173Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_1_prologue.mp3": {
+      "sha256": "f1e3aa9640f82ab2675311f1d6e00e7fed0177f2fb66b2f9eb2437f0dc06b6e5",
+      "md5": "f28e36c3877a3064ca510aae8c46a596",
+      "bytes": 50828,
+      "mtimeMs": 1796497445474,
+      "uploadedAt": "2026-12-05T19:08:14.178Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_2_prologue.mp3": {
+      "sha256": "53cdfc74bb50ee4924a2675ea09a792a4acf3ad0bfad009320108b94cc0bd27e",
+      "md5": "b01c28b113952480035a00b12c50be3d",
+      "bytes": 52460,
+      "mtimeMs": 1796497450282,
+      "uploadedAt": "2026-12-05T19:08:14.212Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_2_b3.mp3": {
+      "sha256": "80bccd89fe3a6c9d98894dd7009b5a5e6bd842215097a7d3a331bf18ab6512aa",
+      "md5": "5aa24680456c1ede20a3f224d6bc1320",
+      "bytes": 239660,
+      "mtimeMs": 1796497140709,
+      "uploadedAt": "2026-12-05T19:08:14.217Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_2_b2.mp3": {
+      "sha256": "384722e3541051b4e9c4d94855c1e4be0af62fc4ebabe39228aee01ca1fca571",
+      "md5": "d3ec4d6e5d88902d6d976b319ac5e415",
+      "bytes": 224876,
+      "mtimeMs": 1796497139589,
+      "uploadedAt": "2026-12-05T19:08:14.258Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_2_b4.mp3": {
+      "sha256": "ecbd6b7f8ab1300d9b76c304f66ad4f48d7e9fb1e7946f1bff79ff19124a8234",
+      "md5": "d61a27eeadca513ea9d49e571517fb15",
+      "bytes": 229100,
+      "mtimeMs": 1796497141943,
+      "uploadedAt": "2026-12-05T19:08:14.263Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_1_b5.mp3": {
+      "sha256": "11249b7327f0e49f89ac40115a281c17f5ecd615b16854afc9a1f0d8d0c5dabf",
+      "md5": "c405d76e45cc20ed3e8cd9c9f6fe0832",
+      "bytes": 206252,
+      "mtimeMs": 1796497135823,
+      "uploadedAt": "2026-12-05T19:08:14.267Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_3_b2.mp3": {
+      "sha256": "0caf6bd088b3754c29919667d034958004856276dfe446a4b83222777c0d73f6",
+      "md5": "74f967bb132cee57cab9359bbffe6ab4",
+      "bytes": 189836,
+      "mtimeMs": 1796497146371,
+      "uploadedAt": "2026-12-05T19:08:14.271Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_3_b1.mp3": {
+      "sha256": "ec853b2c62e022c6e444cc10573e018b4fbfbf06bf8ce2fb7edcb542288ac80b",
+      "md5": "2f24938c52e0ce14662594bd1235e475",
+      "bytes": 221708,
+      "mtimeMs": 1796497145091,
+      "uploadedAt": "2026-12-05T19:08:14.289Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_3_prologue.mp3": {
+      "sha256": "37089f70e1ea43199d48f2e8aa041d625807e8b34f1cdfe69ad03098d221abe5",
+      "md5": "406ebff1912716d02f455c82c263e57d",
+      "bytes": 68972,
+      "mtimeMs": 1796497461775,
+      "uploadedAt": "2026-12-05T19:08:14.293Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_3_b3.mp3": {
+      "sha256": "3797dd310e4400c37c84e042f6c9d80ee94e56806d448623ff705d14548b2b84",
+      "md5": "38c649fa936a8a0364fe79539a7bb728",
+      "bytes": 213548,
+      "mtimeMs": 1796497147818,
+      "uploadedAt": "2026-12-05T19:08:14.302Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_2_b5.mp3": {
+      "sha256": "d4620b9ed3aaa52ffc2a02a41b6e783008332d907b507467d3df4c179e9eb0b5",
+      "md5": "f09ecfc7dfce59b7412ad8233b270b7e",
+      "bytes": 198956,
+      "mtimeMs": 1796497143725,
+      "uploadedAt": "2026-12-05T19:08:14.321Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_4_b1.mp3": {
+      "sha256": "0929aaad697b0afb08e35aaab30bbc1119f14ec9185080aecfddcfdfed86af3d",
+      "md5": "baf28b48382897b5880c8e159ebdf2a5",
+      "bytes": 219500,
+      "mtimeMs": 1796497228368,
+      "uploadedAt": "2026-12-05T19:08:14.390Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_4_b2.mp3": {
+      "sha256": "ff1499993f40dc1844b1622a420d7eb3adb641aa3a567d75d0766074710cac05",
+      "md5": "e1b969b8aeb486f880960875c8e70930",
+      "bytes": 193580,
+      "mtimeMs": 1796497229502,
+      "uploadedAt": "2026-12-05T19:08:14.395Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_4_b4.mp3": {
+      "sha256": "8dac92d81fe3c7f4d8324c53909ce6e616ebf1cc9fbde30df123af125090816f",
+      "md5": "937d6bfd774daf4af89744749915a615",
+      "bytes": 196940,
+      "mtimeMs": 1796497231090,
+      "uploadedAt": "2026-12-05T19:08:14.399Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_4_b3.mp3": {
+      "sha256": "0ec65f40008a6ff2dcd3324f0c53a785df02bfdb9552d638aef214d9597a4fec",
+      "md5": "7b7236ef36e66967f4e5d6e4ab6e6b96",
+      "bytes": 222668,
+      "mtimeMs": 1796497230284,
+      "uploadedAt": "2026-12-05T19:08:14.402Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_3_b4.mp3": {
+      "sha256": "7b3a5a1c28855a0c57c620663b9e90179e4e60bc5b1edd02e033b23483deff3c",
+      "md5": "d33aa0a80943e930a2b4b3e0d0607398",
+      "bytes": 261164,
+      "mtimeMs": 1796497226946,
+      "uploadedAt": "2026-12-05T19:08:14.435Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_4_prologue.mp3": {
+      "sha256": "3e6e55027cfaa421b3eb616539569881a65f06c6c5490c7750da890419e32893",
+      "md5": "0b86ee2a65a40f3f5d42fa68d44c32e6",
+      "bytes": 59756,
+      "mtimeMs": 1796497466960,
+      "uploadedAt": "2026-12-05T19:08:14.439Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_1_b2.mp3": {
+      "sha256": "f97fc2a8bfe094b4eaeb59b1b02a4d5e0bad2fbdf291561635dcfd029d95342f",
+      "md5": "88426ac7cd32db8105e95b34a345b843",
+      "bytes": 194636,
+      "mtimeMs": 1796497233406,
+      "uploadedAt": "2026-12-05T19:08:14.444Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_1_b1.mp3": {
+      "sha256": "12667633508c41828e881a49e2d7a4182029bfbfed37e139305217258f5bd6d3",
+      "md5": "45f25f3bdfb4e5dc54f5dfad73c3faee",
+      "bytes": 168428,
+      "mtimeMs": 1796497232636,
+      "uploadedAt": "2026-12-05T19:08:14.451Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_1_prologue.mp3": {
+      "sha256": "2cbf12b999565dfb7377c0875ee255022efcfa05052020d3113d6eb41840a0b9",
+      "md5": "5f3a15fbe5283ab75094b4d8033bb5ff",
+      "bytes": 53612,
+      "mtimeMs": 1796497470300,
+      "uploadedAt": "2026-12-05T19:08:14.464Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_1_b3.mp3": {
+      "sha256": "29286d837e6800f4d2e6f3b3f29728d80eb673606110b9e7c1fefec956886de1",
+      "md5": "4c7033c7a1babec9f52622d9c3198cf9",
+      "bytes": 184172,
+      "mtimeMs": 1796497234187,
+      "uploadedAt": "2026-12-05T19:08:14.468Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_1_b5.mp3": {
+      "sha256": "91c5c1c2a1c46687450eca00b47698a3ab620185997a2767d443815ba049a426",
+      "md5": "8a334d7ba1c9f118d28eda7256b2b7d7",
+      "bytes": 206252,
+      "mtimeMs": 1796497235948,
+      "uploadedAt": "2026-12-05T19:08:14.492Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_3_b5.mp3": {
+      "sha256": "6c249edbc62266b634344c2b727c38445316a0f89d681e9f02552e975aab6aca",
+      "md5": "cc49b590d93dd8d73681124da1e2d90a",
+      "bytes": 186572,
+      "mtimeMs": 1796497227653,
+      "uploadedAt": "2026-12-05T19:08:14.496Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_2_b1.mp3": {
+      "sha256": "b41a3d66cf0dde63ebbd8b05b1745a49aba95f042f3c0a1464d0e7df26bb0059",
+      "md5": "e38f65fa20fbdc00650a68defac16577",
+      "bytes": 213644,
+      "mtimeMs": 1796497237506,
+      "uploadedAt": "2026-12-05T19:08:14.507Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_3_4_b5.mp3": {
+      "sha256": "3fc7f5b7859e33daeb02682264744a47805a59b155863553d831547e679f1632",
+      "md5": "9485963f1e70766a46bf95da1bf15607",
+      "bytes": 195308,
+      "mtimeMs": 1796497231970,
+      "uploadedAt": "2026-12-05T19:08:14.519Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_1_b4.mp3": {
+      "sha256": "db5ddbfc7cf8f750c1d050371b093d18066e512f704c3910d588b98a624d32b7",
+      "md5": "5cac4bfd7f90923a552e1b3efb5398ca",
+      "bytes": 198668,
+      "mtimeMs": 1796497234981,
+      "uploadedAt": "2026-12-05T19:08:14.557Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_2_b2.mp3": {
+      "sha256": "efa8f9f170e3f452206c099d57b0fd714e36a09e88744e76526654bf6a9ddb30",
+      "md5": "47a31f22830b7fde04fcf2431cae58d3",
+      "bytes": 237644,
+      "mtimeMs": 1796497239367,
+      "uploadedAt": "2026-12-05T19:08:14.585Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_2_prologue.mp3": {
+      "sha256": "7b29a1257307224209b4ff8f1bb6d99bd5f71b1171e55cbdc0922d355d9ba82d",
+      "md5": "78874d5e01698d2ebe65bec39582173a",
+      "bytes": 62636,
+      "mtimeMs": 1796497471766,
+      "uploadedAt": "2026-12-05T19:08:14.624Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_2_b4.mp3": {
+      "sha256": "11d5c53b32915a28a6a4e20d3baad46b3002424008bb95d9a28be00e43f74322",
+      "md5": "c73dd177bcb60c32a4f48d2904025ae0",
+      "bytes": 200396,
+      "mtimeMs": 1796497173884,
+      "uploadedAt": "2026-12-05T19:08:14.626Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_3_b2.mp3": {
+      "sha256": "b5f2d976815b0eea78d7e69db2606cb4bc44b9872df0718f80ab10e0f7eb98a7",
+      "md5": "ceb35bfd3d7ae09488093fe897341e22",
+      "bytes": 188876,
+      "mtimeMs": 1796497177316,
+      "uploadedAt": "2026-12-05T19:08:14.629Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_3_b1.mp3": {
+      "sha256": "fc7783c7d7d37788c667589da24cbe8b97c37cae7b82df68b506bb1bea99354c",
+      "md5": "1a56adef683e9c07dbb9fc8d90e805ab",
+      "bytes": 187148,
+      "mtimeMs": 1796497176158,
+      "uploadedAt": "2026-12-05T19:08:14.631Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_2_b3.mp3": {
+      "sha256": "cdf2affbddfaf359d47310666a264d500fcb2b6bfebd87d0aa9874674766aec0",
+      "md5": "3467628d8117ad3a0365e7b6384fe802",
+      "bytes": 203468,
+      "mtimeMs": 1796497240313,
+      "uploadedAt": "2026-12-05T19:08:14.634Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_3_b4.mp3": {
+      "sha256": "5ee41842889ef4e0ec7e6e7f99ca7bb99c264ca0d3e3726947ad6882a7cf2b5d",
+      "md5": "e4cb081a234b405d52be871a51b5f9ec",
+      "bytes": 187916,
+      "mtimeMs": 1796497181340,
+      "uploadedAt": "2026-12-05T19:08:14.659Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_3_prologue.mp3": {
+      "sha256": "6beaa442c0931be774c3ebbb89ca4d9e6211632efa29957d0079192fefb2579b",
+      "md5": "b13a62d5bb3f97f35102f817284a1555",
+      "bytes": 60716,
+      "mtimeMs": 1796497412253,
+      "uploadedAt": "2026-12-05T19:08:14.662Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_2_b5.mp3": {
+      "sha256": "bec9abf0aceb25ce4b50a085beced7181e1efc01f7687fb3d5a3fce5665a32c2",
+      "md5": "9bb6de7d5ea24b39326d75322ac0b831",
+      "bytes": 200876,
+      "mtimeMs": 1796497174998,
+      "uploadedAt": "2026-12-05T19:08:14.665Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_4_b3.mp3": {
+      "sha256": "6e2fe30544eafd1a4ef8aee84781a7c2bf3938a19beca3e2cc30c60014b02ab6",
+      "md5": "19a89156fe6a309bcf4ae1e43b487ee1",
+      "bytes": 175820,
+      "mtimeMs": 1796497188198,
+      "uploadedAt": "2026-12-05T19:08:14.688Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_3_b3.mp3": {
+      "sha256": "779371c14a318b8aaecffb38eff6fb64eb540ca4a0908baaee5bd72ba4cf4129",
+      "md5": "5f15d78310f989ecadc444516bab9b8e",
+      "bytes": 168428,
+      "mtimeMs": 1796497179631,
+      "uploadedAt": "2026-12-05T19:08:14.691Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_4_b1.mp3": {
+      "sha256": "a63597650c1279a704ebcb415a7aa667e97b744ad8492a7860140756509c9402",
+      "md5": "c478c360fc2b7da686c5ca0a846a9b91",
+      "bytes": 187436,
+      "mtimeMs": 1796497184448,
+      "uploadedAt": "2026-12-05T19:08:14.708Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_3_b5.mp3": {
+      "sha256": "a6ac949dd0e2176d846f088014d1dbdae403d8e078293c08337090908c2a7bd6",
+      "md5": "cdaeb4529d474682a6d8e24b162a0c23",
+      "bytes": 191948,
+      "mtimeMs": 1796497182849,
+      "uploadedAt": "2026-12-05T19:08:14.726Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_4_b2.mp3": {
+      "sha256": "e251f6f689fe3a35512659ab59dc9b2a18d4ee967a30940d91c249973e705ef9",
+      "md5": "b5c226ba126eacd3ddfc3ead77493599",
+      "bytes": 205772,
+      "mtimeMs": 1796497186141,
+      "uploadedAt": "2026-12-05T19:08:14.730Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_4_prologue.mp3": {
+      "sha256": "dc50e9abe8c5ffcee61e446e5398a2732ca943f5a6e7a0a851a97d06fd20f779",
+      "md5": "eea569f01f43682f1f9f077dc578348e",
+      "bytes": 63596,
+      "mtimeMs": 1796497413289,
+      "uploadedAt": "2026-12-05T19:08:14.755Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_4_b5.mp3": {
+      "sha256": "6d1baa6b6a16d0aa04628c9095596be2ba31a9ba712d4ede13e0e8b4e239eadc",
+      "md5": "27fd261c307e980a55a46a7d2e79af10",
+      "bytes": 225356,
+      "mtimeMs": 1796497193458,
+      "uploadedAt": "2026-12-05T19:08:14.758Z"
+    },
+    "audio/lessons/russia_soviet_union/timings.json": {
+      "sha256": "6a0e182b5baa6643b222fe5aa101d0f8e33e474cab2a59adc58e4ad9f655c80f",
+      "md5": "9988759e4436a1c3865d7b4be096e936",
+      "bytes": 28049,
+      "mtimeMs": 1796497545355,
+      "uploadedAt": "2026-12-05T19:08:14.789Z"
+    },
+    "audio/lessons/russia_soviet_union/lesson_4_4_b4.mp3": {
+      "sha256": "29f009d82b824b3f109d7d05e997957e8a4b2f176c8377ebe53ffa3c2c93ea1c",
+      "md5": "b38b193d719bc56195c2e4923db38e47",
+      "bytes": 182156,
+      "mtimeMs": 1796497190714,
+      "uploadedAt": "2026-12-05T19:08:14.792Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_1_sB.mp3": {
+      "sha256": "ad65295922c643b1e9d349004b3f9cbb508419f30b09b20116ad2ac09c7753a4",
+      "md5": "c57be8f177cde515d54c58c94d196ec1",
+      "bytes": 85484,
+      "mtimeMs": 1796497523074,
+      "uploadedAt": "2026-12-05T19:08:14.794Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_1_sD.mp3": {
+      "sha256": "861e1466947b567985ba061ee2256315db569cb9073453a718b0d35be154fcf9",
+      "md5": "55b633c3815ea1f2f9237f258b5fce24",
+      "bytes": 74252,
+      "mtimeMs": 1796497524314,
+      "uploadedAt": "2026-12-05T19:08:14.803Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_2_sC.mp3": {
+      "sha256": "48fbe882b1d723b855cfcac0144f0c042ab1fda8b869c7169d4e3a8b0cdf4286",
+      "md5": "428cee1929a15060052556bcd436262a",
+      "bytes": 82508,
+      "mtimeMs": 1796497479432,
+      "uploadedAt": "2026-12-05T19:08:14.841Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_1_sE.mp3": {
+      "sha256": "7e0222ada510a312e376090be5f86d4bab55cecf767f965569e05fcb82f88442",
+      "md5": "042b8422661cc3d9e63082ec8994edaa",
+      "bytes": 81548,
+      "mtimeMs": 1796497477128,
+      "uploadedAt": "2026-12-05T19:08:14.844Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_3_sA.mp3": {
+      "sha256": "991ecb4c8aa139fe19c457c2d40ab791231cbd6be6d6fe88565a22174bab799f",
+      "md5": "0604a848a1bfe1f5f488a15d138263b1",
+      "bytes": 133484,
+      "mtimeMs": 1796497483299,
+      "uploadedAt": "2026-12-05T19:08:14.882Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_2_sD.mp3": {
+      "sha256": "47b846f598c711374a5af527a2fe78cc2197d7a75295603baa23c1d1d261aa36",
+      "md5": "ec3038d6018511fdc3fcd12f1d745ad6",
+      "bytes": 107468,
+      "mtimeMs": 1796497525156,
+      "uploadedAt": "2026-12-05T19:08:14.886Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_2_sB.mp3": {
+      "sha256": "8ca48240e44389f17ca997d3be48744529e4a6537ee45791cd62da1d96e8e22a",
+      "md5": "52c3873a5f61d4759f87f74a29947d87",
+      "bytes": 107180,
+      "mtimeMs": 1796497478551,
+      "uploadedAt": "2026-12-05T19:08:14.893Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_3_sB.mp3": {
+      "sha256": "3864756b9a142ae25755c6eadb560021ecebeb6adba2a24badb256e2841bcb9d",
+      "md5": "4de9f4a5bc1793e19435d14ecd85a3d8",
+      "bytes": 91916,
+      "mtimeMs": 1796497525815,
+      "uploadedAt": "2026-12-05T19:08:14.896Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_2_sE.mp3": {
+      "sha256": "98d75161f5035e515717590a5afa616174fcff774cc258183c906f01dd8400a6",
+      "md5": "5992454575f03f8ec12d9beb1658e2b9",
+      "bytes": 92204,
+      "mtimeMs": 1796497480698,
+      "uploadedAt": "2026-12-05T19:08:14.899Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_4_sA.mp3": {
+      "sha256": "25f88afb07623e0f29baf22ec6d6a88a4a7de0a645ba5493eb1eb54fb0edf114",
+      "md5": "fba17d75a67a37ca35070d7ac208e0bd",
+      "bytes": 93452,
+      "mtimeMs": 1796497493522,
+      "uploadedAt": "2026-12-05T19:08:14.907Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_3_sC.mp3": {
+      "sha256": "a8548be72abff1600e18811e0e3c7de3e53413166b96424035d4dea835d11085",
+      "md5": "13c421d343898cb704fc281669b6ec4c",
+      "bytes": 95756,
+      "mtimeMs": 1796497491357,
+      "uploadedAt": "2026-12-05T19:08:14.925Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_1_sD.mp3": {
+      "sha256": "683b1f76fb7c64be717afedfde6578bf33c1b0b372fe69d4805e97aeb8d682a3",
+      "md5": "b29e19c8eb4cf07961dd228bf1690c26",
+      "bytes": 68780,
+      "mtimeMs": 1796497527745,
+      "uploadedAt": "2026-12-05T19:08:14.937Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_4_sC.mp3": {
+      "sha256": "8fa3febc73ca8b12d78f7f63d0d2984db515f16dc51849a80f549673aaf938cc",
+      "md5": "3245429571fe00226939a516a1173309",
+      "bytes": 98540,
+      "mtimeMs": 1796497494837,
+      "uploadedAt": "2026-12-05T19:08:14.940Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_4_sE.mp3": {
+      "sha256": "03cf4ba05eedcfeb2047f4bda49a0088ca62a9e97516998f7b8edb285b1c16ad",
+      "md5": "f51ba44182f6992b9382029a18fd4919",
+      "bytes": 76268,
+      "mtimeMs": 1796497495910,
+      "uploadedAt": "2026-12-05T19:08:14.961Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_1_3_sE.mp3": {
+      "sha256": "16781b9771b6750c5bf86cc8fbd515568eb2ab2a8d9dba5c69ae8fc984ffe764",
+      "md5": "a5a4b63bdbdb15aaaab68fbb38279106",
+      "bytes": 80396,
+      "mtimeMs": 1796497526743,
+      "uploadedAt": "2026-12-05T19:08:14.975Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_1_sC.mp3": {
+      "sha256": "fa3183e87d01e60569616c962a01fce42dfae55e74a73384427bfd702e505cb9",
+      "md5": "4fb1947aa45ec7bbc5f3863a301011ee",
+      "bytes": 98156,
+      "mtimeMs": 1796497498127,
+      "uploadedAt": "2026-12-05T19:08:15.022Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_2_sC.mp3": {
+      "sha256": "4ee1a9022617573b8b6ca553e642933649f41cb7d030e5dd4397c8c26c2c1e95",
+      "md5": "9a9168560f1f0cb8b3193fae66cc322a",
+      "bytes": 64268,
+      "mtimeMs": 1796497420258,
+      "uploadedAt": "2026-12-05T19:08:15.025Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_1_sE.mp3": {
+      "sha256": "8be9be4c45fcdb1a724f5960b76ae9d8b711547565ee66b287c5a755087c87a7",
+      "md5": "5044416e21f9fded8cf31f6cc047820e",
+      "bytes": 78476,
+      "mtimeMs": 1796497501078,
+      "uploadedAt": "2026-12-05T19:08:15.027Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_2_sD.mp3": {
+      "sha256": "975ae463a17f97e5da66c0886db7fe327f8d93884f94cf8af6e48edabe9c36b0",
+      "md5": "2bb90cfececa883eb02ae97f47787da3",
+      "bytes": 60044,
+      "mtimeMs": 1796497528388,
+      "uploadedAt": "2026-12-05T19:08:15.038Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_3_sD.mp3": {
+      "sha256": "932b6c6405d5cda78ecf2a1c91dbca0b0c4272a53bb4ea170179eb7f0c89be1a",
+      "md5": "57bd71d17f619d101ab400f2625188e8",
+      "bytes": 82988,
+      "mtimeMs": 1796497484854,
+      "uploadedAt": "2026-12-05T19:08:15.057Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_3_sC.mp3": {
+      "sha256": "f8f701114c2c1a8401b998d2377df5e980192117b372a81048a80f940ee4360c",
+      "md5": "d6a59a112df6e9da7349caf15c0c03bc",
+      "bytes": 84428,
+      "mtimeMs": 1796497422715,
+      "uploadedAt": "2026-12-05T19:08:15.064Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_4_sD.mp3": {
+      "sha256": "6d41c0bb3df725b0e59e2f33836a2bab0ee6510cfa7d593abde8b31045976dd3",
+      "md5": "543962fd4291e51b5cf47ac844d39d16",
+      "bytes": 78380,
+      "mtimeMs": 1796497485707,
+      "uploadedAt": "2026-12-05T19:08:15.072Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_2_sE.mp3": {
+      "sha256": "996774c936afe51abe38796d6a4262d48160fac2de6e01c0305fe849d00cb298",
+      "md5": "c1f2d037e6f8453e3086eeba175defc3",
+      "bytes": 63596,
+      "mtimeMs": 1796497529163,
+      "uploadedAt": "2026-12-05T19:08:15.075Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_4_sA.mp3": {
+      "sha256": "2d322056cbf2003ef18d9997b7be53bc03915dc2b5c8967cebad181dc9abaf43",
+      "md5": "23fddaab706a4229de0c82f611d67ee7",
+      "bytes": 81644,
+      "mtimeMs": 1796497429825,
+      "uploadedAt": "2026-12-05T19:08:15.088Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_4_sC.mp3": {
+      "sha256": "922e0c8c1fbab293734545a2b14306eb7b8bf32fedb0edefd8eeb8053c40ba7a",
+      "md5": "3c5690f6ca8046f298e0ae4ecc8ae234",
+      "bytes": 74156,
+      "mtimeMs": 1796497433699,
+      "uploadedAt": "2026-12-05T19:08:15.091Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_4_sE.mp3": {
+      "sha256": "b92aeca8cf6bea2edc47c6569588c5d8bfa6e8a884d164a2af2683cfd5c9e1a1",
+      "md5": "97797c67673175edd822a39241316b4e",
+      "bytes": 70508,
+      "mtimeMs": 1796497441632,
+      "uploadedAt": "2026-12-05T19:08:15.161Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_1_sC.mp3": {
+      "sha256": "ce04dd38cc601bb9526e65fd11456323deba2afe4c94ae919298f47e7d3f5f4d",
+      "md5": "0d5a3a0845c95eefea7efab0799e7845",
+      "bytes": 97868,
+      "mtimeMs": 1796497448944,
+      "uploadedAt": "2026-12-05T19:08:15.166Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_2_3_sE.mp3": {
+      "sha256": "61d097c31f1f7cdccdb691c9957939df57ff3c2a6bf463417976c645b49b2be0",
+      "md5": "a3e8c22d0912be710b37cb0a4c930ae7",
+      "bytes": 72812,
+      "mtimeMs": 1796497424148,
+      "uploadedAt": "2026-12-05T19:08:15.168Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_1_sE.mp3": {
+      "sha256": "a7de2a54ed893fb615e347f062c3c309555704fcfcf43ea696a07900faf51695",
+      "md5": "114b72462e434dc6c2029ece7957f41c",
+      "bytes": 70028,
+      "mtimeMs": 1796497487242,
+      "uploadedAt": "2026-12-05T19:08:15.171Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_1_sD.mp3": {
+      "sha256": "d4b6a6479b49f0f827b6783ec13ccd7ae6adf2f895dc703eda6b6021ccf49960",
+      "md5": "1dc52b5a7b58a6188730543d0dff9c4e",
+      "bytes": 70700,
+      "mtimeMs": 1796497486381,
+      "uploadedAt": "2026-12-05T19:08:15.173Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_2_sC.mp3": {
+      "sha256": "390821b9c515de9d661d74640323d3e7c58746740a478707c1aa12916bda8234",
+      "md5": "c5a16c4d75ea19f33d9bb794423e6f3a",
+      "bytes": 92876,
+      "mtimeMs": 1796497452257,
+      "uploadedAt": "2026-12-05T19:08:15.175Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_2_sD.mp3": {
+      "sha256": "7a1441b3611e929a7ab19c2d722e82a55eaf06dba331caa6b67b9560d0511bc0",
+      "md5": "fe6aef1a70a9a79b2e28384f7781b9a3",
+      "bytes": 72716,
+      "mtimeMs": 1796497488152,
+      "uploadedAt": "2026-12-05T19:08:15.190Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_2_sE.mp3": {
+      "sha256": "90a92b8f07e7edb6b295a22cebc926de27204a0f9d3492e5daeea7d5768e9acb",
+      "md5": "b6295a5d568cd5d318de8aeff975ae08",
+      "bytes": 69548,
+      "mtimeMs": 1796497457883,
+      "uploadedAt": "2026-12-05T19:08:15.200Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_3_sC.mp3": {
+      "sha256": "4256ebf900218f5c7f9099da50579ccc3f627a59d0ca0164a9c73486fae81f08",
+      "md5": "e29cb753171dbd839785b77826da00df",
+      "bytes": 80204,
+      "mtimeMs": 1796497463530,
+      "uploadedAt": "2026-12-05T19:08:15.204Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_4_sC.mp3": {
+      "sha256": "c90c5b518205a730f0e78d3eaf5415a6a958a4df2f5ad44d880d45691e749030",
+      "md5": "cf7f8d1df759baec10b568c8268c6997",
+      "bytes": 76940,
+      "mtimeMs": 1796497467825,
+      "uploadedAt": "2026-12-05T19:08:15.208Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_3_sE.mp3": {
+      "sha256": "80112848fb0d0a95c4f68c3c436ec00c7b2feda52a1a9746f8a808c422cdc4a0",
+      "md5": "6d2f584c3630e8d0214c350f563325a1",
+      "bytes": 98636,
+      "mtimeMs": 1796497465180,
+      "uploadedAt": "2026-12-05T19:08:15.222Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_3_sD.mp3": {
+      "sha256": "67cca6907fe4b12aca546ebbb7bb3b2f01fd5d56da98e226e4618fa69a2fdba4",
+      "md5": "9d265411df9633425068fd5f2bcea884",
+      "bytes": 105164,
+      "mtimeMs": 1796497489149,
+      "uploadedAt": "2026-12-05T19:08:15.226Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_4_sD.mp3": {
+      "sha256": "2860f33fc201e0dd6c0fcd1496a939f3d6127938a42042875f763e12f23335d8",
+      "md5": "2bb77117bed1932d84c8717f3467cd63",
+      "bytes": 68588,
+      "mtimeMs": 1796497489816,
+      "uploadedAt": "2026-12-05T19:08:15.257Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_1_sC.mp3": {
+      "sha256": "4b72c9c55b5dad6967ddacc0b8b12e392515a3488cb55166e45ff99bd48a9262",
+      "md5": "949786c7595ed01e3f8c16b262e5770c",
+      "bytes": 96140,
+      "mtimeMs": 1796497490548,
+      "uploadedAt": "2026-12-05T19:08:15.262Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_1_sD.mp3": {
+      "sha256": "deacd31e4e5c8f7ba961b5fa914c99482eb7b3a51c6521a072ac48198989cf6a",
+      "md5": "52b50d5d993a3ba535414529c03c6b46",
+      "bytes": 85004,
+      "mtimeMs": 1796497540231,
+      "uploadedAt": "2026-12-05T19:08:15.308Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_3_4_sE.mp3": {
+      "sha256": "64dc79be416dbd89e07d9c33bc62e8838de4306676c417db4de8b0a680e0d47e",
+      "md5": "31b416c06deb05e576791ca5bfbf4288",
+      "bytes": 80108,
+      "mtimeMs": 1796497469255,
+      "uploadedAt": "2026-12-05T19:08:15.313Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_2_sC.mp3": {
+      "sha256": "78d5b3fec3c0daa5bf444e548411ca52e775ff27bd83f13c911ec9286174101e",
+      "md5": "eb3eed081baae2616c7845a5264d71e6",
+      "bytes": 115628,
+      "mtimeMs": 1796497541324,
+      "uploadedAt": "2026-12-05T19:08:15.321Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_3_sE.mp3": {
+      "sha256": "e572b17c9d441c15d7b36dc24fdb31e2a407f70d007bbe712b5e747e290e9b61",
+      "md5": "62da796d58c20338633e23b028bc0d59",
+      "bytes": 103628,
+      "mtimeMs": 1796497412849,
+      "uploadedAt": "2026-12-05T19:08:15.357Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_2_sE.mp3": {
+      "sha256": "fa66a73396adc58b8d43e9c890e10cbd695b5f4f0ff613ec3f6f65c5b9505688",
+      "md5": "e3441a670fd1bdf94e0200466104802a",
+      "bytes": 80204,
+      "mtimeMs": 1796497472909,
+      "uploadedAt": "2026-12-05T19:08:15.367Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_3_sD.mp3": {
+      "sha256": "b49e4574f2216e57be25c86b7c8a743de8c5969ce9e11da5dee685b6c97184aa",
+      "md5": "e788c3cc661d472fbe4b5a9aac93e5fe",
+      "bytes": 78188,
+      "mtimeMs": 1796497542494,
+      "uploadedAt": "2026-12-05T19:08:15.369Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_4_sD.mp3": {
+      "sha256": "7c88f4d4714c1bff3017e3bf2f96c230955d304c579e2a16f5b182efea257748",
+      "md5": "659ef92276937c30895e293de2e58014",
+      "bytes": 89420,
+      "mtimeMs": 1796497542986,
+      "uploadedAt": "2026-12-05T19:08:15.376Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_4_sE.mp3": {
+      "sha256": "fc2a003105a255fb47d2d50f614da5c993e67e400d49159da591386240010b74",
+      "md5": "f490dfce5c833d394ec0f0c67f023e83",
+      "bytes": 86060,
+      "mtimeMs": 1796497414561,
+      "uploadedAt": "2026-12-05T19:08:15.398Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_1_i2.mp3": {
+      "sha256": "8610735003a6d9ce5cbf894d1b6db3a0504e948208fd881c490e3b8147f8c6e7",
+      "md5": "dbe47b131a3cdc5101a294babe201e8a",
+      "bytes": 132908,
+      "mtimeMs": 1796497679243,
+      "uploadedAt": "2026-12-05T19:08:15.401Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_2_sD.mp3": {
+      "sha256": "c71c0125e8e7b5679f23144ae37661b5e1e74fdd3075c5825571d7db6dcfcd97",
+      "md5": "5f70d94423a362653544b1b6e6ba298e",
+      "bytes": 110636,
+      "mtimeMs": 1796497541964,
+      "uploadedAt": "2026-12-05T19:08:15.423Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_4_sC.mp3": {
+      "sha256": "9394a1af1af08b90c84600921e42e0e1fcb8b0764a5653b3dde131ed5c5b99b5",
+      "md5": "e14ec8f4594728822bc408a9f6f1daab",
+      "bytes": 103436,
+      "mtimeMs": 1796497413909,
+      "uploadedAt": "2026-12-05T19:08:15.433Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_3_i1.mp3": {
+      "sha256": "c0c5607137f29cb5e279745444d5b477a98e34cedd35eba4fb923a3e460c6643",
+      "md5": "3c9e72e833cd45799e3b8f39216c4d93",
+      "bytes": 136268,
+      "mtimeMs": 1796497670822,
+      "uploadedAt": "2026-12-05T19:08:15.444Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_2_i1.mp3": {
+      "sha256": "85cc8cdc3534667e96c5151590e1cf54036250d6fc9b9decf8e0496f977f1038",
+      "md5": "033091faee7ba2c2acaeae6f882bd586",
+      "bytes": 134060,
+      "mtimeMs": 1796497680711,
+      "uploadedAt": "2026-12-05T19:08:15.445Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_3_i2.mp3": {
+      "sha256": "260f104c9da202b7958fcc4551b544108400993a39692ea1a70d4c5534e5d20b",
+      "md5": "08011bf02af96625b2b9e6d8388ded3a",
+      "bytes": 130412,
+      "mtimeMs": 1796497682288,
+      "uploadedAt": "2026-12-05T19:08:15.486Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_1_i1.mp3": {
+      "sha256": "6b05d138695a9779f9828b962ac543fedb3479c53ca0d8e23d768583f4eafb38",
+      "md5": "ab3e00c16c809f55b01352ecf7fd4d2a",
+      "bytes": 121676,
+      "mtimeMs": 1796497669560,
+      "uploadedAt": "2026-12-05T19:08:15.487Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_2_i2.mp3": {
+      "sha256": "c03171bb75f96e208c46148fc12709c5f63ee06d45ed4c4041f7622a1ac7f898",
+      "md5": "4b59bea24e5473ed47d8788a376c63b6",
+      "bytes": 123692,
+      "mtimeMs": 1796497670150,
+      "uploadedAt": "2026-12-05T19:08:15.506Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_4_i2.mp3": {
+      "sha256": "e690ae68d10d6326ee108df37544ba40b7ed82ff7324ed300192f91db24b76fe",
+      "md5": "5b0c098374b18a9b94034d02d10109f2",
+      "bytes": 125228,
+      "mtimeMs": 1796497671419,
+      "uploadedAt": "2026-12-05T19:08:15.506Z"
+    },
+    "audio/sources/russia_soviet_union/lesson_4_1_sE.mp3": {
+      "sha256": "638fdaadc001227c78acfe9311207b418c1bf3daed494119b7d98feedf10ca68",
+      "md5": "f7a746fc316a5b325167059071da0510",
+      "bytes": 91916,
+      "mtimeMs": 1796497471033,
+      "uploadedAt": "2026-12-05T19:08:15.519Z"
+    },
+    "audio/sources/russia_soviet_union/russia_mock_4_i1.mp3": {
+      "sha256": "2eaf83212af1ea9bec6b72701859f8c821e3b378b673e9eea9c1721269fb58e9",
+      "md5": "2fc8325482e8c827c26e0faf62f462aa",
+      "bytes": 132044,
+      "mtimeMs": 1796497683708,
+      "uploadedAt": "2026-12-05T19:08:15.519Z"
+    },
+    "audio/sources/russia_soviet_union/timings.json": {
+      "sha256": "29a936342b5213fdda54a9bbb981accf059ed7b5d2deb809abcb83adf54a3389",
+      "md5": "54e51714d757d7ed5a02dc0132920ff3",
+      "bytes": 10590,
+      "mtimeMs": 1796497690472,
+      "uploadedAt": "2026-12-05T19:08:15.533Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_s1.mp3": {
+      "sha256": "f5d85079d8436d8d44eef28386e8cb17f904662fb0235c7e1f00dccdb2fe42ab",
+      "md5": "dfc4c818e50f74fe82ac7cb847e538bf",
+      "bytes": 76652,
+      "mtimeMs": 1796496985251,
+      "uploadedAt": "2026-12-05T19:08:15.533Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_s2.mp3": {
+      "sha256": "24b618e748e043edc7b0c454167fae02ce1ce5d788584ba0fbbee60d818cb280",
+      "md5": "c07f1da176b24055c6f3b052af801809",
+      "bytes": 56588,
+      "mtimeMs": 1796496987054,
+      "uploadedAt": "2026-12-05T19:08:15.558Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_s4.mp3": {
+      "sha256": "07530a084f5df9c7fcc2332b74f8052fd983a246f7d20c9c18efa9aa70cc8573",
+      "md5": "247818ad540bc414e85ad9e8040fe2fa",
+      "bytes": 58796,
+      "mtimeMs": 1796496991799,
+      "uploadedAt": "2026-12-05T19:08:15.571Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_s5.mp3": {
+      "sha256": "394074edd994c30427352c1976a741ff063a53b61dc2aea58d73f6a3b65cd422",
+      "md5": "589a7984221891a9a536d3889566507f",
+      "bytes": 71372,
+      "mtimeMs": 1796496993638,
+      "uploadedAt": "2026-12-05T19:08:15.591Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_s3.mp3": {
+      "sha256": "f653b841dc5e873f701f2f16f2b0841d6a679c2dbf16c63f585dbe849d6feb47",
+      "md5": "830329d9c8de04f5ea4fce76331fdc65",
+      "bytes": 55916,
+      "mtimeMs": 1796496989149,
+      "uploadedAt": "2026-12-05T19:08:15.592Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_s6.mp3": {
+      "sha256": "c1877ef7181bc1831e3f9eddad7c4e66b966a3b13d003e140e46d78845c06afc",
+      "md5": "f80b09ac32df2a4a42186f41725aa079",
+      "bytes": 140684,
+      "mtimeMs": 1796496997330,
+      "uploadedAt": "2026-12-05T19:08:15.603Z"
+    },
+    "audio/visual_sheets/russia_soviet_union/l16_takeaway.mp3": {
+      "sha256": "46bb1cf562fd0846d315931a820d1346b70b8f06fb3bbd4265acadc070e3138c",
+      "md5": "231f1dde4e5cd6e944c9cedab729f918",
+      "bytes": 168140,
+      "mtimeMs": 1796497000983,
+      "uploadedAt": "2026-12-05T19:08:15.634Z"
+    },
+    "audio/source_tours/wb_l1_src.mp3": {
+      "sha256": "33ce8621f1051834f45b8861fec6600ee4aea9db9f5361f80fef9cc1e0e0aa5c",
+      "md5": "0cba9f644382142d2605d21708070038",
+      "bytes": 216524,
+      "mtimeMs": 1796498455286,
+      "uploadedAt": "2026-12-05T19:21:22.548Z"
+    },
+    "audio/source_tours/wb_l12_src.mp3": {
+      "sha256": "d6e2f10733ceb1d426ba2fb0c50cb707d3f8194425a41f589a4db3bafca45088",
+      "md5": "3b0ab68091619f2d5511507e43a600fa",
+      "bytes": 208028,
+      "mtimeMs": 1796498317910,
+      "uploadedAt": "2026-12-05T19:21:22.579Z"
+    },
+    "audio/source_tours/wb_l13_banner.mp3": {
+      "sha256": "38bc8a01f19a2ebb7681411cafa6f29e0be9c4f9f5e1a94b4c99aaa942ef0dcf",
+      "md5": "bbe8da6b5b7fb6116a4eee8a48a29183",
+      "bytes": 225452,
+      "mtimeMs": 1796498319144,
+      "uploadedAt": "2026-12-05T19:21:22.591Z"
+    },
+    "audio/source_tours/wb_l15_banner.mp3": {
+      "sha256": "fec9b1379e0af338d63137bb5ac7f57f9730884a3931587815b4817e7b01c9c1",
+      "md5": "6f7c5c0c1724554008c7e726781d5d7f",
+      "bytes": 206012,
+      "mtimeMs": 1796498326066,
+      "uploadedAt": "2026-12-05T19:21:22.598Z"
+    },
+    "audio/source_tours/wb_l10_src.mp3": {
+      "sha256": "8b51e26e1e14f044d7ffced6786b306e040eb964f36955c6ced505e1cb0b376e",
+      "md5": "0d2b0474336adda21372d07436a3310d",
+      "bytes": 205436,
+      "mtimeMs": 1796498316727,
+      "uploadedAt": "2026-12-05T19:21:22.632Z"
+    },
+    "audio/source_tours/wb_l3_banner.mp3": {
+      "sha256": "430063df134bf78c6ce7d447a606e6fbef79d26c128401cd5617c760e7fad180",
+      "md5": "4c2541d222a9b9afe68a0acafa5584e9",
+      "bytes": 188012,
+      "mtimeMs": 1796498312958,
+      "uploadedAt": "2026-12-05T19:21:22.646Z"
+    },
+    "audio/source_tours/wb_l1_banner.mp3": {
+      "sha256": "0f310b052e7951ef37c0e25efbfaec8f4989a64e1fae11c91f25341136dac840",
+      "md5": "3f5c8cc8608f137403411d2c0ec83a4d",
+      "bytes": 214076,
+      "mtimeMs": 1796498312554,
+      "uploadedAt": "2026-12-05T19:21:22.652Z"
+    },
+    "audio/source_tours/wb_l10_banner.mp3": {
+      "sha256": "fdf433050e29874d2f301a707f05d78ab8d4829ef0d7b16abf5d11fe9840f149",
+      "md5": "9214fa507f2544cc18f103cf9f9b7ee5",
+      "bytes": 216668,
+      "mtimeMs": 1796498478385,
+      "uploadedAt": "2026-12-05T19:26:53.091Z"
+    },
+    "audio/source_tours/wb_l2_src.mp3": {
+      "sha256": "592ba18e3fab1e85f8e5ec6918cf71c0650f387d94b8a01e62a09dcb2f6ebffc",
+      "md5": "7bc6ae92df51619be622471d561a6a19",
+      "bytes": 209468,
+      "mtimeMs": 1796498183421,
+      "uploadedAt": "2026-12-05T19:21:22.687Z"
+    },
+    "audio/source_tours/wb_l14_src.mp3": {
+      "sha256": "08ef1da466a438d203f80c62a77ff789c30989746572fc5c2c71fad890254f6d",
+      "md5": "4831835eb60d7c5d170b0dfcdbf596a9",
+      "bytes": 237404,
+      "mtimeMs": 1796498323093,
+      "uploadedAt": "2026-12-05T19:21:22.744Z"
+    },
+    "audio/source_tours/wb_l16_src.mp3": {
+      "sha256": "bdf536e3f9eb951ae7dfc3312cd4193ba4f0d02fd77a99377cc3beb002fe17fe",
+      "md5": "f27cbeaa222b391e262e33769c728979",
+      "bytes": 201260,
+      "mtimeMs": 1796498330784,
+      "uploadedAt": "2026-12-05T19:21:22.783Z"
+    },
+    "audio/source_tours/wb_l3_src.mp3": {
+      "sha256": "ccf3aa7218c23b0a1dec0d3828c5938b9bf44cbf3fe4a41aa6af88788367cdd4",
+      "md5": "ec67bd51bebdbef154c32fdb6438e342",
+      "bytes": 216812,
+      "mtimeMs": 1796498450951,
+      "uploadedAt": "2026-12-05T19:21:22.784Z"
+    },
+    "audio/source_tours/wb_l2_banner.mp3": {
+      "sha256": "82fa83084906c4b64db25ebedcc33666bdd1e65db8b28380868628e3569d0636",
+      "md5": "6f05eee608ea8b4eb5cb8571b088635f",
+      "bytes": 212636,
+      "mtimeMs": 1796498447212,
+      "uploadedAt": "2026-12-05T19:21:22.784Z"
+    },
+    "audio/source_tours/wb_l4_src.mp3": {
+      "sha256": "63a7f65a595bc21751ff45d2da92491c86f0696c0266419e88b37000356dc946",
+      "md5": "d9bb7df140fb067a13bb1ba20b438490",
+      "bytes": 216236,
+      "mtimeMs": 1796498313559,
+      "uploadedAt": "2026-12-05T19:21:22.784Z"
+    },
+    "audio/source_tours/wb_l11_banner.mp3": {
+      "sha256": "803db9311797bb74dd239509c67ff860c48a5440bedeb550fee45e86ff447c29",
+      "md5": "e0362777e7aa6d53fb1a440d2df2d82e",
+      "bytes": 204860,
+      "mtimeMs": 1796498317182,
+      "uploadedAt": "2026-12-05T19:21:22.785Z"
+    },
+    "audio/source_tours/wb_l4_banner.mp3": {
+      "sha256": "9bc5b0a2d495c60cf82b7ac5e7dd734de52bfc62abd3858264cd96c6369dba6a",
+      "md5": "08cc238a08f4c206c765e63dec00a355",
+      "bytes": 198092,
+      "mtimeMs": 1796498459716,
+      "uploadedAt": "2026-12-05T19:21:22.786Z"
+    },
+    "audio/source_tours/wb_l9_src.mp3": {
+      "sha256": "f0d1b971f30e4d8aa8d214a879ed6abcd893790c00b9b00a7a8dedd9c3affd17",
+      "md5": "938eefdb2646abc582a1f053aa5b1666",
+      "bytes": 206732,
+      "mtimeMs": 1796498476171,
+      "uploadedAt": "2026-12-05T19:21:22.956Z"
+    },
+    "audio/source_tours/wb_l5_src.mp3": {
+      "sha256": "140fa3d48a407b0415b00b66f72c3d86bddeebde5404bb8fa3f8fdf96cfd6a45",
+      "md5": "ba63728a97127b5cb3731759882eded3",
+      "bytes": 201116,
+      "mtimeMs": 1796498464118,
+      "uploadedAt": "2026-12-05T19:21:23.020Z"
+    },
+    "audio/source_tours/wb_l9_banner.mp3": {
+      "sha256": "780f25d3dde1804b61c0df44fcbfdc9bd414f63ff8c012f6e47451a02fab4606",
+      "md5": "20c45bd28ce2315641fd046b9c70ff74",
+      "bytes": 211196,
+      "mtimeMs": 1796498316200,
+      "uploadedAt": "2026-12-05T19:21:23.024Z"
+    },
+    "audio/source_tours/wb_l7_src.mp3": {
+      "sha256": "9fe292dbf65817e1412aef838c3cbd7e1f158a61bbc04895aae4d6166e967b39",
+      "md5": "9a06f0f124316ab17e52efb0d3099813",
+      "bytes": 208172,
+      "mtimeMs": 1796498471990,
+      "uploadedAt": "2026-12-05T19:21:23.079Z"
+    },
+    "audio/source_tours/wb_l6_banner.mp3": {
+      "sha256": "f34baad04a7088830f72cd85f7c9950d13b0a13badb59a04b62e582286123c0d",
+      "md5": "dabf42fc191e5787ca5acf8afb0caaef",
+      "bytes": 201692,
+      "mtimeMs": 1796498467801,
+      "uploadedAt": "2026-12-05T19:21:23.107Z"
+    },
+    "audio/source_tours/wb_l8_banner.mp3": {
+      "sha256": "10413784480e5b01323663cd0c787ea6dd7a3188fd0a045ad0b7e14ceb868f81",
+      "md5": "e3b0e7a2ccb3862b46283e59b664dad6",
+      "bytes": 215804,
+      "mtimeMs": 1796498473938,
+      "uploadedAt": "2026-12-05T19:21:23.131Z"
+    },
+    "audio/source_tours/wb_l7_banner.mp3": {
+      "sha256": "449e5cf106fcceb47db9008d48de6b5177d30d48f18504f1747e3df389de4011",
+      "md5": "d9b9b07fac16cd3598001173fe0e69d7",
+      "bytes": 217388,
+      "mtimeMs": 1796498314891,
+      "uploadedAt": "2026-12-05T19:21:23.139Z"
+    },
+    "audio/source_tours/wb_l8_src.mp3": {
+      "sha256": "e844a5a2ba5989af97827324a2ccb6e647bd9e5789975e8f51a7c0e58f0a1929",
+      "md5": "e838c2fd785eb556e84ee82aed4f6260",
+      "bytes": 184700,
+      "mtimeMs": 1796498315571,
+      "uploadedAt": "2026-12-05T19:21:23.151Z"
+    },
+    "audio/source_tours/wb_l5_banner.mp3": {
+      "sha256": "a85e5118b3b9921e7efe1fc4092dfcbebcd25911844f924cb3f46fa681567774",
+      "md5": "cafa77a819f8296c77668160459f454c",
+      "bytes": 181820,
+      "mtimeMs": 1796498313992,
+      "uploadedAt": "2026-12-05T19:21:23.164Z"
+    },
+    "audio/source_tours/wb_l6_src.mp3": {
+      "sha256": "7bb22813d32284550a76c189690bd1ca72b17b0f209c58cd3c886172822264e0",
+      "md5": "ec20a1c8bdc2c34a0f2d96a7309d219f",
+      "bytes": 208172,
+      "mtimeMs": 1796498314426,
+      "uploadedAt": "2026-12-05T19:21:23.201Z"
+    },
+    "audio/source_tours/warfare_british_society_unit_cover_score.mp3": {
+      "sha256": "da1c1b0e542020a7d4267e91289e7210229f2908770d577245fee60b5178ab49",
+      "md5": "12fe6a7153a8d723d71e859592068cc7",
+      "bytes": 1149222,
+      "mtimeMs": 1796498825463,
+      "uploadedAt": "2026-12-05T19:31:26.330Z"
+    },
+    "audio/source_tours/wb_l11_src.mp3": {
+      "sha256": "5a161e396aae3f582cd849697b78d12d1c75688dd75fb1d590c4a734ae98836e",
+      "md5": "48db1f8735fa6915ba2ef627d90c116e",
+      "bytes": 214796,
+      "mtimeMs": 1796498482089,
+      "uploadedAt": "2026-12-05T19:26:53.013Z"
+    },
+    "audio/source_tours/wb_l14_banner.mp3": {
+      "sha256": "9942c9ad9d97047c012749329dd751bb99adf61258f68c914694e7e1b377057b",
+      "md5": "0593b657cf28d6f89c4c1b29ca489ff4",
+      "bytes": 238988,
+      "mtimeMs": 1796498494237,
+      "uploadedAt": "2026-12-05T19:26:53.077Z"
+    },
+    "audio/source_tours/wb_l17_banner.mp3": {
+      "sha256": "8a76815a2a55d48ba123a2c6bf8f3789c4c152cfe0591142f891f2f36987d3a3",
+      "md5": "e47fce67fa81227f49940e8ee51f080e",
+      "bytes": 224876,
+      "mtimeMs": 1796498523680,
+      "uploadedAt": "2026-12-05T19:26:53.096Z"
+    },
+    "audio/source_tours/wb_l18_src.mp3": {
+      "sha256": "758304a08988a709ba2fa5e0441489551dd5646941a10b41a6f951804d382d6d",
+      "md5": "dc9cfe3371da8bc9a763c56569ced81e",
+      "bytes": 210620,
+      "mtimeMs": 1796498524844,
+      "uploadedAt": "2026-12-05T19:26:53.117Z"
+    },
+    "audio/source_tours/wb_l19_src.mp3": {
+      "sha256": "088918da89898e74863e3b1479eaa79f88204e181cf635d1060c0b2ebc1c804e",
+      "md5": "d3e571ff3cc17fad6ec88af909e51996",
+      "bytes": 226172,
+      "mtimeMs": 1796498662351,
+      "uploadedAt": "2026-12-05T19:26:53.152Z"
+    },
+    "audio/source_tours/wb_l12_banner.mp3": {
+      "sha256": "1b9bdf2e3ced906838521299ac9e85ec08db41dafe4b55b8397bfd188ba2e538",
+      "md5": "8a631b30f10cba2d590d50e3f5540c19",
+      "bytes": 203852,
+      "mtimeMs": 1796498483453,
+      "uploadedAt": "2026-12-05T19:26:53.153Z"
+    },
+    "audio/source_tours/wb_l15_src.mp3": {
+      "sha256": "00baf48cdea0b713dcfbf9595e4273eeda46685d6c08afd2b4161174f090cf8d",
+      "md5": "de5a5ea787356e1a9f83ccdbad9b1c9e",
+      "bytes": 226172,
+      "mtimeMs": 1796498498888,
+      "uploadedAt": "2026-12-05T19:26:53.170Z"
+    },
+    "audio/source_tours/wb_l17_src.mp3": {
+      "sha256": "7e0f6a2c5d8ab75ca6a3f29a15b301688c5395a56f412622b7dcfc8548510683",
+      "md5": "b5e85420769d458c51ca7a273af0858b",
+      "bytes": 209180,
+      "mtimeMs": 1796498659796,
+      "uploadedAt": "2026-12-05T19:26:53.170Z"
+    },
+    "audio/source_tours/wb_l16_banner.mp3": {
+      "sha256": "83216689f8f930937494625f984413433e6a6e0606c7bd69e49eaeada2c03e1a",
+      "md5": "f85fb4533857c0421f4e6ae6196ae219",
+      "bytes": 210620,
+      "mtimeMs": 1796498658749,
+      "uploadedAt": "2026-12-05T19:26:53.171Z"
+    },
+    "audio/source_tours/warfare_british_society_unit_cover_voice.mp3": {
+      "sha256": "6d87d91b6de7b33fb69ae769d6c4c399aee32af0d9735122813e9930062f68e0",
+      "md5": "2c03c39a73b04096781849cf09a5d028",
+      "bytes": 766316,
+      "mtimeMs": 1796498777022,
+      "uploadedAt": "2026-12-05T19:26:53.212Z"
+    },
+    "audio/source_tours/wb_l13_src.mp3": {
+      "sha256": "0b83ad228a9293a74db2444e10c3e2f69a061ec3e6c0ebb5e0431d3678ee7068",
+      "md5": "ec3a38c0bcd725eb028ce5ff44ece4c1",
+      "bytes": 226604,
+      "mtimeMs": 1796498486440,
+      "uploadedAt": "2026-12-05T19:26:53.212Z"
+    },
+    "audio/source_tours/wb_l19_banner.mp3": {
+      "sha256": "51fd12af04567a55d213a99d2df5bcd17f625879ecc499220c2f91df1dc09cb3",
+      "md5": "a9efbd579c6de3492f60c9c2bec5fdd0",
+      "bytes": 211052,
+      "mtimeMs": 1796498525954,
+      "uploadedAt": "2026-12-05T19:26:53.238Z"
+    },
+    "audio/source_tours/wb_l20_banner.mp3": {
+      "sha256": "d28ec0ac561c477a9e70a1b5c91c12afc4ad6518a33ac25a0ff66a6f140a349f",
+      "md5": "dbf4ace36573cd97ecc4d12ae697fc38",
+      "bytes": 217532,
+      "mtimeMs": 1796498663200,
+      "uploadedAt": "2026-12-05T19:26:53.238Z"
+    },
+    "audio/source_tours/wb_l18_banner.mp3": {
+      "sha256": "c94eeeadc205fd57ecaf4c904259df683ad2b2768d69986d6bd2de1107c263c6",
+      "md5": "d05f0e543a27e2c81a95824317fa634a",
+      "bytes": 228332,
+      "mtimeMs": 1796498661383,
+      "uploadedAt": "2026-12-05T19:26:53.286Z"
+    },
+    "audio/source_tours/wb_l22_banner.mp3": {
+      "sha256": "6c04f48569049c421197ea066ba5b857fe211fe2c535f5fe7263297a48dafd39",
+      "md5": "6cd4243ec8ba2a4f51407bbdf24c5c00",
+      "bytes": 228044,
+      "mtimeMs": 1796498664321,
+      "uploadedAt": "2026-12-05T19:26:53.308Z"
+    },
+    "audio/source_tours/wb_l21_src.mp3": {
+      "sha256": "67163b4e7ca572d44c680f7a1335cc3b330464e511faca732550fa0d898d66cf",
+      "md5": "7013dc3f0571a908ffc2fe95ff15938c",
+      "bytes": 187868,
+      "mtimeMs": 1796498663681,
+      "uploadedAt": "2026-12-05T19:26:53.321Z"
+    },
+    "audio/source_tours/wb_l21_banner.mp3": {
+      "sha256": "128612099da82d6588eb3fdae5836d9f33dcd8e933c5b3abbeca28febb0b48a1",
+      "md5": "ba0afe2fef5164d4ecdab78c2f813041",
+      "bytes": 212636,
+      "mtimeMs": 1796498527341,
+      "uploadedAt": "2026-12-05T19:26:53.373Z"
+    },
+    "audio/source_tours/wb_l20_src.mp3": {
+      "sha256": "6f757c44fdbc8b44cb685247fde0247eb2c04df1950d35f682537d2f79ffcff8",
+      "md5": "6055da7cc73fce65712f67393a0628ca",
+      "bytes": 220268,
+      "mtimeMs": 1796498526842,
+      "uploadedAt": "2026-12-05T19:26:53.396Z"
+    },
+    "audio/source_tours/wb_l22_src.mp3": {
+      "sha256": "284a021e046ebe9468b0d3679ec6d29bc203baa2603ede2d953489a7446ddd29",
+      "md5": "5c573e0b52b01126822a65a20773c909",
+      "bytes": 212924,
+      "mtimeMs": 1796498527874,
+      "uploadedAt": "2026-12-05T19:26:53.615Z"
+    },
+    "audio/visual_sheets/migrants_britain/l01_cinema.mp3": {
+      "sha256": "dcdd4ef326d6ea985dc092b7c1af36480412645eeefaca84de4e0b6f7e728143",
+      "md5": "610d131bea3f72a108c9bb8ce532926a",
+      "bytes": 1236524,
+      "mtimeMs": 1796498964857,
+      "uploadedAt": "2026-12-05T19:31:26.276Z"
+    },
+    "audio/visual_sheets/migrants_britain/l03_cinema.mp3": {
+      "sha256": "f1c9566dd6be82d1053e13ec228a13a87e53c66e9f1b9cf99d4a353b29723a53",
+      "md5": "2d06bde24250fd4c6a8b6a0270257bb4",
+      "bytes": 1466540,
+      "mtimeMs": 1796498980267,
+      "uploadedAt": "2026-12-05T19:31:26.305Z"
+    },
+    "audio/visual_sheets/migrants_britain/l02_cinema.mp3": {
+      "sha256": "88a72a22a3048ba224ba2eb9fa727bdb696bac2f4e021b113e710c25e4415473",
+      "md5": "6c633e140d77e5b97f405fd28cea505e",
+      "bytes": 1387628,
+      "mtimeMs": 1796500159269,
+      "uploadedAt": "2026-12-05T19:50:41.282Z"
+    },
+    "audio/visual_sheets/migrants_britain/l04_cinema.mp3": {
+      "sha256": "b7632af755d0914e51d1e557cc800ec5e7473cdea405b0af0e70fe444eef6b54",
+      "md5": "6208f6ed4118acb812601be4e2788c1a",
+      "bytes": 1377836,
+      "mtimeMs": 1796500814439,
+      "uploadedAt": "2026-12-05T20:00:21.170Z"
+    },
+    "audio/visual_sheets/migrants_britain/l08_cinema.mp3": {
+      "sha256": "42cbad224e1236ebab285762e78eba30e92d58d58842c95f312949e039c94f06",
+      "md5": "2646315f9e8a85817d46081e800abf4d",
+      "bytes": 1509740,
+      "mtimeMs": 1796500190448,
+      "uploadedAt": "2026-12-05T19:50:41.435Z"
+    },
+    "audio/visual_sheets/migrants_britain/l10_cinema.mp3": {
+      "sha256": "dc52a0e9d01777ae4d8e9df23184b5ba288a3a51d0fae310ae1439cd2b2a352d",
+      "md5": "3160860b0a8cc674e9d87d001cb7724c",
+      "bytes": 1468460,
+      "mtimeMs": 1796499019540,
+      "uploadedAt": "2026-12-05T19:31:26.368Z"
+    },
+    "audio/visual_sheets/migrants_britain/l13_cinema.mp3": {
+      "sha256": "2f8b129a8e882dfc82aebc8dd5165782666a7a165728836e8bb2a8047698b42c",
+      "md5": "57b18e556313ee45ecc995a431f2eb6d",
+      "bytes": 1563116,
+      "mtimeMs": 1796500208229,
+      "uploadedAt": "2026-12-05T19:50:41.408Z"
+    },
+    "audio/visual_sheets/migrants_britain/l14_cinema.mp3": {
+      "sha256": "5005a7ebcca2e6f57129c175bd12eb7558d5e394ef0f70470e88629fd5828352",
+      "md5": "b1bc64a01612530bf84a241c2038682c",
+      "bytes": 1511084,
+      "mtimeMs": 1796500212750,
+      "uploadedAt": "2026-12-05T19:50:41.448Z"
+    },
+    "audio/visual_sheets/migrants_britain/l09_cinema.mp3": {
+      "sha256": "fcd82cc0a71c69a5a0a5b7084739fe16a3e359eea0ba6226f34a707a54b2efb9",
+      "md5": "06400a86fd59461e49dc7888935c542d",
+      "bytes": 1474604,
+      "mtimeMs": 1796499014618,
+      "uploadedAt": "2026-12-05T19:31:26.370Z"
+    },
+    "audio/visual_sheets/migrants_britain/l07_cinema.mp3": {
+      "sha256": "852e16de59aa73025673760771cc3c36053eb3bc7889f1b19d4705c38818e42c",
+      "md5": "704c23fcaf57c2c561815436ade44dde",
+      "bytes": 1441580,
+      "mtimeMs": 1796500182633,
+      "uploadedAt": "2026-12-05T19:50:41.291Z"
+    },
+    "audio/visual_sheets/migrants_britain/l12_cinema.mp3": {
+      "sha256": "9400237b81d8f6674ce666596ea8971f6382125df9b91c7c6fa18802cbdc5d45",
+      "md5": "7d8468a6b4abe8da5bea50d668e7750e",
+      "bytes": 1429676,
+      "mtimeMs": 1796500202202,
+      "uploadedAt": "2026-12-05T19:50:41.585Z"
+    },
+    "audio/visual_sheets/migrants_britain/l06_cinema.mp3": {
+      "sha256": "c8d8504614f9865cccc92f5aa7a77f05c813e8cffbe12f8f0974fdee8b0f50df",
+      "md5": "27808f4e3f585c4abb004dcfb2055a35",
+      "bytes": 1438124,
+      "mtimeMs": 1796500175383,
+      "uploadedAt": "2026-12-05T19:50:41.291Z"
+    },
+    "audio/visual_sheets/migrants_britain/l15_cinema.mp3": {
+      "sha256": "762570abff64f66b9132718c72e68721d4aae18802a3b12f83fae93e49cd789f",
+      "md5": "4386cd968b9f685a8ddd3d0795f738e2",
+      "bytes": 1476140,
+      "mtimeMs": 1796500216764,
+      "uploadedAt": "2026-12-05T19:50:41.318Z"
+    },
+    "audio/visual_sheets/migrants_britain/l05_cinema.mp3": {
+      "sha256": "c993a5fcaff57e255b804d1b970e437d270d63bb15490faa4466543f93650d02",
+      "md5": "f6b5ddc91e11c9b0014d7c5f95b74e7e",
+      "bytes": 1431596,
+      "mtimeMs": 1796498993266,
+      "uploadedAt": "2026-12-05T19:31:26.588Z"
+    },
+    "audio/visual_sheets/migrants_britain/l18_cinema.mp3": {
+      "sha256": "277fc20b9b8cac0a0671d58d4dae0bba787fd8e4bc809bd5a94f7e428a19a227",
+      "md5": "51d8dd02bf67dcad5f1d66e1f985d24b",
+      "bytes": 1540652,
+      "mtimeMs": 1796500229012,
+      "uploadedAt": "2026-12-05T19:50:42.055Z"
+    },
+    "audio/visual_sheets/migrants_britain/l19_cinema.mp3": {
+      "sha256": "68ec81bfd9d7f8f24eb7408e2c102b3db7a78d016b8d98f7e14a3d6543c88efb",
+      "md5": "8a56dda4f785682154cf8db07808c734",
+      "bytes": 1546796,
+      "mtimeMs": 1796500818870,
+      "uploadedAt": "2026-12-05T20:00:21.172Z"
+    },
+    "audio/visual_sheets/migrants_britain/l17_cinema.mp3": {
+      "sha256": "e44d3772c6b5702e376fab6ced7ac87686b241131b46921ee1e2d84627be9cc5",
+      "md5": "7b9f3a5677ae38b801fb3e3991f0d424",
+      "bytes": 1554860,
+      "mtimeMs": 1796500224646,
+      "uploadedAt": "2026-12-05T19:50:41.470Z"
+    },
+    "audio/visual_sheets/migrants_britain/l20_cinema.mp3": {
+      "sha256": "71a15b8462b100b53c734dee60dd4438c585dac02130cd3a47015e008ae446dc",
+      "md5": "11a01a209f126ecec093c1e2cab3ba69",
+      "bytes": 1527020,
+      "mtimeMs": 1796500239380,
+      "uploadedAt": "2026-12-05T19:50:41.409Z"
+    },
+    "audio/visual_sheets/migrants_britain/l16_cinema.mp3": {
+      "sha256": "443b4dfe52135de048906ff8ad2de33dffdd66f6bec7fe5ae80de1d4c0a38e5c",
+      "md5": "eccfc893c8ace958c1ca17282ad6e6bb",
+      "bytes": 1493996,
+      "mtimeMs": 1796500220680,
+      "uploadedAt": "2026-12-05T19:50:41.297Z"
+    },
+    "audio/visual_sheets/migrants_britain/l11_cinema.mp3": {
+      "sha256": "2983890e5c96b87aa1a290a3177f9c554500100736503ea169e9349c0393213c",
+      "md5": "c9f7d740486105f14f92eaef31cada15",
+      "bytes": 1418540,
+      "mtimeMs": 1796500197050,
+      "uploadedAt": "2026-12-05T19:50:41.609Z"
+    },
     "audio/source_tours/rj_l05_cameo_intro.mp3": {
       "sha256": "540dfd521bc9c85af00a44842f32c65a462325052c4fda8d05a7cbad2578e1cb",
       "md5": "46bcb6c136ddad738036a9ee2a38b23e",
@@ -71262,6 +72865,1749 @@
       "bytes": 99308,
       "mtimeMs": 1796499402683,
       "uploadedAt": "2026-12-05T19:40:19.021Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_s1.mp3": {
+      "sha256": "e8084e6dfeb5cfe0eaa689dfcd0a2ef273da1a3859d8a020e0d7cd4eccde62c9",
+      "md5": "804ec88d8e48cf82851eb6d04eefaa33",
+      "bytes": 92876,
+      "mtimeMs": 1796499375166,
+      "uploadedAt": "2026-12-05T19:40:19.246Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_s4.mp3": {
+      "sha256": "f96d7644f08cbba5fec9a54e289f7be3d9aa71e3a80acf931cb84b9fc96d9daf",
+      "md5": "b617bdf4e989d9728de00cd06b525cd9",
+      "bytes": 64940,
+      "mtimeMs": 1796499377917,
+      "uploadedAt": "2026-12-05T19:40:19.254Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_s2.mp3": {
+      "sha256": "7f94f7adfd15e3424e6cf9a50cabede01519a2eb122e54e04ef7e2e8d31fa4c1",
+      "md5": "d95446d8d3ddaa9d10c09804cac7d4e0",
+      "bytes": 63500,
+      "mtimeMs": 1796499376172,
+      "uploadedAt": "2026-12-05T19:40:19.292Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_s3.mp3": {
+      "sha256": "0acad1e7486991d90af2dc5ea9b88211dd077b13d0b19f8ab4184e8722087738",
+      "md5": "38e3969b81e300d77f6c457a11c9f5c3",
+      "bytes": 63980,
+      "mtimeMs": 1796499377004,
+      "uploadedAt": "2026-12-05T19:40:19.298Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_s5.mp3": {
+      "sha256": "d020586e8007adade5bfd7057d77d399a203cc7a8f6f944f4ee723d94d399a31",
+      "md5": "fcb9fea3bfa22337659b8ef8f05b2193",
+      "bytes": 70412,
+      "mtimeMs": 1796499378671,
+      "uploadedAt": "2026-12-05T19:40:19.422Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_s3.mp3": {
+      "sha256": "aa5965bc4337b8f093d80bad368587c3aaa14b448a1dcf676efd640045a7b229",
+      "md5": "543dc6c2db4aacf38beb608d4364d681",
+      "bytes": 71468,
+      "mtimeMs": 1796499389183,
+      "uploadedAt": "2026-12-05T19:40:19.465Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_s6.mp3": {
+      "sha256": "7dd7fe1b82ccf5c087e10d07720fd5a0997773460c843d92c7a095c27be7d43c",
+      "md5": "36a5ec3bc52962341d522d09a3fd0c6f",
+      "bytes": 54956,
+      "mtimeMs": 1796499379904,
+      "uploadedAt": "2026-12-05T19:40:19.473Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_takeaway.mp3": {
+      "sha256": "21021a38fad5dfcbec5739c57ee60b612a06bd80eacac9d1fdc208d6475b3439",
+      "md5": "85ce24116e093b5edc081fa4e0a87c6c",
+      "bytes": 78956,
+      "mtimeMs": 1796499382799,
+      "uploadedAt": "2026-12-05T19:40:19.477Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_cinema.mp3": {
+      "sha256": "a907f92ef389004a2385fa5548b16d1c54b8798e9ef425eab74297f8c3accc5e",
+      "md5": "dd8bf8b0bacfc2ce6d5dfba29b1479c1",
+      "bytes": 1469036,
+      "mtimeMs": 1796499128811,
+      "uploadedAt": "2026-12-05T19:40:19.496Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_s1.mp3": {
+      "sha256": "2b0d2d71f37ac870c30d02987accd1758c056b6896daac44c4e9e9dea876f857",
+      "md5": "dfa04fbbbaebf47e7a93a769dab7f922",
+      "bytes": 87788,
+      "mtimeMs": 1796499384726,
+      "uploadedAt": "2026-12-05T19:40:19.518Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_s2.mp3": {
+      "sha256": "00f488ac5e09c3ee5cce4e44a77de8c031e0e97c76859613fa560a36a8e9ee31",
+      "md5": "cefbec87d4eff1a696e459bd1f92ec01",
+      "bytes": 60716,
+      "mtimeMs": 1796499386599,
+      "uploadedAt": "2026-12-05T19:40:19.540Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_s6.mp3": {
+      "sha256": "82c27f4c14b215d032127b5a963582d68f43e6a2f4784f66f3de45976e181a43",
+      "md5": "b5d41040b9a838ba807b07fa8f55decb",
+      "bytes": 55436,
+      "mtimeMs": 1796499393704,
+      "uploadedAt": "2026-12-05T19:40:19.567Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_s4.mp3": {
+      "sha256": "ce28f31bd32dd0e3304d30b8e7e2c47705f85c92be1f9f7e9f9df3c9ac4de45d",
+      "md5": "43c1a6c48cc8f1d946c2cf0fd23a336e",
+      "bytes": 62828,
+      "mtimeMs": 1796499391206,
+      "uploadedAt": "2026-12-05T19:40:19.577Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_s5.mp3": {
+      "sha256": "9379e5ca6704e23a0ae24d9db3c4acc00cdd777991c6e0920e10dda6c1fa172a",
+      "md5": "cdcd984050eece70c227320e3f10a1db",
+      "bytes": 68396,
+      "mtimeMs": 1796499392732,
+      "uploadedAt": "2026-12-05T19:40:19.588Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_s1.mp3": {
+      "sha256": "bb4db19d2effbc0b76c367e8751d73cc8fbfe9914bb418ce90880315c9ac0d29",
+      "md5": "778ce304de838af3da98e082557c067f",
+      "bytes": 102188,
+      "mtimeMs": 1796499396438,
+      "uploadedAt": "2026-12-05T19:40:19.608Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l02_takeaway.mp3": {
+      "sha256": "3d2a0485fa0c2ee54f07a9106c5a4baa076a7155378ffa9d7dab244b4c1ad9e1",
+      "md5": "ab1014bb2e784b2fa729877cc8202f80",
+      "bytes": 66956,
+      "mtimeMs": 1796499394987,
+      "uploadedAt": "2026-12-05T19:40:19.612Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_s5.mp3": {
+      "sha256": "afaba3deeee27d3f683c588b536f42dede8abafbd30bc3be00683cd27937f698",
+      "md5": "279cefb8b19b1d341ab84be9c28cef19",
+      "bytes": 121100,
+      "mtimeMs": 1796499440984,
+      "uploadedAt": "2026-12-05T19:40:19.644Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_s6.mp3": {
+      "sha256": "8842eaba66566ce5ea10c9e40b0526be4669290306ad8ecffbe8efa6aa7b9945",
+      "md5": "8e358987ff96b383f85efa1c764972f3",
+      "bytes": 54188,
+      "mtimeMs": 1796499441521,
+      "uploadedAt": "2026-12-05T19:40:19.648Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_s3.mp3": {
+      "sha256": "c979a65a6baa1dcd2531dc33e78b6795d99338429a35bc780e7281dea26270f3",
+      "md5": "e44b502a84c145957bb39c3c85b775a1",
+      "bytes": 59660,
+      "mtimeMs": 1796499438702,
+      "uploadedAt": "2026-12-05T19:40:19.683Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_s2.mp3": {
+      "sha256": "a91744d2453f459961538b480358cfb1a52b071ceb573e5329109ce8fe500f83",
+      "md5": "4681acdee487f8b01af27cc8d12c446c",
+      "bytes": 58796,
+      "mtimeMs": 1796499438035,
+      "uploadedAt": "2026-12-05T19:40:19.686Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_s4.mp3": {
+      "sha256": "2693dfb3fcda8361b52a62ebe7c018577155bd58cb54232dfa0b7f0c240c674d",
+      "md5": "2769fa909023b3259b3b1a5417da5160",
+      "bytes": 68108,
+      "mtimeMs": 1796499439432,
+      "uploadedAt": "2026-12-05T19:40:19.698Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_takeaway.mp3": {
+      "sha256": "41a916db83052d37dd410843d02488bf56634e45058e657f200d028366ef6b6d",
+      "md5": "1e42673e830746cde64c136ce26b21c6",
+      "bytes": 67916,
+      "mtimeMs": 1796499442601,
+      "uploadedAt": "2026-12-05T19:40:19.700Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l03_cinema.mp3": {
+      "sha256": "064e42f50b036801ee991c3db2fcd51eb8e547accbe576b4367aba8489bd2b2f",
+      "md5": "3ade3b23202dd2270f50dfbce227f2d0",
+      "bytes": 1544684,
+      "mtimeMs": 1796499133823,
+      "uploadedAt": "2026-12-05T19:40:19.713Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_s2.mp3": {
+      "sha256": "c1353fb066ac0e7c4bae6acca771d944c7a9622f8f2ed143e5e2f737df454fa2",
+      "md5": "f48de41f3210c33abbf97ce149d9d80a",
+      "bytes": 60044,
+      "mtimeMs": 1796499444031,
+      "uploadedAt": "2026-12-05T19:40:19.747Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_s3.mp3": {
+      "sha256": "d4542ae17ccbbdffb6ee0aa7f0871b9cbc2aa77a47f9e60561cdbeef1aff6f2a",
+      "md5": "ea494e18adf50bf24aba6aa536041134",
+      "bytes": 69548,
+      "mtimeMs": 1796499444737,
+      "uploadedAt": "2026-12-05T19:40:19.779Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_s5.mp3": {
+      "sha256": "d44a344e6a60ce775ba3aa61d80cf99d22fad89094b8bd89f9300efc5f293112",
+      "md5": "7e6b1001255a39dfbd7d11447b0427dd",
+      "bytes": 73292,
+      "mtimeMs": 1796499446353,
+      "uploadedAt": "2026-12-05T19:40:19.784Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_s1.mp3": {
+      "sha256": "f7eb9160e36d39de5df03e31dee6457f44f776846bce32201a5a625ec1a96242",
+      "md5": "efd9c68075c6f62866c47c4e4de6bd09",
+      "bytes": 98828,
+      "mtimeMs": 1796499443421,
+      "uploadedAt": "2026-12-05T19:40:19.814Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_takeaway.mp3": {
+      "sha256": "926c89fca6448bec4e188e24c9074a8c7796ee3625beaae3582d24e5bd88541a",
+      "md5": "67119d2d3efef0686ae92b04a29b9653",
+      "bytes": 79244,
+      "mtimeMs": 1796499447999,
+      "uploadedAt": "2026-12-05T19:40:19.816Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_s1.mp3": {
+      "sha256": "1410ec2b6e1ad4b0b06829f464705c61771fb5ae30570917b4a5969797957925",
+      "md5": "3c9e82c57fdddf07d30e6a80f55fc621",
+      "bytes": 98156,
+      "mtimeMs": 1796499448751,
+      "uploadedAt": "2026-12-05T19:40:19.823Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_s4.mp3": {
+      "sha256": "7271d9c76450db9d142a0e7af876ff46eb71b3c279b6b08ed24357a1e89cb74f",
+      "md5": "d902623a5a67c6f9d6799f26d46efb8f",
+      "bytes": 64076,
+      "mtimeMs": 1796499445597,
+      "uploadedAt": "2026-12-05T19:40:19.827Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l01_cinema.mp3": {
+      "sha256": "d5592dbe0fb7b6bbb6b0ca5282999b88272415540872c5e871764855623a6cb6",
+      "md5": "3c5f32217a2c2d3fa5d88f5198b7f2a6",
+      "bytes": 1453292,
+      "mtimeMs": 1796499124542,
+      "uploadedAt": "2026-12-05T19:40:19.841Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_s2.mp3": {
+      "sha256": "027fa4d690cc504e33b3adedfb2af9a1f49b6bff223422c2319198cdeb314d22",
+      "md5": "4a4faa1f1a8fb532b2f9e4ff7942d4dc",
+      "bytes": 67340,
+      "mtimeMs": 1796499449354,
+      "uploadedAt": "2026-12-05T19:40:19.848Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_s3.mp3": {
+      "sha256": "0c464de6b63e952c1ee97d5897dcd4caa14e84dc4e2e28f24f8db8ad8c524782",
+      "md5": "8d5c960b9323d2dfd201676167576350",
+      "bytes": 68492,
+      "mtimeMs": 1796499402600,
+      "uploadedAt": "2026-12-05T19:40:19.877Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_s6.mp3": {
+      "sha256": "148e9045c7680bf5eba718cee107569a426c87f2541a8934127a7a3b036118dd",
+      "md5": "2e0ea9da66e3649eb0bd961fd0108e0e",
+      "bytes": 61580,
+      "mtimeMs": 1796499447169,
+      "uploadedAt": "2026-12-05T19:40:19.913Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_s4.mp3": {
+      "sha256": "451bf346eba15cc8be9e30eb965ab10bfa50f3f49444bb08f26d6bc37499c103",
+      "md5": "deccd77ae64d36788946034f32fe58c9",
+      "bytes": 68876,
+      "mtimeMs": 1796499403368,
+      "uploadedAt": "2026-12-05T19:40:19.916Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_s6.mp3": {
+      "sha256": "f5a3b66265606d45fc97fc03db2fed3e42e732ba1ed9f3defcfe24dc0c61986e",
+      "md5": "e1b0f56371ad9ef45ce4c2019229790f",
+      "bytes": 63788,
+      "mtimeMs": 1796499405371,
+      "uploadedAt": "2026-12-05T19:40:19.917Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_cinema.mp3": {
+      "sha256": "921b8594f039f862790d51e26c002d03ccf56dbd82b9e98adda3457a1dbd4c81",
+      "md5": "f66a5c7b0d171153c5a6b47db7918af7",
+      "bytes": 1456556,
+      "mtimeMs": 1796499143194,
+      "uploadedAt": "2026-12-05T19:40:19.941Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_s5.mp3": {
+      "sha256": "6d18c045ce24327e8eeee08aec4b304abc30162efba9d0c4a255d51812638aaf",
+      "md5": "11f7d8bbb294e26569b3fc7bc9068aa2",
+      "bytes": 124268,
+      "mtimeMs": 1796499404513,
+      "uploadedAt": "2026-12-05T19:40:19.946Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l05_takeaway.mp3": {
+      "sha256": "fefd2bc9bd7806b1627ac8830f86f0c5a01d1fe70369e1bcfabf55d312fafffa",
+      "md5": "d61c141b03aee8bcbda9099ad3689d1f",
+      "bytes": 85580,
+      "mtimeMs": 1796499406586,
+      "uploadedAt": "2026-12-05T19:40:19.968Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_s1.mp3": {
+      "sha256": "36435c6acc57f91764099090f236454a6b3f46ddf450702a58e37af5104ef2d0",
+      "md5": "d4f2910694241c8a06a2815791ed5170",
+      "bytes": 89036,
+      "mtimeMs": 1796499407604,
+      "uploadedAt": "2026-12-05T19:40:19.980Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_s5.mp3": {
+      "sha256": "f87b4e67827cd7fbffd388ef8ca3b616a9369f82ae425990dbd5d8d139d62c6f",
+      "md5": "ffdae49c2253a93c6a4a7ed67274faae",
+      "bytes": 62636,
+      "mtimeMs": 1796499412452,
+      "uploadedAt": "2026-12-05T19:40:19.983Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_s4.mp3": {
+      "sha256": "7f1f2e528a4c55a9795f72099ff7de5ce9e26089250716d2897719109d7ad98d",
+      "md5": "694ff34f652818c74959cd32cb534b77",
+      "bytes": 63020,
+      "mtimeMs": 1796499411515,
+      "uploadedAt": "2026-12-05T19:40:20.011Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_s2.mp3": {
+      "sha256": "28fe737558e2403ef58deacb5348aebb5909a1e76db7431858c6dd602d60a58e",
+      "md5": "47418192ff5cb86dc4d38880b79e11fa",
+      "bytes": 57836,
+      "mtimeMs": 1796499408468,
+      "uploadedAt": "2026-12-05T19:40:20.014Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_s6.mp3": {
+      "sha256": "9946de4ba796b269a090ce093ff8bee6d163a723a2ce0a11d5d9012c1cce2e41",
+      "md5": "2e176e3d0d9bb8b8e3504117c84ed351",
+      "bytes": 54476,
+      "mtimeMs": 1796499413384,
+      "uploadedAt": "2026-12-05T19:40:20.016Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_s3.mp3": {
+      "sha256": "16ff09acb2e445c52fe6134420d91406cad1396589f6926b4db22fef55ebc8bb",
+      "md5": "aed85663dd51c895e7f7246e18e1d666",
+      "bytes": 71468,
+      "mtimeMs": 1796499410420,
+      "uploadedAt": "2026-12-05T19:40:20.023Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l04_cinema.mp3": {
+      "sha256": "98e01ba6289b9c5a6383b3ed454a6015643133b6f41189cbd52aa6bad5a3b504",
+      "md5": "3f9965b7eeb59a301372414736570dbf",
+      "bytes": 1519916,
+      "mtimeMs": 1796499138561,
+      "uploadedAt": "2026-12-05T19:40:20.028Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_takeaway.mp3": {
+      "sha256": "8a4c34c988596bf30182054e1ee152fb6e965e6838579fcaf2416e1c426aebca",
+      "md5": "c36557f3ebd7f5f9f3ab0ba8b6ce0e53",
+      "bytes": 69836,
+      "mtimeMs": 1796499414169,
+      "uploadedAt": "2026-12-05T19:40:20.054Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_s1.mp3": {
+      "sha256": "1958ff9ab23ccdd0d41674432d1a0cd06ef97a2cb7f5067a3650bbca6f07457b",
+      "md5": "a9daf43aaf42ccb57159959abfb76009",
+      "bytes": 93068,
+      "mtimeMs": 1796499415154,
+      "uploadedAt": "2026-12-05T19:40:20.078Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_s3.mp3": {
+      "sha256": "d72d7ef87cd1848a5a2c3b83ca9aa64f1a5444dc26fbb51e6088ac3be348850c",
+      "md5": "a7a020c2066c41554366c4b62ace3006",
+      "bytes": 61964,
+      "mtimeMs": 1796499416832,
+      "uploadedAt": "2026-12-05T19:40:20.081Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_s2.mp3": {
+      "sha256": "98c7a54847df83d8b2e4d71b44c85f03cdb957f9385d72ce6efef2038973f1e4",
+      "md5": "0577ce2ebc2f793a07edb1e739e6f581",
+      "bytes": 61676,
+      "mtimeMs": 1796499416019,
+      "uploadedAt": "2026-12-05T19:40:20.114Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_s5.mp3": {
+      "sha256": "729dc2592f94f7f608979a16e31bfd00b4943955cfbb91612fde13fd795265aa",
+      "md5": "a8e3a855a10e079d9c458844fe78d2cb",
+      "bytes": 90476,
+      "mtimeMs": 1796499419832,
+      "uploadedAt": "2026-12-05T19:40:20.116Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_cinema.mp3": {
+      "sha256": "33f3e5fa4cbb377a2e48ac302c1fd922957abd9ffe403fc779f6c021d73781e5",
+      "md5": "6a2428d1ad183f7b4513976b46997a93",
+      "bytes": 1631852,
+      "mtimeMs": 1796499153514,
+      "uploadedAt": "2026-12-05T19:40:20.119Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_s4.mp3": {
+      "sha256": "470689eed7a31fcf1f990747aed32a67c2d51b01f44fc2dfc48ebd993ee87e2d",
+      "md5": "a954fa33b49d8bcbbd8e10bf50f27300",
+      "bytes": 74636,
+      "mtimeMs": 1796499418869,
+      "uploadedAt": "2026-12-05T19:40:20.127Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_s6.mp3": {
+      "sha256": "aba27c3e3f8d96fd6fc40df212d319c2e8607970945ff1a825457373ec3abe67",
+      "md5": "f5399acdf93e57c2f91cbf27ec6f0f23",
+      "bytes": 66188,
+      "mtimeMs": 1796499420751,
+      "uploadedAt": "2026-12-05T19:40:20.143Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_s1.mp3": {
+      "sha256": "09c0be2c6b9beb330ed800d530a1a4896c22cbdd4c5e63b0119b81de85489fb7",
+      "md5": "ea79ec4aee77822280af18de8bef9399",
+      "bytes": 101228,
+      "mtimeMs": 1796499422450,
+      "uploadedAt": "2026-12-05T19:40:20.177Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l06_cinema.mp3": {
+      "sha256": "fe6b16a6c2d449a8aa368d00c5da6b03b0594312687639df9114ce15b3b1d620",
+      "md5": "529ce465aeb04594d3e409c350760f35",
+      "bytes": 1592300,
+      "mtimeMs": 1796499147965,
+      "uploadedAt": "2026-12-05T19:40:20.187Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_s2.mp3": {
+      "sha256": "584f9df14f03665f18abd99f14aef82d056c7edb5d955626f3fa607dd05517d9",
+      "md5": "5625c2aef021e15e2d1af6386ee82ac5",
+      "bytes": 58220,
+      "mtimeMs": 1796499423094,
+      "uploadedAt": "2026-12-05T19:40:20.197Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_s4.mp3": {
+      "sha256": "b4b525630b9bbc0c82a3b31faa20edca517f0ff39bc6d0865c5d5d3a2b9c686a",
+      "md5": "7f679cdfce028c1f8ab4810fcb4d8cd2",
+      "bytes": 63692,
+      "mtimeMs": 1796499424721,
+      "uploadedAt": "2026-12-05T19:40:20.227Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_s3.mp3": {
+      "sha256": "f75e7021258c9b95356ea685ada1710c08eeb78f50b52e0affe9cf978cba3171",
+      "md5": "59cdc37a3ca70e86b7707eb1e0b6283c",
+      "bytes": 62636,
+      "mtimeMs": 1796499423931,
+      "uploadedAt": "2026-12-05T19:40:20.230Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l07_takeaway.mp3": {
+      "sha256": "d1df2748ebd33a99a953096afd31589cf0dce51415d473e29fc9337c97159154",
+      "md5": "47ee07ca2404f772f9e871ec6318ea84",
+      "bytes": 76076,
+      "mtimeMs": 1796499421602,
+      "uploadedAt": "2026-12-05T19:40:20.233Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_s5.mp3": {
+      "sha256": "fac42c40f21195cb598a26b3e12d604e6e413372c27e30a6888a0066a10517f0",
+      "md5": "3587bb38211add49fb8c1ad59728bbdd",
+      "bytes": 72812,
+      "mtimeMs": 1796499425868,
+      "uploadedAt": "2026-12-05T19:40:20.249Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_s6.mp3": {
+      "sha256": "670a70ee6287fb710c39b97fb1e285a58e80a29c21596aea5f65428bd4b7f3e6",
+      "md5": "123b4e7574d18060422af97789e5cbeb",
+      "bytes": 62732,
+      "mtimeMs": 1796499426732,
+      "uploadedAt": "2026-12-05T19:40:20.251Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_takeaway.mp3": {
+      "sha256": "10a294eee4a48100f6f198fa91a3c1fa103f97fb83d184a21b4502afef5e270e",
+      "md5": "6cdf440132df61b7053c92b9419f04b7",
+      "bytes": 83084,
+      "mtimeMs": 1796499427834,
+      "uploadedAt": "2026-12-05T19:40:20.283Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_s3.mp3": {
+      "sha256": "b11c1e273403d2a7e186223a16b77d506505e988d3822bf635928425e49c1e8f",
+      "md5": "3a688d252c8a80112b9c743081c31ef9",
+      "bytes": 63788,
+      "mtimeMs": 1796499431516,
+      "uploadedAt": "2026-12-05T19:40:20.288Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_s2.mp3": {
+      "sha256": "904cc4b9b958751a42030a33703aee5c71aba91ec3e26c1ba2cf0f9db5efb3e9",
+      "md5": "fad495933b77bf4130ae9b68e1c2eb86",
+      "bytes": 67340,
+      "mtimeMs": 1796499430298,
+      "uploadedAt": "2026-12-05T19:40:20.291Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_s4.mp3": {
+      "sha256": "e241ed80ee106f5b23ff735006e501bd7b162b3ce825beef9747039e41fd57c1",
+      "md5": "62f4bb3ac018f0e57f5f26ea1470d426",
+      "bytes": 75884,
+      "mtimeMs": 1796499432564,
+      "uploadedAt": "2026-12-05T19:40:20.322Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l08_cinema.mp3": {
+      "sha256": "993df0ae212f42ec56fd41d129e11e03f040dd9011c2d3c2e389a2438967b7f8",
+      "md5": "f025a3287323b1244e012279db032984",
+      "bytes": 1559276,
+      "mtimeMs": 1796499158111,
+      "uploadedAt": "2026-12-05T19:40:20.328Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_cinema.mp3": {
+      "sha256": "a2dd3e059ed92e3aa83fc9013c7cb4e653a93f66aae49184d4604c9339bdc76e",
+      "md5": "0236587fd164cf608dda609abb6b00c3",
+      "bytes": 1546028,
+      "mtimeMs": 1796499162893,
+      "uploadedAt": "2026-12-05T19:40:20.330Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_s1.mp3": {
+      "sha256": "5f3fba122a0406970d58be54381e29722e4616c238eaf5d5bfdcaf48b265d173",
+      "md5": "be5657074b2400d66620bc0da1303fb3",
+      "bytes": 96908,
+      "mtimeMs": 1796499428987,
+      "uploadedAt": "2026-12-05T19:40:20.335Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_s5.mp3": {
+      "sha256": "b25402cabcf1310d9df12497a905c9b38659aa0d76baa2e39ca9795558f84b4a",
+      "md5": "a9a4d4dca195dbec299d9cdacbb0a95d",
+      "bytes": 61388,
+      "mtimeMs": 1796499511386,
+      "uploadedAt": "2026-12-05T19:40:20.341Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_s6.mp3": {
+      "sha256": "c74a28c98ec1f33b0ca2cd7de04be93289e3b943cd995ed3ef45ce41f2314da1",
+      "md5": "4fb507726ed5a01be096f72ffdba6753",
+      "bytes": 55436,
+      "mtimeMs": 1796499511867,
+      "uploadedAt": "2026-12-05T19:40:20.344Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l09_takeaway.mp3": {
+      "sha256": "a9733ecbe3cc733735725732b1700983216d6cf281d6af75f8c238e41d428339",
+      "md5": "28dca2a8bdd9681016aa968c0292e6b3",
+      "bytes": 77420,
+      "mtimeMs": 1796499512460,
+      "uploadedAt": "2026-12-05T19:40:20.398Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_s1.mp3": {
+      "sha256": "ca592ae69372f053ea9cdccfe018de136885b84445065a6edd2fe7bd0ad7aefd",
+      "md5": "e7fa77bfad888a675c4275d023139364",
+      "bytes": 106124,
+      "mtimeMs": 1796499513159,
+      "uploadedAt": "2026-12-05T19:40:20.413Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_s4.mp3": {
+      "sha256": "111f18e723eaab8e9ba2c4207a76c83764d1ec8e03141a34380ad1bc7b3c44f9",
+      "md5": "8ca817a6aa222ccf5b9a2b9f77b7d1df",
+      "bytes": 64076,
+      "mtimeMs": 1796499514872,
+      "uploadedAt": "2026-12-05T19:40:20.441Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_cinema.mp3": {
+      "sha256": "751156ea372ba1bd817f30067723c19f6bded5a0d478662ede414bbd04ff36ee",
+      "md5": "3a953e8871e97533d8f3e120eb36ac53",
+      "bytes": 1600556,
+      "mtimeMs": 1796499168229,
+      "uploadedAt": "2026-12-05T19:40:20.444Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_s2.mp3": {
+      "sha256": "25742a84a781ea3223022d1c5dac2d5727dd6e7f6ae38884d07aa1bf6c7d66d1",
+      "md5": "405333c7caaf64e1df7dd2d5d970cb63",
+      "bytes": 82316,
+      "mtimeMs": 1796499513758,
+      "uploadedAt": "2026-12-05T19:40:20.447Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_takeaway.mp3": {
+      "sha256": "0e4dd8341a6d8163dbd0dfe44d3ab125bb69e45cacbd507eff8934fd75cc91db",
+      "md5": "854354d08c6aab86d3a5d670aba2743d",
+      "bytes": 92780,
+      "mtimeMs": 1796499516510,
+      "uploadedAt": "2026-12-05T19:40:20.464Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_s6.mp3": {
+      "sha256": "69f20fbbbf1a553805b1cf639348b0cac522822dc885615d6e359fac342f14bb",
+      "md5": "6ff67a51d2d7a3d651ffcb6645cc801c",
+      "bytes": 64460,
+      "mtimeMs": 1796499515846,
+      "uploadedAt": "2026-12-05T19:40:20.466Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_s1.mp3": {
+      "sha256": "7c1a82deb1a8b4c7350170a54866f39513128a70c746614f601c3f402a4c25c0",
+      "md5": "891a7dbfa86c8d7fc0184c7fb960e0da",
+      "bytes": 92204,
+      "mtimeMs": 1796499517205,
+      "uploadedAt": "2026-12-05T19:40:20.473Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_s3.mp3": {
+      "sha256": "ea0f8692a133cbb5ebd4b5d6e5286a20fa9286fa39dcea158e2ef702c1e8662c",
+      "md5": "971c007cfb56928c73b21ffa5c62837f",
+      "bytes": 92396,
+      "mtimeMs": 1796499514331,
+      "uploadedAt": "2026-12-05T19:40:20.486Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l10_s5.mp3": {
+      "sha256": "93d6e2c64b00b70fdfec2e7d7ced25e8dedbfc34239afc68038d773c9824b611",
+      "md5": "8dddf6e58a5cdb72b296aea81871e47b",
+      "bytes": 65708,
+      "mtimeMs": 1796499515313,
+      "uploadedAt": "2026-12-05T19:40:20.489Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_s2.mp3": {
+      "sha256": "5ac9a4ed4b91d9e934d293183af571a8e2f37602ba0c7a539b993a8caa235ee3",
+      "md5": "94388748201ebfaa3ef35aab5577e0f6",
+      "bytes": 66956,
+      "mtimeMs": 1796499517952,
+      "uploadedAt": "2026-12-05T19:40:20.518Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_s4.mp3": {
+      "sha256": "34126225a28950f2daf29cde3b3d0e965e8652e7bddcdee34399f1ca794d0f61",
+      "md5": "8ff295797a3cc98829ccd61a3163fb75",
+      "bytes": 74348,
+      "mtimeMs": 1796499518933,
+      "uploadedAt": "2026-12-05T19:40:20.523Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_s5.mp3": {
+      "sha256": "3129af204f97e61d85d2558f1ccbbb54adc36a214148753e2ced9a5d25620026",
+      "md5": "16f62b7392401efd7cb63f3b2e22c932",
+      "bytes": 72332,
+      "mtimeMs": 1796499519466,
+      "uploadedAt": "2026-12-05T19:40:20.526Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_s3.mp3": {
+      "sha256": "f44ec4a9a11623fc7f06088d97a7c217ecb698318e30e7bb4dc4bbfb0bddc5bb",
+      "md5": "7ca8d659a94148894b71ffc95bdcbbaf",
+      "bytes": 65036,
+      "mtimeMs": 1796499518450,
+      "uploadedAt": "2026-12-05T19:40:20.556Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_s6.mp3": {
+      "sha256": "3642aab09f9e22aa63152d2b7eee093df6c893ab4a88477d321e90074eb4babb",
+      "md5": "e59f128e7b7d2bc08f65c31dcd932a38",
+      "bytes": 63116,
+      "mtimeMs": 1796499520469,
+      "uploadedAt": "2026-12-05T19:40:20.559Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_s1.mp3": {
+      "sha256": "74f80120fd21dda1c17ff4c3ca6393cbc130fc6eea09b3dc2fbbb1c381bf705d",
+      "md5": "c99930cdef7c8aba64ef8bc10d476f3e",
+      "bytes": 98924,
+      "mtimeMs": 1796499521658,
+      "uploadedAt": "2026-12-05T19:40:20.586Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_s3.mp3": {
+      "sha256": "ec0b5087d25cc56557bf4d06b41660502baa745204f36794efc365a851aa397c",
+      "md5": "2236192de3b55938bcfe442e2be1247f",
+      "bytes": 73676,
+      "mtimeMs": 1796499522583,
+      "uploadedAt": "2026-12-05T19:40:20.614Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_s2.mp3": {
+      "sha256": "0b24dadbb86c8ed14e4783c9939b9f3917ef246cabf5dfffdcdcef9725aef68e",
+      "md5": "8280c80ecc03294cf81423d691cf7a81",
+      "bytes": 68876,
+      "mtimeMs": 1796499522131,
+      "uploadedAt": "2026-12-05T19:40:20.659Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_takeaway.mp3": {
+      "sha256": "c97908851532a5d86aa5a141a4af1fdcca6466f538c63308afba9f138e463a99",
+      "md5": "bfd51203064bc13b3baf4ff26e0c57cd",
+      "bytes": 81260,
+      "mtimeMs": 1796499520960,
+      "uploadedAt": "2026-12-05T19:40:20.693Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_takeaway.mp3": {
+      "sha256": "3b203f82f6544bc86a941a4ebbb22e46a0f3d0e5dee132a95a4b540dc3e75118",
+      "md5": "bd5f25e29d91df23fba677194c9b7a04",
+      "bytes": 73484,
+      "mtimeMs": 1796499524357,
+      "uploadedAt": "2026-12-05T19:40:20.697Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_s4.mp3": {
+      "sha256": "2d58067f39f5b080917fc7ba6eec081a45ec83a0a85d2660c90aacafcdb336a4",
+      "md5": "4b9c6cb05c60033631361613172e0b2a",
+      "bytes": 89036,
+      "mtimeMs": 1796499523027,
+      "uploadedAt": "2026-12-05T19:40:20.699Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_s5.mp3": {
+      "sha256": "0d050b63ac35e4b4bff0f7bc63d28397cc8122a1821cd5050ae4db024820d07f",
+      "md5": "500144053c5bf7ac6a190aa437b39f1b",
+      "bytes": 73868,
+      "mtimeMs": 1796499523466,
+      "uploadedAt": "2026-12-05T19:40:20.714Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_s1.mp3": {
+      "sha256": "4c2770ae106aec9b974f57f2c6c81352a3cd1fd6943dba89e4ccb1a2cad2644e",
+      "md5": "ecc60da6df60de19b6e09f10a699ad2e",
+      "bytes": 103052,
+      "mtimeMs": 1796499524831,
+      "uploadedAt": "2026-12-05T19:40:20.722Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_cinema.mp3": {
+      "sha256": "c20b4f54bf40211554bc8ff6daa5f533e27186f2db233eea4b1e7dfcb465b0d9",
+      "md5": "ba7a05287807c52381d2527274254678",
+      "bytes": 1620716,
+      "mtimeMs": 1796499177438,
+      "uploadedAt": "2026-12-05T19:40:20.729Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l11_cinema.mp3": {
+      "sha256": "85d13e6bfcd7b04744b8e6bd541cdf0ff124c32bcb70fad769351345f02e571b",
+      "md5": "a60fe2f79aee138786129c901de03286",
+      "bytes": 1511276,
+      "mtimeMs": 1796499172719,
+      "uploadedAt": "2026-12-05T19:40:20.731Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l12_s6.mp3": {
+      "sha256": "f6ad1372b1beed2abd4ff28f3eb40895f203f5e0fe3ce0d0d0dd6e171f01f8a9",
+      "md5": "abced7816dbe06e547ade204d609a63e",
+      "bytes": 63500,
+      "mtimeMs": 1796499523901,
+      "uploadedAt": "2026-12-05T19:40:20.741Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_s3.mp3": {
+      "sha256": "7141690d0e0d71ac7e8186236068f99f59944058c4e0efb711ed548d81586652",
+      "md5": "713f76e06d0b1c0ea1b9a3c33fce35da",
+      "bytes": 76172,
+      "mtimeMs": 1796499525990,
+      "uploadedAt": "2026-12-05T19:40:20.767Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_s2.mp3": {
+      "sha256": "2d7d375955fe35f67e4f435ba7d655748069083b8bac85508f4c5dc83bcb5299",
+      "md5": "cecf0911a2d620408af56f1d4397a3c1",
+      "bytes": 68876,
+      "mtimeMs": 1796499525296,
+      "uploadedAt": "2026-12-05T19:40:20.776Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_s4.mp3": {
+      "sha256": "1860752024d01a25c7462e2b36be74bce49b4fb383ca73be82e3dc8e41e0d0ee",
+      "md5": "ac4f07d451013b4f7b61b3b707f79961",
+      "bytes": 76172,
+      "mtimeMs": 1796499526518,
+      "uploadedAt": "2026-12-05T19:40:20.778Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_takeaway.mp3": {
+      "sha256": "86378fff32e6b1f9658ab3528846d417258b648bee2c8e0f9bdf68490d5ca76f",
+      "md5": "06d96785ee76837502bd358ba94b6e60",
+      "bytes": 77612,
+      "mtimeMs": 1796499531578,
+      "uploadedAt": "2026-12-05T19:40:20.780Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_s6.mp3": {
+      "sha256": "2444b3f80549b7f9a1862454223aa38f95b10eb702216b8a20aeab06647be2f4",
+      "md5": "f461bbf40a7a81bf81f41125bbdbf73d",
+      "bytes": 69452,
+      "mtimeMs": 1796499527497,
+      "uploadedAt": "2026-12-05T19:40:20.783Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_s5.mp3": {
+      "sha256": "da8d08479b89eaa0a9899d17470485a5edc443c889a60787587b2f2fd59d0c2b",
+      "md5": "49dcfa96dba49e5490dcb9bc9621336c",
+      "bytes": 66668,
+      "mtimeMs": 1796499526956,
+      "uploadedAt": "2026-12-05T19:40:20.818Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l13_cinema.mp3": {
+      "sha256": "129ea1ee184d68eba454d825588e58240d6d578a03c2b6355dc09214c36d4709",
+      "md5": "d7c098014fbdd60ba23d2b18f5f70398",
+      "bytes": 1557548,
+      "mtimeMs": 1796499181850,
+      "uploadedAt": "2026-12-05T19:40:20.858Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_s3.mp3": {
+      "sha256": "163753a0322ec3473a72d2ef9e78b9055b4765804ed3b59c9ff4186603f1bbcb",
+      "md5": "a1a0c3f303656b15373c584ae87c90a8",
+      "bytes": 91340,
+      "mtimeMs": 1796499533931,
+      "uploadedAt": "2026-12-05T19:40:20.881Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_s1.mp3": {
+      "sha256": "2cca413c30e00bb4df182ede635e8c4cd163efa29cb417fc25e691c0c62a4dbc",
+      "md5": "6eec7ece8575f29e6210d8ea6da236c1",
+      "bytes": 129260,
+      "mtimeMs": 1796499532546,
+      "uploadedAt": "2026-12-05T19:40:20.913Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_s6.mp3": {
+      "sha256": "4282a822e2854ad3ad6813ffd47d3b0d80113982928fcbdd1a02fe9d2c6db661",
+      "md5": "a1ab506d8238f6eab737c75a48a588cd",
+      "bytes": 67916,
+      "mtimeMs": 1796499535652,
+      "uploadedAt": "2026-12-05T19:40:20.916Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_s5.mp3": {
+      "sha256": "512e8089b7dc4e16ea6ec9930135702f3b21fe704defcb23e24d55a8140fab8a",
+      "md5": "bbfee5d4bbe6c915a3310e36d5d1d97d",
+      "bytes": 73292,
+      "mtimeMs": 1796499535136,
+      "uploadedAt": "2026-12-05T19:40:20.918Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_takeaway.mp3": {
+      "sha256": "a924cc75a0a480473ce634d5486ba8e34468cba8f28c2132f2731751d9687e7e",
+      "md5": "67f14060c1ff7737911ca30de4af82f9",
+      "bytes": 94604,
+      "mtimeMs": 1796499536216,
+      "uploadedAt": "2026-12-05T19:40:20.920Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_s2.mp3": {
+      "sha256": "97f189466af65cd72029d0bca87dbf3d9b446edc023020b4cb016c23ac568e33",
+      "md5": "29f132e6de366611a8187471feb59f27",
+      "bytes": 79052,
+      "mtimeMs": 1796499537452,
+      "uploadedAt": "2026-12-05T19:40:20.933Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_s4.mp3": {
+      "sha256": "62ee70068c087a3e4da8ed70093e414348e9e5d461e6604f8421a4e55e267a80",
+      "md5": "d06c748fb77f69980430280148a55dde",
+      "bytes": 78476,
+      "mtimeMs": 1796499534551,
+      "uploadedAt": "2026-12-05T19:40:20.936Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_s2.mp3": {
+      "sha256": "f67b92ad30c5203a846efd527270799129965bb43fbea4d889eccca23c9a569d",
+      "md5": "c43cda8da859fb1bb9bbc3f086f44bb6",
+      "bytes": 77996,
+      "mtimeMs": 1796499533069,
+      "uploadedAt": "2026-12-05T19:40:20.943Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_s5.mp3": {
+      "sha256": "4026d97d3f862b052ed81ba168805699e3fc60250116822bbaaf454d7a8e2ef2",
+      "md5": "7df069bc030b8844e0662571d10bba7b",
+      "bytes": 78188,
+      "mtimeMs": 1796499539519,
+      "uploadedAt": "2026-12-05T19:40:20.946Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_s1.mp3": {
+      "sha256": "f1f8ae9b29dc23062bb4e0bcfb14225faab50991a97207f7f66b9cbe19e6f330",
+      "md5": "9e61087f8355e6a413977bcb07400b7e",
+      "bytes": 98828,
+      "mtimeMs": 1796499536726,
+      "uploadedAt": "2026-12-05T19:40:20.972Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_s4.mp3": {
+      "sha256": "1dffda34de189baacdab58d1fd328fd201b2a6a7b24c408e100a876e2ff6814d",
+      "md5": "931653a54d9731f667be05d3f23e450e",
+      "bytes": 74444,
+      "mtimeMs": 1796499538931,
+      "uploadedAt": "2026-12-05T19:40:20.977Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_s3.mp3": {
+      "sha256": "843ac0be03f940686588b217133bd4127bff13a8f0999747864660a4fcde2fd5",
+      "md5": "36c9c5b8d2ec3241a7d650cafe759e42",
+      "bytes": 77804,
+      "mtimeMs": 1796499538183,
+      "uploadedAt": "2026-12-05T19:40:20.980Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l14_cinema.mp3": {
+      "sha256": "9c6fd729a95533e2e6e91767defc8079d8076f267b0fa5eb67e1eb4e99bb6509",
+      "md5": "2dc9cfb44d97f859a50ae31dc23ca2bd",
+      "bytes": 1585580,
+      "mtimeMs": 1796499186275,
+      "uploadedAt": "2026-12-05T19:40:20.982Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_s6.mp3": {
+      "sha256": "2d082e45a9233e02a20d5edbada2c6d1c1ee321c6d4dd60bdf970654c25590c4",
+      "md5": "b0c1116b535d6db1ee23bd020fc0aeb3",
+      "bytes": 59756,
+      "mtimeMs": 1796499540167,
+      "uploadedAt": "2026-12-05T19:40:20.984Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_takeaway.mp3": {
+      "sha256": "8c726ef5bbb9a60f9f42c2f891585ad296b3182df30745e155c2c5d606dd843f",
+      "md5": "f5cfe2e323d8e0dfca3b65cbc3264c96",
+      "bytes": 91724,
+      "mtimeMs": 1796499540785,
+      "uploadedAt": "2026-12-05T19:40:21.065Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_s4.mp3": {
+      "sha256": "96c335487ca028636885fd7149127d84cb56c0fddc25eacbd9b1a6e9df51f451",
+      "md5": "f24b266a54d577d6f764afbd86b88db6",
+      "bytes": 76076,
+      "mtimeMs": 1796499553397,
+      "uploadedAt": "2026-12-05T19:40:21.077Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_s1.mp3": {
+      "sha256": "647642a3bb9d2a0f38bfe656761f95b036eef5fc810369f4446ce28842f48783",
+      "md5": "0353ca6e8d6137bcf97390c8918ced5b",
+      "bytes": 109196,
+      "mtimeMs": 1796499550594,
+      "uploadedAt": "2026-12-05T19:40:21.085Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l15_cinema.mp3": {
+      "sha256": "9bbc7194d1562638a96cd369258c66f7b9e3ef17d01b47923eb132a2e512a688",
+      "md5": "fc6fc8285352d6a5ad33e3644d5541dc",
+      "bytes": 1634156,
+      "mtimeMs": 1796499191072,
+      "uploadedAt": "2026-12-05T19:40:21.114Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_s5.mp3": {
+      "sha256": "bf2f6b42e15a333832af3b2722df66d2c429e86814d4b99eb7e2401254bebc14",
+      "md5": "57895f75d136b26d0f3ebdbb1d61635f",
+      "bytes": 78380,
+      "mtimeMs": 1796499554329,
+      "uploadedAt": "2026-12-05T19:40:21.117Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_s6.mp3": {
+      "sha256": "5d17bdbf31897bf5468c624a61a87987fe79e9e64ec913631fc69e5ccfe475cd",
+      "md5": "896998589b7dbad78e1bcac420c5446e",
+      "bytes": 68300,
+      "mtimeMs": 1796499554934,
+      "uploadedAt": "2026-12-05T19:40:21.148Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_s2.mp3": {
+      "sha256": "60fe587fc1f257d4b9c395e3d716d43d4b38b37a5ab9b9d7a1601c363c3d8af7",
+      "md5": "6c6a655713804299b7ccbd5c1bdece8c",
+      "bytes": 86060,
+      "mtimeMs": 1796499551280,
+      "uploadedAt": "2026-12-05T19:40:21.184Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_takeaway.mp3": {
+      "sha256": "af767266927ad655d6837ec7813d368870a319f5ccc52a24739ce77682cea743",
+      "md5": "15721af3213438b0c563bff9acc1a403",
+      "bytes": 84140,
+      "mtimeMs": 1796499555632,
+      "uploadedAt": "2026-12-05T19:40:21.218Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_s3.mp3": {
+      "sha256": "023be7cd7f952a3f3785af910ab51e802f84bd9227f71830007a80d7be877909",
+      "md5": "2ff0b2f2edcc2885f61286644ffcf9e6",
+      "bytes": 85004,
+      "mtimeMs": 1796499551855,
+      "uploadedAt": "2026-12-05T19:40:21.256Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_s3.mp3": {
+      "sha256": "cbfe238fea9cb6e5b0b9dbeaf619ebc8bb24cf59ec73d8aaa48a854b21da572c",
+      "md5": "01d7f42e47d93408ad9bb05666b88a61",
+      "bytes": 70028,
+      "mtimeMs": 1796499557468,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_s4.mp3": {
+      "sha256": "90bae3856028fa3a7c68d769ddf5bd05cab5c197e29b4301743bd92c9e16364a",
+      "md5": "79afb75091a613bb1da395ce25ac3f29",
+      "bytes": 72428,
+      "mtimeMs": 1796499558078,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_s2.mp3": {
+      "sha256": "7adce8474578b24ec118f29763325b23d260bf6d76f8fb0f1b17f86ca31c0f57",
+      "md5": "fe34b3c38ea37665cb49cbf807f8ef19",
+      "bytes": 67628,
+      "mtimeMs": 1796499556849,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_s1.mp3": {
+      "sha256": "a34baac2991806719ffd3af3bc3db40c5373a3273430b6d17d9e000495552ce7",
+      "md5": "021cd2b8741d61f6e450bd7f25dd8233",
+      "bytes": 103244,
+      "mtimeMs": 1796499556266,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_s5.mp3": {
+      "sha256": "6dc79e53e2976317c0eb4532ca469b5310979d2eb9930790f23c506d90d260ed",
+      "md5": "0b2c73f9b3106f4cf1d065a37d2cd411",
+      "bytes": 68876,
+      "mtimeMs": 1796499558646,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l16_cinema.mp3": {
+      "sha256": "d60b6ce5a3ed84be9f1ac6150fbe0e145bb10fbab368088165c4764d88906edd",
+      "md5": "bb659b048b603cce76489402e6cb5881",
+      "bytes": 1599980,
+      "mtimeMs": 1796499195637,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_s6.mp3": {
+      "sha256": "f23d27f8b9c4859fdc45ceda3deb1daf0683e4376973916a866518d7f3eab457",
+      "md5": "0661dae8ccc4691623af7135fe5f1bf7",
+      "bytes": 50252,
+      "mtimeMs": 1796499559196,
+      "uploadedAt": "2026-12-05T19:40:21.257Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_takeaway.mp3": {
+      "sha256": "79c3807fbe31aa9fdf14d55d70371ebba7bf5b61e4ae45ceafed74b8022e0a51",
+      "md5": "441321ff5990f70abdc8a04edad79694",
+      "bytes": 86348,
+      "mtimeMs": 1796499559835,
+      "uploadedAt": "2026-12-05T19:40:21.258Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_s1.mp3": {
+      "sha256": "7b0f70ca558626f4cd6319b33f8b7a6b4c3f7ab107ba50753a03ed299c13b299",
+      "md5": "64fd16d26dfeb1e972b06733669d7d0a",
+      "bytes": 109580,
+      "mtimeMs": 1796499561061,
+      "uploadedAt": "2026-12-05T19:40:21.282Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l17_cinema.mp3": {
+      "sha256": "51829baac7d0c71e60ce8d0f97b6ee5fb72d0520c73091b4aa2cb55949d4226f",
+      "md5": "41a373cebe852151d85977d2eac5a8cc",
+      "bytes": 1572140,
+      "mtimeMs": 1796499200059,
+      "uploadedAt": "2026-12-05T19:40:21.389Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_cinema.mp3": {
+      "sha256": "af6eb7276ba928bb06ed9f9fb9b9ceb6b5d02ebc623b8c3e9ee8c53948fb14ad",
+      "md5": "4ef1676b012f7e0a607bdc5d76a0f0bf",
+      "bytes": 1614956,
+      "mtimeMs": 1796499219832,
+      "uploadedAt": "2026-12-05T19:40:21.389Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_cinema.mp3": {
+      "sha256": "9e608e7e219878dd5f0ba465a22f29a732ec04eb7e0c709f34487e650f3692fa",
+      "md5": "5f262ac9a3b31af707c12264c4c65a32",
+      "bytes": 1725932,
+      "mtimeMs": 1796499207303,
+      "uploadedAt": "2026-12-05T19:40:21.396Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_cinema.mp3": {
+      "sha256": "ed69680a4192c05ea84e9aeab99a86ca3c35f2029357447541549de4e0607a04",
+      "md5": "d40881c26f123065399335e36d33cfb7",
+      "bytes": 1664300,
+      "mtimeMs": 1796499213428,
+      "uploadedAt": "2026-12-05T19:40:21.396Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_cinema.mp3": {
+      "sha256": "bf81bc8a4e85635d1141251652aed62e4402d460484e14415c2a7c58378d740a",
+      "md5": "24a2ea646e47bffd9265a4bcc036ff71",
+      "bytes": 1607660,
+      "mtimeMs": 1796499225679,
+      "uploadedAt": "2026-12-05T19:40:21.441Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_cinema.mp3": {
+      "sha256": "73cb5d7d13a56955d55dc9226266a30385230046fc639cbc312aa5b43116754e",
+      "md5": "97fddb3af18f7540b8ccc077ea2cc6af",
+      "bytes": 1555820,
+      "mtimeMs": 1796499232206,
+      "uploadedAt": "2026-12-05T19:40:21.477Z"
+    },
+    "audio/sources/warfare_british_society/lesson_10_sC.mp3": {
+      "sha256": "77a4b4b8979dade7ed18ba0730b8799b2b72cf48268e7949f0f605c175b439d3",
+      "md5": "790b3c87ef28b07ee36b09f5ae95745b",
+      "bytes": 59756,
+      "mtimeMs": 1796499791724,
+      "uploadedAt": "2026-12-05T19:45:42.216Z"
+    },
+    "audio/sources/warfare_british_society/lesson_12_sB.mp3": {
+      "sha256": "3e83773bc4487635d9b1a4b7b21389342a8ee30b06f573172e0ae40b4133f531",
+      "md5": "5dfae7d8ff9ddd6e3a1ca88b7dc1ccaa",
+      "bytes": 70796,
+      "mtimeMs": 1796499808962,
+      "uploadedAt": "2026-12-05T19:45:42.231Z"
+    },
+    "audio/sources/warfare_british_society/lesson_11_sD.mp3": {
+      "sha256": "7cef55142f8e8c5ac79d00898eae5aa38d0a23528ec059c7f11baa230504c799",
+      "md5": "b2fd64665d0a3027c038cfe188bdf5f9",
+      "bytes": 62636,
+      "mtimeMs": 1796499808123,
+      "uploadedAt": "2026-12-05T19:45:42.238Z"
+    },
+    "audio/sources/warfare_british_society/lesson_13_sE.mp3": {
+      "sha256": "6236e7dac8adae6e2ac8f61ceaa98b63e006ababf071fc6759e7dd8d1f13e227",
+      "md5": "6b1429c20bb5795e11b2b6e348169e1a",
+      "bytes": 75212,
+      "mtimeMs": 1796499810343,
+      "uploadedAt": "2026-12-05T19:45:42.241Z"
+    },
+    "audio/sources/warfare_british_society/lesson_11_sB.mp3": {
+      "sha256": "0e9a337ee9f48b05ffb70705d3191bc5e20d7fbf4e39a57fb5501bff3917d53e",
+      "md5": "dbf5ac0d32ecf2038edb47c5aed2e84b",
+      "bytes": 84236,
+      "mtimeMs": 1796499807651,
+      "uploadedAt": "2026-12-05T19:45:42.249Z"
+    },
+    "audio/sources/warfare_british_society/lesson_13_sC.mp3": {
+      "sha256": "39019d5dd1a3ea64590131524a2efac948ffdd4b9c58ec2f358cae0592049845",
+      "md5": "5605b306a3f830fcfe7ea9cf55c2950c",
+      "bytes": 81836,
+      "mtimeMs": 1796499809844,
+      "uploadedAt": "2026-12-05T19:45:42.254Z"
+    },
+    "audio/sources/warfare_british_society/lesson_12_sE.mp3": {
+      "sha256": "247b7350513045a8ffe0ad63c7cff57a48eb3ad283f8c617ba8c64b3305a4e1b",
+      "md5": "e01ad196500ed01da8a14171fefea314",
+      "bytes": 66380,
+      "mtimeMs": 1796499809401,
+      "uploadedAt": "2026-12-05T19:45:42.257Z"
+    },
+    "audio/sources/warfare_british_society/lesson_10_sE.mp3": {
+      "sha256": "fd0d23d5ca5377762b1e765d93f5cd70a526ccb263666e7396b2b9cb6f6b7a62",
+      "md5": "c61c5a94f94c44b5ef202348c2f6b53e",
+      "bytes": 73868,
+      "mtimeMs": 1796499792116,
+      "uploadedAt": "2026-12-05T19:45:42.271Z"
+    },
+    "audio/sources/warfare_british_society/lesson_13_sB.mp3": {
+      "sha256": "d79fc262b4206387e706e8749188dc14fe05fe04458f9412b1bf21ca6741f347",
+      "md5": "60e2ed4fb993b3a6aede97966c43b612",
+      "bytes": 60716,
+      "mtimeMs": 1796499816942,
+      "uploadedAt": "2026-12-05T19:45:42.275Z"
+    },
+    "audio/sources/warfare_british_society/lesson_12_sD.mp3": {
+      "sha256": "5617439fc5a5dc06baca9a772987938251b563b7b1fd101750aa3a38bd27549a",
+      "md5": "08f4775416a50b1c88737aef21dea90c",
+      "bytes": 81260,
+      "mtimeMs": 1796499816444,
+      "uploadedAt": "2026-12-05T19:45:42.283Z"
+    },
+    "audio/sources/warfare_british_society/lesson_1_sD.mp3": {
+      "sha256": "09a5951e9a0afde43a608b69714b7cff92ba4fb17201d45cdd75901a5071838c",
+      "md5": "92e4c4adb3d1c758c2fce3aada0a9a96",
+      "bytes": 59468,
+      "mtimeMs": 1796499804630,
+      "uploadedAt": "2026-12-05T19:45:42.286Z"
+    },
+    "audio/sources/warfare_british_society/lesson_10_sB.mp3": {
+      "sha256": "3908ecb3680f93473d9d71e878eb4fa971b886197338b09ad18e161e7eff2032",
+      "md5": "4cc29e48be6e75b69972bc715e4949e0",
+      "bytes": 69548,
+      "mtimeMs": 1796499806740,
+      "uploadedAt": "2026-12-05T19:45:42.289Z"
+    },
+    "audio/sources/warfare_british_society/lesson_11_sE.mp3": {
+      "sha256": "d9caa09f048d7b1ab6dbd645f8329ebc83fd7d6c1c635628403534afc8792f97",
+      "md5": "e9807ba7033628e2a549b8dd72262d5c",
+      "bytes": 61388,
+      "mtimeMs": 1796499808536,
+      "uploadedAt": "2026-12-05T19:45:42.304Z"
+    },
+    "audio/sources/warfare_british_society/lesson_1_sB.mp3": {
+      "sha256": "509b8b8596b80dea2eb0c0f74eb15010379ba34b11664c29b9c1966c7e7b7efb",
+      "md5": "d148b6884ba2c1ef191a82f502245e84",
+      "bytes": 73100,
+      "mtimeMs": 1796499792655,
+      "uploadedAt": "2026-12-05T19:45:42.335Z"
+    },
+    "audio/sources/warfare_british_society/lesson_1_sE.mp3": {
+      "sha256": "8fb9aa0ae1c513a06677185548ce7f37f1586c916910a387958fd79f755fe077",
+      "md5": "255c74d73935219b3c9f837b4935af4c",
+      "bytes": 64652,
+      "mtimeMs": 1796499793137,
+      "uploadedAt": "2026-12-05T19:45:42.337Z"
+    },
+    "audio/sources/warfare_british_society/lesson_10_sD.mp3": {
+      "sha256": "f07d1102a07fab98ee1bdb4bb42d09e9f240e3ba23a67066b7381928914651e9",
+      "md5": "ad11ca99c18e8fafb0007c834453def7",
+      "bytes": 78188,
+      "mtimeMs": 1796499807192,
+      "uploadedAt": "2026-12-05T19:45:42.359Z"
+    },
+    "audio/sources/warfare_british_society/lesson_15_sC.mp3": {
+      "sha256": "ab83fea9e955ea3c4869fe41490241ae6c7e2ba12042cca286c24449d2e3bd40",
+      "md5": "89448e9068a650192341e3f29b863e0d",
+      "bytes": 71468,
+      "mtimeMs": 1796499811442,
+      "uploadedAt": "2026-12-05T19:45:42.401Z"
+    },
+    "audio/sources/warfare_british_society/lesson_15_sB.mp3": {
+      "sha256": "9ee35c05df8d64977c9ce3737020e08baed2a7ab13eab15eb3a089e5d5d48998",
+      "md5": "433684caa212343f2ca8a29065611261",
+      "bytes": 70220,
+      "mtimeMs": 1796499818206,
+      "uploadedAt": "2026-12-05T19:45:42.419Z"
+    },
+    "audio/sources/warfare_british_society/lesson_15_sE.mp3": {
+      "sha256": "dace1eb4a27c4cb24c065270f5191ed2b3d1ddf5992422008c1ff0135cbc5312",
+      "md5": "151819d008337c71a5ef01675503f428",
+      "bytes": 70412,
+      "mtimeMs": 1796499819172,
+      "uploadedAt": "2026-12-05T19:45:42.430Z"
+    },
+    "audio/sources/warfare_british_society/lesson_14_sD.mp3": {
+      "sha256": "2ba9cbcb1420aad63d173ef626bc210e95537d73ba2e6a3c974c2a4d58a7f30d",
+      "md5": "3f8f0716634beb7ec5a058718ff52e70",
+      "bytes": 62540,
+      "mtimeMs": 1796499817745,
+      "uploadedAt": "2026-12-05T19:45:42.432Z"
+    },
+    "audio/sources/warfare_british_society/lesson_17_sB.mp3": {
+      "sha256": "8142c214875e37ed7d3bbec64ad0db542aae519b9e16cd4755550cd4c7dd39da",
+      "md5": "7e627c6b6db93c0c69dfba9b610db937",
+      "bytes": 73484,
+      "mtimeMs": 1796499926898,
+      "uploadedAt": "2026-12-05T19:45:42.440Z"
+    },
+    "audio/sources/warfare_british_society/lesson_16_sE.mp3": {
+      "sha256": "78dd359464d3f2c794332e09375b35f1196df3fb1e9b3923f21cdf6e962bfc24",
+      "md5": "b5c1cc1886f021731c7ea4795078e55f",
+      "bytes": 70988,
+      "mtimeMs": 1796499812153,
+      "uploadedAt": "2026-12-05T19:45:42.463Z"
+    },
+    "audio/sources/warfare_british_society/lesson_17_sE.mp3": {
+      "sha256": "999d614b056d0ef19762f725f5a441aa7886e6dddbcc6d9875e6dbd3312f27bf",
+      "md5": "1ce9fd1b7f89f4f47dcabf91c796f1bf",
+      "bytes": 63308,
+      "mtimeMs": 1796499813076,
+      "uploadedAt": "2026-12-05T19:45:42.469Z"
+    },
+    "audio/sources/warfare_british_society/lesson_14_sB.mp3": {
+      "sha256": "02441615bbcefec9412cdffb88834d649d80acc5c882a308ca8781529f1d264d",
+      "md5": "98ea46d8fc3868811d5249123d183e26",
+      "bytes": 73580,
+      "mtimeMs": 1796499817339,
+      "uploadedAt": "2026-12-05T19:45:42.482Z"
+    },
+    "audio/sources/warfare_british_society/lesson_16_sD.mp3": {
+      "sha256": "8c9e43bf5cbe346fd9514a5beb78e69b700a14b19d581933ba74a05886a1ba57",
+      "md5": "1c4210b504351f32fa7f509cad86e75a",
+      "bytes": 78476,
+      "mtimeMs": 1796499926537,
+      "uploadedAt": "2026-12-05T19:45:42.485Z"
+    },
+    "audio/sources/warfare_british_society/lesson_15_sD.mp3": {
+      "sha256": "affd83ff66f892bffddc88af55af41ef248e6bb7057a36dfd76cd26453a2dd22",
+      "md5": "d03672e37ca13cff8b7fd64581fb3fb4",
+      "bytes": 90860,
+      "mtimeMs": 1796499818736,
+      "uploadedAt": "2026-12-05T19:45:42.487Z"
+    },
+    "audio/sources/warfare_british_society/lesson_16_sB.mp3": {
+      "sha256": "d7dae87801b2a554e35c8d458c5fae3b4cbd57d11240ea834dbab0138d8dc633",
+      "md5": "15861d71f133283dd2d7a0adcf28754c",
+      "bytes": 81356,
+      "mtimeMs": 1796499819725,
+      "uploadedAt": "2026-12-05T19:45:42.492Z"
+    },
+    "audio/sources/warfare_british_society/lesson_17_sC.mp3": {
+      "sha256": "dfed9c30264bce44624aa8579ee97a4a9db032eadcce220e03b51bd4786febf4",
+      "md5": "46132b8084860d1fcc583a5719b9927f",
+      "bytes": 82316,
+      "mtimeMs": 1796499812630,
+      "uploadedAt": "2026-12-05T19:45:42.501Z"
+    },
+    "audio/sources/warfare_british_society/lesson_18_ep2_sA.mp3": {
+      "sha256": "aba14d4f1b320bd93767f2a566bf0c50888b0df617617e2aa717770c16e4bd5a",
+      "md5": "e567d95a04fbaf6816d2b02c553907ec",
+      "bytes": 54092,
+      "mtimeMs": 1796499927653,
+      "uploadedAt": "2026-12-05T19:45:42.520Z"
+    },
+    "audio/sources/warfare_british_society/lesson_18_sB.mp3": {
+      "sha256": "61cf6baf5d0fcb9ce524bd8412635e1d05390f8b3a16e208ca576c290bfec1c6",
+      "md5": "8ba15eecc322cadf4e0447c1b7e315e4",
+      "bytes": 77132,
+      "mtimeMs": 1796499927275,
+      "uploadedAt": "2026-12-05T19:45:42.534Z"
+    },
+    "audio/sources/warfare_british_society/lesson_18_sC.mp3": {
+      "sha256": "315d8412e2da87ba98a3afc9edcad5d049093e86ae1d7d2133feef079d1e8ad1",
+      "md5": "0cba2184957201009692b95af7544f54",
+      "bytes": 67052,
+      "mtimeMs": 1796499813501,
+      "uploadedAt": "2026-12-05T19:45:42.554Z"
+    },
+    "audio/sources/warfare_british_society/lesson_14_sE.mp3": {
+      "sha256": "34004b28512fcac30f340b137193f9a83388975bc95428fc4a0c7b0aaa2f3565",
+      "md5": "aa6647fb0c809099db94c58d198527f3",
+      "bytes": 74156,
+      "mtimeMs": 1796499810828,
+      "uploadedAt": "2026-12-05T19:45:42.574Z"
+    },
+    "audio/sources/warfare_british_society/lesson_18_sE.mp3": {
+      "sha256": "5392fa045f4a6ad38cdc04bf9e6a7f8e41ada44f0b64bf13fa4bb01960ff12cd",
+      "md5": "327cf2e6a2ace3125fa85089418598a5",
+      "bytes": 115436,
+      "mtimeMs": 1796499814011,
+      "uploadedAt": "2026-12-05T19:45:42.597Z"
+    },
+    "audio/sources/warfare_british_society/lesson_19_sB.mp3": {
+      "sha256": "bd7bab455ab4c64d1a0e3776e65a5f0dd5937d62babf342f0a4e01f297d9bd16",
+      "md5": "01054a0a239ec237ba047b4d63c01252",
+      "bytes": 89228,
+      "mtimeMs": 1796499928074,
+      "uploadedAt": "2026-12-05T19:45:42.618Z"
+    },
+    "audio/sources/warfare_british_society/lesson_2_sB.mp3": {
+      "sha256": "9f6d40ef13136cb4809af0900b0fceb58cd101190e8ae1335bc36163e4728a7a",
+      "md5": "d840d97c47af82659273f6b7593d437b",
+      "bytes": 58220,
+      "mtimeMs": 1796499793505,
+      "uploadedAt": "2026-12-05T19:45:42.634Z"
+    },
+    "audio/sources/warfare_british_society/lesson_19_sE.mp3": {
+      "sha256": "a7b6d421cd6f7fd50b0baec6922dfe5fbbc70786bdb05d9c8ac892f10b83aa6d",
+      "md5": "bf98763b9ebcceaf04b28f1bed8ce2a3",
+      "bytes": 81548,
+      "mtimeMs": 1796499814941,
+      "uploadedAt": "2026-12-05T19:45:42.648Z"
+    },
+    "audio/sources/warfare_british_society/lesson_19_sC.mp3": {
+      "sha256": "76a723c7ebc89cd29c064e6ffc491681f7baff5e372dc879e581da7d41b785c3",
+      "md5": "28e6cd47cfb348d5ba0df086a158f7ad",
+      "bytes": 78668,
+      "mtimeMs": 1796499814469,
+      "uploadedAt": "2026-12-05T19:45:42.650Z"
+    },
+    "audio/sources/warfare_british_society/lesson_20_sB.mp3": {
+      "sha256": "28b75be6e728acee085f49d385d8425e66376733911541296f98b7d1159dd1ba",
+      "md5": "b6ce612dc01910820b39729d47e2d8f8",
+      "bytes": 81356,
+      "mtimeMs": 1796499928987,
+      "uploadedAt": "2026-12-05T19:45:42.655Z"
+    },
+    "audio/sources/warfare_british_society/lesson_20_sE.mp3": {
+      "sha256": "0b4aa882ee4c14eb0bb4a8d04b0c425b6b1530abed9d78689488ddb16cd83a7d",
+      "md5": "1e86d92e230dfc40ba703dc33ff345c7",
+      "bytes": 60140,
+      "mtimeMs": 1796499801235,
+      "uploadedAt": "2026-12-05T19:45:42.686Z"
+    },
+    "audio/sources/warfare_british_society/lesson_2_sE.mp3": {
+      "sha256": "1c328f8e9d69fd5edd503cee237b270f993eea456a0dc9ce2a8d4ddb06160a81",
+      "md5": "8b40413ba9cb596bebcea83b40d79c30",
+      "bytes": 61772,
+      "mtimeMs": 1796499794261,
+      "uploadedAt": "2026-12-05T19:45:42.690Z"
+    },
+    "audio/sources/warfare_british_society/lesson_21_ep2_sA.mp3": {
+      "sha256": "91cf796f4bcc907169e832e50c8f1eb617a6187040fa2d68a9f0830ed79690dc",
+      "md5": "abb46e56f3684dd014c99f97a9a26442",
+      "bytes": 41228,
+      "mtimeMs": 1796499924571,
+      "uploadedAt": "2026-12-05T19:45:42.692Z"
+    },
+    "audio/sources/warfare_british_society/lesson_20_ep2_sA.mp3": {
+      "sha256": "71b81aacaf84af7dc7275c2d3550cc4427eaae862bb58ea5332a88df2bc75bc8",
+      "md5": "cdafdb8f0f2367989dafe3fc7dc358ff",
+      "bytes": 47756,
+      "mtimeMs": 1796499929374,
+      "uploadedAt": "2026-12-05T19:45:42.704Z"
+    },
+    "audio/sources/warfare_british_society/lesson_2_sC.mp3": {
+      "sha256": "4cde3545fb3d7a3fa09e6fa956e65e9a6d68320682258ea33f47023bade40f95",
+      "md5": "94bff0856aa291d1c631d7880c2a77be",
+      "bytes": 51788,
+      "mtimeMs": 1796499793909,
+      "uploadedAt": "2026-12-05T19:45:42.707Z"
+    },
+    "audio/sources/warfare_british_society/lesson_20_sC.mp3": {
+      "sha256": "cd45d958d6de3389b49a376899ce2826f05e57321e79f25cbd617278f20d0dae",
+      "md5": "52064019b63237673681713621ec63cc",
+      "bytes": 85388,
+      "mtimeMs": 1796499815382,
+      "uploadedAt": "2026-12-05T19:45:42.714Z"
+    },
+    "audio/sources/warfare_british_society/lesson_21_sC.mp3": {
+      "sha256": "771935a349fecd27b3306732a8c15631c4df9fceebff4bda88493a4aae99dc76",
+      "md5": "05a4d409f994e5aff5ca32f22d11257e",
+      "bytes": 79916,
+      "mtimeMs": 1796499802319,
+      "uploadedAt": "2026-12-05T19:45:42.722Z"
+    },
+    "audio/sources/warfare_british_society/lesson_21_sE.mp3": {
+      "sha256": "b3fbb90223daa5d404e95f3f5368723a66a28fd9e921717b3e4a73cad8e18bcf",
+      "md5": "06e756cea2880c5a621866d7c15afb12",
+      "bytes": 70028,
+      "mtimeMs": 1796499924221,
+      "uploadedAt": "2026-12-05T19:45:42.759Z"
+    },
+    "audio/sources/warfare_british_society/lesson_22_sC.mp3": {
+      "sha256": "5d883542ec0c7cdeb8f30036b215b6aed033cfa4185bd748eb8e5d10d0fed190",
+      "md5": "4485c2bf55731f061ba16b29ceb53772",
+      "bytes": 78764,
+      "mtimeMs": 1796499802793,
+      "uploadedAt": "2026-12-05T19:45:42.768Z"
+    },
+    "audio/sources/warfare_british_society/lesson_21_sB.mp3": {
+      "sha256": "a280a3576d0e2c17f8394785dda7829630f9be00c182b0209379f507cfbd397a",
+      "md5": "c81cbc51ce70837134511b6f05d60ea8",
+      "bytes": 85292,
+      "mtimeMs": 1796499801733,
+      "uploadedAt": "2026-12-05T19:45:42.770Z"
+    },
+    "audio/sources/warfare_british_society/lesson_22_sB.mp3": {
+      "sha256": "405e5390d9a06f39ef7e1030352fc46314ba0edc6d0f615fc80f3c9dc2de26b1",
+      "md5": "7b37d7c6450025ce2f0c23a00068d3c4",
+      "bytes": 84236,
+      "mtimeMs": 1796499924975,
+      "uploadedAt": "2026-12-05T19:45:42.772Z"
+    },
+    "audio/sources/warfare_british_society/lesson_3_sA.mp3": {
+      "sha256": "4056eae8d33cd8ab7b1ce95e90c2ae0e1a93219b90c9034c13b50af461f9b514",
+      "md5": "9b17d142d0ccd9d00a06457bdfb3f6d5",
+      "bytes": 68972,
+      "mtimeMs": 1796499794656,
+      "uploadedAt": "2026-12-05T19:45:42.790Z"
+    },
+    "audio/sources/warfare_british_society/lesson_3_sE.mp3": {
+      "sha256": "2563605fb66b29a10c79bd293036515bc226d745a93ba31dfc4ae06ea396b57d",
+      "md5": "d62bd7e5ecc5d820866cf2dc5ba622c8",
+      "bytes": 53612,
+      "mtimeMs": 1796499795373,
+      "uploadedAt": "2026-12-05T19:45:42.802Z"
+    },
+    "audio/sources/warfare_british_society/lesson_22_sE.mp3": {
+      "sha256": "5060f4f6be73911b0280beac4af79776e6b3b76c871f73a532ef64c43e34138e",
+      "md5": "90dfe24b614205c68eb7afc0b37be060",
+      "bytes": 69356,
+      "mtimeMs": 1796499803245,
+      "uploadedAt": "2026-12-05T19:45:42.819Z"
+    },
+    "audio/sources/warfare_british_society/lesson_5_sB.mp3": {
+      "sha256": "8116e518ed24e1463082a1fccf60bf3924443ae5116ccca81e5172e2d53311b1",
+      "md5": "90ea6004c1c4ccda9def009591dc0c02",
+      "bytes": 66476,
+      "mtimeMs": 1796499805926,
+      "uploadedAt": "2026-12-05T19:45:42.863Z"
+    },
+    "audio/sources/warfare_british_society/lesson_5_sE.mp3": {
+      "sha256": "152434afe053aeb50ccbb0772b7c41e59f15f7f3a453231d76f4c556cbdd1011",
+      "md5": "8b5e6e4d415cfaf12c26cc728e67f8cf",
+      "bytes": 63596,
+      "mtimeMs": 1796499798488,
+      "uploadedAt": "2026-12-05T19:45:42.871Z"
+    },
+    "audio/sources/warfare_british_society/lesson_4_sB.mp3": {
+      "sha256": "559facb82b09635e1668a7895fc0846b725ee33d84936d1546cc64887e2f0a07",
+      "md5": "0f226dc8f37973e4b98b953d323d9309",
+      "bytes": 63788,
+      "mtimeMs": 1796499805036,
+      "uploadedAt": "2026-12-05T19:45:42.881Z"
+    },
+    "audio/sources/warfare_british_society/lesson_6_sB.mp3": {
+      "sha256": "68d8f7b59bcaabd8ebe3bf134b1c57fcde9f70f6ece63e4e66987b3b6b44d565",
+      "md5": "62936b6b39793fca1d2875a2ae4fb09e",
+      "bytes": 48812,
+      "mtimeMs": 1796499798841,
+      "uploadedAt": "2026-12-05T19:45:42.884Z"
+    },
+    "audio/sources/warfare_british_society/lesson_3_sC.mp3": {
+      "sha256": "fe08a24320b42dc99e41f657a5044f6925a0f349496830d4b909eaf47e9db485",
+      "md5": "77b165c8c8b5116bf29201f514312c5b",
+      "bytes": 58892,
+      "mtimeMs": 1796499795021,
+      "uploadedAt": "2026-12-05T19:45:42.886Z"
+    },
+    "audio/sources/warfare_british_society/lesson_4_sD.mp3": {
+      "sha256": "61f33a04f552eb2eb5759a92de0915b6b6add9ca27a26eab458ad07a2f9820c1",
+      "md5": "4005ec73ade587be3e1d6b2892e7203a",
+      "bytes": 62252,
+      "mtimeMs": 1796499805481,
+      "uploadedAt": "2026-12-05T19:45:42.889Z"
+    },
+    "audio/sources/warfare_british_society/lesson_4_sE.mp3": {
+      "sha256": "b0ac0bf38d7b78823309ee82dfc0a5ff5e097971b127012586cf34518e8014e6",
+      "md5": "9794edb7cad560710de9565a3a8be040",
+      "bytes": 46508,
+      "mtimeMs": 1796499797759,
+      "uploadedAt": "2026-12-05T19:45:42.899Z"
+    },
+    "audio/sources/warfare_british_society/lesson_5_sC.mp3": {
+      "sha256": "a5cd52172d88d72325d65108826ad4f0684af4b8178c71567e821fdb026475a7",
+      "md5": "ce64e8ac731b3af22b4e125fa63f87e7",
+      "bytes": 52268,
+      "mtimeMs": 1796499798109,
+      "uploadedAt": "2026-12-05T19:45:42.916Z"
+    },
+    "audio/sources/warfare_british_society/lesson_6_sE.mp3": {
+      "sha256": "1a881be1cb5fcfc40a805a3b6daa741c5aea5c655d3fde857fee9ea4532fa01f",
+      "md5": "667b2cefd54615bc2be4146b633b3941",
+      "bytes": 54380,
+      "mtimeMs": 1796499799648,
+      "uploadedAt": "2026-12-05T19:45:42.941Z"
+    },
+    "audio/sources/warfare_british_society/lesson_7_sB.mp3": {
+      "sha256": "f60ee6ca9bcd120b40b6e0da8e7ae933307dabb57f67a1c24c05211cf463d4e1",
+      "md5": "09d68256d1e10e543a5d73e4f604f2cc",
+      "bytes": 64268,
+      "mtimeMs": 1796499806329,
+      "uploadedAt": "2026-12-05T19:45:42.946Z"
+    },
+    "audio/sources/warfare_british_society/lesson_6_sD.mp3": {
+      "sha256": "a5bec4cabda745c559800fddda32aa7f497f1771dc7978e7f560f6a40e040220",
+      "md5": "57ca495379df24771b7c9e9a0fc16f5c",
+      "bytes": 68588,
+      "mtimeMs": 1796499799249,
+      "uploadedAt": "2026-12-05T19:45:42.948Z"
+    },
+    "audio/sources/warfare_british_society/lesson_8_sD.mp3": {
+      "sha256": "ce7f5593c9d6bf44bcdc03ca4d2142deb651c0260171e24d11a1d51b014693fa",
+      "md5": "e2cabc458f0c50cb099c3e5b7ced990b",
+      "bytes": 61676,
+      "mtimeMs": 1796499789740,
+      "uploadedAt": "2026-12-05T19:45:42.951Z"
+    },
+    "audio/sources/warfare_british_society/lesson_19_ep2_sA.mp3": {
+      "sha256": "2d824528ad417a0e46edd64c93f04733122b5377ad0ac8dcf4c68c4777dc0ade",
+      "md5": "688cb90b11cd40f233c5b5b4e5a309a9",
+      "bytes": 78860,
+      "mtimeMs": 1796499928512,
+      "uploadedAt": "2026-12-05T19:45:42.957Z"
+    },
+    "audio/sources/warfare_british_society/lesson_7_sE.mp3": {
+      "sha256": "71c6db0cb682a93b54951deec3a27a2d1e090d7f97fa7677732b2f4febea5b10",
+      "md5": "62d7d84564ab5542ffb74c7ea94fa136",
+      "bytes": 58412,
+      "mtimeMs": 1796499800503,
+      "uploadedAt": "2026-12-05T19:45:42.964Z"
+    },
+    "audio/sources/warfare_british_society/lesson_8_sB.mp3": {
+      "sha256": "286afbe302fc5fcdfadf9dba9504020b1153c96873e76de9c204d6a83db6d44c",
+      "md5": "db66d72eb7e33f380217024600cb8030",
+      "bytes": 64748,
+      "mtimeMs": 1796499789338,
+      "uploadedAt": "2026-12-05T19:45:42.976Z"
+    },
+    "audio/sources/warfare_british_society/lesson_9_sB.mp3": {
+      "sha256": "a342b4cf1486cc583d54052d29a666fa76a9df04c99194def2b87a7ea01e6904",
+      "md5": "3299b4e957c95ff34db5fb2b39fd6d40",
+      "bytes": 66572,
+      "mtimeMs": 1796499790489,
+      "uploadedAt": "2026-12-05T19:45:43.036Z"
+    },
+    "audio/sources/warfare_british_society/lesson_8_sE.mp3": {
+      "sha256": "fb5db582864e0f7e13c4d2d3e635f2cc6be9f14814ea3aebfbb119ea80fd5058",
+      "md5": "cdb5b4f6a35484143318b9bbf21bfe50",
+      "bytes": 56204,
+      "mtimeMs": 1796499790109,
+      "uploadedAt": "2026-12-05T19:45:43.038Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_s3.mp3": {
+      "sha256": "c5ae04543c24325a95902535b2cb8b231e9b514b9cb39599645f57064d308fb3",
+      "md5": "b1ca7e640e9e0b3d7b38817007a6f225",
+      "bytes": 80780,
+      "mtimeMs": 1796499630702,
+      "uploadedAt": "2026-12-05T19:45:43.052Z"
+    },
+    "audio/sources/warfare_british_society/lesson_9_sE.mp3": {
+      "sha256": "d217d383e284b69980ab43739180eccc6abcfa13e304bbe165d6901676fbe79e",
+      "md5": "24d92760ab4091ade6be55b6d9507455",
+      "bytes": 63596,
+      "mtimeMs": 1796499791323,
+      "uploadedAt": "2026-12-05T19:45:43.055Z"
+    },
+    "audio/sources/warfare_british_society/lesson_7_sC.mp3": {
+      "sha256": "1862461545835eadca15a40c63fd5887c88f3eadac44d3f367f792d403197382",
+      "md5": "0cb203593ff407e5b7e85da3cd8199ab",
+      "bytes": 62156,
+      "mtimeMs": 1796499800079,
+      "uploadedAt": "2026-12-05T19:45:43.057Z"
+    },
+    "audio/sources/warfare_british_society/lesson_9_sC.mp3": {
+      "sha256": "896f0d025ddbf9d72ae3c0a4e07d954b65bc4481fcaa2f5af8691baef6c05391",
+      "md5": "2cbd79b1b923dd8f31731d47585d080b",
+      "bytes": 72236,
+      "mtimeMs": 1796499790927,
+      "uploadedAt": "2026-12-05T19:45:43.059Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_s2.mp3": {
+      "sha256": "1cd143755ccc3debe6309654bfd5d5527a1af0e0b0e8d8d026aa9b71b829bd56",
+      "md5": "0661642aeaba7e9f0811c212d16d79a2",
+      "bytes": 74156,
+      "mtimeMs": 1796499630144,
+      "uploadedAt": "2026-12-05T19:45:43.070Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_s5.mp3": {
+      "sha256": "798a85f5d6f2deb5c42b75e8edaa257f44b83211d58a4ccf65f8a1ed1bad813f",
+      "md5": "be16e9b604d576ae36fa8b90d7c89e99",
+      "bytes": 79436,
+      "mtimeMs": 1796499631859,
+      "uploadedAt": "2026-12-05T19:45:43.104Z"
+    },
+    "audio/sources/warfare_british_society/timings.json": {
+      "sha256": "758424739dc7eb11997a905b0494f4add5878571adbf2e22725e8c5bb15894ba",
+      "md5": "926dab1c6a3c5ef97e34c873b933b683",
+      "bytes": 8586,
+      "mtimeMs": 1796499941019,
+      "uploadedAt": "2026-12-05T19:45:43.106Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_s4.mp3": {
+      "sha256": "ff56f862d73517a222a8e22f722e3bf149300625033e5ecd8f344378aa657bf1",
+      "md5": "833de3966de9fa0e871f85a5b96dbb54",
+      "bytes": 77996,
+      "mtimeMs": 1796499631337,
+      "uploadedAt": "2026-12-05T19:45:43.114Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_takeaway.mp3": {
+      "sha256": "b9ad4b408dfcb7cb30b5e8c287c7c90bd5f0ed5c588981107242c82806a9c513",
+      "md5": "025ae2e22aa59eddcf6f63a67a1a64e2",
+      "bytes": 89612,
+      "mtimeMs": 1796499632807,
+      "uploadedAt": "2026-12-05T19:45:43.117Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_s3.mp3": {
+      "sha256": "0d734cf7c6c9cb38d6bc77910ac13b4a5737fbbd9c3d056947291f3ab0a8368b",
+      "md5": "6c40b4313cfcd9864f7745a5c7284147",
+      "bytes": 82988,
+      "mtimeMs": 1796499634414,
+      "uploadedAt": "2026-12-05T19:45:43.129Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_s2.mp3": {
+      "sha256": "b326e61949528c3e9c7a4cb1fb15fe2096bd008ac21b3ca01b81e9e0d54e4abc",
+      "md5": "aa7747a916f0775cf8a1eb508cd93979",
+      "bytes": 70892,
+      "mtimeMs": 1796499633872,
+      "uploadedAt": "2026-12-05T19:45:43.147Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l18_s6.mp3": {
+      "sha256": "cee5748f6e7790aa18a99a2fbffad9e336b1e548425ce324bf460c87ec367b4c",
+      "md5": "099747105b52578d802ce31f44e23259",
+      "bytes": 61580,
+      "mtimeMs": 1796499632311,
+      "uploadedAt": "2026-12-05T19:45:43.157Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_s4.mp3": {
+      "sha256": "a305cb5aa40f0cfb909e5cb8905d0cccadc3260b534c8a1813bd9a3368186ebb",
+      "md5": "386565dea59a5870a08c3fd3684f4ee3",
+      "bytes": 79340,
+      "mtimeMs": 1796499634915,
+      "uploadedAt": "2026-12-05T19:45:43.185Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_s5.mp3": {
+      "sha256": "5d84419856f409d8c29cea4fbeffef33a1c9a18d5ec0876897341d615b79f45a",
+      "md5": "d4a7e6f31f0aae06f947efe3e70254f0",
+      "bytes": 70412,
+      "mtimeMs": 1796499635365,
+      "uploadedAt": "2026-12-05T19:45:43.203Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_takeaway.mp3": {
+      "sha256": "fba07df9313623d932b0c1af355b9fafde20d223888747a83ebf20c653132beb",
+      "md5": "27520e278f02f50dff609273ee02806d",
+      "bytes": 78860,
+      "mtimeMs": 1796499636481,
+      "uploadedAt": "2026-12-05T19:45:43.225Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_s3.mp3": {
+      "sha256": "30b0cef0615d31fbcec58acc0885d3fbb00554d0affbda087a22c4a17feb7b26",
+      "md5": "a4cf7651dc8199b885cbcff842030df8",
+      "bytes": 73292,
+      "mtimeMs": 1796499639320,
+      "uploadedAt": "2026-12-05T19:45:43.231Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_s1.mp3": {
+      "sha256": "ccab9779062c6ed4301f4556ac9ff63ab604264a22ac31a0aea8f016f0821703",
+      "md5": "eac8ac3036fa671326092c8bb2decb59",
+      "bytes": 96236,
+      "mtimeMs": 1796499637012,
+      "uploadedAt": "2026-12-05T19:45:43.240Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_s4.mp3": {
+      "sha256": "4503abea4228c96449094c26742cdfdce6d509108191ae31460b1180947fdacc",
+      "md5": "f97b060fc78a4d0ce9a30bafa367796c",
+      "bytes": 77324,
+      "mtimeMs": 1796499639866,
+      "uploadedAt": "2026-12-05T19:45:43.242Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_s1.mp3": {
+      "sha256": "d6f535e7a66d143b27fb59ec2df334f85d0b524ff43a7ddbd132cdd0233a5d35",
+      "md5": "a10501ad85e41860daca189daae75c70",
+      "bytes": 93836,
+      "mtimeMs": 1796499633395,
+      "uploadedAt": "2026-12-05T19:45:43.247Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l19_s6.mp3": {
+      "sha256": "a9b24578c5b4cecde4a2a0bd0ca761b0d737c49b0143c7c4d0410fd105369eb2",
+      "md5": "29781a4f0e17d094fc4307d2ba10c106",
+      "bytes": 72716,
+      "mtimeMs": 1796499635812,
+      "uploadedAt": "2026-12-05T19:45:43.256Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_s5.mp3": {
+      "sha256": "33fb848257d53ca41c84130b1d5b07d6fa35e4c9bfb1cfc267f4b781c2360bb1",
+      "md5": "7668acc4b7381336ef12f92171b1bbd0",
+      "bytes": 81740,
+      "mtimeMs": 1796499640333,
+      "uploadedAt": "2026-12-05T19:45:43.258Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_s2.mp3": {
+      "sha256": "8e99b775083cebf6a7e111dc44e35095eb4185beeef5e2083ea8314e559c5da0",
+      "md5": "b6e30b93d5b6d6d1d695746802d46191",
+      "bytes": 61868,
+      "mtimeMs": 1796499637498,
+      "uploadedAt": "2026-12-05T19:45:43.261Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_s6.mp3": {
+      "sha256": "1d6f7bcf6f8cc4752e2fff0c0ed8ef1716260f70a5cfd057a1df48ec6f25a98b",
+      "md5": "036f42eb69883d2b581cf93e22bf2ede",
+      "bytes": 62348,
+      "mtimeMs": 1796499640781,
+      "uploadedAt": "2026-12-05T19:45:43.270Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_s2.mp3": {
+      "sha256": "e2e98dc4d7d2e9872befc23621df3b7345734687187b7dff98d457ef294b9852",
+      "md5": "b609a2a7b738cdba1aa97e1902f14724",
+      "bytes": 61676,
+      "mtimeMs": 1796499642246,
+      "uploadedAt": "2026-12-05T19:45:43.303Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_s3.mp3": {
+      "sha256": "27c4d2e5d39a614e9f3ea72d524732edfc9b1869ddddd05261f4019e51a243f1",
+      "md5": "de33b3b629f8bfb7f94f5c81132e61b1",
+      "bytes": 71084,
+      "mtimeMs": 1796499642612,
+      "uploadedAt": "2026-12-05T19:45:43.335Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_s1.mp3": {
+      "sha256": "ec637178770e7ab9c130f509e6888bb3657b4cad01fd762bf998c9d33a937ee2",
+      "md5": "9d67844fffe21a3c9a7560601574e1ed",
+      "bytes": 103724,
+      "mtimeMs": 1796499641878,
+      "uploadedAt": "2026-12-05T19:45:43.335Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_s6.mp3": {
+      "sha256": "b95b9a1725b2b847e67f9932095616168c7ea6677333183dd7a43af13db6be51",
+      "md5": "0b971194d389aae0e46224542d20f80d",
+      "bytes": 60044,
+      "mtimeMs": 1796499643829,
+      "uploadedAt": "2026-12-05T19:45:43.336Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_s4.mp3": {
+      "sha256": "d59577b2659a0455c4cd53ba56692c51314d8a3df4db9015280fe6edb2e09f0b",
+      "md5": "6683d2c2fa91e7d863cdb3ce840ecb1b",
+      "bytes": 79916,
+      "mtimeMs": 1796499643028,
+      "uploadedAt": "2026-12-05T19:45:43.337Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l20_takeaway.mp3": {
+      "sha256": "66c3f19ecf887eca74f61cecb46fd20f2473dcbbc7a18928a80a6b877a1ac7b4",
+      "md5": "981d99f559b4bc3bcf45c95c12066173",
+      "bytes": 91436,
+      "mtimeMs": 1796499641297,
+      "uploadedAt": "2026-12-05T19:45:43.351Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_s1.mp3": {
+      "sha256": "2ad9be56a28971aeb773d0eecda5c9222bddbe6560c510cdd990e1b4efa632c3",
+      "md5": "54c0e037993084e93a62ce453669b71c",
+      "bytes": 108236,
+      "mtimeMs": 1796499644687,
+      "uploadedAt": "2026-12-05T19:45:43.412Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_s5.mp3": {
+      "sha256": "28f4410b4ce905bb6e9059086b58caf38e149e20ef0219dd19c7fa757d94e37c",
+      "md5": "8cccd4488ec953c8c9b2e5237791d980",
+      "bytes": 65708,
+      "mtimeMs": 1796499643448,
+      "uploadedAt": "2026-12-05T19:45:43.417Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_takeaway.mp3": {
+      "sha256": "cc9e928a6efb5d7f271061feb8ac1175b660a01dcbd2739b3781350f963a8300",
+      "md5": "01e0ca82d65d2f316443baf316ce3335",
+      "bytes": 106412,
+      "mtimeMs": 1796499673582,
+      "uploadedAt": "2026-12-05T19:45:43.419Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_s6.mp3": {
+      "sha256": "796b8fb299a784d78c81872660051a2b9b9f41ff212f3d4e8430d1077d1794bd",
+      "md5": "4190b3fa97bde47e38401cb801336dae",
+      "bytes": 73196,
+      "mtimeMs": 1796499671462,
+      "uploadedAt": "2026-12-05T19:45:43.423Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_s3.mp3": {
+      "sha256": "dfcb3dd59a815eadceef624a8d2c2316c9ca60c079b4fbf1ce51d34ae4b34342",
+      "md5": "f45e863584fe632fedbb7a4c52fcdbe1",
+      "bytes": 73868,
+      "mtimeMs": 1796499645500,
+      "uploadedAt": "2026-12-05T19:45:43.430Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l21_takeaway.mp3": {
+      "sha256": "d16c413b383674d04109a0997b9947547e0078fcfdd4afe11532e6c2afdf7a7b",
+      "md5": "72c39191a4ba80e5381bc1caffb8be16",
+      "bytes": 83276,
+      "mtimeMs": 1796499644244,
+      "uploadedAt": "2026-12-05T19:45:43.436Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_s4.mp3": {
+      "sha256": "84df119ad7e625f9a5510733114feaea429425c33f5dd71952869b13ce7c28f5",
+      "md5": "cc191ba2b8bd852e5a7fe4ba443e82c0",
+      "bytes": 86156,
+      "mtimeMs": 1796499669511,
+      "uploadedAt": "2026-12-05T19:45:43.436Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_s5.mp3": {
+      "sha256": "b2b3817202194d364f01394a11aa46fa1788352095d3c2d63bc2922d8503bcc2",
+      "md5": "fd4db9b13b7f923ce436be46b13ee689",
+      "bytes": 87212,
+      "mtimeMs": 1796499670784,
+      "uploadedAt": "2026-12-05T19:45:43.452Z"
+    },
+    "audio/visual_sheets/warfare_british_society/l22_s2.mp3": {
+      "sha256": "0187a58e66cf4deec38462182d887c17c79e283183907ade93bae47ab35edf9e",
+      "md5": "5395a8976c689e14984799e7413d0c3b",
+      "bytes": 72332,
+      "mtimeMs": 1796499645065,
+      "uploadedAt": "2026-12-05T19:45:43.455Z"
     }
   }
 }

@@ -1129,6 +1129,89 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  russia_soviet_union: {
+    lesson_1_1: {
+      cardImage: "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_nicholas_ii.jpg",
+      cameoAlt: "Tsar Nicholas II (1868–1918), last Emperor of Russia whose assumption of front-line military command linked Romanov autocracy to defeat",
+    },
+    lesson_1_2: {
+      cardImage: "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_rasputin.jpg",
+      cameoAlt: "Grigory Rasputin (1869–1916), royal confidant whose scandal tarnished Tsarism on the eve of the February 1917 Revolution",
+    },
+    lesson_1_3: {
+      cardImage: "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_kerensky.jpg",
+      cameoAlt: "Alexander Kerensky (1881–1970), War Minister and Prime Minister of the 1917 Provisional Government",
+    },
+    lesson_1_4: {
+      cardImage: "/images/russia_soviet_union/l03_b1_lenin_finland_station.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_lenin.jpg",
+      cameoAlt: "Vladimir Lenin (1870–1924), Bolshevik leader whose April Theses drove the October 1917 seizure of power",
+    },
+    lesson_2_1: {
+      cardImage: "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_dzerzhinsky.jpg",
+      cameoAlt: "Felix Dzerzhinsky (1877–1926), founder of the Bolshevik Cheka political police from December 1917",
+    },
+    lesson_2_2: {
+      cardImage: "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_trotsky.jpg",
+      cameoAlt: "Leon Trotsky (1879–1940), War Commissar who forged the five-million-strong victorious Red Army during 1918–20",
+    },
+    lesson_2_3: {
+      cardImage: "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_kornilov.jpg",
+      cameoAlt: "General Lavr Kornilov (1870–1918), conservative commander whose 1917 march armed Petrograd Red Guards and foreshadowed White resistance",
+    },
+    lesson_2_4: {
+      cardImage: "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_kollontai.jpg",
+      cameoAlt: "Aleksandra Kollontai (1872–1952), Bolshevik Women’s Department (Zhenotdel) leader championing early family and literacy equality",
+    },
+    lesson_3_1: {
+      cardImage: "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_bukharin.jpg",
+      cameoAlt: "Nikolai Bukharin (1888–1938), NEP defender outmanoeuvred by Stalin in 1928–29 and executed in 1938",
+    },
+    lesson_3_2: {
+      cardImage: "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_yezhov.jpg",
+      cameoAlt: "Nikolai Yezhov (1895–1940), NKVD chief during the 1936–38 Great Terror before being purged and erased himself",
+    },
+    lesson_3_3: {
+      cardImage: "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_kirov.jpg",
+      cameoAlt: "Sergei Kirov (1886–1934), popular Leningrad Communist leader whose murder opened the Great Purges",
+    },
+    lesson_3_4: {
+      cardImage: "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_stalin.jpg",
+      cameoAlt: "Joseph Stalin (1878–1953), General Secretary and totalitarian dictator of the USSR by 1929",
+    },
+    lesson_4_1: {
+      cardImage: "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+      heroCameo: "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+      cameoAlt: "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation",
+    },
+    lesson_4_2: {
+      cardImage: "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      heroCameo: "/images/russia_soviet_union/ki_stakhanov.jpg",
+      cameoAlt: "Alexei Stakhanov (1906–1977), Donbas coal miner behind the 1935 Five-Year Plan Stakhanovite Movement",
+    },
+    lesson_4_3: {
+      cardImage: "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+      heroCameo: "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+      cameoAlt: "Moscow’s ornate Kievskaya Metro station opened in the 1930s alongside cramped communal living",
+    },
+    lesson_4_4: {
+      cardImage: "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+      heroCameo: "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
+      cameoAlt: "Aulie-Ata rail hub in Kazakhstan where deported borderland minorities were resettled in 1937–41",
+    },
+  },
+
   cme_new: {
     lesson_0: {
       cardImage: "/images/upgraded/gcse-cw-cme/cme_l0_cairo_conference_1921.jpg",

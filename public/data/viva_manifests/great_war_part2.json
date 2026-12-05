@@ -115,10 +115,10 @@
         {
           "id": "gw2_l2_q2_explain_why_somme",
           "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why the First Day of the Somme (1 July 1916) resulted in catastrophic British casualties.",
+          "prompt": "Explain why attacking trenches on the Western Front was so deadly, using 1 July 1916 as a key example.",
           "stimulus": [
-            "The failure of the 7-day artillery bombardment to cut German barbed wire",
-            "German soldiers sheltering in deep underground concrete dugouts"
+            "Three-tier zig-zag trenches, barbed wire belts, and Maxim machine guns",
+            "The failed 7-day bombardment and deep German dugouts on 1 July 1916"
           ]
         },
         {
@@ -451,7 +451,7 @@
           "prompt": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement?",
           "stimulus": [
             "Article 231 (the War Guilt Clause), £6.6 billion reparations, and lost territory",
-            "The Modern View: Germany stayed industrially strong, and Britain and France…"
+            "Compromise between the Big Three and Allied divisions (Marshal Foch & US Senate…"
           ]
         }
       ],

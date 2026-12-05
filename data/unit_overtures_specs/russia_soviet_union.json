@@ -1,0 +1,158 @@
+{
+  "unitId": "russia_soviet_union",
+  "id": "russia_soviet_union_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "russia_soviet_union_unit_cover"
+  ],
+  "title": "Russia and the Soviet Union — The Big Story (1917–41)",
+  "eyebrow": "UNIT OVERTURE • 1917–1941",
+  "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+  "credit": "Archival plates: Petrograd Barricades (Feb 1917), Cruiser Aurora (Oct 1917), Civil War Red Guards, NKVD Police State & Dnieproges Hydroelectric Dam (1932) • Public Domain",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 3 • 1917–1941",
+    "title": "Russia & the Soviet Union",
+    "subtitle": "From the fall of the Tsars to Stalin’s totalitarian dictatorship"
+  },
+  "closingTitle": {
+    "eyebrow": "RUSSIA AND THE SOVIET UNION • 1917–1941",
+    "title": "How did Russia trade a Tsar for Stalin’s totalitarian state?",
+    "tagline": "Four Key Topics • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for early twentieth-century Russian and Soviet history. Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring brass fanfares. Austere Russian-inspired chamber score led by solo bowed cello, low contrabass ostinato, solemn piano chords, and subtle muted snare pulse at 66 BPM in C minor. Opens bleakly amid winter petrograd unrest, accelerates with taut industrial rhythm through revolution and civil war, and resolves in grave, weighty totalitarian authority. Mixed gently for voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What mattered most in turning Russia from a collapsing empire in 1917 into Stalin’s superpower by 1941—ruthless secret police terror, or promises of bread, land, and modern factories?",
+    "tip": "Pick either the Petrograd revolutionary barricades and the NKVD police state or the giant Dnieproges dam you saw in the trailer, and tell your partner in 60 seconds which drove Soviet survival more powerfully.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Revolutions of 1917 (Feb–Oct 1917)"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "Bolsheviks in Power (1917–24)"
+      },
+      {
+        "index": 8,
+        "num": "KT3",
+        "title": "Stalin’s Rise & Dictatorship (1924–41)"
+      },
+      {
+        "index": 12,
+        "num": "KT4",
+        "title": "Economic & Social Changes (1924–41)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Petrograd, Feb 1917",
+      "eraBadge": "COLLAPSE • FEB 1917",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.24,
+      "originX": 48,
+      "originY": 46,
+      "text": "Petrograd, February 1917. Starved by wartime inflation, freezing bread queues, and military defeat, women workers and mutinous soldiers ended three centuries of Romanov rule in eight days."
+    },
+    {
+      "id": "b2",
+      "label": "2. Red October, 1917",
+      "eraBadge": "REVOLUTION • OCT 1917",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 42,
+      "originY": 45,
+      "text": "Seven turbulent months later, Vladimir Lenin and Leon Trotsky seized the moment—toppling a divided Provisional Government behind crisp promises of Peace, Bread, and Land."
+    },
+    {
+      "id": "b3",
+      "label": "3. Civil War & War Communism",
+      "eraBadge": "CIVIL WAR • 1918–21",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/l06_b2_trotsky_armoured_train.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 54,
+      "originY": 48,
+      "text": "Outnumbered across four fronts in a ferocious Civil War, Red armies held Russia’s railway heartland through Red Terror, grain seizures, and iron military discipline."
+    },
+    {
+      "id": "b4",
+      "label": "4. Stalin Takes Command",
+      "eraBadge": "SUCCESSION • 1924–29",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 34,
+      "originY": 40,
+      "text": "When Lenin died in January 1924, Joseph Stalin suppressed his political testament and used his grip on party appointments to outmanoeuvre Trotsky and every senior rival."
+    },
+    {
+      "id": "b5",
+      "label": "5. Terror & the Gulag",
+      "eraBadge": "DICTATORSHIP • 1934–38",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.03,
+      "scale": 1.24,
+      "originX": 52,
+      "originY": 42,
+      "text": "By 1937, Stalinist Show Trials, NKVD execution lists, and Arctic Gulag camps destroyed Old Bolsheviks, military marshals, and millions of ordinary Soviet citizens."
+    },
+    {
+      "id": "b6",
+      "label": "6. Five-Year Plans & Famine",
+      "eraBadge": "TRANSFORMATION • 1928–41",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 46,
+      "text": "At breakneck speed, Gosplan dams and steel cities forged an industrial giant—bought through collective-farm famine in Ukraine, crowded tenements, and relentless state propaganda."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Big Question",
+      "eraBadge": "1917–1941",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.16,
+      "scale": 1,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "text": "How did Russia overthrow an autocratic Tsar only to build a far deadlier one-party dictatorship twenty-four years later? Across four Key Topics, trace the evidence yourself."
+    }
+  ]
+}

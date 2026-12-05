@@ -1,0 +1,657 @@
+[
+  {
+    "term": "Composition of the army",
+    "pronunciation": "Composition of the army",
+    "definition": "The balance and mix of different troop types—such as mounted knights, infantry footmen, and longbow archers—serving in a military force."
+  },
+  {
+    "term": "Mounted knight",
+    "pronunciation": "Mounted knight",
+    "definition": "Heavily armoured noble cavalryman fighting on horseback with lance and sword, dominating medieval social rank and early tactics."
+  },
+  {
+    "term": "Longbow",
+    "pronunciation": "Longbow",
+    "definition": "Six-foot yew bow capable of launching 10 to 15 iron-tipped arrows per minute over two hundred yards."
+  },
+  {
+    "term": "Schiltrons",
+    "pronunciation": "Schiltrons",
+    "definition": "Dense defensive circles or squares of Scottish foot soldiers bristling with twelve-foot spears to stop cavalry."
+  },
+  {
+    "term": "Bodkin arrowhead",
+    "pronunciation": "Bodkin arrowhead",
+    "definition": "Narrow, diamond-shaped iron arrow point forged to pierce linked chainmail rings and thin armour."
+  },
+  {
+    "term": "Gunpowder",
+    "pronunciation": "Gunpowder",
+    "definition": "Explosive mixture of saltpetre, charcoal, and sulphur used to propel stone or iron shot from early cannon."
+  },
+  {
+    "term": "Medieval feudal army",
+    "pronunciation": "Medieval feudal army",
+    "definition": "Royal host raised primarily through land-holding duties owed by barons alongside unpaid shire infantry."
+  },
+  {
+    "term": "Feudal duties",
+    "pronunciation": "Feudal duties",
+    "definition": "Legal obligations requiring barons and knights to give forty days of unpaid military service each year for holding land."
+  },
+  {
+    "term": "Scutage",
+    "pronunciation": "Scutage",
+    "definition": "Shield-money tax paid by knights or nobles to buy themselves out of personal feudal military service."
+  },
+  {
+    "term": "Indentures",
+    "pronunciation": "Indentures",
+    "definition": "Written contracts paying noble captains daily wages to provide fixed numbers of trained soldiers."
+  },
+  {
+    "term": "Purveyance",
+    "pronunciation": "Purveyance",
+    "definition": "The Crown’s unpopular right to buy or seize carts, horses, and food from civilians at low official prices."
+  },
+  {
+    "term": "Army plunder",
+    "pronunciation": "Army plunder",
+    "definition": "Looting food, silver, livestock, and ransom goods from towns and farms—used both for soldier pay and enemy ruin."
+  },
+  {
+    "term": "Battle of Falkirk (1298)",
+    "pronunciation": "Battle of Falkirk",
+    "definition": "Crucial Scottish Wars battle on 22 July 1298 where Edward I’s longbows and cavalry broke William Wallace’s schiltrons."
+  },
+  {
+    "term": "William Wallace",
+    "pronunciation": "William Wallace",
+    "definition": "Scottish knight and Guardian who won at Stirling Bridge (1297) and commanded defensive schiltrons at Falkirk."
+  },
+  {
+    "term": "Edward I",
+    "pronunciation": "Edward I",
+    "definition": "King of England (1272–1307) who integrated large Welsh longbow units with knights to break Scottish infantry."
+  },
+  {
+    "term": "Combined arms",
+    "pronunciation": "Combined arms",
+    "definition": "Coordinating archers, infantry, and cavalry together so each weapon covers the others’ weaknesses."
+  },
+  {
+    "term": "Stalemate",
+    "pronunciation": "Stalemate",
+    "definition": "Battlefield deadlock where neither charging knights nor stationary pikemen can win alone."
+  },
+  {
+    "term": "Scorched earth",
+    "pronunciation": "Scorched earth",
+    "definition": "Tactic of burning crops and emptying barns ahead of an invading force to starve them."
+  },
+  {
+    "term": "Battle of Agincourt (1415)",
+    "pronunciation": "Battle of Agincourt",
+    "definition": "Stunning English victory on 25 October 1415 during the Hundred Years’ War where ~7,000 English beat ~20,000+ French."
+  },
+  {
+    "term": "Henry V",
+    "pronunciation": "Henry V",
+    "definition": "Warrior King of England (1413–22) whose campaign discipline, terrain choice, and stake-walled archers won Agincourt."
+  },
+  {
+    "term": "Harfleur",
+    "pronunciation": "Harfleur",
+    "definition": "French Channel port besieged and captured by Henry V in 1415, though dysentery thinned his army."
+  },
+  {
+    "term": "Sharpened stakes",
+    "pronunciation": "Sharpened stakes",
+    "definition": "Six-foot pointed oak poles hammered at angles before English archers to impale charging cavalry."
+  },
+  {
+    "term": "Chivalry",
+    "pronunciation": "Chivalry",
+    "definition": "Medieval code of noble conduct governing knightly honour, Christian warfare, and captive ransoms."
+  },
+  {
+    "term": "Men-at-arms",
+    "pronunciation": "Men-at-arms",
+    "definition": "Armoured knights and squires fighting in plate harness, dismounted to stiffen Henry V’s centre line."
+  },
+  {
+    "term": "Musketeer",
+    "pronunciation": "Musketeer",
+    "definition": "Foot soldier armed with a heavy smoothbore firearm, initially needing slow-match cords and a wooden forked rest."
+  },
+  {
+    "term": "Pikemen",
+    "pronunciation": "Pikemen",
+    "definition": "Early modern infantry carrying sixteen-foot ash spears in tight squares to protect reloading musketeers from cavalry."
+  },
+  {
+    "term": "Dragoons",
+    "pronunciation": "Dragoons",
+    "definition": "Mobile infantry riding small horses to seize hedges, bridges, or walls before dismounting to fight with muskets."
+  },
+  {
+    "term": "Flintlock musket",
+    "pronunciation": "Flintlock musket",
+    "definition": "Safer, faster firearm striking flint against steel to ignite gunpowder reliably without glowing match cords."
+  },
+  {
+    "term": "Standing army",
+    "pronunciation": "Standing army",
+    "definition": "Permanent, full-time professional military force paid year-round even in peacetime, begun under Charles II in 1660–61."
+  },
+  {
+    "term": "Socket bayonet",
+    "pronunciation": "Socket bayonet",
+    "definition": "Blade clipping neatly round a musket’s outside rim so soldiers could both shoot and repel horse charges."
+  },
+  {
+    "term": "New Model Army",
+    "pronunciation": "New Model Army",
+    "definition": "Parliament’s full-time, centrally paid national army created in 1645 under Sir Thomas Fairfax and Oliver Cromwell."
+  },
+  {
+    "term": "Trained Bands",
+    "pronunciation": "Trained Bands",
+    "definition": "Part-time Elizabethan and Stuart county militia units of citizen volunteers who rarely left their home shires."
+  },
+  {
+    "term": "Self-Denying Ordinance",
+    "pronunciation": "Self-Denying Ordinance",
+    "definition": "1645 law removing MPs and aristocratic lords from army commands to end half-hearted aristocratic leadership."
+  },
+  {
+    "term": "Ironsides",
+    "pronunciation": "Ironsides",
+    "definition": "Oliver Cromwell’s fiercely disciplined heavy cavalry regiments famed for regrouping calmly after battle charges."
+  },
+  {
+    "term": "Promotion on merit",
+    "pronunciation": "Promotion on merit",
+    "definition": "Awarding officer ranks for proven skill, courage, and tactical ability rather than noble family title."
+  },
+  {
+    "term": "Putney Debates",
+    "pronunciation": "Putney Debates",
+    "definition": "Remarkable 1647 meetings where ordinary New Model soldiers debated democracy and voting rights with generals."
+  },
+  {
+    "term": "Requisitioning",
+    "pronunciation": "Requisitioning",
+    "definition": "Official wartime seizure or forced purchase of civilian crops, horses, carts, lead, and timber for army use."
+  },
+  {
+    "term": "Free quarter",
+    "pronunciation": "Free quarter",
+    "definition": "Hated Civil War practice forcing householders to feed and shelter billeted soldiers in return for paper IOUs."
+  },
+  {
+    "term": "Assessment tax",
+    "pronunciation": "Assessment tax",
+    "definition": "Heavy weekly property tax introduced by Parliament in 1643 to raise regular cash wages for armies."
+  },
+  {
+    "term": "Excise tax",
+    "pronunciation": "Excise tax",
+    "definition": "Everyday wartime sales tax placed on beer, salt, soap, and meat—hitting poor urban households hard."
+  },
+  {
+    "term": "Clubmen",
+    "pronunciation": "Clubmen",
+    "definition": "Bands of 20,000 armed neutral villagers in 1644–45 patrolling country lanes against plunderers from both sides."
+  },
+  {
+    "term": "Billeting",
+    "pronunciation": "Billeting",
+    "definition": "Compulsory housing of marching troops inside private cottages, inns, or town halls during wartime."
+  },
+  {
+    "term": "Battle of Naseby (1645)",
+    "pronunciation": "Battle of Naseby",
+    "definition": "Decisive Civil War victory on 14 June 1645 where the New Model Army shattered King Charles I’s veteran field army."
+  },
+  {
+    "term": "Oliver Cromwell",
+    "pronunciation": "Oliver Cromwell",
+    "definition": "Parliamentary cavalry general whose strict training taught Ironsides troopers to halt and regroup onto exposed Royalist flanks."
+  },
+  {
+    "term": "Prince Rupert",
+    "pronunciation": "Prince Rupert",
+    "definition": "King Charles I’s nephew and reckless Royalist cavalry leader whose men lost Naseby by riding off to loot wagons."
+  },
+  {
+    "term": "Baggage train",
+    "pronunciation": "Baggage train",
+    "definition": "Wagons carrying food, spare ammunition, money, and private letters behind a seventeenth-century field army."
+  },
+  {
+    "term": "The King’s Cabinet Opened",
+    "pronunciation": "The King’s Cabinet Opened",
+    "definition": "Parliament’s July 1645 pamphlet publishing Charles I’s secret Naseby letters plotting foreign troops."
+  },
+  {
+    "term": "Sir Thomas Fairfax",
+    "pronunciation": "Sir Thomas Fairfax",
+    "definition": "Overall commander of Parliament’s New Model Army who rallied second-line infantry at Naseby bareheaded."
+  },
+  {
+    "term": "Industrialisation",
+    "pronunciation": "Industrialisation",
+    "definition": "Rise of steam-powered factories, precision machine lathes, and cheap steel transforming how Britain built and transported weapons."
+  },
+  {
+    "term": "Mass production of weapons",
+    "pronunciation": "Mass production of weapons",
+    "definition": "Manufacturing tens of thousands of identical rifles, cartridges, and shells rapidly using factory machines rather than hand filing."
+  },
+  {
+    "term": "Rifles",
+    "pronunciation": "Rifles",
+    "definition": "Shoulder guns with spiral barrel grooves that spin bullets cleanly, tripling accuracy and killing range past 600 yards."
+  },
+  {
+    "term": "Minié bullet",
+    "pronunciation": "Minié bullet",
+    "definition": "1850s hollow-base conical lead bullet expanding in barrel flame to grip rifling without slowing muzzle loading."
+  },
+  {
+    "term": "Heavy artillery",
+    "pronunciation": "Heavy artillery",
+    "definition": "Long-range steel breech-loading cannon using explosive shells and recoil systems to bombard targets miles away."
+  },
+  {
+    "term": "Decline of the cavalry",
+    "pronunciation": "Decline of the cavalry",
+    "definition": "Steady shrinking of horsemen’s battlefield shock power against long-range rifles, artillery, and machine guns."
+  },
+  {
+    "term": "Cardwell’s army reforms",
+    "pronunciation": "Cardwell’s army reforms",
+    "definition": "Major 1868–74 overhaul by War Secretary Edward Cardwell ending commission purchase, banning peacetime flogging, and creating short-service reserves."
+  },
+  {
+    "term": "Professionalisation",
+    "pronunciation": "Professionalisation",
+    "definition": "Turning British officer command from wealth-bought status into trained, exam-qualified careers at Sandhurst and Staff College."
+  },
+  {
+    "term": "Purchase of commissions",
+    "pronunciation": "Purchase of commissions",
+    "definition": "Old system abolished in 1871 where rich men bought officer promotions outright regardless of training."
+  },
+  {
+    "term": "William Howard Russell",
+    "pronunciation": "William Howard Russell",
+    "definition": "Times war correspondent whose 1854 Crimean telegrams exposed army supply failures and stirred public demands for change."
+  },
+  {
+    "term": "Roger Fenton",
+    "pronunciation": "Roger Fenton",
+    "definition": "Official 1855 Crimean war photographer whose stiff wet-plate portraits brought war photography home without showing dead bodies."
+  },
+  {
+    "term": "Jingoism",
+    "pronunciation": "Jingoism",
+    "definition": "Loud, boastful wartime nationalism whipped up by mass penny newspapers during imperial crises such as the 1899–1902 Boer War."
+  },
+  {
+    "term": "Battle of Waterloo (1815)",
+    "pronunciation": "Battle of Waterloo",
+    "definition": "Decisive 18 June 1815 victory in Belgium where Wellington’s Allies and Blücher’s Prussians defeated Napoleon."
+  },
+  {
+    "term": "Duke of Wellington",
+    "pronunciation": "Duke of Wellington",
+    "definition": "Arthur Wellesley, calm British commander whose reverse-slope ridge defence and infantry squares halted Napoleon."
+  },
+  {
+    "term": "Reverse slope",
+    "pronunciation": "Reverse slope",
+    "definition": "Defensive tactic positioning foot soldiers safely behind a hill’s crest out of direct enemy cannon visibility."
+  },
+  {
+    "term": "Infantry square",
+    "pronunciation": "Infantry square",
+    "definition": "Hollow four-deep box of redcoats kneeling and standing with fixed bayonets to stop charging cavalry."
+  },
+  {
+    "term": "Hougoumont",
+    "pronunciation": "Hougoumont",
+    "definition": "Walled stone farmhouse guarding Wellington’s right wing whose stubborn British garrison tied down thousands of Frenchmen."
+  },
+  {
+    "term": "Marshal Blücher",
+    "pronunciation": "Marshal Blücher",
+    "definition": "72-year-old Prussian commander whose 48,000 troops marched through mud to shatter Napoleon’s right flank at Plancenoit."
+  },
+  {
+    "term": "Battle of Balaclava (1854)",
+    "pronunciation": "Battle of Balaclava",
+    "definition": "25 October 1854 Crimean War clash saving Balaclava supply port yet scarred by the Charge of the Light Brigade."
+  },
+  {
+    "term": "Lord Raglan",
+    "pronunciation": "Lord Raglan",
+    "definition": "British commander in Crimea whose ambiguous cliff-top written command contributed to the Light Brigade blunder."
+  },
+  {
+    "term": "Thin Red Line",
+    "pronunciation": "Thin Red Line",
+    "definition": "Sir Colin Campbell’s 93rd Highlanders breaking Russian cavalry using long-range Minié rifles in two ranks rather than squares."
+  },
+  {
+    "term": "Heavy Brigade",
+    "pronunciation": "Heavy Brigade",
+    "definition": "800 heavy British horsemen led by General Scarlett who bravely defeated ~2,000 Russian cavalry uphill that morning."
+  },
+  {
+    "term": "Charge of the Light Brigade",
+    "pronunciation": "Charge of the Light Brigade",
+    "definition": "Heroic yet futile 1.25-mile charge by 670 British riders into Russian artillery crossfire due to misread orders."
+  },
+  {
+    "term": "Logistics corps",
+    "pronunciation": "Logistics corps",
+    "definition": "Specialised supply, transport, and ammunition branches keeping complex modern fuel-hungry armies moving in combat."
+  },
+  {
+    "term": "Specialised bomb disposal units",
+    "pronunciation": "Specialised bomb disposal units",
+    "definition": "Highly trained military experts (UXB/EOD) risking death to defuse unexploded air bombs and 21st-century roadside IEDs."
+  },
+  {
+    "term": "Chemical weapons",
+    "pronunciation": "Chemical weapons",
+    "definition": "Poisonous battlefield gases—such as chlorine, phosgene, and mustard gas—first deployed heavily in the 1915–18 trenches."
+  },
+  {
+    "term": "Nuclear weapons",
+    "pronunciation": "Nuclear weapons",
+    "definition": "City-destroying atomic and hydrogen warheads built since 1945 that prevented direct world wars through deterrence."
+  },
+  {
+    "term": "Radar",
+    "pronunciation": "Radar",
+    "definition": "Electronic radio-wave system developed in Britain (1935–40) detecting unseen incoming bombers miles offshore."
+  },
+  {
+    "term": "Guerrilla warfare",
+    "pronunciation": "Guerrilla warfare",
+    "definition": "Asymmetric tactics using ambushes, civilian disguise, and homemade bombs (IEDs) by irregular fighters avoiding open battles."
+  },
+  {
+    "term": "Conscription",
+    "pronunciation": "Conscription",
+    "definition": "Compulsory military call-up by law—introduced for men in 1916 and 1939, and extended to single women in 1941."
+  },
+  {
+    "term": "National Service",
+    "pronunciation": "National Service",
+    "definition": "Compulsory 18-to-24-month peacetime military service for young British men running from 1948 to 1960."
+  },
+  {
+    "term": "Conscientious Objectors",
+    "pronunciation": "Conscientious Objectors",
+    "definition": "Individuals refusing combat duties on moral, religious, or political grounds (\"conchies\"), facing hostility in 1916 but calmer tribunals in 1939."
+  },
+  {
+    "term": "Home Front",
+    "pronunciation": "Home Front",
+    "definition": "Civilian British life transformed into war mobilisation through rationing, blackout, munitions, evacuation, and DORA laws."
+  },
+  {
+    "term": "Censorship",
+    "pronunciation": "Censorship",
+    "definition": "State hiding, deleting, or restricting critical news, letters, or casualty facts during wartime to guard secrecy and morale."
+  },
+  {
+    "term": "Propaganda",
+    "pronunciation": "Propaganda",
+    "definition": "Posters, newsreels, slogans, and broadcasts designed deliberately by governments to inspire patriotism and win public support."
+  },
+  {
+    "term": "Western Front",
+    "pronunciation": "Western Front",
+    "definition": "400-mile fortified line of opposing WWI trenches stretching from Belgium to Switzerland across northern France."
+  },
+  {
+    "term": "War of attrition",
+    "pronunciation": "War of attrition",
+    "definition": "Strategy focused on wearing down an enemy’s manpower, ammunition, and morale through prolonged grinding battles."
+  },
+  {
+    "term": "Battle of the Somme (1916)",
+    "pronunciation": "Battle of the Somme",
+    "definition": "Five-month 1916 Allied offensive costing ~420,000 British casualties—opening with 57,470 lost on 1 July alone."
+  },
+  {
+    "term": "General Haig",
+    "pronunciation": "General Haig",
+    "definition": "Field Marshal Sir Douglas Haig, controversial British Commander-in-Chief debated harshly for Somme losses vs later victory."
+  },
+  {
+    "term": "Creeping barrage",
+    "pronunciation": "Creeping barrage",
+    "definition": "Artillery tactic walking a dense curtain of falling shells just ahead of infantry to keep defenders trapped below."
+  },
+  {
+    "term": "Pals battalions",
+    "pronunciation": "Pals battalions",
+    "definition": "1914 WWI volunteer regiments raised from mates, streets, or football clubs who sadly fell side-by-side on 1 July 1916."
+  },
+  {
+    "term": "Iraq War (2003)",
+    "pronunciation": "Iraq War",
+    "definition": "US-UK invasion toppling Saddam Hussein in three weeks through high-tech airpower, followed by years of bitter insurgency."
+  },
+  {
+    "term": "Operation Telic",
+    "pronunciation": "Operation Telic",
+    "definition": "Official codename for Britain’s 46,000-troop deployment into southern Iraq and Basra during 2003–09."
+  },
+  {
+    "term": "High-tech weaponry",
+    "pronunciation": "High-tech weaponry",
+    "definition": "Smart laser/GPS-guided missiles, stealth bombers, thermal tank computers, and remote drones slashing conventional resistance."
+  },
+  {
+    "term": "Surveillance techniques",
+    "pronunciation": "Surveillance techniques",
+    "definition": "All-weather spy satellites, radar-mapping planes, and uncrewed drones tracking enemy moves around the clock."
+  },
+  {
+    "term": "Shock and Awe",
+    "pronunciation": "Shock and Awe",
+    "definition": "Overwhelming opening precision bombardment in March 2003 disabling Baghdad’s command and radars rapidly."
+  },
+  {
+    "term": "Chilcot Inquiry",
+    "pronunciation": "Chilcot Inquiry",
+    "definition": "Official UK public inquiry (2009–16) condemning poor post-war reconstruction planning and flawed 2003 WMD claims."
+  },
+  {
+    "term": "Evacuation",
+    "pronunciation": "Evacuation",
+    "definition": "Government-organised movement (Operation Pied Piper, Sept 1939) shifting children and mothers from London to safer countryside areas."
+  },
+  {
+    "term": "Phoney War",
+    "pronunciation": "Phoney War",
+    "definition": "Quiet eight-month wait from September 1939 to May 1940 with no bombs on London, tempting half of evacuees back."
+  },
+  {
+    "term": "Anderson shelters",
+    "pronunciation": "Anderson shelters",
+    "definition": "Garden shelters built of six bolted curved steel sheets buried partly underground under three feet of earth."
+  },
+  {
+    "term": "Gas masks",
+    "pronunciation": "Gas masks",
+    "definition": "Civilian rubber respirators carried constantly in cardboard boxes across London against feared German chemical air raids."
+  },
+  {
+    "term": "Port & industrial centre",
+    "pronunciation": "Port & industrial centre",
+    "definition": "East London’s dense docks, mills, gasworks, and war factories handling over 40% of Britain’s vital wartime imports."
+  },
+  {
+    "term": "Blackout",
+    "pronunciation": "Blackout",
+    "definition": "Strict 1939 law forcing heavy curtains, covered car headlights, and dark streets so German pilots could not spot city lights."
+  },
+  {
+    "term": "Black Saturday (7 September 1940)",
+    "pronunciation": "Black Saturday",
+    "definition": "Daylight and night Luftwaffe raid onto East End docks that launched 57 straight Blitz bombing nights on London."
+  },
+  {
+    "term": "Incendiaries",
+    "pronunciation": "Incendiaries",
+    "definition": "Thousands of small magnesium firebombs dropped to ignite docks and terraces, posing immense problems when water mains snapped."
+  },
+  {
+    "term": "Second Great Fire of London",
+    "pronunciation": "Second Great Fire of London",
+    "definition": "Massive 29 December 1940 incendiary raid around St Paul’s during low Thames tides, burning one-third of the historic City."
+  },
+  {
+    "term": "V1 flying bomb",
+    "pronunciation": "V1 flying bomb",
+    "definition": "Unmanned 400-mph jet \"Doodlebug\" launched from June 1944 whose engine cut silent seconds before crashing."
+  },
+  {
+    "term": "V2 rocket",
+    "pronunciation": "V2 rocket",
+    "definition": "World’s first supersonic ballistic missile falling at 3,500 mph without siren warning from September 1944 to March 1945."
+  },
+  {
+    "term": "Deptford V2 attack (1944)",
+    "pronunciation": "Deptford V2 attack",
+    "definition": "25 November 1944 supersonic V2 direct strike on New Cross Road Woolworths, killing 168 midday shoppers."
+  },
+  {
+    "term": "Underground stations",
+    "pronunciation": "Underground stations",
+    "definition": "Deep London Tube platforms like Aldwych and Swiss Cottage claimed by citizens in 1940 and upgraded with bunks and canteens."
+  },
+  {
+    "term": "‘Mickey’s shelter’",
+    "pronunciation": "‘Mickey’s shelter’",
+    "definition": "Stepney’s Fruit and Wool Exchange basement housing up to 5,000, reformed cleanly by local organisers Mickey and Doris Davis."
+  },
+  {
+    "term": "South Hallsville School (1940)",
+    "pronunciation": "South Hallsville School",
+    "definition": "10 September 1940 East End disaster where a parachute mine hit 600+ bombed-out evacuees waiting for delayed buses."
+  },
+  {
+    "term": "Bethnal Green (1943)",
+    "pronunciation": "Bethnal Green",
+    "definition": "3 March 1943 tragic stair crush killing 173 people inside an unlit Tube station entrance panicked by nearby rocket fire."
+  },
+  {
+    "term": "Morrison shelter",
+    "pronunciation": "Morrison shelter",
+    "definition": "Heavy indoor bolted steel dining-table cage distributed from 1941 for London terrace homes lacking gardens."
+  },
+  {
+    "term": "Mass Observation reports",
+    "pronunciation": "Mass Observation reports",
+    "definition": "Undercover independent wartime reports compiled from ordinary observers’ diaries tracking real civilian fears, shelter morale, and rumours."
+  },
+  {
+    "term": "Disruption to daily life & work",
+    "pronunciation": "Disruption to daily life & work",
+    "definition": "Severed bridges, bombed rail lines like Balham, early dark closing, and evacuated offices reshaping London commutes."
+  },
+  {
+    "term": "Balham Tube disaster (14 Oct 1940)",
+    "pronunciation": "Balham Tube disaster",
+    "definition": "Bomb crater swallowing a No. 88 bus and bursting water pipes down into Balham Underground station shelter (~66 dead)."
+  },
+  {
+    "term": "Leisure activities",
+    "pronunciation": "Leisure activities",
+    "definition": "Cinemas, Myra Hess concerts, West End plays (Blithe Spirit), dancehalls, and corner pubs giving emotional escape."
+  },
+  {
+    "term": "Café de Paris (8 March 1941)",
+    "pronunciation": "Café de Paris",
+    "definition": "Fashionable West End underground swing dancehall hit directly by a German bomb, killing bandleader Ken Johnson and 34+ guests."
+  },
+  {
+    "term": "Morale",
+    "pronunciation": "Morale",
+    "definition": "Civilian spirits, confidence, and willingness to keep working and resisting despite bombing grief and sleep deprivation."
+  },
+  {
+    "term": "Home Intelligence",
+    "pronunciation": "Home Intelligence",
+    "definition": "Confidential wartime ministry network monitoring genuine British civilian rumours, exhaustion, and support behind closed doors."
+  },
+  {
+    "term": "Cabinet War Rooms",
+    "pronunciation": "Cabinet War Rooms",
+    "definition": "Top-secret fortified Whitehall basement bunker protected by a 5ft concrete slab where Churchill and ministers directed WWII."
+  },
+  {
+    "term": "Buckingham Palace",
+    "pronunciation": "Buckingham Palace",
+    "definition": "Royal London residence hit nine times by German bombs, cementing King George VI and Queen Elizabeth’s solidarity with the East End."
+  },
+  {
+    "term": "‘Dig for Victory’",
+    "pronunciation": "‘Dig for Victory’",
+    "definition": "Ministry of Agriculture drive pushing domestic allotments from 700,000 toward ~2 million across parks, moats, and gardens."
+  },
+  {
+    "term": "Victoria Park",
+    "pronunciation": "Victoria Park",
+    "definition": "Famous East London park in Bethnal Green converted during WWII into vegetable allotments and a noisy council pig farm."
+  },
+  {
+    "term": "Tower of London moat",
+    "pronunciation": "Tower of London moat",
+    "definition": "Medieval dry grass ditch around the Tower of London ploughed into flourishing potato and carrot allotments from June 1940."
+  },
+  {
+    "term": "Church House",
+    "pronunciation": "Church House",
+    "definition": "Westminster annex where MPs calmly relocated Parliamentary sittings after German bombs shattered the Commons chamber in May 1941."
+  },
+  {
+    "term": "Nature & purpose of the Blitz",
+    "pronunciation": "Nature & purpose of the Blitz",
+    "definition": "German 1940–41 and 1944–45 air raids meant to wreck East End ports and terrify Londoners into forcing British peace talks."
+  },
+  {
+    "term": "Ministry of Information (MOI)",
+    "pronunciation": "Ministry of Information",
+    "definition": "Whitehall department directing British wartime propaganda posters, cinema newsreels, and quiet press censorship."
+  },
+  {
+    "term": "Newsreels",
+    "pronunciation": "Newsreels",
+    "definition": "Short weekly cinema films projecting curated war news, fire rescue scenes, and St Paul’s defiance to cinema crowds."
+  },
+  {
+    "term": "Local council records",
+    "pronunciation": "Local council records",
+    "definition": "Borough ARP committee minutes, housing lists, and colour-coded LCC Bomb Damage Maps recording neighbourhood war facts."
+  },
+  {
+    "term": "Memoirs",
+    "pronunciation": "Memoirs",
+    "definition": "Personal accounts written after 1945 by politicians, generals, or residents—rich in insider perspective yet vulnerable to hindsight bias."
+  },
+  {
+    "term": "Self-censorship",
+    "pronunciation": "Self-censorship",
+    "definition": "Voluntary agreement by British newspaper editors to omit military locations, rocket strikes, and panicked disaster totals under D-Notices."
+  }
+]

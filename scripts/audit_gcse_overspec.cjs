@@ -123,6 +123,7 @@ const TEXTBOOK_MAP = {
   aqa_america_opportunity: { mode: 'spec_only', files: [] },
   cme_new: { mode: 'spec_only', files: [] },
   migrants_britain: { mode: 'spec_only', files: [] },
+  warfare_british_society: { mode: 'spec_only', files: [] },
   henry_viii_ministers: { mode: 'spec_only', files: [] },
   richard_and_john: { mode: 'spec_only', files: [] },
 };

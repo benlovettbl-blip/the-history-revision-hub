@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_8_sB": {
+      "hash": "1b82d95cc15f559d",
+      "bytes": 64748,
+      "voiceKey": "male_historian",
+      "badge": "Sir Edward Walker (Royalist) on…",
+      "updatedAt": "2026-12-05T19:43:09.360Z"
+    },
+    "lesson_8_sD": {
+      "hash": "809c39f8cb79b9d5",
+      "bytes": 61676,
+      "voiceKey": "male_historian",
+      "badge": "Oliver Cromwell’s Victory Dispat…",
+      "updatedAt": "2026-12-05T19:43:09.757Z"
+    },
+    "lesson_8_sE": {
+      "hash": "2cb305652346859c",
+      "bytes": 56204,
+      "voiceKey": "male_historian",
+      "badge": "Joshua Sprigge’s Battle Plan Nar…",
+      "updatedAt": "2026-12-05T19:43:10.127Z"
+    },
+    "lesson_9_sB": {
+      "hash": "bb2e6a2c807a3220",
+      "bytes": 66572,
+      "voiceKey": "male_historian",
+      "badge": "Sir William Howard Russell Repor…",
+      "updatedAt": "2026-12-05T19:43:10.508Z"
+    },
+    "lesson_9_sC": {
+      "hash": "fc0d836d0e112217",
+      "bytes": 72236,
+      "voiceKey": "male_historian",
+      "badge": "British War Office Inquiry on Ar…",
+      "updatedAt": "2026-12-05T19:43:10.941Z"
+    },
+    "lesson_9_sE": {
+      "hash": "61bb8f4bd52ca2dc",
+      "bytes": 63596,
+      "voiceKey": "male_historian",
+      "badge": "General Redvers Buller Reports B…",
+      "updatedAt": "2026-12-05T19:43:11.340Z"
+    },
+    "lesson_10_sC": {
+      "hash": "b898cad152c41af2",
+      "bytes": 59756,
+      "voiceKey": "male_historian",
+      "badge": "House of Commons Debate on Aboli…",
+      "updatedAt": "2026-12-05T19:43:11.739Z"
+    },
+    "lesson_10_sE": {
+      "hash": "bfe068195c15aec0",
+      "bytes": 73868,
+      "voiceKey": "male_historian",
+      "badge": "Recruitment Poster / Testimony o…",
+      "updatedAt": "2026-12-05T19:43:12.129Z"
+    },
+    "lesson_1_sB": {
+      "hash": "f8cd108f6dce3e29",
+      "bytes": 73100,
+      "voiceKey": "male_historian",
+      "badge": "Jean Froissart Describes English…",
+      "updatedAt": "2026-12-05T19:43:12.692Z"
+    },
+    "lesson_1_sE": {
+      "hash": "2fb4b1d26422cd43",
+      "bytes": 64652,
+      "voiceKey": "male_historian",
+      "badge": "Royal Tower Armourer’s Accounts…",
+      "updatedAt": "2026-12-05T19:43:13.155Z"
+    },
+    "lesson_2_sB": {
+      "hash": "e884e218882df6e9",
+      "bytes": 58220,
+      "voiceKey": "male_historian",
+      "badge": "King Edward III Orders Compulsor…",
+      "updatedAt": "2026-12-05T19:43:13.523Z"
+    },
+    "lesson_2_sC": {
+      "hash": "fc8e25b48ca9ffec",
+      "bytes": 51788,
+      "voiceKey": "male_historian",
+      "badge": "Northern English Villagers Petit…",
+      "updatedAt": "2026-12-05T19:43:13.924Z"
+    },
+    "lesson_2_sE": {
+      "hash": "42f445c30f330025",
+      "bytes": 61772,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Gray’s Account of Chevauc…",
+      "updatedAt": "2026-12-05T19:43:14.273Z"
+    },
+    "lesson_3_sA": {
+      "hash": "141128aa012218a9",
+      "bytes": 68972,
+      "voiceKey": "male_historian",
+      "badge": "Walter of Guisborough’s Chronicl…",
+      "updatedAt": "2026-12-05T19:43:14.675Z"
+    },
+    "lesson_3_sC": {
+      "hash": "16e16f178ea65194",
+      "bytes": 58892,
+      "voiceKey": "male_historian",
+      "badge": "John of Fordun Blames Scottish N…",
+      "updatedAt": "2026-12-05T19:43:15.031Z"
+    },
+    "lesson_3_sE": {
+      "hash": "9a4fd786f91fdfd9",
+      "bytes": 53612,
+      "voiceKey": "male_historian",
+      "badge": "Edward I’s English Wage Roll Bef…",
+      "updatedAt": "2026-12-05T19:43:15.389Z"
+    },
+    "lesson_4_sE": {
+      "hash": "8cd60f78cce5d5e8",
+      "bytes": 46508,
+      "voiceKey": "male_historian",
+      "badge": "Shakespeare’s St Crispin’s Day S…",
+      "updatedAt": "2026-12-05T19:43:17.775Z"
+    },
+    "lesson_5_sC": {
+      "hash": "0ef9c8b1ef6b6706",
+      "bytes": 52268,
+      "voiceKey": "male_historian",
+      "badge": "King Charles II’s Royal Warrant…",
+      "updatedAt": "2026-12-05T19:43:18.124Z"
+    },
+    "lesson_5_sE": {
+      "hash": "cdee3a06bc581103",
+      "bytes": 63596,
+      "voiceKey": "male_historian",
+      "badge": "Parliament’s Army List Notes the…",
+      "updatedAt": "2026-12-05T19:43:18.505Z"
+    },
+    "lesson_6_sB": {
+      "hash": "68ac877e0021b0b0",
+      "bytes": 48812,
+      "voiceKey": "male_historian",
+      "badge": "Oliver Cromwell Defends Merit-Ba…",
+      "updatedAt": "2026-12-05T19:43:18.856Z"
+    },
+    "lesson_6_sD": {
+      "hash": "ca872a81efdec185",
+      "bytes": 68588,
+      "voiceKey": "male_historian",
+      "badge": "New Model Army Rules Against Swe…",
+      "updatedAt": "2026-12-05T19:43:19.262Z"
+    },
+    "lesson_6_sE": {
+      "hash": "3472907c31e60b14",
+      "bytes": 54380,
+      "voiceKey": "male_historian",
+      "badge": "Early Civil War Pressing Complai…",
+      "updatedAt": "2026-12-05T19:43:19.671Z"
+    },
+    "lesson_7_sC": {
+      "hash": "99ca33a9446544a2",
+      "bytes": 62156,
+      "voiceKey": "male_historian",
+      "badge": "Mary Moore (1648)",
+      "updatedAt": "2026-12-05T19:43:20.094Z"
+    },
+    "lesson_7_sE": {
+      "hash": "54d8671d9aba20f3",
+      "bytes": 58412,
+      "voiceKey": "male_historian",
+      "badge": "Parliament’s Ordnance Establishi…",
+      "updatedAt": "2026-12-05T19:43:20.521Z"
+    },
+    "lesson_20_sE": {
+      "hash": "22e3b004c38a32f5",
+      "bytes": 60140,
+      "voiceKey": "male_historian",
+      "badge": "Observer Theatre & Entertainment…",
+      "updatedAt": "2026-12-05T19:43:21.255Z"
+    },
+    "lesson_21_sB": {
+      "hash": "7aa503928e9376f8",
+      "bytes": 85292,
+      "voiceKey": "male_historian",
+      "badge": "Sir John Colville’s Diary on Sec…",
+      "updatedAt": "2026-12-05T19:43:21.746Z"
+    },
+    "lesson_21_sC": {
+      "hash": "8e4328aae4a3505a",
+      "bytes": 79916,
+      "voiceKey": "male_historian",
+      "badge": "Mass Observation Visit to Hyde P…",
+      "updatedAt": "2026-12-05T19:43:22.331Z"
+    },
+    "lesson_22_sC": {
+      "hash": "a4da72dc7590a0d7",
+      "bytes": 78764,
+      "voiceKey": "male_historian",
+      "badge": "Former MOI Press Censor Memoirs…",
+      "updatedAt": "2026-12-05T19:43:22.808Z"
+    },
+    "lesson_22_sE": {
+      "hash": "d41441e55e371d3f",
+      "bytes": 69356,
+      "voiceKey": "male_historian",
+      "badge": "Goebbels / Luftwaffe Directive o…",
+      "updatedAt": "2026-12-05T19:43:23.267Z"
+    },
+    "lesson_1_sD": {
+      "hash": "ddbef57924f20eb3",
+      "bytes": 59468,
+      "voiceKey": "female_historian",
+      "badge": "Barbour’s Bruce on the Shock of…",
+      "updatedAt": "2026-12-05T19:43:24.644Z"
+    },
+    "lesson_4_sB": {
+      "hash": "3b7d56399a0326ac",
+      "bytes": 63788,
+      "voiceKey": "female_historian",
+      "badge": "French Eyewitness Jehan de Wauri…",
+      "updatedAt": "2026-12-05T19:43:25.055Z"
+    },
+    "lesson_4_sD": {
+      "hash": "dd41ad54a314acae",
+      "bytes": 62252,
+      "voiceKey": "female_historian",
+      "badge": "Gesta Henrici Quinti on Executin…",
+      "updatedAt": "2026-12-05T19:43:25.493Z"
+    },
+    "lesson_5_sB": {
+      "hash": "59d56f2351ba6a5c",
+      "bytes": 66476,
+      "voiceKey": "female_historian",
+      "badge": "Humfrey Barwick Explains Why Mus…",
+      "updatedAt": "2026-12-05T19:43:25.942Z"
+    },
+    "lesson_7_sB": {
+      "hash": "9034989ea5f64f59",
+      "bytes": 64268,
+      "voiceKey": "female_historian",
+      "badge": "Dorset Clubmen Petition Protesti…",
+      "updatedAt": "2026-12-05T19:43:26.341Z"
+    },
+    "lesson_10_sB": {
+      "hash": "869b0d06a0a970d1",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "William Howard Russell Exposed C…",
+      "updatedAt": "2026-12-05T19:43:26.760Z"
+    },
+    "lesson_10_sD": {
+      "hash": "51b4bf020feaba95",
+      "bytes": 78188,
+      "voiceKey": "female_historian",
+      "badge": "Emily Hobhouse’s Report on Bloem…",
+      "updatedAt": "2026-12-05T19:43:27.204Z"
+    },
+    "lesson_11_sB": {
+      "hash": "87fbfc7bc7ee435d",
+      "bytes": 84236,
+      "voiceKey": "female_historian",
+      "badge": "Ensign Rees Gronow Describes Lif…",
+      "updatedAt": "2026-12-05T19:43:27.666Z"
+    },
+    "lesson_11_sD": {
+      "hash": "1033bfa8ed18aa9e",
+      "bytes": 62636,
+      "voiceKey": "male_historian",
+      "badge": "Duke of Wellington’s Immediate L…",
+      "updatedAt": "2026-12-05T19:43:28.136Z"
+    },
+    "lesson_11_sE": {
+      "hash": "5aa7b88429a58fd3",
+      "bytes": 61388,
+      "voiceKey": "male_historian",
+      "badge": "Prussian Field Marshal Blücher’s…",
+      "updatedAt": "2026-12-05T19:43:28.550Z"
+    },
+    "lesson_12_sB": {
+      "hash": "9592245564e9365e",
+      "bytes": 70796,
+      "voiceKey": "male_historian",
+      "badge": "Lord Raglan’s Exact Written Four…",
+      "updatedAt": "2026-12-05T19:43:28.976Z"
+    },
+    "lesson_12_sE": {
+      "hash": "a14054bb413b8b33",
+      "bytes": 66380,
+      "voiceKey": "male_historian",
+      "badge": "Times Dispatch Calling for Inqui…",
+      "updatedAt": "2026-12-05T19:43:29.412Z"
+    },
+    "lesson_13_sC": {
+      "hash": "ae0b9cf5a843b6e1",
+      "bytes": 81836,
+      "voiceKey": "male_historian",
+      "badge": "British Army Bomb Disposal Offic…",
+      "updatedAt": "2026-12-05T19:43:29.861Z"
+    },
+    "lesson_13_sE": {
+      "hash": "37194d2241b08b02",
+      "bytes": 75212,
+      "voiceKey": "male_historian",
+      "badge": "British Mark IV Tank Engineer Re…",
+      "updatedAt": "2026-12-05T19:43:30.360Z"
+    },
+    "lesson_14_sE": {
+      "hash": "238e354046ae11bb",
+      "bytes": 74156,
+      "voiceKey": "male_historian",
+      "badge": "Embedded Journalist Criticism Du…",
+      "updatedAt": "2026-12-05T19:43:30.853Z"
+    },
+    "lesson_15_sC": {
+      "hash": "bf49e824fe706ad2",
+      "bytes": 71468,
+      "voiceKey": "male_historian",
+      "badge": "Field Marshal Haig’s Diary Defen…",
+      "updatedAt": "2026-12-05T19:43:31.465Z"
+    },
+    "lesson_16_sE": {
+      "hash": "6ee49d54f96a7b09",
+      "bytes": 70988,
+      "voiceKey": "male_historian",
+      "badge": "Sir John Chilcot’s Inquiry Verdi…",
+      "updatedAt": "2026-12-05T19:43:32.177Z"
+    },
+    "lesson_17_sC": {
+      "hash": "fe05c19d440f55a5",
+      "bytes": 82316,
+      "voiceKey": "male_historian",
+      "badge": "Poplar Council Air Raid Precauti…",
+      "updatedAt": "2026-12-05T19:43:32.659Z"
+    },
+    "lesson_17_sE": {
+      "hash": "5d4abd5acbccfa32",
+      "bytes": 63308,
+      "voiceKey": "male_historian",
+      "badge": "Wapping Boy \"Dead End Kids\" Resi…",
+      "updatedAt": "2026-12-05T19:43:33.088Z"
+    },
+    "lesson_18_sC": {
+      "hash": "6ffcf974d5e48452",
+      "bytes": 67052,
+      "voiceKey": "male_historian",
+      "badge": "Thirteen-Year-Old June Gaida Rem…",
+      "updatedAt": "2026-12-05T19:43:33.512Z"
+    },
+    "lesson_18_sE": {
+      "hash": "40d351c17c3b7d36",
+      "bytes": 115436,
+      "voiceKey": "male_historian",
+      "badge": "London County Council Bomb Damag…",
+      "updatedAt": "2026-12-05T19:43:34.030Z"
+    },
+    "lesson_19_sC": {
+      "hash": "4608373dd90f21ee",
+      "bytes": 78668,
+      "voiceKey": "male_historian",
+      "badge": "Daily Record Report on Bombed Ea…",
+      "updatedAt": "2026-12-05T19:43:34.494Z"
+    },
+    "lesson_19_sE": {
+      "hash": "64c4648e9dafb1c5",
+      "bytes": 81548,
+      "voiceKey": "male_historian",
+      "badge": "Mass Observation Diarist on Beth…",
+      "updatedAt": "2026-12-05T19:43:34.955Z"
+    },
+    "lesson_20_sC": {
+      "hash": "54d810536ccb304a",
+      "bytes": 85388,
+      "voiceKey": "male_historian",
+      "badge": "Ministry of Home Security Home I…",
+      "updatedAt": "2026-12-05T19:43:35.395Z"
+    },
+    "lesson_12_sD": {
+      "hash": "63053b65de9104b7",
+      "bytes": 81260,
+      "voiceKey": "female_historian",
+      "badge": "Trooper George Loy Smith Remembe…",
+      "updatedAt": "2026-12-05T19:43:36.461Z"
+    },
+    "lesson_13_sB": {
+      "hash": "661ba877d8cb8208",
+      "bytes": 60716,
+      "voiceKey": "female_historian",
+      "badge": "RAF Pilot Describes Channel Rada…",
+      "updatedAt": "2026-12-05T19:43:36.957Z"
+    },
+    "lesson_14_sB": {
+      "hash": "89e2f29183b9cb08",
+      "bytes": 73580,
+      "voiceKey": "female_historian",
+      "badge": "Munitions Worker Lilian Miles Re…",
+      "updatedAt": "2026-12-05T19:43:37.358Z"
+    },
+    "lesson_14_sD": {
+      "hash": "b9277785ac8b3736",
+      "bytes": 62540,
+      "voiceKey": "female_historian",
+      "badge": "Defence Regulation 27 (1914)",
+      "updatedAt": "2026-12-05T19:43:37.757Z"
+    },
+    "lesson_15_sB": {
+      "hash": "20c9924b32943c49",
+      "bytes": 70220,
+      "voiceKey": "female_historian",
+      "badge": "Sergeant Charles Bartram’s Lette…",
+      "updatedAt": "2026-12-05T19:43:38.220Z"
+    },
+    "lesson_15_sD": {
+      "hash": "198f6720d13c1ec3",
+      "bytes": 90860,
+      "voiceKey": "female_historian",
+      "badge": "Captain A.J. Insall on the Hawth…",
+      "updatedAt": "2026-12-05T19:43:38.756Z"
+    },
+    "lesson_15_sE": {
+      "hash": "f4c71ffb9229d67a",
+      "bytes": 70412,
+      "voiceKey": "female_historian",
+      "badge": "Accrington Mother Reads Pals Tel…",
+      "updatedAt": "2026-12-05T19:43:39.191Z"
+    },
+    "lesson_16_sB": {
+      "hash": "81ebbeb283717bf2",
+      "bytes": 81356,
+      "voiceKey": "female_historian",
+      "badge": "US-UK Briefing on GPS-Guided Pre…",
+      "updatedAt": "2026-12-05T19:43:39.737Z"
+    },
+    "lesson_21_sE": {
+      "hash": "00a0056797eae245",
+      "bytes": 70028,
+      "voiceKey": "female_historian",
+      "badge": "Queen Elizabeth’s Letter to Beth…",
+      "updatedAt": "2026-12-05T19:45:24.238Z"
+    },
+    "lesson_21_ep2_sA": {
+      "hash": "14de48bc7efdf73e",
+      "bytes": 41228,
+      "voiceKey": "female_historian",
+      "badge": "Ministry of Agriculture \"Dig for…",
+      "updatedAt": "2026-12-05T19:45:24.587Z"
+    },
+    "lesson_22_sB": {
+      "hash": "39876f10ffc53108",
+      "bytes": 84236,
+      "voiceKey": "female_historian",
+      "badge": "Mass Observation Report on Attit…",
+      "updatedAt": "2026-12-05T19:45:24.992Z"
+    },
+    "lesson_16_sD": {
+      "hash": "7558c06e2d7e1ba8",
+      "bytes": 78476,
+      "voiceKey": "female_historian",
+      "badge": "British Sergeant Patrol Testimon…",
+      "updatedAt": "2026-12-05T19:45:26.551Z"
+    },
+    "lesson_17_sB": {
+      "hash": "81074ea1c2670cc1",
+      "bytes": 73484,
+      "voiceKey": "female_historian",
+      "badge": "Evacuee Peggy Terry Recalls Arri…",
+      "updatedAt": "2026-12-05T19:45:26.909Z"
+    },
+    "lesson_18_sB": {
+      "hash": "f857b1c07a1bb4ef",
+      "bytes": 77132,
+      "voiceKey": "female_historian",
+      "badge": "Auxiliary Firefighter Len Reynol…",
+      "updatedAt": "2026-12-05T19:45:27.289Z"
+    },
+    "lesson_18_ep2_sA": {
+      "hash": "3e3550aacb69514e",
+      "bytes": 54092,
+      "voiceKey": "female_historian",
+      "badge": "Aerial V2 Devastation Survey Pho…",
+      "updatedAt": "2026-12-05T19:45:27.669Z"
+    },
+    "lesson_19_sB": {
+      "hash": "847bf49bd6bf429a",
+      "bytes": 89228,
+      "voiceKey": "female_historian",
+      "badge": "Ministry of Health Progress Repo…",
+      "updatedAt": "2026-12-05T19:45:28.089Z"
+    },
+    "lesson_19_ep2_sA": {
+      "hash": "d0528cf93e5feaf1",
+      "bytes": 78860,
+      "voiceKey": "female_historian",
+      "badge": "Daily Record Report on Bombed Ea…",
+      "updatedAt": "2026-12-05T19:45:28.537Z"
+    },
+    "lesson_20_sB": {
+      "hash": "17c43789ce5db724",
+      "bytes": 81356,
+      "voiceKey": "female_historian",
+      "badge": "Secret Woman Worker’s Diary on W…",
+      "updatedAt": "2026-12-05T19:45:29.006Z"
+    },
+    "lesson_20_ep2_sA": {
+      "hash": "fcbf1267d6ceeba9",
+      "bytes": 47756,
+      "voiceKey": "female_historian",
+      "badge": "Holland House Bombed Library Cal…",
+      "updatedAt": "2026-12-05T19:45:29.388Z"
+    }
+  }
+}

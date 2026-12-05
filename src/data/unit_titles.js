@@ -166,6 +166,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'gcse',
     board: 'Edexcel',
   },
+  warfare_british_society: {
+    paperPrefix: 'Paper 1',
+    title: 'Warfare and British society & London in WWII (c1250–Present)',
+    shortTitle: 'Warfare & British Society',
+    stage: 'gcse',
+    board: 'Edexcel',
+  },
   anglo_saxon_norman: {
     paperPrefix: 'Paper 2',
     title: 'Anglo-Saxon & Norman England (c. 1060–1088)',
@@ -212,6 +219,13 @@ export const UNIT_TITLE_REGISTRY = {
     paperPrefix: 'Paper 2',
     title: 'Conflict in the Middle East (1945–1995)',
     shortTitle: 'Conflict in the Middle East',
+    stage: 'gcse',
+    board: 'Edexcel',
+  },
+  russia_soviet_union: {
+    paperPrefix: 'Paper 3',
+    title: 'Russia & Soviet Union (1917–1941)',
+    shortTitle: 'Russia & Soviet Union',
     stage: 'gcse',
     board: 'Edexcel',
   },

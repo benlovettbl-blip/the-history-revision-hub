@@ -1,0 +1,560 @@
+{
+  "unit_id": "warfare_british_society",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 1 Option 12: Warfare and British society, c1250–present and London and the Second World War, 1939–45 (1HI0/12).",
+    "disciplinary_threads": "Section A Historic Environment (16 marks: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up Investigation [4m]) + Section B Thematic Study (36 marks: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5 OR Q6 Evaluative Judgement [16m + 4 SPaG]).",
+    "non_specialist_summary": "Option 12 pairs an eight-hundred-year thematic sweep (Medieval, Early Modern, Industrial, Modern) with a detailed Historic Environment study of wartime London (1939–45). Anchor teaching around five recurring thematic lenses—weaponry and technology, command and tactics, recruitment and training, logistics and transport, and civilian experience and reporting—while training students on KT 5.2 local versus national wartime sources for Section A."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT1.1 The nature of warfare: composition of the army (infantry, archer, mounted knight); link between social structure and army command; strategy, tactics and combat (longbow, schiltrons, gunpowder, cannon); decline of the mounted knight. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?",
+      "hinge_guidance": "Combat changed sharply as longbows, schiltrons, and cannon cut cavalry ratios from one-quarter to roughly one-tenth, though feudal social hierarchy still kept noble lords in command.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1250–c1500 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1250–c1500 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Pitched battles like Crécy or Falkirk were actually far rarer than months spent besieging fortified towns and castles. Class Discussion: Why would medieval kings spend far more gold starving out stone towns than risking a single day in open battle?",
+        "Source B": "Froissart interviewed noble veterans across Europe, though he wrote mainly to celebrate aristocratic chivalry. Class Discussion: If Froissart admired aristocratic knights above all others, why makes his praise of lowly longbowmen especially persuasive?",
+        "Source C": "Blacksmiths produced hundreds of thousands of iron arrowheads in royal forests and London workshops ahead of French campaigns. Class Discussion: What can a metal arrowhead tell us that written chronicles like Froissart cannot—and what can it still not prove on its own?",
+        "Source D": "When dense infantry kept calm and refused to panic, medieval knights rarely broke their formation from the front. Class Discussion: How did keeping tight formation in a schiltron protect ordinary foot soldiers—and what made it deadly if archers arrived?",
+        "Source E": "Financial exchequer rolls avoid chroniclers’ exaggerations because clerks tallied every penny spent on royal munitions. Class Discussion: Why did kings often know more about early cannon than battle chroniclers wrote down?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT1.2 The experience of war: recruitment and training of combatants in the medieval feudal army; impact of war on civilians (including feudal duties and army plunder on civilian lives). (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?",
+      "hinge_guidance": "While border villagers lost livestock and coastal towns were raided, armourers, bowyers, merchant shippers, and lucky soldiers profited from royal orders and ransoms.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1250–c1500 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1250–c1500 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Town walls also obliged citizens to serve in nightly gate watches and pay murage taxes on market carts. Class Discussion: Why would living inside town walls like Caernarfon feel very different depending on whether you were a Welsh villager or an English settler?",
+        "Source B": "Repeat proclamations by Richard II and Henry V show villagers often preferred football and needed legal pressure to keep practising. Class Discussion: Why did Edward III have to pass this law repeatedly if English peasants truly loved shooting bows?",
+        "Source C": "Parliament repeatedly tried to limit corrupt purveyors who kept the best livestock for themselves. Class Discussion: Could farmers simply refuse royal purveyors who knocked on their barn doors with the king’s warrant?",
+        "Source D": "St Albans lay close to Watling Street, giving monks firsthand contact with passing knights and royal baggage trains. Class Discussion: Why were monastic illustrators so fascinated by knights’ armour while rarely drawing ordinary peasant bowmen?",
+        "Source E": "Notice Gray described burning cities casually as normal warfare rather than a rare atrocity. Class Discussion: How do medieval laws of chivalry sit alongside burning civilian windmills and starving French villagers?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT1.3 Case study: The Battle of Falkirk (1298): reasons for its outcome; the roles of William Wallace and Edward I. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?",
+      "hinge_guidance": "Victory resulted from Edward’s three-to-one size advantage, Scottish cavalry desertion, and his combined use of Welsh longbowmen with cavalry to smash Wallace’s static schiltrons.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 22 July 1298 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 22 July 1298 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Guisborough praised Edward I warmly, yet his sequence matches Scottish accounts of how the schiltrons failed. Class Discussion: Why did Walter of Guisborough emphasise Edward’s control at midday rather than the knights’ disobedience at morning?",
+        "Source B": "No genuine contemporary portrait or suit of armour belonging to William Wallace survives. Class Discussion: How can a Victorian statue still be useful evidence for historians—just not about 1298 armour?",
+        "Source C": "Even Wallace’s harsher critics accepted that poor Scottish noble support left his infantry outnumbered 15,000 to 6,000. Class Discussion: How might an English knight at Falkirk explain the Scottish horsemen’s flight differently from John of Fordun?",
+        "Source D": "Although surviving staves come from Tudor shipwrecks, longbow design changed very little between 1298 and 1545. Class Discussion: Why is examining a Tudor bow still valid for 1298 when studying bow mechanics—and where must historians stay cautious?",
+        "Source E": "Conquered in the 1280s, Welsh valleys quickly became England’s richest recruiting ground for expert longbowmen. Class Discussion: Why is a medieval army pay roll often trusted more than battlefield death estimates written by monks?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT1.4 Case study: The Battle of Agincourt (1415): reasons for its outcome; Henry V. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?",
+      "hinge_guidance": "Over 6,000 French died against barely 400 English because Henry combined muddy funnel terrain, wooden stakes, rapid longbows, and strict unity against divided French arrogance.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 25 October 1415 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 25 October 1415 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Medieval artists squeezed battle scenes tightly onto small parchment pages rather than painting accurate scale maps. Class Discussion: Why did medieval illustrators keep knights visually larger than archers even when archers outnumbered nobles six to one?",
+        "Source B": "English chronicler the Gesta Henrici Quinti independently agrees that French troops piled onto fallen men in the mud. Class Discussion: When an English priest and a former French soldier describe the exact same mud pile-up, how does that help historians?",
+        "Source C": "Archaeological metalwork surveys at Azincourt continue searching for exact battle-line positions and bodkin arrow debris. Class Discussion: What key parts of a medieval battlefield stay visible 600 years later, and what disappears forever?",
+        "Source D": "The chaplain wrote partly to defend Henry’s reputation across Europe, stressing that French threats forced the order. Class Discussion: Why did English soldiers themselves hesitate at first to obey Henry’s order to kill captured French lords?",
+        "Source E": "Contemporary eyewitnesses say Henry actually reminded troops briefly that his cause was just and asked them to fight steadily. Class Discussion: Why has Shakespeare’s fictional speech shaped public memory of Agincourt far more than real medieval chronicles?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT2.1 The nature of warfare: continuity and change in composition (musketeer, pikemen, dragoons, cavalry); development of a standing army; impact of developments in weaponry (new muskets and pistols). (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How far did early modern weaponry and a standing army transform English warfare by 1700?",
+      "hinge_guidance": "Longbows and pikes gave way completely to flintlock muskets, bayonets, and a permanent standing army, though noble birth still dominated high officer commissions and cavalry kept vital shock roles.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1500–c1700 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1500–c1700 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How far did early modern weaponry and a standing army transform English warfare by 1700?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Despite lighter carriages, heavy seventeen-century guns still moved slower than walking infantry down muddy English lanes. Class Discussion: Why did artillery still kill far fewer battle soldiers in 1645 than muskets, pikes, and cavalry swords?",
+        "Source B": "Traditionalists like Sir John Smythe argued bitterly against Barwick, claiming bows shot five times faster and worked in rain. Class Discussion: If Sir John Smythe was right that bows shot faster and kept dry in rain, why did Privy Councillors still back Barwick by 1595?",
+        "Source C": "Critics in Parliament feared paid royal soldiers might turn tyrannical like Cromwell’s Major-Generals, capping early standing forces tightly. Class Discussion: Why did English MPs worry deeply about a king keeping a paid army during peacetime?",
+        "Source D": "Thick oiled leather buff coats turned glancing sword cuts comfortably without crippling horsemen under iron weight. Class Discussion: Why do historians still use reconstructed equipment trials alongside written drill books like Jacob de Gheyn’s?",
+        "Source E": "Britain fought the 1704 Battle of Blenheim without a single company of pikemen remaining in line. Class Discussion: How did removing separate pikemen make generals’ battle formations much simpler and deadlier?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT2.2 The experience of war: recruitment and training of combatants (including the New Model Army). (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why was the New Model Army created, and how did it change recruitment and training?",
+      "hinge_guidance": "Even after Cromwell’s death and 1660 disbandment, the New Model Army set the template for national funding, red uniforms, formal drill, and disciplined regular regiments.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1500–c1700 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1500–c1700 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why was the New Model Army created, and how did it change recruitment and training?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Colonel Thomas Rainsborough told the Putney meeting that \"the poorest he that is in England hath a life to live as the greatest he.\" Class Discussion: Why did noble MPs fear an armed army of literate tradesmen printing political manifestos like Source A?",
+        "Source B": "Despite this bold letter, senior generals like Fairfax and Cromwell himself mostly came from landed gentry rather than landless labourers. Class Discussion: Why did Cromwell quickly abandon promotion from the ranks once King Charles II returned to the throne in 1660?",
+        "Source C": "Soldiers buttoned the thin sixteen-page pamphlet safely inside their red wool coats next to their chest. Class Discussion: Did Puritan zeal help win battles—or did regular 8d-a-day cash wages matter more in preventing looting?",
+        "Source D": "Consistent parliamentary taxation let Fairfax pay men in cash so they actually bought bread instead of stealing sheep. Class Discussion: What would happen to Source D’s strict laws if Westminster’s money dried up for three months—as occurred in 1647?",
+        "Source E": "Even in the New Model Army itself, almost half of the initial infantry had to be raised through county conscription quotas before volunteering grew. Class Discussion: Why did cavalry regiments attract plenty of willing volunteers while infantry foot regiments still relied on county pressing?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT2.3 The experience of war: impact of war on civilians (including recruitment and requisitioning). (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?",
+      "hinge_guidance": "After the Civil Wars ended, battles moved back overseas to Ireland and Flanders; the 1689 Bill of Rights curbed forced billeting in homes, leaving high national taxes as civilians’ main burden.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1500–c1700 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1500–c1700 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?",
+      "safeguarding_impartiality": "Teach English Civil War sieges, plunder, and civilian deaths (~3.7% population toll) with factual clarity; distinguish disciplined Parliamentary requisitioning under assessment from local suffering and Clubmen neutralism.",
+      "source_context": {
+        "Source A": "Notice St Paul’s still lacked its modern dome (rebuilt after 1666) while 1643 trenches stretched across outlying fields. Class Discussion: Why did King Charles I fail to win the Civil War once London citizens dug fortifications around the capital in 1643?",
+        "Source B": "Initially tolerating Clubmen, Fairfax eventually dispersed armed Dorset Clubmen at Hambledon Hill so they could not block his supply lines. Class Discussion: Why did ordinary villagers hold out till 1645 before rising against soldiers, and why did they quickly stop after Naseby?",
+        "Source C": "Parliamentarians levied an enormous £14,000 fine on surviving Colchester townsfolk after surrender, ruining cloth merchants for decades. Class Discussion: How do civilian siege diaries balance military maps of trench lines like Source C in Colchester?",
+        "Source D": "Taxes, deaths, and free quarter left deep bitterness across both Royalist and neutral towns when Parliament ordered execution on 30 January 1649. Class Discussion: How did the execution of Charles I make future MPs even more determined never to tolerate a king’s unchecked military taxes?",
+        "Source E": "Even though launched as an \"emergency\" wartime tax in 1643, governments kept the Excise permanently after 1660. Class Discussion: Why is an emergency war tax like the 1643 Excise so rarely abolished once peace returns?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT2.4 Case study: The Battle of Naseby (1645): reasons for its outcome; Oliver Cromwell. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?",
+      "hinge_guidance": "Around 1,000 Royalists died and 5,000 foot veterans were captured alongside Charles I’s private letters (\"The King’s Cabinet Opened\"), destroying his last strong field army and turning public opinion against him.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 14 June 1645 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 14 June 1645 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Parliament printed Charles’s Naseby letters rapidly in London pamphlets sold as The King’s Cabinet Opened in July 1645. Class Discussion: Why did seventeenth-century leaders rely on handwritten courier letters—and what made carrying royal cabinets into battle so risky?",
+        "Source B": "Notice Walker naturally emphasises Royalist infantry bravery before blaming lack of cavalry cover for their collapse. Class Discussion: Why is Walker’s Royalist account actually strong proof of how decisive Cromwell’s flank attack was?",
+        "Source C": "When Charles wanted to lead his own final reserve forward to save his footmen at Naseby, Scottish nobleman Lord Carnwath grabbed the King’s bridle and dragged him clear to safety. Class Discussion: What changed about Charles’s military leadership once Rupert’s horsemen rode away off the hill?",
+        "Source D": "Ironically, Westminster Commons secretly deleted Cromwell’s plea defending religious toleration for his soldiers before printing the letter! Class Discussion: Why did cautious London MPs edit out Cromwell’s paragraph asking Parliament to respect soldiers’ religious freedom?",
+        "Source E": "Chaplain Sprigge gathered firsthand battlefield battle plans and interviews straight from New Model colonels after victory. Class Discussion: Could Oliver Cromwell have won Naseby if Fairfax’s centre infantry had broken before Ironsides wheeled around?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT3.1 The nature of warfare: continuity and change in army composition (decline of the cavalry); rifles and bullets, field guns and heavy artillery; impact of industrialisation (steam-powered transport and mass production of weapons). (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?",
+      "hinge_guidance": "Although cavalry lasted in small numbers for reconnaissance and colonial charges, longer-range Minié rifles, breech-loaders, heavy artillery, and Maxim machine guns caused the decline of the cavalry as battle winners.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1700–c1900 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1700–c1900 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice some senior British generals in 1900 still distrusted machine guns as ungentlemanly, keeping just two guns per infantry battalion until 1914. Class Discussion: Why did aristocratic Victorian officers resist giving infantry battalions dozens of Maxim machine guns despite clear battlefield proof?",
+        "Source B": "Notice that at Balaclava the 93rd Highlanders stayed in line rather than forming square because Russian cavalry broke early under long-range Minié fire. Class Discussion: Why did two ranks of soldiers standing in line seem daring in 1854 compared with Duke of Wellington’s tactics in 1815?",
+        "Source C": "Britain’s War Office later created dedicated supply and transport branches so civilian railways did not have to rescue starving soldiers mid-siege. Class Discussion: How did telegraph wires and steam railways create a double edge for nineteenth-century generals far from London?",
+        "Source D": "Machines copied American \"interchangeable parts\" jigs, meaning a broken lock from one Enfield rifle swapped straight onto another in seconds. Class Discussion: Why would interchangeable mass-produced gun parts save lives during long imperial campaigns months away from Britain?",
+        "Source E": "Britain finally scrapped bright red field uniforms in favour of dusty brownish-green khaki after heavy 1899 losses. Class Discussion: Why did it take shock defeats in 1899 before traditional British officers gave up bright scarlet coats in battle?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT3.2 The experience of war: recruitment and training (Cardwell’s army reforms and professionalisation); impact on civilians (recruitment and requisitioning); impact on popular attitudes of newspaper reporting and photography in the Crimean and Boer Wars. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?",
+      "hinge_guidance": "Mass-market penny papers like the Daily Mail first stoked loud pro-war jingoism over Mafeking’s relief (1900), yet Emily Hobhouse’s stark camp testimonies and photos horrified voters over 28,000 dead Boer civilians.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1700–c1900 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1700–c1900 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice fast portable cameras meant generals could no longer hide messy front-line realities as easily once correspondents reached combat zones. Class Discussion: Why did war correspondents in 1900 often need army military passes—unlike W.H. Russell wandering almost unrestricted in 1854?",
+        "Source B": "Official Army Commander Lord Raglan bitterly complained Russell revealed vital military weakness directly to Russian intelligence. Class Discussion: Should war journalists report military muddles freely in wartime, or does press censorship protect lives on active service?",
+        "Source C": "Angry Conservative peers blocked Cardwell’s Bill in the House of Lords until Prime Minister Gladstone abolished purchase directly via Queen Victoria’s Royal Warrant. Class Discussion: Why did noble Lords fight so furiously to keep paying thousands of pounds for army officer ranks in 1871?",
+        "Source D": "Horrified Opposition leader Sir Henry Campbell-Bannerman asked \"when is a war not a war?\"—and condemned \"methods of barbarism.\" Class Discussion: How did the rise of mass newspapers help BOTH pro-war jingoism AND campaigns like Emily Hobhouse’s?",
+        "Source E": "Notice how mass army medical records accidentally created one of Victorian Britain’s starkest poverty surveys. Class Discussion: Why did failing physical checks among Boer War volunteers worry politicians far more than charitable reports from Whitechapel ever had?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT3.3 Case study: The Battle of Waterloo (1815): reasons for its outcome; the Duke of Wellington. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?",
+      "hinge_guidance": "Wellington’s reverse-slope tactics and calm stamina held Napoleon off long enough for Blücher’s 48,000 Prussians to trap the French—ending Napoleon’s rule at the price of ~50,000 casualties.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 18 June 1815 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 18 June 1815 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how kneeling front ranks kept bayonets angled upward at horse chests while rear men maintained continuous musket volleys over their heads. Class Discussion: What could break a hollow British infantry square at Waterloo—and why did French gunners struggle to hit them cleanly?",
+        "Source B": "Notice soldiers standing inside squares smelled choking black-powder smoke and heard bullets pinging on steel helmets without seeing outside the smoke wall. Class Discussion: Why did waiting until French riders reached thirty paces before firing make square volleys far deadlier?",
+        "Source C": "Over 33,000 French soldiers under Marshal Grouchy marched fruitlessly twenty miles away chasing a Prussian decoy corps while Waterloo hung in the balance. Class Discussion: Who made the bigger mistake on 18 June 1815—Napoleon delaying start till 11:30am or Marshal Ney charging without infantry?",
+        "Source D": "In private letters right after Waterloo, Wellington wept openly reading casualty lists of faithful aides and officers. Class Discussion: How does Wellington’s honest private tone in Source D compare with boasting victory headlines printed in London papers days later?",
+        "Source E": "Roughly two-thirds of Wellington’s own \"British\" force were actually Dutch, Belgian, Nassau, and German allied soldiers fighting side by side. Class Discussion: Why have older British textbooks often forgotten the decisive roles of Belgian, Dutch, German, and Prussian allies at Waterloo?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT3.4 Case study: The Battle of Balaclava (1854): reasons for its outcome; Lord Raglan. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?",
+      "hinge_guidance": "Tactically Balaclava was a bloody stalemate—Allies saved Balaclava docks, yet Russia kept Causeway Heights and guns—exposing how purchased commissions and poor orders caused tragic loss.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 25 October 1854 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 25 October 1854 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?",
+      "safeguarding_impartiality": "Approach the Charge of the Light Brigade calmly through historical evidence: avoid romanticised Victorian verse alone and focus on command confusion, terrain, and eyewitness reporting.",
+      "source_context": {
+        "Source A": "Notice how keeping Balaclava harbour open mattered vitally, yet Russia holding the heights crippled Britain’s winter transport until Peto laid railway tracks. Class Discussion: Why is an eyewitness artist drawing winter suffering at Balaclava docks valuable evidence alongside heroic battle paintings?",
+        "Source B": "French commander General Pierre Bosquet famously muttered as he watched British riders gallop off: \"It is magnificent, but it is not war; it is madness.\" Class Discussion: Who carried more blame for misreading Source B: Raglan for writing loosely, Nolan for snapping angrily, or Lucan for refusing to clarify?",
+        "Source C": "Remarkably, Cardigan rode all the way into the far Russian battery unscathed before riding straight back to dine aboard his private luxury yacht in Balaclava harbour. Class Discussion: Did Cardigan show admirable class bravery leading the charge—or reckless neglect riding straight back without rallying survivors?",
+        "Source D": "Because Alfred Tennyson’s poem and Russell’s columns focused heavily on the tragic Light Brigade, public memory often forgets two brilliant earlier British victories that same morning. Class Discussion: Why do dramatic military blunders often linger longer in national memory than calm defensive successes?",
+        "Source E": "Unlike the Duke of Wellington’s tightly controlled press notes in 1815, Crimean journalists publicly cross-examined living generals in print. Class Discussion: Why did blaming generals instead of blaming common soldiers mark a major shift in Victorian attitudes toward ordinary troops?"
+      }
+    },
+    "lesson_13": {
+      "curriculum_link": "KT4.1 The nature of warfare: continuity and change in army composition (logistics corps, specialised bomb disposal units); machine guns, tanks, chemical and nuclear weapons, radar, aircraft; computerised high-tech warfare; motor and air transport and aerial support; dealing with guerrilla warfare in the twenty-first century. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?",
+      "hinge_guidance": "Dealing with guerrilla warfare in the twenty-first century proved hard because insurgents blended into crowded civilians without uniforms, planted cheap homemade IEDs, and used internet propaganda.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1900–present examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1900–present using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice Britain independently tested its own atomic bomb in 1952 and hydrogen bomb in 1957 to maintain strategic deterrence. Class Discussion: If nuclear weapons stopped another world war between superpowers since 1945, why didn’t they stop conventional wars like Iraq or Afghanistan?",
+        "Source B": "Notice how radar combined with the Dowding System’s telephone rooms and WAAF plotters turned technology into winning tactical speed. Class Discussion: Why is early warning radar useless unless backed up by fast human communications and airfield control rooms?",
+        "Source C": "British Royal Logistic Corps and Royal Engineer teams defused thousands of deadly devices using remote tracked Wheelbarrow robots. Class Discussion: How do bomb disposal units prove army composition grew more skilled and life-saving rather than just deadlier since 1900?",
+        "Source D": "Keep in mind motorised columns still consumed enormous petrol tankers, stopping whole spearheads whenever fuel trucks fell behind. Class Discussion: Why did supplying D-Day’s petrol pipelines and trucks matter just as much as tanks and landing craft?",
+        "Source E": "It took another twenty years of engine improvements before fast WWII tanks swept dynamically across desert and European plains. Class Discussion: Why do brand-new military inventions like early cannon (1320s), early matchlocks (1500s), and early tanks (1916) almost always suffer embarrassing teething troubles first?"
+      }
+    },
+    "lesson_14": {
+      "curriculum_link": "KT4.2 The experience of war: conscription, national service, recruitment of women, development of a professional army; impact on civilians (recruitment, Home Front WWI/WWII, fear of nuclear war post-1945); attitudes to Conscientious Objectors; influence of war reporting (casualties); censorship and propaganda. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?",
+      "hinge_guidance": "In WWI and WWII heavy censorship and Ministry of Information propaganda kept morale firm; since 1960s television and live digital reporting, instant casualty images sparked increased concern for casualties and massive protests like 2003 Iraq.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1900–present examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to c1900–present using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?",
+      "safeguarding_impartiality": "Approach twentieth-century Total War, civilian casualties, and Conscientious Objectors with solemn balance; present tribunal debates neutrally under statutory impartiality duties without asking pupils to roleplay shaming tribunals.",
+      "source_context": {
+        "Source A": "Notice conditions in Dyce’s freezing canvas tents caused pneumonia deaths in September 1916, sparking an immediate House of Commons outcry. Class Discussion: Why did the government feel forced to lock up peaceful objectors in visible quarry gangs during 1916?",
+        "Source B": "When peace returned in 1918, Restoration of Pre-War Practices laws forced most women quickly out of engineering jobs so returning men reclaimed desks. Class Discussion: Did WWI munitions service permanently transform women’s workplace equality—or merely open doors temporarily?",
+        "Source C": "Mocked darkly by satire cartoons and peace songs, Protect and Survive pushed tens of thousands directly into 1980s CND nuclear disarmament marches. Class Discussion: How did Cold War \"fear of nuclear war\" differ from the real bombs dropped during the 1940–45 London Blitz?",
+        "Source D": "DORA also introduced British Summer Time, pub opening curfews, and state control over docks and railways nationwide. Class Discussion: Why did people in 1914 accept sweeping DORA interference in daily freedom far more easily than in earlier centuries?",
+        "Source E": "Notice how Wootton Bassett town citizens silently lined streets honouring every fallen soldier repatriated by RAF Brize Norton flights after 2007. Class Discussion: Can democratic governments still keep military secrets cleanly in the smartphone era, or has live war reporting transformed politics for good?"
+      }
+    },
+    "lesson_15": {
+      "curriculum_link": "KT4.3 Case study: The Western Front during the First World War and the Battle of the Somme (1916): nature of trench warfare and war of attrition; causes of outcome of the Somme; role of General Haig. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?",
+      "hinge_guidance": "Local mourning over wiped-out Pals streets ended regional town battalions forever, cinema crowds wept watching The Battle of the Somme documentary, and hard Somme lessons underpinned Britain’s decisive 1918 combined-arms victory.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing July–Nov 1916 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to July–Nov 1916 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?",
+      "safeguarding_impartiality": "Teach the Battle of the Somme (1916) and Pals Battalion community losses with solemn dignity—avoid gratuitous medical gore and balance Haig historiography fairly.",
+      "source_context": {
+        "Source A": "Ironically, tearing up ground with millions of British shells destroyed the very farmland needed to support rapid tanks and supply wagons. Class Discussion: Why did heavy preliminary bombardments often create bigger physical obstacles for attacking troops than for sheltered defenders?",
+        "Source B": "Notice how rigid orders told green soldiers carrying 66lb packs to walk smoothly in alignment rather than running from shell hole to shell hole. Class Discussion: Why did British commanders force Pals battalions to walk steadily at parade pace on 1 July instead of rushing from crater to crater?",
+        "Source C": "German Crown Prince Rupprecht privately called the Somme \"the muddy grave of the German field army,\" confirming Haig’s attrition hit Germany very hard. Class Discussion: Does saving Verdun and bleeding Germany’s army excuse prolonging muddy November attacks—or does 420,000 British losses still outweigh it?",
+        "Source D": "Cinematographer Geoffrey Malins cranked his wooden movie camera directly opposite Hawthorn Ridge, creating one of war cinema’s most haunting authentic clips. Class Discussion: How could tiny coordination choices—like ten minutes between mine explosion and whistle—decide thousands of lives?",
+        "Source E": "In Accrington, 235 Pals died and 350 were wounded within barely twenty minutes at Serre, ending local street battalions for good. Class Discussion: Why did the War Office never recruit hometown street \"Pals\" units together again after July 1916?"
+      }
+    },
+    "lesson_16": {
+      "curriculum_link": "KT4.4 Case study: The Iraq War (2003): reasons for its outcome; use of high-tech weaponry and surveillance techniques. (Edexcel Paper 1 Option 12 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?",
+      "hinge_guidance": "High-tech weaponry and surveillance swiftly defeated Saddam’s conventional forces in three weeks, yet lacking post-war reconstruction and anti-IED protection dragged Britain into costly urban insurgency and scarred public trust.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing March–May 2003+ examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to March–May 2003+ using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying solely on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 needs specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?",
+      "safeguarding_impartiality": "Handle the 2003 Iraq War, 15 February 2003 Hyde Park protests, roadside IED injuries, and the 2016 Chilcot Inquiry with strict political impartiality, evaluating primary evidence cleanly.",
+      "source_context": {
+        "Source A": "Despite Britain’s largest demonstration in history, Tony Blair won House of Commons backing for Operation Telic one month later. Class Discussion: Why couldn’t over a million marchers in London stop Parliament voting for war in March 2003—yet why did that protest still shape future Prime Ministers?",
+        "Source B": "Notice official military press briefings naturally praised pinpoint precision and low friendly casualties while playing down tragic civilian strikes. Class Discussion: How do military headquarters press briefings during active combat influence newspaper headlines—and why must historians read them sceptically?",
+        "Source C": "Alongside robots, fierce parliamentary and press pressure forced Britain to replace light Snatch Land Rovers with heavy Mastiff mine-protected trucks. Class Discussion: Why did adapting against hidden roadside bombs take costly years despite having stealth planes and GPS satellites?",
+        "Source D": "By 2007, British patrols abandoned inner Basra city bases to concentrate inside protected Basra Airport before leaving in 2009. Class Discussion: Why did British troops swap helmets for soft berets on entering Basra in April 2003—and why didn’t that peaceful tactic last?",
+        "Source E": "Notice Chilcot found intelligence claims about Iraq’s WMDs were presented with false certainty despite diplomatic options still open in March 2003. Class Discussion: Why should GCSE students distinguish carefully between the 2003 conventional invasion phase and the 2003–09 post-war occupation phase?"
+      }
+    },
+    "lesson_17": {
+      "curriculum_link": "KT5.1 Context of London in the Second World War (role in national government, significance as a target, importance as a port and industrial centre, accessibility for German bombers); preparations in 1939 and ongoing measures (evacuation, Anderson shelters, gas masks). (Edexcel Paper 1 Option 12 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "Why was London a prime target in 1939, and how well did Britain prepare citizens?",
+      "hinge_guidance": "While 1939 blackouts, barrage balloons, Anderson shelters, and ARP fire squads laid solid foundations, returned evacuees and thin mortar-brick street shelters left poor East End families badly exposed.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1939–1940 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 1939–1940 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, websites, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. LCC Bomb Damage Maps, Stepney/Poplar ARP Minutes, Mass Observation Archive, TNA HO 207)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: Why was London a prime target in 1939, and how well did Britain prepare citizens?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice schools practised daily gas drills and carried small cardboard shoulder boxes everywhere alongside identity cards. Class Discussion: Why did pre-war British planners obsess over gas masks far more than building concrete underground shelters?",
+        "Source B": "Cruel \"cattle-market\" host pickings prompted many homesick Londoners to catch trains back home during the 1939–40 Phoney War. Class Discussion: What local village or school records could you check alongside Source B to find out whether splitting siblings happened commonly?",
+        "Source C": "Notice local council files reveal sharp neighbourhood variations across London boroughs that national Ministry speeches overlooked. Class Discussion: How did groundwater flooding in Poplar explain why East Enders pushed furiously into Underground stations once bombing began?",
+        "Source D": "Government later organised secondary \"trickle evacuations\" once real autumn 1940 Blitz bombings started. Class Discussion: Why didn’t Churchill’s government pass a law simply forbidding parents from bringing children home?",
+        "Source E": "Notice American journalist Mollie Panter-Downes documented the Duggan family and Shamus O’Brien’s Wapping \"Dead End Kids\" vividly in her wartime dispatches. Class Discussion: Look at Paper 1 Q2(b): which specific detail in Source E would you follow up, and which local archival source could verify it?"
+      }
+    },
+    "lesson_18": {
+      "curriculum_link": "KT5.2 Nature of attacks on London; attacks on the docks and industries of the East End (Black Saturday 7 September 1940, V2 attack on Deptford 1944); types of bomb used in 1940–41 and 1944–45, scale of attack and extent of devastation (problems dealing with incendiaries and V1 and V2 rockets). (Edexcel Paper 1 Option 12 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)?",
+      "hinge_guidance": "Between Sept 1940 and March 1945, attacks killed ~30,000 Londoners, badly wounded 50,000+, destroyed or damaged over a million Greater London buildings—especially in Stepney, Poplar, Bermondsey, and the City.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1940–1945 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 1940–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, websites, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. LCC Bomb Damage Maps, Stepney/Poplar ARP Minutes, Mass Observation Archive, TNA HO 207)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice officials withheld exact London street names in wartime papers until 1945 lest German artillery intelligence adjust V2 firing coordinates. Class Discussion: Why did Churchill’s government insist London newspapers keep silent initially about where V2 rockets actually landed?",
+        "Source B": "Low-paid pre-war AFS volunteers mocked early as \"dartboard slackers\" won deep respect nationwide on Black Saturday. Class Discussion: What local council or fire-brigade records could confirm Reynolds’s account of water-pressure loss on 7 September 1940?",
+        "Source C": "Notice the textbook notes 168 died at Deptford Woolworths on 25 November 1944—the deadliest single V2 incident of the entire war. Class Discussion: If studying the Deptford V2 disaster, what follow-up question could you ask about emergency response—and what local archive would answer it?",
+        "Source D": "Always contrast comforting Ministry of Information shots with private borough complaints and Mass Observation diaries. Class Discussion: Spot how Source D and Source A differ in tone—why would the government release Source D freely in 1940 while keeping Source A secret till 1945?",
+        "Source E": "Notice London County Council Bomb Damage Maps colour-coded every single street building from black (\"total destruction\") to yellow (\"minor blast\"). Class Discussion: Why might V2 rockets cause terrifying panic despite numbering only 517 hits compared with ~30,000 conventional high-explosive bombs?"
+      }
+    },
+    "lesson_19": {
+      "curriculum_link": "KT5.3a Impact of the Blitz on civilian life in London: air-raid precautions (underground stations and ‘Mickey’s shelter’); the impact of the South Hallsville School (1940) and Bethnal Green (1943) disasters. (Edexcel Paper 1 Option 12 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?",
+      "hinge_guidance": "Pressure from Mickey’s Shelter and Tube sit-ins plus shocks at South Hallsville and Bethnal Green forced ministers Herbert Morrison and Ellen Wilkinson to fund deep shelters, bunks, warm Rest Centres, and steel stair barriers.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1940–1943 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 1940–1943 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, websites, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. LCC Bomb Damage Maps, Stepney/Poplar ARP Minutes, Mass Observation Archive, TNA HO 207)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?",
+      "safeguarding_impartiality": "Teach South Hallsville School (10 Sept 1940) and the Bethnal Green Tube disaster (3 March 1943, 173 dead) with solemn dignity and historical care; focus on official safety responses and class inequality rather than sensationalising panic.",
+      "source_context": {
+        "Source A": "Notice the bronze \"Stairway to Heaven\" memorial now stands directly above Bethnal Green Gardens remembering all 173 victims. Class Discussion: Why did Bethnal Green survivors blame poorly lit blackout steps and rocket batteries when the government inquiry initially stayed secret till 1945?",
+        "Source B": "Notice Lord Horder’s official medical report echoed Source B’s alarms, pushing Whitehall toward immediate shelter funding. Class Discussion: How do internal Ministry inspection files like Source B compare with happy wartime BBC newsreels?",
+        "Source C": "By hiding dead figures while highlighting heroic doctors saving two tiny babies, papers steered public attention toward hope. Class Discussion: Look at Paper 1 Q2(b): what specific detail in Source C would you follow up, and which non-newspaper record could prove the true death count?",
+        "Source D": "Women’s Voluntary Service volunteers ran crucial hot food vans round Stepney, Tube stops, and Rest Centres for bombed-out Londoners. Class Discussion: Why did middle-class WVS canteens help calm anger among poor East End families after South Hallsville?",
+        "Source E": "Remember Mass Observation sent ordinary undercover volunteer observers around queues, pubs, and shelters to give ministers unfiltered feedback on real morale. Class Discussion: Why is a Mass Observation report like Source E uniquely useful compared with BOTH official council records AND commercial newspapers?"
+      }
+    },
+    "lesson_20": {
+      "curriculum_link": "KT5.3b Impact of the Blitz on civilian life in London: continuance of leisure activities in London (including dancehalls and theatre); scale of disruption to daily life and work and government concerns about morale. (Edexcel Paper 1 Option 12 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "How far did London carry on work and leisure normally, and was morale really fragile?",
+      "hinge_guidance": "Though Londoners never broke into mass surrender as pre-war fears predicted, Home Intelligence and Mass Observation reports showed real morale cracks: exhaustion, bitter anger at poor East End shelters, black-market buying, and blackout looting.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1939–1945 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 1939–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, websites, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. LCC Bomb Damage Maps, Stepney/Poplar ARP Minutes, Mass Observation Archive, TNA HO 207)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How far did London carry on work and leisure normally, and was morale really fragile?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Think about class geography too: leafy Kensington suffered far fewer incendiary storms than crowded East End dock streets. Class Discussion: Why did 1940 picture editors print calm Kensington library photos far more eagerly than weeping families outside South Hallsville?",
+        "Source B": "Notice how personal accounts collected later still preserve telling physical details like walking over Southwark Bridge when London Bridge closed. Class Discussion: What local transport or council archive could verify which Tube stations and Thames bridges closed in September 1940?",
+        "Source C": "Remember newspapers were self-censored against depressing news, whereas Home Intelligence needed blunt truth to fix urgent problems quickly. Class Discussion: Why did silent 1944 V1/V2 attacks exhaust Londoners’ nerves even harder than big 1940 raids?",
+        "Source D": "Notice road traffic accidents actually killed nearly 1,000 more Britons in the blackout months of autumn 1939–early 1940 than German bombs did before Sept 1940. Class Discussion: How did dark unlit blackout streets make both ordinary evening walks AND blackout crime far trickier for wardens and police?",
+        "Source E": "Meanwhile, Churchill’s government actively subsidised uplifting theatre and orchestra tours under CEMA to sustain home morale. Class Discussion: Why did patriotic tragedies like Shakespeare AND silly escapist musicals both thrive together in wartime London?"
+      }
+    },
+    "lesson_21": {
+      "curriculum_link": "KT5.4 London’s response to the war: continued presence of the Royal Family and government ministers; the Cabinet War Rooms; use of public spaces (including Victoria Park and the Tower of London moat, as part of the ‘Dig for Victory’ campaign). (Edexcel Paper 1 Option 12 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response?",
+      "hinge_guidance": "Staying Royal Family and Cabinet War Rooms preserved vital authority and symbolic equality of sacrifice, while practical ‘Dig for Victory’ use of parks, moats, and bomb sites saved shipping space and sustained working morale.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1940–1945 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 1940–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, websites, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. LCC Bomb Damage Maps, Stepney/Poplar ARP Minutes, Mass Observation Archive, TNA HO 207)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice posters worked alongside demonstration allotments in Hyde Park and Sunday radio shows teaching city dwellers how to sow rows cleanly. Class Discussion: Why did growing heavy potatoes and cabbages inside London matter far more when shipping cargo space ran scarce?",
+        "Source B": "Recall also how Queen Elizabeth famously replied to suggestions she send her two daughters abroad: \"The children won’t go without me. I won’t leave the King. And the King will never leave.\" Class Discussion: What limitations must historians remember when reading retired senior civil servants’ wartime memoirs like Source B published later?",
+        "Source C": "Despite grumbles over aching backs, real national allotment plots still more than doubled from 700,000 toward 2 million by 1945. Class Discussion: Why is an independent amateur diary like Source C priceless when checking official Ministry of Agriculture success claims?",
+        "Source D": "Local rail wagons stayed free to haul tanks, coal, and artillery shells rather than soggy cabbages into East London. Class Discussion: How did saving rail and ship freight space make Victoria Park cabbages a direct weapon of war?",
+        "Source E": "Notice that Bethnal Green gardeners didn’t wait for palaces—they cleared brick ruins themselves and earned royal recognition directly. Class Discussion: Look at Paper 1 Q2(b): if following up Bethnal Green’s bombed-site gardeners in Source E, what archive would tell you how much food they actually raised?"
+      }
+    },
+    "lesson_22": {
+      "curriculum_link": "KT5.5 Historical context: nature and purpose of the Blitz; Government use of propaganda and censorship to influence attitudes. KT5.2 Local source types (personal accounts, photographs, local newspapers, local council records) & National source types (government records, newspapers, Mass Observation reports, newsreels, memoirs); source strengths/limitations and targeted follow-up. (Edexcel Paper 1 Option 12 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?",
+      "hinge_guidance": "For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail -> targeted question -> named local/national archive -> concrete evidence expected.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1939–1945 examples with earlier or later periods in Paper 1 Option 12 answers.",
+          "correction": "Anchor students strictly to 1939–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, websites, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. LCC Bomb Damage Maps, Stepney/Poplar ARP Minutes, Mass Observation Archive, TNA HO 207)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how food leaflets ran alongside newsreels, \"Dig for Victory\" guides, and cheerful newspaper headlines. Class Discussion: Did calm practical pamphlets like Source A persuade Londoners more effectively than loud emotional propaganda posters?",
+        "Source B": "Remember 1940 newsreels remained strictly cut by censors and rarely showed mangled bodies or complaining shelterers. Class Discussion: Why is a survey of ordinary cinema audiences in October 1940 stronger evidence of true feelings than looking only at newsreel scripts?",
+        "Source C": "Always cross-check comfortable retired officials’ memoirs with grumpy Mass Observation street diaries from 1940–44. Class Discussion: If checking Source C’s claim that censorship stayed \"light,\" which source type could test if local journalists ever protested?",
+        "Source D": "In May 1942, Churchill’s Cabinet even threatened closing the Daily Mirror temporarily over a cartoon attacking wasteful oil-tanker sailors’ deaths! Class Discussion: Why could closing the Daily Mirror have damaged Churchill’s democratic war cause more than tolerating sharp criticism?",
+        "Source E": "Historians note Hitler underestimated both RAF Chain Home resilience and how democratic community defence rallied Londoners. Class Discussion: Look at all five sources in Lesson 22: how does pairing local Stepney records, Mass Observation, MOI posters, and German directives give a 360-degree view of London 1939–45?"
+      }
+    }
+  }
+}

@@ -62,6 +62,7 @@ const ALL_SECONDARY_UNITS = [
   'anglo_saxon_norman',
   'henry_viii_ministers',
   'migrants_britain',
+  'warfare_british_society',
   'cme_new',
   'eee',
   'gcse_cold_war',
@@ -69,6 +70,7 @@ const ALL_SECONDARY_UNITS = [
   'crime_punishment',
   'usa',
   'weimar_nazi_germany',
+  'russia_soviet_union',
 ];
 
 const UNIT_META = {
@@ -264,6 +266,20 @@ const UNIT_META = {
     summaryFallback:
       'Structures all twenty canonical enquiries across KT1–KT5 spanning Viking York, medieval Jewish communities, Flemish/Walloon & Huguenot refugees, Irish Liverpool, London’s Jewish East End, Bristol’s 1963 Bus Boycott, Asian communities in Leicester, and Notting Hill (c1948–c1970).',
   },
+  warfare_british_society: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 1 Thematic & Historic Environment Option 12 (1HI0/12)',
+    accent: '#b91c1c',
+    accentDark: '#7f1d1d',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fecaca',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 1 Option 12: Warfare and British society, c1250–present & London and the Second World War, 1939–45 (KT1 Medieval; KT2 Early Modern; KT3 18th–19th C.; KT4 Modern; KT5 London & WWII Historic Environment).',
+    disciplinaryThreads:
+      'Paper 1 Tariffs: Section A London & WWII Q1 (4m), Q2(a) Source Utility (8m), Q2(b) Follow-Up (4m); Section B Thematic Q3 Similarity/Difference (4m), Q4 Explain Why (12m), Q5/Q6 Essay (16m + 4 SPaG).',
+    summaryFallback:
+      'Structures all twenty-two canonical enquiries across KT1–KT5 spanning Falkirk (1298), Agincourt (1415), the New Model Army & Naseby (1645), Waterloo (1815), Balaclava (1854), Cardwell’s reforms, the Somme (1916), Iraq (2003), and London during the Blitz (1939–45).',
+  },
   henry_viii_ministers: {
     stage: 'GCSE',
     cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 British Depth Study Option B3 (1HI0/B3)',
@@ -413,6 +429,22 @@ const UNIT_META = {
       'Covers Germany rigorously within the strict November 1918 to August 1939 specification window: Weimar’s turbulent birth and Stresemann’s recovery, the Depression and Hitler’s path to the Chancellorship (Jan 1933), the police state and propaganda apparatus, and Nazi policies toward women, youth, workers, and minorities up to 1939.',
     safeguardingDefault:
       'Specification Boundary & Pastoral Note: Strictly anchor Paper 3 teaching to the pre-war 1918–August 1939 period (boycott, Nuremberg Laws, Kristallnacht—not post-1939 wartime extermination camps) and deconstruct Nazi propaganda critically rather than uncritically reproducing regime slogans.',
+  },
+  russia_soviet_union: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 3 Modern Depth Option 30 (1HI0/30)',
+    accent: '#991b1b',
+    accentDark: '#7f1d1d',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fca5a5',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 3 Option 30: Russia and the Soviet Union, 1917–41 (KT1 Revolutions of 1917; KT2 Bolsheviks in Power 1917–24; KT3 Stalin’s Rise & Dictatorship 1924–41; KT4 Economic & Social Changes 1924–41).',
+    disciplinaryThreads:
+      'Paper 3 Modern Depth Tariffs: Q1 Source Inference (4m), Q2 Explain Why (12m), Q3(a) Source Utility (8m), Q3(b)/(c) Interpretations Difference & Why (4m + 4m), and Q3(d) Interpretations Evaluation (16m + 4m SPaG).',
+    summaryFallback:
+      'Structures all sixteen canonical enquiries across 1917–41 from the February and October Revolutions, Constituent Assembly dissolution, Civil War, War Communism, and NEP through Stalin’s power struggle, Kirov’s murder, Great Purges and Show Trials, Five-Year Plans, collectivisation, the 1932–33 Ukrainian famine, women’s roles, and ethnic borderland persecutions.',
+    safeguardingDefault:
+      'Specification Boundary & Pastoral Dignity Note: Anchor all Paper 3 content strictly within 1917–41 (zero post-1941 Eastern Front WWII battles or Cold War). Treat the Civil War, Red Terror, Ukrainian Famine (Holodomor), Great Terror, Gulags, and 1937 Korean/ethnic deportations with solemn historical dignity and zero roleplay.',
   },
 };
 
@@ -988,7 +1020,8 @@ function renderOverviewPages(enriched, totalPages) {
   const unitTitle = cleanText(cat.unitTitle || unitData.title || unitId);
   const sowRows = lessons.map((l, i) => extractSowRowSummary(enriched, l, i));
   const pillarItems = buildReprographicsMapItems(enriched);
-  const isTwoPageMatrix = unitId === 'edexcel_medicine' || unitId === 'crime_punishment';
+  const isTwoPageMatrix =
+    unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'warfare_british_society';
   const firstPageRows = isTwoPageMatrix ? sowRows.slice(0, 10) : sowRows;
   const secondPageRows = isTwoPageMatrix ? sowRows.slice(10) : [];
   const isDensePage1 = firstPageRows.length >= 12;
@@ -1083,19 +1116,42 @@ function renderOverviewPages(enriched, totalPages) {
                </div>
              </div>
            </div>`
-        : `<div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.8mm;">
-             <div class="body-copy">
-               <strong style="color:var(--accent-dark);">Paper 1 Structure Note (Enquiries 11–26):</strong>
-               Enquiries 11–20 complete Section B Thematic Medicine (Industrial c1700–c1900 &amp; Modern c1900–present: Q3 4m, Q4 12m, Q5/Q6 16m + 4m SPaG). Enquiries 21–26 cover Section A Historic Environment (The British Sector of the Western Front, 1914–18: Q1 4m Two Features, Q2a 8m Utility, Q2b 4m Follow-Up).
-             </div>
-           </div>`;
+        : unitId === 'warfare_british_society'
+          ? `<div class="two-col-grid" style="grid-template-columns: 1.25fr 1fr;">
+               <div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.6mm;">
+                 <div class="card-heading">Paper 1 Option 12 (1HI0/12) Exam Technique &amp; Timing (52m + 4 SPaG &bull; 80 mins)</div>
+                 <div class="body-copy">
+                   <strong>Section A London &amp; WWII (16m, ~25m):</strong> Q1 Two Features (2&times;2m), Q2(a) Sources A &amp; B Utility for the named enquiry (8m: Content + Own Knowledge + NOP), Q2(b) Contemporary Primary Archive Follow-Up (4m).<br>
+                   <strong>Section B Thematic Warfare (36m, ~55m):</strong> Q3 One Similarity/Difference across two periods (4m), Q4 Three-Cause PEEL "Explain why" beyond stimulus (12m), Q5 OR Q6 Sustained Judgement Essay (16m + 4m SPaG).
+                 </div>
+               </div>
+               <div class="crib-card" style="padding:1.6mm 2.6mm;">
+                 <div class="card-heading">Archival Source Bibliography &amp; Reprographics Cross-Reference</div>
+                 <div class="body-copy">
+                   <strong>Unit Source Bibliography PDF:</strong> <code>/pdfs/warfare_british_society/warfare_british_society_source_bibliography.pdf</code> (synchronised with <code>/master_rights_register.html</code>; 100% Public Domain / CC BY-SA / OGL v3.0).<br>
+                   <strong>Summative Mock Suite:</strong> 3 Complete 16p Question Papers + Grade 9 WAGOLL Mark Schemes + 92p Combined Workbook Suite &amp; Dual Retrieval Companions.
+                 </div>
+               </div>
+             </div>`
+          : `<div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.8mm;">
+               <div class="body-copy">
+                 <strong style="color:var(--accent-dark);">Paper 1 Structure Note (Enquiries 11–26):</strong>
+                 Enquiries 11–20 complete Section B Thematic Medicine (Industrial c1700–c1900 &amp; Modern c1900–present: Q3 4m, Q4 12m, Q5/Q6 16m + 4m SPaG). Enquiries 21–26 cover Section A Historic Environment (The British Sector of the Western Front, 1914–18: Q1 4m Two Features, Q2a 8m Utility, Q2b 4m Follow-Up).
+               </div>
+             </div>`;
 
     const p2MatrixBarLeft =
       unitId === 'crime_punishment'
         ? 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–20: 18TH–19TH C., MODERN BRITAIN &amp; WHITECHAPEL)'
-        : 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–26: INDUSTRIAL, MODERN &amp; WESTERN FRONT)';
+        : unitId === 'warfare_british_society'
+          ? 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–22: 18TH–19TH C., MODERN WARFARE &amp; LONDON WWII)'
+          : 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–26: INDUSTRIAL, MODERN &amp; WESTERN FRONT)';
     const p2MatrixBarRight =
-      unitId === 'crime_punishment' ? 'PAGES 13–22 CRIB SHEETS' : 'PAGES 13–28 CRIB SHEETS';
+      unitId === 'crime_punishment'
+        ? 'PAGES 13–22 CRIB SHEETS'
+        : unitId === 'warfare_british_society'
+          ? 'PAGES 13–24 CRIB SHEETS'
+          : 'PAGES 13–28 CRIB SHEETS';
 
     pages.push(`
   <section class="page sow-page" data-page="2" data-page-kind="overview">
@@ -1641,7 +1697,10 @@ function buildClientScript() {
 function buildUnitGuideHtml(unitId) {
   const enriched = loadEnrichedUnit(unitId);
   const { meta, cat, unitData, lessons, sidecarLoaded } = enriched;
-  const overviewPagesCount = unitId === 'edexcel_medicine' || unitId === 'crime_punishment' ? 2 : 1;
+  const overviewPagesCount =
+    unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'warfare_british_society'
+      ? 2
+      : 1;
   const expectedPages = overviewPagesCount + lessons.length;
   const unitTitle = cleanText(cat.unitTitle || unitData.title || unitId);
 

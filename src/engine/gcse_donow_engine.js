@@ -38,9 +38,11 @@ export const GCSE_RETRIEVAL_UNITS = [
   { id: 'henry_viii_ministers', label: 'Henry VIII', title: 'Henry VIII and his Ministers, 1509–40', bg: '#fef2f2', border: '#fecaca', text: '#991b1b' },
   { id: 'gcse_cold_war', label: 'Cold War P4', title: 'Superpower Relations & the Cold War, 1941–1991', bg: '#eff6ff', border: '#bfdbfe', text: '#1d4ed8' },
   { id: 'usa', label: 'USA 1954–75', title: 'The USA, 1954–1975', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
+  { id: 'russia_soviet_union', label: 'Russia 1917–41', title: 'Russia & the Soviet Union, 1917–1941', bg: '#fef2f2', border: '#fecaca', text: '#991b1b' },
   { id: 'weimar_nazi_germany', label: 'Weimar Germany', title: 'Weimar & Nazi Germany, 1918–1939', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
   { id: 'crime_punishment', label: 'Crime & Punishment', title: 'Crime and Punishment in Britain, c1000–present', bg: '#eef2ff', border: '#c7d2fe', text: '#3730a3' },
   { id: 'migrants_britain', label: 'Migrants in Britain', title: 'Migrants in Britain, c800–present & Notting Hill', bg: '#f0fdfa', border: '#99f6e4', text: '#0f766e' },
+  { id: 'warfare_british_society', label: 'Warfare & Britain', title: 'Warfare and British society, c1250–present & London WWII', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
   { id: 'edexcel_medicine', label: 'Medicine', title: 'Medicine in Britain, c1250–present', bg: '#ecfdf5', border: '#a7f3d0', text: '#047857' },
   { id: 'eee', label: 'Elizabeth', title: 'Early Elizabethan England, 1558–1588', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
 ];
@@ -110,7 +112,7 @@ export function isKs3Unit(unit, unitId = '') {
   if (isKs2Unit(unit, unitId)) return false;
   const uid = unitId || unit?.id || (typeof window !== 'undefined' ? window.currentUnitId : '');
   if (unit?.key_stage === 'KS3' || unit?.category === 'KS3') return true;
-  if (['cme_new', 'usa', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'eee', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'aqa_germany'].includes(uid) || String(uid || '').startsWith('aqa_')) return false;
+  if (['cme_new', 'usa', 'russia_soviet_union', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'eee', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'aqa_germany'].includes(uid) || String(uid || '').startsWith('aqa_')) return false;
   if (String(uid).startsWith('gcse_') || unit?.category === 'GCSE' || unit?.key_stage === 'KS4' || unit?.isGCSE) return false;
   return true;
 }

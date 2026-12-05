@@ -399,7 +399,7 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
     <div class="sd-prize-banner">
       <span class="sd-prize-choc">🍫</span>
       <div>
-        <strong>END-OF-TERM SEASON PRIZE:</strong> Whoever holds <strong>#1 on the Season Ladder on the last day of term</strong> receives a <strong>Large Chocolate Bar</strong> from their teacher (show your 4-digit Claim PIN to claim!).
+        <strong>END-OF-TERM SEASON PRIZE:</strong> Whoever holds <strong>#1 on the Season Ladder on the last day of term</strong> receives <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher (show your 4-digit Claim PIN to claim!).
       </div>
     </div>
     <div class="sd-house-tally-grid">${houseStrip}</div>

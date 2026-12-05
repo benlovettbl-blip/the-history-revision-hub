@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_4_3_sE": {
+      "hash": "f9b6d18ee3e8b81d",
+      "bytes": 103628,
+      "voiceKey": "female_historian",
+      "badge": "Supreme Soviet Work-Discipline D…",
+      "updatedAt": "2026-12-05T19:03:32.863Z"
+    },
+    "lesson_4_4_sC": {
+      "hash": "763ab573977ba71a",
+      "bytes": 103436,
+      "voiceKey": "female_historian",
+      "badge": "Extracts from the Decree Protect…",
+      "updatedAt": "2026-12-05T19:03:33.927Z"
+    },
+    "lesson_4_4_sE": {
+      "hash": "1080e05c4892a337",
+      "bytes": 86060,
+      "voiceKey": "female_historian",
+      "badge": "Working Mother’s Complaint Print…",
+      "updatedAt": "2026-12-05T19:03:34.583Z"
+    },
+    "lesson_2_2_sC": {
+      "hash": "51465d1438b2dc63",
+      "bytes": 64268,
+      "voiceKey": "female_historian",
+      "badge": "Trotsky’s Order on Deserters and…",
+      "updatedAt": "2026-12-05T19:03:40.282Z"
+    },
+    "lesson_2_3_sC": {
+      "hash": "6fb908473ac7ba25",
+      "bytes": 84428,
+      "voiceKey": "female_historian",
+      "badge": "Felix Dzerzhinsky Explaining Che…",
+      "updatedAt": "2026-12-05T19:03:42.729Z"
+    },
+    "lesson_2_3_sE": {
+      "hash": "1197114f43627247",
+      "bytes": 72812,
+      "voiceKey": "female_historian",
+      "badge": "Lenin Admitting Retreat at the T…",
+      "updatedAt": "2026-12-05T19:03:44.298Z"
+    },
+    "lesson_2_4_sA": {
+      "hash": "5baa39e4c47a2534",
+      "bytes": 81644,
+      "voiceKey": "female_historian",
+      "badge": "Vladimir Lenin Defending the NEP…",
+      "updatedAt": "2026-12-05T19:03:49.863Z"
+    },
+    "lesson_2_4_sC": {
+      "hash": "81c650cf22b1d97c",
+      "bytes": 74156,
+      "voiceKey": "female_historian",
+      "badge": "Aleksandra Kollontai on Family E…",
+      "updatedAt": "2026-12-05T19:03:54.011Z"
+    },
+    "lesson_2_4_sE": {
+      "hash": "2a384cc10dc5710a",
+      "bytes": 70508,
+      "voiceKey": "female_historian",
+      "badge": "Decree on the Liquidation of Ill…",
+      "updatedAt": "2026-12-05T19:04:01.648Z"
+    },
+    "lesson_3_1_sC": {
+      "hash": "730576b08c2b111d",
+      "bytes": 97868,
+      "voiceKey": "female_historian",
+      "badge": "Extracts from Lenin’s Secret Pol…",
+      "updatedAt": "2026-12-05T19:04:08.982Z"
+    },
+    "lesson_3_2_sC": {
+      "hash": "1710c621bb5fdd5d",
+      "bytes": 92876,
+      "voiceKey": "female_historian",
+      "badge": "Poet Anna Akhmatova Remembering…",
+      "updatedAt": "2026-12-05T19:04:12.596Z"
+    },
+    "lesson_3_2_sE": {
+      "hash": "651bb322af3880da",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "Kolyma Gulag Survivor Varlam Sha…",
+      "updatedAt": "2026-12-05T19:04:17.998Z"
+    },
+    "lesson_3_3_sC": {
+      "hash": "dc84764c441a033d",
+      "bytes": 80204,
+      "voiceKey": "female_historian",
+      "badge": "Rules of Socialist Realism at th…",
+      "updatedAt": "2026-12-05T19:04:23.557Z"
+    },
+    "lesson_3_3_sE": {
+      "hash": "6063dc628403c194",
+      "bytes": 98636,
+      "voiceKey": "female_historian",
+      "badge": "Article 125 & Article 126 of the…",
+      "updatedAt": "2026-12-05T19:04:25.201Z"
+    },
+    "lesson_3_4_sC": {
+      "hash": "7a424d6e0f7783ab",
+      "bytes": 76940,
+      "voiceKey": "female_historian",
+      "badge": "Extracts from Stalin’s Short Cou…",
+      "updatedAt": "2026-12-05T19:04:27.846Z"
+    },
+    "lesson_3_4_sE": {
+      "hash": "58d78c5898741d05",
+      "bytes": 80108,
+      "voiceKey": "female_historian",
+      "badge": "Teacher Instructions for Ink-Era…",
+      "updatedAt": "2026-12-05T19:04:29.301Z"
+    },
+    "lesson_4_1_sE": {
+      "hash": "fa541d93fdd98840",
+      "bytes": 91916,
+      "voiceKey": "female_historian",
+      "badge": "Notice Under the “Law of Five Ea…",
+      "updatedAt": "2026-12-05T19:04:31.063Z"
+    },
+    "lesson_4_2_sE": {
+      "hash": "da21ffbf9e934d72",
+      "bytes": 80204,
+      "voiceKey": "female_historian",
+      "badge": "Anonymous Factory Worker’s Lette…",
+      "updatedAt": "2026-12-05T19:04:32.928Z"
+    },
+    "lesson_1_1_sE": {
+      "hash": "c8d1daf222967067",
+      "bytes": 81548,
+      "voiceKey": "female_historian",
+      "badge": "From an Infantryman’s Unsent Tre…",
+      "updatedAt": "2026-12-05T19:04:37.176Z"
+    },
+    "lesson_1_2_sB": {
+      "hash": "6b2f9c4e44ced0e8",
+      "bytes": 107180,
+      "voiceKey": "female_historian",
+      "badge": "Account by Menshevik Witness Nik…",
+      "updatedAt": "2026-12-05T19:04:38.565Z"
+    },
+    "lesson_1_2_sC": {
+      "hash": "1851ddd0f7925899",
+      "bytes": 82508,
+      "voiceKey": "female_historian",
+      "badge": "Urgent Telegram from Duma Presid…",
+      "updatedAt": "2026-12-05T19:04:39.464Z"
+    },
+    "lesson_1_2_sE": {
+      "hash": "48dd628bf62deaca",
+      "bytes": 92204,
+      "voiceKey": "female_historian",
+      "badge": "Official Instrument of Abdicatio…",
+      "updatedAt": "2026-12-05T19:04:40.780Z"
+    },
+    "lesson_1_3_sA": {
+      "hash": "8fdabf3777cc77dc",
+      "bytes": 133484,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Order Number 1 Issued by…",
+      "updatedAt": "2026-12-05T19:04:43.330Z"
+    },
+    "lesson_2_3_sD": {
+      "hash": "0c4fbcb2be963b30",
+      "bytes": 82988,
+      "voiceKey": "male_historian",
+      "badge": "Demands of the Kronstadt Sailors…",
+      "updatedAt": "2026-12-05T19:04:44.900Z"
+    },
+    "lesson_2_4_sD": {
+      "hash": "956615af47436802",
+      "bytes": 78380,
+      "voiceKey": "male_historian",
+      "badge": "Moscow Worker’s Reaction to Nepm…",
+      "updatedAt": "2026-12-05T19:04:45.739Z"
+    },
+    "lesson_3_1_sD": {
+      "hash": "e9ba0f37bd7145b9",
+      "bytes": 70700,
+      "voiceKey": "male_historian",
+      "badge": "Nikolai Bukharin’s Secret Warnin…",
+      "updatedAt": "2026-12-05T19:04:46.415Z"
+    },
+    "lesson_3_1_sE": {
+      "hash": "5135e3d475199fde",
+      "bytes": 70028,
+      "voiceKey": "male_historian",
+      "badge": "Stalin’s Speech Defending “Socia…",
+      "updatedAt": "2026-12-05T19:04:47.270Z"
+    },
+    "lesson_3_2_sD": {
+      "hash": "1777abb5f531cc8a",
+      "bytes": 72716,
+      "voiceKey": "male_historian",
+      "badge": "Andrei Vyshinsky’s Closing Speec…",
+      "updatedAt": "2026-12-05T19:04:48.188Z"
+    },
+    "lesson_3_3_sD": {
+      "hash": "5b762f9a96231894",
+      "bytes": 105164,
+      "voiceKey": "male_historian",
+      "badge": "Alexander Solzhenitsyn Describin…",
+      "updatedAt": "2026-12-05T19:04:49.165Z"
+    },
+    "lesson_3_4_sD": {
+      "hash": "1c8065e66b29a316",
+      "bytes": 68588,
+      "voiceKey": "male_historian",
+      "badge": "Moscow Student Nina Lugovskaya’s…",
+      "updatedAt": "2026-12-05T19:04:49.830Z"
+    },
+    "lesson_4_1_sC": {
+      "hash": "b5978b965d72f665",
+      "bytes": 96140,
+      "voiceKey": "male_historian",
+      "badge": "Stalin Explaining Forced Collect…",
+      "updatedAt": "2026-12-05T19:04:50.566Z"
+    },
+    "lesson_1_3_sC": {
+      "hash": "a70d07b2092d7003",
+      "bytes": 95756,
+      "voiceKey": "female_historian",
+      "badge": "Proclamation by General Lavr Kor…",
+      "updatedAt": "2026-12-05T19:04:51.381Z"
+    },
+    "lesson_1_4_sA": {
+      "hash": "9447c05fa160af54",
+      "bytes": 93452,
+      "voiceKey": "female_historian",
+      "badge": "From Vladimir Lenin’s April Thes…",
+      "updatedAt": "2026-12-05T19:04:53.558Z"
+    },
+    "lesson_1_4_sC": {
+      "hash": "83df52bc4b845441",
+      "bytes": 98540,
+      "voiceKey": "female_historian",
+      "badge": "John Reed’s Eyewitness Account o…",
+      "updatedAt": "2026-12-05T19:04:54.881Z"
+    },
+    "lesson_1_4_sE": {
+      "hash": "02d9bcb36fd112b0",
+      "bytes": 76268,
+      "voiceKey": "female_historian",
+      "badge": "Protest Letter from Menshevik Le…",
+      "updatedAt": "2026-12-05T19:04:55.962Z"
+    },
+    "lesson_2_1_sC": {
+      "hash": "deeac6c50e19467b",
+      "bytes": 98156,
+      "voiceKey": "female_historian",
+      "badge": "The Bolshevik Decree on Land",
+      "updatedAt": "2026-12-05T19:04:58.279Z"
+    },
+    "lesson_2_1_sE": {
+      "hash": "760618a087938914",
+      "bytes": 78476,
+      "voiceKey": "female_historian",
+      "badge": "Peasant Soldier’s Letter Home on…",
+      "updatedAt": "2026-12-05T19:05:01.149Z"
+    },
+    "lesson_1_1_sB": {
+      "hash": "3ddf983ce786d0fd",
+      "bytes": 85484,
+      "voiceKey": "male_historian",
+      "badge": "Secret Petrograd Okhrana Police…",
+      "updatedAt": "2026-12-05T19:05:23.132Z"
+    },
+    "lesson_1_1_sD": {
+      "hash": "9c58b88da1f09a69",
+      "bytes": 74252,
+      "voiceKey": "male_historian",
+      "badge": "Letter from Tsarina Alexandra to…",
+      "updatedAt": "2026-12-05T19:05:24.382Z"
+    },
+    "lesson_1_2_sD": {
+      "hash": "a9cc2964a0f3c5fd",
+      "bytes": 107468,
+      "voiceKey": "male_historian",
+      "badge": "From Sergeant Timofei Kirpichnik…",
+      "updatedAt": "2026-12-05T19:05:25.178Z"
+    },
+    "lesson_1_3_sB": {
+      "hash": "91aeeb38612646e3",
+      "bytes": 91916,
+      "voiceKey": "male_historian",
+      "badge": "Declaration by the Provisional G…",
+      "updatedAt": "2026-12-05T19:05:25.888Z"
+    },
+    "lesson_1_3_sE": {
+      "hash": "2601b298e966b359",
+      "bytes": 80396,
+      "voiceKey": "male_historian",
+      "badge": "From British Ambassador Sir Geor…",
+      "updatedAt": "2026-12-05T19:05:26.770Z"
+    },
+    "lesson_2_1_sD": {
+      "hash": "551b171780be5074",
+      "bytes": 68780,
+      "voiceKey": "male_historian",
+      "badge": "Lenin’s Address to the Bolshevik…",
+      "updatedAt": "2026-12-05T19:05:27.765Z"
+    },
+    "lesson_2_2_sD": {
+      "hash": "c837f0e98cc5d949",
+      "bytes": 60044,
+      "voiceKey": "male_historian",
+      "badge": "Report on White Rule in Southern…",
+      "updatedAt": "2026-12-05T19:05:28.449Z"
+    },
+    "lesson_2_2_sE": {
+      "hash": "d8a5d171809fb647",
+      "bytes": 63596,
+      "voiceKey": "male_historian",
+      "badge": "Winston Churchill on British Aid…",
+      "updatedAt": "2026-12-05T19:05:29.192Z"
+    },
+    "lesson_4_1_sD": {
+      "hash": "c618de581887dac2",
+      "bytes": 85004,
+      "voiceKey": "male_historian",
+      "badge": "Lev Kopelev Remembering Grain Re…",
+      "updatedAt": "2026-12-05T19:05:40.258Z"
+    },
+    "lesson_4_2_sC": {
+      "hash": "7c11b59fce8fbb92",
+      "bytes": 115628,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin’s Warning to Facto…",
+      "updatedAt": "2026-12-05T19:05:41.342Z"
+    },
+    "lesson_4_2_sD": {
+      "hash": "59489726ef8ed36d",
+      "bytes": 110636,
+      "voiceKey": "male_historian",
+      "badge": "American Volunteer John Scott De…",
+      "updatedAt": "2026-12-05T19:05:42.003Z"
+    },
+    "lesson_4_3_sD": {
+      "hash": "1e8402bcfe5e0831",
+      "bytes": 78188,
+      "voiceKey": "male_historian",
+      "badge": "Resident’s Account of Life Insid…",
+      "updatedAt": "2026-12-05T19:05:42.513Z"
+    },
+    "lesson_4_4_sD": {
+      "hash": "5e60746654dbf685",
+      "bytes": 89420,
+      "voiceKey": "male_historian",
+      "badge": "NKVD Secret Order Deporting Sovi…",
+      "updatedAt": "2026-12-05T19:05:43.012Z"
+    },
+    "russia_mock_1_i1": {
+      "hash": "ace8d07572855720",
+      "bytes": 121676,
+      "voiceKey": "male_historian",
+      "badge": "Historian 1 · Academic View",
+      "updatedAt": "2026-12-05T19:07:49.578Z"
+    },
+    "russia_mock_2_i2": {
+      "hash": "6ce5b6fbf0ebf1cb",
+      "bytes": 123692,
+      "voiceKey": "male_historian",
+      "badge": "Historian 2 · Contrasting View",
+      "updatedAt": "2026-12-05T19:07:50.176Z"
+    },
+    "russia_mock_3_i1": {
+      "hash": "a70f8898f0905d7b",
+      "bytes": 136268,
+      "voiceKey": "male_historian",
+      "badge": "Historian 1 · Academic View",
+      "updatedAt": "2026-12-05T19:07:50.842Z"
+    },
+    "russia_mock_4_i2": {
+      "hash": "ee5f7d051dd509cb",
+      "bytes": 125228,
+      "voiceKey": "male_historian",
+      "badge": "Historian 2 · Contrasting View",
+      "updatedAt": "2026-12-05T19:07:51.434Z"
+    },
+    "russia_mock_1_i2": {
+      "hash": "8c9809083eca384d",
+      "bytes": 132908,
+      "voiceKey": "female_historian",
+      "badge": "Historian 2 · Contrasting View",
+      "updatedAt": "2026-12-05T19:07:59.268Z"
+    },
+    "russia_mock_2_i1": {
+      "hash": "06c7be192db48cd3",
+      "bytes": 134060,
+      "voiceKey": "female_historian",
+      "badge": "Historian 1 · Academic View",
+      "updatedAt": "2026-12-05T19:08:00.760Z"
+    },
+    "russia_mock_3_i2": {
+      "hash": "b0a1abe12e0c8510",
+      "bytes": 130412,
+      "voiceKey": "female_historian",
+      "badge": "Historian 2 · Contrasting View",
+      "updatedAt": "2026-12-05T19:08:02.356Z"
+    },
+    "russia_mock_4_i1": {
+      "hash": "d441db488063dc7d",
+      "bytes": 132044,
+      "voiceKey": "female_historian",
+      "badge": "Historian 1 · Academic View",
+      "updatedAt": "2026-12-05T19:08:03.748Z"
+    }
+  }
+}

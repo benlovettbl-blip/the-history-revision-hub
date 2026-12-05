@@ -32,6 +32,12 @@ const UNIT_SPEC_MAP = {
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option 31',
     defaultCols: 4,
   },
+  russia_soviet_union: {
+    file: 'paper3_30_russia_soviet_union.json',
+    code: '1HI0/30',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option 30',
+    defaultCols: 4,
+  },
   eee: {
     file: 'paper2_b4_early_elizabethan_england.json',
     code: '1HI0/B4',
@@ -72,6 +78,12 @@ const UNIT_SPEC_MAP = {
     file: 'paper1_13_migrants_britain.json',
     code: '1HI0/13',
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option 13',
+    defaultCols: 3,
+  },
+  warfare_british_society: {
+    file: 'paper1_12_warfare_british_society.json',
+    code: '1HI0/12',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option 12',
     defaultCols: 3,
   },
   henry_viii_ministers: {

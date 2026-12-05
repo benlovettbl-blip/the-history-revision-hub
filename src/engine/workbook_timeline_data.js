@@ -4868,6 +4868,488 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Full Living Timeline Synthesis (1945–1991): Turn to Pages 10–11. Review all 10 Milestones. Ensure your dual-coding sketches and mind maps are complete across both pages."
     }
   ],
+  "russia_soviet_union": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1_1",
+      "milestoneBadge": "Key Topic KEY TOPIC 1.1",
+      "date": "1917–41",
+      "title": "Growth of Opposition to the Tsar in Early 1917",
+      "pageRef": "KT1 Workbook Pages 2–5 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "1). In the drawing box, sketch a clear dual-coding scene showing Military Defeats in the First World War. Annotate how it drove events toward Alexandra, Rasputin, and Royal Isolation.",
+      "sketchIdeas": [
+        "Military Defeats in the First World War",
+        "Economic Crisis and Town Worker Strikes",
+        "Alexandra, Rasputin, and Royal Isolation"
+      ],
+      "conceptTitle": "Growth of Opposition to the Tsar in Early 1917",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Alexandra, Rasputin, and Royal Isolation"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 2–5 (Growth of Opposition to the Tsar in Early 1917). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_1_2",
+      "milestoneBadge": "Key Topic KEY TOPIC 1.2",
+      "date": "1917–41",
+      "title": "The February Revolution, 1917",
+      "pageRef": "KT1 Workbook Pages 6–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "2). In the drawing box, sketch a clear dual-coding scene showing Putilov Strikes and International Women’s Day. Annotate how it drove events toward Abdication at Pskov and End of the Romanovs.",
+      "sketchIdeas": [
+        "Putilov Strikes and International Women’s Day",
+        "Fatal Orders and the Garrison Mutiny",
+        "Abdication at Pskov and End of the Romanovs"
+      ],
+      "conceptTitle": "The February Revolution, 1917",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Abdication at Pskov and End of the Romanovs"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 6–9 (The February Revolution, 1917). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_1_3",
+      "milestoneBadge": "Key Topic KEY TOPIC 1.3",
+      "date": "1917–41",
+      "title": "The Provisional Government, Dual Control & Kornilov",
+      "pageRef": "KT1 Workbook Pages 10–13 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "3). In the drawing box, sketch a clear dual-coding scene showing Establishment of the Provisional Government. Annotate how it drove events toward Significance of the Kornilov Revolt.",
+      "sketchIdeas": [
+        "Establishment of the Provisional Government",
+        "Weaknesses Over War and the Land Question",
+        "Significance of the Kornilov Revolt"
+      ],
+      "conceptTitle": "The Provisional Government, Dual Control & Kornilov",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Significance of the Kornilov Revolt"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 10–13 (The Provisional Government, Dual Control & Kornilov). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_1_4",
+      "milestoneBadge": "Key Topic KEY TOPIC 1.4",
+      "date": "1917–41",
+      "title": "Lenin’s Return & the Bolshevik Seizure of Power",
+      "pageRef": "KT1 Workbook Pages 14–17 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "4). In the drawing box, sketch a clear dual-coding scene showing Lenin’s Return and the April Theses. Annotate how it drove events toward Reasons for Bolshevik Victory in October.",
+      "sketchIdeas": [
+        "Lenin’s Return and the April Theses",
+        "Roles of Lenin and Trotsky Before the Coup",
+        "Reasons for Bolshevik Victory in October"
+      ],
+      "conceptTitle": "Lenin’s Return & the Bolshevik Seizure of Power",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Reasons for Bolshevik Victory in October"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 14–17 (Lenin’s Return & the Bolshevik Seizure of Power). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_2_1",
+      "milestoneBadge": "Key Topic KEY TOPIC 2.1",
+      "date": "1917–41",
+      "title": "Early Bolshevik Rule & Brest-Litovsk",
+      "pageRef": "KT2 Workbook Pages 2–5 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "5). In the drawing box, sketch a clear dual-coding scene showing Popular Bolshevik Decrees & Sovnarkom. Annotate how it drove events toward Significance & Hostile Reactions to the Treaty.",
+      "sketchIdeas": [
+        "Popular Bolshevik Decrees & Sovnarkom",
+        "Closing the Constituent Assembly",
+        "Significance & Hostile Reactions to the Treaty"
+      ],
+      "conceptTitle": "Early Bolshevik Rule & Brest-Litovsk",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Significance & Hostile Reactions to the Treaty"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 2–5 (Early Bolshevik Rule & Brest-Litovsk). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_2_2",
+      "milestoneBadge": "Key Topic KEY TOPIC 2.2",
+      "date": "1917–41",
+      "title": "The Civil War & Bolshevik Victory",
+      "pageRef": "KT2 Workbook Pages 6–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "6). In the drawing box, sketch a clear dual-coding scene showing Causes & Rival Factions of the Civil War. Annotate how it drove events toward Consequences of the Civil War.",
+      "sketchIdeas": [
+        "Causes & Rival Factions of the Civil War",
+        "Leon Trotsky & the Red Army Machine",
+        "Consequences of the Civil War"
+      ],
+      "conceptTitle": "The Civil War & Bolshevik Victory",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Consequences of the Civil War"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 6–9 (The Civil War & Bolshevik Victory). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_2_3",
+      "milestoneBadge": "Key Topic KEY TOPIC 2.3",
+      "date": "1917–41",
+      "title": "Red Terror, War Communism & Kronstadt",
+      "pageRef": "KT2 Workbook Pages 10–13 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "7). In the drawing box, sketch a clear dual-coding scene showing The Red Terror & Execution of the Romanovs. Annotate how it drove events toward Centralisation, the Politburo & Creation of the USSR.",
+      "sketchIdeas": [
+        "The Red Terror & Execution of the Romanovs",
+        "Effects, Famine & Unpopularity of War Communism",
+        "Centralisation, the Politburo & Creation of the USSR"
+      ],
+      "conceptTitle": "Red Terror, War Communism & Kronstadt",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Centralisation, the Politburo & Creation of the USSR"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 10–13 (Red Terror, War Communism & Kronstadt). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_2_4",
+      "milestoneBadge": "Key Topic KEY TOPIC 2.4",
+      "date": "1917–41",
+      "title": "The NEP & Bolshevik Social Change",
+      "pageRef": "KT2 Workbook Pages 14–17 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "8). In the drawing box, sketch a clear dual-coding scene showing The New Economic Policy: Reasons & Terms. Annotate how it drove events toward Agitprop, Cinema & Experimental Culture.",
+      "sketchIdeas": [
+        "The New Economic Policy: Reasons & Terms",
+        "Social Changes for Women & Family Life",
+        "Agitprop, Cinema & Experimental Culture"
+      ],
+      "conceptTitle": "The NEP & Bolshevik Social Change",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Agitprop, Cinema & Experimental Culture"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 14–17 (The NEP & Bolshevik Social Change). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_3_1",
+      "milestoneBadge": "Key Topic KEY TOPIC 3.1",
+      "date": "1917–41",
+      "title": "The Struggle for Power & Stalin’s Rise",
+      "pageRef": "KT3 Workbook Pages 2–5 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "9). In the drawing box, sketch a clear dual-coding scene showing Lenin’s Death & His Suppressed Testament. Annotate how it drove events toward Defeating Bukharin & Stalin’s Emergence as Leader.",
+      "sketchIdeas": [
+        "Lenin’s Death & His Suppressed Testament",
+        "Isolating Trotsky: Permanent Revolution vs One Country",
+        "Defeating Bukharin & Stalin’s Emergence as Leader"
+      ],
+      "conceptTitle": "The Struggle for Power & Stalin’s Rise",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Defeating Bukharin & Stalin’s Emergence as Leader"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 2–5 (The Struggle for Power & Stalin’s Rise). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_3_2",
+      "milestoneBadge": "Key Topic KEY TOPIC 3.2",
+      "date": "1917–41",
+      "title": "Purges, Show Trials & the NKVD Police State",
+      "pageRef": "KT3 Workbook Pages 6–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "10). In the drawing box, sketch a clear dual-coding scene showing Reasons for the Purges & Kirov’s Murder. Annotate how it drove events toward Labour Camps (the Gulag) & Lasting Consequences.",
+      "sketchIdeas": [
+        "Reasons for the Purges & Kirov’s Murder",
+        "Yezhov’s NKVD & the Police State",
+        "Labour Camps (the Gulag) & Lasting Consequences"
+      ],
+      "conceptTitle": "Purges, Show Trials & the NKVD Police State",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Labour Camps (the Gulag) & Lasting Consequences"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 6–9 (Purges, Show Trials & the NKVD Police State). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_3_3",
+      "milestoneBadge": "Key Topic KEY TOPIC 3.3",
+      "date": "1917–41",
+      "title": "Propaganda, Official Culture & the 1936 Constitution",
+      "pageRef": "KT3 Workbook Pages 10–13 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "11). In the drawing box, sketch a clear dual-coding scene showing Propaganda, Censorship & Control of the Media. Annotate how it drove events toward The Cult of Stalin: Building a Secular God.",
+      "sketchIdeas": [
+        "Propaganda, Censorship & Control of the Media",
+        "Control over Religion: Churches, Mosques & Atheism",
+        "The Cult of Stalin: Building a Secular God"
+      ],
+      "conceptTitle": "Propaganda, Official Culture & the 1936 Constitution",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "The Cult of Stalin: Building a Secular God"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 10–13 (Propaganda, Official Culture & the 1936 Constitution). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_3_4",
+      "milestoneBadge": "Key Topic KEY TOPIC 3.4",
+      "date": "1917–41",
+      "title": "Education, Youth & Rewriting the Past",
+      "pageRef": "KT3 Workbook Pages 14–17 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "12). In the drawing box, sketch a clear dual-coding scene showing Strict Discipline, Exams & Political Schools. Annotate how it drove events toward Synthesis: How Stalin’s Dictatorship Held Together.",
+      "sketchIdeas": [
+        "Strict Discipline, Exams & Political Schools",
+        "Rewriting History & the 1938 Short Course",
+        "Synthesis: How Stalin’s Dictatorship Held Together"
+      ],
+      "conceptTitle": "Education, Youth & Rewriting the Past",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Synthesis: How Stalin’s Dictatorship Held Together"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 14–17 (Education, Youth & Rewriting the Past). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 12,
+      "lessonId": "lesson_4_1",
+      "milestoneBadge": "Key Topic KEY TOPIC 4.1",
+      "date": "1917–41",
+      "title": "Collectivisation, Kulaks & the Famine in Ukraine",
+      "pageRef": "KT4 Workbook Pages 2–5 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "13). In the drawing box, sketch a clear dual-coding scene showing Reasons for Ending the NEP & Collectivisation. Annotate how it drove events toward The Famine in Ukraine (Holodomor) & Overall Impact.",
+      "sketchIdeas": [
+        "Reasons for Ending the NEP & Collectivisation",
+        "“Liquidation of the Kulaks as a Class”",
+        "The Famine in Ukraine (Holodomor) & Overall Impact"
+      ],
+      "conceptTitle": "Collectivisation, Kulaks & the Famine in Ukraine",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "The Famine in Ukraine (Holodomor) & Overall Impact"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 2–5 (Collectivisation, Kulaks & the Famine in Ukraine). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 13,
+      "lessonId": "lesson_4_2",
+      "milestoneBadge": "Key Topic KEY TOPIC 4.2",
+      "date": "1917–41",
+      "title": "Industrialisation, Five-Year Plans & Stakhanovites",
+      "pageRef": "KT4 Workbook Pages 6–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "14). In the drawing box, sketch a clear dual-coding scene showing Reasons for Stalin’s Rapid Industrialisation Drive. Annotate how it drove events toward The Stakhanovite Movement & Piece-Rate Pressure.",
+      "sketchIdeas": [
+        "Reasons for Stalin’s Rapid Industrialisation Drive",
+        "Spectacular Industrial Successes",
+        "The Stakhanovite Movement & Piece-Rate Pressure"
+      ],
+      "conceptTitle": "Industrialisation, Five-Year Plans & Stakhanovites",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "The Stakhanovite Movement & Piece-Rate Pressure"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 6–9 (Industrialisation, Five-Year Plans & Stakhanovites). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 14,
+      "lessonId": "lesson_4_3",
+      "milestoneBadge": "Key Topic KEY TOPIC 4.3",
+      "date": "1917–41",
+      "title": "Living & Working Conditions: Towns vs Countryside",
+      "pageRef": "KT4 Workbook Pages 10–13 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "15). In the drawing box, sketch a clear dual-coding scene showing Living Conditions in Booming Soviet Towns. Annotate how it drove events toward Genuine Gains: Metro Palaces, Health & Welfare.",
+      "sketchIdeas": [
+        "Living Conditions in Booming Soviet Towns",
+        "Living & Working Conditions in the Countryside",
+        "Genuine Gains: Metro Palaces, Health & Welfare"
+      ],
+      "conceptTitle": "Living & Working Conditions: Towns vs Countryside",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Genuine Gains: Metro Palaces, Health & Welfare"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 10–13 (Living & Working Conditions: Towns vs Countryside). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 15,
+      "lessonId": "lesson_4_4",
+      "milestoneBadge": "Key Topic KEY TOPIC 4.4",
+      "date": "1917–41",
+      "title": "Women, Family Life & Ethnic Persecution",
+      "pageRef": "KT4 Workbook Pages 14–17 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "16). In the drawing box, sketch a clear dual-coding scene showing The “Great Retreat” & 1936 Family Code. Annotate how it drove events toward Ethnic Operations & Mass Borderland Deportations.",
+      "sketchIdeas": [
+        "The “Great Retreat” & 1936 Family Code",
+        "The Political Position of Women",
+        "Ethnic Operations & Mass Borderland Deportations"
+      ],
+      "conceptTitle": "Women, Family Life & Ethnic Persecution",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1917–41"
+        },
+        {
+          "label": "Core Mechanism"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Ethnic Operations & Mass Borderland Deportations"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 14–17 (Women, Family Life & Ethnic Persecution). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    }
+  ],
   "weimar_nazi_germany": [
     {
       "lessonIndex": 0,
@@ -7927,6 +8409,690 @@ export const WORKBOOK_TIMELINE_DATA = {
         { "label": "May 1972 Cap", "value": "SALT I ABM Treaty & 5-year launcher freeze (not MIRVs)" }
       ],
       "fullMissionText": "Turn to Pages 24–25 of your Pupil Workbook to judge how far Détente and SALT I transformed the Cold War by May 1972."
+    }
+  ],
+  "warfare_british_society": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (c1250–c1500)",
+      "date": "c1250–c1500",
+      "title": "Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500 on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Medieval Army Composition, Weapo",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Complete the chronological and causal revision notes for Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (c1250–c1500)",
+      "date": "c1250–c1500",
+      "title": "Feudal Recruitment, Training & Impact on Civilians, c1250–c1500",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Feudal Recruitment, Training & Impact on Civilians, c1250–c1500 on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Feudal Recruitment, Training & I",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Complete the chronological and causal revision notes for Feudal Recruitment, Training & Impact on Civilians, c1250–c1500."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (c1250–c1500)",
+      "date": "c1250–c1500",
+      "title": "Case Study — The Battle of Falkirk (22 July 1298)",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Battle of Falkirk (22 July 1298) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Battle of Falki",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Battle of Falkirk (22 July 1298)."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (c1250–c1500)",
+      "date": "c1250–c1500",
+      "title": "Case Study — The Battle of Agincourt (25 October 1415)",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Battle of Agincourt (25 October 1415) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Battle of Aginc",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Battle of Agincourt (25 October 1415)."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (c1500–c1700)",
+      "date": "c1500–c1700",
+      "title": "Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How far did early modern weaponry and a standing army transform English warfare by 1700?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700 on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Early Modern Weapons, Pike-and-S",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Complete the chronological and causal revision notes for Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (c1500–c1700)",
+      "date": "c1500–c1700",
+      "title": "Recruitment, Training & the New Model Army (c1500–c1700)",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why was the New Model Army created, and how did it change recruitment and training?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Recruitment, Training & the New Model Army (c1500–c1700) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Recruitment, Training & the New ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Complete the chronological and causal revision notes for Recruitment, Training & the New Model Army (c1500–c1700)."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (c1500–c1700)",
+      "date": "c1500–c1700",
+      "title": "Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700 on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Civil War’s Impact on Civilians ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Complete the chronological and causal revision notes for Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (c1500–c1700)",
+      "date": "c1500–c1700",
+      "title": "Case Study — The Battle of Naseby (14 June 1645)",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Battle of Naseby (14 June 1645) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Battle of Naseb",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Battle of Naseby (14 June 1645)."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (c1700–c1900)",
+      "date": "c1700–c1900",
+      "title": "Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900 on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Industrialisation, Rifled Weapon",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Complete the chronological and causal revision notes for Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (c1700–c1900)",
+      "date": "c1700–c1900",
+      "title": "Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900 on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Cardwell’s Army Reforms, Civilia",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Complete the chronological and causal revision notes for Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (c1700–c1900)",
+      "date": "c1700–c1900",
+      "title": "Case Study — The Battle of Waterloo (18 June 1815)",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Battle of Waterloo (18 June 1815) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Battle of Water",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Battle of Waterloo (18 June 1815)."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (c1700–c1900)",
+      "date": "c1700–c1900",
+      "title": "Case Study — The Battle of Balaclava (25 October 1854)",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Battle of Balaclava (25 October 1854) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Battle of Balac",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Battle of Balaclava (25 October 1854)."
+    },
+    {
+      "lessonIndex": 12,
+      "lessonId": "lesson_13",
+      "milestoneBadge": "KT 4.1 (c1900–present)",
+      "date": "c1900–present",
+      "title": "Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Modern Weapons, Specialised Corp",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Complete the chronological and causal revision notes for Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present."
+    },
+    {
+      "lessonIndex": 13,
+      "lessonId": "lesson_14",
+      "milestoneBadge": "KT 4.2 (c1900–present)",
+      "date": "c1900–present",
+      "title": "Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Conscription, Women, Conscientio",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Complete the chronological and causal revision notes for Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present."
+    },
+    {
+      "lessonIndex": 14,
+      "lessonId": "lesson_15",
+      "milestoneBadge": "KT 4.3 (c1900–present)",
+      "date": "c1900–present",
+      "title": "Case Study — The Western Front & Battle of the Somme (1916)",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Western Front & Battle of the Somme (1916) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Western Front &",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Western Front & Battle of the Somme (1916)."
+    },
+    {
+      "lessonIndex": 15,
+      "lessonId": "lesson_16",
+      "milestoneBadge": "KT 4.4 (c1900–present)",
+      "date": "c1900–present",
+      "title": "Case Study — The Iraq War (2003)",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Case Study — The Iraq War (2003) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Case Study — The Iraq War (2003)",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Complete the chronological and causal revision notes for Case Study — The Iraq War (2003)."
+    },
+    {
+      "lessonIndex": 16,
+      "lessonId": "lesson_17",
+      "milestoneBadge": "KT 5.1 (1939–1945)",
+      "date": "1939–1945",
+      "title": "Target London — Capital Role, Docks & 1939 Preparations",
+      "pageRef": "London & WWII Workbook • pp. 2–3",
+      "desc": "Why was London a prime target in 1939, and how well did Britain prepare citizens?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Target London — Capital Role, Docks & 1939 Preparations on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Target London — Capital Role, Do",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for Target London — Capital Role, Docks & 1939 Preparations."
+    },
+    {
+      "lessonIndex": 17,
+      "lessonId": "lesson_18",
+      "milestoneBadge": "KT 5.2 (1939–1945)",
+      "date": "1939–1945",
+      "title": "Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45)",
+      "pageRef": "London & WWII Workbook • pp. 2–3",
+      "desc": "How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Nature of Attacks — Black Saturd",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45)."
+    },
+    {
+      "lessonIndex": 18,
+      "lessonId": "lesson_19",
+      "milestoneBadge": "KT 5.3a (1939–1945)",
+      "date": "1939–1945",
+      "title": "Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green",
+      "pageRef": "London & WWII Workbook • pp. 2–3",
+      "desc": "How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Blitz Shelters & Disasters — The",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green."
+    },
+    {
+      "lessonIndex": 19,
+      "lessonId": "lesson_20",
+      "milestoneBadge": "KT 5.3b (1939–1945)",
+      "date": "1939–1945",
+      "title": "Everyday Survival — Work Disruption, Leisure & Morale (1939–45)",
+      "pageRef": "London & WWII Workbook • pp. 2–3",
+      "desc": "How far did London carry on work and leisure normally, and was morale really fragile?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Everyday Survival — Work Disruption, Leisure & Morale (1939–45) on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Everyday Survival — Work Disrupt",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for Everyday Survival — Work Disruption, Leisure & Morale (1939–45)."
+    },
+    {
+      "lessonIndex": 20,
+      "lessonId": "lesson_21",
+      "milestoneBadge": "KT 5.4 (1939–1945)",
+      "date": "1939–1945",
+      "title": "London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’",
+      "pageRef": "London & WWII Workbook • pp. 2–3",
+      "desc": "How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’ on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "London’s Response — The Royal Fa",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’."
+    },
+    {
+      "lessonIndex": 21,
+      "lessonId": "lesson_22",
+      "milestoneBadge": "KT 5.5 (1939–1945)",
+      "date": "1939–1945",
+      "title": "Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries",
+      "pageRef": "London & WWII Workbook • pp. 2–3",
+      "desc": "What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?",
+      "sketchPrompt": "Branch out Causes, Key Developments & Consequences for Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries on your Revision Timeline Spine",
+      "sketchIdeas": [
+        "📌 Initial Shift",
+        "📌 Turning Point",
+        "📌 Outcome"
+      ],
+      "conceptTitle": "Blitz Purpose, Propaganda, Censo",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Initial Shift"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Turning Point"
+        },
+        {
+          "label": "Consequence",
+          "value": "Outcome"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries."
     }
   ]
 };

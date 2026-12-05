@@ -40,8 +40,8 @@ export const EDEXCEL_OPTIONS = [
     specFile: '/data/specifications/paper1_12_warfare_british_society.json',
     shortTitle: 'Warfare + London Blitz',
     fullTitle: 'Warfare and British society, c1250–present & London WWII, 1939–45',
-    unitId: null,
-    hasFullUnit: false,
+    unitId: 'warfare_british_society',
+    hasFullUnit: true,
     historicEnvLabel: 'Historic Environment: London and the Second World War, 1939–45',
   },
   {
@@ -158,8 +158,8 @@ export const EDEXCEL_OPTIONS = [
     specFile: '/data/specifications/paper3_30_russia_soviet_union.json',
     shortTitle: 'Russia & Soviet Union',
     fullTitle: 'Russia and the Soviet Union, 1917–41',
-    unitId: null,
-    hasFullUnit: false,
+    unitId: 'russia_soviet_union',
+    hasFullUnit: true,
   },
   {
     code: '31',
@@ -290,6 +290,15 @@ const UNIT_SLOT_MAP = {
     p1_q4: 'mb_q4',
     p1_q56: 'mb_q56',
   },
+  warfare_british_society: {
+    p1_q1a: 'wb_q1',
+    p1_q1b: 'wb_q1',
+    p1_q2a: 'wb_q2a',
+    p1_q2b: 'wb_q2b',
+    p1_q3: 'wb_q3',
+    p1_q4: 'wb_q4',
+    p1_q56: 'wb_q56',
+  },
   eee: {
     p2b_q1a: 'eee_q1',
     p2b_q1b: 'eee_q1',
@@ -342,6 +351,14 @@ const UNIT_SLOT_MAP = {
     p3_q3b: 'wng_q3b',
     p3_q3c: 'wng_q3c',
     p3_q3d: 'wng_q3d',
+  },
+  russia_soviet_union: {
+    p3_q1: 'rsu_q1',
+    p3_q2: 'rsu_q2',
+    p3_q3a: 'rsu_q3a',
+    p3_q3b: 'rsu_q3b',
+    p3_q3c: 'rsu_q3c',
+    p3_q3d: 'rsu_q3d',
   },
   usa: {
     p3_q1: 'usa_q1',

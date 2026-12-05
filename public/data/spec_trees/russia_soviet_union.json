@@ -1,0 +1,808 @@
+{
+  "unitId": "russia_soviet_union",
+  "optionCode": "1HI0/30",
+  "paperLabel": "Paper 3 · Modern Depth Study",
+  "courseTitle": "Russia and the Soviet Union, 1917–41",
+  "examDateBoundary": "1917–1941",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Chronology ends in June 1941 (Operation Barbarossa and WWII military campaigns are excluded).",
+  "rescueTop10": [
+    {
+      "year": "Feb–Mar 1917",
+      "event": "February Revolution & Tsar Nicholas II’s Abdication",
+      "significance": "WWI food/rail collapse plus garrison mutiny ended 304 years of Romanov rule."
+    },
+    {
+      "year": "Apr 1917",
+      "event": "Lenin’s April Theses & \"Peace, Bread and Land\"",
+      "significance": "Split Bolsheviks from Dual Control and rallied tired workers, peasants and soldiers."
+    },
+    {
+      "year": "Oct 1917",
+      "event": "Bolshevik Seizure of Power",
+      "significance": "Trotsky’s MRC Red Guards occupied Petrograd hubs while the cruiser Aurora signalled the Winter Palace arrest."
+    },
+    {
+      "year": "Mar 1918",
+      "event": "Treaty of Brest-Litovsk",
+      "significance": "Ended Russia’s First World War at huge territorial cost, igniting Civil War and Allied intervention."
+    },
+    {
+      "year": "1918–21",
+      "event": "Civil War, Red Terror & War Communism",
+      "significance": "Trotsky’s Red Army and Cheka ensured Communist survival despite famine and Kronstadt revolt."
+    },
+    {
+      "year": "Mar 1921",
+      "event": "New Economic Policy (NEP) & Ban on Factions",
+      "significance": "Tax-in-kind and small private trade revived harvests while locking in one-party Moscow centralisation."
+    },
+    {
+      "year": "1924–29",
+      "event": "Stalin’s Struggle for Power",
+      "significance": "Using General Secretary patronage and Socialism in One Country, Stalin removed Trotsky, Zinoviev, Kamenev and Bukharin."
+    },
+    {
+      "year": "1929–33",
+      "event": "Collectivisation, Kulaks & Ukrainian Famine",
+      "significance": "Smashing private farming doubled city grain deliveries while costing 5–7 million famine deaths."
+    },
+    {
+      "year": "1928–41",
+      "event": "Gosplan Five-Year Plans & Stakhanovites",
+      "significance": "Quadrupled coal and steel into eastern Urals strongholds despite shoddy consumer goods and Gulag labour."
+    },
+    {
+      "year": "1934–38",
+      "event": "Great Purges, Show Trials & 1936 Constitution",
+      "significance": "Yezhov’s NKVD executed ~700,000, purged Red Army marshals, and fused terror with the Cult of Stalin."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Key topic 1: The revolutions of 1917",
+      "dateFence": "1917",
+      "outsideFenceWarning": "Keep strictly inside 1917: Brest-Litovsk (Mar 1918), the Civil War (1918–21) and War Communism belong in Key Topic 2.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "The growth of opposition to the tsar in early 1917",
+          "dateFence": "1914–FEBRUARY 1917",
+          "outsideFenceTrap": "Keep strictly inside 1917: Brest-Litovsk (Mar 1918), the Civil War (1918–21) and War Communism belong in Key Topic 2.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Growth of Opposition to the Tsar in Early 1917",
+              "dateTag": "1914–FEBRUARY 1917",
+              "lessonIndex": 0,
+              "recallPrompt": "Why was Tsarist Russia close to collapse by February 1917?",
+              "facts": [
+                "Growing discontent among peasants & town workers",
+                "Impact of the First World War: military defeats; economic, political & social effects; the Tsar as commander-in-chief",
+                "Russian armies suffered crushing First World War defeats at Tannenberg and Masurian Lakes, leaving millions dead, wounded, or captured while soldiers lacked rifles, boots, and artillery shells.",
+                "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917, while treble inflation led peasants to hoard grain rather than sell for paper roubles.",
+                "Prices soared by 300% while factory wages lagged far behind, leaving town workers queuing in freezing streets for scarce bread and coal while railway breakdowns halted food and fuel deliveries."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why opposition to the Tsar grew in early 1917."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Growth"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "The February Revolution",
+          "dateFence": "23 FEB–3 MAR 1917",
+          "outsideFenceTrap": "Keep strictly inside 1917: Brest-Litovsk (Mar 1918), the Civil War (1918–21) and War Communism belong in Key Topic 2.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "The February Revolution, 1917",
+              "dateTag": "23 FEB–3 MAR 1917",
+              "lessonIndex": 1,
+              "recallPrompt": "How did eight days of street protests topple three centuries of Romanov rule?",
+              "facts": [
+                "Immediate reasons for the February Revolution: events in Petrograd in February 1917 (incl. strikes & the mutiny in the army); The Tsar’s absence & abdication",
+                "When Petrograd’s giant Putilov steelworks locked out 30,000 workers and authorities announced bread rationing, International Women’s Day marches on 23 February united women and factory strikers demanding bread, peace, and an end to Tsarism.",
+                "On 24 and 25 February 1917, over 200,000 strikers shut trams and newspapers in a general strike, middle-class citizens marched across Neva bridges, and Cossack horsemen exchanged winks instead of charging protesters.",
+                "After troops reluctantly shot 40 unarmed demonstrators on 26 February, the Pavlovsky and Volynsky regiments refused further orders, shot their officers, armed workers, and joined the revolt across the city."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Tsar Nicholas II abdicated in March 1917."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "The"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "The Provisional Government",
+          "dateFence": "MAR–SEP 1917",
+          "outsideFenceTrap": "Keep strictly inside 1917: Brest-Litovsk (Mar 1918), the Civil War (1918–21) and War Communism belong in Key Topic 2.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "The Provisional Government, Dual Control & Kornilov",
+              "dateTag": "MAR–SEP 1917",
+              "lessonIndex": 2,
+              "recallPrompt": "Why did the Provisional Government fail to keep control between March and September 1917?",
+              "facts": [
+                "Establishment of the Provisional Government & the problems it faced (incl. ‘Dual Control’ & Soviet Order Number 1); Kerensky",
+                "Weaknesses & failures of the Provisional Government",
+                "Significance: Kornilov Revolt",
+                "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
+                "Under Dual Control, ministers had to share authority with the Petrograd Soviet, whose Order Number 1 gave elected soldier committees control over weapons and restricted officers unless the Soviet agreed.",
+                "Ministers continued the First World War to secure Western Allied loans and delayed land redistribution for legal reasons, causing troops to desert and peasants to seize noble estates violently."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Provisional Government lost control between March and September 1917."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "The"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "The Bolshevik Revolution",
+          "dateFence": "APR–OCT 1917",
+          "outsideFenceTrap": "Keep strictly inside 1917: Brest-Litovsk (Mar 1918), the Civil War (1918–21) and War Communism belong in Key Topic 2.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Lenin’s Return & the Bolshevik Seizure of Power",
+              "dateTag": "APR–OCT 1917",
+              "lessonIndex": 3,
+              "recallPrompt": "How did the Bolsheviks seize power so swiftly in October 1917?",
+              "facts": [
+                "Lenin’s return & activities (incl. the April Theses & the growth in support for the Bolshevik Party); The ‘July Days’",
+                "The Bolshevik seizure of power in October 1917; reasons for their success; roles of Trotsky & Lenin",
+                "Returning from Swiss exile on 3 April 1917, Lenin issued his April Theses ending Bolshevik cooperation with the Provisional Government and rallying workers, peasants, and soldiers behind two sharp slogans: “Peace, Bread and Land” and “All Power to the Soviets”.",
+                "Although troops scattered uncoordinated July Days protests, arrested Trotsky, and forced Lenin into Finnish hiding, war fatigue and the Kornilov Revolt restored support so Bolsheviks won majorities in the Petrograd and Moscow Soviets by September.",
+                "Lenin secretly returned to bully doubting colleagues into voting for an immediate uprising before the All-Russian Congress of Soviets met, while Trotsky organised the troops, weapons, and tactics cleanly through the Military Revolutionary Committee."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Bolsheviks were able to seize power in October 1917."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Lenin’s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Key topic 2: The Bolsheviks in power, 1917–24",
+      "dateFence": "1917–1924",
+      "outsideFenceWarning": "Keep strictly inside 1917–24: Stalin’s Five-Year Plans, collectivisation and 1936–38 Show Trials sit in Key Topics 3 and 4.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "Early consolidation of power, 1917–18",
+          "dateFence": "Oct 1917 – Mar 1918",
+          "outsideFenceTrap": "Keep strictly inside 1917–24: Stalin’s Five-Year Plans, collectivisation and 1936–38 Show Trials sit in Key Topics 3 and 4.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Early Bolshevik Rule & Brest-Litovsk",
+              "dateTag": "Oct 1917 – Mar 1918",
+              "lessonIndex": 4,
+              "recallPrompt": "How did Lenin secure Bolshevik power and end Russia’s First World War?",
+              "facts": [
+                "Early Bolshevik decrees of November–December 1917",
+                "Removal of opposition (incl. the Constituent Assembly & the execution of Tsar Nicholas II & his family)",
+                "Reasons for, main terms & significance of, the Treaty of Brest-Litovsk; Different reactions in Russia to the Treaty",
+                "Governing through Sovnarkom on 26 October 1917, Lenin issued rapid decrees on peace and land legalising peasant seizures of aristocratic and Church estates, plus an eight-hour working day and unemployment insurance for workers.",
+                "While offering popular concessions, Lenin crushed rival parties by banning opposition newspapers, outlawing the liberal Kadets, and creating the Cheka secret police under Felix Dzerzhinsky.",
+                "When Russia’s November 1917 election gave the Socialist Revolutionaries 370 seats against 175 Bolshevik seats, Lenin rejected parliamentary democracy as bourgeois and sent Red Guards to close the Tauride Palace."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Early"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The Civil War, 1918–21",
+          "dateFence": "1918 – 1921",
+          "outsideFenceTrap": "Keep strictly inside 1917–24: Stalin’s Five-Year Plans, collectivisation and 1936–38 Show Trials sit in Key Topics 3 and 4.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "The Civil War & Bolshevik Victory",
+              "dateTag": "1918 – 1921",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did the Reds win the Russian Civil War against the Whites and foreign powers?",
+              "facts": [
+                "Reasons for, key events & effects of the Civil War",
+                "Reasons for the Bolshevik victory (incl. the strengths of the Bolsheviks, role of Trotsky, foreign intervention & the weaknesses of the Whites)",
+                "Anger over Brest-Litovsk, closing the Constituent Assembly and grain seizures united monarchists and SRs into White armies, sparked by the Czech Legion’s railway revolt in May 1918 while peasant Greens fought both sides.",
+                "Unlike First World War trenches, fighting surged along railway lines with atrocities by both sides, while half-hearted foreign intervention from Britain, France, Japan and the USA let Reds pose as patriots.",
+                "As War Commissar, Trotsky expanded the Red Army to five million conscripts, forced experienced ex-tsarist officers to serve under political commissars, restored the death penalty, and rallied troops from his armoured train."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Bolsheviks won the Russian Civil War (1918–21)."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "The"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Moves towards totalitarianism",
+          "dateFence": "1918 – 1922",
+          "outsideFenceTrap": "Keep strictly inside 1917–24: Stalin’s Five-Year Plans, collectivisation and 1936–38 Show Trials sit in Key Topics 3 and 4.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Red Terror, War Communism & Kronstadt",
+              "dateTag": "1918 – 1922",
+              "lessonIndex": 6,
+              "recallPrompt": "How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?",
+              "facts": [
+                "The Red Terror & Cheka; The Kronstadt Mutiny",
+                "Bolshevik centralisation (incl. Lenin & the Politburo); Setting up of the USSR",
+                "Fearing Czech troops would rescue Tsar Nicholas II, Ural Bolsheviks executed the imperial family in July 1918; after Fanny Kaplan shot Lenin in August, Dzerzhinsky’s Cheka unleashed the Red Terror.",
+                "Losing Ukraine and rising inflation threatened hunger in cities and the Red Army, so Lenin launched War Communism to nationalise factories, ban strikes, outlaw private trade and use armed detachments for grain requisitioning.",
+                "Peasants killed livestock and sowed half as much grain rather than surrender harvests, sparking a catastrophic 1921 famine that killed five million people alongside furious strikes in starving cities."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why War Communism became so unpopular in Soviet Russia by 1921."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Red"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "Economic and social change, 1918–24",
+          "dateFence": "1921 – 1924",
+          "outsideFenceTrap": "Keep strictly inside 1917–24: Stalin’s Five-Year Plans, collectivisation and 1936–38 Show Trials sit in Key Topics 3 and 4.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "The NEP & Bolshevik Social Change",
+              "dateTag": "1921 – 1924",
+              "lessonIndex": 7,
+              "recallPrompt": "Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
+              "facts": [
+                "Reasons for & features of, War Communism; Causes of its unpopularity",
+                "Reasons for & features of, the New Economic Policy; Different reactions to the NEP; Its effects on the economy, 1921–24",
+                "Social changes (incl. Bolshevik policies on women, education & culture)",
+                "Facing famine, peasant revolts and the Kronstadt Mutiny, Lenin introduced the NEP in March 1921 to restore food supplies by replacing grain seizures with a fixed tax and allowing peasants to sell surplus crops for profit.",
+                "The NEP boosted the economy and ended urban starvation while wealthy Nepmen dominated trade, yet slow factory recovery caused the 1923 Scissors Crisis and provoked angry different reactions inside the Party.",
+                "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24)."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "The"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Key topic 3: Stalin’s rise to power and dictatorship, 1924–41",
+      "dateFence": "1924–1941",
+      "outsideFenceWarning": "Keep strictly inside 1924–41: Great Patriotic War campaigns (Stalingrad 1942–43, Kursk) lie beyond the 1941 specification cutoff.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "The struggle for power, 1924–28",
+          "dateFence": "1924 – 1929",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: Great Patriotic War campaigns (Stalingrad 1942–43, Kursk) lie beyond the 1941 specification cutoff.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "The Struggle for Power & Stalin’s Rise",
+              "dateTag": "1924 – 1929",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?",
+              "facts": [
+                "Strengths & weaknesses of Stalin & his rivals (Trotsky, Kamenev, Zinoviev & Bukharin)",
+                "Reasons for the emergence of Stalin as leader of the USSR (incl. the removal of rivals for the leadership in the years 1924–28)",
+                "Lenin left no official successor; his private Testament criticised both Trotsky’s arrogance and Stalin’s rudeness, yet Kamenev and Zinoviev persuaded the Central Committee to suppress it out of fear of Trotsky.",
+                "Politburo rivals underestimated General Secretary Stalin, whose Lenin Enrolment recruited half a million loyal workers, whereas Trotsky seemed arrogant, Zinoviev and Kamenev looked hesitant over 1917, and Bukharin lacked Party organisation.",
+                "Teaming up with Kamenev and Zinoviev, Stalin painted Trotsky’s \"Permanent Revolution\" as reckless and appealed to Russian pride with \"Socialism in One Country\", forcing Trotsky to resign as War Commissar in 1925."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Joseph Stalin emerged as leader of the USSR by 1929."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the nature and methods of Stalin’s purges in the 1930s? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "The"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "The use of terror in the 1930s",
+          "dateFence": "1934 – 1939",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: Great Patriotic War campaigns (Stalingrad 1942–43, Kursk) lie beyond the 1941 specification cutoff.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Purges, Show Trials & the NKVD Police State",
+              "dateTag": "1934 – 1939",
+              "lessonIndex": 9,
+              "recallPrompt": "Why did Stalin unleash the Great Terror, and how did the NKVD enforce a police state?",
+              "facts": [
+                "Reasons for, nature of & consequences of the purges (incl. the purges of the armed forces)",
+                "Work of the secret police (NKVD); the use of & conditions in, the labour camps",
+                "Reasons for & the importance of, the show trials of 1936–1938",
+                "Stalin feared popular rival Sergei Kirov, Nazi German invasion and economic chaos; Kirov’s suspicious December 1934 murder gave Stalin the pretext to hunt imaginary \"Trotskyite traitors\" and crush any remaining independent voices.",
+                "Filmed before foreign journalists, the three Moscow Show Trials forced Zinoviev, Kamenev and Bukharin through torture and family blackmail to confess wild plots with Trotsky and Germany before execution.",
+                "Under Nikolai Yezhov from 1936 to 1938, the NKVD operated with regional arrest and execution quotas, midnight knocks, legalised torture and network informers—making the USSR a pervasive police state."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Stalin carried out the purges between 1934 and 1939."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the nature and methods of Stalin’s purges in the 1930s? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Purges,"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Propaganda and censorship",
+          "dateFence": "1929 – 1941",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: Great Patriotic War campaigns (Stalingrad 1942–43, Kursk) lie beyond the 1941 specification cutoff.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Propaganda, Official Culture & the 1936 Constitution",
+              "dateTag": "1929 – 1941",
+              "lessonIndex": 10,
+              "recallPrompt": "How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?",
+              "facts": [
+                "Official culture, socialist realism, control of education & religion; Media censorship",
+                "New Constitution of 1936",
+                "Glavlit censored every book, play and broadcast before release, hiding famines and purges while state newspapers like Pravda and street loudspeakers saturated daily life with upbeat Soviet propaganda.",
+                "From 1932 Stalin disbanded experimental groups into state unions and imposed socialist realism—requiring optimistic, easy-to-follow paintings, statues, novels and films praising noble workers and Soviet progress.",
+                "Backed by the League of the Militant Godless, Stalin demolished Moscow’s grand Cathedral, arrested 80,000 priests and shut all but 500 Orthodox churches by 1939 alongside mosques, yet over half of citizens still admitted religious faith in 1937."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Stalin was able to strengthen his dictatorship through propaganda, official culture and the 1936 Constitution."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the nature and methods of Stalin’s purges in the 1930s? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Propaganda,"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "The Cult of Stalin",
+          "dateFence": "1931 – 1941",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: Great Patriotic War campaigns (Stalingrad 1942–43, Kursk) lie beyond the 1941 specification cutoff.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "Education, Youth & Rewriting the Past",
+              "dateTag": "1931 – 1941",
+              "lessonIndex": 11,
+              "recallPrompt": "How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?",
+              "facts": [
+                "Meaning of the Cult of Stalin & reasons for its introduction",
+                "How the Cult of Stalin was achieved",
+                "Reversing 1920s progressive freedom, Stalin restored school uniforms, strict discipline, exams and core Russian, maths and science while saturating lessons with loyalty to the Cult of Stalin.",
+                "Millions joined the Young Pioneers and Komsomol for sports, camps and career chances, while Moscow glorified boy martyr Pavlik Morozov to teach children that loyalty to Stalin ranked above parents.",
+                "By purging old photographs, withdrawing library books and issuing the compulsory 1938 Short Course textbook, Stalin deleted Trotsky and other purged rivals while inventing a glorious co-partnership between himself and Lenin."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the nature and methods of Stalin’s purges in the 1930s? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Education,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "title": "Key topic 4: Economic and social changes, 1924–41",
+      "dateFence": "1924–1941",
+      "outsideFenceWarning": "Keep strictly inside 1924–41: wartime 1943–44 deportations of Chechens and Crimean Tatars lie outside 1941—use 1937 Koreans and 1935–41 Poles/Balts.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "Agriculture and collectivisation",
+          "dateFence": "1928 – 1934",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: wartime 1943–44 deportations of Chechens and Crimean Tatars lie outside 1941—use 1937 Koreans and 1935–41 Poles/Balts.",
+          "linkedLessonIndices": [
+            12
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "Collectivisation, Kulaks & the Famine in Ukraine",
+              "dateTag": "1928 – 1934",
+              "lessonIndex": 12,
+              "recallPrompt": "Why did Stalin destroy private peasant farming, and at what human cost?",
+              "facts": [
+                "Stalin’s reasons for changes in agriculture (incl. the problems of the NEP)",
+                "Organisation of collectives, mechanisation, widespread opposition & the attack on the kulaks; Famine in Ukraine",
+                "Successes & failures of collectivisation",
+                "Stalin ended Lenin’s NEP in 1928–29 to transform agriculture: feeding millions of city workers on cheap bread, exporting surplus wheat for Western machinery, promoting tractor mechanisation on kolkhozes, and smashing rural capitalist independence.",
+                "Stalin sent 25,000 urban activists to herd peasants into kolkhoz farms where Moscow seized quotas first, paid workers in leftover grain days, and rationed tractors through political Machine Tractor Stations.",
+                "Branding any prosperous or reluctant peasant a greedy \"kulak\", Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1.8 million families into cattle wagons bound for Siberian camps and barren settlements."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the impact of Stalin’s Five-Year Plans in the years 1928–41? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Collectivisation,"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "Changes in industry",
+          "dateFence": "1928 – 1941",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: wartime 1943–44 deportations of Chechens and Crimean Tatars lie outside 1941—use 1937 Koreans and 1935–41 Poles/Balts.",
+          "linkedLessonIndices": [
+            13
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "Industrialisation, Five-Year Plans & Stakhanovites",
+              "dateTag": "1928 – 1941",
+              "lessonIndex": 13,
+              "recallPrompt": "How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?",
+              "facts": [
+                "Stalin’s motives for rapid industrialisation (incl. the failings of the NEP)",
+                "Gosplan, Five-Year Plans & the Stakhanovite Movement",
+                "Successes & failures of industrialisation",
+                "Stalin’s motives mixed urgent defence against capitalist encirclement—warning Russia had ten years before being crushed—with socialist self-sufficiency and escaping the slow industrial failings of Lenin’s NEP.",
+                "Central planning agency Gosplan set binding production targets for every Soviet mine and factory: the First Plan pushed raw coal and steel, the Second expanded transport and power, and the Third pivoted heavily to weapons against Germany.",
+                "Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity jumped tenfold—forging Magnitogorsk steelworks, Kuznetsk mines, Dnieproges dam and eastern factories vital after 1941."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the impact of Stalin’s Five-Year Plans in the years 1928–41? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Industrialisation,"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "Life in the Soviet Union",
+          "dateFence": "1928 – 1941",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: wartime 1943–44 deportations of Chechens and Crimean Tatars lie outside 1941—use 1937 Koreans and 1935–41 Poles/Balts.",
+          "linkedLessonIndices": [
+            14
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "Living & Working Conditions: Towns vs Countryside",
+              "dateTag": "1928 – 1941",
+              "lessonIndex": 14,
+              "recallPrompt": "Did living and working conditions improve or worsen for different social groups between 1928 and 1941?",
+              "facts": [
+                "Living & working conditions in towns & the countryside",
+                "Differing experiences of social groups",
+                "Over twenty million rural migrants swelled Soviet towns far faster than flats were built, packing whole families into single kommunalka rooms or muddy barracks alongside six years of bread rationing and endless queues.",
+                "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs, while June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
+                "Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers, sparse electricity and minimal clinics, surviving via tiny cottage garden plots."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the impact of Stalin’s Five-Year Plans in the years 1928–41? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Living"
+            }
+          ]
+        },
+        {
+          "id": "kt4_4",
+          "code": "4.4",
+          "title": "The position of women and ethnic minorities",
+          "dateFence": "1928 – 1941",
+          "outsideFenceTrap": "Keep strictly inside 1924–41: wartime 1943–44 deportations of Chechens and Crimean Tatars lie outside 1941—use 1937 Koreans and 1935–41 Poles/Balts.",
+          "linkedLessonIndices": [
+            15
+          ],
+          "anchors": [
+            {
+              "id": "kt4_4_a1",
+              "title": "Women, Family Life & Ethnic Persecution",
+              "dateTag": "1928 – 1941",
+              "lessonIndex": 15,
+              "recallPrompt": "Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?",
+              "facts": [
+                "Changes in family life & employment & the political position of women",
+                "Reasons for & features of, the persecution of ethnic minorities",
+                "Worried by falling birth rates, teenage street gangs (bezprizorniki) and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
+                "Desperate for factory labour, Stalin drew ten million more women into paid employment—making up 43 per cent of industrial workers and 79 per cent of doctors by 1940—yet scarce nurseries left women carrying a punishing double shift at work and home.",
+                "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936, not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the impact of Stalin’s Five-Year Plans in the years 1928–41? [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "Women,"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

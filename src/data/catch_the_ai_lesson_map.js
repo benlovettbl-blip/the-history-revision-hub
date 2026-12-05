@@ -21,6 +21,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "migrants_britain",
   "monarchy_religion_power",
   "post_war_britain",
+  "russia_soviet_union",
   "second_british_empire",
   "the_shoah",
   "usa",
@@ -649,4 +650,20 @@ export const CATCH_THE_AI_LESSON_MAP = {
     "id": "aqa_norman_l11_crown_papacy",
     "label": "Catch the AI: Did Norman Kings Yield Easily to Papal Supremacy Over English Bishops?"
   },
+  "russia_soviet_union::1": {
+    "id": "rsu_february_revolution_1917",
+    "label": "Catch the AI: Did Revolutionary Party Leaders Plan and Control the February Revolution?"
+  },
+  "russia_soviet_union::6": {
+    "id": "rsu_war_communism_kronstadt_1921",
+    "label": "Catch the AI: Were Only Foreign White Enemies Challenging Bolshevik Rule in 1921?"
+  },
+  "russia_soviet_union::9": {
+    "id": "rsu_great_terror_gulag_1930s",
+    "label": "Catch the AI: Did Stalin’s Purges Only Affect High-Ranking Politicians in Moscow Courtrooms?"
+  },
+  "russia_soviet_union::12": {
+    "id": "rsu_collectivisation_famine_1932",
+    "label": "Catch the AI: Did Collectivisation Modernise Soviet Villages Smoothly Without Mass Suffering?"
+  }
 };

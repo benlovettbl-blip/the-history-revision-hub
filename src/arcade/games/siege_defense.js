@@ -1144,7 +1144,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       <div class="sd-prize-banner">
         <span class="sd-prize-choc">🍫</span>
         <div>
-          <strong>END-OF-TERM PRIZE:</strong> Whoever is <strong>#1 on the High Score Board on the last day of term</strong> receives a <strong>Large Chocolate Bar</strong> from their teacher!
+          <strong>END-OF-TERM PRIZE:</strong> Whoever is <strong>#1 on the High Score Board on the last day of term</strong> receives <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher!
         </div>
       </div>
       <div class="sd-stat-grid">

@@ -2053,7 +2053,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       results.push({
         id: 'q2',
         pillLabel: 'Q4(b): Explain Why [12m]',
-        badge: 'Edexcel Paper 2 • Option B1 Q4(b)',
+        badge: `Edexcel Paper 2 • ${optLabel} Q4(b)`,
         tariff: '12 Marks • 19 Mins',
         prompt: q2.question,
         stimulus: q2.prompt || null,
@@ -2073,7 +2073,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       results.push({
         id: 'q3',
         pillLabel: 'Q4(c): Essay [16m]',
-        badge: 'Edexcel Paper 2 • Option B1 Q4(c) (0 SPaG)',
+        badge: `Edexcel Paper 2 • ${optLabel} Q4(c) (0 SPaG)`,
         tariff: '16 Marks (0 SPaG) • 30 Mins',
         prompt: q3.question,
         stimulus: q3.prompt || null,
@@ -2157,7 +2157,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
       });
     }
-  } else if (unitId === 'crime_punishment' || unitId === 'migrants_britain') {
+  } else if (unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'warfare_british_society') {
     const q1 = rawQuestions.find(
       (q) =>
         q.type === 'similarity_difference_4m' ||

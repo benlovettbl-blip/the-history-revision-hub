@@ -27,7 +27,7 @@ import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
-export const PAPER3_INTERPRETATION_UNITS = new Set(['weimar_nazi_germany', 'usa']);
+export const PAPER3_INTERPRETATION_UNITS = new Set(['weimar_nazi_germany', 'usa', 'russia_soviet_union']);
 
 // Explicit contrasting two-historian casting for canonical lessons (gender-matched to real cited scholars)
 const CANONICAL_CLASH_CAST = {
@@ -517,7 +517,7 @@ function writeUnitMirrors(unitId, unitData) {
 }
 
 export async function syncPaper3InterpretationAudio(
-  targetUnits = ['weimar_nazi_germany', 'usa'],
+  targetUnits = ['weimar_nazi_germany', 'usa', 'russia_soviet_union'],
   { forceAudio = false, skipTts = false, skipDbBuild = false } = {},
 ) {
   const units = targetUnits.filter((u) => PAPER3_INTERPRETATION_UNITS.has(u));
@@ -693,6 +693,7 @@ export async function syncPaper3InterpretationAudio(
 
   if (mockBankChanged) {
     const p3BankPath = path.join(ROOT, 'src', 'engine', 'mock_exam_bank_p3.js');
+    const russiaBankPath = path.join(ROOT, 'src', 'engine', 'mock_exam_bank_russia_soviet_union.js');
     if (fs.existsSync(p3BankPath)) {
       const p3Only = {
         weimar_nazi_germany: mockBank.weimar_nazi_germany,
@@ -700,9 +701,16 @@ export async function syncPaper3InterpretationAudio(
       };
       fs.writeFileSync(
         p3BankPath,
-        `/**\n * Paper 3 Unseen Mock Question Bank (Weimar & Nazi Germany, USA 1954–75).\n */\nexport const MOCK_BANK_P3 = ${JSON.stringify(p3Only, null, 2)};\n`,
+        `/**\n * Paper 3 Unseen Mock Question Bank (Weimar & Nazi Germany, USA 1954–75).\n * Balanced across all 32 Paper 3 lessons with 100% Pearson Edexcel 1HI0 specification alignment.\n */\nexport const MOCK_BANK_P3 = ${JSON.stringify(p3Only, null, 2)};\n`,
         'utf8',
       );
+      if (mockBank.russia_soviet_union) {
+        fs.writeFileSync(
+          russiaBankPath,
+          `/**\n * Paper 3 Option 30 Unseen Mock Question Bank — Russia and the Soviet Union, 1917–41 (1HI0/30).\n */\nexport const MOCK_BANK_RUSSIA_SOVIET_UNION = ${JSON.stringify({ russia_soviet_union: mockBank.russia_soviet_union }, null, 2)};\n`,
+          'utf8',
+        );
+      }
     } else {
       const outMockJs = `/**
  * Auto-generated & curated Unseen Mock Question Bank per Unit & Lesson.

@@ -228,9 +228,11 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
   if (
     currentUnitId === 'crime_punishment' ||
     currentUnitId === 'migrants_britain' ||
+    currentUnitId === 'warfare_british_society' ||
     currentUnitId === 'edexcel_medicine' ||
     currentUnitId === 'cme_new' ||
     currentUnitId === 'weimar_nazi_germany' ||
+    currentUnitId === 'russia_soviet_union' ||
     currentUnitId === 'eee' ||
     currentUnitId === 'usa' ||
     currentUnitId === 'american_west' ||
@@ -302,6 +304,59 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
           bgPos: 'center 35%',
           enquiry: 'How did Caribbean communities build vibrant culture, confront racism and policing, and pioneer activism in Notting Hill?',
+        },
+      ];
+    } else if (currentUnitId === 'warfare_british_society') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Medieval Warfare and English Society, c1250–c1500',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#dc2626',
+          image: '/images/warfare_british_society/l01_banner_medieval_army.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did infantry longbowmen rise while the mounted knight declined across Falkirk (1298) and Agincourt (1415)?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: Early Modern Warfare and English Society, c1500–c1700',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #78350f, #d97706)',
+          border: '#d97706',
+          image: '/images/warfare_british_society/l05_banner_de_gheyn_musketeer.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did pike-and-shot, the New Model Army (1645), Naseby, and Civil War requisitioning reshape warfare and society?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: Warfare and British Society in 18th & 19th C., c1700–c1900',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#2563eb',
+          image: '/images/warfare_british_society/l09_banner_woolwich_arsenal.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did industrialisation, Cardwell’s reforms, war reporting, Waterloo (1815), and Balaclava (1854) modernise British war?',
+        },
+        {
+          id: 'KT4',
+          title: 'Key Topic 4: Warfare and British Society in Modern Era, c1900–present',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#0d9488',
+          image: '/images/warfare_british_society/l13_banner_mark_iv_tank.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Total War conscription, industrial slaughter at the Somme (1916), nuclear fear, and Iraq (2003) change war and society?',
+        },
+        {
+          id: 'KT5',
+          title: 'Section A Historic Environment: London and the Second World War, 1939–45',
+          prefix: 'KT 5',
+          gradient: 'linear-gradient(135deg, #4c1d95, #7c3aed)',
+          border: '#7c3aed',
+          image: '/images/warfare_british_society/l17_banner_london_evacuation_1939.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Londoners endure the Blitz, V1/V2 attacks, Tube shelters, morale campaigns, and wartime censorship?',
         },
       ];
     } else if (currentUnitId === 'crime_punishment') {
@@ -456,7 +511,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           prefix: 'lesson_1_',
           gradient: 'linear-gradient(135deg, #1e3a8a, #3b82f6)',
           border: '#3b82f6',
-          image: 'images/weimar_kt1_cover.jpg',
+          image: '/images/weimar_kt1_cover.jpg',
           enquiry: 'To what extent did the Weimar Republic recover from its early crises by 1929?',
         },
         {
@@ -465,7 +520,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           prefix: 'lesson_2_',
           gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
           border: '#dc2626',
-          image: 'images/weimar_kt2_cover.jpg',
+          image: '/images/weimar_kt2_cover.jpg',
           enquiry: 'How did the Nazi Party grow from a fringe movement into the ruling party of Germany by 1933?',
         },
         {
@@ -474,7 +529,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           prefix: 'lesson_3_',
           gradient: 'linear-gradient(135deg, #4b5563, #1f2937)',
           border: '#1f2937',
-          image: 'images/weimar_kt3_cover.jpg',
+          image: '/images/weimar_kt3_cover.jpg',
           enquiry: 'How did Hitler dismantle democracy and maintain control through terror and propaganda?',
         },
         {
@@ -483,8 +538,50 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           prefix: 'lesson_4_',
           gradient: 'linear-gradient(135deg, #4d7c0f, #65a30d)',
           border: '#65a30d',
-          image: 'images/weimar_kt4_cover.jpg',
+          image: '/images/weimar_kt4_cover.jpg',
           enquiry: 'How far did Nazi policies transform everyday life for women, youth, workers, and minorities?',
+        },
+      ];
+    } else if (
+      currentUnitId === 'russia_soviet_union' ||
+      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Soviet Union'))
+    ) {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: The Revolutions of 1917',
+          prefix: 'lesson_1_',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #3b82f6)',
+          border: '#3b82f6',
+          image: '/images/russia_soviet_union/cover_kt1_1917_revolution.jpg',
+          enquiry: 'Why did two revolutions topple both Tsarist autocracy and the Provisional Government in 1917?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: The Bolsheviks in Power (1917–24)',
+          prefix: 'lesson_2_',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#dc2626',
+          image: '/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg',
+          enquiry: 'How did the Bolsheviks survive Civil War, terror and economic collapse by 1924?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: Stalin in Power (1924–41)',
+          prefix: 'lesson_3_',
+          gradient: 'linear-gradient(135deg, #4b5563, #1f2937)',
+          border: '#1f2937',
+          image: '/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg',
+          enquiry: 'How did Stalin outmanoeuvre all rivals and enforce a totalitarian police state?',
+        },
+        {
+          id: 'KT4',
+          title: 'Key Topic 4: Economy and Society (1924–41)',
+          prefix: 'lesson_4_',
+          gradient: 'linear-gradient(135deg, #065f46, #059669)',
+          border: '#059669',
+          image: '/images/russia_soviet_union/cover_kt4_economy_society.jpg',
+          enquiry: 'How far did Five-Year Plans and collectivisation transform Soviet life by 1941?',
         },
       ];
     } else if (

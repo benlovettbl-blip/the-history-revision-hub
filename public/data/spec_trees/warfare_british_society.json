@@ -1,0 +1,944 @@
+{
+  "unitId": "warfare_british_society",
+  "optionCode": "1HI0/12",
+  "paperLabel": "Paper 1 · Option 12 (Thematic Study & Historic Environment)",
+  "courseTitle": "Warfare and British society, c1250–present and London and the Second World War, 1939–45",
+  "examDateBoundary": "c1250–present & London 1939–45",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/12). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Anglo-Saxon and early Norman campaigns before c1250 provide background context only; Edexcel Option 12 begins at c1250.",
+  "rescueTop10": [
+    {
+      "year": "1285–1453",
+      "event": "Feudal Levy, Statute of Winchester, Longbows & Decline of the Knight",
+      "significance": "Traces how Assize of Arms, scutage, and paid infantry longbowmen displaced the medieval mounted knight as plate armour and early siege cannon changed tactics."
+    },
+    {
+      "year": "1298 & 1415",
+      "event": "Battle of Falkirk (1298) & Battle of Agincourt (1415)",
+      "significance": "Contrasts Edward I breaking Wallace’s schiltrons with massed Welsh longbowmen against Henry V using wooden stakes, narrow woods, and mud to crush French heavy cavalry."
+    },
+    {
+      "year": "1642–1689",
+      "event": "Pike-and-Shot, New Model Army (1645), Naseby & Civilian Civil War Strain",
+      "significance": "New Model Army merit promotion, red coats, and discipline at Naseby contrasted with free quarter, monthly assessments, town sieges, and neutralist Clubmen."
+    },
+    {
+      "year": "1815",
+      "event": "Battle of Waterloo — Reverse Slope, Squares & Prussian Allies",
+      "significance": "Peak of smoothbore Brown Bess muskets and infantry squares; Wellington’s reverse-slope shelter held Hougoumont until Blücher crushed Napoleon’s flank."
+    },
+    {
+      "year": "1854–1881",
+      "event": "Balaclava (1854), W.H. Russell, Cardwell Reforms & Rifle Industrialisation",
+      "significance": "Minié bullets, Bessemer steel, steam logistics, and Crimea telegraph/photo reporting drove Edward Cardwell to end purchase, link county regiments, and ban peacetime flogging."
+    },
+    {
+      "year": "1916",
+      "event": "Battle of the Somme — Artillery Failure, Pals Battalions & Tank Debut",
+      "significance": "Britain’s bloodiest day (57,470 casualties on 1 July) tested General Haig’s attrition strategy and accelerated creeping barrages, light machine guns, and Mark I tanks."
+    },
+    {
+      "year": "1916–1980s",
+      "event": "Total War Conscription, Women’s Roles, Conscientious Objectors & Nuclear Fear",
+      "significance": "1916 and 1941 conscription, munitionettes, ~16,000 WW1 and ~60,000 WW2 Conscientious Objectors, radar, and Cold War nuclear anxieties ended mass separation of home front from front line."
+    },
+    {
+      "year": "2003–2016",
+      "event": "Iraq War (2003) — High-Tech Invasion vs Asymmetric IED Insurgency",
+      "significance": "GPS precision strikes toppled Saddam in weeks while disbanding the Iraqi army sparked roadside IED war in Basra, RLC EOD bomb disposal, embedded scrutiny, and the 2016 Chilcot Report."
+    },
+    {
+      "year": "1939–1943 (Sec A)",
+      "event": "Blitz London: Operation Pied Piper, Black Saturday, Tube Shelters & Disasters",
+      "significance": "Evaluates evacuation, ARP preparations, Docklands raids, 29 Dec 1940 Second Great Fire, \"Mickey’s shelter\", and tragedies at South Hallsville School (1940) and Bethnal Green (1943)."
+    },
+    {
+      "year": "1940–1945 (Sec A)",
+      "event": "V1/V2 Deptford (1944), Royal Family, Cabinet War Rooms, Censorship & Sources",
+      "significance": "Contrasts wartime morale posters and MOI censorship against Victoria Park \"Dig for Victory\", Tower moat allotments, Mass Observation diaries, and local East End borough archives."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "c1250–c1500: Medieval warfare and English society",
+      "dateFence": "c1250–c1500 (Medieval)",
+      "outsideFenceWarning": "Keep inside c1250–c1500: matchlock muskets, pike-and-shot, and the New Model Army belong to Early Modern (c1500–c1700), not Medieval.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "1. The nature of warfare",
+          "dateFence": "c1250–c1500",
+          "outsideFenceTrap": "Keep inside c1250–c1500: matchlock muskets, pike-and-shot, and the New Model Army belong to Early Modern (c1500–c1700), not Medieval.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500",
+              "dateTag": "c1250–c1500",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?",
+              "facts": [
+                "Wealthy barons and the mounted knight dominated army command because high social structure brought warhorses and steel armour, leaving peasants as poorly equipped infantry and archers.",
+                "Gunpowder cannon initially misfired and moved slowly, but by 1450 large iron bombards like Mons Meg shattered tall stone castle walls and sped up sieges.",
+                "Combat changed sharply as longbows, schiltrons, and cannon cut cavalry ratios from one-quarter to roughly one-tenth, though feudal social hierarchy still kept noble lords in command. Specification focus: Composition of the army the roles of the infantry, archer & the mounted knight; link between social structure & army command; Impact on warfare strategy, tactics & combat of new weapons & formations the longbow & schiltrons; gunpowder & the development of cannon; decline of the mounted knight."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1250–c1500 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting social structure & army command and decline of the mounted knight in combat plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "composition of the army"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "2. The experience of war",
+          "dateFence": "c1250–c1500",
+          "outsideFenceTrap": "Keep inside c1250–c1500: matchlock muskets, pike-and-shot, and the New Model Army belong to Early Modern (c1500–c1700), not Medieval.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Feudal Recruitment, Training & Impact on Civilians, c1250–c1500",
+              "dateTag": "c1250–c1500",
+              "lessonIndex": 1,
+              "recallPrompt": "How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?",
+              "facts": [
+                "Knights owed forty days of unpaid service via feudal duties or paid scutage shield-money, while Commissioners of Array picked reluctant peasants who often deserted early.",
+                "No formal army training camps existed: knights trained at jousts and hunting, while Edward III ordered every village man to practise at Sunday archery butts and banned football.",
+                "While border villagers lost livestock and coastal towns were raided, armourers, bowyers, merchant shippers, and lucky soldiers profited from royal orders and ransoms. Specification focus: Recruitment & training of combatants in the medieval feudal army; Impact of war on civilians feudal duties & army plunder on civilian lives."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1250–c1500 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting recruitment in the medieval feudal army and purveyance, taxation & army plunder on civilians plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "medieval feudal army"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "3. Case studies",
+          "dateFence": "22 July 1298",
+          "outsideFenceTrap": "Keep inside c1250–c1500: matchlock muskets, pike-and-shot, and the New Model Army belong to Early Modern (c1500–c1700), not Medieval.",
+          "linkedLessonIndices": [
+            2,
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Case Study — The Battle of Falkirk (22 July 1298)",
+              "dateTag": "22 July 1298",
+              "lessonIndex": 2,
+              "recallPrompt": "Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?",
+              "facts": [
+                "After Wallace beat the English at Stirling Bridge (1297), Edward I marched north with ~12,500 infantry and ~2,500 cavalry, cornering Wallace’s smaller ~6,000-man army near Falkirk.",
+                "Impatient English knights ignored Edward’s wait orders, circled the marsh, routed Wallace’s tiny cavalry and archers, yet failed completely to pierce the dense schiltrons.",
+                "Victory resulted from Edward’s three-to-one size advantage, Scottish cavalry desertion, and his combined use of Welsh longbowmen with cavalry to smash Wallace’s static schiltrons. Specification focus: The Battle of Falkirk 1298: reasons for its outcome; the roles of William Wallace & Edward I; The Battle of Agincourt 1415: reasons for its outcome; Henry V."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 22 July 1298 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting road to falkirk & opposing forces and edward i commands combined longbows & cavalry plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of falkirk (1298)"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Case Study — The Battle of Agincourt (25 October 1415)",
+              "dateTag": "25 October 1415",
+              "lessonIndex": 3,
+              "recallPrompt": "How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?",
+              "facts": [
+                "Dysentery during the five-week siege of Harfleur cut Henry V’s army sharply, leaving roughly 6,000 archers and 1,000 men-at-arms starving on a 150-mile march toward Calais.",
+                "When Henry marched forward within 250 yards and opened arrow fire, furious French knights charged on heavy horses, bogged down in mud, crashed onto sharpened stakes, and panicked backwards.",
+                "Over 6,000 French died against barely 400 English because Henry combined muddy funnel terrain, wooden stakes, rapid longbows, and strict unity against divided French arrogance. Specification focus: The Battle of Falkirk 1298: reasons for its outcome; the roles of William Wallace & Edward I; The Battle of Agincourt 1415: reasons for its outcome; Henry V."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 25 October 1415 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting harfleur siege & the exhausting march to calais and heavy plate armour, overcrowding & henry’s fight plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of agincourt (1415)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "c1500–c1700: Warfare and English society in the early modern period",
+      "dateFence": "c1500–c1700 (Early Modern)",
+      "outsideFenceWarning": "Keep inside c1500–c1700: Falkirk (1298) and Agincourt (1415) belong to Medieval; Cardwell’s reforms and rifled breech-loaders belong to c1700–c1900.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "1. The nature of warfare",
+          "dateFence": "c1500–c1700",
+          "outsideFenceTrap": "Keep inside c1500–c1700: Falkirk (1298) and Agincourt (1415) belong to Medieval; Cardwell’s reforms and rifled breech-loaders belong to c1700–c1900.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700",
+              "dateTag": "c1500–c1700",
+              "lessonIndex": 4,
+              "recallPrompt": "How far did early modern weaponry and a standing army transform English warfare by 1700?",
+              "facts": [
+                "Even though matchlock muskets shot slower than longbows, governments replaced bows officially by 1595 because recruits learned gun drill in weeks and lead bullets penetrated plate armour.",
+                "Heavy plate lancers vanished; faster cavalry fought at the gallop with swords and pistols, while dragoons were mounted infantry who rode ponies to hedges then dismounted to shoot.",
+                "Longbows and pikes gave way completely to flintlock muskets, bayonets, and a permanent standing army, though noble birth still dominated high officer commissions and cavalry kept vital shock roles. Specification focus: Continuity & change: the composition of the army in the sixteenth & seventeenth centuries musketeer, pikemen, dragoons & the cavalry; development of a standing army; Impact on warfare of developments in weaponry new muskets & pistols."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1500–c1700 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting from longbow to matchlock musket & reload drill and flintlock muskets, bayonets & the standing army plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How far did early modern weaponry and a standing army transform English warfare by 1700?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "musketeer"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "2. The experience of war",
+          "dateFence": "c1500–c1700",
+          "outsideFenceTrap": "Keep inside c1500–c1700: Falkirk (1298) and Agincourt (1415) belong to Medieval; Cardwell’s reforms and rifled breech-loaders belong to c1700–c1900.",
+          "linkedLessonIndices": [
+            5,
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Recruitment, Training & the New Model Army (c1500–c1700)",
+              "dateTag": "c1500–c1700",
+              "lessonIndex": 5,
+              "recallPrompt": "Why was the New Model Army created, and how did it change recruitment and training?",
+              "facts": [
+                "Under the 1558 Militia Act, Lords Lieutenant called monthly musters, forming elite county Trained Bands after 1573, though poor men bribed officers or marched half-trained.",
+                "Fairfax and Cromwell promoted captains on merit rather than noble birth, paid 8d a day regularly, dressed footmen in Venetian red coats, and flogged deserters or plunderers.",
+                "Even after Cromwell’s death and 1660 disbandment, the New Model Army set the template for national funding, red uniforms, formal drill, and disciplined regular regiments. Specification focus: Recruitment & training of combatants the New Model Army; Impact of war on civilians recruitment & requisitioning."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1500–c1700 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting elizabethan musters & stuart trained bands and printed drill books & religious commitment plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why was the New Model Army created, and how did it change recruitment and training?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "new model army"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700",
+              "dateTag": "c1500–c1700",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?",
+              "facts": [
+                "Unlike Tudor battles abroad, the Civil Wars raged inside England itself, pressing roughly a quarter of all adult men into competing forces and costing ~200,000 lives—proportionately worse than WWI.",
+                "Under military requisitioning, captains seized carts, horses, iron, and grain, while unpaid soldiers forced families into \"free quarter\" by sleeping in cottages and demanding free meals for worthless paper IOUs.",
+                "After the Civil Wars ended, battles moved back overseas to Ireland and Flanders; the 1689 Bill of Rights curbed forced billeting in homes, leaving high national taxes as civilians’ main burden. Specification focus: Recruitment & training of combatants the New Model Army; Impact of war on civilians recruitment & requisitioning."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1500–c1700 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting recruitment & compulsory disruption at home and siege devastation, town ruin & clubmen revolts plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "requisitioning"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "3. Case study",
+          "dateFence": "14 June 1645",
+          "outsideFenceTrap": "Keep inside c1500–c1700: Falkirk (1298) and Agincourt (1415) belong to Medieval; Cardwell’s reforms and rifled breech-loaders belong to c1700–c1900.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Case Study — The Battle of Naseby (14 June 1645)",
+              "dateTag": "14 June 1645",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?",
+              "facts": [
+                "Fairfax and Cromwell arrayed ~14,000 New Model troops on a slightly higher ridge behind boggy ground and hedged flanks guarded by Colonel Okey’s dismounted dragoons against ~9,000 Royalists.",
+                "Outnumbered Royalist infantry were battle-hardened veterans who fired one salvo, clubbed muskets, and pushed Fairfax’s greener first line backwards until second-line reserves held firm.",
+                "Around 1,000 Royalists died and 5,000 foot veterans were captured alongside Charles I’s private letters (\"The King’s Cabinet Opened\"), destroying his last strong field army and turning public opinion against him. Specification focus: The Battle of Naseby 1645: reasons for its outcome; Oliver Cromwell."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 14 June 1645 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting fairfax’s ridge, dragoons & opposing numbers and oliver cromwell’s ironsides decide victory plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of naseby (1645)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "c1700–c1900: Warfare and British society in the eighteenth and nineteenth centuries",
+      "dateFence": "c1700–c1900 (Industrial)",
+      "outsideFenceWarning": "Keep inside c1700–c1900: tanks, conscription, and World War aerial bombing belong to Modern Britain (c1900–present), not the 19th century.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "1. The nature of warfare",
+          "dateFence": "c1700–c1900",
+          "outsideFenceTrap": "Keep inside c1700–c1900: tanks, conscription, and World War aerial bombing belong to Modern Britain (c1900–present), not the 19th century.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900",
+              "dateTag": "c1700–c1900",
+              "lessonIndex": 8,
+              "recallPrompt": "How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?",
+              "facts": [
+                "Industrialisation introduced steam-driven machinery at Woolwich and Enfield for the mass production of weapons with identical parts, while Henry Bessemer’s 1856 process forged stronger cast steel.",
+                "Cast steel barrels, rifled bores, breech-loading mechanisms like William Armstrong’s 1855 gun, recoil buffers, and explosive shells extended heavy artillery range from under a mile to ten kilometres.",
+                "Although cavalry lasted in small numbers for reconnaissance and colonial charges, longer-range Minié rifles, breech-loaders, heavy artillery, and Maxim machine guns caused the decline of the cavalry as battle winners. Specification focus: Continuity & change: the composition of the army the decline of the cavalry; Impact on warfare of changes in weaponry rifles & bullets & the development of field guns & heavy artillery; impact on warfare of industrialisationsteam- powered transport & the mass production of weapons."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1700–c1900 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting industrialisation & the mass production of weapons and steam-powered transport & industrial supply plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "industrialisation"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "2. The experience of war",
+          "dateFence": "c1700–c1900",
+          "outsideFenceTrap": "Keep inside c1700–c1900: tanks, conscription, and World War aerial bombing belong to Modern Britain (c1900–present), not the 19th century.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900",
+              "dateTag": "c1700–c1900",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?",
+              "facts": [
+                "Before 1870, poor soldiers tricked into taking the King’s Shilling signed up for twenty-one years on low pay under brutal flogging, while untrained aristocrats bought senior officer commissions with cash.",
+                "Apart from Jacobite clashes ending at Culloden (1746), Britain escaped battles on home soil; civilians felt war mainly through William Pitt’s 1799 Income Tax, Napoleonic militia ballots, and war-industry wages.",
+                "Mass-market penny papers like the Daily Mail first stoked loud pro-war jingoism over Mafeking’s relief (1900), yet Emily Hobhouse’s stark camp testimonies and photos horrified voters over 28,000 dead Boer civilians. Specification focus: Recruitment & training of combatants Cardwell’s army reforms & professionalisation; Impact of war on civilians recruitment & requisitioning; impact on popular attitudes of the growth of newspaper reporting & photography in the nineteenth century, exemplified in the Crimean & Boer Wars."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1700–c1900 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting volunteer recruitment, harsh discipline & purchased ranks and crimean war reporting & roger fenton’s camera plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "cardwell’s army reforms"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "3. Case studies",
+          "dateFence": "18 June 1815",
+          "outsideFenceTrap": "Keep inside c1700–c1900: tanks, conscription, and World War aerial bombing belong to Modern Britain (c1900–present), not the 19th century.",
+          "linkedLessonIndices": [
+            10,
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Case Study — The Battle of Waterloo (18 June 1815)",
+              "dateTag": "18 June 1815",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?",
+              "facts": [
+                "Heavy night rain delayed Napoleon’s artillery start until 11:30am, while Duke of Wellington hid his 68,000 Allied troops safely behind the Mont-Saint-Jean reverse slope out of direct cannon view.",
+                "Mistaking British stretcher evacuations for retreat, Marshal Ney hurled twelve unsupported waves of heavy French cavalry uphill—which horses refused to pierce against four-deep Brown Bess infantry squares bristling with bayonets.",
+                "Wellington’s reverse-slope tactics and calm stamina held Napoleon off long enough for Blücher’s 48,000 Prussians to trap the French—ending Napoleon’s rule at the price of ~50,000 casualties. Specification focus: The Battle of Waterloo 1815: reasons for its outcome; Duke of Wellington; The Battle of Balaclava 1854: reasons for its outcome; Lord Raglan."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 18 June 1815 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting wellington’s ridge & delay by heavy rain and la haye sainte crisis, prussians & imperial guard plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of waterloo (1815)"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Case Study — The Battle of Balaclava (25 October 1854)",
+              "dateTag": "25 October 1854",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?",
+              "facts": [
+                "Balaclava was the vital supply port feeding Britain’s siege of Sevastopol, while Commander Lord Raglan sat 600 feet high on Sapouné Ridge seeing both valleys clearly—unlike cavalry chiefs down in flat dips.",
+                "Watching Russians drag off British guns atop Causeway Heights, Raglan sent a vague ink order with hostile Captain Nolan to Lucan, who hated brother-in-law Cardigan and ordered him down North Valley instead.",
+                "Tactically Balaclava was a bloody stalemate—Allies saved Balaclava docks, yet Russia kept Causeway Heights and guns—exposing how purchased commissions and poor orders caused tragic loss. Specification focus: The Battle of Waterloo 1815: reasons for its outcome; Duke of Wellington; The Battle of Balaclava 1854: reasons for its outcome; Lord Raglan."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 25 October 1854 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting supply port danger & lord raglan’s divided high ground and the charge of the light brigade into russian crossfire plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of balaclava (1854)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "title": "c1900–present: Warfare and British society in the modern era",
+      "dateFence": "c1900–present (Modern Britain)",
+      "outsideFenceWarning": "Keep inside c1900–present for Section B essays; reserve detailed street-level Blitz shelter, Tube, and MOI censorship analysis for Section A.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "1. The nature of warfare",
+          "dateFence": "c1900–present",
+          "outsideFenceTrap": "Keep inside c1900–present for Section B essays; reserve detailed street-level Blitz shelter, Tube, and MOI censorship analysis for Section A.",
+          "linkedLessonIndices": [
+            12
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present",
+              "dateTag": "c1900–present",
+              "lessonIndex": 12,
+              "recallPrompt": "How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?",
+              "facts": [
+                "Vickers machine guns caused stalemate in 1914; armies responded with deadly chemical weapons (chlorine and mustard gas), caterpillar-tracked tanks crushing wire, and aircraft spotting artillery before bombing.",
+                "Robert Watson-Watt’s Chain Home radar warned RAF fighters of incoming German bombers in 1940, while 1945 nuclear weapons created Cold War deterrence where superpowers feared mutual nuclear ruin.",
+                "Dealing with guerrilla warfare in the twenty-first century proved hard because insurgents blended into crowded civilians without uniforms, planted cheap homemade IEDs, and used internet propaganda. Specification focus: Continuity & change: the composition of the army the growth of a logistics corps & specialised bomb disposal units; Impact on warfare of developments in weaponry, transport & surveillance machine guns, tanks, chemical & nuclear weapons, the use of radar & aircraft; impact of computerised high-tech warfare; increasing use of motor & air transport & aerial support; Dealing with guerrilla warfare in the twenty-first century."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1900–present directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting machine guns, tanks, chemical weapons & aircraft and computerised high-tech warfare & unmanned drones plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "logistics corps"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "2. The experience of war",
+          "dateFence": "c1900–present",
+          "outsideFenceTrap": "Keep inside c1900–present for Section B essays; reserve detailed street-level Blitz shelter, Tube, and MOI censorship analysis for Section A.",
+          "linkedLessonIndices": [
+            13
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present",
+              "dateTag": "c1900–present",
+              "lessonIndex": 13,
+              "recallPrompt": "Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?",
+              "facts": [
+                "When 1914 volunteers fell short of massive WWI losses, Britain passed Military Service Acts introducing conscription in 1916 and again in 1939, kept peacetime national service (1948–60), then moved to a smaller professional army.",
+                "In WWI ~16,500 Conscientious Objectors faced harsh tribunal mocking, white feathers of cowardice, and Dartmoor/prison torture; by WWII ~60,000 were treated more calmly and given vital farm, ambulance, or hospital work.",
+                "In WWI and WWII heavy censorship and Ministry of Information propaganda kept morale firm; since 1960s television and live digital reporting, instant casualty images sparked increased concern for casualties and massive protests like 2003 Iraq. Specification focus: Recruitment & training of combatants introducing conscription, national service, the recruitment of women & the development of a professional army; Impact of war on civilians recruitment & the organisation of a Home Front during the First & Second World Wars & fear of nuclear war post-1945; Attitudes to Conscientious Objectors; influence of war reporting in the period on attitudesincreased concern for casualties; Government use of censorship & propaganda in wartime."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1900–present directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting conscription, national service & back to a professional army and organising home fronts & cold war fear of nuclear war plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "conscription"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "3. Case studies",
+          "dateFence": "July–Nov 1916",
+          "outsideFenceTrap": "Keep inside c1900–present for Section B essays; reserve detailed street-level Blitz shelter, Tube, and MOI censorship analysis for Section A.",
+          "linkedLessonIndices": [
+            14,
+            15
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "Case Study — The Western Front & Battle of the Somme (1916)",
+              "dateTag": "July–Nov 1916",
+              "lessonIndex": 14,
+              "recallPrompt": "Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?",
+              "facts": [
+                "Modern machine guns and quick-firing artillery forced armies underground into 400-mile trench lines behind deep wire; after Germany bled France at Verdun, Haig launched the Somme to wear enemy manpower down in a war of attrition.",
+                "By September 1916 at Flers-Courcelette, British commanders timed deadly \"creeping barrage\" artillery walls just yards ahead of advancing troops and unveiled the world’s first Mark I tanks.",
+                "Local mourning over wiped-out Pals streets ended regional town battalions forever, cinema crowds wept watching The Battle of the Somme documentary, and hard Somme lessons underpinned Britain’s decisive 1918 combined-arms victory. Specification focus: The Western Front during the First World War & the Battle of the Somme 1916: the nature of trench warfare & war of attrition; Causes of outcome of the Somme; role of General Haig; The Iraq War 2003: reasons for its outcome; use of high-tech weaponry & surveillance techniques."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare July–Nov 1916 directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting the western front, trench warfare & war of attrition and the role of general haig at the somme plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "western front"
+            },
+            {
+              "id": "kt4_3_a2",
+              "title": "Case Study — The Iraq War (2003)",
+              "dateTag": "March–May 2003+",
+              "lessonIndex": 15,
+              "recallPrompt": "How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?",
+              "facts": [
+                "Claiming Saddam Hussein hid Weapons of Mass Destruction, PM Tony Blair sent ~46,000 professional British troops (Operation Telic) to seize southern Basra while US divisions raced to Baghdad.",
+                "Spy satellites, radar-mapping J-STARS aircraft, and unmanned Predator drones watched Iraqi tank movements around the clock even through blinding desert sandstorms, directing smart strikes in minutes.",
+                "High-tech weaponry and surveillance swiftly defeated Saddam’s conventional forces in three weeks, yet lacking post-war reconstruction and anti-IED protection dragged Britain into costly urban insurgency and scarred public trust. Specification focus: The Western Front during the First World War & the Battle of the Somme 1916: the nature of trench warfare & war of attrition; Causes of outcome of the Somme; role of General Haig; The Iraq War 2003: reasons for its outcome; use of high-tech weaponry & surveillance techniques."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare March–May 2003+ directly against another era using specific warfare evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting context & britain’s operation telic into southern iraq and outcome trap: guerrilla insurgency & urban strife plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh science/technology, government recruitment, transport/communication, and command tactics across centuries to judge: How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "iraq war (2003)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt5",
+      "number": 5,
+      "title": "Historic Environment: London and the Second World War, 1939–45",
+      "dateFence": "1939–1945 (Section A: London & WWII)",
+      "outsideFenceWarning": "Section A strictly examines London 1939–45 (Q1 Two Features, Q2a Source Utility, Q2b Follow-Up Archive)—never drift into Somme trenches or Cardwell’s reforms here.",
+      "subTopics": [
+        {
+          "id": "kt5_1",
+          "code": "5.1",
+          "title": "1. London and the Second World War, 1939–45",
+          "dateFence": "1939–1940",
+          "outsideFenceTrap": "Section A strictly examines London 1939–45 (Q1 Two Features, Q2a Source Utility, Q2b Follow-Up Archive)—never drift into Somme trenches or Cardwell’s reforms here.",
+          "linkedLessonIndices": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "anchors": [
+            {
+              "id": "kt5_1_a1",
+              "title": "Target London — Capital Role, Docks & 1939 Preparations",
+              "dateTag": "1939–1940",
+              "lessonIndex": 16,
+              "recallPrompt": "Why was London a prime target in 1939, and how well did Britain prepare citizens?",
+              "facts": [
+                "Housing Britain’s Parliament, Whitehall ministries, the Bank of England, and the Royal Family, plus 8.6 million residents, London’s significance as a target lay in breaking British command and civilian morale.",
+                "Government implementation of plans for evacuation (Operation Pied Piper) moved ~600,000 London children safely away from 1 Sept 1939, though homesickness and the quiet Phoney War brought half back before bombs fell.",
+                "While 1939 blackouts, barrage balloons, Anderson shelters, and ARP fire squads laid solid foundations, returned evacuees and thin mortar-brick street shelters left poor East End families badly exposed. Specification focus: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from national government & target significance or implementation of plans for evacuation, adding named London districts, shelters, and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + London WWII Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (East End borough shelter log, Mass Observation diary, MOI press file, LCC casualty list) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "evacuation"
+            },
+            {
+              "id": "kt5_1_a2",
+              "title": "Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45)",
+              "dateTag": "1940–1945",
+              "lessonIndex": 17,
+              "recallPrompt": "How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)?",
+              "facts": [
+                "On Black Saturday (7 September 1940), nearly 1,000 German planes hit the East End docks and gasworks in daylight and firelit dark, killing ~436 Londoners and launching 57 straight bombing nights.",
+                "After the early 1944 Little Blitz, Hitler launched ~2,400 pilotless V1 \"Doodlebug\" flying bombs onto London from June 1944; once their loud buzzing engine stopped mid-air, Londoners had seconds before a one-ton blast hit.",
+                "Between Sept 1940 and March 1945, attacks killed ~30,000 Londoners, badly wounded 50,000+, destroyed or damaged over a million Greater London buildings—especially in Stepney, Poplar, Bermondsey, and the City. Specification focus: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from black saturday & attacks on the east end docks or the \"baby blitz\" & unmanned v1 flying bombs, adding named London districts, shelters, and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + London WWII Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (East End borough shelter log, Mass Observation diary, MOI press file, LCC casualty list) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "black saturday (7 september 1940)"
+            },
+            {
+              "id": "kt5_1_a3",
+              "title": "Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green",
+              "dateTag": "1940–1943",
+              "lessonIndex": 18,
+              "recallPrompt": "How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?",
+              "facts": [
+                "Distrusting leaky brick surface shelters, thousands bought penny platform tickets and refused to leave underground stations like Aldwych, forcing the government to install three-tier bunks, toilets, medical posts, and ticketing—plus indoor steel Morrison shelters in 1941.",
+                "On 10 September 1940 a German parachute mine struck South Hallsville School near Royal Victoria Docks where 600+ bombed-out families awaited delayed evacuation buses; 77 bodies were recovered (hundreds feared buried), prompting better Rest Centres while press reports were censored.",
+                "Pressure from Mickey’s Shelter and Tube sit-ins plus shocks at South Hallsville and Bethnal Green forced ministers Herbert Morrison and Ellen Wilkinson to fund deep shelters, bunks, warm Rest Centres, and steel stair barriers. Specification focus: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from air-raid precautions: londoners open the underground stations or the south hallsville school disaster (1940), adding named London districts, shelters, and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + London WWII Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (East End borough shelter log, Mass Observation diary, MOI press file, LCC casualty list) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "underground stations"
+            },
+            {
+              "id": "kt5_1_a4",
+              "title": "Everyday Survival — Work Disruption, Leisure & Morale (1939–45)",
+              "dateTag": "1939–1945",
+              "lessonIndex": 19,
+              "recallPrompt": "How far did London carry on work and leisure normally, and was morale really fragile?",
+              "facts": [
+                "Bombs flooded Balham Tube, closed bridges, smashed power and gas mains, and forced early-evening business closing; Bank of England branches evacuated to Hampshire, while remaining commuters walked and hitchhiked over glass.",
+                "After brief 1939 shutdowns, Londoners flocked to cinemas for patriotic films and newsreels, cheered comedies like Noël Coward’s Blithe Spirit and Windmill revues (\"We Never Closed\"), and packed Myra Hess’s National Gallery piano concerts.",
+                "Though Londoners never broke into mass surrender as pre-war fears predicted, Home Intelligence and Mass Observation reports showed real morale cracks: exhaustion, bitter anger at poor East End shelters, black-market buying, and blackout looting. Specification focus: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from scale of disruption to transport, businesses & work or continuance of leisure: cinemas, theatres & concerts, adding named London districts, shelters, and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + London WWII Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (East End borough shelter log, Mass Observation diary, MOI press file, LCC casualty list) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "disruption to daily life & work"
+            },
+            {
+              "id": "kt5_1_a5",
+              "title": "London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’",
+              "dateTag": "1940–1945",
+              "lessonIndex": 20,
+              "recallPrompt": "How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response?",
+              "facts": [
+                "Rejecting secret plans to flee to Canada (sending only princesses safely to Windsor), King George VI and Queen Elizabeth stayed at Buckingham Palace—surviving nine palace bomb hits so Queen Elizabeth said she could \"look the East End in the face.\"",
+                "To beat German U-boat food shortages, ‘Dig for Victory’ doubled UK allotments toward 2 million—ploughing Victoria Park into allotments and a pig farm, digging Kensington Gardens and the Tower of London moat for potatoes and carrots.",
+                "Staying Royal Family and Cabinet War Rooms preserved vital authority and symbolic equality of sacrifice, while practical ‘Dig for Victory’ use of parks, moats, and bomb sites saved shipping space and sustained working morale. Specification focus: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from continued presence of the royal family in london or ‘dig for victory’: turning royal & public spaces into farms, adding named London districts, shelters, and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + London WWII Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (East End borough shelter log, Mass Observation diary, MOI press file, LCC casualty list) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "cabinet war rooms"
+            }
+          ]
+        },
+        {
+          "id": "kt5_2",
+          "code": "5.2",
+          "title": "2. Knowledge, selection and use of sources for historical enquiries",
+          "dateFence": "1939–1945",
+          "outsideFenceTrap": "Section A strictly examines London 1939–45 (Q1 Two Features, Q2a Source Utility, Q2b Follow-Up Archive)—never drift into Somme trenches or Cardwell’s reforms here.",
+          "linkedLessonIndices": [
+            21
+          ],
+          "anchors": [
+            {
+              "id": "kt5_2_a1",
+              "title": "Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries",
+              "dateTag": "1939–1945",
+              "lessonIndex": 21,
+              "recallPrompt": "What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?",
+              "facts": [
+                "Unable to smash RAF Fighter Command ahead of Operation Sealion invasion, Germany launched the 1940–41 Blitz to wreck East End ports and terrify Londoners into begging for peace—and returned with V1/V2 vengeance bombs in 1944 to punish Britain.",
+                "Instead of clumsy arrests, Britain used voluntary press self-censorship and D-Notices hiding disaster sites like South Hallsville (1940), Bethnal Green (1943), and exact 1944 V2 street coordinates so neither enemy aim nor public morale benefited.",
+                "For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail -> targeted question -> named local/national archive -> concrete evidence expected. Specification focus: Local source types: personal accounts & photographs, local newspapers, local council records; National source types: government records, newspapers, Mass Observation reports, newsreels, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from historical context: nature & purpose of the blitz or wartime censorship: hiding bad news & protecting secrets, adding named London districts, shelters, and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + London WWII Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (East End borough shelter log, Mass Observation diary, MOI press file, LCC casualty list) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "nature & purpose of the blitz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1815 @@
+{
+  "unitId": "warfare_british_society",
+  "tours": [
+    {
+      "id": "wb_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_1_banner"
+      ],
+      "title": "Froissart’s Chronicles — Longbowmen Confronting Mounted French Knights",
+      "eyebrow": "MEDIEVAL WARFARE • CRÉCY CHRONICLE, c1346",
+      "image": "/images/warfare_british_society/l01_banner_medieval_army.jpg",
+      "credit": "Fourteenth-century miniature from Jean Froissart’s Chronicles • BNF (Public Domain)",
+      "styleSuffix": "speaking with vivid medieval chronicler energy and poised British broadcast clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Massed Longbows",
+          "scale": 1.85,
+          "originX": 32,
+          "originY": 54,
+          "text": "Step right up to the left edge of this painted medieval parchment: unarmoured foot archers lean forward drawing six-foot wooden yew bows side by side."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mailed Chivalry",
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 48,
+          "text": "Across the centre, proud French knights spur draped warhorses forward, raising swords and crossbows beneath glittering aristocratic heraldic banners."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shifting Balance",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did kings who once trusted only noble horsemen suddenly stake whole royal campaigns on ordinary village bowmen armed with simple wood and feathers?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_a_froissart_siege_cannon"
+      ],
+      "title": "Illuminated Chronicle of a Medieval Royal Town Siege",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MEDIEVAL SIEGE CHRONICLE",
+      "image": "/images/warfare_british_society/l01_src_a_froissart_siege_cannon.jpg",
+      "credit": "Illuminated medieval chronicle showing kings accepting town surrender during formal siege operations (British Library, Public Domain).",
+      "styleSuffix": "speaking with forensic manuscript precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Castle & Gunpowder Gates",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 48,
+          "text": "Examine these painted stone towers and tight town walls built specifically to halt roaming armies in open medieval campaigns."
+        },
+        {
+          "id": "b2",
+          "label": "2. Keys & Royal Terms",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 58,
+          "text": "Outside the gatehouse, defenders kneel beside the besieging king’s tent—for medieval warfare turned far more often on stubborn starvation sieges than dramatic pitched battles."
+        },
+        {
+          "id": "b3",
+          "label": "3. Powder & Iron Shot",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 44,
+          "text": "Once heavy forged iron bombards began hammering stone masonry after 1320, no nobleman’s tall keep could ignore royal artillery for long."
+        }
+      ]
+    },
+    {
+      "id": "wb_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_2_banner"
+      ],
+      "title": "Rochester Castle Keep — Garrison Burdens & Civilian Supplies",
+      "eyebrow": "FEUDAL RECRUITMENT • ROCHESTER KEEP, c1127",
+      "image": "/images/warfare_british_society/l02_banner_medieval_siege_town.jpg",
+      "credit": "Rochester Castle great stone keep, Kent • Historic Archive (Public Domain)",
+      "styleSuffix": "speaking with grounded architectural gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Ragstone Keep",
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 36,
+          "text": "Gaze up at Rochester’s towering Kentish stone keep, guarding the Medway river crossing between coastal ports and London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carts, Timber & Grain",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 68,
+          "text": "Beneath those tall ramparts, every royal siege demanded wooden siege engines, iron bolts, salted meat, and wheat—requisitioned directly from neighbouring Kentish farms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whose War Was It?",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When feudal kings outlasted their forty-day summonses in bitter campaigns, how did tax collectors and royal purveyors pull ordinary villagers into distant quarrels?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_a_caernarfon_walls"
+      ],
+      "title": "Edward I’s Walled Defences of Caernarfon (c1283–1330)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WALLED GARRISON TOWN",
+      "image": "/images/warfare_british_society/l02_src_a_caernarfon_walls.jpg",
+      "credit": "Caernarfon Castle and town circuit walls, built by Edward I to shelter garrisons and fortified civilian burghers against local revolts (CC BY 4.0).",
+      "styleSuffix": "speaking with sharp geographical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Polygonal Curtain Walls",
+          "scale": 1.85,
+          "originX": 44,
+          "originY": 52,
+          "text": "Trace these angular stone walls curving down toward the water: Edward I encircled both garrisoned castle and chartered English trading town inside one stronghold."
+        },
+        {
+          "id": "b2",
+          "label": "2. Defended Borough Streets",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 56,
+          "text": "Royal burghers living inside paid murage tolls on market goods to repair battlements while surrounding countryside paid heavy taxes for troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crown Power in Stone",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 46,
+          "text": "Stone circuits like this prove medieval war reshaped town planning, taxation, and everyday civilian labour long after armies marched onward."
+        }
+      ]
+    },
+    {
+      "id": "wb_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_3_banner"
+      ],
+      "title": "Edward I’s Cavalry Advance Toward Falkirk Field",
+      "eyebrow": "BATTLE OF FALKIRK • 22 JULY 1298",
+      "image": "/images/warfare_british_society/l03_banner_falkirk_campaign.jpg",
+      "credit": "Nineteenth-century artwork showing Bishop of Durham’s cavalry at Falkirk (1298) • Public Domain",
+      "styleSuffix": "speaking with dramatic campaign tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banners in Motion",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 46,
+          "text": "Look across this painted cavalry charge where heavy English horsemen lower lances beside raised royal and episcopal banners."
+        },
+        {
+          "id": "b2",
+          "label": "2. Marshland Stalemate",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 62,
+          "text": "Below Falkirk ridge lay deceptive boggy ground—and waiting uphill stood William Wallace’s dense circles of twelve-foot Scottish spears."
+        },
+        {
+          "id": "b3",
+          "label": "3. Impatient Earls",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Before King Edward could even feed his hungry troops, rival English lords raced impetuously round both ends of the swamp—risking another Stirling disaster."
+        }
+      ]
+    },
+    {
+      "id": "wb_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_b_wallace_statue"
+      ],
+      "title": "Nineteenth-Century Bronze Memorial to William Wallace",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MEMORY & PATRIOTISM",
+      "image": "/images/warfare_british_society/l03_src_b_wallace_statue.jpg",
+      "credit": "Nineteenth-century bronze statue of William Wallace, sculpted centuries after 1298 to celebrate Scottish patriotism (CC BY-SA 2.0).",
+      "styleSuffix": "speaking with balanced historiographical care",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two-Handed Claymore Stance",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 38,
+          "text": "Look closely at this towering bronze warrior raised arm high above a carved stone plinth—a monument sculpted over five centuries after 1298."
+        },
+        {
+          "id": "b2",
+          "label": "2. Myth Versus Evidence",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 60,
+          "text": "Nineteenth-century sculptors cast Wallace as an invincible romantic hero, yet contemporary chronicles actually show cautious defensive planning inside dense timber-backed schiltrons."
+        },
+        {
+          "id": "b3",
+          "label": "3. Evaluating Commemoration",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When historians study Falkirk, monuments reveal far more about later nineteenth-century pride than how fourteen-foot spears met Welsh arrows in 1298."
+        }
+      ]
+    },
+    {
+      "id": "wb_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_4_banner"
+      ],
+      "title": "English Archers & Men-at-Arms Confront French Knights at Agincourt",
+      "eyebrow": "AGINCOURT • 25 OCTOBER 1415",
+      "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
+      "credit": "Fifteenth-century illumination from Vigiles du roi Charles VII • BNF (Public Domain)",
+      "styleSuffix": "speaking with taut battlefield immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tight Woodland Kill-Zone",
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 52,
+          "text": "Zoom into this fifteenth-century illumination where unarmoured English yeomen notch longbows closely along the wooden flanks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clash in Churning Mud",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "At the centre, dismounted men-at-arms lock spears and poleaxes inside wet autumn mud against packed ranks of French nobility."
+        },
+        {
+          "id": "b3",
+          "label": "3. Desperate St Crispin Gamble",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Starving, ragged, and outnumbered three to one after Harfleur’s dysentery nightmare, what gamble turned Henry V’s weary archers into slaughterous victors?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_a_agincourt_archers"
+      ],
+      "title": "Thomas Walsingham’s Illumination of Agincourt (Early 15th Century)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CONTEMPORARY CHRONICLE",
+      "image": "/images/warfare_british_society/l04_src_a_agincourt_archers.jpg",
+      "credit": "Near-contemporary illumination by Thomas Walsingham showing crowned Henry V and unarmoured English archers facing mailed French knights (Public Domain).",
+      "styleSuffix": "speaking with scholarly textual authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bare-Chested Archers",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 54,
+          "text": "Examine the left crowd of English bowmen painted by St Albans monk Thomas Walsingham: notice scant clothing and bare heads beside steel-plated knights."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dysentery Raggedness",
+          "scale": 1.85,
+          "originX": 65,
+          "originY": 50,
+          "text": "Chronicles note exhausted English archers suffered stomach sickness so fierce during the march from Harfleur that many cut away soiled breeches before battle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Royal Crown Visibility",
+          "scale": 1.7,
+          "originX": 48,
+          "originY": 34,
+          "text": "Look for Henry V’s shining golden crown in the press: wearing royal insignia openly rallied outnumbered troops when all seemed lost."
+        }
+      ]
+    },
+    {
+      "id": "wb_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_5_banner"
+      ],
+      "title": "Matchlock Musketeer Loading Under Jacob de Gheyn’s Drill Manual",
+      "eyebrow": "EARLY MODERN DRILL • JACOB DE GHEYN, 1607",
+      "image": "/images/warfare_british_society/l05_banner_de_gheyn_musketeer.jpg",
+      "credit": "Drawing by Jacob de Gheyn II, Wapenhandelinghe (1607) • Rijksmuseum (CC0)",
+      "styleSuffix": "speaking with crisp technical curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glowing Match Cord",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 42,
+          "text": "Look straight at the soldier’s left hand clutching loops of slow-burning hempen cord—the live ember needed to ignite loose gunpowder."
+        },
+        {
+          "id": "b2",
+          "label": "2. Woodcut Bandolier Bottles",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 56,
+          "text": "Across his leather chest strap dangle wooden measure cylinders, each holding one exact powder charge for forty nervous reloading steps."
+        },
+        {
+          "id": "b3",
+          "label": "3. Helpless While Loading",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "In wind or pouring rain a glowing cord could fail completely—forcing generals to lock whole squares of men behind tall wooden pikes."
+        }
+      ]
+    },
+    {
+      "id": "wb_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l5_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_a_17c_artillery"
+      ],
+      "title": "Early Modern Cast Field Gun on Strengthened Carriage Wheels",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 17TH-CENTURY ARTILLERY",
+      "image": "/images/warfare_british_society/l05_src_a_17c_artillery.jpg",
+      "credit": "Early seventeenth-century artillery engraving showing stronger wheeled carriages and cast barrels replacing clunky medieval iron staves (Public Domain).",
+      "styleSuffix": "speaking with sharp mechanical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heavy Timber Limber",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 58,
+          "text": "Examine the thick iron-rimmed wooden trail and sturdy spoked wheels lifting this heavy brass barrel clean off soggy mud tracks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cast Brass Precision",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 44,
+          "text": "Unlike clumsy fourteenth-century hooped iron tubes, seventeenth-century founders cast smooth bronze barrels in one mould with reliable trunnion pivots."
+        },
+        {
+          "id": "b3",
+          "label": "3. Quicker Siege & Field Pace",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Improved gun carriages let field commanders roll cannon right beside pike-and-shot blocks, blasting enemy ranks before cavalry ever closed."
+        }
+      ]
+    },
+    {
+      "id": "wb_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_6_banner"
+      ],
+      "title": "Pike-and-Shot Redcoats Firing in Volley Under Black-Powder Smoke",
+      "eyebrow": "NEW MODEL ARMY • 1645",
+      "image": "/images/warfare_british_society/l06_banner_new_model_army.jpg",
+      "credit": "Historical re-enactment of Civil War pike-and-shot volley firing • CC BY-SA 2.0",
+      "styleSuffix": "speaking with brisk Civil War discipline",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sixteen-Foot Ash Pikes",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 34,
+          "text": "Notice those soaring sixteen-foot wooden shafts jutting upward behind the smoke—formidable hedges designed specifically to skew charging royalist cavalry."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blinding Powder Cloud",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 54,
+          "text": "Down front, ragged volleys pour dirty grey black-powder smoke across open fields, obscuring every target within twenty paces."
+        },
+        {
+          "id": "b3",
+          "label": "3. Born Through Pay & Drill",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Before 1645, unpaid county Trained Bands drifted home after a month—so how did Parliament forge 22,000 drilled redcoats loyal enough to outlast civil war?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l6_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_a_putney_debates_pamphlet"
+      ],
+      "title": "1647 Putney Debates Tract: An Agreement of the People",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PRINTED SOLDIER PAMPHLET",
+      "image": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg",
+      "credit": "Printed 1647 title page of An Agreement of the People, drafted with New Model Army soldier representatives during the Putney Debates (Public Domain).",
+      "styleSuffix": "speaking with engaged constitutional weight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Soldier Representatives",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 32,
+          "text": "Read this bold 1647 printed title page: ordinary Agitators elected inside New Model regiments drafted political demands right beside generals."
+        },
+        {
+          "id": "b2",
+          "label": "2. Power of Mechanical Print",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 58,
+          "text": "Cheap London print shops spread soldier pamphlets overnight through camps, proving these troops were thinking political citizens rather than obedient feudal tenants."
+        },
+        {
+          "id": "b3",
+          "label": "3. Debating Democracy at Putney",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 50,
+          "text": "Questioning who earned voting rights in 1647 showed how salaried merit armies briefly turned English social hierarchies completely upside down."
+        }
+      ]
+    },
+    {
+      "id": "wb_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_7_banner"
+      ],
+      "title": "1648 Siege Map of Colchester — Earthworks & Starvation Ring",
+      "eyebrow": "CIVIL WAR CIVILIANS • COLCHESTER, 1648",
+      "image": "/images/warfare_british_society/l07_banner_colchester_siege.jpg",
+      "credit": "Contemporary 1648 Siege Map of Colchester • CC BY-SA 4.0",
+      "styleSuffix": "speaking with grim historical empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ring of Siege Forts",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 46,
+          "text": "Follow the inked chain of angular earthwork forts and linking trenches looping completely round Colchester’s ancient town walls."
+        },
+        {
+          "id": "b2",
+          "label": "2. Trapped Wool Families",
+          "scale": 1.9,
+          "originX": 60,
+          "originY": 54,
+          "text": "Inside those encircled streets sat hundreds of ordinary clothworkers with dwindling loaves, forced to eat horses, dogs, and tallow candles for eleven weeks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hidden Civilian Price",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Between weekly Westminster taxes, free quarter soldiers inside bedrooms, and savage sieges like this, why did countryside Clubmen turn against both fighting sides?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l7_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_a_hollar_london_1647"
+      ],
+      "title": "Wenceslaus Hollar’s Long View of London at the Close of Civil War",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAPITAL DEFENCES, 1647",
+      "image": "/images/warfare_british_society/l07_src_a_hollar_london_1647.jpg",
+      "credit": "Wenceslaus Hollar’s 1647 Long View of London: the capital mobilised tens of thousands of citizens in 1643 to ring itself in earthen forts (Public Domain).",
+      "styleSuffix": "speaking with rich urban detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Teeming Merchant Thames",
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 54,
+          "text": "Scan across Hollar’s sweeping Thames panorama where tall timber masts crowd the wharves of Europe’s fastest-growing port city."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eleven-Mile Fortification Ditch",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 46,
+          "text": "Beyond these spires in 1643, tens of thousands of London apprentices, women, and artisans dug an eleven-mile circuit of earthen forts against Royalist attack."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cash Engine of War",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Holding London’s ports, taxes, and print houses gave Parliament steady weekly funds—deciding victory even as taxes squeezed every street."
+        }
+      ]
+    },
+    {
+      "id": "wb_l8_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_8_banner"
+      ],
+      "title": "Northamptonshire Ridge Monument Overlooking the Field of Naseby",
+      "eyebrow": "BATTLE OF NASEBY • 14 JUNE 1645",
+      "image": "/images/warfare_british_society/l08_banner_naseby_sprigge.jpg",
+      "credit": "Stone Monument overlooking Naseby Battlefield, Northamptonshire • CC BY-SA 2.0",
+      "styleSuffix": "speaking with focused strategic calm",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Rolling Horizon",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 46,
+          "text": "Sweep across this quiet open Northamptonshire skyline—wide, unhedged pasture ridges ideal for sweeping seventeenth-century cavalry charges."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reverse-Slope Trap",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 60,
+          "text": "Just below a slight fold like this, Thomas Fairfax quietly hid second-line redcoat reserves out of royalist cannon sight until battle joined."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Fatal Temptation",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did one army stop cleanly at the height of battle to swing back onto exposed infantry, while the rival horse galloped miles away to plunder carts?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l8_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_a_kings_cabinet_opened"
+      ],
+      "title": "17th-Century Handwritten Royal Correspondence Captured After Battle",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAPTURED CABINET ARCHIVE",
+      "image": "/images/warfare_british_society/l08_src_a_kings_cabinet_opened.jpg",
+      "credit": "Seventeenth-century handwritten Stuart intelligence letter preserved by The National Archives—illustrating how paper correspondence captured at Naseby shaped politics (Public Domai",
+      "styleSuffix": "speaking with archival detective precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hurried Handwritten Ink",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 42,
+          "text": "Zoom onto these dense handwritten lines penned rapidly in dark iron-gall ink during crisis days of seventeenth-century state politics."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unmasked at Naseby",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 58,
+          "text": "When Parliament’s troopers looted King Charles’s private coach at Naseby, they seized royal letters proving he plotted foreign Catholic aid."
+        },
+        {
+          "id": "b3",
+          "label": "3. Propagandistic Bombshell",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Publishing Charles’s secret papers in London shattered royal credibility overnight—turning a military defeat on grass into total political ruin."
+        }
+      ]
+    },
+    {
+      "id": "wb_l9_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_9_banner"
+      ],
+      "title": "The Armstrong Gun Factory — Steam Lathes & Mass-Produced Steel",
+      "eyebrow": "INDUSTRIAL ARMOURY • ROYAL ARSENAL WOOLWICH",
+      "image": "/images/warfare_british_society/l09_banner_woolwich_arsenal.jpg",
+      "credit": "Interior of the Armstrong Gun Factory, Royal Arsenal Woolwich • CC BY-SA 4.0",
+      "styleSuffix": "speaking with industrial awe and crisp precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cathedral of Steam Iron",
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 42,
+          "text": "Look along these soaring overhead steel beams and dangling gantry pulleys built above rows of churning Victorian steam lathes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Breech-Loading Artillery",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 54,
+          "text": "Down the floor sit precision-bored rifled steel cannon barrels forged uniformly using William Armstrong’s wrought-iron coil techniques."
+        },
+        {
+          "id": "b3",
+          "label": "3. End of Craftsman War",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When industrial factories turned firearms and artillery into interchangeable mass-produced steel hardware, what happened to heroic cavalry charges and upright redcoat lines?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l9_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l9_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_a_maxim_machine_gun"
+      ],
+      "title": "Mechanical Section of Hiram Maxim’s 1884 Automatic Machine Gun",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MACHINE AGE DIAGRAM",
+      "image": "/images/warfare_british_society/l09_src_a_maxim_machine_gun.jpg",
+      "credit": "Technical mechanism diagram of Hiram Maxim’s 1884 water-cooled automatic machine gun, capable of 500–600 rounds a minute (Public Domain).",
+      "styleSuffix": "speaking with clear engineering focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Recoil Energy Loop",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 44,
+          "text": "Follow the crisp engineering draughtsman lines inside the breech casing: Maxim harnessed a firing bullet’s own kickback to eject and chamber the next round."
+        },
+        {
+          "id": "b2",
+          "label": "2. Heavy Brass Water Jacket",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 48,
+          "text": "Notice the broad outer cylinder wrapping the barrel—filled constantly with cold water so white-hot barrels could fire nonstop without jamming."
+        },
+        {
+          "id": "b3",
+          "label": "3. Six Hundred Bullets a Minute",
+          "scale": 1.68,
+          "originX": 68,
+          "originY": 52,
+          "text": "A single weapon firing five to six hundred brass-cartridge rounds per minute turned dense open infantry assaults into lethal industrial slaughter."
+        }
+      ]
+    },
+    {
+      "id": "wb_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_10_banner"
+      ],
+      "title": "Roger Fenton’s Photographic Van on Crimean Steppe Tracks (1855)",
+      "eyebrow": "CRIMEAN WAR REPORTING • ROGER FENTON, 1855",
+      "image": "/images/warfare_british_society/l10_banner_fenton_van_1855.jpg",
+      "credit": "Roger Fenton’s Photographic Van, Crimea (1855) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with intriguing media-history curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rolling Darkroom Box",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 48,
+          "text": "Inspect this converted wine merchant’s wagon parked squarely on bleached Crimean scrub: inside hung cramped blackout curtains and toxic chemical baths."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fragile Wet Glass Plates",
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 62,
+          "text": "Seated calmly at the reins, Fenton’s assistant drove glass collodion plates under fierce summer sun and Russian shellfire range."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Went Unphotographed?",
+          "scale": 1.65,
+          "originX": 64,
+          "originY": 52,
+          "text": "Fenton showed sunlit British supply lines cleanly to Queen Victoria’s public—yet why did his honest lens still hide frozen rags and open battlefield corpses?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l10_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_src_a_boer_war_khaki"
+      ],
+      "title": "British Soldiers Digging Khaki Trenches in South Africa (c1900)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAMPAIGN CAMERA IN SOUTH AFRICA",
+      "image": "/images/warfare_british_society/l10_src_a_boer_war_khaki.jpg",
+      "credit": "Hand-held film camera photograph showing British soldiers in neutral khaki uniforms digging South African defensive trenches around 1900 (Public Domain).",
+      "styleSuffix": "speaking with brisk visual contrast",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Farewell Bright Scarlet",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 50,
+          "text": "Look closely at the uniforms blending seamlessly into dry earth: gone forever were Waterloo’s proud scarlet coats and tall shako helmets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smokeless Rifle Realism",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 58,
+          "text": "With flat trajectories from smokeless magazine rifles hitting past 900 yards, infantrymen dug low sandy trenches immediately rather than standing upright."
+        },
+        {
+          "id": "b3",
+          "label": "3. Instant Snapshots Home",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 48,
+          "text": "Compact hand-held cameras freed war photographers from Fenton’s clunky van, letting unposed gritty reality enter twentieth-century illustrated magazines."
+        }
+      ]
+    },
+    {
+      "id": "wb_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_11_banner"
+      ],
+      "title": "William Sadler’s Panorama of Wellington’s Squares at Waterloo (1815)",
+      "eyebrow": "BATTLE OF WATERLOO • 18 JUNE 1815",
+      "image": "/images/warfare_british_society/l11_banner_waterloo_sadler.jpg",
+      "credit": "William Sadler II, Battle of Waterloo oil painting (c1815–20) • Public Domain",
+      "styleSuffix": "speaking with epic canvas scale",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blazing Farm Bastion",
+          "scale": 1.9,
+          "originX": 26,
+          "originY": 46,
+          "text": "Scan toward the glowing red flames lifting off stone farm buildings on the left—fortified Hougoumont, anchoring Wellington’s battered right flank all afternoon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bristling Bayonet Squares",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 60,
+          "text": "Look across the foreground slopes where redcoat regiments pack four ranks deep into tight hollow squares bristling with steel bayonets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Holding Until Dusk",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "As Marshal Ney’s heavy French cavalry circled furiously through blinding gunsmoke, what kept Wellington’s shaken young line intact until Prussian cannons roared east?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_a_infantry_square_waterloo"
+      ],
+      "title": "Elizabeth Butler’s Painting of the 28th Foot in Square (1875)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • VICTORIAN RECONSTRUCTION",
+      "image": "/images/warfare_british_society/l11_src_a_infantry_square_waterloo.jpg",
+      "credit": "Elizabeth Butler’s 1875 painting of the 28th Gloucestershire Regiment forming square during the Waterloo campaign in June 1815 (National Gallery of Victoria, Public Domain).",
+      "styleSuffix": "speaking with thoughtful visual analysis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kneeling Front Hedge",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 58,
+          "text": "Focus along the front row: knelt soldiers lock musket butts safely into turf while angled steel bayonets stop horses from jumping inward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Calm Officers Inside",
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 46,
+          "text": "Standing steady inside the hollow square, mounted officers rally young privates wearing tall black stovepipe shakos amid swirling dust."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted Sixty Years Later",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Painted by Elizabeth Butler in 1875, the canvas celebrates heroic Victorian discipline—reminding historians to weigh post-war romantic honour carefully against bloodied realism."
+        }
+      ]
+    },
+    {
+      "id": "wb_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_12_banner"
+      ],
+      "title": "William Simpson’s Charge of the Light Cavalry Brigade at Balaclava",
+      "eyebrow": "BATTLE OF BALACLAVA • 25 OCTOBER 1854",
+      "image": "/images/warfare_british_society/l12_banner_light_brigade.jpg",
+      "credit": "William Simpson lithograph of the Charge of the Light Brigade (1855) • Public Domain",
+      "styleSuffix": "speaking with urgent tragic momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Into Crossfire Alone",
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 52,
+          "text": "Trace the bright blue and scarlet horsemen spurring down this barren grassy trough with sabres drawn toward distant muzzle flashes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guns on Three Ridges",
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 38,
+          "text": "Look up onto the rugged grey ridgelines closing left, right, and dead ahead—three flanks of Russian cannon hammering down at close range."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whose Fatal Ambiguity?",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Lord Cardigan lead six hundred seventy-three cavalrymen straight into an artillery funnel while the real Causeway Heights guns stood ignored to their right?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_a_balaclava_valley_simpson"
+      ],
+      "title": "William Simpson — Sick and Wounded Soldiers at Balaclava Docks (1854)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EYEWITNESS DOCKSIDE LITHOGRAPH",
+      "image": "/images/warfare_british_society/l12_src_a_balaclava_valley_simpson.jpg",
+      "credit": "William Simpson’s eyewitness lithograph of sick and shivering soldiers awaiting ships at Balaclava docks after the autumn battles of 1854 (Public Domain).",
+      "styleSuffix": "speaking with quiet solemn candour",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cramped Freezing Harbour",
+          "scale": 1.88,
+          "originX": 36,
+          "originY": 44,
+          "text": "Examine the tight stone inlet stacked wildly with crates, wooden barrels, and moored supply brigs struggling to unload winter coats."
+        },
+        {
+          "id": "b2",
+          "label": "2. Broken Line of Stretchers",
+          "scale": 1.92,
+          "originX": 62,
+          "originY": 62,
+          "text": "Along the muddy foreshore, sick shivering soldiers slump helplessly beside rough stretchers waiting in rain for slow hospital boats to Scutari."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spark for Reform",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Published directly in London beside W.H. Russell’s biting Times dispatches, dockside scenes like this convinced voters that aristocratic military muddle had to end."
+        }
+      ]
+    },
+    {
+      "id": "wb_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_13_banner"
+      ],
+      "title": "British Mark IV \"Tadpole\" Tank Crossing a Wide Allied Test Trench",
+      "eyebrow": "TWENTIETH-CENTURY ARMOUR • WESTERN FRONT, 1917",
+      "image": "/images/warfare_british_society/l13_banner_mark_iv_tank.jpg",
+      "credit": "British Mark IV Tank testing extended trench tail, 1917 • Imperial War Museum (Public Domain)",
+      "styleSuffix": "speaking with crisp mechanical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rhomboid Caterpillar Frame",
+          "scale": 1.88,
+          "originX": 42,
+          "originY": 48,
+          "text": "Inspect this riveted steel diamond climbing steadily across a gaping earth trench—engineered specifically so wide caterpillar tracks rolled straight over enemy wire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Extended Rear Sled Tail",
+          "scale": 1.92,
+          "originX": 68,
+          "originY": 60,
+          "text": "Look behind the hull at the heavy steel tail extension built during 1917 specifically to bridge deep twelve-foot German Hindenburg Line ditches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Machine Age Breaking Stalemate",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "From creeping 4 mph steel boxes to supersonic jets, Chain Home radar, and stealth GPS drones, how did modern science keep overturning combat rules?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l13_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l13_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l13_src_a_nuclear_test"
+      ],
+      "title": "First Atomic Bomb Test Fireball at Alamogordo (16 July 1945)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NUCLEAR DAWN, JULY 1945",
+      "image": "/images/warfare_british_society/l13_src_a_nuclear_test.jpg",
+      "credit": "First nuclear test fireball at Alamogordo, New Mexico (16 July 1945): unleashing energy that altered global deterrence for good (US Gov, Public Domain).",
+      "styleSuffix": "speaking with measured cold-war gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Incandescent Plume",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 38,
+          "text": "Watch the blinding dome of desert heat and rising dust column billowing six miles into New Mexico’s morning sky in July 1945."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mutually Assured Deterrence",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 62,
+          "text": "Within three weeks of this test, atomic blasts ended Japan’s war—ushering in Soviet bombs, British H-bombs, and Polaris nuclear submarine deterrence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paradox of Total Peace",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Because nuclear war threatened instant urban annihilation, superpowers avoided direct tank clashes in Europe—yet millions lived daily under silent fallout terror."
+        }
+      ]
+    },
+    {
+      "id": "wb_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_14_banner"
+      ],
+      "title": "Crowds Swelling Outside a London Army Recruiting Office (August 1914)",
+      "eyebrow": "CONSCRIPTION & CONSCIENCE • LONDON, AUGUST 1914",
+      "image": "/images/warfare_british_society/l14_banner_conscription_1916.jpg",
+      "credit": "Volunteers outside a London Recruiting Office, August 1914 • IWM Q 42033 (Public Domain)",
+      "styleSuffix": "speaking with reflective human urgency",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Straw Boaters & Caps",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 52,
+          "text": "Scan across hundreds of young clerks, shop boys, and labourers squeezed shoulder to shoulder in flat cloth caps and crisp summer boaters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Voluntary Rush Before Drafts",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 42,
+          "text": "At first Whitehall trusted patriotic posters, pals battalions, and neighbour pressure—bringing over two million eager volunteers before winter stalemate bled France red."
+        },
+        {
+          "id": "b3",
+          "label": "3. End of Voluntary Choice",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "By January 1916, horrific trench casualties forced Parliament into Britain’s first compulsory Military Service Act—pulling both reluctant men and conscientious objectors into tribunals."
+        }
+      ]
+    },
+    {
+      "id": "wb_l14_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l14_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l14_src_a_conscientious_objector"
+      ],
+      "title": "FWW Conscientious Objectors at Punitive Stone Quarry Work (Dyce, 1916)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CONSCIENTIOUS OBJECTORS, 1916",
+      "image": "/images/warfare_british_society/l14_src_a_conscientious_objector.jpg",
+      "credit": "Group photograph of First World War Conscientious Objectors drafted into punitive stone-quarrying at Dyce Camp, Aberdeenshire, 1916 (Public Domain).",
+      "styleSuffix": "speaking with quiet dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Civilian Clothes in Quarry",
+          "scale": 1.88,
+          "originX": 48,
+          "originY": 48,
+          "text": "Look down the rows of stern men standing beside rough granite quarry blocks—wearing worn civilian jackets instead of khaki military serge."
+        },
+        {
+          "id": "b2",
+          "label": "2. White Feathers & Hard Labour",
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 58,
+          "text": "When sixteen thousand five hundred men refused to kill in 1916, hostile army tribunals branded absolutists cowards and sentenced many to harsh camp labour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shifting Public Tolerance",
+          "scale": 1.68,
+          "originX": 66,
+          "originY": 54,
+          "text": "Contrast harsh wartime anger in 1916 with 1939, when calmer civilian courts let almost sixty thousand objectors serve cleanly as medics, farmers, or rescuers."
+        }
+      ]
+    },
+    {
+      "id": "wb_l15_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_15_banner"
+      ],
+      "title": "British Troops Filing Along Trench Duckboards Across Cratered Somme Mud",
+      "eyebrow": "WESTERN FRONT • SOMME, 1916",
+      "image": "/images/warfare_british_society/l15_banner_somme_sunken_lane.jpg",
+      "credit": "British infantry along Western Front duckboards • Imperial War Museum (Public Domain)",
+      "styleSuffix": "speaking with solemn battlefield stillness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunken Cratered Wasteland",
+          "scale": 1.88,
+          "originX": 40,
+          "originY": 44,
+          "text": "Look at the shattered tree stumps and watery shell-hole sea stretching flatly toward the smoke-stained Somme horizon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Narrow Wooden Duckboards",
+          "scale": 1.92,
+          "originX": 52,
+          "originY": 62,
+          "text": "Single-file men trudge slowly down greasy plank duckboards strapped beneath eighty-pound packs of ammunition, spades, and iron rations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tragedy of Attrition",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When General Haig blew whistles on 1 July 1916 after a week-long barrage, why did fifty-seven thousand British soldiers fall by dusk?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l15_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "wb_l15_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l15_src_a_somme_trench_mud"
+      ],
+      "title": "Troops Hauling Supplies Across Flooded Somme Shell Craters (IWM Q 5943)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WINTER SOMME CONDITIONS, 1916",
+      "image": "/images/warfare_british_society/l15_src_a_somme_trench_mud.jpg",
+      "credit": "British troops slogging along wooden duckboard tracks above flooded Western Front shell craters: winter mud slowed supplies, exhausted soldiers, and stalled tanks (IWM Q 5943, Publ",
+      "styleSuffix": "speaking with quiet documentary realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sea of Grey Mud",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 60,
+          "text": "Look closely below those slender timber boards: deep rain-filled clay pits swallowed wounded mules, rifles, and men who slipped aside in darkness."
+        },
+        {
+          "id": "b2",
+          "label": "2. Exhausted Supply Lines",
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 48,
+          "text": "Every hot meal, plank, and artillery shell had to crawl forward on bent shoulders—stalling tanks and slowing follow-up advances for weeks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Costly Learning Curve",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 46,
+          "text": "Even so, Somme attrition forced Haig’s commanders toward creeping barrages, wireless spotting, and 1918 combined-arms doctrine that finally broke deadlock."
+        }
+      ]
+    },
+    {
+      "id": "wb_l16_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_16_banner"
+      ],
+      "title": "Destroyed Iraqi T-72 Battle Tank Along Highway 8 During the 2003 Offensive",
+      "eyebrow": "IRAQ WAR • MARCH–APRIL 2003",
+      "image": "/images/warfare_british_society/l16_banner_iraq_war_2003.jpg",
+      "credit": "Shattered Iraqi T-72/M-84 tank during Coalition 2003 advance • US DoD (Public Domain)",
+      "styleSuffix": "speaking with crisp contemporary analytical edge",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Precision Ruined Armour",
+          "scale": 1.88,
+          "originX": 48,
+          "originY": 52,
+          "text": "Inspect this blown-apart tank turret slumped squarely beside an empty desert asphalt road after pinpoint Coalition air strikes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Compact Professional Punch",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 46,
+          "text": "Using stealth fighters, night-vision thermal sights, and GPS missiles, forty-six thousand professional British troops helped shatter Saddam Hussein’s army within weeks."
+        },
+        {
+          "id": "b3",
+          "label": "3. When High-Tech Meets Street War",
+          "scale": 1.65,
+          "originX": 34,
+          "originY": 54,
+          "text": "Once Baghdad fell cleanly, why did improvised roadside bombs and televised insurgency drag small high-tech armies into years of bitter street patrols?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l16_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l16_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l16_src_a_london_antiwar_2003"
+      ],
+      "title": "Over One Million Protesters Marching in Central London (15 February 2003)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HOME FRONT PROTEST, FEB 2003",
+      "image": "/images/warfare_british_society/l16_src_a_london_antiwar_2003.jpg",
+      "credit": "Over one million citizens protesting in central London on 15 February 2003 ahead of the Iraq invasion—the largest public demonstration in British history (CC BY 2.0).",
+      "styleSuffix": "speaking with civic immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Packed Streets to the Horizon",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 48,
+          "text": "Look straight down this dense river of handwritten placards and winter jackets filling historic central London streets from wall to wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Live Television Accountability",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 34,
+          "text": "Unlike Waterloo’s delayed letters or earlier censorship, 2003 satellite phones and twenty-four-hour rolling news fuelled public scrutiny before the first shot fired."
+        },
+        {
+          "id": "b3",
+          "label": "3. Citizens Testing State War",
+          "scale": 1.68,
+          "originX": 58,
+          "originY": 56,
+          "text": "Staging Britain’s largest public demonstration proved modern democratic wars were fought fiercely on living-room screens as well as distant deserts."
+        }
+      ]
+    },
+    {
+      "id": "wb_l17_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_17_banner"
+      ],
+      "title": "London Schoolchildren With Luggage Tags & Gas-Mask Boxes (September 1939)",
+      "eyebrow": "HISTORIC ENVIRONMENT • LONDON EVACUATION, SEPT 1939",
+      "image": "/images/warfare_british_society/l17_banner_london_evacuation_1939.jpg",
+      "credit": "London evacuees with luggage labels and gas-mask boxes, Sept 1939 • IWM HU 36219 (Public Domain)",
+      "styleSuffix": "speaking with gentle, humane historical warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cardboard Gas-Mask Boxes",
+          "scale": 1.92,
+          "originX": 36,
+          "originY": 58,
+          "text": "Look closely at those neat string-tied square cardboard boxes hanging beside every child’s coat—government civilian gas masks carried constantly in 1939."
+        },
+        {
+          "id": "b2",
+          "label": "2. Paper Tie-On Labels",
+          "scale": 1.92,
+          "originX": 62,
+          "originY": 54,
+          "text": "Pinned carefully onto lapels flutter handwritten identity tags: roughly six hundred thousand children and mothers boarded mainline trains under Operation Pied Piper."
+        },
+        {
+          "id": "b3",
+          "label": "3. Target Capital on the Thames",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 44,
+          "text": "With Whitehall, over forty percent of dock imports, and German bombers barely thirty minutes away, why did half those evacuees trickle home before winter?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l17_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l17_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l17_src_a_gas_masks_1939"
+      ],
+      "title": "London Schoolchildren Wearing Mandatory Civilian Gas Masks at Desks (1939)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SCHOOL GAS DRILLS, 1939",
+      "image": "/images/warfare_british_society/l17_src_a_gas_masks_1939.jpg",
+      "credit": "London pupils rehearsing gas-mask drills at school in 1939 with mandatory string-tied cardboard mask boxes (IWM, Public Domain).",
+      "styleSuffix": "speaking with crisp classroom immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rubber Snouts in Classroom",
+          "scale": 1.88,
+          "originX": 48,
+          "originY": 48,
+          "text": "Imagine sitting quietly at wooden London school desks wearing cold grey rubber facepieces and misted plastic eyepieces through afternoon lessons."
+        },
+        {
+          "id": "b2",
+          "label": "2. Preparing for Predicted Horror",
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 54,
+          "text": "Pre-war planners dreaded devastating chemical and bomber attacks flattening London within days, driving 1939 drills alongside backyard Anderson trenches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Strengths and Limits",
+          "scale": 1.68,
+          "originX": 66,
+          "originY": 52,
+          "text": "Though nerve-wracking drills worked well, why did flimsy street shelters and flooded East End clay gardens leave dockland neighbourhoods dangerously exposed once bombing came?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l18_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_18_banner"
+      ],
+      "title": "Shattered Brick Walls & Iron Girders Across Blitzed London (1940)",
+      "eyebrow": "THE BLITZ • BLACK SATURDAY & ROCKETS, 1940–45",
+      "image": "/images/warfare_british_society/l18_banner_black_saturday_docks.jpg",
+      "credit": "Bombed London buildings and Auxiliary Fire Service crew, Sept 1940 • IWM (Public Domain)",
+      "styleSuffix": "speaking with sombre Blitz immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twisted Steel & Rubble",
+          "scale": 1.88,
+          "originX": 42,
+          "originY": 46,
+          "text": "Look up at jagged brick facades ripped cleanly open to grey sky above smoking piles of broken slate and twisted shop girders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fifty-Seven Consecutive Nights",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 62,
+          "text": "Along the cobbled curb stand Auxiliary Fire Service hoses soaked black from fighting three-hundred-plane Black Saturday incendiary storms across Stepney docks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Evolution of Terror",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "From blazing magnesium fires in September 1940 to noisy flying bombs and silent supersonic V2 rockets hitting Deptford, how did London survive thirty thousand dead?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l18_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "wb_l18_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l18_src_a_v2_rocket_damage"
+      ],
+      "title": "War Office Aerial Reconnaissance Photograph of a London V2 Blast (1945)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AERIAL V2 CRATER, APRIL 1945",
+      "image": "/images/warfare_british_society/l18_src_a_v2_rocket_damage.jpg",
+      "credit": "Aerial War Office photograph taken in April 1945 showing the immense radial blast ring left by a single supersonic V2 rocket hit in London (IWM CH 15115, Public Domain).",
+      "styleSuffix": "speaking with sober forensic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bullseye of Complete Ruin",
+          "scale": 1.92,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look straight down from this reconnaissance aircraft onto one pale pulverised circular blast hole punching cleanly through rows of brick terraces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silent Stratospheric Speed",
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 46,
+          "text": "Plunging faster than sound after September 1944, V2 rockets gave zero air-raid sirens before flattening whole blocks like Deptford Woolworths."
+        },
+        {
+          "id": "b3",
+          "label": "3. Radial Pressure Wave",
+          "scale": 1.68,
+          "originX": 68,
+          "originY": 56,
+          "text": "For blocks outward every roof slate lifted clean off wooden rafters—explaining how rocket terror kept London traumatised right up to March 1945."
+        }
+      ]
+    },
+    {
+      "id": "wb_l19_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_19_banner"
+      ],
+      "title": "East End & London Families Sleeping Along Aldwych Tube Platforms (1940)",
+      "eyebrow": "SHELTERS & DISASTERS • ALDWYCH TUBE, 1940",
+      "image": "/images/warfare_british_society/l19_banner_tube_shelter_1940.jpg",
+      "credit": "Londoners sheltering along Aldwych Underground platform, autumn 1940 • IWM D1675 (Public Domain)",
+      "styleSuffix": "speaking with quiet human compassion",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bedded Along Platform Concrete",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 56,
+          "text": "Follow this tight human corridor of striped blankets, woollen overcoats, and tucked-in heads stretching deep beneath curving tiled station tunnels."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forced Open by Penny Tickets",
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 48,
+          "text": "Whitehall first banned underground sleeping to keep war commuters moving—yet East End families simply bought cheap platform tickets and refused to leave."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pressure After Tragedy",
+          "scale": 1.65,
+          "originX": 34,
+          "originY": 46,
+          "text": "From Stepney cleanups at Mickey’s shelter to tragic losses at South Hallsville School and Bethnal Green, how did citizen defiance force government reform?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l19_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "wb_l19_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l19_src_a_bethnal_green_station"
+      ],
+      "title": "Bethnal Green Underground Station Entrance & Post-1943 Crush Rails",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BETHNAL GREEN STAIRWAY",
+      "image": "/images/warfare_british_society/l19_src_a_bethnal_green_station.jpg",
+      "credit": "Narrow stairwell entrance into Bethnal Green Underground station: fitted post-1943 with central tubular steel crush barriers unlike the dark steps of March 1943 (CC BY-SA 2.0).",
+      "styleSuffix": "speaking with respectful memorial restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steep Downward Steps",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Look straight down these tight narrow stone stairs dropping suddenly off the Bethnal Green street pavement into black underground space below."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Minutes on 3 March 1943",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 36,
+          "text": "When anti-aircraft rockets suddenly roared during a dark alert, crowds surging down unlit unguarded stairs stumbled—crushing one hundred seventy-three people dead."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tubular Steel Barriers",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 62,
+          "text": "Trace the gleaming central steel crush rails dividing stair lanes: officials bolted those sturdy handrails straight after an inquiry forced safety reform."
+        }
+      ]
+    },
+    {
+      "id": "wb_l20_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_20_banner"
+      ],
+      "title": "Number 88 Double-Decker Bus Nose-Down Inside Balham Bomb Crater (1940)",
+      "eyebrow": "DAILY SURVIVAL & MORALE • BALHAM CRATER, OCT 1940",
+      "image": "/images/warfare_british_society/l20_banner_balham_bus_crater.jpg",
+      "credit": "London bus inside Balham High Road crater, 14 October 1940 • IWM HU 36188 (Public Domain)",
+      "styleSuffix": "speaking with crisp everyday documentary colour",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Iconic Double-Decker Trapped",
+          "scale": 1.88,
+          "originX": 52,
+          "originY": 52,
+          "text": "Stare at this iconic red London Number 88 bus pitched dramatically sideways straight inside a collapsed flooded tarmac road crater on Balham High Road."
+        },
+        {
+          "id": "b2",
+          "label": "2. Burst Mains Below",
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 62,
+          "text": "Just underneath the collapsed road lay a flooded Tube shelter—killing scores of sleepers yet leaving London commuters catching detours next morning."
+        },
+        {
+          "id": "b3",
+          "label": "3. Myth Versus Grit",
+          "scale": 1.65,
+          "originX": 66,
+          "originY": 44,
+          "text": "Even as theatres, piano recitals, and factories stayed open beside bitter anger over unequal shelter safety, how strong was London’s real wartime morale?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l20_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l20_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l20_src_a_holland_house_library"
+      ],
+      "title": "Readers Calmly Browsing Bombed-Out Holland House Library (1940)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HOLLAND HOUSE, 1940",
+      "image": "/images/warfare_british_society/l20_src_a_holland_house_library.jpg",
+      "credit": "Famous 1940 photograph inside bombed-out Holland House library in Kensington showing Londoners calmly selecting books amidst ceiling beams (Public Domain).",
+      "styleSuffix": "speaking with warm observant calm",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unfallen Bookshelves",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 46,
+          "text": "Look carefully along the towering oak shelves still neatly stacked with leather-bound books despite open smashed sky showing straight overhead."
+        },
+        {
+          "id": "b2",
+          "label": "2. Paused Amid Timber Beams",
+          "scale": 1.9,
+          "originX": 60,
+          "originY": 56,
+          "text": "Standing quietly beside fallen plaster planks, well-dressed men browse dusty volumes calmly—creating one of Britain’s most celebrated wartime photographs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reading the Propagandistic Lens",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 48,
+          "text": "Though staged softly for calm newsreels, the real bombed ruin behind those calm browsers reveals devastating danger beside genuine daily resolve."
+        }
+      ]
+    },
+    {
+      "id": "wb_l21_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_21_banner"
+      ],
+      "title": "King George VI & Queen Elizabeth Inspecting Bomb Damage at Buckingham Palace",
+      "eyebrow": "SOLIDARITY & ALLOTMENTS • BUCKINGHAM PALACE, 1940",
+      "image": "/images/warfare_british_society/l21_banner_royal_family_east_end.jpg",
+      "credit": "King George VI and Queen Elizabeth inspecting palace bomb damage (1940) • Public Domain",
+      "styleSuffix": "speaking with measured constitutional poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royals Remaining in London",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 48,
+          "text": "Look closely at King George VI in crisp service uniform walking beside Queen Elizabeth over shattered Buckingham Palace courtyard glass."
+        },
+        {
+          "id": "b2",
+          "label": "2. Looking East End in the Face",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 54,
+          "text": "Rather than fleeing into quiet countryside estates, monarchs and Winston Churchill stayed inside Whitehall—saying bombing let them look ruined East End streets in the face."
+        },
+        {
+          "id": "b3",
+          "label": "3. Public Turf Turned Farms",
+          "scale": 1.65,
+          "originX": 34,
+          "originY": 52,
+          "text": "As concrete slabs fortified Churchill’s secret Cabinet War Rooms underground, how did Londoners turn royal parks and castle moats into urgent vegetable plots?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l21_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "wb_l21_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l21_src_a_dig_for_victory_poster"
+      ],
+      "title": "Ministry of Agriculture Colour Poster — \"Dig for Victory\" (c1941)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MINISTRY OF AGRICULTURE POSTER",
+      "image": "/images/warfare_british_society/l21_src_a_dig_for_victory_poster.jpg",
+      "credit": "Famous Ministry of Agriculture \"Dig for Victory\" colour poster urging every British city resident to turn turf into wartime food allotments (Public Domain).",
+      "styleSuffix": "speaking with brisk persuasive energy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bold Spade & Foot",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 56,
+          "text": "Zoom onto the strong hobnailed boot driving a bright steel spade cleanly into thick green British turf against stark crimson letters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Beating Atlantic U-Boats",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 32,
+          "text": "Because German submarines sank vital food convoys across the Atlantic, posters called on every city resident to swap rose beds for potatoes and cabbages."
+        },
+        {
+          "id": "b3",
+          "label": "3. London’s Rubble Gardens",
+          "scale": 1.68,
+          "originX": 52,
+          "originY": 68,
+          "text": "From Kensington lawns to Tower of London’s dry moat and bombed Bethnal Green terraces, urban allotments turned scarce home soil into a lifeline."
+        }
+      ]
+    },
+    {
+      "id": "wb_l22_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "warfare_british_society_lesson_22_banner"
+      ],
+      "title": "Winston Churchill Addressing Britain Behind Live BBC Microphones",
+      "eyebrow": "PROPAGANDA & ARCHIVES • BBC BROADCAST HOUSE",
+      "image": "/images/warfare_british_society/l22_banner_staged_milkman_1940.jpg",
+      "credit": "Winston Churchill speaking behind BBC wartime microphones • Imperial War Museum (Public Domain)",
+      "styleSuffix": "speaking with resonant BBC broadcast authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clustered Studio Microphones",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 46,
+          "text": "Focus on that thick cluster of heavy metal BBC ribbon microphones catching Winston Churchill’s gravelled wartime broadcasts straight across millions of kitchens."
+        },
+        {
+          "id": "b2",
+          "label": "2. Managing Public Morale",
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 44,
+          "text": "Alongside roaring wireless speeches, official posters and quiet D-Notices concealed real death numbers at Bethnal Green and South Hallsville School."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cracking Section A Utility",
+          "scale": 1.65,
+          "originX": 66,
+          "originY": 56,
+          "text": "When historians combine upbeat newsreels with bitter Mass Observation notes and local Stepney council files, how do we separate staged Blitz spin from truth?"
+        }
+      ]
+    },
+    {
+      "id": "wb_l22_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "wb_l22_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l22_src_a_censorship_newspaper_london"
+      ],
+      "title": "1941 Ministry of Food Broadsheet Balancing News & Ration Advice",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WARTIME FLEET STREET PRESS",
+      "image": "/images/warfare_british_society/l22_src_a_censorship_newspaper_london.jpg",
+      "credit": "1941 Ministry of Food public broadsheet balancing practical civilian food tips with reassuring home-front solidarity (Public Domain).",
+      "styleSuffix": "speaking with keen source-criticism precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bold Wartime Typography",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 34,
+          "text": "Look at these crisp heavy headlines designed to reassure anxious householders queueing with weekly meat, sugar, and butter ration books."
+        },
+        {
+          "id": "b2",
+          "label": "2. Selective Official Candour",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 58,
+          "text": "Compare what public Ministry broadsheets printed safely in 1941 against confidential Mass Observation eavesdroppers recording real street fatigue inside Stepney shops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Evaluating Purpose & Gaps",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 50,
+          "text": "Spotting exactly what official print promotes—and cross-checking council shelter minutes to recover what it hides—unlocks top marks in source utility."
+        }
+      ]
+    }
+  ]
+}

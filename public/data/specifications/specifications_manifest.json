@@ -3,7 +3,7 @@
   "issue": "2026 Hub Checklist Edition",
   "extracted_at": "2026-10-21T09:09:16.069Z",
   "total_options": 17,
-  "total_specification_points": 624,
+  "total_specification_points": 590,
   "options": [
     {
       "id": "paper1_10_crime_punishment",
@@ -37,8 +37,8 @@
       "title": "Warfare and British society, c1250–present and London and the Second World War, 1939–45",
       "shortTitle": "Warfare and British Society",
       "sectionsCount": 5,
-      "topicsCount": 28,
-      "pointsCount": 67,
+      "topicsCount": 14,
+      "pointsCount": 33,
       "file": "/data/specifications/paper1_12_warfare_british_society.json"
     },
     {
@@ -49,8 +49,8 @@
       "title": "Migrants in Britain, c800–present and Notting Hill, c1948–c1970",
       "shortTitle": "Migrants in Britain",
       "sectionsCount": 5,
-      "topicsCount": 28,
-      "pointsCount": 67,
+      "topicsCount": 14,
+      "pointsCount": 33,
       "file": "/data/specifications/paper1_13_migrants_britain.json"
     },
     {

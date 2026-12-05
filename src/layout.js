@@ -134,6 +134,7 @@ export function refreshSidebarUnits() {
       'crime_punishment',
       'edexcel_medicine',
       'migrants_britain',
+      'warfare_british_society',
       'anglo_saxon_norman',
       'richard_and_john',
       'henry_viii_ministers',
@@ -141,6 +142,7 @@ export function refreshSidebarUnits() {
       'american_west',
       'gcse_cold_war',
       'cme_new',
+      'russia_soviet_union',
       'weimar_nazi_germany',
       'usa',
     ]);

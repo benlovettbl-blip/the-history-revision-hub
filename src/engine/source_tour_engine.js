@@ -38,6 +38,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'cme_new',
   'usa',
   'migrants_britain',
+  'warfare_british_society',
   'ocr_alexander',
   'weimar_nazi_germany',
   'ks2_ancient_egypt',
@@ -60,6 +61,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'aqa_cold_war',
   'aqa_america_opportunity',
   'aqa_norman_england',
+  'russia_soviet_union',
   'masterpiece_gallery',
 ]);
 
@@ -80,9 +82,11 @@ export const UNITS_WITH_OVERTURES = new Set([
   'edexcel_medicine',
   'crime_punishment',
   'migrants_britain',
+  'warfare_british_society',
   'anglo_saxon_norman',
   'eee',
   'aqa_norman_england',
+  'russia_soviet_union',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

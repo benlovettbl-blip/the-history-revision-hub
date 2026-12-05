@@ -176,7 +176,7 @@ async function runSync(preferDataJs = false) {
   // Step 0b: Image Integrity & No-AI Audit
   console.log(`\n[Step 0b/6] 🖼️ Auditing image integrity & No-AI policy...`);
   try {
-    execSync(`node scripts/verify_images.cjs`, {
+    execSync(`node scripts/verify_images.cjs --unit=${unitId}`, {
       stdio: 'inherit',
       cwd: ROOT_DIR,
     });
@@ -364,12 +364,14 @@ async function runSync(preferDataJs = false) {
     'henry_viii_ministers',
     'richard_and_john',
     'migrants_britain',
+    'warfare_british_society',
     'cme_new',
     'crime_punishment',
     'edexcel_medicine',
     'eee',
     'usa',
     'weimar_nazi_germany',
+    'russia_soviet_union',
     'cold_war',
     'gcse_cold_war',
   ];
@@ -514,6 +516,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
       }
+      if (unitId === 'warfare_british_society') {
+        console.log(`\n📚 Compiling 16p/28p Golden double-page workbooks, 92p Master & Mark Schemes for [warfare_british_society]...`);
+        execSync(`node scripts/render_warfare_british_society_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_warfare_british_society_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
       if (unitId === 'henry_viii_ministers') {
         console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 48p Master & Mark Schemes for [henry_viii_ministers]...`);
         execSync(`node scripts/render_henry_viii_ministers_workbooks.cjs`, {
@@ -653,6 +666,13 @@ async function runSync(preferDataJs = false) {
       if (unitId === 'weimar_nazi_germany') {
         console.log(`\n📚 Compiling pupil workbooks for [weimar_nazi_germany]...`);
         execSync(`node scripts/render_weimar_twopage_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'russia_soviet_union') {
+        console.log(`\n📚 Compiling pupil workbooks for [russia_soviet_union]...`);
+        execSync(`node scripts/render_russia_twopage_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

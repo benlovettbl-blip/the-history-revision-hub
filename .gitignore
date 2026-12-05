@@ -49,4 +49,7 @@ scripts/qa_screenshots/
 exports/
 .youtube_oauth/
 data/source_tours_hashes/gallery_beat_wavs/
+data/source_tours_hashes/overture_beat_wavs/
+data/source_tours_hashes/overture_scores/
 data/quick_story_cinema_hashes/beat_wavs/
+scripts/.cross_archive_embeddings_cache.json

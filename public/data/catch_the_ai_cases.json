@@ -26,7 +26,8 @@
       "anglo_saxon_norman",
       "henry_viii_ministers",
       "aqa_cold_war",
-      "aqa_norman_england"
+      "aqa_norman_england",
+      "russia_soviet_union"
     ],
     "error_tags": {
       "fact_slip": {
@@ -5036,6 +5037,272 @@
             "aqa_norman_england::10::E"
           ],
           "historianNote": "Accurate! The Anglo-Saxon Chronicle (Source E) specifically blames Flambard and William II for keeping church offices empty to collect their rents."
+        }
+      ]
+    },
+    {
+      "id": "rsu_february_revolution_1917",
+      "unitId": "russia_soviet_union",
+      "keyStage": "GCSE",
+      "unitLabel": "GCSE Russia & Soviet Union (1917–41)",
+      "lessonIndex": 1,
+      "lessonId": "lesson_1_2",
+      "lessonLabel": "KT1.2: The February Revolution, 1917",
+      "title": "Did Revolutionary Party Leaders Plan and Control the February Revolution?",
+      "examLink": "Paper 3 Section A Q1/Q2: Immediate Causes of the February Revolution & Mutiny",
+      "missingVoicesPrompt": "Formal abdication decrees and politicians’ telegrams highlight elites, whereas working women on bread lines and mutinous rank-and-file soldiers turned protest into revolution.",
+      "sourceUids": [
+        "russia_soviet_union::1::A",
+        "russia_soviet_union::1::B",
+        "russia_soviet_union::1::C",
+        "russia_soviet_union::1::D",
+        "russia_soviet_union::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "By late February 1917, Petrograd Garrison soldiers began disobeying orders to shoot demonstrators, siding with protesting workers across the capital.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_soviet_union::1::A",
+            "russia_soviet_union::1::D"
+          ],
+          "historianNote": "Accurate! Sergeant Kirpichnikov’s recollection (Source D) and the photograph of mutinous garrison soldiers (Source A) confirm regiments turned against their officers on 27 February 1917."
+        },
+        {
+          "id": "s2",
+          "text": "Socialist party leaders such as Lenin tightly directed the International Women’s Day marches from the start, following a master insurrection timetable.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "russia_soviet_union::1::B"
+          ],
+          "historianNote": "Too sweeping! Menshevik witness Nikolai Sukhanov (Source B) testifies that not one socialist party leader planned an uprising; tens of thousands of women textile workers spilled onto the streets spontaneously demanding bread.",
+          "correctedSentence": "No revolutionary party directed the 23 February protests; women textile workers sparked the strikes themselves while exiled leaders were abroad."
+        },
+        {
+          "id": "s3",
+          "text": "After reading Mikhail Rodzianko’s telegrams, Tsar Nicholas II hurried straight back from Mogilev and preserved Romanov rule cleanly without desertion.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "russia_soviet_union::1::C",
+            "russia_soviet_union::1::D",
+            "russia_soviet_union::1::E"
+          ],
+          "historianNote": "Fact slip! Rodzianko warned of paralysed transport and anarchy (Source C), Garrison troops mutinied (Source D), and Nicholas II was stopped at Pskov and signed the official Instrument of Abdication on 2 March 1917 (Source E).",
+          "correctedSentence": "Nicholas II remained isolated at Mogilev until railway mutinies stopped his train at Pskov, forcing him to abdicate on 2 March 1917."
+        },
+        {
+          "id": "s4",
+          "text": "The Tsar’s official abdication statement tells historians everything they need to know about why ordinary Petrograd troops refused to defend the monarchy.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "russia_soviet_union::1::D",
+            "russia_soviet_union::1::B"
+          ],
+          "historianNote": "Missing voice! Official state documents (Source E) mask moral shock inside barracks, whereas Sergeant Kirpichnikov (Source D) and Sukhanov (Source B) reveal ordinary women’s hunger and soldiers’ refusal to shoot fellow citizens.",
+          "correctedSentence": "Official abdication documents reflect high politics, so historians rely on rank-and-file soldiers and witnesses to uncover ordinary protesters’ motives."
+        }
+      ]
+    },
+    {
+      "id": "rsu_war_communism_kronstadt_1921",
+      "unitId": "russia_soviet_union",
+      "keyStage": "GCSE",
+      "unitLabel": "GCSE Russia & Soviet Union (1917–41)",
+      "lessonIndex": 6,
+      "lessonId": "lesson_2_3",
+      "lessonLabel": "KT2.3: Red Terror, War Communism & Kronstadt",
+      "title": "Were Only Foreign White Enemies Challenging Bolshevik Rule in 1921?",
+      "examLink": "Paper 3 Section A: War Communism, Red Terror, Famine & Kronstadt Mutiny",
+      "missingVoicesPrompt": "Official Party speeches denounced mutineers as foreign pawns, hiding famine-stricken Volga villagers and left-wing sailors demanding genuine Soviet democracy.",
+      "sourceUids": [
+        "russia_soviet_union::6::A",
+        "russia_soviet_union::6::B",
+        "russia_soviet_union::6::C",
+        "russia_soviet_union::6::D",
+        "russia_soviet_union::6::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Even before attempts on Lenin’s life in August 1918, Cheka head Felix Dzerzhinsky openly defended swift, organised revolutionary terror as a necessity.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_soviet_union::6::C"
+          ],
+          "historianNote": "Accurate! Dzerzhinsky’s June 1918 interview (Source C) states bluntly that the Cheka judged swiftly and relied on organised terror."
+        },
+        {
+          "id": "s2",
+          "text": "The 1921 Kronstadt sailors rebelled because they wanted to restore the tsarist monarchy and cancel all Soviet elections.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "russia_soviet_union::6::D"
+          ],
+          "historianNote": "Fact slip! The Kronstadt Sailors’ Committee demands of 1 March 1921 (Source D) called for fresh secret-ballot Soviet elections and free speech for workers, peasants, and left socialist parties.",
+          "correctedSentence": "Kronstadt sailors demanded genuinely democratic Soviet elections by secret ballot and basic freedoms for workers and peasants rather than tsarist restoration."
+        },
+        {
+          "id": "s3",
+          "text": "War Communism fed Soviet cities and rural districts reliably without causing starvation or needing any policy changes in 1921.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "russia_soviet_union::6::B",
+            "russia_soviet_union::6::E"
+          ],
+          "historianNote": "Too sweeping! Photographs from Save the Children (Source B) show devastating famine in 1921, while Lenin admitted to the Tenth Party Congress (Source E) that seizing peasant surpluses had pushed Soviet power to the brink.",
+          "correctedSentence": "Grain requisitioning under War Communism helped spark catastrophic famine by 1921 and forced Lenin to grant economic concessions through the NEP."
+        },
+        {
+          "id": "s4",
+          "text": "Party Congress resolutions alone capture the lived experience of starving peasants and mutinous sailors across Russia in 1921.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "russia_soviet_union::6::B",
+            "russia_soviet_union::6::D"
+          ],
+          "historianNote": "Missing voice! Official Party decrees omit both the human suffering recorded by relief workers (Source B) and the authentic socialist grievances published by Kronstadt sailors (Source D).",
+          "correctedSentence": "Party congress debates show Lenin’s tactical reaction, while relief photographs and rebel petitions uncover the human and political toll below."
+        }
+      ]
+    },
+    {
+      "id": "rsu_great_terror_gulag_1930s",
+      "unitId": "russia_soviet_union",
+      "keyStage": "GCSE",
+      "unitLabel": "GCSE Russia & Soviet Union (1917–41)",
+      "lessonIndex": 9,
+      "lessonId": "lesson_3_2",
+      "lessonLabel": "KT3.2: Purges, Show Trials & the NKVD Police State",
+      "title": "Did Stalin’s Purges Only Affect High-Ranking Politicians in Moscow Courtrooms?",
+      "examLink": "Paper 3 Section A & B: Purges, Show Trials, NKVD Police State & the Gulag",
+      "missingVoicesPrompt": "Filmed Show Trials and prosecutor speeches hid both the secret NKVD troika lists killing ordinary citizens and the voices of families and zeks inside Arctic Gulag camps.",
+      "sourceUids": [
+        "russia_soviet_union::9::A",
+        "russia_soviet_union::9::B",
+        "russia_soviet_union::9::C",
+        "russia_soviet_union::9::D",
+        "russia_soviet_union::9::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "State prosecutor Andrei Vyshinsky publicly denounced Old Bolshevik defendants at the August 1936 Moscow Show Trial as foreign-backed traitors deserving execution.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_soviet_union::9::D"
+          ],
+          "historianNote": "Accurate! Vyshinsky’s 1936 courtroom speech (Source D) aggressively demanded death sentences against defendants accused of treason and wrecking."
+        },
+        {
+          "id": "s2",
+          "text": "Terror under Yezhov affected only a handful of famous Party rivals in open Moscow trials, leaving ordinary provincial residents untouched.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "russia_soviet_union::9::B",
+            "russia_soviet_union::9::C",
+            "russia_soviet_union::9::E"
+          ],
+          "historianNote": "Too sweeping! Secret NKVD troika death warrants (Source B), queues of mothers and wives outside Leningrad prisons recalled by Anna Akhmatova (Source C), and millions sent to Arctic camps (Source E) prove mass society was engulfed.",
+          "correctedSentence": "Alongside the high-profile Moscow Show Trials, secret NKVD troikas executed hundreds of thousands and sent millions of ordinary citizens to the Gulag."
+        },
+        {
+          "id": "s3",
+          "text": "Inside 1930s Gulag camps such as Kolyma, prisoners enjoyed warm barracks and full rations regardless of their daily work output.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "russia_soviet_union::9::E"
+          ],
+          "historianNote": "Fact slip! Survivor Varlam Shalamov (Source E) testifies that freezing Arctic conditions and bread penalties for missed mining norms turned healthy zeks into shadows within weeks.",
+          "correctedSentence": "Kolyma and other Gulag camps inflicted extreme cold, punishing work quotas, and starvation ration cuts on forced labourers."
+        },
+        {
+          "id": "s4",
+          "text": "Prosecutors’ courtroom speeches and official photographs with NKVD chief Yezhov give a fair and complete view of life under the police state.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "russia_soviet_union::9::A",
+            "russia_soviet_union::9::C",
+            "russia_soviet_union::9::E"
+          ],
+          "historianNote": "Missing voice! Official prosecution rhetoric (Source D) and stage-managed publicity photos later doctored when Yezhov fell (Source A) erase waiting families (Source C) and camp prisoners (Source E).",
+          "correctedSentence": "State propaganda photos and courtroom speeches reveal official narratives, while eyewitness poetry and camp testimonies expose quiet daily terror."
+        }
+      ]
+    },
+    {
+      "id": "rsu_collectivisation_famine_1932",
+      "unitId": "russia_soviet_union",
+      "keyStage": "GCSE",
+      "unitLabel": "GCSE Russia & Soviet Union (1917–41)",
+      "lessonIndex": 12,
+      "lessonId": "lesson_4_1",
+      "lessonLabel": "KT4.1: Collectivisation, Kulaks & the Famine in Ukraine",
+      "title": "Did Collectivisation Modernise Soviet Villages Smoothly Without Mass Suffering?",
+      "examLink": "Paper 3 Section A: Collectivisation, Dekulakisation & the 1932–33 Famine",
+      "missingVoicesPrompt": "Official posters and Stalin’s speeches celebrated mechanised collective farms while hiding extreme grain confiscations and rural starvation across Ukraine.",
+      "sourceUids": [
+        "russia_soviet_union::12::A",
+        "russia_soviet_union::12::B",
+        "russia_soviet_union::12::C",
+        "russia_soviet_union::12::D",
+        "russia_soviet_union::12::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In December 1929, Joseph Stalin insisted that Soviet industry could not expand while farming remained divided into small individual peasant plots.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_soviet_union::12::C"
+          ],
+          "historianNote": "Accurate! In Source C, Stalin directly linked industrial survival to replacing private farms with large mechanised collectives."
+        },
+        {
+          "id": "s2",
+          "text": "Between 1932 and 1933, collective farm harvests left Ukrainian villagers with plentiful grain reserves and mild penalties for picking dropped ears.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "russia_soviet_union::12::D",
+            "russia_soviet_union::12::E"
+          ],
+          "historianNote": "Fact slip! Requisition activist Lev Kopelev (Source D) witnessed requisition squads taking the final grain from starving families in empty villages, while the August 1932 decree (Source E) threatened execution or long prison terms for taking even a handful of collective grain.",
+          "correctedSentence": "Between 1932 and 1933, relentless state grain procurements and harsh decrees like the Law of Five Ears of Grain deepened deadly famine across Ukraine."
+        },
+        {
+          "id": "s3",
+          "text": "Peasants and labelled kulaks welcomed collective farming uniformly with zero hostility or coercion from Moscow.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "russia_soviet_union::12::B",
+            "russia_soviet_union::12::E"
+          ],
+          "historianNote": "Too sweeping! Anti-kulak propaganda (Source B) and draconian property-protection laws (Source E) reflect fierce rural resistance, forced deportations, and brutal state coercion.",
+          "correctedSentence": "Collectivisation relied heavily on anti-kulak agitation and severe coercion because millions of peasants resisted giving up private land and livestock."
+        },
+        {
+          "id": "s4",
+          "text": "State collective posters and Kremlin speeches reflect the everyday reality experienced by Ukrainian mothers and rural villagers.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "russia_soviet_union::12::B",
+            "russia_soviet_union::12::C",
+            "russia_soviet_union::12::D"
+          ],
+          "historianNote": "Missing voice! Official anti-kulak posters (Source B) and Party speeches (Source C) hid famine entirely, leaving eyewitness accounts like Lev Kopelev’s (Source D) to reveal what starving rural families suffered.",
+          "correctedSentence": "Official posters and speeches showcase Moscow’s ideological goals, while honest eyewitness records uncover the devastating human toll on villagers."
         }
       ]
     }

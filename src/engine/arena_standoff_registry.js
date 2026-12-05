@@ -21,8 +21,10 @@ import { ANGLO_SAXON_NORMAN_STANDOFFS } from './arena_standoffs/anglo_saxon_norm
 import { RICHARD_AND_JOHN_STANDOFFS } from './arena_standoffs/richard_and_john.js';
 import { HENRY_VIII_MINISTERS_STANDOFFS } from './arena_standoffs/henry_viii_ministers.js';
 import { MIGRANTS_BRITAIN_STANDOFFS } from './arena_standoffs/migrants_britain.js';
+import { WARFARE_BRITISH_SOCIETY_STANDOFFS } from './arena_standoffs/warfare_british_society.js';
 import { THE_SHOAH_STANDOFFS } from './arena_standoffs/the_shoah.js';
 import { COLD_WAR_STANDOFFS } from './arena_standoffs/cold_war.js';
+import { RUSSIA_SOVIET_UNION_STANDOFFS } from './arena_standoffs/russia_soviet_union.js';
 import { WEIMAR_NAZI_GERMANY_STANDOFFS } from './arena_standoffs/weimar_nazi_germany.js';
 import { EEE_STANDOFFS } from './arena_standoffs/eee.js';
 import { USA_STANDOFFS } from './arena_standoffs/usa.js';
@@ -70,8 +72,10 @@ export const ARENA_STANDOFF_REGISTRY = {
   richard_and_john: RICHARD_AND_JOHN_STANDOFFS,
   henry_viii_ministers: HENRY_VIII_MINISTERS_STANDOFFS,
   migrants_britain: MIGRANTS_BRITAIN_STANDOFFS,
+  warfare_british_society: WARFARE_BRITISH_SOCIETY_STANDOFFS,
   the_shoah: THE_SHOAH_STANDOFFS,
   cold_war: COLD_WAR_STANDOFFS,
+  russia_soviet_union: RUSSIA_SOVIET_UNION_STANDOFFS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_STANDOFFS,
   eee: EEE_STANDOFFS,
   usa: USA_STANDOFFS,

@@ -642,7 +642,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
     .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 3px; }
     .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
     .m-body { padding: 8px 10px; font-size: 11.4px; line-height: 1.38; color: #1e293b; flex: 1; }
-    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0 2px; border-radius: 2px; }
+    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0; border-radius: 2px; }
     body.qs-blanks-active .qs-blank {
       background: #fef3c7 !important; color: #92400e !important; border: 1.5px dashed #d97706;
       border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer;
@@ -1221,13 +1221,17 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
           .slice(0, 3)
           .map((ci) => {
             const pair = TRI_TONES[String(ci.tone || 'blue').toLowerCase()] || TRI_TONES.blue;
+            const imgStyle = [
+              ci.fit ? \`object-fit:\${ci.fit}\` : '',
+              ci.pos ? \`object-position:\${ci.pos}\` : '',
+            ].filter(Boolean).join(';');
             return \`<div class="triptych-pane" style="border-color:\${pair[0]};">
               <div class="triptych-head">
                 <span class="triptych-label" style="color:\${pair[1]};">\${ci.label || ''}</span>
                 \${ci.sub ? \`<span class="triptych-sub">\${ci.sub}</span>\` : ''}
               </div>
               <div class="triptych-img-wrap">
-                <img src="\${ci.src}" alt="\${ci.label || ''}" />
+                <img src="\${ci.src}" alt="\${ci.label || ''}"\${imgStyle ? \` style="\${imgStyle}"\` : ''} />
               </div>
             </div>\`;
           })
@@ -1444,13 +1448,13 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       }
     }
 
-    function jumpToBeat(idx) {
+    function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
       audio.currentTime = b.startSec;
       lastRenderedChunk = '';
-      applyBeat(idx, b.startSec);
-      if (audio.paused) {
+      applyBeat(idx, b.startSec, opts);
+      if (audio.paused && !opts.instant) {
         audio.playbackRate = SPEEDS[speedIdx];
         audio.play().catch(() => {});
       }
