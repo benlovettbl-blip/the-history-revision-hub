@@ -1336,6 +1336,7 @@ async function renderPdfToFile(page, targetPath) {
   const buf = await page.pdf({
     format: 'A4',
     printBackground: true,
+    timeout: 180000,
     margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
   });
   let lastErr = null;
@@ -1361,11 +1362,14 @@ async function renderRegister() {
   const browser = await puppeteer.launch({
     headless: 'new',
     executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    protocolTimeout: 240000,
     args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-web-security'],
   });
 
   const page = await browser.newPage();
-  await page.setContent(html, { waitUntil: 'domcontentloaded' });
+  page.setDefaultTimeout(180000);
+  page.setDefaultNavigationTimeout(180000);
+  await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 180000 });
   await page.evaluateHandle('document.fonts.ready');
   await new Promise((r) => setTimeout(r, 1200));
 
@@ -1400,7 +1404,9 @@ async function renderRegister() {
         const uPdfPath = path.join(uPdfDir, `${targetUnit}_source_bibliography.pdf`);
         const uHtml = buildHtml(targetUnit);
         const uPage = await browser.newPage();
-        await uPage.setContent(uHtml, { waitUntil: 'domcontentloaded' });
+        uPage.setDefaultTimeout(180000);
+        uPage.setDefaultNavigationTimeout(180000);
+        await uPage.setContent(uHtml, { waitUntil: 'domcontentloaded', timeout: 180000 });
         await uPage.evaluateHandle('document.fonts.ready');
         await new Promise((r) => setTimeout(r, 800));
         await renderPdfToFile(uPage, uPdfPath);
@@ -1909,6 +1915,8 @@ async function renderRegister() {
     'ocr_alexander',
     'ocr_foundations_of_rome',
     'ocr_cleopatra',
+    'aqa_cold_war',
+    'aqa_america_opportunity',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);
