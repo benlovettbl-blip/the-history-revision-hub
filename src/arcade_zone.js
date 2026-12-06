@@ -45,6 +45,15 @@ import {
 import { copyEscapeRoomShareLink } from './escape_rooms_gallery.js';
 import { getAssetUrl } from './engine/assets.js';
 
+function escHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getCourseDisplayTitle(id) {
   const fromCatalog = COURSE_LOOKUP.get(id);
   if (fromCatalog) return fromCatalog.title;
@@ -198,11 +207,12 @@ const ARCADE_GAMES_CATALOG = [
   {
     id: 'siege',
     emoji: '🏰',
+    icon: 'fa-chess-rook',
     title: 'Siege Defense',
     subtitle: 'Endless Tower Defense • Campaign Draft & House Cup',
-    skillTag: '⚔️ Endless Strategy & Recall',
-    accent: '#22c55e',
-    desc: 'Build Ballistas, Frost Spires, Bombards & Tesla Coils against endless, ever-harder waves. Draft new units mid-run and review your Top 5 missed facts at the end.',
+    skillLabel: 'Endless Strategy',
+    accent: '#10b981',
+    desc: 'Build Ballistas, Frost Spires & Bombards against endless waves, draft extra units mid-run, and review your Top 5 missed facts.',
     countFn: (p) => `${p.sprintPool.length} Questions`,
     mount: lazyShowcaseMount(() =>
       import('./arcade/games/siege_defense.js').then((m) => m.mountSiegeDefense),
@@ -211,77 +221,84 @@ const ARCADE_GAMES_CATALOG = [
   {
     id: 'tetris',
     emoji: '🧱',
+    icon: 'fa-cubes',
     title: 'Keyword Stack',
     subtitle: 'Vocabulary Lock & Drop',
-    skillTag: '🧱 Key Vocabulary',
+    skillLabel: 'Key Vocabulary',
     accent: '#10b981',
-    desc: 'Steer falling keywords into the glowing Lock Zone, shred distractors, and detonate Gold Bombs to clear rubble.',
+    desc: 'Steer falling keywords into the Lock Zone, shred distractors, and clear rubble with Gold Bombs.',
     countFn: (p) => `${p.tetrisPool.length} Blocks`,
     mount: mountKeywordTetris,
   },
   {
     id: 'timeline',
     emoji: '⏳',
+    icon: 'fa-clock-rotate-left',
     title: 'Timeline Blitz',
     subtitle: 'Before / Between / After',
-    skillTag: '⏳ Chronology',
-    accent: '#38bdf8',
-    desc: 'Slot undated historical turning points into your growing chronological chain before the fuse runs out.',
+    skillLabel: 'Chronology',
+    accent: '#0284c7',
+    desc: 'Slot undated turning points into your growing chronological chain before the fuse runs out.',
     countFn: (p) => `${p.timelinePool.length} Years`,
     mount: mountTimelineBlitz,
   },
   {
     id: 'connections',
     emoji: '🧩',
+    icon: 'fa-table-cells-large',
     title: 'Connections Wall',
     subtitle: '4×4 Historical Grid',
-    skillTag: '🧩 Thematic Links',
-    accent: '#a855f7',
-    desc: 'Spot the 4 hidden groups of 4 connected specification concepts across spaced unit enquiries.',
+    skillLabel: 'Thematic Links',
+    accent: '#9333ea',
+    desc: 'Group 16 clues into 4 hidden historical categories across spaced unit enquiries.',
     countFn: (p) => `${p.connectionsBoards.length} Walls`,
     mount: mountConnectionsWall,
   },
   {
     id: 'redacted',
     emoji: '🕵️',
+    icon: 'fa-user-secret',
     title: 'Redacted!',
     subtitle: 'Classified SPaG Cracker',
-    skillTag: '✍️ Key Term Spelling',
-    accent: '#f59e0b',
-    desc: 'Declassify censored specification terms letter-by-letter to lock in razor-sharp exam spelling.',
+    skillLabel: 'Key Term Spelling',
+    accent: '#d97706',
+    desc: 'Declassify censored key terms letter-by-letter to lock in accurate exam spelling.',
     countFn: (p) => `${p.redactedPool.length} Dossiers`,
     mount: mountRedactedDossier,
   },
   {
     id: 'sprint',
     emoji: '⚡',
+    icon: 'fa-bolt',
     title: '60s Boss Sprint',
     subtitle: 'Beat the Examiner',
-    skillTag: '⚡ Rapid Recall',
-    accent: '#3b82f6',
-    desc: '60-second rapid retrieval race. Every 3-streak adds +4s bonus time; review your Top 5 missed stems afterwards.',
-    countFn: (p) => `${p.sprintPool.length} Stems`,
+    skillLabel: 'Rapid Recall',
+    accent: '#2563eb',
+    desc: '60-second retrieval sprint with +4s streak bonuses and a Top 5 missed-question debrief.',
+    countFn: (p) => `${p.sprintPool.length} Questions`,
     mount: mountBossSprint,
   },
   {
     id: 'detective',
     emoji: '🔍',
+    icon: 'fa-magnifying-glass',
     title: 'Archive Detective',
     subtitle: 'Zoom & Identify',
-    skillTag: '🔍 Visual Sources',
-    accent: '#eab308',
-    desc: 'Starts zoomed 4× into an authentic archival plate or cartoon. Identify it before zooming out for max points!',
+    skillLabel: 'Visual Sources',
+    accent: '#ca8a04',
+    desc: 'Start zoomed 4× into an archival plate or cartoon and identify it before zooming out.',
     countFn: (p) => `${p.detectivePool.length} Plates`,
     mount: mountArchiveDetective,
   },
   {
     id: 'myth',
     emoji: '⚖️',
+    icon: 'fa-scale-balanced',
     title: 'Fact or Fallacy',
     subtitle: 'Historical Mythbuster',
-    skillTag: '⚖️ Fact vs. Myth',
-    accent: '#ef4444',
-    desc: 'Rapid ← FALLACY or → FACT judgement cards that splice real quiz distractors into sneaky specification traps.',
+    skillLabel: 'Fact vs. Myth',
+    accent: '#dc2626',
+    desc: 'Rapid Fact or Fallacy judgement cards built from real misconceptions and specification traps.',
     countFn: (p) => `${p.mythPool.length} Claims`,
     mount: mountFactOrFallacy,
   },
@@ -291,11 +308,21 @@ const ALL_MOUNTABLE_GAMES = [...VISUAL_SHOWCASES, ...ARCADE_GAMES_CATALOG];
 
 function getArcadeGameMeta(g, isKs2 = false) {
   if (!isKs2 || !g) return g;
+  if (g.id === 'siege') {
+    return {
+      ...g,
+      subtitle: 'Tower Defence Adventure',
+      skillLabel: 'Tower Defence',
+      desc: 'Build towers, answer quick history questions to power them up, and defend your fort across waves.',
+      countFn: (p) => `${p.sprintPool.length} Questions`,
+    };
+  }
   if (g.id === 'redacted') {
     return {
       ...g,
       title: 'Secret Word Detective',
       subtitle: 'Crack the Mystery Word',
+      skillLabel: 'Mystery Words',
       desc: 'Vowels and the first letter are already shown! Guess the missing letters to crack the history word.',
       countFn: (p) => `${p.redactedPool.length} Words`,
     };
@@ -305,6 +332,7 @@ function getArcadeGameMeta(g, isKs2 = false) {
       ...g,
       title: '90s Clock Challenge',
       subtitle: 'Beat the Clock!',
+      skillLabel: 'Beat the Clock',
       desc: '90-second quiz challenge! Every 3 right in a row adds +5s bonus time.',
       countFn: (p) => `${p.sprintPool.length} Questions`,
     };
@@ -314,6 +342,7 @@ function getArcadeGameMeta(g, isKs2 = false) {
       ...g,
       title: 'True or Trick?',
       subtitle: 'Spot the Sneaky Trick',
+      skillLabel: 'True or Trick',
       desc: 'Swipe or tap TRUE or TRICK on real history facts and sneaky distractors!',
       countFn: (p) => `${p.mythPool.length} Cards`,
     };
@@ -322,18 +351,21 @@ function getArcadeGameMeta(g, isKs2 = false) {
     return {
       ...g,
       subtitle: '4×4 Topic Match',
+      skillLabel: 'Topic Match',
       desc: 'Spot the 4 hidden groups of 4 connected history clues across this topic.',
     };
   }
   if (g.id === 'tetris') {
     return {
       ...g,
+      skillLabel: 'Key Words',
       desc: 'Steer matching history keywords into the glowing Lock Zone and clear distractors!',
     };
   }
   if (g.id === 'detective') {
     return {
       ...g,
+      skillLabel: 'Picture Clue',
       desc: 'Starts zoomed 4× into a real historical picture. Spot what it shows before zooming out!',
     };
   }
@@ -531,7 +563,7 @@ export async function renderArcadeView(options = {}) {
     currentGameId = 'lobby';
   }
 
-  function buildCourseSwitcherHtml() {
+  function buildCourseOptionsHtml() {
     const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
     const rawPinnedIds = readPinnedCourseIds().filter((id) => isUnitAllowedForSchool(id));
     const pinnedIds = enforceKs2Fence
@@ -542,9 +574,9 @@ export async function renderArcadeView(options = {}) {
     let optionsMarkup = '';
     if (pinnedIds.length > 0) {
       const pinnedWithCurrent = pinnedSet.has(unitId) ? pinnedIds : [unitId, ...pinnedIds];
-      optionsMarkup += `<optgroup label="📌 My Pinned Courses">`;
+      optionsMarkup += `<optgroup label="Pinned Courses">`;
       pinnedWithCurrent.forEach((id) => {
-        optionsMarkup += `<option value="${id}" ${id === unitId ? 'selected' : ''}>${getCourseDisplayTitle(id)}</option>`;
+        optionsMarkup += `<option value="${escHtml(id)}" ${id === unitId ? 'selected' : ''}>${escHtml(getCourseDisplayTitle(id))}</option>`;
       });
       optionsMarkup += `</optgroup>`;
     }
@@ -560,7 +592,7 @@ export async function renderArcadeView(options = {}) {
       if (items.length > 0) {
         optionsMarkup += `<optgroup label="${grp === 'KS2' && enforceKs2Fence ? 'Primary History Topics' : `${grp} Courses`}">`;
         items.forEach((c) => {
-          optionsMarkup += `<option value="${c.id}" ${c.id === unitId ? 'selected' : ''}>${c.title}</option>`;
+          optionsMarkup += `<option value="${escHtml(c.id)}" ${c.id === unitId ? 'selected' : ''}>${escHtml(c.title)}</option>`;
         });
         optionsMarkup += `</optgroup>`;
       }
@@ -570,19 +602,10 @@ export async function renderArcadeView(options = {}) {
       !COURSE_LOOKUP.has(unitId) &&
       !(pinnedIds.length > 0 && pinnedSet.has(unitId))
     ) {
-      optionsMarkup = `<option value="${unitId}" selected>${getCourseDisplayTitle(unitId)}</option>${optionsMarkup}`;
+      optionsMarkup = `<option value="${escHtml(unitId)}" selected>${escHtml(getCourseDisplayTitle(unitId))}</option>${optionsMarkup}`;
     }
 
-    return `
-      <div class="arcade-course-row">
-        <label for="arcade-course-select" class="arcade-course-lbl">
-          <i class="fa-solid fa-layer-group"></i> Unit:
-        </label>
-        <select id="arcade-course-select" class="arcade-course-select" aria-label="Switch Games Hub Unit">
-          ${optionsMarkup}
-        </select>
-      </div>
-    `;
+    return optionsMarkup;
   }
 
   function renderShell() {
@@ -609,6 +632,7 @@ export async function renderArcadeView(options = {}) {
 
     const pools = buildArcadePools(unitData, unitId, currentScope);
     const totalUnitPts = getUnitArcadeTotalScore(unitId);
+    const telemetry = getUnitHubTelemetry(unitId, pools);
     const featuredShowcase = isEscapeRoomsEnabledForSchool()
       ? VISUAL_SHOWCASES.find(
           (s) =>
@@ -624,17 +648,17 @@ export async function renderArcadeView(options = {}) {
         : 'Unit Overview';
 
     const scopeOptionsHtml = [
-      `<option value="all" ${currentScope === 'all' ? 'selected' : ''}>📚 ${isKs2Context ? `Full Topic (${pools.lessonsList.length} Enquiries)` : `Full Unit Syllabus (${pools.lessonsList.length} Enquiries)`}</option>`,
-      `<optgroup label="📈 Cumulative (Enquiries 1 → Current — Recommended)">`,
+      `<option value="all" ${currentScope === 'all' ? 'selected' : ''}>${isKs2Context ? `Full Topic (${pools.lessonsList.length} Enquiries)` : `Full Unit Syllabus (${pools.lessonsList.length} Enquiries)`}</option>`,
+      `<optgroup label="Cumulative (Enquiries 1 to Current)">`,
       ...pools.lessonsList.map(
         (l) =>
-          `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Up to Enquiry ${l.index + 1} (Lessons 1–${l.index + 1}): ${l.title}</option>`,
+          `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Up to Enquiry ${l.index + 1} (Lessons 1–${l.index + 1}): ${escHtml(l.title)}</option>`,
       ),
       `</optgroup>`,
-      `<optgroup label="🎯 Single Enquiry Only">`,
+      `<optgroup label="Single Enquiry Only">`,
       ...pools.lessonsList.map(
         (l) =>
-          `<option value="${l.index}" ${String(currentScope) === String(l.index) ? 'selected' : ''}>Only Enquiry ${l.index + 1}: ${l.title}</option>`,
+          `<option value="${l.index}" ${String(currentScope) === String(l.index) ? 'selected' : ''}>Only Enquiry ${l.index + 1}: ${escHtml(l.title)}</option>`,
       ),
       `</optgroup>`,
     ].join('');
@@ -643,7 +667,7 @@ export async function renderArcadeView(options = {}) {
       `<option value="all" ${currentScope === 'all' ? 'selected' : ''}>Full ${isKs2Context ? 'Topic' : 'Unit'} (${pools.lessonsList.length})</option>`,
       ...pools.lessonsList.map(
         (l) =>
-          `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Enq 1–${l.index + 1}: ${l.title}</option>`,
+          `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Enq 1–${l.index + 1}: ${escHtml(l.title)}</option>`,
       ),
     ].join('');
 
@@ -651,35 +675,176 @@ export async function renderArcadeView(options = {}) {
     const activeEscapeMeta = getEscapeRoomById(currentGameId);
     const activeDisplayMeta = activeGameDef ? getArcadeGameMeta(activeGameDef, isKs2Context) : null;
     const shortGameTitle = activeDisplayMeta ? activeDisplayMeta.title.split(':')[0] : 'Games Hub';
+    const masteredPct =
+      telemetry.totalQuestions > 0
+        ? Math.min(100, Math.round((telemetry.masteredCount / telemetry.totalQuestions) * 100))
+        : 0;
+    const weakSpotWord = isKs2Context ? 'tricky spots' : 'weak spots';
+    const unitSubtitle =
+      totalUnitPts > 0
+        ? `${escHtml(pools.unitTitle)} · ${pools.lessonsList.length} Enquiries · ${totalUnitPts.toLocaleString()} pts`
+        : `${escHtml(pools.unitTitle)} · ${pools.lessonsList.length} Enquiries`;
+
+    const lobbyMastheadHtml = `
+      <header class="gh-masthead">
+        <div class="gh-masthead-top">
+          <div class="gh-masthead-identity">
+            <div class="gh-brand-badge" aria-hidden="true">
+              <i class="fa-solid fa-gamepad"></i>
+            </div>
+            <div class="gh-masthead-copy">
+              <h1>${isKs2Context ? 'History Games Hub' : 'Games Hub'}</h1>
+              <p>${unitSubtitle}</p>
+            </div>
+          </div>
+
+          <div class="gh-masthead-actions">
+            <button type="button" class="gh-util-btn" id="arcade-sound-btn" aria-pressed="${arcadeAudio.enabled ? 'true' : 'false'}">
+              <i class="fa-solid ${arcadeAudio.enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" aria-hidden="true"></i>
+              <span>${arcadeAudio.enabled ? 'SFX On' : 'Muted'}</span>
+            </button>
+            <button type="button" class="gh-util-btn is-back" id="arcade-return-btn">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              <span>${escHtml(returnLabel)}</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="gh-controls-row">
+          <div class="gh-field">
+            <label for="arcade-course-select" class="gh-field-label">${isKs2Context ? 'Topic' : 'Course'}</label>
+            <select id="arcade-course-select" class="gh-select">
+              ${buildCourseOptionsHtml()}
+            </select>
+          </div>
+          <div class="gh-field">
+            <label for="arcade-scope-select" class="gh-field-label">Scope</label>
+            <select id="arcade-scope-select" class="gh-select">
+              ${scopeOptionsHtml}
+            </select>
+          </div>
+        </div>
+
+        <div class="gh-progress-strip">
+          <div class="gh-progress-left">
+            ${
+              telemetry.masteredCount > 0
+                ? `<div class="gh-progress-meter" aria-hidden="true">
+                    <div class="gh-progress-track">
+                      <span style="width:${masteredPct}%;"></span>
+                    </div>
+                  </div>`
+                : `<i class="fa-solid fa-layer-group gh-progress-icon" aria-hidden="true"></i>`
+            }
+            <span class="gh-progress-text">
+              ${
+                telemetry.masteredCount > 0
+                  ? `<strong>${telemetry.masteredCount}</strong> of <strong>${telemetry.totalQuestions}</strong> mastered`
+                  : `<strong>${telemetry.totalQuestions}</strong> ${isKs2Context ? 'questions' : 'retrieval questions'} ready`
+              }
+            </span>
+            ${
+              telemetry.weakSpots.length > 0
+                ? `<span class="gh-weak-badge"><i class="fa-solid fa-rotate" aria-hidden="true"></i> ${telemetry.weakSpots.length} ${weakSpotWord} auto-seeded</span>`
+                : ''
+            }
+          </div>
+
+          <div class="gh-progress-right">
+            ${
+              telemetry.weakestLesson
+                ? `
+              <button type="button" class="gh-focus-btn" id="arcade-focus-lesson-btn" data-lesson-idx="${telemetry.weakestLesson.lessonIdx}">
+                <span>Review L${telemetry.weakestLesson.lessonIdx + 1}: ${escHtml(telemetry.weakestLesson.title)}</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            `
+                : telemetry.masteredCount > 0
+                  ? `<span class="gh-clear-pill"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> All lessons clear</span>`
+                  : ''
+            }
+          </div>
+        </div>
+      </header>
+    `;
+
+    const activeTopbarHtml = `
+      <div class="arcade-topbar is-playing" style="${isGraphicNovelMode ? 'padding:8px 14px;margin-bottom:8px;' : ''}">
+        <div class="arcade-brand">
+          <div class="arcade-brand-icon" style="${isGraphicNovelMode ? 'width:34px;height:34px;font-size:1rem;' : ''}">
+            <i class="fa-solid ${activeEscapeMeta ? 'fa-key' : activeDisplayMeta?.icon || 'fa-gamepad'}" aria-hidden="true"></i>
+          </div>
+          <div>
+            <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${escHtml(activeEscapeMeta ? activeEscapeMeta.shortTitle : shortGameTitle)}</h1>
+            ${
+              activeEscapeMeta
+                ? `<p style="font-size:0.74rem;">The History Revision Hub &bull; ${escHtml(activeEscapeMeta.boardTags.join(' • '))}</p>`
+                : `<p>${escHtml(pools.unitTitle)} &bull; ${isKs2Context ? 'Topic' : 'Unit'} Points: <strong>${totalUnitPts.toLocaleString()}</strong></p>`
+            }
+          </div>
+        </div>
+
+        <div class="arcade-controls-cluster">
+          ${
+            activeEscapeMeta
+              ? `
+            <button type="button" class="arcade-pill-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this mission with pupils or colleagues">
+              <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+              <span>Share Link</span>
+            </button>
+            <button type="button" class="arcade-pill-btn" id="arcade-all-missions-btn">
+              <i class="fa-solid fa-key" aria-hidden="true"></i>
+              <span>All Escape Rooms</span>
+            </button>
+          `
+              : `
+            <select id="arcade-scope-select" class="arcade-scope-select" aria-label="Select Lesson Scope">
+              ${scopeOptionsHtml}
+            </select>
+
+            <button type="button" class="arcade-pill-btn" id="arcade-sound-btn" aria-pressed="${arcadeAudio.enabled ? 'true' : 'false'}">
+              <i class="fa-solid ${arcadeAudio.enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" aria-hidden="true"></i>
+              <span>${arcadeAudio.enabled ? 'SFX On' : 'Muted'}</span>
+            </button>
+          `
+          }
+
+          <button type="button" class="arcade-pill-btn" id="arcade-return-btn">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            <span>${escHtml(returnLabel)}</span>
+          </button>
+        </div>
+      </div>
+    `;
 
     container.innerHTML = `
       <div class="arcade-shell ${isPlayingGame ? 'is-game-active' : 'is-lobby-active'}">
         ${
           isPlayingGame && activeGameDef
             ? `
-          <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop keeps full Topbar + Switcher) -->
+          <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop keeps compact Topbar + Switcher) -->
           <div class="arcade-mobile-gamebar" role="toolbar" aria-label="Active Game Controls">
             <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
-              <i class="fa-solid fa-arrow-left"></i>
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
               <span>${activeEscapeMeta ? 'Missions' : 'Games'}</span>
             </button>
-            <div class="arcade-mgb-title" title="${activeGameDef.title}">
+            <div class="arcade-mgb-title" title="${escHtml(activeGameDef.title)}">
               <span>${activeGameDef.emoji}</span>
-              <span class="arcade-mgb-title-text">${shortGameTitle}</span>
+              <span class="arcade-mgb-title-text">${escHtml(shortGameTitle)}</span>
             </div>
             ${
               activeEscapeMeta
                 ? `
               <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-share-btn" aria-label="Copy Share Link" title="Copy Share Link" style="width:auto;padding:0 9px;gap:5px;color:#fde047;border-color:rgba(250,204,21,0.45);">
-                <i class="fa-solid fa-share-nodes"></i><span style="font-size:0.74rem;font-weight:800;">Share</span>
+                <i class="fa-solid fa-share-nodes" aria-hidden="true"></i><span style="font-size:0.74rem;font-weight:800;">Share</span>
               </button>
             `
                 : `
               <select id="arcade-mobile-scope-select" class="arcade-mgb-scope" aria-label="Select Lesson Scope">
                 ${compactScopeOptionsHtml}
               </select>
-              <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-sound-btn" aria-label="Toggle Sound Effects" title="Toggle Arcade Sound Effects">
-                <i class="fa-solid ${arcadeAudio.enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" style="color:${arcadeAudio.enabled ? '#34d399' : '#94a3b8'};"></i>
+              <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-sound-btn" aria-label="Toggle Sound Effects" aria-pressed="${arcadeAudio.enabled ? 'true' : 'false'}">
+                <i class="fa-solid ${arcadeAudio.enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" style="color:${arcadeAudio.enabled ? '#34d399' : '#94a3b8'};" aria-hidden="true"></i>
               </button>
             `
             }
@@ -688,67 +853,21 @@ export async function renderArcadeView(options = {}) {
             : ''
         }
 
-        <!-- Top Control Masthead -->
-        <div class="arcade-topbar" style="${isGraphicNovelMode ? 'padding:8px 14px;margin-bottom:8px;' : ''}">
-          <div class="arcade-brand">
-            <div class="arcade-brand-icon" style="${isGraphicNovelMode ? 'width:34px;height:34px;font-size:1rem;' : ''}"><i class="fa-solid ${activeEscapeMeta ? 'fa-key' : 'fa-gamepad'}"></i></div>
-            <div>
-              <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${activeEscapeMeta ? activeEscapeMeta.shortTitle : isKs2Context ? 'History Games Hub' : 'Games Hub'}</h1>
-              ${
-                activeEscapeMeta
-                  ? `<p style="font-size:0.74rem;">The History Revision Hub &bull; ${activeEscapeMeta.boardTags.join(' • ')}</p>`
-                  : `<p>${pools.unitTitle} &bull; ${isKs2Context ? 'Topic' : 'Unit'} Points: <strong style="color:#fde047;">${totalUnitPts.toLocaleString()}</strong></p>`
-              }
-            </div>
-          </div>
-
-          ${!isPlayingGame ? buildCourseSwitcherHtml() : ''}
-
-          <div class="arcade-controls-cluster">
-            ${
-              activeEscapeMeta
-                ? `
-              <button type="button" class="arcade-pill-btn" id="arcade-share-mission-btn" style="border-color:rgba(250,204,21,0.5);color:#fde047;" title="Copy direct link to share this mission with pupils or colleagues">
-                <i class="fa-solid fa-share-nodes"></i>
-                <span>Share Link</span>
-              </button>
-              <button type="button" class="arcade-pill-btn" id="arcade-all-missions-btn">
-                <i class="fa-solid fa-key" style="color:#fbbf24;"></i>
-                <span>All Escape Rooms</span>
-              </button>
-            `
-                : `
-              <select id="arcade-scope-select" class="arcade-scope-select" aria-label="Select Lesson Scope">
-                ${scopeOptionsHtml}
-              </select>
-
-              <button type="button" class="arcade-pill-btn" id="arcade-sound-btn" title="Toggle Arcade Sound Effects">
-                <i class="fa-solid ${arcadeAudio.enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" style="color:${arcadeAudio.enabled ? '#34d399' : '#94a3b8'};"></i>
-                <span>${arcadeAudio.enabled ? 'SFX On' : 'Muted'}</span>
-              </button>
-            `
-            }
-
-            <button type="button" class="arcade-pill-btn" id="arcade-return-btn">
-              <i class="fa-solid fa-arrow-left" style="color:#38bdf8;"></i>
-              <span>${returnLabel}</span>
-            </button>
-          </div>
-        </div>
+        ${isPlayingGame ? activeTopbarHtml : lobbyMastheadHtml}
 
         ${
-          !(isPlayingGame && activeEscapeMeta)
+          isPlayingGame && !activeEscapeMeta
             ? `
-        <!-- Wrapped 1-Click Game Switcher Strip (Zero Horizontal Scrollbar) -->
-        <div class="arcade-switcher-strip" role="tablist" aria-label="Arcade Games">
+        <!-- Compact 1-Click Game Switcher Strip (Active Gameplay Only) -->
+        <nav class="arcade-switcher-strip" aria-label="Switch Arcade Game">
           <button type="button" class="arcade-tab-chip ${currentGameId === 'lobby' ? 'active' : ''}" data-game="lobby">
-            <i class="fa-solid fa-grip"></i> Games Hub
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> All Games
           </button>
           ${
             featuredShowcase
               ? `
-            <button type="button" class="arcade-tab-chip ${currentGameId === featuredShowcase.id ? 'active' : ''}" data-game="${featuredShowcase.id}" style="${currentGameId !== featuredShowcase.id ? `border-color:${featuredShowcase.accent};color:#fde047;` : ''}">
-              <span>${featuredShowcase.emoji}</span> ${featuredShowcase.title.split(':')[0]}
+            <button type="button" class="arcade-tab-chip ${currentGameId === featuredShowcase.id ? 'active' : ''}" data-game="${escHtml(featuredShowcase.id)}">
+              <i class="fa-solid fa-key" aria-hidden="true"></i> ${escHtml(featuredShowcase.shortTitle || featuredShowcase.title.split(':')[0])}
             </button>
           `
               : ''
@@ -756,12 +875,12 @@ export async function renderArcadeView(options = {}) {
           ${ARCADE_GAMES_CATALOG.filter((rawG) => isArcadeGameAllowedForSchool(rawG.id)).map((rawG) => {
             const g = getArcadeGameMeta(rawG, isKs2Context);
             return `
-              <button type="button" class="arcade-tab-chip ${currentGameId === g.id ? 'active' : ''}" data-game="${g.id}">
-                <span>${g.emoji}</span> ${g.title}
+              <button type="button" class="arcade-tab-chip ${currentGameId === g.id ? 'active' : ''}" data-game="${escHtml(g.id)}">
+                <i class="fa-solid ${g.icon}" aria-hidden="true"></i> ${escHtml(g.title)}
               </button>
             `;
           }).join('')}
-        </div>
+        </nav>
         `
             : ''
         }
@@ -822,16 +941,25 @@ export async function renderArcadeView(options = {}) {
     const syncSoundButtons = (enabled) => {
       const deskBtn = container.querySelector('#arcade-sound-btn');
       if (deskBtn) {
+        deskBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
         deskBtn.innerHTML = `
-          <i class="fa-solid ${enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" style="color:${enabled ? '#34d399' : '#94a3b8'};"></i>
+          <i class="fa-solid ${enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" aria-hidden="true"></i>
           <span>${enabled ? 'SFX On' : 'Muted'}</span>
         `;
       }
       const mobBtn = container.querySelector('#arcade-mobile-sound-btn');
       if (mobBtn) {
-        mobBtn.innerHTML = `<i class="fa-solid ${enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" style="color:${enabled ? '#34d399' : '#94a3b8'};"></i>`;
+        mobBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+        mobBtn.innerHTML = `<i class="fa-solid ${enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" style="color:${enabled ? '#34d399' : '#94a3b8'};" aria-hidden="true"></i>`;
       }
     };
+
+    container.querySelector('#arcade-focus-lesson-btn')?.addEventListener('click', (e) => {
+      const idx = parseInt(e.currentTarget.dataset.lessonIdx || '0', 10);
+      if (typeof window.jumpToLessonNarrativeBlock === 'function') {
+        window.jumpToLessonNarrativeBlock(unitId, isNaN(idx) ? 0 : idx, 0);
+      }
+    });
 
     container.querySelector('#arcade-sound-btn')?.addEventListener('click', () => {
       syncSoundButtons(arcadeAudio.toggle());
@@ -888,6 +1016,7 @@ export async function renderArcadeView(options = {}) {
   function renderLobbyGrid(viewport, pools, featuredShowcase) {
     if (!viewport) return;
 
+    const weakSpotWord = isKs2Context ? 'tricky spots' : 'weak spots';
     const siegeDef = isArcadeGameAllowedForSchool('siege')
       ? ARCADE_GAMES_CATALOG.find((g) => g.id === 'siege')
       : null;
@@ -895,89 +1024,63 @@ export async function renderArcadeView(options = {}) {
     const coreGames = ARCADE_GAMES_CATALOG.filter(
       (g) => g.id !== 'siege' && isArcadeGameAllowedForSchool(g.id),
     );
-    const telemetry = getUnitHubTelemetry(unitId, pools);
     const siegeBest = getArcadePersonalBest(unitId, 'siege', currentScope);
-
-    const telemetryBarHtml = `
-      <div class="arcade-telemetry-strip">
-        <div class="arcade-telemetry-pill">
-          <span class="lbl">Question Bank</span>
-          <strong>${telemetry.totalQuestions} Stems</strong>
-        </div>
-        <div class="arcade-telemetry-pill">
-          <span class="lbl">Mastered</span>
-          <strong style="color:#34d399;">${telemetry.masteredCount} / ${telemetry.totalQuestions}</strong>
-        </div>
-        <div class="arcade-telemetry-pill">
-          <span class="lbl">Active Weak Spots</span>
-          <strong style="color:${telemetry.weakSpots.length > 0 ? '#fbbf24' : '#34d399'};">${telemetry.weakSpots.length}</strong>
-        </div>
-        ${
-          telemetry.weakestLesson
-            ? `
-          <button type="button" class="arcade-telemetry-pill is-focus-action" id="arcade-focus-lesson-btn" data-lesson-idx="${telemetry.weakestLesson.lessonIdx}" title="Jump to this lesson to review weak spots">
-            <span class="lbl">⚡ Focus Lesson</span>
-            <strong>L${telemetry.weakestLesson.lessonIdx + 1}: ${telemetry.weakestLesson.title} →</strong>
-          </button>
-        `
-            : `
-          <div class="arcade-telemetry-pill">
-            <span class="lbl">Recall Status</span>
-            <strong style="color:#38bdf8;">All Lessons Clear</strong>
-          </div>
-        `
-        }
-      </div>
-    `;
 
     const siegeFlagshipHtml = siegeGame
       ? `
-        <div class="arcade-game-card arcade-flagship-card is-siege" data-launch="${siegeGame.id}" style="--card-accent:${siegeGame.accent};">
-          <div class="arcade-flagship-top">
-            <div class="arcade-flagship-identity">
-              <div class="arcade-card-emoji is-lg">${siegeGame.emoji}</div>
-              <div>
-                <span class="arcade-flagship-badge">∞ ENDLESS CAMPAIGN • HOUSE CUP</span>
-                <h3>${siegeGame.title}</h3>
-              </div>
+        <article class="gh-card gh-card--flagship gh-card--siege ${featuredShowcase ? '' : 'is-solo'}">
+          <div class="gh-siege-body">
+            <div class="gh-flagship-meta">
+              <span class="gh-flagship-eyebrow">
+                <i class="fa-solid fa-chess-rook" aria-hidden="true"></i>
+                ${isKs2Context ? 'Tower Defence Adventure' : 'Endless Campaign · House Cup'}
+              </span>
+              ${
+                siegeBest > 0
+                  ? `<span class="gh-pb-pill has-score"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Best: ${siegeBest.toLocaleString()}</span>`
+                  : ''
+              }
             </div>
-            <span class="arcade-card-pb ${siegeBest > 0 ? 'has-score' : ''}">
-              ${siegeBest > 0 ? `🏆 Best: ${siegeBest.toLocaleString()}` : 'Unplayed'}
+            <h3>
+              <button type="button" class="gh-card-launch" data-launch="${escHtml(siegeGame.id)}">${escHtml(siegeGame.title)}</button>
+            </h3>
+            <p>${escHtml(siegeGame.desc)}</p>
+          </div>
+          <footer class="gh-card-footer">
+            <span class="gh-count-meta">
+              <i class="fa-solid fa-database" aria-hidden="true"></i> ${escHtml(siegeGame.countFn(pools))}
             </span>
-          </div>
-          <p>${siegeGame.desc}</p>
-          <div class="arcade-card-foot">
-            <span><i class="fa-solid fa-database"></i> ${siegeGame.countFn(pools)} &bull; Auto-Drafts Round 2+</span>
-            <span class="arcade-play-cta">Deploy Defences <i class="fa-solid fa-arrow-right"></i></span>
-          </div>
-        </div>
+            <span class="gh-play-cue">Deploy Defences <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </footer>
+        </article>
       `
       : '';
 
     const featuredShowcaseHtml = featuredShowcase
       ? `
-        <div class="arcade-game-card arcade-flagship-card is-showcase-cover" data-launch="${featuredShowcase.id}" style="--card-accent:${featuredShowcase.accent};padding:0;overflow:hidden;">
-          <div class="arcade-showcase-cover-frame">
-            <img src="${getAssetUrl(featuredShowcase.coverImage)}" alt="${featuredShowcase.coverAlt}" style="object-position:${featuredShowcase.coverPosition || 'center center'};" loading="lazy" />
-            <div class="arcade-showcase-cover-grad"></div>
-            <div class="arcade-showcase-cover-top">
-              <span class="arcade-flagship-badge is-gold"><i class="fa-solid fa-graduation-cap"></i> History Revision Hub</span>
-              <span class="arcade-flagship-badge">${featuredShowcase.categoryLabel} • ${featuredShowcase.era}</span>
+        <article class="gh-card gh-card--flagship gh-card--escape">
+          <div class="gh-escape-cover">
+            <img src="${getAssetUrl(featuredShowcase.coverImage)}" alt="${escHtml(featuredShowcase.coverAlt)}" style="object-position:${featuredShowcase.coverPosition || 'center center'};" loading="lazy" />
+            <div class="gh-escape-scrim" aria-hidden="true"></div>
+            <div class="gh-escape-badges">
+              <span class="gh-flagship-eyebrow is-gold">
+                <i class="fa-solid fa-key" aria-hidden="true"></i> ${escHtml(featuredShowcase.categoryLabel)}
+              </span>
+              <span class="gh-era-chip">${escHtml(featuredShowcase.era)}</span>
             </div>
-            <div class="arcade-showcase-cover-title">
-              <h3>${featuredShowcase.title}</h3>
-            </div>
+            <h3>
+              <button type="button" class="gh-card-launch" data-launch="${escHtml(featuredShowcase.id)}">${escHtml(featuredShowcase.title)}</button>
+            </h3>
           </div>
-          <div style="padding:14px 18px 16px 18px;display:flex;flex-direction:column;gap:10px;flex:1;">
-            <p>${featuredShowcase.desc}</p>
-            <div class="arcade-card-foot" style="padding-top:10px;">
-              <button type="button" class="arcade-pill-btn arcade-unit-share-btn" data-share-featured="${featuredShowcase.id}" style="padding:5px 11px;font-size:0.75rem;color:#fde047;border-color:rgba(250,204,21,0.45);">
-                <i class="fa-solid fa-share-nodes"></i> <span>Share Link</span>
-              </button>
-              <span class="arcade-play-cta">Play Mission <i class="fa-solid fa-arrow-right"></i></span>
-            </div>
-          </div>
-        </div>
+          <p class="gh-escape-desc">${escHtml(featuredShowcase.desc)}</p>
+          <footer class="gh-card-footer">
+            <button type="button" class="gh-share-btn" data-share-featured="${escHtml(featuredShowcase.id)}">
+              <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+              <span>Share Link</span>
+            </button>
+            <span class="gh-play-cue">Play Mission <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </footer>
+        </article>
       `
       : '';
 
@@ -987,28 +1090,31 @@ export async function renderArcadeView(options = {}) {
           const g = getArcadeGameMeta(rawG, isKs2Context);
           const best = getArcadePersonalBest(unitId, g.id, currentScope);
           return `
-            <div class="arcade-game-card" data-launch="${g.id}" style="--card-accent: ${g.accent};">
-              <div>
-                <div class="arcade-card-head">
-                  <div class="arcade-card-emoji">${g.emoji}</div>
-                  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px;">
-                    <span class="arcade-card-pb ${best > 0 ? 'has-score' : ''}">
-                      ${best > 0 ? `🏆 Best: ${best}` : 'Unplayed'}
-                    </span>
-                    ${g.skillTag ? `<span class="arcade-skill-pill" style="border-color:${g.accent}55;color:${g.accent};">${g.skillTag}</span>` : ''}
-                  </div>
+            <article class="gh-card gh-card--game" style="--card-accent: ${g.accent};">
+              <header class="gh-game-head">
+                <div class="gh-game-icon" aria-hidden="true">
+                  <i class="fa-solid ${g.icon}"></i>
                 </div>
-                <h3>${g.title}</h3>
-                <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; color:${g.accent}; letter-spacing:0.04em; margin-bottom:6px;">
-                  ${g.subtitle}
+                <div class="gh-game-badges">
+                  ${g.skillLabel ? `<span class="gh-skill-pill">${escHtml(g.skillLabel)}</span>` : ''}
+                  ${
+                    best > 0
+                      ? `<span class="gh-pb-pill has-score"><i class="fa-solid fa-trophy" aria-hidden="true"></i> ${best.toLocaleString()}</span>`
+                      : ''
+                  }
                 </div>
-                <p>${g.desc}</p>
+              </header>
+              <div class="gh-game-body">
+                <h3>
+                  <button type="button" class="gh-card-launch" data-launch="${escHtml(g.id)}">${escHtml(g.title)}</button>
+                </h3>
+                <p>${escHtml(g.desc)}</p>
               </div>
-              <div class="arcade-card-foot">
-                <span><i class="fa-solid fa-database"></i> ${g.countFn(pools)}</span>
-                <span class="arcade-play-cta">Play Now <i class="fa-solid fa-arrow-right"></i></span>
-              </div>
-            </div>
+              <footer class="gh-card-footer">
+                <span class="gh-count-meta">${escHtml(g.countFn(pools))}</span>
+                <span class="gh-play-cue">Play <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+              </footer>
+            </article>
           `;
         })
         .join('');
@@ -1025,56 +1131,57 @@ export async function renderArcadeView(options = {}) {
     const escapeGalleryBridgeHtml =
       isEscapeRoomsEnabledForSchool() && missionCount > 0
         ? `
-      <div class="arcade-escape-bridge">
-        <div class="arcade-escape-bridge-copy">
-          <span class="arcade-flagship-badge is-gold"><i class="fa-solid fa-key"></i> Dedicated Front-Cover Gallery</span>
-          <h3>Explore All ${missionCount} Escape Rooms &amp; Archival Missions</h3>
-          <p>Browse poster-cover escape rooms &amp; archival documentary missions by topic or exam board — each with a 1-click Share Link for class or homework.</p>
+      <aside class="gh-escape-strip" aria-label="Escape Rooms Gallery">
+        <div class="gh-escape-strip-left">
+          <div class="gh-escape-strip-icon" aria-hidden="true">
+            <i class="fa-solid fa-key"></i>
+          </div>
+          <div>
+            <h3>Escape Rooms &amp; Archival Missions</h3>
+            <p>${
+              enforceKs2Fence
+                ? `${missionCount} interactive Primary History ${missionCount === 1 ? 'mission' : 'missions'} with 1-click class share links.`
+                : `${missionCount} interactive poster-cover ${missionCount === 1 ? 'mission' : 'missions'} across GCSE, KS3 &amp; KS2 with 1-click class share links.`
+            }</p>
+          </div>
         </div>
-        <button type="button" class="arcade-btn-primary" id="arcade-open-escape-gallery-btn" style="flex-shrink:0;">
-          <i class="fa-solid fa-key"></i> Browse Escape Rooms <i class="fa-solid fa-arrow-right"></i>
+        <button type="button" class="gh-escape-strip-btn" id="arcade-open-escape-gallery-btn">
+          <span>${missionCount === 1 ? 'Browse Mission' : `Browse All ${missionCount} Missions`}</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
         </button>
-      </div>
+      </aside>
     `
         : '';
 
     const hasAnyCoreOrSiege = Boolean(siegeFlagshipHtml || featuredShowcaseHtml || coreGames.length > 0);
     viewport.innerHTML = `
-      ${telemetryBarHtml}
       ${
         siegeFlagshipHtml || featuredShowcaseHtml
-          ? `<div class="arcade-spotlight-row ${siegeFlagshipHtml && featuredShowcaseHtml ? 'has-two' : 'has-one'}">
+          ? `<section class="gh-spotlight-row ${siegeFlagshipHtml && featuredShowcaseHtml ? 'has-two' : 'has-one'}" aria-label="Featured">
               ${siegeFlagshipHtml}
               ${featuredShowcaseHtml}
-            </div>`
+            </section>`
           : ''
       }
       ${
         coreGames.length > 0
           ? `
-        <div class="arcade-section-head" style="margin-top:22px;">
-          <div>
-            <h2>🎯 ${isKs2Context ? 'History Revision Games' : 'Core Retrieval &amp; Revision Games'}</h2>
-            <p>Every game draws directly from your chosen unit and seeds weak spots automatically.</p>
+        <section aria-labelledby="gh-core-heading">
+          <div class="gh-section-head">
+            <h2 id="gh-core-heading">${isKs2Context ? 'History Revision Games' : 'Core Revision Games'}</h2>
+            <p>Draws from your selected unit and automatically prioritises ${weakSpotWord}.</p>
           </div>
-        </div>
-        <div class="arcade-lobby-grid">
-          ${renderCatalogCards(coreGames)}
-        </div>
+          <div class="gh-games-grid">
+            ${renderCatalogCards(coreGames)}
+          </div>
+        </section>
       `
           : !hasAnyCoreOrSiege
-            ? `<div style="padding:28px 20px;border:1px solid rgba(255,255,255,0.14);border-radius:14px;text-align:center;margin-top:16px;color:#cbd5e1;">All individual Arcade games are currently locked for your school.</div>`
+            ? `<div class="gh-empty-notice">All individual Games Hub activities are currently paused for your school.</div>`
             : ''
       }
       ${escapeGalleryBridgeHtml}
     `;
-
-    viewport.querySelector('#arcade-focus-lesson-btn')?.addEventListener('click', (e) => {
-      const idx = parseInt(e.currentTarget.dataset.lessonIdx || '0', 10);
-      if (typeof window.jumpToLessonNarrativeBlock === 'function') {
-        window.jumpToLessonNarrativeBlock(unitId, isNaN(idx) ? 0 : idx, 0);
-      }
-    });
 
     viewport.querySelector('#arcade-open-escape-gallery-btn')?.addEventListener('click', () => {
       cleanupArcadeZone();
@@ -1089,9 +1196,9 @@ export async function renderArcadeView(options = {}) {
       });
     });
 
-    viewport.querySelectorAll('.arcade-game-card').forEach((card) => {
-      card.addEventListener('click', () => {
-        currentGameId = card.dataset.launch;
+    viewport.querySelectorAll('.gh-card-launch').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentGameId = btn.dataset.launch;
         arcadeAudio.move();
         syncArcadeUrl();
         renderShell();
