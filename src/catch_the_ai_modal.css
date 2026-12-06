@@ -4,17 +4,17 @@
    ========================================================================== */
 
 dialog.hh-cai-dialog {
-  width: min(1160px, calc(100vw - 24px));
-  max-width: 1160px;
-  height: min(88vh, 860px);
-  max-height: calc(100dvh - 24px);
-  margin: auto;
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
   padding: 0;
   border: none;
-  border-radius: 16px;
+  border-radius: 0;
   background: #f8fafc;
   color: #0f172a;
-  box-shadow: 0 25px 60px -12px rgba(15, 23, 42, 0.45);
+  box-shadow: none;
   overflow: hidden;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -106,7 +106,7 @@ dialog.hh-cai-dialog::backdrop {
 }
 
 .hh-cai-case-select {
-  max-width: 240px;
+  max-width: 340px;
   background: rgba(255, 255, 255, 0.14);
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.32);
@@ -270,7 +270,7 @@ dialog.hh-cai-dialog::backdrop {
 /* Main split workspace */
 .hh-cai-workspace {
   display: grid;
-  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
   flex: 1;
   min-height: 0;
   overflow: hidden;
@@ -278,7 +278,7 @@ dialog.hh-cai-dialog::backdrop {
 
 .hh-cai-pane {
   overflow-y: auto;
-  padding: 18px 20px 28px;
+  padding: 16px 24px 28px;
   overscroll-behavior: contain;
 }
 
@@ -732,10 +732,10 @@ dialog.hh-cai-dialog::backdrop {
 /* Responsive mobile & tablet layout */
 @media (max-width: 860px) {
   dialog.hh-cai-dialog {
-    width: calc(100vw - 12px);
-    height: calc(100dvh - 12px);
-    max-height: calc(100dvh - 12px);
-    border-radius: 12px;
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
   }
 
   .hh-cai-header {
