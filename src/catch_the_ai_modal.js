@@ -1,0 +1,626 @@
+/**
+ * Lazy-Loaded Research Lab: "Catch the AI" / Historical Claim Audit Modal
+ *
+ * Dynamically imported ONLY when a pupil or teacher clicks "Audit the AI Claim"
+ * inside a KS3 or GCSE lesson, keeping cold-boot bundles lean.
+ *
+ * Uses native `<dialog closedby="any">` top-layer semantics with progressive
+ * Safari light-dismiss fallback and zero body scroll-lock mutations.
+ */
+
+import './catch_the_ai_modal.css';
+import { getAssetUrl } from './engine/assets.js';
+
+let casesDataPromise = null;
+const unitDataCache = new Map();
+let dialogEl = null;
+let lightDismissFallbackBound = false;
+
+const STORAGE_PREFIX = 'hh_cai_completed_v1_';
+
+function escHtml(val) {
+  return String(val ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+async function loadCasesDatabase() {
+  if (!casesDataPromise) {
+    casesDataPromise = fetch('/data/catch_the_ai_cases.json').then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status} loading Catch the AI cases`);
+      return res.json();
+    });
+  }
+  return casesDataPromise;
+}
+
+async function loadUnitJson(unitId) {
+  if (!unitId) return null;
+  if (
+    typeof window !== 'undefined' &&
+    window.UNIT_DATA &&
+    (window.currentUnitId === unitId || window.UNIT_DATA.id === unitId)
+  ) {
+    return window.UNIT_DATA;
+  }
+  if (unitDataCache.has(unitId)) return unitDataCache.get(unitId);
+  try {
+    const res = await fetch(`/data/${encodeURIComponent(unitId)}.json`);
+    if (!res.ok) return null;
+    const json = await res.json();
+    unitDataCache.set(unitId, json);
+    return json;
+  } catch (_) {
+    return null;
+  }
+}
+
+function findSourceInUnitData(unitData, lessonIndex, letter) {
+  if (!unitData || !Array.isArray(unitData.lessons)) return null;
+  const lesson = unitData.lessons[Number(lessonIndex)];
+  if (!lesson) return null;
+  const upper = String(letter || '').toUpperCase();
+  const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
+  const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
+
+  let match = sources.find(
+    (s) =>
+      (s.letter && String(s.letter).toUpperCase() === upper) ||
+      (s.title && new RegExp(`^Source\\s+${upper}\\b`, 'i').test(s.title)),
+  );
+  if (!match) {
+    const idx = letters.indexOf(upper);
+    if (idx >= 0 && sources[idx]) match = sources[idx];
+  }
+  if (!match) return null;
+  return {
+    ...match,
+    _lessonNumber: Number(lessonIndex) + 1,
+    _lessonTitle: lesson.title || '',
+    _letter: upper,
+  };
+}
+
+async function resolveCaseSources(caseObj) {
+  const uids = Array.isArray(caseObj.sourceUids) ? caseObj.sourceUids : [];
+  const unitIds = Array.from(new Set(uids.map((u) => String(u).split('::')[0]).filter(Boolean)));
+  const unitMap = new Map();
+  await Promise.all(
+    unitIds.map(async (uid) => {
+      const data = await loadUnitJson(uid);
+      if (data) unitMap.set(uid, data);
+    }),
+  );
+
+  const distinctLessons = new Set(uids.map((u) => String(u).split('::')[1]));
+  const spansMultipleLessons = distinctLessons.size > 1;
+
+  return uids.map((uid) => {
+    const [uId, liStr, ltr] = String(uid).split('::');
+    const li = Number(liStr);
+    const src = findSourceInUnitData(unitMap.get(uId), li, ltr);
+    const shortTag = spansMultipleLessons ? `Source ${ltr} (L${li + 1})` : `Source ${ltr}`;
+    return {
+      uid,
+      unitId: uId,
+      lessonIndex: li,
+      letter: ltr,
+      shortTag,
+      title: src?.title || shortTag,
+      text: src?.text || src?.content || src?.quote || '',
+      image: src?.image || src?.image_url || '',
+      caption: src?.caption || src?.image_caption || src?.context || '',
+      citation: src?.citation || '',
+      lessonTitle: src?._lessonTitle || '',
+    };
+  });
+}
+
+function getOrCreateDialog() {
+  if (dialogEl && document.body.contains(dialogEl)) return dialogEl;
+  const dlg = document.createElement('dialog');
+  dlg.id = 'hh-catch-the-ai-dialog';
+  dlg.className = 'hh-cai-dialog';
+  dlg.setAttribute('closedby', 'any');
+  dlg.setAttribute('aria-labelledby', 'hh-cai-modal-title');
+  document.body.appendChild(dlg);
+  dialogEl = dlg;
+
+  // Fallback light-dismiss for Safari where `closedby="any"` is not yet supported
+  if (!lightDismissFallbackBound && !('closedBy' in HTMLDialogElement.prototype)) {
+    lightDismissFallbackBound = true;
+    const isOutside = (e, d) => {
+      const r = d.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dlg.addEventListener('pointerdown', (e) => {
+      pressedOutside = isOutside(e, dlg);
+    });
+    dlg.addEventListener('pointerup', (e) => {
+      if (pressedOutside && isOutside(e, dlg)) dlg.close();
+      pressedOutside = false;
+    });
+  }
+
+  dlg.addEventListener('close', () => {
+    dlg.returnValue = '';
+  });
+
+  return dlg;
+}
+
+function saveCaseCompletion(caseId, score, total) {
+  try {
+    if (typeof localStorage === 'undefined') return;
+    localStorage.setItem(
+      `${STORAGE_PREFIX}${caseId}`,
+      JSON.stringify({ score, total, completedAt: Date.now() }),
+    );
+  } catch (_) {}
+}
+
+function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
+  const dlg = getOrCreateDialog();
+  const prevClaimsScroll = dlg.querySelector('.hh-cai-claims-pane')?.scrollTop ?? 0;
+  const prevSourcesScroll = dlg.querySelector('.hh-cai-sources-pane')?.scrollTop ?? 0;
+  const isSolemn = Boolean(caseObj.isSolemn);
+  dlg.classList.toggle('is-solemn', isSolemn);
+
+  const errorTags = db?.meta?.error_tags || {};
+  const sentences = Array.isArray(caseObj.sentences) ? caseObj.sentences : [];
+  const answeredCount = sentences.filter((s) => Boolean(state.verdicts[s.id])).length;
+  const allAnswered = answeredCount === sentences.length && sentences.length > 0;
+  const sourceByUid = new Map(resolvedSources.map((s) => [s.uid, s]));
+
+  const tagKeys = ['fact_slip', 'too_sweeping', 'missing_voice'];
+
+  let verdictScore = 0;
+  let citationMatches = 0;
+  let totalCitationsPossible = 0;
+
+  const sentencesHtml = sentences
+    .map((s, idx) => {
+      const chosenVerdict = state.verdicts[s.id] || '';
+      const chosenCites = state.citations[s.id] || [];
+      const expectedVerdict = s.isFlawed ? s.expectedTag : 'accurate';
+      const validUids = Array.isArray(s.validSourceUids) ? s.validSourceUids : [];
+      if (validUids.length > 0) totalCitationsPossible++;
+
+      let cardStateClass = state.activeSentenceId === s.id ? 'is-active' : '';
+      let feedbackHtml = '';
+
+      if (state.checked) {
+        const exactMatch = chosenVerdict === expectedVerdict;
+        const spottedFlawWrongTag = s.isFlawed && chosenVerdict && chosenVerdict !== 'accurate' && !exactMatch;
+        if (exactMatch) verdictScore++;
+
+        const matchedCite = chosenCites.some((u) => validUids.includes(u));
+        if (matchedCite) citationMatches++;
+
+        cardStateClass = exactMatch ? 'is-correct' : spottedFlawWrongTag ? 'is-partial' : 'is-wrong';
+
+        const statusLabel = exactMatch
+          ? '✓ Verdict Spot-On'
+          : spottedFlawWrongTag
+            ? `~ Flaw Spotted — Best Tag: ${errorTags[expectedVerdict]?.short || expectedVerdict}`
+            : expectedVerdict === 'accurate'
+              ? '✗ Actually Accurate'
+              : `✗ Missed — ${errorTags[expectedVerdict]?.label || expectedVerdict}`;
+        const statusCls = exactMatch ? 'ok' : spottedFlawWrongTag ? 'partial' : 'miss';
+
+        const citeFeedback =
+          validUids.length === 0
+            ? ''
+            : matchedCite
+              ? '<span style="color:#15803d;">✓ Evidence Cited</span>'
+              : chosenCites.length > 0
+                ? '<span style="color:#b45309;">Check best supporting source below</span>'
+                : '<span style="color:#64748b;">Tip: Cite a source to prove your claim</span>';
+
+        const jumpBtns = validUids
+          .map((uid) => {
+            const srcObj = sourceByUid.get(uid);
+            const lbl = srcObj ? srcObj.shortTag : uid;
+            return `<button type="button" class="hh-cai-jump-source-btn" data-cai-jump-source="${escHtml(uid)}">${escHtml(lbl)}</button>`;
+          })
+          .join('');
+
+        feedbackHtml = `
+          <div class="hh-cai-feedback">
+            <div class="hh-cai-feedback-head">
+              <span class="hh-cai-feedback-status ${statusCls}">${escHtml(statusLabel)}</span>
+              ${citeFeedback}
+            </div>
+            <p class="hh-cai-feedback-note">${escHtml(s.historianNote || '')}</p>
+            ${
+              s.correctedSentence
+                ? `<div class="hh-cai-correction">
+                     <strong>Historian's Corrected Rewrite</strong>
+                     ${escHtml(s.correctedSentence)}
+                   </div>`
+                : ''
+            }
+            ${
+              jumpBtns
+                ? `<div class="hh-cai-valid-sources-inline">
+                     <span>Key evidence:</span> ${jumpBtns}
+                   </div>`
+                : ''
+            }
+          </div>
+        `;
+      }
+
+      const verdictBtns = [
+        { key: 'accurate', label: 'Accurate', icon: 'fa-circle-check' },
+        ...tagKeys.map((k) => ({
+          key: k,
+          label: errorTags[k]?.short || k,
+          icon: errorTags[k]?.icon || 'fa-triangle-exclamation',
+        })),
+      ]
+        .map(
+          (opt) => `
+            <button type="button"
+              class="hh-cai-verdict-btn"
+              data-cai-verdict="${escHtml(opt.key)}"
+              data-verdict="${escHtml(opt.key)}"
+              data-sentence-id="${escHtml(s.id)}"
+              aria-pressed="${chosenVerdict === opt.key ? 'true' : 'false'}"
+              ${state.checked ? 'disabled' : ''}>
+              <i class="fa-solid ${escHtml(opt.icon)}" aria-hidden="true"></i> ${escHtml(opt.label)}
+            </button>
+          `,
+        )
+        .join('');
+
+      const citePills = resolvedSources
+        .map((src) => {
+          const isCited = chosenCites.includes(src.uid);
+          return `
+            <button type="button"
+              class="hh-cai-cite-pill"
+              data-cai-cite="${escHtml(src.uid)}"
+              data-sentence-id="${escHtml(s.id)}"
+              aria-pressed="${isCited ? 'true' : 'false'}"
+              ${state.checked ? 'disabled' : ''}
+              title="Cite ${escHtml(src.title)}">
+              ${escHtml(src.shortTag)}
+            </button>
+          `;
+        })
+        .join('');
+
+      return `
+        <article class="hh-cai-sentence-card ${cardStateClass}" data-cai-card="${escHtml(s.id)}">
+          <div class="hh-cai-sentence-top">
+            <span class="hh-cai-sentence-num" aria-hidden="true">${idx + 1}</span>
+            <p class="hh-cai-sentence-text">${escHtml(s.text)}</p>
+          </div>
+          <div class="hh-cai-verdict-row" role="group" aria-label="Audit verdict for sentence ${idx + 1}">
+            ${verdictBtns}
+          </div>
+          <div class="hh-cai-cite-row" role="group" aria-label="Supporting sources for sentence ${idx + 1}">
+            <span class="hh-cai-cite-label">Prove it (optional):</span>
+            ${citePills}
+          </div>
+          ${feedbackHtml}
+        </article>
+      `;
+    })
+    .join('');
+
+  let summaryHtml = '';
+  if (state.checked) {
+    saveCaseCompletion(caseObj.id, verdictScore, sentences.length);
+    const cleanParagraph = sentences.map((s) => s.correctedSentence || s.text).join(' ');
+    summaryHtml = `
+      <section class="hh-cai-summary-box" aria-label="Audit Results">
+        <p class="hh-cai-summary-score">
+          Audit Complete: ${verdictScore} / ${sentences.length} claims correctly classified${
+            totalCitationsPossible > 0 ? ` · ${citationMatches} / ${totalCitationsPossible} evidence citations matched` : ''
+          }
+        </p>
+        <div class="hh-cai-clean-para">
+          <div style="font-family:'Inter',sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;color:#475569;margin-bottom:6px;">
+            Historian's Corrected Paragraph
+          </div>
+          ${escHtml(cleanParagraph)}
+        </div>
+        ${
+          caseObj.missingVoicesPrompt
+            ? `<div class="hh-cai-missing-voices">
+                 <strong><i class="fa-solid fa-ear-listen" aria-hidden="true"></i> Archive Silence &amp; Missing Voices:</strong>
+                 ${escHtml(caseObj.missingVoicesPrompt)}
+               </div>`
+            : ''
+        }
+      </section>
+    `;
+  }
+
+  const sourcesHtml = resolvedSources
+    .map((src) => {
+      const imgUrl = src.image ? getAssetUrl(src.image, src.unitId) : '';
+      const isHighlighted = state.highlightedSourceUid === src.uid;
+      return `
+        <article class="hh-cai-source-card ${isHighlighted ? 'is-highlighted' : ''}" data-cai-source-card="${escHtml(src.uid)}">
+          <div class="hh-cai-source-head">
+            <div class="hh-cai-source-title-wrap">
+              <span class="hh-cai-source-badge">${escHtml(src.shortTag)}</span>
+              <span class="hh-cai-source-title">${escHtml(src.title)}</span>
+            </div>
+          </div>
+          ${
+            imgUrl
+              ? `<div class="hh-cai-source-img-wrap">
+                   <img src="${escHtml(imgUrl)}" alt="${escHtml(src.title)}" class="hh-cai-source-img" data-cai-zoom-src="${escHtml(imgUrl)}" data-cai-zoom-caption="${escHtml(src.caption || src.title)}" loading="lazy" />
+                 </div>`
+              : ''
+          }
+          ${src.text ? `<blockquote class="hh-cai-source-text">${escHtml(src.text)}</blockquote>` : ''}
+          ${src.caption ? `<p class="hh-cai-source-caption">${escHtml(src.caption)}</p>` : ''}
+          ${src.citation ? `<p class="hh-cai-source-citation">${escHtml(src.citation)}</p>` : ''}
+        </article>
+      `;
+    })
+    .join('');
+
+  const switcherHtml =
+    unitCases.length > 1
+      ? `<select class="hh-cai-case-select" data-cai-switch-case aria-label="Switch Research Lab case in this unit">
+           ${unitCases
+             .map(
+               (uc) =>
+                 `<option value="${escHtml(uc.id)}" ${uc.id === caseObj.id ? 'selected' : ''}>${escHtml(uc.title)}</option>`,
+             )
+             .join('')}
+         </select>`
+      : '';
+
+  const legendHtml = tagKeys
+    .map((k) => {
+      const t = errorTags[k];
+      if (!t) return '';
+      return `<span class="hh-cai-legend-chip" style="background:${escHtml(t.bg)};color:${escHtml(t.color)};" title="${escHtml(t.desc)}">
+                <i class="fa-solid ${escHtml(t.icon)}" aria-hidden="true"></i> ${escHtml(t.label)}
+              </span>`;
+    })
+    .join('');
+
+  dlg.innerHTML = `
+    <header class="hh-cai-header">
+      <div class="hh-cai-header-main">
+        <div class="hh-cai-kicker-row">
+          <span class="hh-cai-badge">
+            <i class="fa-solid ${isSolemn ? 'fa-scale-balanced' : 'fa-user-secret'}" aria-hidden="true"></i>
+            Research Lab · ${isSolemn ? 'Historical Claim Audit' : 'Catch the AI'}
+          </span>
+          ${caseObj.unitLabel ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.unitLabel)}</span>` : ''}
+          ${caseObj.examLink ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.examLink)}</span>` : ''}
+        </div>
+        <h1 id="hh-cai-modal-title" class="hh-cai-title">${escHtml(caseObj.title)}</h1>
+      </div>
+      <div class="hh-cai-header-actions">
+        ${switcherHtml}
+        <button type="button" class="hh-cai-close-btn" data-cai-close aria-label="Close Research Lab">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="hh-cai-toolbar">
+      <div class="hh-cai-legend">${legendHtml}</div>
+      <div class="hh-cai-toolbar-right">
+        <span class="hh-cai-progress-pill">${answeredCount} / ${sentences.length} Audited</span>
+        <button type="button" class="hh-cai-btn hh-cai-btn-ghost" data-cai-reset>
+          <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset
+        </button>
+        ${
+          state.checked
+            ? `<button type="button" class="hh-cai-btn hh-cai-btn-primary" data-cai-reset>
+                 <i class="fa-solid fa-play" aria-hidden="true"></i> Audit Again
+               </button>`
+            : `<button type="button" class="hh-cai-btn hh-cai-btn-primary" data-cai-check ${allAnswered ? '' : 'disabled'} title="${allAnswered ? 'Check your audit against the historian mark scheme' : 'Select a verdict for all 4 sentences first'}">
+                 <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i> Check My Audit
+               </button>`
+        }
+      </div>
+    </div>
+
+    <div class="hh-cai-mobile-tabs" role="tablist" aria-label="Research Lab panels">
+      <button type="button" role="tab" class="hh-cai-mobile-tab ${state.mobilePane === 'claims' ? 'active' : ''}" aria-selected="${state.mobilePane === 'claims'}" data-cai-mobile-tab="claims">
+        1. AI Claim (${answeredCount}/${sentences.length})
+      </button>
+      <button type="button" role="tab" class="hh-cai-mobile-tab ${state.mobilePane === 'sources' ? 'active' : ''}" aria-selected="${state.mobilePane === 'sources'}" data-cai-mobile-tab="sources">
+        2. Primary Sources (${resolvedSources.length})
+      </button>
+    </div>
+
+    <div class="hh-cai-workspace" data-mobile-pane="${escHtml(state.mobilePane)}">
+      <section class="hh-cai-pane hh-cai-claims-pane" aria-label="AI Claim to Audit">
+        <div class="hh-cai-pane-head">
+          <h2 class="hh-cai-pane-title">
+            <i class="fa-solid fa-file-lines" aria-hidden="true"></i> AI-Generated Summary (4 Sentences)
+          </h2>
+        </div>
+        <p class="hh-cai-intro-note">
+          <strong>Your task:</strong> Cross-check each sentence against the primary sources on the right. Decide whether each sentence is <strong>Accurate</strong> or contains a <strong>Fact Slip</strong>, <strong>Too Sweeping</strong> generalisation, or <strong>Missing Voice</strong> — then cite the source(s) that prove it.
+        </p>
+        <div class="hh-cai-sentence-list">
+          ${sentencesHtml}
+        </div>
+        ${summaryHtml}
+      </section>
+
+      <aside class="hh-cai-pane hh-cai-sources-pane" aria-label="Primary Evidence Dossier">
+        <div class="hh-cai-pane-head">
+          <h2 class="hh-cai-pane-title">
+            <i class="fa-solid fa-box-archive" aria-hidden="true"></i> Primary Evidence Dossier (${resolvedSources.length} Sources)
+          </h2>
+        </div>
+        <div class="hh-cai-source-list">
+          ${sourcesHtml}
+        </div>
+      </aside>
+    </div>
+  `;
+
+  // Bind delegated interactions for this render pass
+  dlg.onclick = (e) => {
+    const closeBtn = e.target.closest('[data-cai-close]');
+    if (closeBtn) {
+      dlg.close();
+      return;
+    }
+
+    const mobileTab = e.target.closest('[data-cai-mobile-tab]');
+    if (mobileTab) {
+      state.mobilePane = mobileTab.dataset.caiMobileTab || 'claims';
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      return;
+    }
+
+    const verdictBtn = e.target.closest('[data-cai-verdict]');
+    if (verdictBtn && !state.checked) {
+      const sid = verdictBtn.dataset.sentenceId;
+      const verdict = verdictBtn.dataset.caiVerdict;
+      state.activeSentenceId = sid;
+      state.verdicts[sid] = verdict;
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      return;
+    }
+
+    const citeBtn = e.target.closest('[data-cai-cite]');
+    if (citeBtn && !state.checked) {
+      const sid = citeBtn.dataset.sentenceId;
+      const uid = citeBtn.dataset.caiCite;
+      state.activeSentenceId = sid;
+      const list = new Set(state.citations[sid] || []);
+      if (list.has(uid)) list.delete(uid);
+      else list.add(uid);
+      state.citations[sid] = Array.from(list);
+      state.highlightedSourceUid = uid;
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      scrollToSourceCard(dlg, uid);
+      return;
+    }
+
+    const jumpBtn = e.target.closest('[data-cai-jump-source]');
+    if (jumpBtn) {
+      const uid = jumpBtn.dataset.caiJumpSource;
+      state.highlightedSourceUid = uid;
+      state.mobilePane = 'sources';
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      scrollToSourceCard(dlg, uid);
+      return;
+    }
+
+    const checkBtn = e.target.closest('[data-cai-check]');
+    if (checkBtn && !checkBtn.disabled) {
+      state.checked = true;
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      const summaryEl = dlg.querySelector('.hh-cai-summary-box');
+      if (summaryEl) summaryEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+
+    const resetBtn = e.target.closest('[data-cai-reset]');
+    if (resetBtn) {
+      state.verdicts = {};
+      state.citations = {};
+      state.checked = false;
+      state.highlightedSourceUid = '';
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      return;
+    }
+
+    const zoomImg = e.target.closest('[data-cai-zoom-src]');
+    if (zoomImg && typeof window.openModal === 'function') {
+      window.openModal(zoomImg.dataset.caiZoomSrc, zoomImg.dataset.caiZoomCaption || '');
+    }
+  };
+
+  const selectEl = dlg.querySelector('[data-cai-switch-case]');
+  if (selectEl) {
+    selectEl.onchange = () => {
+      const nextId = selectEl.value;
+      if (nextId && nextId !== caseObj.id) {
+        openCatchTheAiCase(nextId, { unitId: caseObj.unitId });
+      }
+    };
+  }
+
+  const nextClaimsPane = dlg.querySelector('.hh-cai-claims-pane');
+  if (nextClaimsPane && prevClaimsScroll > 0) nextClaimsPane.scrollTop = prevClaimsScroll;
+  const nextSourcesPane = dlg.querySelector('.hh-cai-sources-pane');
+  if (nextSourcesPane && prevSourcesScroll > 0) nextSourcesPane.scrollTop = prevSourcesScroll;
+}
+
+function scrollToSourceCard(dlg, uid) {
+  const card = dlg.querySelector(`[data-cai-source-card="${CSS.escape(uid)}"]`);
+  if (card) {
+    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+}
+
+export async function openCatchTheAiCase(caseId, { unitId = '' } = {}) {
+  const dlg = getOrCreateDialog();
+  dlg.classList.remove('is-solemn');
+  dlg.innerHTML = `
+    <div class="hh-cai-loading">
+      <i class="fa-solid fa-spinner fa-spin" style="font-size:1.4rem;margin-bottom:8px;display:block;color:#4c1d95;"></i>
+      Loading Research Lab case &amp; primary sources...
+    </div>
+  `;
+  if (!dlg.open) {
+    dlg.showModal();
+  }
+
+  try {
+    const db = await loadCasesDatabase();
+    const allCases = Array.isArray(db?.cases) ? db.cases : [];
+    const caseObj =
+      allCases.find((c) => c.id === caseId) ||
+      (unitId ? allCases.find((c) => c.unitId === unitId) : null);
+
+    if (!caseObj) {
+      dlg.innerHTML = `
+        <div class="hh-cai-error">
+          <p><strong>Case not found:</strong> ${escHtml(caseId || 'Unknown')}</p>
+          <button type="button" class="hh-cai-btn hh-cai-btn-primary" onclick="this.closest('dialog').close()">Close</button>
+        </div>
+      `;
+      return;
+    }
+
+    const unitCases = allCases.filter((c) => c.unitId === caseObj.unitId);
+    const resolvedSources = await resolveCaseSources(caseObj);
+
+    const state = {
+      verdicts: {},
+      citations: {},
+      checked: false,
+      activeSentenceId: caseObj.sentences?.[0]?.id || '',
+      highlightedSourceUid: '',
+      mobilePane: 'claims',
+    };
+
+    renderModal({ db, caseObj, unitCases, resolvedSources, state });
+
+    const closeBtn = dlg.querySelector('[data-cai-close]');
+    if (closeBtn) closeBtn.focus();
+  } catch (err) {
+    console.error('[CatchTheAI] Failed to open case:', err);
+    dlg.innerHTML = `
+      <div class="hh-cai-error">
+        <p><strong>Unable to load Research Lab case.</strong> Please try again.</p>
+        <button type="button" class="hh-cai-btn hh-cai-btn-primary" onclick="this.closest('dialog').close()">Close</button>
+      </div>
+    `;
+  }
+}

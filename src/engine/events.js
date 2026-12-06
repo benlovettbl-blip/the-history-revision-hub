@@ -400,6 +400,18 @@ export function initEventDelegation() {
         break;
       }
 
+      case 'open-catch-ai-case': {
+        const caseTarget = e.target.closest('[data-case-id]') || target;
+        const caseId = caseTarget?.dataset?.caseId || '';
+        const unitId = caseTarget?.dataset?.unitId || window.currentUnitId || '';
+        if (caseId || unitId) {
+          import('../catch_the_ai_modal.js')
+            .then((mod) => mod.openCatchTheAiCase(caseId, { unitId }))
+            .catch((err) => console.error('Failed to load Catch the AI Research Lab:', err));
+        }
+        break;
+      }
+
       case 'open-extension-sheet': {
         const extTarget = e.target.closest('[data-extension-slug]') || target;
         const slug = extTarget?.dataset?.extensionSlug;
