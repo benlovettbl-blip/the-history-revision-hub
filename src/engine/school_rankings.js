@@ -1017,128 +1017,219 @@ function getSavedPinnedCourseCount() {
   }
 }
 
-function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true, staffOn = isStaffActive() } = {}) {
+function buildPassportStandingSummaryHtml(board, passport, staffOn) {
+  if (!passport?.callsign) return '';
+  const allAcademic = (Array.isArray(board.entries) ? board.entries : [])
+    .filter((e) => e && (getAcademicSeasonTotal(e) > 0 || !e.chessPts))
+    .sort((a, b) => getAcademicSeasonTotal(b) - getAcademicSeasonTotal(a));
+  const myIdx = allAcademic.findIndex(
+    (e) => e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
+  );
+  const anyEntry = (Array.isArray(board.entries) ? board.entries : []).find(
+    (e) => e && e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
+  );
+  const myEntry = myIdx >= 0 ? allAcademic[myIdx] : anyEntry || null;
+  const myHouse = SIEGE_HOUSES[myEntry?.house || passport.house] || SIEGE_HOUSES.victory;
+  const mySeason = myEntry ? getAcademicSeasonTotal(myEntry) : 0;
+  const myYearTotal = myEntry ? getAcademicYearTotal(myEntry) : 0;
+  const myCareerTotal = myEntry ? getAcademicCareerTotal(myEntry) : 0;
+  const myWeekly = myEntry ? Number(myEntry.weeklyPts) || 0 : 0;
+  const myChess = myEntry ? Number(myEntry.chessPts) || 0 : 0;
+  const isMyStealth = Boolean(myEntry ? myEntry.stealth : passport.stealth);
+  const myEstHrs = formatEstimatedStudyHours(mySeason);
+  const mySessions = myEntry ? getQuizzesCompletedCount(myEntry) : 0;
+  const myStories = myEntry ? Number(myEntry.storiesCompleted) || 0 : 0;
+  const myTrophyBadge = myEntry ? buildHalfTermTrophyBadgeHtml(myEntry) : '';
+
+  let chaseHint =
+    myChess > 0
+      ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Complete a Read-Aloud (+25 pts), or play a Quiz, Blitz, or Siege round to climb.`
+      : 'Read a Literary Companion story (+25 pts), or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
+  if (myIdx === 0 && mySeason > 0) {
+    chaseHint = 'You currently hold 1st place on the Whole-School Academic Ladder.';
+  } else if (myIdx > 0 && mySeason > 0) {
+    const above = allAcademic[myIdx - 1];
+    const gap = Math.max(1, getAcademicSeasonTotal(above) - mySeason);
+    const aboveLabel = isEntryStealthMasked(above, staffOn) ? '🕵️ Mystery Scholar' : escapeHtml(above.callsign);
+    chaseHint = `Only <strong>${gap.toLocaleString()} pts</strong> behind <strong>${formatOrdinalRank(myIdx)}</strong> (${aboveLabel}) — keep climbing!`;
+  }
+
+  const effortParts = [`est. ~${myEstHrs} hrs active revision`];
+  if (mySessions > 0) effortParts.push(`${mySessions} retrieval ${mySessions === 1 ? 'session' : 'sessions'}`);
+  if (myStories > 0) effortParts.push(`📖 ${myStories} read-aloud ${myStories === 1 ? 'story' : 'stories'}`);
+
+  const safeMyCallsignAttr = escapeHtml(passport.callsign).replace(/'/g, "\\'");
+  return `
+    <div class="wsr-my-standing">
+      <div class="wsr-my-standing-top">
+        ${buildCallsignThumbHtml(passport.callsign, 'passport')}
+        <div class="wsr-my-standing-id">
+          <div class="wsr-my-standing-name">
+            <button type="button" class="wsr-callsign-link" title="Read historical bio for ${escapeHtml(passport.callsign)}" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
+            ${myTrophyBadge}
+            ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
+            <span class="wsr-year-pill">${escapeHtml(passport.yearGroup)}</span>
+            <span class="wsr-house-badge" data-house="${escapeHtml(myHouse.id)}">
+              ${myHouse.icon} ${myHouse.name}
+            </span>
+          </div>
+          <div class="wsr-my-standing-hint">${chaseHint}</div>
+          ${mySeason > 0 ? `<div class="wsr-my-effort-line">${effortParts.join(' &bull; ')}</div>` : ''}
+        </div>
+      </div>
+      <div class="wsr-my-standing-metrics">
+        <div class="wsr-my-metric">
+          <strong>${myIdx >= 0 && mySeason > 0 ? formatOrdinalRank(myIdx + 1) : '—'}</strong>
+          <span>School Rank</span>
+        </div>
+        <div class="wsr-my-metric">
+          <strong>${mySeason.toLocaleString()}</strong>
+          <span>Half-Term</span>
+        </div>
+        ${
+          myYearTotal > mySeason || myCareerTotal > mySeason
+            ? `<div class="wsr-my-metric wsr-my-metric-subtle" title="${myCareerTotal > myYearTotal ? `Academic Year: ${myYearTotal.toLocaleString()} pts · All-Time Career: ${myCareerTotal.toLocaleString()} pts` : `Cumulative Academic Year total (preserved across half-term resets)`}">
+                <strong>${myYearTotal.toLocaleString()}</strong>
+                <span>Year Total</span>
+              </div>`
+            : ''
+        }
+        <div class="wsr-my-metric">
+          <strong>${myWeekly.toLocaleString()}</strong>
+          <span>This Week</span>
+        </div>
+        <div class="wsr-my-metric">
+          <strong>${escapeHtml(passport.claimPin)}</strong>
+          <span>Saved PIN</span>
+        </div>
+        <button
+          type="button"
+          id="wsr-stealth-toggle-btn"
+          class="wsr-stealth-btn ${isMyStealth ? 'is-on' : ''}"
+          aria-pressed="${isMyStealth}"
+          onclick="window.wsrToggleStealthMode();"
+          title="Stealth Mode masks your Callsign as Mystery Scholar in the Top 10 while all your points still count for your House and the school total."
+        >
+          <span>🕵️ Stealth: ${isMyStealth ? 'ON' : 'OFF'}</span>
+        </button>
+        ${
+          getSavedPinnedCourseCount() === 0
+            ? `<button type="button" class="wsr-action-btn wsr-course-cta" onclick="window.wsrOpenCoursePicker();">
+                <i class="fa-solid fa-thumbtack"></i> Pick My Courses
+              </button>`
+            : ''
+        }
+      </div>
+    </div>
+  `;
+}
+
+function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = true, staffOn = isStaffActive() } = {}) {
   const passportYearChoices = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
   const isLoginMode = rankingsState.passportMode === 'login';
   const formCallsign = rankingsState.loginPrefill?.callsign || passport.callsign || '';
   const formYear = rankingsState.loginPrefill?.yearGroup || passport.yearGroup || passportYearChoices[0];
   const formHouse = rankingsState.loginPrefill?.house || passport.house || 'victory';
   const formPinValue = isLoginMode ? '' : passport.claimPin;
+  const standingHtml = includeStanding ? buildPassportStandingSummaryHtml(board, passport, staffOn) : '';
 
+  return `
+    ${standingHtml}
+    <div class="wsr-mode-tabs" role="tablist" aria-label="Pupil Passport Mode">
+      <button type="button" role="tab" aria-selected="${!isLoginMode}" class="wsr-mode-tab ${!isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('new');">
+        ✨ New Player (Claim Handle)
+      </button>
+      <button type="button" role="tab" aria-selected="${isLoginMode}" class="wsr-mode-tab ${isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('login');">
+        🔑 Returning Player (Log In)
+      </button>
+    </div>
+    <div class="wsr-mode-hint">
+      ${
+        isLoginMode
+          ? 'Logging in on a new device? Pick your Callsign &amp; Year Group (or tap <strong>Log in</strong> next to your name on the board) and type your 4-digit PIN.'
+          : 'First time? Pick an anonymous Historical Callsign, your Year Group, House, and a 4-digit PIN you will remember.'
+      }
+    </div>
+
+    <form class="wsr-passport-grid" onsubmit="event.preventDefault(); window.wsrSaveAndLockPassport();">
+      <div class="wsr-field wsr-span-full">
+        <label for="wsr-inp-callsign">
+          Historical Callsign (100% Anonymous — Zero Real Names)
+          ${
+            !isLoginMode
+              ? `<button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');">🎲 Random</button>`
+              : ''
+          }
+        </label>
+        <div class="wsr-callsign-row">
+          <input type="search" placeholder="${isLoginMode ? '🔍 Search claimed handles…' : '🔍 Filter available names…'}" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-inp-callsign');" />
+          <select id="wsr-inp-callsign" onchange="window.wsrHandleCallsignChange(this.value);" required>
+            ${renderCallsignSelectOptionsHTML(formCallsign, '', '', { mode: isLoginMode ? 'login' : 'new' })}
+          </select>
+        </div>
+        <div id="wsr-callsign-taken-hint" class="wsr-taken-hint"></div>
+        <div id="wsr-signup-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml(formCallsign)}</div>
+      </div>
+      <div class="wsr-field">
+        <label for="wsr-inp-year">Year Group</label>
+        <select id="wsr-inp-year">
+          ${passportYearChoices
+            .map((yg) => `<option value="${yg}" ${formYear === yg ? 'selected' : ''}>${yg}</option>`)
+            .join('')}
+        </select>
+      </div>
+      ${
+        !isLoginMode
+          ? `<div class="wsr-field">
+              <label for="wsr-inp-house">House</label>
+              <select id="wsr-inp-house">
+                ${Object.values(SIEGE_HOUSES)
+                  .map((h) => `<option value="${h.id}" ${formHouse === h.id ? 'selected' : ''}>${h.icon} ${h.name}</option>`)
+                  .join('')}
+              </select>
+            </div>`
+          : `<input type="hidden" id="wsr-inp-house" value="${escapeHtml(formHouse)}" />`
+      }
+      <div class="wsr-field">
+        <label for="wsr-inp-pin" title="${isLoginMode ? 'Enter the 4-digit PIN you chose when you first claimed your handle' : 'Pick 4 digits only you know so nobody can pretend to be you!'}">${isLoginMode ? 'Your 4-Digit PIN' : 'My 4-Digit PIN'}</label>
+        <input id="wsr-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="${isLoginMode ? 'Enter 4 digits' : '4829'}" value="${escapeHtml(formPinValue)}" required />
+      </div>
+      ${
+        !isLoginMode
+          ? `<label class="wsr-stealth-signup-check wsr-span-full" for="wsr-inp-stealth">
+              <input type="checkbox" id="wsr-inp-stealth" ${passport.stealth ? 'checked' : ''} />
+              <span>🕵️ Start in Stealth Mode (show as <strong>Mystery Scholar</strong> in the Top 10 while still counting for my House)</span>
+            </label>`
+          : ''
+      }
+      <button type="submit" class="wsr-save-btn wsr-span-full" id="wsr-btn-lock">
+        ${isLoginMode ? '🔓 Log In to My Handle' : '🔒 Save &amp; Lock Handle'}
+      </button>
+    </form>
+    ${
+      rankingsState.statusMsg
+        ? `<div class="wsr-status-msg ${rankingsState.statusMsg.ok ? 'is-ok' : 'is-err'}">
+            <span>${escapeHtml(rankingsState.statusMsg.text)}</span>
+            ${
+              rankingsState.statusMsg.ok && getSavedPinnedCourseCount() === 0
+                ? `<button type="button" class="wsr-status-course-btn" onclick="window.wsrOpenCoursePicker();">
+                    <i class="fa-solid fa-thumbtack"></i>
+                    <span>Step 2: Pick Your Courses &rarr;</span>
+                  </button>`
+                : ''
+            }
+          </div>`
+        : ''
+    }
+  `;
+}
+
+function buildPassportCardHtml(board, passport, isKs2, { includeStanding = false, staffOn = isStaffActive() } = {}) {
   const passportSummaryLabel = passport.callsign
     ? `${escapeHtml(passport.callsign)} • ${escapeHtml(passport.yearGroup)}${passport.stealth ? ' • 🕵️ Stealth' : ''}`
     : 'Choose your Anonymous Historical Callsign, Year Group & 4-Digit PIN';
 
-  let standingHtml = '';
-  if (includeStanding && passport.callsign) {
-    const allAcademic = (Array.isArray(board.entries) ? board.entries : [])
-      .filter((e) => e && (getAcademicSeasonTotal(e) > 0 || !e.chessPts))
-      .sort((a, b) => getAcademicSeasonTotal(b) - getAcademicSeasonTotal(a));
-    const myIdx = allAcademic.findIndex(
-      (e) => e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
-    );
-    const anyEntry = (Array.isArray(board.entries) ? board.entries : []).find(
-      (e) => e && e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
-    );
-    const myEntry = myIdx >= 0 ? allAcademic[myIdx] : anyEntry || null;
-    const myHouse = SIEGE_HOUSES[myEntry?.house || passport.house] || SIEGE_HOUSES.victory;
-    const mySeason = myEntry ? getAcademicSeasonTotal(myEntry) : 0;
-    const myYearTotal = myEntry ? getAcademicYearTotal(myEntry) : 0;
-    const myCareerTotal = myEntry ? getAcademicCareerTotal(myEntry) : 0;
-    const myWeekly = myEntry ? Number(myEntry.weeklyPts) || 0 : 0;
-    const myChess = myEntry ? Number(myEntry.chessPts) || 0 : 0;
-    const isMyStealth = Boolean(myEntry ? myEntry.stealth : passport.stealth);
-    const myEstHrs = formatEstimatedStudyHours(mySeason);
-    const mySessions = myEntry ? getQuizzesCompletedCount(myEntry) : 0;
-    const myStories = myEntry ? Number(myEntry.storiesCompleted) || 0 : 0;
-    const myTrophyBadge = myEntry ? buildHalfTermTrophyBadgeHtml(myEntry) : '';
-
-    let chaseHint =
-      myChess > 0
-        ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Complete a Read-Aloud (+25 pts), or play a Quiz, Blitz, or Siege round to climb.`
-        : 'Read a Literary Companion story (+25 pts), or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
-    if (myIdx === 0 && mySeason > 0) {
-      chaseHint = 'You currently hold 1st place on the Whole-School Academic Ladder.';
-    } else if (myIdx > 0 && mySeason > 0) {
-      const above = allAcademic[myIdx - 1];
-      const gap = Math.max(1, getAcademicSeasonTotal(above) - mySeason);
-      const aboveLabel = isEntryStealthMasked(above, staffOn) ? '🕵️ Mystery Scholar' : escapeHtml(above.callsign);
-      chaseHint = `Only <strong>${gap.toLocaleString()} pts</strong> behind <strong>${formatOrdinalRank(myIdx)}</strong> (${aboveLabel}) — keep climbing!`;
-    }
-
-    const effortParts = [`est. ~${myEstHrs} hrs active revision`];
-    if (mySessions > 0) effortParts.push(`${mySessions} retrieval ${mySessions === 1 ? 'session' : 'sessions'}`);
-    if (myStories > 0) effortParts.push(`📖 ${myStories} read-aloud ${myStories === 1 ? 'story' : 'stories'}`);
-
-    const safeMyCallsignAttr = escapeHtml(passport.callsign).replace(/'/g, "\\'");
-    standingHtml = `
-      <div class="wsr-my-standing">
-        <div class="wsr-my-standing-id">
-          <div class="wsr-my-standing-name">
-            ${buildCallsignThumbHtml(passport.callsign, 'row')}
-            <button type="button" class="wsr-callsign-link" title="Read historical bio for ${escapeHtml(passport.callsign)}" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
-            ${myTrophyBadge}
-            ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
-            <span class="wsr-year-pill">${escapeHtml(passport.yearGroup)}</span>
-            <span class="wsr-house-badge" data-house="${escapeHtml(myHouse.id)}">
-              ${myHouse.name}
-            </span>
-          </div>
-          <div class="wsr-my-standing-hint">${chaseHint}</div>
-          ${mySeason > 0 ? `<div class="wsr-my-effort-line">${effortParts.join(' &bull; ')}</div>` : ''}
-        </div>
-        <div class="wsr-my-standing-metrics">
-          <div class="wsr-my-metric">
-            <strong>${myIdx >= 0 && mySeason > 0 ? formatOrdinalRank(myIdx + 1) : '—'}</strong>
-            <span>School Rank</span>
-          </div>
-          <div class="wsr-my-metric">
-            <strong>${mySeason.toLocaleString()}</strong>
-            <span>Half-Term Pts</span>
-          </div>
-          ${
-            myYearTotal > mySeason || myCareerTotal > mySeason
-              ? `<div class="wsr-my-metric wsr-my-metric-subtle" title="${myCareerTotal > myYearTotal ? `Academic Year: ${myYearTotal.toLocaleString()} pts · All-Time Career: ${myCareerTotal.toLocaleString()} pts` : `Cumulative Academic Year total (preserved across half-term resets)`}">
-                  <strong>${myYearTotal.toLocaleString()}</strong>
-                  <span>Year Total</span>
-                </div>`
-              : ''
-          }
-          <div class="wsr-my-metric">
-            <strong>${myWeekly.toLocaleString()}</strong>
-            <span>This Week</span>
-          </div>
-          <button
-            type="button"
-            id="wsr-stealth-toggle-btn"
-            class="wsr-stealth-btn ${isMyStealth ? 'is-on' : ''}"
-            aria-pressed="${isMyStealth}"
-            onclick="window.wsrToggleStealthMode();"
-            title="Stealth Mode masks your Callsign as Mystery Scholar in the Top 10 while all your points still count for your House and the school total."
-          >
-            <span>🕵️ Stealth: ${isMyStealth ? 'ON' : 'OFF'}</span>
-          </button>
-          ${
-            myIdx >= 0
-              ? `<button type="button" class="wsr-action-btn" onclick="window.wsrJumpToMe();">
-                  <i class="fa-solid fa-crosshairs"></i> Find Me
-                </button>`
-              : ''
-          }
-          ${
-            getSavedPinnedCourseCount() === 0
-              ? `<button type="button" class="wsr-action-btn wsr-course-cta" onclick="window.wsrOpenCoursePicker();">
-                  <i class="fa-solid fa-thumbtack"></i> Pick My Courses
-                </button>`
-              : ''
-          }
-        </div>
-      </div>
-    `;
-  }
-
   return `
-    ${standingHtml}
     <details class="wsr-passport-box" id="wsr-passport-box" ${rankingsState.passportOpen ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
       <summary class="wsr-passport-summary">
         <div>
@@ -1149,158 +1240,91 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
           ${passport.callsign ? `PIN: ${escapeHtml(passport.claimPin)} • Switch / Edit ▾` : 'Claim Handle or Log In ▾'}
         </span>
       </summary>
-
-      <div class="wsr-mode-tabs" role="tablist" aria-label="Pupil Passport Mode">
-        <button type="button" role="tab" aria-selected="${!isLoginMode}" class="wsr-mode-tab ${!isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('new');">
-          ✨ New Player (Claim Handle)
-        </button>
-        <button type="button" role="tab" aria-selected="${isLoginMode}" class="wsr-mode-tab ${isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('login');">
-          🔑 Returning Player (Log In)
-        </button>
-      </div>
-      <div class="wsr-mode-hint">
-        ${
-          isLoginMode
-            ? 'Logging in on a new device? Pick your Callsign &amp; Year Group (or tap <strong>Log in</strong> next to your name on the board below) and type your 4-digit PIN.'
-            : 'First time? Pick an anonymous Historical Callsign, your Year Group, House, and a 4-digit PIN you will remember.'
-        }
-      </div>
-
-      <form class="wsr-passport-grid" onsubmit="event.preventDefault(); window.wsrSaveAndLockPassport();">
-        <div class="wsr-field wsr-span-full">
-          <label for="wsr-inp-callsign">
-            Historical Callsign (100% Anonymous — Zero Real Names)
-            ${
-              !isLoginMode
-                ? `<button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');">🎲 Random</button>`
-                : ''
-            }
-          </label>
-          <div class="wsr-callsign-row">
-            <input type="search" placeholder="${isLoginMode ? '🔍 Search claimed handles…' : '🔍 Filter available names…'}" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-inp-callsign');" />
-            <select id="wsr-inp-callsign" onchange="window.wsrHandleCallsignChange(this.value);" required>
-              ${renderCallsignSelectOptionsHTML(formCallsign, '', '', { mode: isLoginMode ? 'login' : 'new' })}
-            </select>
-          </div>
-          <div id="wsr-callsign-taken-hint" class="wsr-taken-hint"></div>
-          <div id="wsr-signup-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml(formCallsign)}</div>
-        </div>
-        <div class="wsr-field">
-          <label for="wsr-inp-year">Year Group</label>
-          <select id="wsr-inp-year">
-            ${passportYearChoices
-              .map((yg) => `<option value="${yg}" ${formYear === yg ? 'selected' : ''}>${yg}</option>`)
-              .join('')}
-          </select>
-        </div>
-        ${
-          !isLoginMode
-            ? `<div class="wsr-field">
-                <label for="wsr-inp-house">House</label>
-                <select id="wsr-inp-house">
-                  ${Object.values(SIEGE_HOUSES)
-                    .map((h) => `<option value="${h.id}" ${formHouse === h.id ? 'selected' : ''}>${h.icon} ${h.name}</option>`)
-                    .join('')}
-                </select>
-              </div>`
-            : `<input type="hidden" id="wsr-inp-house" value="${escapeHtml(formHouse)}" />`
-        }
-        <div class="wsr-field">
-          <label for="wsr-inp-pin" title="${isLoginMode ? 'Enter the 4-digit PIN you chose when you first claimed your handle' : 'Pick 4 digits only you know so nobody can pretend to be you!'}">${isLoginMode ? 'Your 4-Digit PIN' : 'My 4-Digit PIN'}</label>
-          <input id="wsr-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="${isLoginMode ? 'Enter 4 digits' : '4829'}" value="${escapeHtml(formPinValue)}" required />
-        </div>
-        ${
-          !isLoginMode
-            ? `<label class="wsr-stealth-signup-check wsr-span-full" for="wsr-inp-stealth">
-                <input type="checkbox" id="wsr-inp-stealth" ${passport.stealth ? 'checked' : ''} />
-                <span>🕵️ Start in Stealth Mode (show as <strong>Mystery Scholar</strong> in the Top 10 while still counting for my House)</span>
-              </label>`
-            : ''
-        }
-        <button type="submit" class="wsr-save-btn wsr-span-full" id="wsr-btn-lock">
-          ${isLoginMode ? '🔓 Log In to My Handle' : '🔒 Save &amp; Lock Handle'}
-        </button>
-      </form>
-      ${
-        rankingsState.statusMsg
-          ? `<div class="wsr-status-msg ${rankingsState.statusMsg.ok ? 'is-ok' : 'is-err'}">
-              <span>${escapeHtml(rankingsState.statusMsg.text)}</span>
-              ${
-                rankingsState.statusMsg.ok && getSavedPinnedCourseCount() === 0
-                  ? `<button type="button" class="wsr-status-course-btn" onclick="window.wsrOpenCoursePicker();">
-                      <i class="fa-solid fa-thumbtack"></i>
-                      <span>Step 2: Pick Your Courses &rarr;</span>
-                    </button>`
-                  : ''
-              }
-            </div>`
-          : ''
-      }
+      ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding, staffOn })}
     </details>
   `;
 }
 
-function buildHouseCupHtml(board, isKs2) {
+function buildHouseCupHtml(board) {
   const totals = board.houseTotals || { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 };
   const houseOrder = ['victory', 'invincible', 'warrior', 'dreadnought'].sort(
     (a, b) => (totals[b] || 0) - (totals[a] || 0),
   );
   const topPts = Math.max(1, Number(totals[houseOrder[0]]) || 0);
-  const entries = Array.isArray(board.entries) ? board.entries : [];
-  const ks2Set = new Set(['Y3', 'Y4', 'Y5', 'Y6']);
-
-  const houseCounts = { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 };
-  for (const e of entries) {
-    if (!e || (isKs2 && !ks2Set.has(e.yearGroup))) continue;
-    const hKey = SIEGE_HOUSES[e.house] ? e.house : 'victory';
-    houseCounts[hKey] = (houseCounts[hKey] || 0) + 1;
-  }
 
   return `
-    <div class="wsr-house-header-note">
-      <span class="wsr-house-header-title"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> House Cup &middot; Cumulative Academic Year</span>
-      <span class="wsr-house-header-sub">Carries across every half-term (+25 / +15 / +10 bonus to each half-term podium)</span>
-    </div>
-    <div class="wsr-house-grid" role="group" aria-label="House Cup Standings and Filters">
-      ${houseOrder
-        .map((hId, idx) => {
-          const h = SIEGE_HOUSES[hId];
-          const pts = Number(totals[hId]) || 0;
-          const pct = pts > 0 ? Math.max(6, Math.round((pts / topPts) * 100)) : 0;
-          const isSelected = rankingsState.houseFilter === hId;
-          const count = houseCounts[hId] || 0;
-          return `
-            <button
-              type="button"
-              class="wsr-house-card ${isSelected ? 'is-selected' : ''}"
-              data-house="${escapeHtml(h.id)}"
-              aria-pressed="${isSelected}"
-              onclick="window.wsrToggleHouse('${hId}');"
-              title="Click to filter the leaderboard to House ${h.name}"
-            >
-              <div class="wsr-house-card-top">
-                <strong>${h.name}</strong>
-                ${
-                  idx === 0 && pts > 0
-                    ? '<span class="wsr-house-rank-lead">1st Leading</span>'
-                    : `<span class="wsr-house-rank-pos">${pts > 0 ? formatOrdinalRank(idx + 1) : '—'}</span>`
-                }
-              </div>
-              <div class="wsr-house-card-pts">
-                ${pts.toLocaleString()} <span>House Pts</span>
-              </div>
-              <div class="wsr-house-bar-track" aria-hidden="true">
-                <div class="wsr-house-bar-fill" style="width:${pct}%;"></div>
-              </div>
-              <div class="wsr-house-card-meta">
-                <span>${count} ${count === 1 ? 'scholar' : 'scholars'}</span>
-                <span>${isSelected ? '✓ Filtered' : 'Filter ▾'}</span>
-              </div>
-            </button>
-          `;
-        })
-        .join('')}
-    </div>
+    <section class="wsr-houses-bar" aria-label="House Cup Standings">
+      <div class="wsr-houses-grid" role="group" aria-label="Filter leaderboard by House">
+        ${houseOrder
+          .map((hId, idx) => {
+            const h = SIEGE_HOUSES[hId];
+            const pts = Number(totals[hId]) || 0;
+            const pct = pts > 0 ? Math.max(8, Math.round((pts / topPts) * 100)) : 0;
+            const isSelected = rankingsState.houseFilter === hId;
+            return `
+              <button
+                type="button"
+                class="wsr-house-tile ${idx === 0 && pts > 0 ? 'is-leading' : ''} ${isSelected ? 'is-selected' : ''}"
+                data-house="${escapeHtml(h.id)}"
+                aria-pressed="${isSelected}"
+                onclick="window.wsrToggleHouse('${hId}');"
+                title="Tap to filter leaderboard to House ${h.name} (${pts.toLocaleString()} House Pts)"
+              >
+                <div class="wsr-house-tile-head">
+                  <span class="wsr-house-icon" aria-hidden="true">${h.icon}</span>
+                  <span class="wsr-house-rank">${idx === 0 && pts > 0 ? '👑 1st' : pts > 0 ? formatOrdinalRank(idx + 1) : '—'}</span>
+                </div>
+                <div class="wsr-house-name">${h.name}</div>
+                <div class="wsr-house-pts">${pts.toLocaleString()}</div>
+                <div class="wsr-house-track" aria-hidden="true">
+                  <div class="wsr-house-fill" style="width:${pct}%;"></div>
+                </div>
+              </button>
+            `;
+          })
+          .join('')}
+      </div>
+    </section>
+  `;
+}
+
+function buildTopbarHtml(board, passport, isKs2) {
+  const hasPassport = Boolean(passport?.callsign);
+  const passportBtnHtml = hasPassport
+    ? `<button type="button" class="wsr-passport-pill" onclick="window.wsrOpenPassportEditor();" title="Open Pupil Passport &amp; Stealth settings">
+        ${
+          passport.stealth
+            ? '<span class="wsr-avatar-stealth is-topbar" aria-hidden="true">🕵️</span>'
+            : buildCallsignThumbHtml(passport.callsign, 'topbar', { interactive: false })
+        }
+        <span class="wsr-passport-pill-name">${escapeHtml(passport.callsign)}</span>
+      </button>`
+    : `<button type="button" class="wsr-action-btn primary wsr-topbar-claim" onclick="window.wsrOpenPassportEditor();">
+        <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
+        <span>Claim / Log In</span>
+      </button>`;
+
+  return `
+    <header class="wsr-topbar">
+      <div class="wsr-topbar-left">
+        <h1>School Rankings</h1>
+        <span class="wsr-race-pill" title="Hold 1st place on the last day of half-term to win the Large Chocolate Bar!">🍫 Half-Term</span>
+        <span class="wsr-topbar-yr">${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Y3–6' : 'Y6–11'}</span>
+      </div>
+      <div class="wsr-topbar-right">
+        <button
+          type="button"
+          class="wsr-icon-btn"
+          onclick="window.wsrRefreshLiveBoard();"
+          ${rankingsState.isRefreshing ? 'disabled' : ''}
+          title="Refresh live rankings"
+          aria-label="Refresh live rankings"
+        >
+          <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}" aria-hidden="true"></i>
+        </button>
+        ${passportBtnHtml}
+      </div>
+    </header>
   `;
 }
 
@@ -1385,7 +1409,6 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
     return '';
   }
 
-  // Never display top-three audio if 1, 2, or 3 of the podium scholars are in Stealth Mode
   if (topThree.some((e) => Boolean(e?.stealth))) {
     if (rankingsState.audioPlaying) stopPodiumAudioPlayback();
     return '';
@@ -1402,7 +1425,6 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
   );
   const isFreshMatch = Boolean(pa?.hasAudio && pa?.id && cachedKey === liveTopThreeKey);
 
-  // If the ranking has moved since the last audio clip was recorded, hide the bar completely until it regenerates
   if (!isLocalDevOverride && !isFreshMatch) {
     if (rankingsState.audioPlaying) stopPodiumAudioPlayback();
     return '';
@@ -1424,7 +1446,7 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
           <span class="wsr-eq-bar" style="height:10px;"></span>
         </div>
         <div class="wsr-audio-left-text">
-          <strong class="wsr-audio-heading">Top-Three Historical Link</strong>
+          <strong class="wsr-audio-heading">Top-3 Link</strong>
           <span class="wsr-audio-sep">&bull;</span>
           <span class="wsr-audio-names">${names.map(escapeHtml).join(' &bull; ')}</span>
         </div>
@@ -1445,7 +1467,7 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
         ${
           transcript
             ? `<button type="button" class="wsr-audio-transcript-btn" onclick="window.wsrTogglePodiumTranscript();">
-                ${rankingsState.transcriptOpen ? 'Hide transcript' : 'Transcript'}
+                ${rankingsState.transcriptOpen ? 'Hide' : 'Text'}
               </button>`
             : ''
         }
@@ -1459,83 +1481,106 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
   `;
 }
 
-function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = true, staffOn = false, passport = null } = {}) {
+function shouldShowPodium(allMatches, showPodium, staffOn) {
+  if (!showPodium) return false;
+  if (isFullStaffBoardVisible(staffOn) && rankingsState.searchQuery.trim()) return false;
   const scoredMatches = allMatches.filter((e) => rankingsState.pillar === 'alumni' || e.displayPts > 0);
-  if (!showPodium || scoredMatches.length < 2 || (isFullStaffBoardVisible(staffOn) && rankingsState.searchQuery.trim())) return '';
+  return scoredMatches.length >= 2;
+}
+
+function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = true, staffOn = false, passport = null } = {}) {
+  if (!shouldShowPodium(allMatches, showPodium, staffOn)) return '';
+  const scoredMatches = allMatches.filter((e) => rankingsState.pillar === 'alumni' || e.displayPts > 0);
   const topThree = scoredMatches.slice(0, 3);
-  const placeBadges = ['1st Place · Prize Leader', '2nd Place', '3rd Place'];
   const fullStaff = isFullStaffBoardVisible(staffOn);
+
   return `
     <div class="wsr-podium-wrap">
-      <div class="wsr-podium" aria-label="Top ranked scholars">
+      <div class="wsr-podium-stage ${topThree.length === 2 ? 'is-two-only' : ''}" aria-label="Top ranked scholars">
         ${topThree
           .map((e, idx) => {
+            const place = idx + 1;
             const rawName = String(e.callsign || 'Historical Scholar');
             const masked = isEntryStealthMasked(e, staffOn);
+            const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
             const isMe = Boolean(
               passport?.callsign &&
                 e.callsign &&
                 e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
                 e.yearGroup === passport.yearGroup,
             );
+            const safeAttr = escapeHtml(rawName).replace(/'/g, "\\'");
+            const avatarSize = place === 1 ? 'podium-1' : 'podium-side';
+            const rankBadgeText = place === 1 ? '👑 1st' : place === 2 ? '2nd' : '3rd';
+            const avatarHtml = masked
+              ? `<span class="wsr-avatar-stealth ${place === 1 ? 'is-podium-1' : 'is-podium-side'}" aria-hidden="true">🕵️</span>`
+              : buildCallsignThumbHtml(rawName, avatarSize, { interactive: false });
+
+            const displayName = masked ? 'Mystery Scholar' : escapeHtml(rawName);
+            const speakBtn = !masked && e.callsign ? buildCallsignQuickSpeakBtnHtml(rawName) : '';
+            const trophyBadge = !masked ? buildHalfTermTrophyBadgeHtml(e) : '';
             const staffStealthBadge =
               fullStaff && e.stealth
-                ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce Callsign aloud in class">🕵️ Stealth</span>'
+                ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce Callsign aloud in class">🕵️</span>'
                 : '';
+            const ptsStr =
+              rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
+                ? `${getQuizzesCompletedCount(e)}`
+                : rankingsState.sortBy === 'combo'
+                  ? `${Number(e.maxCombo) || 0}×`
+                  : rankingsState.sortBy === 'wave'
+                    ? `W${Number(e.bestWave) || 0}`
+                    : e.displayPts.toLocaleString();
+            const ptsUnit =
+              rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
+                ? 'rounds'
+                : rankingsState.sortBy === 'combo'
+                  ? 'streak'
+                  : rankingsState.sortBy === 'wave'
+                    ? 'wave'
+                    : rankingsState.pillar === 'chess'
+                      ? 'XP'
+                      : 'pts';
 
-            let identityHtml = '';
-            if (masked) {
-              identityHtml = `
-                <div class="wsr-podium-identity">
-                  <span class="wsr-avatar-stealth is-podium" aria-hidden="true">🕵️</span>
-                  <div class="wsr-podium-identity-text">
-                    <div class="wsr-podium-name">
-                      <span class="wsr-stealth-name">Mystery Scholar</span>
-                      ${isMe ? '<span class="wsr-me-tag">You</span>' : ''}
-                    </div>
-                    <div class="wsr-podium-sub">Stealth Mode &bull; Score shown fairly</div>
-                  </div>
-                </div>
-              `;
-            } else {
-              const displayHandle = escapeHtml(rawName);
-              const safeAttr = escapeHtml(rawName).replace(/'/g, "\\'");
-              const d = getCallsignDossierSync(rawName);
-              const subLine = d ? `${escapeHtml(d.era || '')} &bull; ${escapeHtml(d.dates || '')}` : '';
-              identityHtml = `
-                <div class="wsr-podium-identity">
-                  ${buildCallsignThumbHtml(rawName, 'podium')}
-                  <div class="wsr-podium-identity-text">
-                    <div class="wsr-podium-name">
-                      <button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">${displayHandle}</button>
-                      ${buildHalfTermTrophyBadgeHtml(e)}
-                      ${buildCallsignQuickSpeakBtnHtml(rawName)}
-                      ${staffStealthBadge}
-                    </div>
-                    ${subLine ? `<div class="wsr-podium-sub">${subLine}</div>` : ''}
-                  </div>
-                </div>
-              `;
-            }
+            const clickAttr = masked ? '' : `onclick="window.wsrOpenCallsignProfile('${safeAttr}');"`;
 
             return `
-              <article class="wsr-podium-card place-${idx + 1}">
-                <div class="wsr-podium-rank">
-                  <span>${placeBadges[idx]}</span>
-                  <span class="wsr-podium-year">${escapeHtml(e.yearGroup || '—')}</span>
+              <article
+                class="wsr-podium-col place-${place} ${isMe ? 'is-me' : ''} ${!masked ? 'is-clickable' : ''}"
+                data-house="${escapeHtml(h.id)}"
+                ${isMe ? 'id="wsr-my-row"' : ''}
+                ${clickAttr}
+                ${!masked ? `title="Tap to open ${displayName}'s portrait &amp; historical story"` : ''}
+              >
+                <div class="wsr-podium-avatar-wrap">
+                  ${avatarHtml}
+                  <span class="wsr-podium-medal place-${place}">${rankBadgeText}</span>
                 </div>
-                ${identityHtml}
-                <div class="wsr-podium-pts">
-                  ${e.displayPts.toLocaleString()} <span>${escapeHtml(activeMeta.unitLabel)}</span>
+                <div class="wsr-podium-title-row">
+                  ${
+                    masked
+                      ? `<span class="wsr-podium-name-text">${displayName}</span>`
+                      : `<button type="button" class="wsr-podium-name-btn" onclick="event.stopPropagation(); window.wsrOpenCallsignProfile('${safeAttr}');">${displayName}</button>`
+                  }
+                </div>
+                <div class="wsr-podium-sub-row">
+                  <span class="wsr-podium-yr">${escapeHtml(e.yearGroup || '—')}</span>
+                  <span class="wsr-podium-house-dot" title="House ${escapeHtml(h.name)}">${h.icon}</span>
+                  ${speakBtn}
+                  ${trophyBadge}
+                  ${isMe ? '<span class="wsr-me-tag">You</span>' : ''}
+                  ${staffStealthBadge}
+                </div>
+                <div class="wsr-podium-score">
+                  <strong>${ptsStr}</strong><span>${ptsUnit}</span>
                 </div>
                 ${
-                  getAcademicYearTotal(e) > e.displayPts && rankingsState.pillar === 'academic'
-                    ? `<div class="wsr-podium-cumul">Year total: ${getAcademicYearTotal(e).toLocaleString()} pts</div>`
+                  rankingsState.sortBy === 'points' &&
+                  getAcademicYearTotal(e) > e.displayPts &&
+                  (rankingsState.pillar === 'academic' || rankingsState.pillar === 'weekly')
+                    ? `<div class="wsr-podium-yr-total">${getAcademicYearTotal(e).toLocaleString()} yr</div>`
                     : ''
                 }
-                <div class="wsr-podium-meta">
-                  ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
-                </div>
               </article>
             `;
           })
@@ -1546,7 +1591,13 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
   `;
 }
 
-function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches = null } = {}) {
+function buildResultsRegionHtml(
+  board,
+  isKs2,
+  staffOn,
+  passport,
+  { precomputedMatches = null, podiumShown = false } = {},
+) {
   const fullStaff = isFullStaffBoardVisible(staffOn);
   const allMatches = precomputedMatches || computeFilteredEntries(board, isKs2, staffOn);
   const visibleRows = fullStaff
@@ -1566,14 +1617,14 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
     filterDescParts.push(`House ${hName}`);
   }
   if (fullStaff && rankingsState.searchQuery.trim()) {
-    filterDescParts.push(`matching “${escapeHtml(rankingsState.searchQuery.trim())}”`);
+    filterDescParts.push(`“${escapeHtml(rankingsState.searchQuery.trim())}”`);
   }
   if (rankingsState.sortBy !== 'points') {
     const sortNames = {
-      weekly: 'Sorted by Weekly Momentum',
-      quizzes: 'Sorted by Quizzes & Flashcards Completed',
-      combo: 'Sorted by Best Blitz Streak',
-      wave: 'Sorted by Best Siege Wave',
+      weekly: 'Weekly Momentum',
+      quizzes: 'Quizzes Completed',
+      combo: 'Best Blitz Streak',
+      wave: 'Best Siege Wave',
     };
     filterDescParts.push(sortNames[rankingsState.sortBy] || '');
   }
@@ -1582,246 +1633,273 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
     ? `
       <div class="wsr-active-filters-bar">
         <span>
-          Showing <strong>${fullStaff ? allMatches.length : Math.min(PUBLIC_TOP_LIMIT, allMatches.length)}</strong> ${allMatches.length === 1 ? 'scholar' : fullStaff ? 'scholars' : `of ${allMatches.length} scholars (Top ${PUBLIC_TOP_LIMIT})`}
+          <strong>${fullStaff ? allMatches.length : Math.min(PUBLIC_TOP_LIMIT, allMatches.length)}</strong> ${allMatches.length === 1 ? 'scholar' : fullStaff ? 'scholars' : `of ${allMatches.length} (Top ${PUBLIC_TOP_LIMIT})`}
           ${filterDescParts.length ? ` &bull; ${filterDescParts.join(' &bull; ')}` : ''}
         </span>
         <button type="button" class="wsr-clear-btn" onclick="window.wsrClearFilters();">
-          <i class="fa-solid fa-xmark"></i> Reset Filters
+          <i class="fa-solid fa-xmark"></i> Reset
         </button>
       </div>
     `
     : '';
 
-  const ptsHeader =
-    rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
-      ? 'Rounds'
-      : rankingsState.sortBy === 'combo'
-        ? 'Best Streak'
-        : rankingsState.sortBy === 'wave'
-          ? 'Best Wave'
-          : activeMeta.unitLabel;
+  const listStartIdx = podiumShown ? 3 : 0;
+  const listRows = visibleRows.slice(listStartIdx);
 
-  let privateRankCardHtml = '';
-  if (!fullStaff && passport?.callsign && allMatches.length > PUBLIC_TOP_LIMIT) {
-    const myMatchIdx = allMatches.findIndex(
-      (e) => e && e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
-    );
-    if (myMatchIdx >= PUBLIC_TOP_LIMIT) {
-      const myMatch = allMatches[myMatchIdx];
-      const tenthEntry = allMatches[PUBLIC_TOP_LIMIT - 1];
-      const gapToTopTen = tenthEntry
-        ? Math.max(1, (Number(tenthEntry.sortVal) || 0) - (Number(myMatch.sortVal) || 0) + 1)
-        : 0;
-      const myEstHrs = formatEstimatedStudyHours(myMatch.displayPts);
-      const myLabel = escapeHtml(passport.callsign);
-      const metricLbl =
-        rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
-          ? `${getQuizzesCompletedCount(myMatch)} rounds`
-          : rankingsState.sortBy === 'combo'
-            ? `${Number(myMatch.maxCombo) || 0}× streak`
-            : rankingsState.sortBy === 'wave'
-              ? `Wave ${Number(myMatch.bestWave) || 0}`
-              : `${myMatch.displayPts.toLocaleString()} ${escapeHtml(activeMeta.shortLabel)} Pts`;
-
-      privateRankCardHtml = `
-        <div class="wsr-private-rank-card" id="wsr-my-private-rank" aria-label="Your Private Ranking">
-          <div class="wsr-private-rank-left">
-            <div class="wsr-private-rank-title">
-              <span>🔒 Your Private Position: <strong>${formatOrdinalRank(myMatchIdx + 1)}</strong> of ${allMatches.length}</span>
-              <span class="wsr-private-rank-handle">&bull; ${myLabel}</span>
-              ${myMatch.stealth ? '<span class="wsr-stealth-staff-badge">🕵️ Stealth ON</span>' : ''}
-            </div>
-            <div class="wsr-private-rank-sub">
-              Visible only to you on this device${
-                gapToTopTen > 0 && rankingsState.sortBy === 'points'
-                  ? ` &bull; <strong>${gapToTopTen.toLocaleString()} pts</strong> to break into the Top 10`
-                  : ''
-              }${myMatch.displayPts > 0 && rankingsState.sortBy === 'points' ? ` &bull; est. ~${myEstHrs} hrs active revision` : ''}
-            </div>
-          </div>
-          <div class="wsr-private-rank-right">
-            <strong>${metricLbl}</strong>
-            <span>Private Standing</span>
-          </div>
-        </div>
-      `;
-    }
-  }
-
-  const privacyFooterNote = !fullStaff && allMatches.length > 0
-    ? `
+  const privacyFooterNote =
+    !fullStaff && allMatches.length > 0
+      ? `
       <div class="wsr-privacy-note">
-        🔒 Showing the <strong>Top ${PUBLIC_TOP_LIMIT}</strong> to keep revision positive and stress-free. Scholars outside the Top 10 see their own position privately, and anyone can enable <strong>🕵️ Stealth Mode</strong> on their Passport.
+        🔒 Showing the <strong>Top ${PUBLIC_TOP_LIMIT}</strong> to keep revision positive. Scholars outside Top 10 see their exact rank privately below, or can turn on <strong>🕵️ Stealth Mode</strong>.
       </div>
     `
-    : '';
+      : '';
 
-  const tableHtml =
-    visibleRows.length === 0
-      ? `
-        <div class="wsr-empty-state">
-          No scholars match <strong>${escapeHtml(activeMeta.shortLabel)}</strong>${
-            filterDescParts.length ? ` (${filterDescParts.join(', ')})` : ''
-          } yet.<br />
-          ${
-            hasFilters
-              ? `<button type="button" class="wsr-clear-btn" style="margin-top:10px;" onclick="window.wsrClearFilters();">Clear Filters to See Everyone</button>`
-              : 'Claim your Callsign and complete a Read-Aloud, 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to take <strong>1st place</strong>.'
-          }
-        </div>
-      `
-      : `
-        <div tabindex="0" role="region" aria-labelledby="wsr-table-caption" class="wsr-table-wrapper">
-          <table class="wsr-data-table">
-            <caption id="wsr-table-caption" class="wsr-sr-only">
-              ${escapeHtml(activeMeta.label)} rankings leaderboard (${fullStaff ? allMatches.length : Math.min(PUBLIC_TOP_LIMIT, allMatches.length)} scholars shown)
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col" style="width:56px;">Place</th>
-                <th scope="col">Historical Callsign</th>
-                <th scope="col" style="width:54px;">Year</th>
-                <th scope="col" style="width:108px;">House</th>
-                <th scope="col">Points Breakdown</th>
-                <th scope="col" class="col-num" style="width:104px;">${escapeHtml(ptsHeader)}</th>
-                ${fullStaff && rankingsState.pillar !== 'alumni' ? '<th scope="col" class="col-num" style="width:136px;">Staff</th>' : ''}
-              </tr>
-            </thead>
-            <tbody>
-              ${visibleRows
-                .map((e, i) => {
-                  const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
-                  const hasScore = rankingsState.pillar === 'alumni' || e.displayPts > 0;
-                  const rankLbl = !hasScore
-                    ? '<span class="wsr-rank-empty" title="Score points to earn a rank">—</span>'
-                    : i === 0
-                      ? '<span class="wsr-rk-badge wsr-rk-1">1st</span>'
-                      : i === 1
-                        ? '<span class="wsr-rk-badge wsr-rk-2">2nd</span>'
-                        : i === 2
-                          ? '<span class="wsr-rk-badge wsr-rk-3">3rd</span>'
-                          : `<span class="wsr-rank-num">${i + 1}</span>`;
-                  const isMe = Boolean(
-                    passport.callsign &&
-                      e.callsign &&
-                      e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
-                      e.yearGroup === passport.yearGroup,
-                  );
-                  const masked = isEntryStealthMasked(e, staffOn);
-                  const rawHandle = String(e.callsign || 'Historical Scholar');
-                  const displayHandle = escapeHtml(rawHandle);
-                  const safeHandleAttr = escapeHtml(rawHandle).replace(/'/g, "\\'");
-                  const staffStealthBadge =
-                    fullStaff && e.stealth
-                      ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce this Callsign aloud in class">🕵️ Stealth</span>'
-                      : '';
-                  const multiDeviceBadge =
-                    fullStaff &&
-                    Number(e.multiDeviceFlagAt || 0) > Date.now() - 7 * 24 * 60 * 60 * 1000
-                      ? '<span class="wsr-multi-device-badge" title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes">2+ devices</span>'
-                      : '';
-                  const staffLastActiveBadge =
-                    fullStaff && rankingsState.pillar !== 'alumni'
-                      ? Number(e.lastActiveAt || 0) > 0
-                        ? `<span class="wsr-staff-active-tag" title="Last earned XP ${formatRelativeUpdated(e.lastActiveAt)}">${formatRelativeUpdated(e.lastActiveAt)}</span>`
-                        : '<span class="wsr-staff-active-tag is-dormant" title="No XP recorded yet">No XP yet</span>'
-                      : '';
-                  const trophyBadge = !masked ? buildHalfTermTrophyBadgeHtml(e) : '';
-                  const cumulSubline =
-                    rankingsState.sortBy === 'points'
-                      ? buildCumulativeScoreSublineHtml(e, e.displayPts, rankingsState.pillar)
-                      : '';
-                  const quickLoginBtn =
-                    !passport?.callsign && !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
-                      ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
-                      : '';
-                  const speakBtn =
-                    !masked && e.callsign
-                      ? buildCallsignQuickSpeakBtnHtml(rawHandle)
-                      : '';
-                  const metricDisplay =
-                    rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
-                      ? `${getQuizzesCompletedCount(e)}`
-                      : rankingsState.sortBy === 'combo'
-                        ? `${Number(e.maxCombo) || 0}×`
-                        : rankingsState.sortBy === 'wave'
-                          ? `Wave ${Number(e.bestWave) || 0}`
-                          : e.displayPts.toLocaleString();
-
-                  const identityCellHtml = masked
-                    ? `
-                        <div class="wsr-row-identity">
-                          <span class="wsr-avatar-stealth" aria-hidden="true">🕵️</span>
-                          <div class="wsr-row-identity-main">
-                            <span class="wsr-stealth-name">Mystery Scholar</span>${isMe ? '<span class="wsr-me-tag">You (Stealth)</span>' : ''}
-                          </div>
-                        </div>
-                      `
-                    : `
-                        <div class="wsr-row-identity">
-                          ${e.callsign ? buildCallsignThumbHtml(rawHandle, 'row') : ''}
-                          <div class="wsr-row-identity-main">
-                            <button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
-                          </div>
-                        </div>
-                      `;
-
-                  return `
-                    <tr class="${hasScore && i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}" ${isMe ? 'id="wsr-my-row"' : ''}>
-                      <td data-label="Place" class="wsr-place-cell">${rankLbl}</td>
-                      <th scope="row">${identityCellHtml}</th>
-                      <td data-label="Year" class="wsr-year-cell">${escapeHtml(e.yearGroup || '—')}</td>
-                      <td data-label="House">
-                        <span class="wsr-house-badge" data-house="${escapeHtml(h.id)}">
-                          ${h.name}
-                        </span>
-                      </td>
-                      <td data-label="Breakdown">
-                        ${buildBreakdownHtml(e, rankingsState.pillar)}
-                      </td>
-                      <td data-label="${escapeHtml(ptsHeader)}" class="col-num wsr-pts-cell">
-                        <div>${metricDisplay}</div>
-                        ${cumulSubline}
-                      </td>
-                      ${
-                        fullStaff && rankingsState.pillar !== 'alumni'
-                          ? `<td data-label="Staff" class="col-num">
-                              <span class="wsr-staff-row-actions">
-                                <button type="button" class="wsr-staff-mini-btn" title="Unlock PIN so genuine pupil can claim a new 4-digit PIN" onclick="window.wsrStaffResetPin('${escapeHtml(e.id)}');">Unlock PIN</button>
-                                <button type="button" class="wsr-staff-mini-btn danger" title="Remove entry" onclick="window.wsrStaffDeleteEntry('${escapeHtml(e.id)}');">Delete</button>
-                              </span>
-                            </td>`
-                          : ''
-                      }
-                    </tr>
-                  `;
-                })
-                .join('')}
-            </tbody>
-          </table>
-        </div>
+  let listContentHtml = '';
+  if (visibleRows.length === 0) {
+    listContentHtml = `
+      <div class="wsr-empty-state">
+        No scholars match <strong>${escapeHtml(activeMeta.shortLabel)}</strong>${
+          filterDescParts.length ? ` (${filterDescParts.join(', ')})` : ''
+        } yet.<br />
         ${
-          fullStaff && allMatches.length > visibleRows.length
-            ? `<div class="wsr-show-more-wrap">
-                <button type="button" class="wsr-action-btn" onclick="window.wsrShowMoreRows();">
-                  Show More Scholars (${visibleRows.length} of ${allMatches.length} shown)
-                </button>
-              </div>`
-            : ''
+          hasFilters
+            ? `<button type="button" class="wsr-clear-btn" style="margin-top:10px;" onclick="window.wsrClearFilters();">Clear Filters to See Everyone</button>`
+            : 'Claim your Callsign and complete a Read-Aloud, 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to take <strong>1st place</strong>.'
         }
-        ${privateRankCardHtml}
-        ${privacyFooterNote}
-      `;
+      </div>
+    `;
+  } else if (listRows.length === 0 && podiumShown) {
+    listContentHtml = `
+      <div class="wsr-list-only-top3">
+        Top ${visibleRows.length} ${visibleRows.length === 1 ? 'scholar' : 'scholars'} shown on the podium above. Complete a Quiz, Read-Aloud, Blitz, or Siege round to join the chase!
+      </div>
+      ${privacyFooterNote}
+    `;
+  } else {
+    const dividerTitle = podiumShown
+      ? fullStaff
+        ? `All Contenders (#4–#${listStartIdx + listRows.length} of ${allMatches.length})`
+        : `Chasing the Podium (#4–#${listStartIdx + listRows.length})`
+      : fullStaff
+        ? `Scholars (${listRows.length} of ${allMatches.length})`
+        : `Top ${listRows.length}`;
+
+    listContentHtml = `
+      <div class="wsr-list-head">
+        <span>${dividerTitle}</span>
+        <span class="wsr-list-head-stamp">${escapeHtml(activeMeta.shortLabel)} &bull; ${formatRelativeUpdated(board.updatedAt)}</span>
+      </div>
+      <div class="wsr-rank-list" role="list" aria-label="${escapeHtml(activeMeta.label)} rankings">
+        ${listRows
+          .map((e, offset) => {
+            const rankIdx = listStartIdx + offset;
+            const rankNum = rankIdx + 1;
+            const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
+            const hasScore = rankingsState.pillar === 'alumni' || e.displayPts > 0;
+            const isMe = Boolean(
+              passport.callsign &&
+                e.callsign &&
+                e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
+                e.yearGroup === passport.yearGroup,
+            );
+            const masked = isEntryStealthMasked(e, staffOn);
+            const rawHandle = String(e.callsign || 'Historical Scholar');
+            const displayHandle = escapeHtml(rawHandle);
+            const safeHandleAttr = escapeHtml(rawHandle).replace(/'/g, "\\'");
+
+            const staffStealthBadge =
+              fullStaff && e.stealth
+                ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce this Callsign aloud in class">🕵️ Stealth</span>'
+                : '';
+            const multiDeviceBadge =
+              fullStaff &&
+              Number(e.multiDeviceFlagAt || 0) > Date.now() - 7 * 24 * 60 * 60 * 1000
+                ? '<span class="wsr-multi-device-badge" title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes">2+ devices</span>'
+                : '';
+            const staffLastActiveBadge =
+              fullStaff && rankingsState.pillar !== 'alumni'
+                ? Number(e.lastActiveAt || 0) > 0
+                  ? `<span class="wsr-staff-active-tag" title="Last earned XP ${formatRelativeUpdated(e.lastActiveAt)}">${formatRelativeUpdated(e.lastActiveAt)}</span>`
+                  : '<span class="wsr-staff-active-tag is-dormant" title="No XP recorded yet">No XP yet</span>'
+                : '';
+
+            const trophyBadge = !masked ? buildHalfTermTrophyBadgeHtml(e) : '';
+            const speakBtn = !masked && e.callsign ? buildCallsignQuickSpeakBtnHtml(rawHandle) : '';
+            const quickLoginBtn =
+              !passport?.callsign && !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
+                ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
+                : '';
+
+            const metricDisplay =
+              rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
+                ? `${getQuizzesCompletedCount(e)}`
+                : rankingsState.sortBy === 'combo'
+                  ? `${Number(e.maxCombo) || 0}×`
+                  : rankingsState.sortBy === 'wave'
+                    ? `Wave ${Number(e.bestWave) || 0}`
+                    : e.displayPts.toLocaleString();
+            const metricUnit =
+              rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
+                ? 'rounds'
+                : rankingsState.sortBy === 'combo'
+                  ? 'streak'
+                  : rankingsState.sortBy === 'wave'
+                    ? ''
+                    : rankingsState.pillar === 'chess'
+                      ? 'XP'
+                      : 'pts';
+            const cumulSubline =
+              rankingsState.sortBy === 'points'
+                ? buildCumulativeScoreSublineHtml(e, e.displayPts, rankingsState.pillar)
+                : '';
+
+            const avatarHtml = masked
+              ? '<span class="wsr-avatar-stealth is-row" aria-hidden="true">🕵️</span>'
+              : e.callsign
+                ? buildCallsignThumbHtml(rawHandle, 'row')
+                : '';
+
+            const rankBadgeHtml = !hasScore
+              ? '<span class="wsr-rank-empty" title="Score points to earn a rank">—</span>'
+              : rankNum <= 3
+                ? `<span class="wsr-rk-badge wsr-rk-${rankNum}">${formatOrdinalRank(rankNum)}</span>`
+                : `<span class="wsr-rank-num">${rankNum}</span>`;
+
+            return `
+              <div
+                role="listitem"
+                class="wsr-rank-row ${isMe ? 'is-me' : ''} ${hasScore && rankNum === 1 ? 'top-one' : ''}"
+                data-house="${escapeHtml(h.id)}"
+                ${isMe ? 'id="wsr-my-row"' : ''}
+              >
+                <div class="wsr-rank-pos">${rankBadgeHtml}</div>
+                <div class="wsr-rank-avatar" data-house="${escapeHtml(h.id)}">
+                  ${avatarHtml}
+                </div>
+                <div class="wsr-rank-main">
+                  <div class="wsr-rank-name-line">
+                    ${
+                      masked
+                        ? `<span class="wsr-stealth-name">Mystery Scholar</span>${isMe ? '<span class="wsr-me-tag">You (Stealth)</span>' : ''}`
+                        : `<button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}`
+                    }
+                  </div>
+                  <div class="wsr-rank-meta-line">
+                    <span class="wsr-row-yr">${escapeHtml(e.yearGroup || '—')}</span>
+                    <span class="wsr-house-badge is-compact" data-house="${escapeHtml(h.id)}">${h.icon} ${h.name}</span>
+                    ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
+                  </div>
+                  ${
+                    fullStaff && rankingsState.pillar !== 'alumni'
+                      ? `<div class="wsr-staff-row-actions">
+                          <button type="button" class="wsr-staff-mini-btn" title="Unlock PIN so genuine pupil can claim a new 4-digit PIN" onclick="window.wsrStaffResetPin('${escapeHtml(e.id)}');">Unlock PIN</button>
+                          <button type="button" class="wsr-staff-mini-btn danger" title="Remove entry" onclick="window.wsrStaffDeleteEntry('${escapeHtml(e.id)}');">Delete</button>
+                        </div>`
+                      : ''
+                  }
+                </div>
+                <div class="wsr-rank-score">
+                  <div class="wsr-rank-pts">${metricDisplay}${metricUnit ? ` <span>${metricUnit}</span>` : ''}</div>
+                  ${cumulSubline}
+                </div>
+              </div>
+            `;
+          })
+          .join('')}
+      </div>
+      ${
+        fullStaff && allMatches.length > visibleRows.length
+          ? `<div class="wsr-show-more-wrap">
+              <button type="button" class="wsr-action-btn" onclick="window.wsrShowMoreRows();">
+                Show More Scholars (${visibleRows.length} of ${allMatches.length} shown)
+              </button>
+            </div>`
+          : ''
+      }
+      ${privacyFooterNote}
+    `;
+  }
 
   return `
     ${activeFilterBanner}
     <div class="wsr-table-region">
-      ${tableHtml}
+      ${listContentHtml}
     </div>
   `;
 }
 
-function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium = true } = {}) {
+function buildStickyMeBarHtml(board, isKs2, staffOn, passport, allMatches, activeMeta) {
+  if (!passport?.callsign) {
+    return `
+      <aside class="wsr-sticky-me is-guest" aria-label="Claim your Historical Callsign">
+        <div class="wsr-sticky-me-left">
+          <span class="wsr-sticky-guest-icon" aria-hidden="true">🎭</span>
+          <div class="wsr-sticky-me-text">
+            <strong>Join the School Rankings</strong>
+            <span>Pick an anonymous Callsign &amp; House to save your points</span>
+          </div>
+        </div>
+        <button type="button" class="wsr-action-btn primary wsr-sticky-cta" onclick="window.wsrOpenPassportEditor();">
+          Claim / Log In
+        </button>
+      </aside>
+    `;
+  }
+
+  const myMatchIdx = allMatches.findIndex(
+    (e) => e && e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
+  );
+  const myMatch = myMatchIdx >= 0 ? allMatches[myMatchIdx] : null;
+  const fallbackEntry = !myMatch
+    ? (Array.isArray(board.entries) ? board.entries : []).find(
+        (e) => e && e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
+      )
+    : null;
+  const myHouse = SIEGE_HOUSES[myMatch?.house || fallbackEntry?.house || passport.house] || SIEGE_HOUSES.victory;
+  const myPts = myMatch ? myMatch.displayPts : fallbackEntry ? getAcademicSeasonTotal(fallbackEntry) : 0;
+
+  let deltaText = '';
+  if (myMatch && myMatchIdx === 0 && myMatch.displayPts > 0) {
+    deltaText = `👑 1st Place • ${myPts.toLocaleString()} pts`;
+  } else if (myMatch && myMatchIdx > 0 && rankingsState.sortBy === 'points') {
+    const above = allMatches[myMatchIdx - 1];
+    const gap = Math.max(1, (Number(above?.displayPts) || 0) - myMatch.displayPts);
+    deltaText = `⚡ ${gap.toLocaleString()} pts behind #${myMatchIdx}`;
+  } else if (myMatch) {
+    deltaText = `${myPts.toLocaleString()} ${activeMeta.shortLabel} pts`;
+  } else if (fallbackEntry) {
+    deltaText = `${myPts.toLocaleString()} Half-Term pts (${passport.yearGroup})`;
+  } else {
+    deltaText = 'Complete a quiz or story to score!';
+  }
+
+  const rankBadge = myMatch ? `#${myMatchIdx + 1}` : '—';
+  const avatarHtml = passport.stealth
+    ? '<span class="wsr-avatar-stealth is-sticky" aria-hidden="true">🕵️</span>'
+    : buildCallsignThumbHtml(passport.callsign, 'sticky', { interactive: false });
+
+  return `
+    <aside class="wsr-sticky-me" aria-label="Your standing on the leaderboard">
+      <button type="button" class="wsr-sticky-me-jump" onclick="${myMatch ? 'window.wsrJumpToMe();' : 'window.wsrOpenPassportEditor();'}" title="${myMatch ? 'Jump to your position' : 'Open your Pupil Passport'}">
+        <span class="wsr-sticky-rank">${rankBadge}</span>
+        ${avatarHtml}
+        <div class="wsr-sticky-me-text">
+          <strong>${escapeHtml(passport.callsign)} <span class="wsr-sticky-house" data-house="${escapeHtml(myHouse.id)}">${myHouse.icon}</span></strong>
+          <span>${deltaText}</span>
+        </div>
+      </button>
+      <div class="wsr-sticky-me-actions">
+        <button type="button" class="wsr-sticky-edit-btn" onclick="window.wsrOpenPassportEditor();" title="Passport, PIN &amp; Stealth Mode">
+          <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+          <span>Passport</span>
+        </button>
+      </div>
+    </aside>
+  `;
+}
+
+function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium = true, precomputedMatches = null } = {}) {
   const fullStaff = isFullStaffBoardVisible(staffOn);
   const yearTabs = getAvailableYearTabs(board, isKs2);
   const hasAlumni = Array.isArray(board.alumniHall) && board.alumniHall.length > 0;
@@ -1832,113 +1910,122 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
     rankingsState.pillar = 'academic';
   }
   const activeMeta = PILLAR_META[rankingsState.pillar] || PILLAR_META.academic;
-  const allMatches = computeFilteredEntries(board, isKs2, staffOn);
+  const allMatches = precomputedMatches || computeFilteredEntries(board, isKs2, staffOn);
+  const podiumShown = shouldShowPodium(allMatches, showPodium, staffOn);
+  const isWeekly = rankingsState.pillar === 'weekly';
 
   return `
     <section class="wsr-board-card" aria-label="School Rankings Leaderboards">
-      <div class="wsr-tablist-wrap">
-        <div class="wsr-tablist" role="tablist" aria-label="Ranking categories" id="wsr-category-tablist" onkeydown="window.wsrHandleTabKeydown(event);">
-          ${tabKeys
-            .map((key) => {
-              const meta = PILLAR_META[key];
-              const isSelected = rankingsState.pillar === key;
-              return `
-                <button
-                  type="button"
-                  role="tab"
-                  id="wsr-tab-${key}"
-                  class="wsr-tab"
-                  aria-selected="${isSelected}"
-                  tabindex="${isSelected ? '0' : '-1'}"
-                  onclick="window.wsrSetPillar('${key}');"
-                >
-                  ${meta.label}
-                </button>
-              `;
-            })
-            .join('')}
+      <div class="wsr-filter-bar">
+        <div class="wsr-seg-group" role="tablist" aria-label="Primary timeframe">
+          <button
+            type="button"
+            role="tab"
+            id="wsr-tab-academic"
+            class="wsr-seg-btn ${rankingsState.pillar === 'academic' ? 'active' : ''}"
+            aria-selected="${rankingsState.pillar === 'academic'}"
+            onclick="window.wsrSetPillar('academic');"
+          >
+            Half-Term
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="wsr-tab-weekly"
+            class="wsr-seg-btn ${isWeekly ? 'active' : ''}"
+            aria-selected="${isWeekly}"
+            onclick="window.wsrSetPillar('weekly');"
+          >
+            This Week
+          </button>
+        </div>
+
+        <div class="wsr-filter-selects">
+          <select
+            id="wsr-pillar-select"
+            class="wsr-compact-select"
+            aria-label="Leaderboard category"
+            onchange="window.wsrSetPillar(this.value);"
+          >
+            ${tabKeys
+              .map((key) => {
+                const mobileShort =
+                  key === 'academic'
+                    ? 'All'
+                    : key === 'weekly'
+                      ? 'Weekly'
+                      : key === 'quiz'
+                        ? 'Quiz'
+                        : key === 'blitz'
+                          ? 'Blitz'
+                          : key === 'siege'
+                            ? 'Siege'
+                            : key === 'chess'
+                              ? 'Chess'
+                              : 'Alumni';
+                return `<option value="${key}" ${rankingsState.pillar === key ? 'selected' : ''}>${escapeHtml(mobileShort)}</option>`;
+              })
+              .join('')}
+          </select>
+
+          <select
+            id="wsr-year-select"
+            class="wsr-compact-select"
+            aria-label="Filter by Year Group"
+            onchange="window.wsrSetYear(this.value);"
+          >
+            ${yearTabs
+              .map(
+                (yg) => `<option value="${yg}" ${rankingsState.yearFilter === yg ? 'selected' : ''}>${yg === 'ALL' ? 'Years' : yg}</option>`,
+              )
+              .join('')}
+          </select>
         </div>
       </div>
 
-      <div class="wsr-tab-desc">
-        <span>${escapeHtml(activeMeta.description)}</span>
-        <span class="wsr-updated-stamp">
-          Updated ${formatRelativeUpdated(board.updatedAt)}
-        </span>
-      </div>
+      ${
+        fullStaff
+          ? `<div class="wsr-staff-filter-row">
+              <select
+                id="wsr-staff-activity-filter"
+                class="wsr-sort-select"
+                aria-label="Staff half-term activity filter"
+                onchange="window.wsrSetActivityFilter(this.value);"
+              >
+                <option value="ALL" ${rankingsState.activityFilter === 'ALL' ? 'selected' : ''}>Activity: All Scholars</option>
+                <option value="active" ${rankingsState.activityFilter === 'active' ? 'selected' : ''}>Active This Half-Term (&gt;0)</option>
+                <option value="inactive" ${rankingsState.activityFilter === 'inactive' ? 'selected' : ''}>0 pts This Half-Term</option>
+              </select>
+              <input
+                type="search"
+                id="wsr-board-search"
+                class="wsr-search-input"
+                aria-label="Search Historical Callsign"
+                placeholder="Find a Callsign…"
+                value="${escapeHtml(rankingsState.searchQuery)}"
+                oninput="window.wsrSetSearch(this.value);"
+              />
+              <select
+                id="wsr-sort-select"
+                class="wsr-sort-select"
+                aria-label="Sort rankings by"
+                onchange="window.wsrSetSort(this.value);"
+              >
+                <option value="points" ${rankingsState.sortBy === 'points' ? 'selected' : ''}>Sort: Category</option>
+                <option value="quizzes" ${rankingsState.sortBy === 'quizzes' ? 'selected' : ''}>Sort: Quizzes</option>
+                <option value="combo" ${rankingsState.sortBy === 'combo' ? 'selected' : ''}>Sort: Blitz Streak</option>
+                <option value="wave" ${rankingsState.sortBy === 'wave' ? 'selected' : ''}>Sort: Siege Wave</option>
+              </select>
+            </div>`
+          : ''
+      }
 
       <div id="wsr-podium-slot">
         ${buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium, staffOn, passport })}
       </div>
 
-      <div class="wsr-house-strip" aria-label="House Cup Standings and Filter">
-        ${buildHouseCupHtml(board, isKs2)}
-      </div>
-
-      ${buildYearGroupLeadersStripHtml(board, isKs2, staffOn)}
-
-      <div class="wsr-controls-wrap">
-        <div class="wsr-controls-row">
-          <div class="wsr-pill-group" role="group" aria-label="Filter by Year Group">
-            <span class="wsr-filter-label">Year:</span>
-            ${yearTabs
-              .map(
-                (yg) => `
-                <button
-                  type="button"
-                  class="wsr-pill ${rankingsState.yearFilter === yg ? 'active' : ''}"
-                  aria-pressed="${rankingsState.yearFilter === yg}"
-                  onclick="window.wsrSetYear('${yg}');"
-                >
-                  ${yg === 'ALL' ? 'Whole School' : yg}
-                </button>
-              `,
-              )
-              .join('')}
-          </div>
-
-          <div class="wsr-search-sort-group">
-            ${
-              fullStaff
-                ? `<select
-                    id="wsr-staff-activity-filter"
-                    class="wsr-sort-select"
-                    aria-label="Staff half-term activity filter"
-                    onchange="window.wsrSetActivityFilter(this.value);"
-                  >
-                    <option value="ALL" ${rankingsState.activityFilter === 'ALL' ? 'selected' : ''}>Activity: All Scholars</option>
-                    <option value="active" ${rankingsState.activityFilter === 'active' ? 'selected' : ''}>Active This Half-Term (&gt;0)</option>
-                    <option value="inactive" ${rankingsState.activityFilter === 'inactive' ? 'selected' : ''}>0 pts This Half-Term</option>
-                  </select>
-                  <input
-                    type="search"
-                    id="wsr-board-search"
-                    class="wsr-search-input"
-                    aria-label="Search Historical Callsign"
-                    placeholder="Find a Callsign…"
-                    value="${escapeHtml(rankingsState.searchQuery)}"
-                    oninput="window.wsrSetSearch(this.value);"
-                  />`
-                : ''
-            }
-            <select
-              id="wsr-sort-select"
-              class="wsr-sort-select"
-              aria-label="Sort rankings by"
-              onchange="window.wsrSetSort(this.value);"
-            >
-              <option value="points" ${rankingsState.sortBy === 'points' ? 'selected' : ''}>Sort: Category Rank</option>
-              <option value="weekly" ${rankingsState.sortBy === 'weekly' ? 'selected' : ''}>Sort: This Week</option>
-              <option value="quizzes" ${rankingsState.sortBy === 'quizzes' ? 'selected' : ''}>Sort: Quizzes Completed</option>
-              <option value="combo" ${rankingsState.sortBy === 'combo' ? 'selected' : ''}>Sort: Best Blitz Streak</option>
-              <option value="wave" ${rankingsState.sortBy === 'wave' ? 'selected' : ''}>Sort: Best Siege Wave</option>
-            </select>
-          </div>
-        </div>
-      </div>
-
       <div id="wsr-results-region" role="tabpanel" aria-labelledby="wsr-tab-${rankingsState.pillar}">
-        ${buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches: allMatches })}
+        ${buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches: allMatches, podiumShown })}
       </div>
     </section>
   `;
@@ -2037,10 +2124,10 @@ function buildMilestoneStripHtml(eligibleEntries) {
   const activeScholars = eligibleEntries.filter((e) => getAcademicYearTotal(e) > 0).length;
 
   return `
-    <div class="wsr-milestone-strip" aria-label="Whole-School Academic Year Revision Milestone">
+    <section class="wsr-milestone-card" aria-label="Whole-School Academic Year Revision Milestone">
       <div class="wsr-milestone-top">
         <div class="wsr-milestone-heading">
-          <span>🎯 Whole-School Revision Target (Academic Year)</span>
+          <span>🎯 Whole-School Revision Target</span>
           ${
             lastUnlocked > 0
               ? `<span class="wsr-milestone-unlocked">🎉 ${lastUnlocked.toLocaleString()}+ Unlocked</span>`
@@ -2070,7 +2157,7 @@ function buildMilestoneStripHtml(eligibleEntries) {
           🏛️ ${activeScholars.toLocaleString()} active ${activeScholars === 1 ? 'scholar' : 'scholars'}
         </span>
       </div>
-    </div>
+    </section>
   `;
 }
 
@@ -2088,79 +2175,48 @@ function renderSchoolRankingsPageDOM() {
   const eligibleEntries = (Array.isArray(board.entries) ? board.entries : []).filter(
     (e) => e && (!isKs2 || ks2Set.has(e.yearGroup)),
   );
-  const totalScholars = eligibleEntries.length;
-  const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicSeasonTotal(e), 0);
+  const allMatches = computeFilteredEntries(board, isKs2, staffOn);
+  const activeMeta = PILLAR_META[rankingsState.pillar] || PILLAR_META.academic;
 
   container.innerHTML = `
     <div class="wsr-page" id="wsr-page-root">
-      <header class="wsr-hero">
-        <div class="wsr-hero-top">
-          <div class="wsr-hero-left">
-            <div class="wsr-hero-overline">
-              <span class="wsr-race-pill">Half-Term Chocolate Bar Race</span>
-              <span>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Years 3–6' : 'Years 6–11'}</span>
-            </div>
-            <h1>School Rankings &amp; House Cup</h1>
-            <p class="wsr-hero-sub">
-              Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> — while your cumulative <strong>Year Total</strong> stays safely banked beneath your score. Click any Callsign to discover who they were in history.
-            </p>
-          </div>
-
-          <div class="wsr-hero-right">
-            <div class="wsr-hero-stats">
-              <div class="wsr-stat-chip">
-                <span class="wsr-stat-chip-val">${totalScholars.toLocaleString()}</span>
-                <span class="wsr-stat-chip-lbl">Scholars</span>
-              </div>
-              <div class="wsr-stat-chip">
-                <span class="wsr-stat-chip-val">${totalAcademicPts.toLocaleString()}</span>
-                <span class="wsr-stat-chip-lbl">Academic Pts</span>
-              </div>
-            </div>
-            <div class="wsr-hero-actions">
-              <button type="button" class="wsr-action-btn" onclick="window.wsrRefreshLiveBoard();" ${rankingsState.isRefreshing ? 'disabled' : ''}>
-                <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}"></i>
-                <span>${rankingsState.isRefreshing ? 'Syncing…' : 'Refresh'}</span>
-              </button>
-              <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenPassportEditor();">
-                <i class="fa-solid fa-id-badge"></i>
-                <span>${passport.callsign ? 'Switch Handle / PIN' : 'Claim Handle / Log In'}</span>
-              </button>
-            </div>
-          </div>
-        </div>
-        ${buildMilestoneStripHtml(eligibleEntries)}
-      </header>
+      ${buildTopbarHtml(board, passport, isKs2)}
 
       ${buildStaffStripHtml(board, staffOn)}
 
-      ${buildPassportCardHtml(board, passport, isKs2, { includeStanding: true, staffOn })}
+      ${buildHouseCupHtml(board)}
 
-      ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true })}
+      ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true, precomputedMatches: allMatches })}
+
+      ${buildYearGroupLeadersStripHtml(board, isKs2, staffOn)}
+
+      ${buildMilestoneStripHtml(eligibleEntries)}
 
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
-          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How School Rankings &amp; Points Work</span>
+          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How Half-Term Prizes, House Cup &amp; Points Work</span>
           <span class="wsr-guide-toggle">Tap to expand ▾</span>
         </summary>
         <div class="wsr-guide-grid">
+          <div class="wsr-guide-item">
+            <strong>Half-Term Chocolate Bar Race</strong>
+            Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity:0.65;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong>! Tap any Callsign to read their story and hear Studio Historian audio.
+          </div>
           <div class="wsr-guide-item">
             <strong>Academic Overall vs Chess Club</strong>
             Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong>, <strong>Literary Companion Read-Alouds (+25 pts)</strong>, <strong>Arcade Games</strong>, <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab.
           </div>
           <div class="wsr-guide-item">
-            <strong>Privacy-First Top 10 &amp; Stealth Mode</strong>
-            Only the Top 10 appear on the public table so revision stays positive and pressure-free. Scholars below #10 see their own rank privately, and anyone can turn on <strong>🕵️ Stealth Mode</strong> to appear as <strong>Mystery Scholar</strong>.
-          </div>
-          <div class="wsr-guide-item">
-            <strong>Half-Term Resets, Cumulative Totals &amp; House Cup</strong>
-            Live scores reset to <strong>0 every half-term</strong> for a level playing field, while your previous points stay banked discreetly as your <strong>Year Total</strong>. The <strong>House Cup</strong> stays cumulative all year (+25 / +15 / +10 bonus to each half-term podium), <strong>This Week</strong> resets every Monday, and every 15 August Year 11 champions graduate into the Hall of Fame.
+            <strong>Half-Term Resets, Year Totals &amp; Stealth Mode</strong>
+            Live scores reset to <strong>0 every half-term</strong> while previous points stay banked as your <strong>Year Total</strong>. The <strong>House Cup</strong> stays cumulative all year (+25 / +15 / +10 bonus to each half-term podium). Only Top 10 are public, and anyone can turn on <strong>🕵️ Stealth Mode</strong>.
           </div>
         </div>
         <div class="wsr-guide-eef">
           Grounded in Education Endowment Foundation (EEF) research on <strong>spaced retrieval</strong> and <strong>shared reading aloud</strong> — building long-term memory, historical vocabulary, and disciplinary literacy.
         </div>
       </details>
+
+      ${buildStickyMeBarHtml(board, isKs2, staffOn, passport, allMatches, activeMeta)}
     </div>
   `;
 }
@@ -2187,9 +2243,13 @@ export async function renderSchoolRankingsPage(options = {}) {
   rankingsState.statusMsg = null;
   rankingsState.board = readLocalSchoolBoard();
   renderSchoolRankingsPageDOM();
+  if (options?.openPassport) {
+    openPassportDialog();
+  }
 
   loadCallsignDossiers().then(() => {
     if (isPageMounted()) renderSchoolRankingsPageDOM();
+    if (isPassportDialogOpen()) renderPassportDialogDOM();
   });
 
   rankingsState.isRefreshing = true;
@@ -2198,6 +2258,9 @@ export async function renderSchoolRankingsPage(options = {}) {
   rankingsState.board = fresh;
   if (isPageMounted()) {
     renderSchoolRankingsPageDOM();
+  }
+  if (isPassportDialogOpen()) {
+    renderPassportDialogDOM();
   }
 }
 
@@ -2220,7 +2283,7 @@ function renderWholeSchoolModalDOM() {
       <div class="wsr-header">
         <div class="wsr-title-wrap">
           <h2>School Rankings &amp; House Cup</h2>
-          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
+          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenFullPageFromModal();">
@@ -2234,6 +2297,8 @@ function renderWholeSchoolModalDOM() {
 
       <div class="wsr-body">
         ${buildStaffStripHtml(board, staffOn)}
+
+        ${buildHouseCupHtml(board)}
 
         ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: false })}
 
@@ -2250,6 +2315,9 @@ function rerenderActiveRankingsSurface() {
   if (isModalMounted()) {
     renderWholeSchoolModalDOM();
   }
+  if (isPassportDialogOpen()) {
+    renderPassportDialogDOM();
+  }
 }
 
 function rerenderResultsOnly() {
@@ -2265,16 +2333,19 @@ function rerenderResultsOnly() {
   const passport = loadUnifiedPupilPassport(isKs2);
   const allMatches = computeFilteredEntries(board, isKs2, staffOn);
   const activeMeta = PILLAR_META[rankingsState.pillar] || PILLAR_META.academic;
+  const showPodium = isPageMounted();
+  const podiumShown = shouldShowPodium(allMatches, showPodium, staffOn);
   const podiumSlot = document.getElementById('wsr-podium-slot');
   if (podiumSlot) {
     podiumSlot.innerHTML = buildPodiumSectionHtml(board, allMatches, activeMeta, {
-      showPodium: isPageMounted(),
+      showPodium,
       staffOn,
       passport,
     });
   }
   region.innerHTML = buildResultsRegionHtml(board, isKs2, staffOn, passport, {
     precomputedMatches: allMatches,
+    podiumShown,
   });
 }
 
@@ -2350,18 +2421,30 @@ function stopPodiumAudioPlayback() {
   if (fill) fill.style.width = '0%';
 }
 
-function buildCallsignThumbHtml(callsign, size = 'row') {
+function buildCallsignThumbHtml(callsign, size = 'row', { interactive = true } = {}) {
   const cleanName = String(callsign || '').trim();
   if (!cleanName) return '';
   const d = getCallsignDossierSync(cleanName);
   const monogram = escapeHtml(d?.monogram || computeMonogram(cleanName));
   const theme = getMedallionTheme(d?.kind);
   const safeAttr = escapeHtml(cleanName).replace(/'/g, "\\'");
-  const px = size === 'podium' ? 44 : 30;
+  const pxMap = {
+    'podium-1': 96,
+    'podium-side': 76,
+    podium: 76,
+    passport: 64,
+    row: 56,
+    sticky: 44,
+    topbar: 28,
+  };
+  const px = pxMap[size] || 56;
   const posStyle = d?.portraitPosition ? ` style="object-position:${escapeHtml(d.portraitPosition)};"` : '';
   const inner = d?.portrait
     ? `<img src="${escapeHtml(getAssetUrl(d.portrait))}" alt="" width="${px}" height="${px}"${posStyle} loading="lazy" decoding="async" onerror="window._wsrThumbFallback(this, '${safeAttr}');" />`
     : `<span class="wsr-avatar-mono" style="--med-bg1:${theme.bg1};--med-bg2:${theme.bg2};--med-accent:${theme.accent};">${monogram}</span>`;
+  if (!interactive) {
+    return `<span class="wsr-avatar-btn wsr-avatar-${size}" aria-hidden="true">${inner}</span>`;
+  }
   return `<button type="button" class="wsr-avatar-btn wsr-avatar-${size}" onclick="window.wsrOpenCallsignProfile('${safeAttr}');" aria-hidden="true" tabindex="-1">${inner}</button>`;
 }
 
@@ -2513,6 +2596,95 @@ function updateSignupTeaserDom(callsign) {
   const box = document.getElementById('wsr-signup-teaser');
   if (!box) return;
   box.innerHTML = buildSignupTeaserInnerHtml(callsign);
+}
+
+function isPassportDialogOpen() {
+  if (typeof document === 'undefined') return false;
+  const dlg = document.getElementById('wsr-passport-dialog');
+  return Boolean(dlg && dlg.open);
+}
+
+function ensurePassportDialog() {
+  if (typeof document === 'undefined') return null;
+  let dlg = document.getElementById('wsr-passport-dialog');
+  if (!dlg) {
+    dlg = document.createElement('dialog');
+    dlg.id = 'wsr-passport-dialog';
+    dlg.className = 'wsr-passport-dialog';
+    dlg.setAttribute('closedby', 'any');
+    dlg.setAttribute('aria-labelledby', 'wsr-passport-dlg-title');
+
+    dlg.addEventListener('close', () => {
+      rankingsState.passportOpen = false;
+    });
+
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      let pressedOutside = false;
+      const isOutside = (e) => {
+        const r = dlg.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      dlg.addEventListener('pointerdown', (e) => {
+        pressedOutside = isOutside(e);
+      });
+      dlg.addEventListener('pointerup', (e) => {
+        if (pressedOutside && isOutside(e)) closePassportDialog();
+        pressedOutside = false;
+      });
+    }
+
+    document.body.appendChild(dlg);
+  }
+  return dlg;
+}
+
+function renderPassportDialogDOM() {
+  const dlg = ensurePassportDialog();
+  if (!dlg) return;
+  const board = rankingsState.board || readLocalSchoolBoard();
+  const isKs2 = isKs2Context();
+  const staffOn = isStaffActive();
+  const passport = loadUnifiedPupilPassport(isKs2);
+
+  dlg.innerHTML = `
+    <div class="wsr-passport-dlg-head">
+      <div class="wsr-passport-dlg-title-wrap">
+        <h2 id="wsr-passport-dlg-title">${passport.callsign ? 'My Pupil Passport' : 'Claim Callsign or Log In'}</h2>
+        <span>100% Anonymous &bull; Synced with 4-Digit PIN</span>
+      </div>
+      <button type="button" class="wsr-close-btn" aria-label="Close Pupil Passport" onclick="window.wsrClosePassportDialog();">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        <span>Close</span>
+      </button>
+    </div>
+    <div class="wsr-passport-dlg-body">
+      ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: true, staffOn })}
+    </div>
+  `;
+}
+
+function openPassportDialog() {
+  const dlg = ensurePassportDialog();
+  if (!dlg) return;
+  rankingsState.passportOpen = true;
+  renderPassportDialogDOM();
+  if (typeof dlg.showModal === 'function') {
+    if (!dlg.open) dlg.showModal();
+  } else {
+    dlg.setAttribute('open', 'true');
+  }
+}
+
+function closePassportDialog() {
+  if (typeof document === 'undefined') return;
+  const dlg = document.getElementById('wsr-passport-dialog');
+  rankingsState.passportOpen = false;
+  if (!dlg) return;
+  if (typeof dlg.close === 'function' && dlg.open) {
+    dlg.close();
+  } else {
+    dlg.removeAttribute('open');
+  }
 }
 
 function ensureProfileDialog() {
@@ -2771,15 +2943,23 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrOpenPassportEditor = function () {
-    rankingsState.passportOpen = true;
-    rerenderActiveRankingsSurface();
-    setTimeout(() => {
-      const box = document.getElementById('wsr-passport-box');
-      if (box) {
-        box.open = true;
-        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    }, 30);
+    if (isModalMounted() && !isPageMounted()) {
+      rankingsState.passportOpen = true;
+      rerenderActiveRankingsSurface();
+      setTimeout(() => {
+        const box = document.getElementById('wsr-passport-box');
+        if (box) {
+          box.open = true;
+          box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 30);
+      return;
+    }
+    openPassportDialog();
+  };
+
+  window.wsrClosePassportDialog = function () {
+    closePassportDialog();
   };
 
   window.wsrJumpToMe = function () {
@@ -2865,6 +3045,14 @@ if (typeof window !== 'undefined') {
       ok: true,
       text: `🔑 Selected ${callsign} (${yearGroup}) — enter your 4-digit PIN below and press Log In!`,
     };
+    if (isPageMounted() && !isModalMounted()) {
+      openPassportDialog();
+      setTimeout(() => {
+        const pinInput = document.getElementById('wsr-inp-pin');
+        if (pinInput) pinInput.focus();
+      }, 40);
+      return;
+    }
     rerenderActiveRankingsSurface();
     setTimeout(() => {
       const box = document.getElementById('wsr-passport-box');
@@ -3214,15 +3402,12 @@ if (typeof window !== 'undefined') {
     rankingsState.sortBy = 'points';
     rankingsState.visibleLimit = 50;
     rerenderActiveRankingsSurface();
-    setTimeout(() => {
-      const tab = document.getElementById(`wsr-tab-${rankingsState.pillar}`);
-      if (tab) {
-        if (focusTab) tab.focus();
-        if (typeof tab.scrollIntoView === 'function') {
-          tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-        }
-      }
-    }, 10);
+    if (focusTab) {
+      setTimeout(() => {
+        const tab = document.getElementById(`wsr-tab-${rankingsState.pillar}`);
+        if (tab) tab.focus();
+      }, 10);
+    }
   };
 
   window.wsrHandleTabKeydown = function (e) {
@@ -3292,6 +3477,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrOpenCoursePicker = function () {
+    closePassportDialog();
     if (document.getElementById('wsr-modal-backdrop') && typeof window.closeSchoolRankingsModal === 'function') {
       window.closeSchoolRankingsModal();
     }

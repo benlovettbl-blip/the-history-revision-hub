@@ -163,10 +163,11 @@
     line-height: 1.4 !important;
   }
 
-  /* Hide legal footer inside active Quiz / Exam / Arcade drill workspaces */
+  /* Hide legal footer inside active Quiz / Exam / Arcade / Rankings workspaces */
   body[data-active-view='interactive'] #app-global-footer,
   body[data-active-view='exam-trainer'] #app-global-footer,
-  body[data-active-view='arcade'] #app-global-footer {
+  body[data-active-view='arcade'] #app-global-footer,
+  body[data-active-view='rankings'] #app-global-footer {
     display: none !important;
   }
 
@@ -2519,4 +2520,38 @@ body.sen-mode #btn-header-pupil-pill {
 html[data-theme='space'] body.sen-mode #btn-header-pupil-pill .hh-hp-callsign,
 html[data-theme='space'] body.sen-mode #btn-header-pupil-pill .hh-hp-pts {
   color: #78350f !important;
+}
+
+/* ==========================================================================
+   Rankings Focus Header: Hide Study/Writing Utility Chrome on Rankings View
+   ========================================================================== */
+body[data-active-view='rankings'] #header-search-bar,
+body[data-active-view='rankings'] #header-display-access-wrap,
+body[data-active-view='rankings'] #btn-typing-mode-active-pill,
+body[data-active-view='rankings'] #btn-join-live-code,
+body[data-active-view='rankings'] #btn-copy-class-link,
+body[data-active-view='rankings'] #btn-header-pupil-pill,
+body[data-active-view='rankings'].hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill,
+body[data-active-view='rankings'].hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar,
+body[data-active-view='rankings'].hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code,
+body[data-active-view='rankings'] .header-actions,
+body[data-active-view='rankings'] .header-right,
+body[data-active-view='rankings'] #hh-mobile-unit-strip {
+  display: none !important;
+}
+
+body[data-active-view='rankings'] #header-accessibility-bar {
+  margin-left: auto !important;
+}
+
+@media (max-width: 932.98px) {
+  body[data-active-view='rankings'].hh-mobile-pupil-mode:not(.staff-mode-active) .app-header {
+    min-height: 48px !important;
+    padding: 4px 10px !important;
+  }
+
+  body[data-active-view='rankings'].hh-has-bottom-nav:not(.hh-arcade-playing) .app-body,
+  body[data-active-view='rankings'].hh-has-bottom-nav:not(.hh-arcade-playing) #main-content {
+    padding-bottom: calc(148px + env(safe-area-inset-bottom, 0px)) !important;
+  }
 }
