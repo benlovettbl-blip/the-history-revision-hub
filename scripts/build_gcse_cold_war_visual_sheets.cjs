@@ -289,7 +289,9 @@ function renderSheetHtml(sheet) {
 
       player.onended = () => { if (mode === 'playing') playStepAt(idx + 1, false); };
       player.onerror = () => speakFallback(idx);
-      player.src = AUDIO_STEPS[idx].src;
+      const _rawSrc = String(AUDIO_STEPS[idx].src || '');
+      const _isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historyrevisionhub.co.uk' + _rawSrc : _rawSrc;
       player.play().catch(() => speakFallback(idx));
     }
 
