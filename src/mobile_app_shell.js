@@ -312,16 +312,19 @@ export function toggleUnitPinInline(unitId) {
     });
     const utilCntEl = document.getElementById('hh-util-pin-count');
     if (utilCntEl) {
-      utilCntEl.innerHTML = `<span class="lbl-desk">Pin Courses (${next.length}/6)</span><span class="lbl-mob">Pin (${next.length}/6)</span>`;
+      utilCntEl.innerHTML =
+        next.length > 0
+          ? `<span class="lbl-desk">Pin Courses (${next.length})</span><span class="lbl-mob">Pin (${next.length})</span>`
+          : `<span class="lbl-desk">Pin Courses</span><span class="lbl-mob">Pin</span>`;
     }
     const railCntEl = document.getElementById('hh-rail-pin-count');
-    if (railCntEl) railCntEl.textContent = `${next.length}/6`;
+    if (railCntEl) railCntEl.textContent = `${next.length} pinned`;
   }
 
   syncMobileBottomNavActiveState();
   showMobileShellToast(
     nextPinned
-      ? `Pinned "${courseTitle}" to My Courses (${next.length}/6)`
+      ? `Pinned "${courseTitle}" to My Courses`
       : `Removed "${courseTitle}" from My Courses`,
   );
   return nextPinned;
@@ -788,9 +791,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         <div class="hh-util-right">
           ${
             pinnedIds.length === 0
-              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin your exact 1–6 courses for 1-tap access">
+              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
                   <i class="fa-solid fa-thumbtack"></i>
-                  <span id="hh-util-pin-count">Pin Courses (0/6)</span>
+                  <span id="hh-util-pin-count">Pin Courses</span>
                 </button>`
               : ''
           }
@@ -811,9 +814,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           </span>
         </div>
         <div class="hh-util-right">
-          <button type="button" class="hh-util-btn primary" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin your exact 1–6 courses for 1-tap access">
+          <button type="button" class="hh-util-btn primary" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
             <i class="fa-solid fa-thumbtack"></i>
-            <span id="hh-util-pin-count"><span class="lbl-desk">Pin Courses (${pinnedIds.length}/6)</span><span class="lbl-mob">Pin (${pinnedIds.length}/6)</span></span>
+            <span id="hh-util-pin-count"><span class="lbl-desk">${pinnedIds.length > 0 ? `Pin Courses (${pinnedIds.length})` : 'Pin Courses'}</span><span class="lbl-mob">${pinnedIds.length > 0 ? `Pin (${pinnedIds.length})` : 'Pin'}</span></span>
           </button>
           <button type="button" class="hh-util-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
             <i class="fa-solid fa-cloud-arrow-up"></i>
@@ -915,16 +918,6 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
       })
       .join('');
 
-    const addCourseTileHtml =
-      pinnedIds.length < 6
-        ? `
-          <button type="button" class="hh-pinned-add-tile" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
-            <i class="fa-solid fa-plus"></i>
-            <span>Pin another course (${pinnedIds.length}/6)</span>
-          </button>
-        `
-        : '';
-
     pinnedShelfHtml = `
       <section class="hh-pinned-shelf no-print" aria-label="My Pinned Courses">
         <div class="hh-pinned-header">
@@ -948,7 +941,6 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         </div>
         <div class="hh-pinned-grid">
           ${cardsHtml}
-          ${addCourseTileHtml}
         </div>
       </section>
     `;
@@ -963,7 +955,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             <span class="hh-util-streak-std"><i class="fa-solid fa-fire" style="color:#ea580c;"></i> Revision Momentum</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
           </span>
-          <span class="hh-rail-badge" id="hh-rail-pin-count">${pinnedIds.length}/6 pinned</span>
+          <span class="hh-rail-badge" id="hh-rail-pin-count">${pinnedIds.length} pinned</span>
         </div>
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
@@ -1190,7 +1182,7 @@ export function openPinUnitsModal(options = {}) {
             ${onCompleteAction === 'arcade' ? 'Pick a Course to Launch Arcade' : 'Choose Your History Courses'}
           </h3>
           <p style="margin:3px 0 0 0;font-size:0.78rem;color:#64748b;">
-            Tick your 1&ndash;6 courses for 1-tap access, or generate a Teacher QR setup link.
+            Pin the units you&rsquo;re studying (e.g. 3 for KS3 or your 4 GCSE papers), or generate a Teacher QR setup link.
           </p>
         </div>
         <button type="button" id="hh-pin-modal-close" aria-label="Close modal" style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:50%;width:36px;height:36px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:#334155;font-size:0.95rem;flex-shrink:0;">
