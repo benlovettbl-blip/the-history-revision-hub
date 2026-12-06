@@ -2620,6 +2620,9 @@ export async function renderLessonsView() {
   }
 
   // Rendering Unit Overview (not inside a lesson)
+  if (typeof window !== 'undefined' && typeof window.__hhCleanupLessonChromeV2 === 'function') {
+    window.__hhCleanupLessonChromeV2();
+  }
   window.currentLessonIndex = null;
   window.currentView = 'lessons';
   if (state) state.activeLessonIndex = null;

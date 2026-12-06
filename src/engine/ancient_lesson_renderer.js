@@ -32,6 +32,8 @@ import {
 import { openOcrAncientAtlasModal } from '../ocr_ancient_atlas.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
 import './viva_studio.js';
+import './lesson_chrome_v2.css';
+import { initLessonChromeV2 } from './lesson_chrome_v2.js';
 import { getIconicLessonVisuals } from '../data/iconic_lesson_visuals.js';
 import {
   getSourceTourForAsset,
@@ -1407,6 +1409,9 @@ export function renderAncientLesson(lesson, unitData, unitId) {
       lesson,
       lessonIndex: lessonIdx,
     });
+  } catch (_) {}
+  try {
+    initLessonChromeV2({ container: contentArea, isOcr: true });
   } catch (_) {}
 
   window._ocrActiveLessonVocab = vocab;

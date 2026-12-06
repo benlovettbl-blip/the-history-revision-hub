@@ -64,6 +64,8 @@ import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
 import { isVivaEnabledForSchool } from './school_config.js';
 import './viva_studio.js';
+import './lesson_chrome_v2.css';
+import { initLessonChromeV2 } from './lesson_chrome_v2.js';
 import {
   getExtensionsForLessonSync,
   matchExtensionForBlock,
@@ -835,104 +837,150 @@ export function renderLesson(lesson) {
     isFullWidth = document.body.classList.contains('lesson-full-width');
   }
 
-  html += `
-      <div class="sticky-lesson-header">
-          <div style="display: flex; align-items: center; gap: 10px; min-width: 0; flex: 0 1 auto;">
-            <button type="button" class="btn-fullwidth-unit-back no-print" onclick="window.exitFullWidthToUnit()" title="Return to Unit Overview">
-              <i class="fa-solid fa-arrow-left" style="font-size: 0.74rem; color: #2563eb;"></i>
-              <span>Unit</span>
-            </button>
-            <h4 class="sticky-lesson-title" title="${(lesson.title || '').replace(/"/g, '&quot;')}">
-              ${stickyAnchorText}
-            </h4>
-          </div>
-          <div class="sticky-lesson-actions">
-          ${isTrip
-      ? ''
-      : `
-              ${isKs2
-        ? `
-                    <button type="button" class="btn btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" style="padding: 6px 12px; font-size: 0.88rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #bfdbfe; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Open A4 Companion Worksheet (PDF & Print)"><i class="fa-solid fa-file-pdf" style="color: #2563eb;"></i> <span>Enquiry Worksheet</span></button>
-                  `
-        : ''
-      }
-              <button type="button" class="btn btn-teacher-guidance-launcher no-print" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" style="display: ${isStaffModeActive() ? 'inline-flex' : 'none'}; padding: 6px 12px; font-size: 0.86rem; background: #fdf2f8; color: #9d174d; border: 1.5px solid #fbcfe8; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(157, 23, 77, 0.1); align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Walk-In Teacher Guidance, Misconceptions, 2-Lesson Plan &amp; Answer Key"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>
-              ${isKs2
-        ? (() => {
-            const ks2Slice = resolveLessonPdfSliceInfo(unitId, lesson, currentIndex);
-            const ks2LessonIdJs = String(lesson.id || `lesson_${currentIndex + 1}`).replace(/'/g, "\\'");
-            const ks2SliceBtn =
-              ks2Slice && isStaffModeActive()
-                ? `<button type="button" class="btn btn-lesson-workbook-pdf no-print" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${ks2LessonIdJs}', ${currentIndex}, this)" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Download printable ${ks2Slice.pageCount}-page Lesson Worksheet (${ks2Slice.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${ks2Slice.pageCount}p)</span></button>`
-                : '';
-            return `
-                    ${ks2SliceBtn}
-                    <a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" class="btn btn-ks2-workbook-launcher" style="padding: 6px 12px; font-size: 0.88rem; background: #f0fdf4; color: #166534; border: 1.5px solid #bbf7d0; font-weight: 700; text-decoration: none; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: inline-flex; align-items: center; gap: 6px;" title="Open complete Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>
-                    <button type="button" class="btn btn-ks2-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });" style="padding: 6px 12px; font-size: 0.88rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fde68a; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Jump straight to the 5-Question Lesson Quiz"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Lesson Quiz</span></button>
-                  `;
-          })()
-        : (() => {
-            const topWbAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
-            const sliceInfo = resolveLessonPdfSliceInfo(unitId, lesson, currentIndex);
-            const hasWorkbookStation = Boolean(
-              lesson.workbook_recto || (Array.isArray(lesson.tasks) && lesson.tasks.length) || lesson.exam_practice,
-            );
-            const pgCount = sliceInfo?.pageCount || topWbAnchor?.lessonPageCount || 2;
-            const safeLessonIdJs = String(lesson.id || `lesson_${currentIndex + 1}`).replace(/'/g, "\\'");
-            const pdfBtnHtml = sliceInfo
-              ? `<button type="button" class="btn btn-lesson-workbook-pdf no-print" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`
-              : '';
-            const jumpLabel = topWbAnchor?.taskSpread
-              ? `Workbook (${topWbAnchor.taskSpread})`
-              : isGCSE
-                ? 'Exam Practice'
-                : 'Workbook Tasks';
-            const jumpBtnHtml = hasWorkbookStation
-              ? `<button type="button" class="btn btn-workbook-jump no-print" onclick="const ws = document.querySelector('.wb-unified-station'); if (ws) { ws.scrollIntoView({ behavior: 'instant', block: 'start' }); [120, 350, 750].forEach(d => setTimeout(() => { const w = document.querySelector('.wb-unified-station'); if (w && Math.abs(w.getBoundingClientRect().top) > 130) w.scrollIntoView({ behavior: 'instant', block: 'start' }); }, d)); }" style="padding: 6px 12px; font-size: 0.86rem; background: #ecfdf5; color: #065f46; border: 1.5px solid #6ee7b7; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Jump straight to your Workbook &amp; Thinking Lab tasks"><i class="fa-solid fa-pen-to-square" style="color: #059669;"></i> <span>${jumpLabel}</span></button>`
-              : '';
-            return `${pdfBtnHtml}${jumpBtnHtml}`;
-          })()
-      }
-              ${grEntry
-        ? `<button type="button" class="btn btn-guided-reading-launcher" onclick="if(window.saveUnitReturnOrigin){window.saveUnitReturnOrigin();} if(window.switchView){ window.switchView('reading', '${unitId}', false, { rawLesson: '${grEntry.lesson_key || grEntry.lesson_id || (currentIndex + 1)}', lessonIndex: ${currentIndex} }); } else { window.location.href = '/?view=reading&unit=${unitId}&lesson=${grEntry.lesson_key || grEntry.lesson_id || (currentIndex + 1)}'; }" style="padding: 6px 12px; font-size: 0.86rem; background: #fdf2f8; color: #9d174d; border: 1.5px solid #fbcfe8; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" onmouseover="this.style.background='#fce7f3';" onmouseout="this.style.background='#fdf2f8';" title="Open Literary Companion &amp; Audio Read-Aloud: ${String(grEntry.book_title || '').replace(/"/g, '&quot;')}"><i class="fa-solid fa-book-open-reader" style="color: #be185d;"></i> <span>Literary Companion</span></button>`
-        : ''
-      }
-              ${lesson.note_scaffold
-        ? `<button class="btn btn-note-scaffold-jump" onclick="const sc = document.getElementById('lesson-note-scaffold'); if(sc) { sc.open = true; sc.scrollIntoView({ behavior: 'smooth' }); }" style="padding: 6px 12px; font-size: 0.88rem; background: #f0fdf4; color: #166534; border: 1.5px solid #86efac; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Jump directly to the Active Lesson Task"><i class="fa-solid fa-pen-to-square" style="color: #16a34a;"></i> Core Lesson Task</button>`
-        : ''
-      }
-              ${unitId === 'first_british_empire' || (typeof window !== 'undefined' && window.currentUnitId === 'first_british_empire')
-        ? `<button type="button" class="btn btn-empire-atlas-launcher no-print" onclick="window.openFbeEmpireAtlasModal && window.openFbeEmpireAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 7-Era First British Empire Historical Atlas &amp; Living Timeline (Shortcut: M)"><i class="fa-solid fa-earth-americas" style="color: #0284c7;"></i> <span>Empire Atlas</span></button>`
-        : unitId === 'american_west' || (typeof window !== 'undefined' && window.currentUnitId === 'american_west')
-          ? `<button type="button" class="btn btn-frontier-atlas-launcher no-print" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fcd34d; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 3-Era Chronological American West Atlas &amp; Dual-Naming Guide (Shortcut: M)"><i class="fa-solid fa-compass" style="color: #b45309;"></i> <span>Frontier Era Atlas</span></button>`
-          : (unitId === 'crime_punishment' || (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')) &&
-              (currentIndex >= 16 || /KT\s*5/i.test(lesson.title || ''))
-            ? `<button type="button" class="btn btn-cp-atlas-launcher no-print" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(49, 46, 129, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (Shortcut: M)"><i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> <span>Whitechapel Street Map</span></button>`
-            : ''
-      }
-              ${(() => {
-        if (!hasLiveThinkingLab(lesson)) return '';
-        const topTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
-        const topSpreadArg = topTaskAnchor?.taskSpread || `pp. ${4 + currentIndex * 4}–${5 + currentIndex * 4}`;
-        const staffNow = isStaffModeActive();
-        return `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${staffNow ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="${staffNow ? 'Launch Live Collaborative Workbook Thinking Lab' : "In class? Enter your teacher's 4-digit Live Lab code"}"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${staffNow ? 'Live Thinking Lab' : 'Live Lab Code'}</span></button>`;
-      })()}
-              <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch Games Hub for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Games Hub</span></button>
-              ${(unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) && (currentIndex === 0 || currentIndex === 1)
-        ? `<button type="button" class="btn btn-warroom-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch or Join 1066 Live War Room across Classroom Laptops"><i class="fa-solid fa-shield-halved" style="color: #d97706;"></i> <span>${isStaffModeActive() ? '1066 War Room' : 'Join War Room'}</span></button>`
-        : ''
-      }
-              <button type="button" class="btn teacher-only-plenary-btn" onclick="window.openTeacherPlenaryProjector && window.openTeacherPlenaryProjector('${lesson.id}')" style="display: ${isStaffModeActive() ? 'inline-flex' : 'none'}; padding: 6px 12px; font-size: 0.86rem; background: #ea580c; color: #ffffff; border: 1.5px solid #f97316; font-weight: 800; border-radius: 6px; align-items: center; gap: 6px; cursor: pointer;" title="Open Full-Screen Smartboard Plenary Projector (Hot Seat Taboo, 60s Standoff, Four Corners)"><i class="fa-solid fa-tv"></i> <span>Plenary Projector</span></button>
+  const topWbAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
+  const sliceInfo = resolveLessonPdfSliceInfo(unitId, lesson, currentIndex);
+  const safeLessonIdJs = String(lesson.id || `lesson_${currentIndex + 1}`).replace(/'/g, "\\'");
+  const staffNow = isStaffModeActive();
+  const calmActive =
+    typeof document !== 'undefined' &&
+    document.body?.classList?.contains('hh-calm-reading-mode');
 
-            `
+  const contextualLabBtnHtml = (() => {
+    if (isTrip) return '';
+    let out = '';
+    if (hasLiveThinkingLab(lesson)) {
+      const topSpreadArg = topWbAnchor?.taskSpread || `pp. ${4 + currentIndex * 4}–${5 + currentIndex * 4}`;
+      out += `<button type="button" class="hh-bar-btn hh-bar-btn-context btn-thinking-lab-launcher no-print" onclick="${staffNow ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" title="${staffNow ? 'Launch Live Collaborative Workbook Thinking Lab' : "In class? Enter your teacher's 4-digit Live Lab code"}"><i class="fa-solid fa-tower-broadcast"></i> <span class="hh-bar-lbl-desktop">${staffNow ? 'Live Lab' : 'Lab Code'}</span></button>`;
     }
-          ${renderTopShareLessonBtnHTML(unitId, currentIndex)}
-          <button type="button" class="btn-fullwidth-toggle no-print ${isFullWidth ? 'active' : ''}" onclick="window.toggleLessonFullWidth()" title="${isFullWidth ? 'Restore outer sidebar and top bar' : 'Hide outer sidebar and top bar for full-width classroom view'}">
+    if (
+      (unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) &&
+      (currentIndex === 0 || currentIndex === 1)
+    ) {
+      out += `<button type="button" class="hh-bar-btn hh-bar-btn-context btn-warroom-launcher no-print" onclick="${staffNow ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" title="Launch or Join 1066 Live War Room across Classroom Laptops"><i class="fa-solid fa-shield-halved"></i> <span class="hh-bar-lbl-desktop">${staffNow ? '1066 War Room' : 'War Room'}</span></button>`;
+    }
+    return out;
+  })();
+
+  const ks2CalmBtnHtml =
+    isKs2 && !isTrip
+      ? `<button type="button" class="hh-bar-btn hh-bar-btn-calm no-print${calmActive ? ' is-active' : ''}" onclick="const on = document.body.classList.toggle('hh-calm-reading-mode'); document.querySelectorAll('.hh-bar-btn-calm, .launchpad-calm-btn').forEach((b) => { b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });" aria-pressed="${calmActive ? 'true' : 'false'}" title="Calm Read: hide inline name chips and dotted underlines for distraction-free reading"><i class="fa-solid fa-feather-pointed"></i> <span class="hh-bar-lbl-desktop">Calm Read</span><span class="hh-bar-lbl-mobile">Calm</span></button>`
+      : '';
+
+  const resourcesMenuHtml = isTrip
+    ? `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
+        <div class="hh-menu-group-label">Share</div>
+        <button type="button" class="hh-menu-item" onclick="window.shareHubLesson && window.shareHubLesson(this, '${unitId}', ${currentIndex})">
+          <i class="fa-solid fa-link" style="color: #475569;"></i> <span>Copy Lesson Link</span>
+        </button>
+      </div>`
+    : (() => {
+        const printItems = [];
+        if (sliceInfo && (!isKs2 || staffNow)) {
+          const pgCount = sliceInfo.pageCount || topWbAnchor?.lessonPageCount || 2;
+          printItems.push(
+            `<button type="button" class="hh-menu-item btn-lesson-workbook-pdf" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`,
+          );
+        }
+        if (isKs2) {
+          printItems.push(
+            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open A4 Companion Worksheet (PDF & Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Enquiry Worksheet</span></button>`,
+            `<a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-workbook-launcher" title="Open complete Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>`,
+          );
+        }
+
+        const studyItems = [];
+        if (grEntry) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-guided-reading-launcher" onclick="if(window.saveUnitReturnOrigin){window.saveUnitReturnOrigin();} if(window.switchView){ window.switchView('reading', '${unitId}', false, { rawLesson: '${grEntry.lesson_key || grEntry.lesson_id || (currentIndex + 1)}', lessonIndex: ${currentIndex} }); } else { window.location.href = '/?view=reading&unit=${unitId}&lesson=${grEntry.lesson_key || grEntry.lesson_id || (currentIndex + 1)}'; }" title="Open Literary Companion &amp; Audio Read-Aloud"><i class="fa-solid fa-book-open-reader" style="color: #be185d;"></i> <span>Literary Companion</span></button>`,
+          );
+        }
+        if (unitId === 'first_british_empire' || (typeof window !== 'undefined' && window.currentUnitId === 'first_british_empire')) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-empire-atlas-launcher" onclick="window.openFbeEmpireAtlasModal && window.openFbeEmpireAtlasModal({ lessonIndex: ${currentIndex} })"><i class="fa-solid fa-earth-americas" style="color: #0284c7;"></i> <span>Empire Atlas</span></button>`,
+          );
+        } else if (unitId === 'american_west' || (typeof window !== 'undefined' && window.currentUnitId === 'american_west')) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-frontier-atlas-launcher" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: ${currentIndex} })"><i class="fa-solid fa-compass" style="color: #b45309;"></i> <span>Frontier Era Atlas</span></button>`,
+          );
+        } else if (
+          (unitId === 'crime_punishment' || (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')) &&
+          (currentIndex >= 16 || /KT\s*5/i.test(lesson.title || ''))
+        ) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-cp-atlas-launcher" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: ${currentIndex} })"><i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> <span>Whitechapel Street Map</span></button>`,
+          );
+        }
+        if (lesson.note_scaffold) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-note-scaffold-jump" onclick="const sc = document.getElementById('lesson-note-scaffold'); if(sc) { sc.open = true; sc.scrollIntoView({ behavior: 'smooth' }); }"><i class="fa-solid fa-pen-to-square" style="color: #16a34a;"></i> <span>Core Lesson Task</span></button>`,
+          );
+        }
+        if (isKs2) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-ks2-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Lesson Quiz</span></button>`,
+          );
+        }
+
+        return `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
+          ${printItems.length ? `<div class="hh-menu-group-label">Print &amp; PDFs</div>${printItems.join('')}<div class="hh-menu-group-divider"></div>` : ''}
+          ${studyItems.length ? `<div class="hh-menu-group-label">Study Tools</div>${studyItems.join('')}<div class="hh-menu-group-divider"></div>` : ''}
+          <div class="hh-menu-group-label">Share</div>
+          <button type="button" class="hh-menu-item" onclick="window.shareHubLesson && window.shareHubLesson(this, '${unitId}', ${currentIndex})">
+            <i class="fa-solid fa-link" style="color: #475569;"></i> <span>Copy Lesson Link</span>
+          </button>
+        </div>`;
+      })();
+
+  const staffMenuHtml = isTrip
+    ? ''
+    : `<button type="button" class="hh-bar-btn hh-bar-btn-staff hh-staff-only-sticky-btn no-print" popovertarget="hh-lesson-staff-popover" style="display: ${staffNow ? 'inline-flex' : 'none'};" title="Teacher Guidance, Classroom Spotlight &amp; Plenary Projector">
+        <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span class="hh-bar-lbl-desktop">Staff</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
+      </button>
+      <div id="hh-lesson-staff-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
+        <div class="hh-menu-group-label">Classroom Teaching</div>
+        <button type="button" class="hh-menu-item btn-teacher-guidance-launcher" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')">
+          <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span>
+        </button>
+        <button type="button" class="hh-menu-item" onclick="window.openStageReadingSpotlight && window.openStageReadingSpotlight(0)">
+          <i class="fa-solid fa-expand" style="color: #0284c7;"></i> <span>Classroom Spotlight</span>
+        </button>
+        <button type="button" class="hh-menu-item teacher-only-plenary-btn" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openTeacherPlenaryProjector && window.openTeacherPlenaryProjector('${lesson.id}')">
+          <i class="fa-solid fa-tv" style="color: #ea580c;"></i> <span>Plenary Projector</span>
+        </button>
+      </div>`;
+
+  html += `
+      <div class="sticky-lesson-header hh-lesson-bar-v2">
+        <div class="hh-bar-left">
+          <button type="button" class="btn-fullwidth-unit-back no-print" onclick="window.exitFullWidthToUnit()" title="Return to Unit Overview">
+            <i class="fa-solid fa-arrow-left" style="font-size: 0.74rem; color: #2563eb;"></i>
+            <span>Unit</span>
+          </button>
+          <h4 class="sticky-lesson-title" title="${(lesson.title || '').replace(/"/g, '&quot;')}">
+            ${stickyAnchorText}
+          </h4>
+        </div>
+        <nav class="hh-stage-rail no-print" aria-label="Lesson sections" data-wb-label="${topWbAnchor?.taskSpread || ''}"></nav>
+        <div class="sticky-lesson-actions hh-bar-utils no-print">
+          ${contextualLabBtnHtml}
+          ${ks2CalmBtnHtml}
+          <button type="button" class="hh-bar-btn hh-bar-da-btn" popovertarget="display-access-popover" title="Display, Font &amp; Typing Mode" aria-label="Display and Access">
+            <span style="font-weight: 900; letter-spacing: -0.02em;">Aa</span>
+          </button>
+          <button type="button" class="hh-bar-btn" popovertarget="hh-lesson-resources-popover" title="PDFs, Companions &amp; Share">
+            <i class="fa-solid fa-folder-open" style="color: #0284c7;"></i> <span class="hh-bar-lbl-desktop">Resources</span><span class="hh-bar-lbl-mobile">Files</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
+          </button>
+          ${resourcesMenuHtml}
+          ${staffMenuHtml}
+          <button type="button" class="hh-bar-btn btn-fullwidth-toggle no-print ${isFullWidth ? 'active' : ''}" onclick="window.toggleLessonFullWidth()" title="${isFullWidth ? 'Restore outer sidebar and top bar' : 'Hide outer sidebar and top bar for full-width classroom view'}">
             <i class="fa-solid ${isFullWidth ? 'fa-compress' : 'fa-expand'}"></i>
-            <span class="fw-btn-label">${isFullWidth ? 'Restore Sidebar' : 'Full-Width View'}</span>
+            <span class="fw-btn-label hh-bar-lbl-desktop">${isFullWidth ? 'Exit Focus' : staffNow ? 'Present' : 'Focus'}</span>
           </button>
         </div>
+        <div id="progress-container"><div id="progress-bar"></div></div>
       </div>
+      <nav class="hh-mobile-stage-strip no-print" aria-label="Jump to lesson section"></nav>
+      <div id="lesson-top-anchor" tabindex="-1" style="height: 0; overflow: hidden;"></div>
     `;
   let bannerPosition =
     lesson.banner_position ||
@@ -975,7 +1023,7 @@ export function renderLesson(lesson) {
   }
 
   // Full-Bleed Hero Image (Calibrated Height: 210px for KS2, 192px for Secondary/GCSE panoramic + Split-Hero banners)
-  const heroBannerHeight = isKs2 ? '210px' : '192px';
+  const heroBannerHeight = isKs2 ? '184px' : '174px';
   const cleanLessonHeading = (lesson.title || '')
     .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
     .trim();
@@ -1054,10 +1102,10 @@ export function renderLesson(lesson) {
   const useSplitHero = Boolean(resolvedHeroImage && !isFamilyHero);
 
   const heroContainerStyle = useSplitHero
-    ? `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; min-height: ${isKs2 ? '230px' : '225px'}; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); margin-bottom: ${isKs2 ? '0.6rem' : '0.5rem'}; border-radius: ${isKs2 ? '12px' : '10px'}; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.09);${heroCursorRule}`
+    ? `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.15rem; min-height: ${isKs2 ? '176px' : '170px'}; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); margin-bottom: ${isKs2 ? '0.45rem' : '0.4rem'}; border-radius: ${isKs2 ? '12px' : '10px'}; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.09);${heroCursorRule}`
     : isKs2
-      ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.6rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
-      : `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.5rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.08);${heroCursorRule}`;
+      ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.15rem; min-height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.45rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
+      : `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.15rem; min-height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.4rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.08);${heroCursorRule}`;
   const heroBgImgHtml = resolvedHeroImage
     ? `<img class="lesson-hero-bg-img" src="${resolvedHeroImage}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: ${bannerPosition}; pointer-events: none; z-index: 0;" />`
     : '';
@@ -1084,7 +1132,7 @@ export function renderLesson(lesson) {
   const bannerListenBtnHtml = bannerTour
     ? `<button type="button" class="btn-banner-listen" data-action="open-source-tour" data-tour-id="${bannerTour.id}" title="${bannerTourSolemn ? 'Listen to archival context for this photograph' : 'Listen to short audio guide for this image'}">
         <i class="fas fa-headphones" aria-hidden="true"></i>
-        <span>${bannerTourSolemn ? 'Archival Context' : 'Listen'}</span>
+        <span>${bannerTourSolemn ? 'Archival Context' : 'Image Tour'}</span>
       </button>`
     : '';
 
@@ -1107,29 +1155,44 @@ export function renderLesson(lesson) {
     .replace(/\s*[—–\-:].*$/, '')
     .trim();
 
+  const heroListenLessonPillHtml = !isTrip
+    ? `<button type="button" class="lesson-hero-inline-pill hh-hero-listen-pill no-print" onclick="event.stopPropagation(); window.hhPlayFullLessonPodcast && window.hhPlayFullLessonPodcast(this);" title="Listen to the full lesson read aloud hands-free">
+        <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+        <span>Listen to Lesson</span>
+      </button>`
+    : '';
+
   const splitHeroMasterpiecePillHtml =
-    useSplitHero && lessonMasterpiece
+    useSplitHero && (lessonMasterpiece || heroListenLessonPillHtml)
       ? (() => {
-          const isParallel = lessonMasterpiece.kind === 'parallel_witness';
-          const mpLabel = isParallel
-            ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
-            : `Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
-          const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
-          return `
-            <div class="lesson-hero-inline-pills no-print">
+          let mpBtnHtml = '';
+          if (lessonMasterpiece) {
+            const isParallel = lessonMasterpiece.kind === 'parallel_witness';
+            const mpLabel = isParallel
+              ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
+              : `Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
+            const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
+            mpBtnHtml = `
               <button type="button" class="lesson-hero-inline-pill${isParallel ? ' is-parallel-witness' : ''}" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" title="Open ${mpLabel}">
                 <i class="${mpIcon}" aria-hidden="true"></i>
                 <span>${mpLabel}</span>
               </button>
+            `;
+          }
+          return `
+            <div class="lesson-hero-inline-pills no-print">
+              ${heroListenLessonPillHtml}
+              ${mpBtnHtml}
             </div>
           `;
         })()
       : '';
 
   const bannerTourPillHtml =
-    !useSplitHero && (cameoTour || lessonMasterpiece)
+    !useSplitHero && (cameoTour || lessonMasterpiece || heroListenLessonPillHtml)
       ? `
       <div style="margin-top: 8px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        ${heroListenLessonPillHtml}
         ${
           cameoTour
             ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.85); color: #f8fafc; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.76rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
@@ -1157,6 +1220,15 @@ export function renderLesson(lesson) {
     `
       : '';
 
+  const inlineHeroDeskLocatorHtml = renderClassroomDeskLocatorHTML({
+    unitId,
+    lesson,
+    currentIndex,
+    isKs2,
+    isTrip,
+    inlineHero: true,
+  });
+
   html += useSplitHero
     ? `
       <div class="lesson-hero lesson-hero-split${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
@@ -1164,9 +1236,10 @@ export function renderLesson(lesson) {
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
             <span style="color: #cbd5e1; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; text-shadow: 0 1px 3px rgba(0,0,0,0.6);">${heroEyebrow}</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.56rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.55);">${cleanLessonHeading}</h2>
+          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.55);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
           ${splitHeroMasterpiecePillHtml}
+          ${inlineHeroDeskLocatorHtml}
         </div>
         <div class="lesson-hero-media">
           ${heroBgImgHtml}
@@ -1178,24 +1251,18 @@ export function renderLesson(lesson) {
       <div class="lesson-hero${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}${hasHeroCameo && cameoTour ? ' has-hero-cameo' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
         ${heroBgImgHtml}
         <div style="${heroOverlayStyle}"></div>
-        <div class="lesson-hero-content" style="position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 100%; padding: ${heroContentPadding}; box-sizing: border-box; pointer-events: none;">
+        <div class="lesson-hero-content" style="position: relative; z-index: 4; display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 100%; padding: ${heroContentPadding}; box-sizing: border-box; pointer-events: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
             <span style="color: #e2e8f0; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.76rem; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">${heroEyebrow}</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.55rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.75);">${cleanLessonHeading}</h2>
+          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.75);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
           ${bannerTourPillHtml}
+          ${inlineHeroDeskLocatorHtml}
         </div>
         ${heroCameoHtml}
         ${bannerInspectHtml}
       </div>
-    `;
-
-  html += `
-      <div id="progress-container" style="background: rgba(226,232,240,0.5); height: 4px; width: 100%; margin-bottom: 8px; border-radius: 2px; overflow: hidden; backdrop-filter: blur(5px);">
-        <div id="progress-bar" style="background: #10b981; height: 100%; width: 0%; transition: width 0.3s;"></div>
-      </div>
-      ${renderClassroomDeskLocatorHTML({ unitId, lesson, currentIndex, isKs2, isTrip })}
     `;
 
   const activeUnitData =
@@ -1430,9 +1497,7 @@ export function renderLesson(lesson) {
                       const sourceTour = getSourceTourForAsset(sourceImgUrl, source?.id);
                       const imgAction = sourceTour ? 'open-source-tour' : 'open-modal';
                       const tourAttr = sourceTour ? `data-tour-id="${sourceTour.id}"` : '';
-                      const tourOverlay = sourceTour
-                        ? `<button type="button" class="hrh-source-tour-trigger-pill" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.6); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.35);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
-                        : '';
+                      const tourOverlay = '';
                       const isFuntleySourceC =
                         source?.id === 'iae_l1_src_c' ||
                         String(sourceImgUrl || '').includes('ind_l1_s2_reverberatory_puddling_furnace');
@@ -1443,7 +1508,7 @@ export function renderLesson(lesson) {
                         sourceTour || funtleyBtn
                           ? `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px;">${
                               sourceTour
-                                ? `<button type="button" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button>`
+                                ? `<button type="button" class="hh-source-tour-btn-v2" data-action="open-source-tour" data-tour-id="${sourceTour.id}"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button>`
                                 : ''
                             }${funtleyBtn}</div>`
                           : '';
@@ -1491,7 +1556,7 @@ export function renderLesson(lesson) {
               ${
                 !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
                   ? `<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-                      <button type="button" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}" style="background: #f0f9ff; color: #0369a1; border: 1px solid #7dd3fc; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                      <button type="button" class="hh-find-similar-btn-v2" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}">
                         <i class="fa-solid fa-compass"></i> Find Similar Across History
                       </button>
                     </div>`
@@ -5401,9 +5466,7 @@ export function renderLesson(lesson) {
             const rawSourceTour = getSourceTourForAsset(rawSourceImgUrl, rawSource?.id);
             const rawImgAction = rawSourceTour ? 'open-source-tour' : 'open-modal';
             const rawTourAttr = rawSourceTour ? `data-tour-id="${rawSourceTour.id}"` : '';
-            const rawTourOverlay = rawSourceTour
-              ? `<button type="button" class="hrh-source-tour-trigger-pill" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.6); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.35);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
-              : '';
+            const rawTourOverlay = '';
             const isRawFuntleySourceC =
               rawSource?.id === 'iae_l1_src_c' ||
               String(rawSourceImgUrl || '').includes('ind_l1_s2_reverberatory_puddling_furnace');
@@ -5414,7 +5477,7 @@ export function renderLesson(lesson) {
               rawSourceTour || rawFuntleyBtn
                 ? `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px;">${
                     rawSourceTour
-                      ? `<button type="button" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button>`
+                      ? `<button type="button" class="hh-source-tour-btn-v2" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button>`
                       : ''
                   }${rawFuntleyBtn}</div>`
                 : '';
@@ -5523,7 +5586,7 @@ export function renderLesson(lesson) {
                 ${
                   !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
                     ? `<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-                        <button type="button" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}" style="background: #f0f9ff; color: #0369a1; border: 1px solid #7dd3fc; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                        <button type="button" class="hh-find-similar-btn-v2" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}">
                           <i class="fa-solid fa-compass"></i> Find Similar Across History
                         </button>
                       </div>`
@@ -5668,13 +5731,13 @@ export function renderLesson(lesson) {
         const pilotCase = CATCH_THE_AI_LESSON_MAP[`${unitId}::${curLi}`];
         if (pilotCase) {
           blockSourceHtml += `
-            <div class="no-print" style="margin-top: 10px; padding: 10px 14px; background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%); border: 1.5px solid #c4b5fd; border-radius: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
+            <div class="hh-catch-ai-strip-v2 no-print">
               <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
-                <span style="background: #6d28d9; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">RESEARCH LAB</span>
-                <span style="font-size: 0.86rem; font-weight: 700; color: #1e1b4b;">${pilotCase.label}</span>
+                <span style="background: #f5f3ff; color: #5b21b6; border: 1px solid #ddd6fe; font-size: 0.66rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">RESEARCH LAB</span>
+                <span style="font-size: 0.84rem; font-weight: 700; color: #1e1b4b;">${pilotCase.label}</span>
               </div>
-              <button type="button" data-action="open-catch-ai-case" data-case-id="${pilotCase.id}" data-unit-id="${unitId}" style="background: #4c1d95; color: #ffffff; border: none; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-                <i class="fa-solid fa-user-secret"></i> Audit the AI Claim &rarr;
+              <button type="button" class="hh-catch-ai-btn" data-action="open-catch-ai-case" data-case-id="${pilotCase.id}" data-unit-id="${unitId}">
+                <i class="fa-solid fa-scale-balanced"></i> Open Evidence Audit &rarr;
               </button>
             </div>
           `;
@@ -11963,6 +12026,10 @@ export function renderLesson(lesson) {
       unitId,
       lesson,
       lessonIndex: Number(window.currentLessonIndex || 0),
+    });
+    initLessonChromeV2({
+      container: contentArea,
+      isOcr: false,
     });
   } catch (err) {
     console.error('Failed to initialize consolidate station:', err);

@@ -4063,70 +4063,71 @@ export function renderLessonLaunchpad({
     ? renderVocabLaunchpadPanelHTML(lesson, effectiveUnitId, htmlVocabInner)
     : '';
 
+  const primaryKeys = new Set(['donow', 'vocab', 'infographic']);
+  const primaryTabs = tabs.filter((t) => primaryKeys.has(t.key));
+  const visualTabs = tabs.filter((t) => !primaryKeys.has(t.key));
+  const safeLpKey = String(lesson.id || 'current').replace(/[^a-zA-Z0-9_-]/g, '-');
+  const visualsPopId = `hh-lp-visuals-${safeLpKey}`;
+
+  const renderLaunchpadTabItem = (tab, isMenuItem = false) => {
+    const labelDualHtml = tab.mobileLabel
+      ? `<span class="lp-lbl-desktop">${tab.label}</span><span class="lp-lbl-mobile">${tab.mobileLabel}</span>`
+      : `<span>${tab.label}</span>`;
+    const cls = isMenuItem ? 'hh-menu-item launchpad-tab-btn' : 'launchpad-tab-btn';
+    if (tab.externalAction) {
+      return `
+        <button type="button"
+          class="${cls}"
+          data-tab="${tab.key}"
+          onclick="${tab.externalAction}"
+          title="${tab.tooltip || tab.label}">
+          <i class="${tab.icon}"${tab.iconStyle ? ` style="${tab.iconStyle}"` : ''}></i>
+          ${labelDualHtml}
+        </button>
+      `;
+    }
+    const isActive = tab.key === activeTabKey;
+    return `
+      <button type="button"
+        class="${cls} ${isActive ? 'active' : ''}"
+        data-action="switch-launchpad-tab"
+        data-tab="${tab.key}"
+        onclick="if(!this.closest('[popover]')&&this.scrollIntoView){this.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}"
+        role="${isMenuItem ? 'button' : 'tab'}"
+        aria-selected="${isActive ? 'true' : 'false'}"
+        title="${tab.label}">
+        <i class="${tab.icon}"></i>
+        ${labelDualHtml}
+      </button>
+    `;
+  };
+
+  const visualsGroupHtml =
+    visualTabs.length > 1
+      ? `
+        <button type="button"
+          class="launchpad-tab-btn hh-lp-visuals-trigger"
+          popovertarget="${visualsPopId}"
+          title="Video, Mind Map &amp; Timeline">
+          <i class="fa-solid fa-layer-group" style="color: #0284c7;"></i>
+          <span>Visuals</span>
+          <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
+        </button>
+        <div id="${visualsPopId}" popover="auto" class="header-native-popover hh-lesson-menu-popover hh-lp-visuals-popover no-print">
+          <div class="hh-menu-group-label">Visuals &amp; Video</div>
+          ${visualTabs.map((t) => renderLaunchpadTabItem(t, true)).join('')}
+        </div>
+      `
+      : visualTabs.map((t) => renderLaunchpadTabItem(t, false)).join('');
+
   return `
     <div class="lesson-launchpad-container" id="lesson-launchpad-${lesson.id || 'current'}">
       <div class="launchpad-bar">
         <div class="launchpad-tabs-group" role="tablist">
-          ${tabs
-            .map((tab) => {
-              const labelDualHtml = tab.mobileLabel
-                ? `<span class="lp-lbl-desktop">${tab.label}</span><span class="lp-lbl-mobile">${tab.mobileLabel}</span>`
-                : `<span>${tab.label}</span>`;
-              if (tab.externalAction) {
-                return `
-              <button type="button"
-                class="launchpad-tab-btn"
-                data-tab="${tab.key}"
-                onclick="${tab.externalAction}"
-                title="${tab.tooltip || tab.label}">
-                <i class="${tab.icon}"${tab.iconStyle ? ` style="${tab.iconStyle}"` : ''}></i>
-                ${labelDualHtml}
-              </button>
-            `;
-              }
-              const isActive = tab.key === activeTabKey;
-              return `
-              <button type="button"
-                class="launchpad-tab-btn ${isActive ? 'active' : ''}"
-                data-action="switch-launchpad-tab"
-                data-tab="${tab.key}"
-                onclick="if(this.scrollIntoView){this.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}"
-                role="tab"
-                aria-selected="${isActive ? 'true' : 'false'}"
-                title="${tab.label}">
-                <i class="${tab.icon}"></i>
-                ${labelDualHtml}
-              </button>
-            `;
-            })
-            .join('')}
+          ${primaryTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
+          ${visualsGroupHtml}
         </div>
         <div class="launchpad-actions-group">
-          ${
-            String(effectiveUnitId || '').toLowerCase().startsWith('ks2_')
-              ? (() => {
-                  const calmOn =
-                    typeof document !== 'undefined' &&
-                    document.body?.classList?.contains('hh-calm-reading-mode');
-                  return `
-          <button type="button"
-            class="launchpad-calm-btn no-print${calmOn ? ' is-active' : ''}"
-            onclick="const on = document.body.classList.toggle('hh-calm-reading-mode'); document.querySelectorAll('.launchpad-calm-btn').forEach((b) => { b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });"
-            aria-pressed="${calmOn ? 'true' : 'false'}"
-            title="Calm Read: hide inline name chips and dotted underlines for distraction-free reading">
-            <i class="fa-solid fa-feather-pointed"></i>
-            <span class="lp-calm-lbl">Calm Read</span>
-          </button>`;
-                })()
-              : ''
-          }
-          <button type="button"
-            class="launchpad-podcast-btn no-print"
-            onclick="window.hhPlayFullLessonPodcast && window.hhPlayFullLessonPodcast(this)"
-            title="Play Full Lesson Hands-Free (Continuous Podcast Narration)">
-            <i class="fa-solid fa-headphones"></i>
-            <span class="lp-podcast-lbl">Listen</span>
-          </button>
           <button type="button"
             class="launchpad-close-btn"
             data-action="close-launchpad"

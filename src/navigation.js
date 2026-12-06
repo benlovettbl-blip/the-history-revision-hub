@@ -536,7 +536,7 @@ export function updateHeaderBackBtn(explicitView = null) {
 
   backBtn.style.display = 'flex';
   if (appHeader) appHeader.classList.add('has-back-btn');
-  if (mobileBrand && window.innerWidth <= 768) {
+  if (mobileBrand && window.innerWidth < 933) {
     mobileBrand.style.display = 'none';
   }
 
@@ -1765,9 +1765,12 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     window._unitReturnOrigin = null;
   }
 
-  // Reset active lesson pointer when leaving lessons view
+  // Reset active lesson pointer and clean up lesson chrome when leaving lessons view
   if (typeof window !== 'undefined' && viewName !== 'lessons') {
     window.currentLessonIndex = null;
+    if (typeof window.__hhCleanupLessonChromeV2 === 'function') {
+      window.__hhCleanupLessonChromeV2();
+    }
   }
 
   // Only reset scroll if not skipping scroll reset (e.g. restoring on popstate)
@@ -2674,7 +2677,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
           // Mobile drawer auto-close
           const sidebar = document.getElementById('app-sidebar');
           const overlay = document.querySelector('.sidebar-overlay');
-          if (window.innerWidth <= 768 && sidebar && overlay) {
+          if (window.innerWidth < 933 && sidebar && overlay) {
             sidebar.classList.remove('mobile-open');
             overlay.classList.remove('active');
           }

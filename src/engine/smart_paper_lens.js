@@ -942,21 +942,7 @@ export function initSmartPaperLensForLesson({ container, activeContext }) {
   const questions = buildFallbackQuestionsFromContext(activeContext);
   if (questions.length === 0) return;
 
-  // 1. Top sticky lesson header button (works with Laptop Mode OFF or ON)
-  const stickyActions =
-    container.querySelector('.sticky-lesson-actions') || document.querySelector('.sticky-lesson-actions');
-  if (stickyActions) {
-    stickyActions.querySelectorAll('.hh-smart-paper-trigger').forEach((el) => el.remove());
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'btn hh-smart-paper-trigger no-print';
-    btn.title = 'Snap a photo of your handwritten workbook or exercise book for instant coaching';
-    btn.innerHTML = '<i class="fa-solid fa-camera" aria-hidden="true"></i> <span>Check Paper Work</span>';
-    btn.addEventListener('click', () => openSmartPaperLensModal({ activeContext }));
-    stickyActions.appendChild(btn);
-  }
-
-  // 2. Workbook / OCR Exam Practice header button right where pen-and-paper pupils finish writing
+  // 1. Canonical Workbook / OCR Exam Practice button right where pen-and-paper pupils finish writing
   const firstExamQ = questions.find((q) => q.questionType === 'exam')?.questionId;
   const wbActions = container.querySelector('.wb-unified-station .wb-station-actions');
   if (wbActions && !wbActions.querySelector('.hh-smart-paper-wb-btn')) {
@@ -983,6 +969,39 @@ export function initSmartPaperLensForLesson({ container, activeContext }) {
       openSmartPaperLensModal({ activeContext, preselectedQuestionId: firstExamQ }),
     );
     ocrBtnRow.prepend(ocrBtn);
+  }
+
+  // 2. Fallback inside Resources popover ONLY on special lessons without a Workbook/OCR station
+  const stickyActions =
+    container.querySelector('.sticky-lesson-actions') || document.querySelector('.sticky-lesson-actions');
+  if (stickyActions) {
+    stickyActions.querySelectorAll('.hh-smart-paper-trigger').forEach((el) => el.remove());
+  }
+  const hasCanonicalWbBtn = Boolean(
+    container.querySelector('.hh-smart-paper-wb-btn'),
+  );
+  if (!hasCanonicalWbBtn) {
+    const resourcesPop =
+      container.querySelector('#hh-lesson-resources-popover') ||
+      document.getElementById('hh-lesson-resources-popover');
+    if (resourcesPop) {
+      resourcesPop.querySelectorAll('.hh-smart-paper-trigger').forEach((el) => el.remove());
+      const menuBtn = document.createElement('button');
+      menuBtn.type = 'button';
+      menuBtn.className = 'hh-menu-item hh-smart-paper-trigger no-print';
+      menuBtn.title = 'Snap a photo of your handwritten workbook or exercise book for instant coaching';
+      menuBtn.innerHTML = '<i class="fa-solid fa-camera" style="color: #0284c7;" aria-hidden="true"></i> <span>Check Paper Work</span>';
+      menuBtn.addEventListener('click', () => openSmartPaperLensModal({ activeContext }));
+      resourcesPop.appendChild(menuBtn);
+    } else if (stickyActions) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn hh-smart-paper-trigger no-print';
+      btn.title = 'Snap a photo of your handwritten workbook or exercise book for instant coaching';
+      btn.innerHTML = '<i class="fa-solid fa-camera" aria-hidden="true"></i> <span>Check Paper Work</span>';
+      btn.addEventListener('click', () => openSmartPaperLensModal({ activeContext }));
+      stickyActions.appendChild(btn);
+    }
   }
 
   if (typeof window !== 'undefined') {

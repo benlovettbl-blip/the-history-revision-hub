@@ -319,6 +319,9 @@ export function syncStaffUiState() {
     document.querySelectorAll('.btn-teacher-guidance-launcher').forEach((btn) => {
       btn.style.display = active ? 'inline-flex' : 'none';
     });
+    document.querySelectorAll('.hh-staff-only-sticky-btn').forEach((btn) => {
+      btn.style.display = active ? 'inline-flex' : 'none';
+    });
     document.querySelectorAll('.teacher-only-guidance-drawer').forEach((det) => {
       det.style.display = active ? 'block' : 'none';
     });

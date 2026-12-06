@@ -275,7 +275,7 @@ export function renderConsolidateStationHTML(lesson) {
   return `
     <div class="phase-card no-print consolidate-station" id="consolidate-station-${lesson.id}" style="margin: 22px 0 26px 0; background: #ffffff; border: 2px solid #cbd5e1; border-radius: 14px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06); overflow: hidden;">
       <!-- High-Conversion Lesson Finish & Arcade Launchbar -->
-      <div id="station-masthead-${lesson.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+      <div id="station-masthead-${lesson.id}" style="background-color: #0f172a; background-image: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <div style="display: flex; align-items: center; gap: 12px;">
           <div style="width: 38px; height: 38px; border-radius: 10px; background: rgba(56, 189, 248, 0.16); border: 1.5px solid rgba(56, 189, 248, 0.45); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; color: #38bdf8; flex-shrink: 0;">
             <i class="fa-solid fa-gamepad"></i>
@@ -287,7 +287,7 @@ export function renderConsolidateStationHTML(lesson) {
               </h3>
               ${savedScoreBadge}
             </div>
-            <p style="margin: 2px 0 0 0; color: #94a3b8; font-size: 0.78rem;">
+            <p style="margin: 2px 0 0 0; color: #cbd5e1; font-size: 0.78rem;">
               Lock in this topic with a Quick ${quickCount} check, Gap Fill, or Revision Arcade.
             </p>
           </div>
@@ -341,7 +341,7 @@ export function renderConsolidateStationHTML(lesson) {
           ${
             showVivaBtn
               ? `
-            <button type="button" class="hh-quick-tip" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #818cf8; background: rgba(79, 70, 229, 0.25); color: #e0e7ff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly).">
+            <button type="button" class="hh-quick-tip hh-consolidate-viva-btn" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #818cf8; background: rgba(79, 70, 229, 0.25); color: #e0e7ff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly).">
               <i class="fa-solid fa-microphone" style="color:#a5b4fc;"></i> 90s Viva Essay Prep
             </button>
           `
@@ -441,6 +441,16 @@ function buildLessonClozeState(lesson, currentIdx, lessonsList) {
 
 export function initConsolidateStation(lesson) {
   if (!lesson) return;
+  if (typeof document !== 'undefined') {
+    const hasWbViva = Boolean(
+      document.querySelector('.wb-unified-station [onclick*="launchLessonViva"]'),
+    );
+    if (hasWbViva) {
+      document
+        .querySelectorAll(`#consolidate-station-${lesson.id} .hh-consolidate-viva-btn`)
+        .forEach((btn) => btn.remove());
+    }
+  }
   const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
   const activeUnit = appStore?.state?.activeUnitData;
   const lessonsList = (activeUnit && (activeUnit.lessons || activeUnit.subtopics)) || [];

@@ -1,0 +1,894 @@
+/* ==========================================================================
+   Wave 1 Lesson Shell Chrome, Stage Rail, Fluid Hero & Mobile Auto-Hide (v2)
+   Scoped cleanly under body.hh-lesson-route-active so Home Dashboard and
+   non-lesson routes remain 100% untouched.
+   ========================================================================== */
+
+html.hh-lesson-scroll-pad {
+  scroll-padding-top: 72px;
+}
+
+/* Prevent overflow-x: hidden on .app-body from breaking position: sticky */
+body.hh-lesson-route-active .app-body {
+  overflow-x: clip;
+}
+
+body.hh-lesson-route-active .unified-stage-header-card,
+body.hh-lesson-route-active [id^='stage-banner-'],
+body.hh-lesson-route-active .wb-unified-station,
+body.hh-lesson-route-active [id^='consolidate-station-'],
+body.hh-lesson-route-active #lesson-top-anchor,
+body.hh-lesson-route-active #ocr-exam-practice-station {
+  scroll-margin-top: 72px;
+}
+
+/* Compact non-sticky Global Top Bar on Desktop Lesson Routes */
+@media (min-width: 933px) {
+  body.hh-lesson-route-active:not(.lesson-full-width) .app-header {
+    height: 52px;
+    padding: 0 20px;
+  }
+}
+
+/* ==========================================================================
+   1. Unified Single-Row Opaque Sticky Lesson Bar (<= 56px)
+   ========================================================================== */
+.sticky-lesson-header.hh-lesson-bar-v2 {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  margin: 0 0 8px 0;
+  padding: 6px 14px 8px 14px;
+  min-height: 46px;
+  max-height: 56px;
+  border-radius: 0;
+  background: #ffffff;
+  border-bottom: 1px solid #cbd5e1;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  box-sizing: border-box;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme='space'] .sticky-lesson-header.hh-lesson-bar-v2 {
+  background: #0f172a;
+  border-bottom-color: #334155;
+  color: #f1f5f9;
+}
+
+[data-theme='desert'] .sticky-lesson-header.hh-lesson-bar-v2 {
+  background: #fefae0;
+  border-bottom-color: #e2cfa7;
+}
+
+[data-theme='coral'] .sticky-lesson-header.hh-lesson-bar-v2 {
+  background: #fff1f2;
+  border-bottom-color: #fecdd3;
+}
+
+body.sen-mode .sticky-lesson-header.hh-lesson-bar-v2 {
+  background: #fdf6e3;
+  border-bottom-color: #d6cbb5;
+}
+
+/* Flush 3px Reading Progress Hairline inside Sticky Bar */
+.sticky-lesson-header.hh-lesson-bar-v2 #progress-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  margin: 0;
+  background: rgba(203, 213, 225, 0.45);
+  border-radius: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sticky-lesson-header.hh-lesson-bar-v2 #progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #0284c7;
+  transition: width 0.15s linear;
+}
+
+.hh-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.hh-bar-left .sticky-lesson-title {
+  font-size: 0.92rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hh-bar-left .sticky-lesson-prefix,
+.hh-bar-left .sticky-lesson-enquiry-count {
+  font-size: 0.84rem !important;
+}
+
+/* Stage Rail (Centre Anchored Table of Contents + Scrollspy) */
+.hh-stage-rail {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.hh-stage-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.hh-stage-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  text-decoration: none;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 8px;
+  border-radius: 6px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  min-height: 30px;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-stage-link:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.hh-stage-link.target-current,
+.hh-stage-link[aria-current='true'] {
+  color: #0f172a;
+  background: #e0f2fe;
+  border-bottom-color: #0284c7;
+  font-weight: 800;
+}
+
+[data-theme='space'] .hh-stage-link {
+  color: #cbd5e1;
+}
+
+[data-theme='space'] .hh-stage-link:hover {
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+[data-theme='space'] .hh-stage-link.target-current,
+[data-theme='space'] .hh-stage-link[aria-current='true'] {
+  color: #f8fafc;
+  background: rgba(2, 132, 199, 0.28);
+  border-bottom-color: #38bdf8;
+}
+
+/* Right Utility Cluster */
+.sticky-lesson-header.hh-lesson-bar-v2 .sticky-lesson-actions.hh-bar-utils {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+.hh-bar-lbl-mobile {
+  display: none;
+}
+
+.hh-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: #f8fafc;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 5px 10px;
+  min-height: 32px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.79rem;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.hh-bar-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.hh-bar-btn.hh-bar-btn-context {
+  background: #fffbeb;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.hh-bar-btn.hh-bar-btn-calm {
+  background: #f0fdfa;
+  border-color: #99f6e4;
+  color: #0f766e;
+}
+
+.hh-bar-btn.hh-bar-btn-calm.is-active {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.hh-bar-btn.hh-bar-btn-staff {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.hh-bar-btn.btn-fullwidth-toggle {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  padding: 5px 10px;
+  min-height: 32px;
+  font-size: 0.79rem;
+}
+
+body.staff-mode-active .hh-bar-btn.btn-fullwidth-toggle:not(.active) {
+  background: #1e293b;
+  border-color: #1e293b;
+  color: #ffffff;
+}
+
+[data-theme='space'] .hh-bar-btn {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+[data-theme='space'] .hh-bar-btn:hover {
+  background: #334155;
+  border-color: #475569;
+}
+
+/* ==========================================================================
+   2. Native Popover Action Menus (Resources, Staff, Launchpad Visuals)
+   ========================================================================== */
+.hh-lesson-menu-popover.header-native-popover[popover] {
+  min-width: 235px;
+  max-width: min(300px, calc(100vw - 20px));
+  padding: 8px;
+  gap: 2px;
+}
+
+.hh-lesson-menu-popover[popover]:is(:popover-open, .\:popover-open) {
+  display: flex;
+  flex-direction: column;
+}
+
+@supports not selector(:popover-open) {
+  .hh-lesson-menu-popover[popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+.hh-lp-visuals-popover.header-native-popover[popover] {
+  min-width: 205px;
+}
+
+@supports (position-area: block-end) {
+  .hh-lp-visuals-popover.header-native-popover[popover] {
+    inset: auto;
+    margin: 6px 0 0 0;
+    position-area: block-end span-inline-end;
+    position-try-fallbacks: flip-inline, flip-block, flip-block flip-inline;
+  }
+}
+
+.hh-menu-group-label {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  padding: 6px 10px 3px 10px;
+}
+
+.hh-menu-group-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 4px 6px;
+}
+
+.hh-menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px;
+  min-height: 38px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #1e293b;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.12s ease;
+}
+
+.hh-menu-item:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.hh-menu-item i {
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+[data-theme='space'] .hh-menu-group-label {
+  color: #94a3b8;
+}
+
+[data-theme='space'] .hh-menu-group-divider {
+  background: #334155;
+}
+
+[data-theme='space'] .hh-menu-item {
+  color: #f1f5f9;
+}
+
+[data-theme='space'] .hh-menu-item:hover {
+  background: #1e293b;
+}
+
+/* ==========================================================================
+   3. Fluid Compact Hero (~170-185px) + Inline Desk-Locator + Launchpad
+   ========================================================================== */
+body.hh-lesson-route-active .lesson-hero.lesson-hero-split {
+  min-height: 170px;
+}
+
+body.hh-lesson-route-active .lesson-hero.lesson-hero-split.ks2-hero {
+  min-height: 176px;
+}
+
+body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-content {
+  padding: 0.85rem 1.4rem !important;
+  gap: 2px;
+}
+
+body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-media {
+  min-height: 170px;
+}
+
+body.hh-lesson-route-active .lesson-hero-inline-pills {
+  margin-top: 6px;
+}
+
+.hh-hero-listen-pill {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.hh-hero-listen-pill i {
+  color: #0284c7 !important;
+}
+
+.hh-hero-listen-pill:hover {
+  background: #f0f9ff !important;
+  border-color: #7dd3fc !important;
+  color: #0c4a6e;
+}
+
+/* Inline Desk-Locator inside Hero */
+.classroom-desk-locator-strip.is-hero-inline {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+  margin: 7px 0 0 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-left: none;
+  box-shadow: none;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-kicker {
+  color: #cbd5e1;
+  font-size: 0.67rem;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-btn,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-tb-pdf,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-wb-full {
+  background: rgba(15, 23, 42, 0.68);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  border-radius: 6px;
+  padding: 2px 7px;
+  font-size: 0.71rem;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-btn:hover,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-tb-pdf:hover,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-wb-full:hover {
+  background: rgba(30, 41, 59, 0.92);
+  border-color: rgba(186, 230, 253, 0.6);
+  color: #ffffff;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Compact Single-Row Launchpad Strip */
+body.hh-lesson-route-active .lesson-launchpad-container {
+  margin-bottom: 10px;
+}
+
+body.hh-lesson-route-active .lesson-launchpad-container .launchpad-bar {
+  padding: 4px 8px;
+  min-height: 40px;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group::-webkit-scrollbar {
+  display: none;
+}
+
+body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn {
+  padding: 5px 10px;
+  font-size: 0.79rem;
+  min-height: 32px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   4. BDA-Aligned Reading Canvas & Quiet Visual Hierarchy
+   ========================================================================== */
+:root:not([data-theme='space']):not([data-theme='desert']):not([data-theme='coral']) body.hh-lesson-route-active:not(.sen-mode) .lesson-content > .phase-card {
+  background: #faf9f6;
+  color: #1f2328;
+}
+
+body.hh-lesson-route-active .narrative-chunk .narrative-text,
+body.hh-lesson-route-active .narrative-chunk.standalone-narrative-chunk .narrative-text {
+  max-width: 65ch;
+  line-height: 1.6;
+}
+
+/* Keep Key Individual pills visibly distinct from dotted vocab underlines, yet calm */
+body.hh-lesson-route-active .key-individual-inline-link.dossier-chip-person {
+  background: rgba(37, 99, 235, 0.055);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #1e40af;
+}
+
+body.hh-lesson-route-active .key-individual-inline-link.dossier-chip-org {
+  background: rgba(13, 148, 136, 0.06);
+  border: 1px solid rgba(13, 148, 136, 0.22);
+  color: #0f766e;
+}
+
+/* Subordinated tertiary source tour / cross-archive / Catch-the-AI controls */
+.hh-source-tour-btn-v2 {
+  background: #ffffff !important;
+  color: #1e3a8a !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 999px !important;
+  padding: 5px 13px !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-source-tour-btn-v2:hover {
+  background: #f8fafc !important;
+  border-color: #93c5fd !important;
+}
+
+.hh-find-similar-btn-v2 {
+  background: transparent !important;
+  color: #0369a1 !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 999px !important;
+  padding: 4px 11px !important;
+  font-size: 0.74rem !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-find-similar-btn-v2:hover {
+  background: #f0f9ff !important;
+  border-color: #7dd3fc !important;
+}
+
+.hh-catch-ai-strip-v2 {
+  margin-top: 10px;
+  padding: 8px 12px !important;
+  background: #f8fafc !important;
+  border: 1px dashed #a78bfa !important;
+  border-radius: 9px !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hh-catch-ai-strip-v2 .hh-catch-ai-btn {
+  background: #ffffff !important;
+  color: #4c1d95 !important;
+  border: 1px solid #c4b5fd !important;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.hh-catch-ai-strip-v2 .hh-catch-ai-btn:hover {
+  background: #f5f3ff !important;
+}
+
+/* ==========================================================================
+   5. KS2 Minimum 44x44px Touch Targets
+   ========================================================================== */
+body.ks2-mode-active.hh-lesson-route-active .hh-bar-btn,
+body.ks2-mode-active.hh-lesson-route-active .hh-menu-item,
+body.ks2-mode-active.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn,
+body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-link {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* ==========================================================================
+   6. Mobile Stage Jump Strip, Hide-on-Scroll-Down & Compact Hero (<= 932.98px)
+   ========================================================================== */
+.hh-mobile-stage-strip {
+  display: none;
+}
+
+@media (max-width: 932.98px) {
+  .sticky-lesson-header.hh-lesson-bar-v2 {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px !important;
+    padding: 4px 10px 6px 10px !important;
+    min-height: 44px !important;
+    max-height: 48px !important;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left .sticky-lesson-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left .sticky-lesson-enquiry-count {
+    font-size: 0.74rem !important;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-stage-rail {
+    display: none !important;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-lbl-desktop {
+    display: none;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-lbl-mobile {
+    display: inline;
+  }
+
+  /* Avoid duplicate Aa button in .app-header on mobile lesson routes (keep wrapper visible for #display-access-popover) */
+  body.hh-lesson-route-active #btn-display-access {
+    display: none !important;
+  }
+
+  /* Fit all 4 Launchpad pills cleanly on 390px without clipping Visuals */
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-bar {
+    padding: 4px 6px;
+    gap: 4px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
+    gap: 4px;
+    flex: 1 1 auto;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn {
+    padding: 4px 8px;
+    font-size: 0.74rem;
+    gap: 4px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-actions-group:has(.launchpad-close-btn[style*='display: none']) {
+    display: none;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-unit-back {
+    display: inline-flex !important;
+    padding: 4px 8px;
+    font-size: 0.74rem;
+    min-height: 32px;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-btn {
+    padding: 4px 8px;
+    font-size: 0.76rem;
+    min-height: 32px;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-toggle {
+    display: none !important;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2.is-scroll-hidden:not(:focus-within),
+  .ocr-sticky-dock.is-scroll-hidden:not(:focus-within) {
+    transform: translateY(-115%);
+  }
+
+  body.hh-lesson-route-active #hh-mobile-bottom-nav {
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  body.hh-lesson-route-active.hh-mobile-chrome-hidden #hh-mobile-bottom-nav:not(:focus-within) {
+    transform: translateY(115%);
+  }
+
+  .hh-mobile-stage-strip {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 4px 2px 6px 2px;
+    margin: 0 0 8px 0;
+  }
+
+  .hh-mobile-stage-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hh-mobile-stage-strip .hh-stage-link {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-bottom-width: 2px;
+    padding: 4px 9px;
+    font-size: 0.74rem;
+    min-height: 30px;
+  }
+
+  [data-theme='space'] .hh-mobile-stage-strip .hh-stage-link,
+  body.dark-mode .hh-mobile-stage-strip .hh-stage-link {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+  }
+
+  [data-theme='space'] .hh-mobile-stage-strip .hh-stage-link.is-active,
+  [data-theme='space'] .hh-mobile-stage-strip .hh-stage-link.target-current,
+  [data-theme='space'] .hh-mobile-stage-strip .hh-stage-link[aria-current='true'],
+  body.dark-mode .hh-mobile-stage-strip .hh-stage-link.is-active,
+  body.dark-mode .hh-mobile-stage-strip .hh-stage-link.target-current,
+  body.dark-mode .hh-mobile-stage-strip .hh-stage-link[aria-current='true'] {
+    background: rgba(59, 130, 246, 0.25);
+    border-color: #60a5fa;
+    color: #93c5fd;
+  }
+
+  /* Compact Mobile Hero */
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split {
+    min-height: 0 !important;
+  }
+
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-media {
+    height: 136px !important;
+    min-height: 136px !important;
+    max-height: 145px !important;
+  }
+
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-content {
+    padding: 0.65rem 0.9rem !important;
+  }
+
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-content h2 {
+    font-size: 1.18rem !important;
+  }
+
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-enquiry-sub,
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-subtitle {
+    font-size: 0.82rem !important;
+    margin-top: 0.22rem !important;
+  }
+
+  body.hh-lesson-route-active .lesson-hero .classroom-desk-locator-strip.is-hero-inline {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.hh-lesson-route-active .sticky-lesson-header.hh-lesson-bar-v2 {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   7. OCR Ancient History Sticky Dock Alignment
+   ========================================================================== */
+body.hh-lesson-route-active .ocr-sticky-dock {
+  top: 0;
+  background: #ffffff;
+  backdrop-filter: none;
+  border-radius: 0 0 10px 10px;
+  padding: 6px 12px;
+  min-height: 44px;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='space'] body.hh-lesson-route-active .ocr-sticky-dock,
+body.dark-mode.hh-lesson-route-active .ocr-sticky-dock {
+  background: rgba(15, 23, 42, 0.96) !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+:root[data-theme='space'] .ocr-dock-btn,
+body.dark-mode .ocr-dock-btn {
+  background: #1e293b !important;
+  color: #fdba74 !important;
+  border-color: rgba(251, 146, 60, 0.45) !important;
+}
+
+:root[data-theme='space'] .ocr-dock-btn:hover,
+body.dark-mode .ocr-dock-btn:hover {
+  background: #334155 !important;
+  border-color: #fb923c !important;
+}
+
+:root[data-theme='space'] .ocr-dock-btn-primary,
+body.dark-mode .ocr-dock-btn-primary {
+  background: #c2410c !important;
+  color: #ffffff !important;
+  border-color: #ea580c !important;
+}
+
+:root[data-theme='space'] .ocr-beat-station,
+body.dark-mode .ocr-beat-station {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+:root[data-theme='space'] .ocr-beat-station h2,
+:root[data-theme='space'] .ocr-beat-station h3,
+:root[data-theme='space'] .ocr-beat-station h4,
+body.dark-mode .ocr-beat-station h2,
+body.dark-mode .ocr-beat-station h3,
+body.dark-mode .ocr-beat-station h4 {
+  color: #f8fafc !important;
+}
+
+:root[data-theme='space'] .ocr-beat-para,
+body.dark-mode .ocr-beat-para {
+  color: #e2e8f0 !important;
+}
+
+:root[data-theme='space'] .ocr-inline-term,
+body.dark-mode .ocr-inline-term {
+  color: #fde68a !important;
+  border-bottom-color: #fbbf24 !important;
+}
+
+:root[data-theme='space'] .ocr-para-pill,
+body.dark-mode .ocr-para-pill {
+  color: #fdba74 !important;
+}
+
+:root[data-theme='space'] .ocr-beat-station .btn-stage-spotlight,
+:root[data-theme='space'] .ocr-beat-station [data-action='open-stage-spotlight'],
+body.dark-mode .ocr-beat-station .btn-stage-spotlight,
+body.dark-mode .ocr-beat-station [data-action='open-stage-spotlight'] {
+  background: #0f172a !important;
+  color: #e2e8f0 !important;
+  border-color: #475569 !important;
+}
+
+/* ==========================================================================
+   8. WCAG 2.2 Technique C34: Un-stick Bars at 200%-400% Zoom / Short Viewports
+   ========================================================================== */
+@media (max-height: 500px) {
+  .sticky-lesson-header.hh-lesson-bar-v2,
+  body.hh-lesson-route-active .ocr-sticky-dock {
+    position: relative !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticky-lesson-header.hh-lesson-bar-v2,
+  body.hh-lesson-route-active .ocr-sticky-dock,
+  body.hh-lesson-route-active #hh-mobile-bottom-nav,
+  .sticky-lesson-header.hh-lesson-bar-v2 #progress-bar {
+    transition: none !important;
+  }
+}
+
+@media print {
+  .sticky-lesson-header.hh-lesson-bar-v2,
+  .hh-mobile-stage-strip,
+  .hh-lesson-menu-popover {
+    display: none !important;
+  }
+}

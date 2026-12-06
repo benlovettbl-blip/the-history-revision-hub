@@ -580,6 +580,7 @@ export function renderClassroomDeskLocatorHTML({
   currentIndex,
   isKs2 = false,
   isTrip = false,
+  inlineHero = false,
 }) {
   if (isTrip || !unitId || unitId === 'trip_ypres') return '';
   injectClassroomLocatorAndSpotlightStyles();
@@ -669,10 +670,10 @@ export function renderClassroomDeskLocatorHTML({
       : '';
 
   return `
-    <div class="classroom-desk-locator-strip no-print" role="region" aria-label="Classroom Desk Page Locator">
+    <div class="classroom-desk-locator-strip${inlineHero ? ' is-hero-inline' : ''} no-print" role="region" aria-label="Classroom Desk Page Locator">
       <span class="cdl-kicker">
-        <i class="fa-solid fa-compass" style="color: #0284c7;"></i>
-        <span>Open Desk Copies To:</span>
+        <i class="fa-solid fa-compass" style="color: ${inlineHero ? '#38bdf8' : '#0284c7'};"></i>
+        <span>${inlineHero ? 'Desk Copies:' : 'Open Desk Copies To:'}</span>
       </span>
       <div class="cdl-pills-row">
         ${tbHtml}

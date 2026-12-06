@@ -579,7 +579,7 @@ export function bindEvents() {
       .querySelectorAll('.nav-item, #mob-nav-home, #mob-nav-quizzing')
       .forEach((item) => {
         item.addEventListener('click', () => {
-          if (window.innerWidth <= 768) {
+          if (window.innerWidth < 933) {
             sidebar.classList.remove('mobile-open');
             overlay.classList.remove('active');
           }
