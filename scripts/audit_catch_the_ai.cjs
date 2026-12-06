@@ -64,7 +64,7 @@ for (const c of casesData.cases || []) {
     if (!Number.isNaN(li)) {
       lessonMap[`${c.unitId}::${li}`] = {
         id: c.id,
-        label: `${c.isSolemn ? 'Historical Claim Audit' : 'Catch the AI'}: ${c.title}`,
+        label: `Evidence Audit: ${c.title}`,
       };
     }
   }

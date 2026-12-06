@@ -495,8 +495,8 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       <div class="hh-cai-header-main">
         <div class="hh-cai-kicker-row">
           <span class="hh-cai-badge">
-            <i class="fa-solid ${isSolemn ? 'fa-scale-balanced' : 'fa-user-secret'}" aria-hidden="true"></i>
-            Research Lab · ${isSolemn ? 'Historical Claim Audit' : 'Catch the AI'}
+            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+            Research Lab · Evidence Audit
           </span>
           ${caseObj.unitLabel ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.unitLabel)}</span>` : ''}
           ${caseObj.examLink ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.examLink)}</span>` : ''}

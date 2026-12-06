@@ -181,7 +181,7 @@ export async function renderResearchLabsGallery(options = {}) {
 
                 <div class="hh-rlab-card-footer">
                   <span class="hh-rlab-card-meta">
-                    <i class="fa-solid ${isSolemn ? 'fa-scale-balanced' : 'fa-user-secret'}" aria-hidden="true"></i>
+                    <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
                     ${claimCount} Claims · ${sourceCount} Sources
                   </span>
                   <button
@@ -224,10 +224,10 @@ export async function renderResearchLabsGallery(options = {}) {
               </span>
             </div>
             <h1 id="hh-rlab-hero-title" class="hh-rlab-hero-title">
-              Catch the AI: Primary Source Fact-Check Labs
+              Evidence Audit
             </h1>
             <p class="hh-rlab-hero-sub">
-              Put AI-generated history on trial. Cross-check every claim against real archival evidence,
+              Put AI-generated history on trial against primary sources. Cross-check every claim against real archival evidence,
               catch <strong>Fact Slips</strong>, <strong>Too Sweeping</strong> generalisations, and
               <strong>Missing Voices</strong>, and cite the exact sources that prove your verdict.
             </p>

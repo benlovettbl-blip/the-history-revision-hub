@@ -32,638 +32,638 @@ export const CATCH_THE_AI_UNIT_IDS = [
 export const CATCH_THE_AI_LESSON_MAP = {
   "edexcel_medicine::4": {
     "id": "med_black_death_1348",
-    "label": "Catch the AI: Did Medieval People Only Pray During the Black Death?"
+    "label": "Evidence Audit: Did Medieval People Only Pray During the Black Death?"
   },
   "edexcel_medicine::9": {
     "id": "med_great_plague_1665",
-    "label": "Catch the AI: Did Renaissance Science Transform Plague Treatment in 1665?"
+    "label": "Evidence Audit: Did Renaissance Science Transform Plague Treatment in 1665?"
   },
   "edexcel_medicine::14": {
     "id": "med_cholera_snow_1854",
-    "label": "Catch the AI: Did Removing One Pump Handle Instantly End Cholera?"
+    "label": "Evidence Audit: Did Removing One Pump Handle Instantly End Cholera?"
   },
   "edexcel_medicine::18": {
     "id": "med_penicillin_1928_45",
-    "label": "Catch the AI: Did Alexander Fleming Mass-Produce Penicillin Alone?"
+    "label": "Evidence Audit: Did Alexander Fleming Mass-Produce Penicillin Alone?"
   },
   "weimar_nazi_germany::1": {
     "id": "weimar_early_challenges_1919_23",
-    "label": "Catch the AI: Was Weimar Only Threatened by the Far Left?"
+    "label": "Evidence Audit: Was Weimar Only Threatened by the Far Left?"
   },
   "weimar_nazi_germany::7": {
     "id": "weimar_hitler_chancellor_1933",
-    "label": "Catch the AI: Did Hitler Win an Outright Majority to Become Chancellor?"
+    "label": "Evidence Audit: Did Hitler Win an Outright Majority to Become Chancellor?"
   },
   "weimar_nazi_germany::11": {
     "id": "weimar_dictatorship_resistance_1933_39",
-    "label": "Catch the AI: Did Everyone Quietly Conform Under Nazi Rule?"
+    "label": "Evidence Audit: Did Everyone Quietly Conform Under Nazi Rule?"
   },
   "weimar_nazi_germany::8": {
     "id": "weimar_dictatorship_resistance_1933_39",
-    "label": "Catch the AI: Did Everyone Quietly Conform Under Nazi Rule?"
+    "label": "Evidence Audit: Did Everyone Quietly Conform Under Nazi Rule?"
   },
   "weimar_nazi_germany::15": {
     "id": "weimar_economy_persecution_1933_39",
-    "label": "Catch the AI: Was Life Under the Nazis an 'Economic Miracle' for Everyone?"
+    "label": "Evidence Audit: Was Life Under the Nazis an 'Economic Miracle' for Everyone?"
   },
   "weimar_nazi_germany::14": {
     "id": "weimar_economy_persecution_1933_39",
-    "label": "Catch the AI: Was Life Under the Nazis an 'Economic Miracle' for Everyone?"
+    "label": "Evidence Audit: Was Life Under the Nazis an 'Economic Miracle' for Everyone?"
   },
   "first_british_empire::1": {
     "id": "fbe_middle_passage_zong",
-    "label": "Catch the AI: Was the Transatlantic Slave Trade Just Business as Usual?"
+    "label": "Evidence Audit: Was the Transatlantic Slave Trade Just Business as Usual?"
   },
   "first_british_empire::2": {
     "id": "fbe_maroons_american_rev",
-    "label": "Catch the AI: Did Enslaved People Wait Passively for Freedom?"
+    "label": "Evidence Audit: Did Enslaved People Wait Passively for Freedom?"
   },
   "first_british_empire::4": {
     "id": "fbe_maroons_american_rev",
-    "label": "Catch the AI: Did Enslaved People Wait Passively for Freedom?"
+    "label": "Evidence Audit: Did Enslaved People Wait Passively for Freedom?"
   },
   "first_british_empire::5": {
     "id": "fbe_abolition_emancipation",
-    "label": "Catch the AI: Did William Wilberforce End Slavery Overnight in 1807?"
+    "label": "Evidence Audit: Did William Wilberforce End Slavery Overnight in 1807?"
   },
   "first_british_empire::6": {
     "id": "fbe_abolition_emancipation",
-    "label": "Catch the AI: Did William Wilberforce End Slavery Overnight in 1807?"
+    "label": "Evidence Audit: Did William Wilberforce End Slavery Overnight in 1807?"
   },
   "industrialisation_and_empire::1": {
     "id": "ind_factories_child_labour",
-    "label": "Catch the AI: Were Victorian Cotton Mills Fair and Safe for Children?"
+    "label": "Evidence Audit: Were Victorian Cotton Mills Fair and Safe for Children?"
   },
   "industrialisation_and_empire::2": {
     "id": "ind_slums_cholera_sewers",
-    "label": "Catch the AI: Did Industrial Cities Stay Clean While Britain Got Rich?"
+    "label": "Evidence Audit: Did Industrial Cities Stay Clean While Britain Got Rich?"
   },
   "industrialisation_and_empire::3": {
     "id": "ind_protest_vote",
-    "label": "Catch the AI: Did the 1832 Reform Act Give Ordinary Workers the Vote?"
+    "label": "Evidence Audit: Did the 1832 Reform Act Give Ordinary Workers the Vote?"
   },
   "industrialisation_and_empire::4": {
     "id": "ind_protest_vote",
-    "label": "Catch the AI: Did the 1832 Reform Act Give Ordinary Workers the Vote?"
+    "label": "Evidence Audit: Did the 1832 Reform Act Give Ordinary Workers the Vote?"
   },
   "the_shoah::1": {
     "id": "shoah_prewar_stripping_rights",
-    "label": "Historical Claim Audit: What Does the Evidence Show About Jewish Life Before and After 1933?"
+    "label": "Evidence Audit: What Does the Evidence Show About Jewish Life Before and After 1933?"
   },
   "the_shoah::0": {
     "id": "shoah_prewar_stripping_rights",
-    "label": "Historical Claim Audit: What Does the Evidence Show About Jewish Life Before and After 1933?"
+    "label": "Evidence Audit: What Does the Evidence Show About Jewish Life Before and After 1933?"
   },
   "the_shoah::4": {
     "id": "shoah_ghettos_resistance",
-    "label": "Historical Claim Audit: Did Victims of the Ghettos and Camps Never Resist?"
+    "label": "Evidence Audit: Did Victims of the Ghettos and Camps Never Resist?"
   },
   "the_shoah::2": {
     "id": "shoah_ghettos_resistance",
-    "label": "Historical Claim Audit: Did Victims of the Ghettos and Camps Never Resist?"
+    "label": "Evidence Audit: Did Victims of the Ghettos and Camps Never Resist?"
   },
   "the_shoah::5": {
     "id": "shoah_complicity_rescue_memory",
-    "label": "Historical Claim Audit: Were Only the SS Responsible — and Was Rescue Impossible?"
+    "label": "Evidence Audit: Were Only the SS Responsible — and Was Rescue Impossible?"
   },
   "the_shoah::6": {
     "id": "shoah_complicity_rescue_memory",
-    "label": "Historical Claim Audit: Were Only the SS Responsible — and Was Rescue Impossible?"
+    "label": "Evidence Audit: Were Only the SS Responsible — and Was Rescue Impossible?"
   },
   "water_and_sanitation::1": {
     "id": "ws_roman_medieval_health",
-    "label": "Catch the AI: Did Clean Water Engineering Completely Disappear in Medieval England?"
+    "label": "Evidence Audit: Did Clean Water Engineering Completely Disappear in Medieval England?"
   },
   "water_and_sanitation::0": {
     "id": "ws_roman_medieval_health",
-    "label": "Catch the AI: Did Clean Water Engineering Completely Disappear in Medieval England?"
+    "label": "Evidence Audit: Did Clean Water Engineering Completely Disappear in Medieval England?"
   },
   "water_and_sanitation::4": {
     "id": "ws_cholera_1875_act",
-    "label": "Catch the AI: Did John Snow's 1854 Map Immediately Clean Up Victorian Towns?"
+    "label": "Evidence Audit: Did John Snow's 1854 Map Immediately Clean Up Victorian Towns?"
   },
   "water_and_sanitation::3": {
     "id": "ws_cholera_1875_act",
-    "label": "Catch the AI: Did John Snow's 1854 Map Immediately Clean Up Victorian Towns?"
+    "label": "Evidence Audit: Did John Snow's 1854 Map Immediately Clean Up Victorian Towns?"
   },
   "second_british_empire::2": {
     "id": "sbe_india_weavers_1857",
-    "label": "Catch the AI: Was the 1857 Indian Rebellion Only About Rifle Cartridges?"
+    "label": "Evidence Audit: Was the 1857 Indian Rebellion Only About Rifle Cartridges?"
   },
   "second_british_empire::1": {
     "id": "sbe_india_weavers_1857",
-    "label": "Catch the AI: Was the 1857 Indian Rebellion Only About Rifle Cartridges?"
+    "label": "Evidence Audit: Was the 1857 Indian Rebellion Only About Rifle Cartridges?"
   },
   "second_british_empire::3": {
     "id": "sbe_scramble_extraction",
-    "label": "Catch the AI: Was the Late British Empire a 'Selfless Moral Mission'?"
+    "label": "Evidence Audit: Was the Late British Empire a 'Selfless Moral Mission'?"
   },
   "second_british_empire::4": {
     "id": "sbe_scramble_extraction",
-    "label": "Catch the AI: Was the Late British Empire a 'Selfless Moral Mission'?"
+    "label": "Evidence Audit: Was the Late British Empire a 'Selfless Moral Mission'?"
   },
   "great_war::2": {
     "id": "gw_rivalry_naval_race",
-    "label": "Catch the AI: Did Germany Overtake Britain in the Pre-1914 Naval Race?"
+    "label": "Evidence Audit: Did Germany Overtake Britain in the Pre-1914 Naval Race?"
   },
   "great_war::1": {
     "id": "gw_rivalry_naval_race",
-    "label": "Catch the AI: Did Germany Overtake Britain in the Pre-1914 Naval Race?"
+    "label": "Evidence Audit: Did Germany Overtake Britain in the Pre-1914 Naval Race?"
   },
   "great_war::4": {
     "id": "gw_july_crisis_1914",
-    "label": "Catch the AI: Do Historians Agree That One Nation Alone Plotted World War I?"
+    "label": "Evidence Audit: Do Historians Agree That One Nation Alone Plotted World War I?"
   },
   "great_war::5": {
     "id": "gw_july_crisis_1914",
-    "label": "Catch the AI: Do Historians Agree That One Nation Alone Plotted World War I?"
+    "label": "Evidence Audit: Do Historians Agree That One Nation Alone Plotted World War I?"
   },
   "great_war_part2::1": {
     "id": "gw2_somme_trenches",
-    "label": "Historical Claim Audit: Did High Command's Plan Match Reality on the First Day of the Somme?"
+    "label": "Evidence Audit: Did High Command's Plan Match Reality on the First Day of the Somme?"
   },
   "great_war_part2::0": {
     "id": "gw2_somme_trenches",
-    "label": "Historical Claim Audit: Did High Command's Plan Match Reality on the First Day of the Somme?"
+    "label": "Evidence Audit: Did High Command's Plan Match Reality on the First Day of the Somme?"
   },
   "great_war_part2::2": {
     "id": "gw2_empire_home_front",
-    "label": "Historical Claim Audit: Who Really Sustained the British War Effort (1914–1918)?"
+    "label": "Evidence Audit: Who Really Sustained the British War Effort (1914–1918)?"
   },
   "great_war_part2::3": {
     "id": "gw2_empire_home_front",
-    "label": "Historical Claim Audit: Who Really Sustained the British War Effort (1914–1918)?"
+    "label": "Evidence Audit: Who Really Sustained the British War Effort (1914–1918)?"
   },
   "cold_war::3": {
     "id": "cw_berlin_cuba_brinkmanship",
-    "label": "Catch the AI: How Close Did Berlin & Cuba Bring the World to Nuclear War?"
+    "label": "Evidence Audit: How Close Did Berlin & Cuba Bring the World to Nuclear War?"
   },
   "cold_war::2": {
     "id": "cw_berlin_cuba_brinkmanship",
-    "label": "Catch the AI: How Close Did Berlin & Cuba Bring the World to Nuclear War?"
+    "label": "Evidence Audit: How Close Did Berlin & Cuba Bring the World to Nuclear War?"
   },
   "cold_war::5": {
     "id": "cw_hot_wars_berlin_wall",
-    "label": "Catch the AI: Was the Cold War Really 'Cold' — and When Did the Berlin Wall Begin?"
+    "label": "Evidence Audit: Was the Cold War Really 'Cold' — and When Did the Berlin Wall Begin?"
   },
   "cold_war::4": {
     "id": "cw_hot_wars_berlin_wall",
-    "label": "Catch the AI: Was the Cold War Really 'Cold' — and When Did the Berlin Wall Begin?"
+    "label": "Evidence Audit: Was the Cold War Really 'Cold' — and When Did the Berlin Wall Begin?"
   },
   "cold_war::6": {
     "id": "cw_hot_wars_berlin_wall",
-    "label": "Catch the AI: Was the Cold War Really 'Cold' — and When Did the Berlin Wall Begin?"
+    "label": "Evidence Audit: Was the Cold War Really 'Cold' — and When Did the Berlin Wall Begin?"
   },
   "post_war_britain::1": {
     "id": "pwb_suffrage_welfare_nhs",
-    "label": "Catch the AI: Did 1918 Give All Women Equal Votes — and How Was the NHS Born?"
+    "label": "Evidence Audit: Did 1918 Give All Women Equal Votes — and How Was the NHS Born?"
   },
   "post_war_britain::0": {
     "id": "pwb_suffrage_welfare_nhs",
-    "label": "Catch the AI: Did 1918 Give All Women Equal Votes — and How Was the NHS Born?"
+    "label": "Evidence Audit: Did 1918 Give All Women Equal Votes — and How Was the NHS Born?"
   },
   "post_war_britain::3": {
     "id": "pwb_windrush_bristol_boycott",
-    "label": "Catch the AI: Did the 1948 Nationality Act Guarantee Equal Treatment in Britain?"
+    "label": "Evidence Audit: Did the 1948 Nationality Act Guarantee Equal Treatment in Britain?"
   },
   "post_war_britain::2": {
     "id": "pwb_windrush_bristol_boycott",
-    "label": "Catch the AI: Did the 1948 Nationality Act Guarantee Equal Treatment in Britain?"
+    "label": "Evidence Audit: Did the 1948 Nationality Act Guarantee Equal Treatment in Britain?"
   },
   "medieval_england::1": {
     "id": "me_norman_conquest_control",
-    "label": "Catch the AI: How Did William the Conqueror Really Control England After 1066?"
+    "label": "Evidence Audit: How Did William the Conqueror Really Control England After 1066?"
   },
   "medieval_england::0": {
     "id": "me_norman_conquest_control",
-    "label": "Catch the AI: How Did William the Conqueror Really Control England After 1066?"
+    "label": "Evidence Audit: How Did William the Conqueror Really Control England After 1066?"
   },
   "medieval_england::4": {
     "id": "me_magna_carta_peasants_revolt",
-    "label": "Catch the AI: Did Magna Carta End Civil War — and Were 1381 Rebels Mindless?"
+    "label": "Evidence Audit: Did Magna Carta End Civil War — and Were 1381 Rebels Mindless?"
   },
   "medieval_england::3": {
     "id": "me_magna_carta_peasants_revolt",
-    "label": "Catch the AI: Did Magna Carta End Civil War — and Were 1381 Rebels Mindless?"
+    "label": "Evidence Audit: Did Magna Carta End Civil War — and Were 1381 Rebels Mindless?"
   },
   "australia::0": {
     "id": "aus_terra_nullius_pemulwuy",
-    "label": "Catch the AI: Was Australia Really 'Empty Land' When Britain Claimed It?"
+    "label": "Evidence Audit: Was Australia Really 'Empty Land' When Britain Claimed It?"
   },
   "australia::2": {
     "id": "aus_terra_nullius_pemulwuy",
-    "label": "Catch the AI: Was Australia Really 'Empty Land' When Britain Claimed It?"
+    "label": "Evidence Audit: Was Australia Really 'Empty Land' When Britain Claimed It?"
   },
   "australia::3": {
     "id": "aus_frontier_wars_1938",
-    "label": "Historical Claim Audit: Did British Proclamations Deliver Equal Justice on the Australian Frontier?"
+    "label": "Evidence Audit: Did British Proclamations Deliver Equal Justice on the Australian Frontier?"
   },
   "australia::4": {
     "id": "aus_frontier_wars_1938",
-    "label": "Historical Claim Audit: Did British Proclamations Deliver Equal Justice on the Australian Frontier?"
+    "label": "Evidence Audit: Did British Proclamations Deliver Equal Justice on the Australian Frontier?"
   },
   "eee::1": {
     "id": "eee_kt1_religious_settlement",
-    "label": "Catch the AI: Did Elizabeth's 1559 Religious Settlement Instantly Unite England?"
+    "label": "Evidence Audit: Did Elizabeth's 1559 Religious Settlement Instantly Unite England?"
   },
   "eee::2": {
     "id": "eee_kt1_religious_settlement",
-    "label": "Catch the AI: Did Elizabeth's 1559 Religious Settlement Instantly Unite England?"
+    "label": "Evidence Audit: Did Elizabeth's 1559 Religious Settlement Instantly Unite England?"
   },
   "eee::7": {
     "id": "eee_kt2_plots_armada_1588",
-    "label": "Catch the AI: Were English Fireships the Only Reason the 1588 Armada Failed?"
+    "label": "Evidence Audit: Were English Fireships the Only Reason the 1588 Armada Failed?"
   },
   "eee::4": {
     "id": "eee_kt2_plots_armada_1588",
-    "label": "Catch the AI: Were English Fireships the Only Reason the 1588 Armada Failed?"
+    "label": "Evidence Audit: Were English Fireships the Only Reason the 1588 Armada Failed?"
   },
   "eee::6": {
     "id": "eee_kt2_plots_armada_1588",
-    "label": "Catch the AI: Were English Fireships the Only Reason the 1588 Armada Failed?"
+    "label": "Evidence Audit: Were English Fireships the Only Reason the 1588 Armada Failed?"
   },
   "eee::9": {
     "id": "eee_kt3_poverty_vagabondage",
-    "label": "Catch the AI: Did Elizabethans Treat Every Poor Person as a Criminal Vagabond?"
+    "label": "Evidence Audit: Did Elizabethans Treat Every Poor Person as a Criminal Vagabond?"
   },
   "cme_new::2": {
     "id": "cme_kt1_mandate_1948_suez",
-    "label": "Historical Claim Audit: Did 1947–48 Mean the Same Experience for Israelis and Palestinians?"
+    "label": "Evidence Audit: Did 1947–48 Mean the Same Experience for Israelis and Palestinians?"
   },
   "cme_new::1": {
     "id": "cme_kt1_mandate_1948_suez",
-    "label": "Historical Claim Audit: Did 1947–48 Mean the Same Experience for Israelis and Palestinians?"
+    "label": "Evidence Audit: Did 1947–48 Mean the Same Experience for Israelis and Palestinians?"
   },
   "cme_new::3": {
     "id": "cme_kt1_mandate_1948_suez",
-    "label": "Historical Claim Audit: Did 1947–48 Mean the Same Experience for Israelis and Palestinians?"
+    "label": "Evidence Audit: Did 1947–48 Mean the Same Experience for Israelis and Palestinians?"
   },
   "cme_new::6": {
     "id": "cme_kt2_1967_res242_1973",
-    "label": "Historical Claim Audit: Did UN Resolution 242 Resolve the 1967 Borders and Prevent War in 1973?"
+    "label": "Evidence Audit: Did UN Resolution 242 Resolve the 1967 Borders and Prevent War in 1973?"
   },
   "cme_new::5": {
     "id": "cme_kt2_1967_res242_1973",
-    "label": "Historical Claim Audit: Did UN Resolution 242 Resolve the 1967 Borders and Prevent War in 1973?"
+    "label": "Evidence Audit: Did UN Resolution 242 Resolve the 1967 Borders and Prevent War in 1973?"
   },
   "cme_new::8": {
     "id": "cme_kt2_1967_res242_1973",
-    "label": "Historical Claim Audit: Did UN Resolution 242 Resolve the 1967 Borders and Prevent War in 1973?"
+    "label": "Evidence Audit: Did UN Resolution 242 Resolve the 1967 Borders and Prevent War in 1973?"
   },
   "cme_new::11": {
     "id": "cme_kt3_camp_david_intifada_oslo",
-    "label": "Historical Claim Audit: Did Camp David and Oslo Win Universal Support Across the Region?"
+    "label": "Evidence Audit: Did Camp David and Oslo Win Universal Support Across the Region?"
   },
   "cme_new::9": {
     "id": "cme_kt3_camp_david_intifada_oslo",
-    "label": "Historical Claim Audit: Did Camp David and Oslo Win Universal Support Across the Region?"
+    "label": "Evidence Audit: Did Camp David and Oslo Win Universal Support Across the Region?"
   },
   "cme_new::12": {
     "id": "cme_kt3_camp_david_intifada_oslo",
-    "label": "Historical Claim Audit: Did Camp David and Oslo Win Universal Support Across the Region?"
+    "label": "Evidence Audit: Did Camp David and Oslo Win Universal Support Across the Region?"
   },
   "gcse_cold_war::1": {
     "id": "gcw_kt1_origins_hungary_1956",
-    "label": "Catch the AI: Were Early Cold War Suspicions One-Sided — and When Did the Warsaw Pact Form?"
+    "label": "Evidence Audit: Were Early Cold War Suspicions One-Sided — and When Did the Warsaw Pact Form?"
   },
   "gcse_cold_war::2": {
     "id": "gcw_kt1_origins_hungary_1956",
-    "label": "Catch the AI: Were Early Cold War Suspicions One-Sided — and When Did the Warsaw Pact Form?"
+    "label": "Evidence Audit: Were Early Cold War Suspicions One-Sided — and When Did the Warsaw Pact Form?"
   },
   "gcse_cold_war::3": {
     "id": "gcw_kt1_origins_hungary_1956",
-    "label": "Catch the AI: Were Early Cold War Suspicions One-Sided — and When Did the Warsaw Pact Form?"
+    "label": "Evidence Audit: Were Early Cold War Suspicions One-Sided — and When Did the Warsaw Pact Form?"
   },
   "gcse_cold_war::7": {
     "id": "gcw_kt2_berlin_cuba_prague",
-    "label": "Catch the AI: Did Every Communist Party Back the 1968 Invasion — and What Did Brezhnev Claim?"
+    "label": "Evidence Audit: Did Every Communist Party Back the 1968 Invasion — and What Did Brezhnev Claim?"
   },
   "gcse_cold_war::4": {
     "id": "gcw_kt2_berlin_cuba_prague",
-    "label": "Catch the AI: Did Every Communist Party Back the 1968 Invasion — and What Did Brezhnev Claim?"
+    "label": "Evidence Audit: Did Every Communist Party Back the 1968 Invasion — and What Did Brezhnev Claim?"
   },
   "gcse_cold_war::5": {
     "id": "gcw_kt2_berlin_cuba_prague",
-    "label": "Catch the AI: Did Every Communist Party Back the 1968 Invasion — and What Did Brezhnev Claim?"
+    "label": "Evidence Audit: Did Every Communist Party Back the 1968 Invasion — and What Did Brezhnev Claim?"
   },
   "gcse_cold_war::10": {
     "id": "gcw_kt3_detente_gorbachev_1991",
-    "label": "Catch the AI: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
+    "label": "Evidence Audit: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
   },
   "gcse_cold_war::8": {
     "id": "gcw_kt3_detente_gorbachev_1991",
-    "label": "Catch the AI: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
+    "label": "Evidence Audit: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
   },
   "gcse_cold_war::9": {
     "id": "gcw_kt3_detente_gorbachev_1991",
-    "label": "Catch the AI: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
+    "label": "Evidence Audit: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
   },
   "gcse_cold_war::11": {
     "id": "gcw_kt3_detente_gorbachev_1991",
-    "label": "Catch the AI: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
+    "label": "Evidence Audit: Did Détente Flow Uninterrupted Until 1991 — and What Replaced the Brezhnev Doctrine?"
   },
   "usa::2": {
     "id": "usa_kt1_brown_montgomery_1954_57",
-    "label": "Catch the AI: Did Brown v. Topeka Alone Desegregate the American South?"
+    "label": "Evidence Audit: Did Brown v. Topeka Alone Desegregate the American South?"
   },
   "usa::1": {
     "id": "usa_kt1_brown_montgomery_1954_57",
-    "label": "Catch the AI: Did Brown v. Topeka Alone Desegregate the American South?"
+    "label": "Evidence Audit: Did Brown v. Topeka Alone Desegregate the American South?"
   },
   "usa::6": {
     "id": "usa_kt2_selma_black_power_1963_68",
-    "label": "Catch the AI: Did the 1964 and 1965 Acts End Racial Inequality and Unite the Movement?"
+    "label": "Evidence Audit: Did the 1964 and 1965 Acts End Racial Inequality and Unite the Movement?"
   },
   "usa::5": {
     "id": "usa_kt2_selma_black_power_1963_68",
-    "label": "Catch the AI: Did the 1964 and 1965 Acts End Racial Inequality and Unite the Movement?"
+    "label": "Evidence Audit: Did the 1964 and 1965 Acts End Racial Inequality and Unite the Movement?"
   },
   "usa::7": {
     "id": "usa_kt2_selma_black_power_1963_68",
-    "label": "Catch the AI: Did the 1964 and 1965 Acts End Racial Inequality and Unite the Movement?"
+    "label": "Evidence Audit: Did the 1964 and 1965 Acts End Racial Inequality and Unite the Movement?"
   },
   "usa::12": {
     "id": "usa_kt3_kt4_vietnam_opposition",
-    "label": "Historical Claim Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
+    "label": "Evidence Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
   },
   "usa::9": {
     "id": "usa_kt3_kt4_vietnam_opposition",
-    "label": "Historical Claim Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
+    "label": "Evidence Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
   },
   "usa::11": {
     "id": "usa_kt3_kt4_vietnam_opposition",
-    "label": "Historical Claim Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
+    "label": "Evidence Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
   },
   "usa::13": {
     "id": "usa_kt3_kt4_vietnam_opposition",
-    "label": "Historical Claim Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
+    "label": "Evidence Audit: Was Gulf of Tonkin Certain — and Did Most Americans Back Student Protesters?"
   },
   "crime_punishment::7": {
     "id": "cp_kt1_kt2_norman_witchcraft",
-    "label": "Catch the AI: Did Norman Justice End Trial by Ordeal — and Did Everyone Back Witch-Hunts?"
+    "label": "Evidence Audit: Did Norman Justice End Trial by Ordeal — and Did Everyone Back Witch-Hunts?"
   },
   "crime_punishment::1": {
     "id": "cp_kt1_kt2_norman_witchcraft",
-    "label": "Catch the AI: Did Norman Justice End Trial by Ordeal — and Did Everyone Back Witch-Hunts?"
+    "label": "Evidence Audit: Did Norman Justice End Trial by Ordeal — and Did Everyone Back Witch-Hunts?"
   },
   "crime_punishment::3": {
     "id": "cp_kt1_kt2_norman_witchcraft",
-    "label": "Catch the AI: Did Norman Justice End Trial by Ordeal — and Did Everyone Back Witch-Hunts?"
+    "label": "Evidence Audit: Did Norman Justice End Trial by Ordeal — and Did Everyone Back Witch-Hunts?"
   },
   "crime_punishment::10": {
     "id": "cp_kt3_tolpuddle_peel_pentonville",
-    "label": "Catch the AI: Did Victorian Reforms Create Humane Prisons and Crush Workers' Unions?"
+    "label": "Evidence Audit: Did Victorian Reforms Create Humane Prisons and Crush Workers' Unions?"
   },
   "crime_punishment::9": {
     "id": "cp_kt3_tolpuddle_peel_pentonville",
-    "label": "Catch the AI: Did Victorian Reforms Create Humane Prisons and Crush Workers' Unions?"
+    "label": "Evidence Audit: Did Victorian Reforms Create Humane Prisons and Crush Workers' Unions?"
   },
   "crime_punishment::11": {
     "id": "cp_kt3_tolpuddle_peel_pentonville",
-    "label": "Catch the AI: Did Victorian Reforms Create Humane Prisons and Crush Workers' Unions?"
+    "label": "Evidence Audit: Did Victorian Reforms Create Humane Prisons and Crush Workers' Unions?"
   },
   "crime_punishment::16": {
     "id": "cp_kt4_bentley_whitechapel",
-    "label": "Historical Claim Audit: Why Did Whitechapel Defy Police — and Why Was Hanging Abolished?"
+    "label": "Evidence Audit: Why Did Whitechapel Defy Police — and Why Was Hanging Abolished?"
   },
   "crime_punishment::15": {
     "id": "cp_kt4_bentley_whitechapel",
-    "label": "Historical Claim Audit: Why Did Whitechapel Defy Police — and Why Was Hanging Abolished?"
+    "label": "Evidence Audit: Why Did Whitechapel Defy Police — and Why Was Hanging Abolished?"
   },
   "crime_punishment::18": {
     "id": "cp_kt4_bentley_whitechapel",
-    "label": "Historical Claim Audit: Why Did Whitechapel Defy Police — and Why Was Hanging Abolished?"
+    "label": "Evidence Audit: Why Did Whitechapel Defy Police — and Why Was Hanging Abolished?"
   },
   "migrants_britain::4": {
     "id": "mig_kt1_kt2_medieval_tudor",
-    "label": "Catch the AI: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
+    "label": "Evidence Audit: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
   },
   "migrants_britain::2": {
     "id": "mig_kt1_kt2_medieval_tudor",
-    "label": "Catch the AI: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
+    "label": "Evidence Audit: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
   },
   "migrants_britain::6": {
     "id": "mig_kt1_kt2_medieval_tudor",
-    "label": "Catch the AI: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
+    "label": "Evidence Audit: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
   },
   "migrants_britain::7": {
     "id": "mig_kt1_kt2_medieval_tudor",
-    "label": "Catch the AI: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
+    "label": "Evidence Audit: Were Migrants Always Welcomed — or Always Rejected — Before 1700?"
   },
   "migrants_britain::15": {
     "id": "mig_kt3_kt4_empire_leicester",
-    "label": "Catch the AI: Did Britain's Imperial Past Mean Equal Welcome for Migrants (1848–1974)?"
+    "label": "Evidence Audit: Did Britain's Imperial Past Mean Equal Welcome for Migrants (1848–1974)?"
   },
   "migrants_britain::9": {
     "id": "mig_kt3_kt4_empire_leicester",
-    "label": "Catch the AI: Did Britain's Imperial Past Mean Equal Welcome for Migrants (1848–1974)?"
+    "label": "Evidence Audit: Did Britain's Imperial Past Mean Equal Welcome for Migrants (1848–1974)?"
   },
   "migrants_britain::12": {
     "id": "mig_kt3_kt4_empire_leicester",
-    "label": "Catch the AI: Did Britain's Imperial Past Mean Equal Welcome for Migrants (1848–1974)?"
+    "label": "Evidence Audit: Did Britain's Imperial Past Mean Equal Welcome for Migrants (1848–1974)?"
   },
   "migrants_britain::19": {
     "id": "mig_kt5_notting_hill",
-    "label": "Catch the AI: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
+    "label": "Evidence Audit: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
   },
   "migrants_britain::16": {
     "id": "mig_kt5_notting_hill",
-    "label": "Catch the AI: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
+    "label": "Evidence Audit: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
   },
   "migrants_britain::17": {
     "id": "mig_kt5_notting_hill",
-    "label": "Catch the AI: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
+    "label": "Evidence Audit: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
   },
   "migrants_britain::18": {
     "id": "mig_kt5_notting_hill",
-    "label": "Catch the AI: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
+    "label": "Evidence Audit: How Did Notting Hill's Caribbean Community Respond to Racism (1958–70)?"
   },
   "american_west::4": {
     "id": "aw_kt1_kt2_settlement_homestead",
-    "label": "Catch the AI: Did Western Posters Tell the Real Story of Plains Migration and Treaties?"
+    "label": "Evidence Audit: Did Western Posters Tell the Real Story of Plains Migration and Treaties?"
   },
   "american_west::1": {
     "id": "aw_kt1_kt2_settlement_homestead",
-    "label": "Catch the AI: Did Western Posters Tell the Real Story of Plains Migration and Treaties?"
+    "label": "Evidence Audit: Did Western Posters Tell the Real Story of Plains Migration and Treaties?"
   },
   "american_west::3": {
     "id": "aw_kt1_kt2_settlement_homestead",
-    "label": "Catch the AI: Did Western Posters Tell the Real Story of Plains Migration and Treaties?"
+    "label": "Evidence Audit: Did Western Posters Tell the Real Story of Plains Migration and Treaties?"
   },
   "american_west::10": {
     "id": "aw_kt2_kt3_plains_wars_wounded_knee",
-    "label": "Historical Claim Audit: Was the 1890 Ghost Dance a War Plot — and Were Frontier Clashes Fair Fights?"
+    "label": "Evidence Audit: Was the 1890 Ghost Dance a War Plot — and Were Frontier Clashes Fair Fights?"
   },
   "american_west::7": {
     "id": "aw_kt2_kt3_plains_wars_wounded_knee",
-    "label": "Historical Claim Audit: Was the 1890 Ghost Dance a War Plot — and Were Frontier Clashes Fair Fights?"
+    "label": "Evidence Audit: Was the 1890 Ghost Dance a War Plot — and Were Frontier Clashes Fair Fights?"
   },
   "american_west::11": {
     "id": "aw_kt3_buffalo_dawes_boarding",
-    "label": "Historical Claim Audit: Did Federal Assimilation Policies Benefit Indigenous Peoples After 1871?"
+    "label": "Evidence Audit: Did Federal Assimilation Policies Benefit Indigenous Peoples After 1871?"
   },
   "american_west::8": {
     "id": "aw_kt3_buffalo_dawes_boarding",
-    "label": "Historical Claim Audit: Did Federal Assimilation Policies Benefit Indigenous Peoples After 1871?"
+    "label": "Evidence Audit: Did Federal Assimilation Policies Benefit Indigenous Peoples After 1871?"
   },
   "anglo_saxon_norman::3": {
     "id": "asn_kt1_1066_succession_hastings",
-    "label": "Catch the AI: Did William Hold an Unchallenged Claim — and Was Hastings Won by Luck Alone?"
+    "label": "Evidence Audit: Did William Hold an Unchallenged Claim — and Was Hastings Won by Luck Alone?"
   },
   "anglo_saxon_norman::1": {
     "id": "asn_kt1_1066_succession_hastings",
-    "label": "Catch the AI: Did William Hold an Unchallenged Claim — and Was Hastings Won by Luck Alone?"
+    "label": "Evidence Audit: Did William Hold an Unchallenged Claim — and Was Hastings Won by Luck Alone?"
   },
   "anglo_saxon_norman::2": {
     "id": "asn_kt1_1066_succession_hastings",
-    "label": "Catch the AI: Did William Hold an Unchallenged Claim — and Was Hastings Won by Luck Alone?"
+    "label": "Evidence Audit: Did William Hold an Unchallenged Claim — and Was Hastings Won by Luck Alone?"
   },
   "anglo_saxon_norman::6": {
     "id": "asn_kt2_resistance_harrying_1075",
-    "label": "Catch the AI: Did English Resistance End in 1066 — and Was the 1075 Revolt Purely English?"
+    "label": "Evidence Audit: Did English Resistance End in 1066 — and Was the 1075 Revolt Purely English?"
   },
   "anglo_saxon_norman::5": {
     "id": "asn_kt2_resistance_harrying_1075",
-    "label": "Catch the AI: Did English Resistance End in 1066 — and Was the 1075 Revolt Purely English?"
+    "label": "Evidence Audit: Did English Resistance End in 1066 — and Was the 1075 Revolt Purely English?"
   },
   "anglo_saxon_norman::7": {
     "id": "asn_kt2_resistance_harrying_1075",
-    "label": "Catch the AI: Did English Resistance End in 1066 — and Was the 1075 Revolt Purely English?"
+    "label": "Evidence Audit: Did English Resistance End in 1066 — and Was the 1075 Revolt Purely English?"
   },
   "anglo_saxon_norman::10": {
     "id": "asn_kt3_feudalism_church_domesday",
-    "label": "Catch the AI: Did Norman Rule Preserve Anglo-Saxon Freedoms and Bow to the Pope?"
+    "label": "Evidence Audit: Did Norman Rule Preserve Anglo-Saxon Freedoms and Bow to the Pope?"
   },
   "anglo_saxon_norman::8": {
     "id": "asn_kt3_feudalism_church_domesday",
-    "label": "Catch the AI: Did Norman Rule Preserve Anglo-Saxon Freedoms and Bow to the Pope?"
+    "label": "Evidence Audit: Did Norman Rule Preserve Anglo-Saxon Freedoms and Bow to the Pope?"
   },
   "anglo_saxon_norman::9": {
     "id": "asn_kt3_feudalism_church_domesday",
-    "label": "Catch the AI: Did Norman Rule Preserve Anglo-Saxon Freedoms and Bow to the Pope?"
+    "label": "Evidence Audit: Did Norman Rule Preserve Anglo-Saxon Freedoms and Bow to the Pope?"
   },
   "henry_viii_ministers::3": {
     "id": "h8_kt1_wolsey_amicable_annulment",
-    "label": "Catch the AI: Was Cardinal Wolsey Only Hated by Nobles — and Did London Back the Divorce?"
+    "label": "Evidence Audit: Was Cardinal Wolsey Only Hated by Nobles — and Did London Back the Divorce?"
   },
   "henry_viii_ministers::1": {
     "id": "h8_kt1_wolsey_amicable_annulment",
-    "label": "Catch the AI: Was Cardinal Wolsey Only Hated by Nobles — and Did London Back the Divorce?"
+    "label": "Evidence Audit: Was Cardinal Wolsey Only Hated by Nobles — and Did London Back the Divorce?"
   },
   "henry_viii_ministers::2": {
     "id": "h8_kt1_wolsey_amicable_annulment",
-    "label": "Catch the AI: Was Cardinal Wolsey Only Hated by Nobles — and Did London Back the Divorce?"
+    "label": "Evidence Audit: Was Cardinal Wolsey Only Hated by Nobles — and Did London Back the Divorce?"
   },
   "henry_viii_ministers::7": {
     "id": "h8_kt2_cromwell_reforms_fall",
-    "label": "Catch the AI: Did Cromwell's Reforms Make Him Unassailable — and Win Instant Popular Joy?"
+    "label": "Evidence Audit: Did Cromwell's Reforms Make Him Unassailable — and Win Instant Popular Joy?"
   },
   "henry_viii_ministers::4": {
     "id": "h8_kt2_cromwell_reforms_fall",
-    "label": "Catch the AI: Did Cromwell's Reforms Make Him Unassailable — and Win Instant Popular Joy?"
+    "label": "Evidence Audit: Did Cromwell's Reforms Make Him Unassailable — and Win Instant Popular Joy?"
   },
   "henry_viii_ministers::6": {
     "id": "h8_kt2_cromwell_reforms_fall",
-    "label": "Catch the AI: Did Cromwell's Reforms Make Him Unassailable — and Win Instant Popular Joy?"
+    "label": "Evidence Audit: Did Cromwell's Reforms Make Him Unassailable — and Win Instant Popular Joy?"
   },
   "henry_viii_ministers::11": {
     "id": "h8_kt3_supremacy_dissolution_pilgrimage",
-    "label": "Catch the AI: Were Monasteries Truly Corrupt — and Was the Pilgrimage of Grace Only About Religion?"
+    "label": "Evidence Audit: Were Monasteries Truly Corrupt — and Was the Pilgrimage of Grace Only About Religion?"
   },
   "henry_viii_ministers::8": {
     "id": "h8_kt3_supremacy_dissolution_pilgrimage",
-    "label": "Catch the AI: Were Monasteries Truly Corrupt — and Was the Pilgrimage of Grace Only About Religion?"
+    "label": "Evidence Audit: Were Monasteries Truly Corrupt — and Was the Pilgrimage of Grace Only About Religion?"
   },
   "henry_viii_ministers::10": {
     "id": "h8_kt3_supremacy_dissolution_pilgrimage",
-    "label": "Catch the AI: Were Monasteries Truly Corrupt — and Was the Pilgrimage of Grace Only About Religion?"
+    "label": "Evidence Audit: Were Monasteries Truly Corrupt — and Was the Pilgrimage of Grace Only About Religion?"
   },
   "monarchy_religion_power::1": {
     "id": "mrp_tudor_reformation_middle_way",
-    "label": "Catch the AI: Did Tudor Religious Changes Bring Peace and Satisfy Everyone?"
+    "label": "Evidence Audit: Did Tudor Religious Changes Bring Peace and Satisfy Everyone?"
   },
   "monarchy_religion_power::0": {
     "id": "mrp_tudor_reformation_middle_way",
-    "label": "Catch the AI: Did Tudor Religious Changes Bring Peace and Satisfy Everyone?"
+    "label": "Evidence Audit: Did Tudor Religious Changes Bring Peace and Satisfy Everyone?"
   },
   "monarchy_religion_power::3": {
     "id": "mrp_civil_war_regicide_bill_of_rights",
-    "label": "Catch the AI: How Did Power Shift From Divine Right Kings to Parliament (1610–1689)?"
+    "label": "Evidence Audit: How Did Power Shift From Divine Right Kings to Parliament (1610–1689)?"
   },
   "monarchy_religion_power::4": {
     "id": "mrp_civil_war_regicide_bill_of_rights",
-    "label": "Catch the AI: How Did Power Shift From Divine Right Kings to Parliament (1610–1689)?"
+    "label": "Evidence Audit: How Did Power Shift From Divine Right Kings to Parliament (1610–1689)?"
   },
   "aqa_cold_war::1": {
     "id": "aqacw_iron_curtain_tito_1948",
-    "label": "Catch the AI: Did Moscow Control Every Communist State Equally Behind the Iron Curtain?"
+    "label": "Evidence Audit: Did Moscow Control Every Communist State Equally Behind the Iron Curtain?"
   },
   "aqa_cold_war::0": {
     "id": "aqacw_iron_curtain_tito_1948",
-    "label": "Catch the AI: Did Moscow Control Every Communist State Equally Behind the Iron Curtain?"
+    "label": "Evidence Audit: Did Moscow Control Every Communist State Equally Behind the Iron Curtain?"
   },
   "aqa_cold_war::4": {
     "id": "aqacw_china_korea_war_1950",
-    "label": "Historical Claim Audit: Did the Korean War Spare Ordinary Civilians Amid Superpower Strategy?"
+    "label": "Evidence Audit: Did the Korean War Spare Ordinary Civilians Amid Superpower Strategy?"
   },
   "aqa_cold_war::7": {
     "id": "aqacw_hungary_u2_1956_1960",
-    "label": "Historical Claim Audit: Did Khrushchev’s ‘Thaw’ Mean Genuine Freedom for Eastern Europe or Summit Trust?"
+    "label": "Evidence Audit: Did Khrushchev’s ‘Thaw’ Mean Genuine Freedom for Eastern Europe or Summit Trust?"
   },
   "aqa_cold_war::10": {
     "id": "aqacw_prague_dissidents_salt1_1968_72",
-    "label": "Historical Claim Audit: Did SALT I Détente End Soviet Repression or Silence Resistance?"
+    "label": "Evidence Audit: Did SALT I Détente End Soviet Repression or Silence Resistance?"
   },
   "aqa_cold_war::11": {
     "id": "aqacw_prague_dissidents_salt1_1968_72",
-    "label": "Historical Claim Audit: Did SALT I Détente End Soviet Repression or Silence Resistance?"
+    "label": "Evidence Audit: Did SALT I Détente End Soviet Repression or Silence Resistance?"
   },
   "aqa_america_opportunity::0": {
     "id": "aqa_america_l1_boom_inequality",
-    "label": "Catch the AI: Did Everyone Share Equally in the 1920s Economic ‘Boom’?"
+    "label": "Evidence Audit: Did Everyone Share Equally in the 1920s Economic ‘Boom’?"
   },
   "aqa_america_opportunity::3": {
     "id": "aqa_america_l4_divided_society",
-    "label": "Historical Claim Audit: Did 1920s America Keep an Open Door of Equal Rights?"
+    "label": "Evidence Audit: Did 1920s America Keep an Open Door of Equal Rights?"
   },
   "aqa_america_opportunity::6": {
     "id": "aqa_america_l7_new_deal_opposition",
-    "label": "Historical Claim Audit: Did the New Deal Benefit All Americans Without Opposition?"
+    "label": "Evidence Audit: Did the New Deal Benefit All Americans Without Opposition?"
   },
   "aqa_america_opportunity::9": {
     "id": "aqa_america_l10_civil_rights",
-    "label": "Historical Claim Audit: Did Supreme Court Rulings Integrate the South Without Grassroots Protest?"
+    "label": "Evidence Audit: Did Supreme Court Rulings Integrate the South Without Grassroots Protest?"
   },
   "aqa_norman_england::0": {
     "id": "aqa_norman_l01_claimants",
-    "label": "Catch the AI: Did Duke William Have the Only Lawful Claim to the English Throne in 1066?"
+    "label": "Evidence Audit: Did Duke William Have the Only Lawful Claim to the English Throne in 1066?"
   },
   "aqa_norman_england::2": {
     "id": "aqa_norman_l03_harrying",
-    "label": "Historical Claim Audit: Did Castle Building Alone End Northern and Fenland Resistance?"
+    "label": "Evidence Audit: Did Castle Building Alone End Northern and Fenland Resistance?"
   },
   "aqa_norman_england::5": {
     "id": "aqa_norman_l06_domesday_forest",
-    "label": "Catch the AI: Were Domesday Book and Forest Law Popular Measures Accepted Calmly by English Subjects?"
+    "label": "Evidence Audit: Were Domesday Book and Forest Law Popular Measures Accepted Calmly by English Subjects?"
   },
   "aqa_norman_england::10": {
     "id": "aqa_norman_l11_crown_papacy",
-    "label": "Catch the AI: Did Norman Kings Yield Easily to Papal Supremacy Over English Bishops?"
+    "label": "Evidence Audit: Did Norman Kings Yield Easily to Papal Supremacy Over English Bishops?"
   },
   "russia_soviet_union::1": {
     "id": "rsu_february_revolution_1917",
-    "label": "Catch the AI: Did Revolutionary Party Leaders Plan and Control the February Revolution?"
+    "label": "Evidence Audit: Did Revolutionary Party Leaders Plan and Control the February Revolution?"
   },
   "russia_soviet_union::6": {
     "id": "rsu_war_communism_kronstadt_1921",
-    "label": "Catch the AI: Were Only Foreign White Enemies Challenging Bolshevik Rule in 1921?"
+    "label": "Evidence Audit: Were Only Foreign White Enemies Challenging Bolshevik Rule in 1921?"
   },
   "russia_soviet_union::9": {
     "id": "rsu_great_terror_gulag_1930s",
-    "label": "Catch the AI: Did Stalin’s Purges Only Affect High-Ranking Politicians in Moscow Courtrooms?"
+    "label": "Evidence Audit: Did Stalin’s Purges Only Affect High-Ranking Politicians in Moscow Courtrooms?"
   },
   "russia_soviet_union::12": {
     "id": "rsu_collectivisation_famine_1932",
-    "label": "Catch the AI: Did Collectivisation Modernise Soviet Villages Smoothly Without Mass Suffering?"
+    "label": "Evidence Audit: Did Collectivisation Modernise Soviet Villages Smoothly Without Mass Suffering?"
   }
 };

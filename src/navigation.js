@@ -1358,6 +1358,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'research-labs' ||
     rawView === 'research_labs' ||
     rawView === 'research-lab' ||
+    rawView === 'evidence-audit' ||
+    rawView === 'evidence_audit' ||
     rawView === 'catch-the-ai'
   ) {
     viewName = 'research-labs';
@@ -2262,7 +2264,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else if (viewName === 'escape-rooms') {
         document.title = ESCAPE_ROOMS_GALLERY_SEO.seoTitle;
       } else if (viewName === 'research-labs') {
-        document.title = 'Research Labs — Catch the AI | The History Revision Hub';
+        document.title = 'Research Labs — Evidence Audit | The History Revision Hub';
       } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
         document.title = unitTitleClean
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`

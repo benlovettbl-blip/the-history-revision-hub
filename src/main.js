@@ -769,6 +769,8 @@ const bootHistoryHubApp = async () => {
       normView === 'research-labs' ||
       normView === 'research_labs' ||
       normView === 'research-lab' ||
+      normView === 'evidence-audit' ||
+      normView === 'evidence_audit' ||
       normView === 'catch-the-ai'
     ) {
       normView = 'research-labs';
