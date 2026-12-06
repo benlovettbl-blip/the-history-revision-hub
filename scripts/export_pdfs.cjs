@@ -308,5 +308,19 @@ function getFileHash(filePath) {
     }
   }
 
+  // Auto-sync standalone 1-lesson worksheet PDFs whenever workbooks are regenerated
+  if (generatedCount > 0) {
+    try {
+      const { execSync } = require('child_process');
+      const sliceTarget = unitArg === 'all' ? '--all' : unitArg;
+      execSync(`node scripts/sync_all_lesson_worksheets.cjs ${sliceTarget}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.warn('⚠️ Notice: Could not auto-sync per-lesson worksheet PDFs:', err.message);
+    }
+  }
+
   console.log(`PDF generation complete! Generated ${generatedCount} new PDFs.`);
 })();

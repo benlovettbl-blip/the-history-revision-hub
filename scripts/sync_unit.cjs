@@ -711,6 +711,16 @@ async function runSync(preferDataJs = false) {
       }
 
       console.log(`✅ Pupil workbooks and PDFs exported and verified in public/pdfs/.`);
+
+      // Auto-sync standalone 1-lesson worksheet PDFs from the updated workbook(s)
+      const lessonSliceScript = path.join(ROOT_DIR, 'scripts', 'sync_all_lesson_worksheets.cjs');
+      if (fs.existsSync(lessonSliceScript)) {
+        console.log(`\n📄 Auto-slicing standalone 1-lesson worksheet PDFs for [${unitId}]...`);
+        execSync(`node scripts/sync_all_lesson_worksheets.cjs ${unitId}`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
     } catch (err) {
       console.error(`❌ PDF export failed:`, err.message);
       return false;

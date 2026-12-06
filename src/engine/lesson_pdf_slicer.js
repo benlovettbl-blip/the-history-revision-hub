@@ -57,6 +57,14 @@ function matchWorkbookEditionPdf(wb, bookletLabel) {
     ['modern', (e) => String(e.id || '').toLowerCase().includes('modern')],
     ['western front', (e) => String(e.id || '').toLowerCase().includes('western_front')],
     ['notting hill', (e) => String(e.id || '').toLowerCase().includes('notting_hill')],
+    ['london', (e) => String(e.id || '').toLowerCase().includes('london')],
+    [
+      'historic environment',
+      (e) => {
+        const id = String(e.id || '').toLowerCase();
+        return id.startsWith('he_') || id.includes('historic');
+      },
+    ],
     [
       'whitechapel',
       (e) => {
