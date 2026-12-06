@@ -2791,6 +2791,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
         'weimar_nazi_germany',
         'usa',
         'russia_soviet_union',
+        'warfare_british_society',
         'warfare_through_time',
         'richard_and_john',
       ].includes(unitId) ||

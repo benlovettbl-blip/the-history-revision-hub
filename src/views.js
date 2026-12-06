@@ -14,6 +14,7 @@ import {
 } from './storage.js';
 import {
   renderMobileHomeHeroHTML,
+  buildDashboardChromeParts,
   getPinnedUnits,
   isShowAllCoursesEnabled,
   recordLastVisitedLesson,
@@ -70,7 +71,7 @@ export function getUnits({ includeHidden = false } = {}) {
 export function renderDashboard() {
   const container = document.getElementById('main-content');
   const contentArea = document.getElementById('content-area');
-  if (contentArea) contentArea.style.paddingTop = '1.75rem';
+  if (contentArea) contentArea.style.paddingTop = '0.9rem';
 
   const units = getUnits();
   const dashParams = new URLSearchParams(window.location.search || '');
@@ -79,11 +80,13 @@ export function renderDashboard() {
     (dashParams.get('locked') === 'true' ||
       dashParams.get('mode') === 'pupil' ||
       dashParams.get('safeguard') === 'true');
-  const mobileHeroHtml = !isLockedKs2Dash ? renderMobileHomeHeroHTML(units) : '';
+  const pinnedList = getPinnedUnits();
+  const pinnedSet = new Set(pinnedList);
   const pinnedFocusClass =
-    !isLockedKs2Dash && getPinnedUnits().length > 0 && !isShowAllCoursesEnabled()
+    !isLockedKs2Dash && pinnedList.length > 0 && !isShowAllCoursesEnabled()
       ? 'hh-pinned-only-mode'
       : '';
+  const parts = buildDashboardChromeParts(units, { isLockedKs2: isLockedKs2Dash });
 
   let savedPassport = null;
   try {
@@ -94,28 +97,40 @@ export function renderDashboard() {
     ? `${savedPassport.callsign} • ${savedPassport.yearGroup || ''}`
     : '';
 
-  const termChallengeStripHtml = isRankingsBannerEnabledForSchool()
-    ? `
-      <div class="hh-term-challenge-strip no-print" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #f59e0b; border-radius: 12px; padding: 9px 14px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.14);">
-        <div style="display: flex; align-items: center; gap: 10px; flex: 1 1 320px; min-width: 0;">
-          <span style="font-size: 1.35rem; flex-shrink: 0;">🍫</span>
-          <div style="font-size: 0.8rem; line-height: 1.35; color: #78350f;">
-            ${
-              hasPassportClaimed
-                ? `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${passportLabel}</strong> &mdash; earn Academic points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`
-                : `<strong style="color: #92400e;">End-of-Term Challenge:</strong> <strong>1.</strong> Pick your Historical Callsign &amp; 4-digit PIN &nbsp;&bull;&nbsp; <strong>2.</strong> Earn points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> &nbsp;&bull;&nbsp; <strong>3.</strong> Hold <strong>#1</strong> on the last day of term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong>!`
-            }
-          </div>
+  let isChallengeDismissed = false;
+  try {
+    isChallengeDismissed = localStorage.getItem('hh_term_challenge_dismissed_v1') === '1';
+  } catch (_) {}
+
+  const termChallengeRailHtml =
+    isRankingsBannerEnabledForSchool() && !isLockedKs2Dash && !isChallengeDismissed
+      ? `
+      <div class="hh-rail-card hh-rail-challenge no-print" id="hh-rail-term-challenge">
+        <div class="hh-rail-card-head">
+          <span class="hh-rail-eyebrow">
+            <i class="fa-solid fa-trophy" style="color:#d97706;"></i>
+            <span>End-of-Term Challenge</span>
+          </span>
+          <button type="button" id="hh-dismiss-term-challenge" class="hh-rail-dismiss-btn" aria-label="Hide End-of-Term Challenge" title="Hide this card">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
         </div>
-        <button type="button" onclick="window.switchView ? window.switchView('rankings') : (window.openSchoolRankingsModal && window.openSchoolRankingsModal());" style="background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%); color: #ffffff; border: none; border-radius: 999px; padding: 7px 14px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; box-shadow: 0 2px 6px rgba(234, 88, 12, 0.3);">
+        <p class="hh-rail-challenge-copy">
+          ${
+            hasPassportClaimed
+              ? `Playing as <strong>${passportLabel}</strong> &mdash; earn points via Quizzing, Rapid Blitz &amp; Siege Defense to hold <strong>#1</strong> by term end.`
+              : `Pick a Historical Callsign, earn points via <strong>Quizzing</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong>, and hold <strong>#1</strong> to win a <strong>Large Chocolate Bar</strong>.`
+          }
+        </p>
+        <button type="button" class="hh-rail-challenge-cta" onclick="window.switchView ? window.switchView('rankings') : (window.openSchoolRankingsModal && window.openSchoolRankingsModal());">
           <i class="fa-solid fa-trophy"></i>
           <span>${hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
         </button>
       </div>
   `
-    : '';
+      : '';
 
-  const pinnedUnitsCount = getPinnedUnits().length;
+  const pinnedUnitsCount = pinnedList.length;
   const passportYearGroup = String(savedPassport?.yearGroup || '').toUpperCase();
   const passportStageLabel = /^Y[3-6]$/.test(passportYearGroup)
     ? 'KS2'
@@ -128,14 +143,11 @@ export function renderDashboard() {
   const unpinnedPassportPromptHtml =
     hasPassportClaimed && pinnedUnitsCount === 0 && !isLockedKs2Dash
       ? `
-      <div class="hh-unpinned-passport-cta no-print" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%); border: 1.5px solid #60a5fa; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1);">
-        <div style="display: flex; align-items: center; gap: 10px; flex: 1 1 320px; min-width: 0;">
-          <span style="font-size: 1.25rem; flex-shrink: 0;">📌</span>
-          <div style="font-size: 0.82rem; line-height: 1.35; color: #1e3a8a;">
-            <strong>Step 2 for ${passportLabel}:</strong> Pick your exact <strong>${passportStageLabel}</strong> courses once so your hub opens straight to your lessons every time.
-          </div>
-        </div>
-        <button type="button" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal({ onCompleteAction: 'dashboard' })" style="background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); color: #ffffff; border: none; border-radius: 999px; padding: 7px 15px; font-size: 0.79rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28);">
+      <div class="hh-unpinned-passport-cta hh-unpinned-passport-inline no-print">
+        <span class="hh-unpinned-msg">
+          <strong>📌 Step 2 for ${passportLabel}:</strong> Pin your exact <strong>${passportStageLabel}</strong> courses once for 1-tap access.
+        </span>
+        <button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal({ onCompleteAction: 'dashboard' })">
           <i class="fa-solid fa-thumbtack"></i>
           <span>Pick My Courses</span>
         </button>
@@ -152,7 +164,7 @@ export function renderDashboard() {
     !isLockedKs2Dash &&
     (Array.isArray(activeSchoolCfg?.enabledUnits) || activeSchoolSlug !== 'default')
       ? `
-      <div class="hh-school-portal-banner no-print" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:11px;padding:8px 14px;margin-bottom:14px;font-size:0.8rem;color:#065f46;">
+      <div class="hh-school-portal-banner no-print" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:11px;padding:8px 14px;margin-bottom:12px;font-size:0.8rem;color:#065f46;">
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <i class="fa-solid fa-school" style="color:#059669;"></i>
           <strong>${String(activeSchoolCfg?.schoolName || 'School Portal').replace(/</g, '&lt;')}</strong>
@@ -169,40 +181,6 @@ export function renderDashboard() {
       </div>
     `
       : '';
-
-  let html = `
-    <div class="homepage-dashboard-container ${pinnedFocusClass}" style="max-width: 1240px; margin: 0 auto; padding: 0 20px 60px 20px;">
-      ${mobileHeroHtml}
-      ${schoolBannerHtml}
-      ${termChallengeStripHtml}
-      ${unpinnedPassportPromptHtml}
-      
-      <!-- Single-Row Curriculum Filter Bar (Replaces competing stage + jump + sub-filter bars) -->
-      <div class="homepage-nav-toolbar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; background: var(--bg-card, #ffffff); border: 1.5px solid var(--border-glass, #e2e8f0); border-radius: 12px; padding: 8px 14px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-        <div class="unified-course-filter-group" style="display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap;">
-          <button type="button" class="course-filter-pill active" data-filter="all" style="background: #0f172a; color: #ffffff; border: 1px solid #0f172a; border-radius: 7px; padding: 5px 11px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">All Courses</button>
-          <button type="button" class="course-filter-pill" data-filter="ks2" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS2</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3 All</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3-early" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Medieval &amp; Tudors</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3-empire" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Empire &amp; Industry</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3-modern" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Modern World</button>
-          <button type="button" class="course-filter-pill" data-filter="gcse" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel GCSE</button>
-          <button type="button" class="course-filter-pill" data-filter="aqa-gcse" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">AQA GCSE</button>
-          <button type="button" class="course-filter-pill" data-filter="ocr-ancient" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">OCR GCSE</button>
-        </div>
-        <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-          <button type="button" onclick="window.switchView && window.switchView('mock-exams', null, false, { preservePupilTab: true })" style="background: #eef2ff; color: #3730a3; border: 1px solid #a5b4fc; border-radius: 7px; padding: 5px 11px; font-size: 0.75rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open Year 11 GCSE Paper Blueprint, Quick Questions, Grade 9 Answers & Interactive Spec Mind Map">
-            <i class="fa-solid fa-graduation-cap"></i>
-            <span>GCSE Exam &amp; Spec Hub</span>
-          </button>
-          <button type="button" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" style="background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; border-radius: 7px; padding: 5px 11px; font-size: 0.75rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Pin your exact courses or generate a Teacher Class Setup QR link">
-            <i class="fa-solid fa-thumbtack"></i>
-            <span>My Courses / QR</span>
-          </button>
-        </div>
-      </div>
-      <div id="homepage-gallery-spotlight-root"></div>
-  `;
 
   // Key Stage 2 Grouping (7 British Chronological/Thematic/Local Units + 5 World/Ancient Civilisation Units = 12-Unit Symmetrical Grid)
   const ks2Order = [
@@ -355,6 +333,63 @@ export function renderDashboard() {
     .filter((u) => ocrAncientOrder.includes(u.id))
     .sort((a, b) => ocrAncientOrder.indexOf(a.id) - ocrAncientOrder.indexOf(b.id));
 
+  const ks2Count = ks2Units.length;
+  const ks3Count = ks3Units.length;
+  const gcseTotalCount = gcseUnits.length + aqaGcseUnits.length + ocrAncientUnits.length;
+  const allCount = units.length;
+  const initialKs2Calm = isLockedKs2Dash || parts.isKs2OnlyPinned;
+
+  const filterBarHtml = `
+    <div class="homepage-nav-toolbar hh-filter-bar no-print">
+      <div class="hh-filter-tier1" role="tablist" aria-label="Filter courses by Key Stage">
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="all" data-filter="all" aria-selected="true" tabindex="0">
+          <span class="lbl-desk">All Courses</span><span class="lbl-mob">All</span> <span class="hh-tab-cnt">${allCount}</span>
+        </button>
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks2" data-filter="ks2" aria-selected="false" tabindex="-1">
+          <span class="lbl-desk">Primary &middot; KS2</span><span class="lbl-mob">KS2</span> <span class="hh-tab-cnt">${ks2Count}</span>
+        </button>
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks3" data-filter="ks3" aria-selected="false" tabindex="-1">
+          <span class="lbl-desk">Secondary &middot; KS3</span><span class="lbl-mob">KS3</span> <span class="hh-tab-cnt">${ks3Count}</span>
+        </button>
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="gcse-all" data-filter="gcse-all" aria-selected="false" tabindex="-1">
+          <span class="lbl-desk">GCSE</span><span class="lbl-mob">GCSE</span> <span class="hh-tab-cnt">${gcseTotalCount}</span>
+        </button>
+      </div>
+      <div class="hh-filter-tier2" id="hh-filter-tier2" hidden>
+        <div class="hh-tier2-group" id="hh-tier2-ks3" role="group" aria-label="Filter KS3 by era" hidden>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ks3">All KS3</button>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ks3-early">Medieval &amp; Tudors</button>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ks3-empire">Empire &amp; Industry</button>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ks3-modern">Modern World</button>
+        </div>
+        <div class="hh-tier2-group hh-tier2-gcse" id="hh-tier2-gcse" role="group" aria-label="Filter GCSE by exam board" hidden>
+          <div class="hh-tier2-pills">
+            <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="gcse-all">All GCSE</button>
+            <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="gcse">Edexcel 1HI0</button>
+            <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="aqa-gcse">AQA 8145</button>
+            <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ocr-ancient">OCR J198 Ancient</button>
+          </div>
+          <button type="button" class="hh-gcse-hub-link" onclick="window.switchView && window.switchView('mock-exams', null, false, { preservePupilTab: true })" title="Open Year 11 GCSE Paper Blueprint, Quick Questions, Grade 9 Answers &amp; Spec Mind Map">
+            <span>Open GCSE Exam Hub</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  let html = `
+    <div class="homepage-dashboard-container ${pinnedFocusClass} ${parts.isReturning ? 'hh-dash-returning' : 'hh-dash-cold'} ${initialKs2Calm ? 'hh-dash-ks2-calm' : ''}">
+      ${schoolBannerHtml}
+      <div class="hh-dash-layout">
+        <div class="hh-dash-main">
+          ${!isLockedKs2Dash ? parts.utilityStripHtml : ''}
+          ${unpinnedPassportPromptHtml}
+          ${!isLockedKs2Dash ? parts.resumeStripHtml : ''}
+          ${!isLockedKs2Dash ? parts.pinnedShelfHtml : ''}
+          ${filterBarHtml}
+  `;
+
   const renderUnitCard = (unit, index, meta) => {
     const isUnlocked = true;
     const rawTitle = unit.title || unit.id;
@@ -458,27 +493,44 @@ export function renderDashboard() {
       `
       : `<div class="module-card-img" style="position: relative; height: 130px; background: var(--primary); margin: -12px -12px 10px -12px;">${trailerBadgeHtml}</div>`;
 
+    const isPinned = pinnedSet.has(unit.id);
+    const pinBtnHtml = !isLockedKs2Dash
+      ? `<button
+          type="button"
+          class="hh-card-pin-btn ${isPinned ? 'is-pinned' : ''}"
+          data-action="toggle-unit-pin"
+          data-pin-unit="${unit.id}"
+          aria-pressed="${isPinned ? 'true' : 'false'}"
+          aria-label="${isPinned ? `Unpin ${displayTitle}` : `Pin ${displayTitle} to My Courses`}"
+          title="${isPinned ? 'Pinned to My Courses (click to remove)' : 'Pin to My Courses'}"
+          onclick="event.stopPropagation(); event.preventDefault(); window.hhToggleUnitPin && window.hhToggleUnitPin('${unit.id}');"
+        >
+          <i class="fa-solid fa-thumbtack"></i>
+        </button>`
+      : '';
+
     return `
       <div class="module-card ${isUnlocked ? '' : 'locked'}" data-year="${meta.year || ''}" data-era="${meta.eraGroup || ''}" data-paper="${meta.paper || ''}" data-stage="${meta.stage}" style="animation-delay: ${index * 0.04}s; cursor: pointer; position: relative; ${cardTopBorder}" data-action="launch-subapp" data-unit="${unit.id}">
-        <span style="position: absolute; top: 7px; left: 7px; z-index: 10; background: ${cardBadgeBg}; color: #ffffff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.25); backdrop-filter: blur(4px);">
+        <span class="module-card-corner-badge" style="position: absolute; top: 7px; left: 7px; z-index: 10; background: ${cardBadgeBg}; color: #ffffff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.25); backdrop-filter: blur(4px);">
           ${badgeText}
         </span>
+        ${pinBtnHtml}
         ${cardImgHtml}
-        <div style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column;">
+        <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
           <div style="flex-grow: 1; min-width: 0;">
+            <span class="hh-card-inline-stage-tag" style="background: ${cardBadgeBg};">${badgeText}</span>
             <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: 'Playfair Display', serif; min-height: 2.5em;" title="${displayTitle}">${displayTitle}</h4>
             <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="${displayEnquiry}">"${displayEnquiry}"</p>
           </div>
-        </div>
-        
-        <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
-          <span style="color: var(--text-muted, #64748b); font-size: 0.72rem; font-weight: 600;">
-            ${(unit.lessons && unit.lessons.length) ? `${unit.lessons.length} Lessons` : 'Enquiry Unit'}
-          </span>
-          <span class="module-launch-link" style="font-weight: 700; color: ${launchColor}; display: inline-flex; align-items: center; gap: 4px; font-size: 0.75rem;">
-            <span>Explore</span>
-            <i class="fa-solid fa-arrow-right" style="font-size: 0.66rem;"></i>
-          </span>
+          <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
+            <span style="color: var(--text-muted, #64748b); font-size: 0.72rem; font-weight: 600;">
+              ${(unit.lessons && unit.lessons.length) ? `${unit.lessons.length} Lessons` : 'Enquiry Unit'}
+            </span>
+            <span class="module-launch-link" style="font-weight: 700; color: ${launchColor}; display: inline-flex; align-items: center; gap: 4px; font-size: 0.75rem;">
+              <span>Explore</span>
+              <i class="fa-solid fa-arrow-right" style="font-size: 0.66rem;"></i>
+            </span>
+          </div>
         </div>
       </div>
     `;
@@ -734,7 +786,18 @@ export function renderDashboard() {
   `;
   }
 
-  html += `</div>`;
+  html += `
+        </div>
+        <aside class="hh-dash-rail no-print" aria-label="Study Tools &amp; Daily Spotlight">
+          ${!isLockedKs2Dash ? parts.progressRailCardHtml : ''}
+          <div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>
+          ${!isLockedKs2Dash ? parts.quickWarmupsRailCardHtml : ''}
+          ${termChallengeRailHtml}
+          ${!isLockedKs2Dash ? parts.installScreenful2CardHtml : ''}
+        </aside>
+      </div>
+    </div>
+  `;
   container.innerHTML = html;
 
   const showAllBtn = container.querySelector('#hh-toggle-staff-show-all');
@@ -747,7 +810,17 @@ export function renderDashboard() {
     });
   }
 
-  // Dynamically hide empty filter pills & GCSE Exam Hub button when units are filtered out for this school
+  const dismissChallengeBtn = container.querySelector('#hh-dismiss-term-challenge');
+  if (dismissChallengeBtn) {
+    dismissChallengeBtn.addEventListener('click', () => {
+      try {
+        localStorage.setItem('hh_term_challenge_dismissed_v1', '1');
+      } catch (_) {}
+      container.querySelector('#hh-rail-term-challenge')?.remove();
+    });
+  }
+
+  // Dynamically hide empty filter pills & GCSE Exam Hub link when units are filtered out for this school
   const hasKs2Any = ks2Units.length > 0;
   const hasKs3Any = ks3Units.length > 0;
   const hasKs3Early = ks3Units.some((u) => ks3Meta[u.id]?.eraGroup === 'ks3-early');
@@ -756,12 +829,14 @@ export function renderDashboard() {
   const hasEdexcelGcse = gcseUnits.length > 0;
   const hasAqaGcse = aqaGcseUnits.length > 0;
   const hasOcrGcse = ocrAncientUnits.length > 0;
+  const hasAnyGcse = hasEdexcelGcse || hasAqaGcse || hasOcrGcse;
   const pillAvailability = {
     ks2: hasKs2Any,
     ks3: hasKs3Any,
     'ks3-early': hasKs3Early,
     'ks3-empire': hasKs3Empire,
     'ks3-modern': hasKs3Modern,
+    'gcse-all': hasAnyGcse,
     gcse: hasEdexcelGcse,
     'aqa-gcse': hasAqaGcse,
     'ocr-ancient': hasOcrGcse,
@@ -772,9 +847,9 @@ export function renderDashboard() {
       pill.style.display = pillAvailability[key] ? '' : 'none';
     }
   });
-  const gcseHubBtn = container.querySelector('button[onclick*="mock-exams"]');
-  if (gcseHubBtn && !hasEdexcelGcse && !hasAqaGcse && !hasOcrGcse) {
-    gcseHubBtn.style.display = 'none';
+  const gcseHubLink = container.querySelector('.hh-gcse-hub-link');
+  if (gcseHubLink && !hasAnyGcse) {
+    gcseHubLink.style.display = 'none';
   }
 
   const stripRoot = document.getElementById('masterpiece-starter-strip-root');
@@ -784,25 +859,40 @@ export function renderDashboard() {
     });
   }
 
-  const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
-  if (gallerySpotRoot) {
+  let lastGalleryKs2State = null;
+  const hydrateGallerySpotlight = (ks2OnlyFlag) => {
+    const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
+    if (!gallerySpotRoot) return;
+    if (lastGalleryKs2State === Boolean(ks2OnlyFlag) && gallerySpotRoot.childElementCount > 0) {
+      return;
+    }
+    lastGalleryKs2State = Boolean(ks2OnlyFlag);
     import('./masterpiece_studio.js').then(
       ({ getHomepageGallerySpotlightHtml, attachHomepageGallerySpotlightEvents }) => {
         if (!document.body.contains(gallerySpotRoot)) return;
-        gallerySpotRoot.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only: isLockedKs2Dash });
+        gallerySpotRoot.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only: Boolean(ks2OnlyFlag) });
         attachHomepageGallerySpotlightEvents(gallerySpotRoot);
-      }
+      },
     );
-  }
+  };
+  hydrateGallerySpotlight(initialKs2Calm);
 
-  // Attach Stage Filter interactivity
-  attachDashboardStageFilter(container);
+  // Attach Two-Tier Stage Filter interactivity + KS2 Safeguarding
+  attachDashboardStageFilter(container, {
+    isKs2OnlyPinned: parts.isKs2OnlyPinned,
+    onKs2ModeChange: hydrateGallerySpotlight,
+  });
 }
 
-function attachDashboardStageFilter(container) {
+function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2ModeChange = null } = {}) {
   if (!container) return;
   const filterBtns = container.querySelectorAll('.course-filter-pill');
   if (!filterBtns.length) return;
+  const tier1List = container.querySelector('.hh-filter-tier1');
+  const tier1Tabs = Array.from(container.querySelectorAll('.hh-filter-tab'));
+  const tier2Wrap = container.querySelector('#hh-filter-tier2');
+  const tier2Ks3 = container.querySelector('#hh-tier2-ks3');
+  const tier2Gcse = container.querySelector('#hh-tier2-gcse');
 
   const urlParams = new URLSearchParams(window.location.search);
   const portalParam = (urlParams.get('portal') || '').toLowerCase();
@@ -834,16 +924,48 @@ function attachDashboardStageFilter(container) {
   const ks3Cards = container.querySelectorAll('.ks3-modules-grid .module-card');
   const gcseCards = container.querySelectorAll('.gcse-modules-grid .module-card');
 
-  const applyUnifiedFilter = (mode) => {
-    filterBtns.forEach((b) => {
-      const isAct = b.dataset.filter === mode;
-      b.classList.toggle('active', isAct);
-      b.style.background = isAct ? '#0f172a' : '#f8fafc';
-      b.style.color = isAct ? '#ffffff' : '#475569';
-      b.style.borderColor = isAct ? '#0f172a' : '#e2e8f0';
+  const resolveTier1ForMode = (mode) => {
+    if (mode === 'ks2') return 'ks2';
+    if (mode === 'ks3' || mode.startsWith('ks3-') || mode.startsWith('y')) return 'ks3';
+    if (
+      mode === 'gcse-all' ||
+      mode === 'gcse' ||
+      mode === 'aqa-gcse' ||
+      mode === 'ocr-ancient' ||
+      mode === 'p1' ||
+      mode === 'p2' ||
+      mode === 'p3'
+    ) {
+      return 'gcse-all';
+    }
+    return 'all';
+  };
+
+  const applyUnifiedFilter = (mode, { persist = true } = {}) => {
+    const legacyMap = { y7: 'ks3-early', y8: 'ks3-empire', y9: 'ks3-modern' };
+    const normalizedMode = legacyMap[mode] || mode || 'all';
+    const activeTier1 = resolveTier1ForMode(normalizedMode);
+
+    tier1Tabs.forEach((t) => {
+      const isAct = t.dataset.tier1 === activeTier1;
+      t.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      t.tabIndex = isAct ? 0 : -1;
+      t.classList.toggle('active', isAct);
     });
 
-    if (mode === 'all') {
+    container.querySelectorAll('.hh-filter-subpill').forEach((sp) => {
+      sp.classList.toggle('active', sp.dataset.filter === normalizedMode);
+    });
+
+    if (tier2Wrap && tier2Ks3 && tier2Gcse) {
+      const showKs3Sub = activeTier1 === 'ks3';
+      const showGcseSub = activeTier1 === 'gcse-all';
+      tier2Ks3.hidden = !showKs3Sub;
+      tier2Gcse.hidden = !showGcseSub;
+      tier2Wrap.hidden = !(showKs3Sub || showGcseSub);
+    }
+
+    if (normalizedMode === 'all') {
       ks2Blocks.forEach((el) => (el.style.display = ''));
       ks3Blocks.forEach((el) => (el.style.display = ''));
       gcseBlocks.forEach((el) => (el.style.display = ''));
@@ -851,35 +973,37 @@ function attachDashboardStageFilter(container) {
       ocrBlocks.forEach((el) => (el.style.display = ''));
       ks3Cards.forEach((c) => (c.style.display = ''));
       gcseCards.forEach((c) => (c.style.display = ''));
-    } else if (mode === 'aqa-gcse') {
+    } else if (normalizedMode === 'gcse-all') {
+      ks2Blocks.forEach((el) => (el.style.display = 'none'));
+      ks3Blocks.forEach((el) => (el.style.display = 'none'));
+      gcseBlocks.forEach((el) => (el.style.display = ''));
+      aqaBlocks.forEach((el) => (el.style.display = ''));
+      ocrBlocks.forEach((el) => (el.style.display = ''));
+      gcseCards.forEach((c) => (c.style.display = ''));
+    } else if (normalizedMode === 'aqa-gcse') {
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = ''));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
-    } else if (mode === 'ocr-ancient') {
+    } else if (normalizedMode === 'ocr-ancient') {
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = ''));
-    } else if (mode === 'ks2') {
+    } else if (normalizedMode === 'ks2') {
       ks2Blocks.forEach((el) => (el.style.display = ''));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
     } else if (
-      mode === 'ks3' ||
-      mode === 'ks3-early' ||
-      mode === 'ks3-empire' ||
-      mode === 'ks3-modern' ||
-      mode === 'y7' ||
-      mode === 'y8' ||
-      mode === 'y9'
+      normalizedMode === 'ks3' ||
+      normalizedMode === 'ks3-early' ||
+      normalizedMode === 'ks3-empire' ||
+      normalizedMode === 'ks3-modern'
     ) {
-      const legacyMap = { y7: 'ks3-early', y8: 'ks3-empire', y9: 'ks3-modern' };
-      const normalizedMode = legacyMap[mode] || mode;
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = ''));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
@@ -892,8 +1016,8 @@ function attachDashboardStageFilter(container) {
           (mode.startsWith('y') && c.dataset.year === mode.slice(1));
         c.style.display = show ? '' : 'none';
       });
-    } else if (mode === 'p1' || mode === 'p2' || mode === 'p3' || mode === 'gcse') {
-      const pNum = mode === 'gcse' ? 'all' : mode.slice(1);
+    } else if (normalizedMode === 'p1' || normalizedMode === 'p2' || normalizedMode === 'p3' || normalizedMode === 'gcse') {
+      const pNum = normalizedMode === 'gcse' ? 'all' : normalizedMode.slice(1);
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = ''));
@@ -901,11 +1025,45 @@ function attachDashboardStageFilter(container) {
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
       gcseCards.forEach((c) => (c.style.display = pNum === 'all' || c.dataset.paper === pNum ? '' : 'none'));
     }
+
+    if (persist && !isKs2Portal) {
+      try {
+        localStorage.setItem('hh_dash_filter_v1', normalizedMode);
+      } catch (_) {}
+    }
+
+    const dashRoot = container.querySelector('.homepage-dashboard-container');
+    const isKs2CalmNow =
+      isKs2Portal || normalizedMode === 'ks2' || (normalizedMode === 'all' && isKs2OnlyPinned);
+    if (dashRoot) {
+      dashRoot.classList.toggle('hh-dash-ks2-calm', isKs2CalmNow);
+    }
+    if (typeof onKs2ModeChange === 'function') {
+      onKs2ModeChange(isKs2CalmNow);
+    }
   };
 
   filterBtns.forEach((btn) => {
     btn.onclick = () => applyUnifiedFilter(btn.dataset.filter);
   });
+
+  if (tier1List) {
+    tier1List.addEventListener('keydown', (e) => {
+      const visibleTabs = tier1Tabs.filter((t) => t.style.display !== 'none');
+      const idx = visibleTabs.indexOf(document.activeElement);
+      if (idx === -1) return;
+      let nextIdx = -1;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % visibleTabs.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + visibleTabs.length) % visibleTabs.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = visibleTabs.length - 1;
+      if (nextIdx >= 0 && visibleTabs[nextIdx]) {
+        e.preventDefault();
+        visibleTabs[nextIdx].focus();
+        applyUnifiedFilter(visibleTabs[nextIdx].dataset.filter);
+      }
+    });
+  }
 
   window.quickFilterPaper = function (paper) {
     applyUnifiedFilter(paper === 'all' ? 'gcse' : `p${paper}`);
@@ -918,7 +1076,7 @@ function attachDashboardStageFilter(container) {
 
   if (isKs2Portal) {
     if (document.body) document.body.classList.add('ks2-mode-active');
-    applyUnifiedFilter('ks2');
+    applyUnifiedFilter('ks2', { persist: false });
     const enrichmentSection = container.querySelector('#enrichment-section');
     if (enrichmentSection) enrichmentSection.style.display = 'none';
     const toolbar = container.querySelector('.homepage-nav-toolbar');
@@ -963,15 +1121,32 @@ function attachDashboardStageFilter(container) {
       searchPlaceholder.textContent = 'Search keywords, lessons...';
     }
 
-    // Auto-filter Dashboard to the pupil's Key Stage when they have a Callsign/Year Group but haven't pinned courses yet
-    if (getPinnedUnits().length === 0) {
+    // Restore persisted dashboard filter OR derive initial filter from pupil passport year group
+    let restored = false;
+    try {
+      const savedMode = localStorage.getItem('hh_dash_filter_v1');
+      if (savedMode) {
+        const matchBtn = container.querySelector(`.course-filter-pill[data-filter="${savedMode}"]`);
+        if (matchBtn && matchBtn.style.display !== 'none') {
+          applyUnifiedFilter(savedMode, { persist: false });
+          restored = true;
+        }
+      }
+    } catch (_) {}
+
+    if (!restored && getPinnedUnits().length === 0) {
       try {
         const rawPass = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
         const yg = String(rawPass?.yearGroup || '').toUpperCase();
-        if (/^Y[3-6]$/.test(yg) && container.querySelector('.stage-block-ks2')) applyUnifiedFilter('ks2');
-        else if (/^Y[7-9]$/.test(yg) && container.querySelector('.stage-block-ks3')) applyUnifiedFilter('ks3');
-        else if (/^Y1[0-1]$/.test(yg) && container.querySelector('.stage-block-gcse')) applyUnifiedFilter('gcse');
-      } catch (_) {}
+        if (/^Y[3-6]$/.test(yg) && container.querySelector('.stage-block-ks2')) applyUnifiedFilter('ks2', { persist: false });
+        else if (/^Y[7-9]$/.test(yg) && container.querySelector('.stage-block-ks3')) applyUnifiedFilter('ks3', { persist: false });
+        else if (/^Y1[0-1]$/.test(yg) && container.querySelector('.stage-block-gcse')) applyUnifiedFilter('gcse-all', { persist: false });
+        else applyUnifiedFilter('all', { persist: false });
+      } catch (_) {
+        applyUnifiedFilter('all', { persist: false });
+      }
+    } else if (!restored) {
+      applyUnifiedFilter('all', { persist: false });
     }
   }
   applySchoolBrandingAndNavGuards();

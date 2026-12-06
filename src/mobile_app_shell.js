@@ -240,6 +240,92 @@ export function isShowAllCoursesEnabled() {
   return Boolean(showAllCoursesExpanded);
 }
 
+function getAllowedCatalogueCount(units = []) {
+  if (Array.isArray(units) && units.length > 0) return units.length;
+  const dbObj = typeof window !== 'undefined' ? window.db : null;
+  if (dbObj && typeof dbObj === 'object') {
+    const dbCount = Object.keys(dbObj).filter((k) => isUnitAllowedForSchool(k)).length;
+    if (dbCount > 0) return dbCount;
+  }
+  return Math.max(1, CANONICAL_COURSES.filter((c) => isUnitAllowedForSchool(c.id)).length);
+}
+
+function countExploredTopicsLocal() {
+  const seen = new Set();
+  getPinnedUnits().forEach((id) => seen.add(id));
+  const last = getLastVisitedLesson();
+  if (last && last.unitId) seen.add(last.unitId);
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith('hh_last_lesson_')) {
+        const u = normalizeUnitId(k.slice('hh_last_lesson_'.length));
+        if (u && isValidUnitId(u)) seen.add(u);
+      }
+    }
+  } catch (e) {}
+  return seen.size;
+}
+
+export function toggleUnitPinInline(unitId) {
+  const cleanId = normalizeUnitId(unitId);
+  if (!cleanId || !isValidUnitId(cleanId)) return false;
+  const current = getPinnedUnits();
+  const isAlreadyPinned = current.includes(cleanId);
+  let next;
+  if (isAlreadyPinned) {
+    next = current.filter((id) => id !== cleanId);
+  } else {
+    if (current.length >= 6) {
+      showMobileShellToast('You can pin up to 6 courses (click Edit to change).');
+      return false;
+    }
+    next = [...current, cleanId];
+  }
+  try {
+    if (next.length > 0) {
+      localStorage.setItem(STORAGE_PINNED_UNITS, JSON.stringify(next));
+    } else {
+      localStorage.removeItem(STORAGE_PINNED_UNITS);
+    }
+  } catch (e) {}
+
+  const nextPinned = !isAlreadyPinned;
+  const courseTitle =
+    COURSE_MAP.get(cleanId)?.title?.split('(')[0]?.trim() ||
+    (typeof window !== 'undefined' && window.db?.[cleanId]?.title) ||
+    'Course';
+
+  if (typeof document !== 'undefined') {
+    document.querySelectorAll(`.hh-card-pin-btn[data-pin-unit="${cleanId}"]`).forEach((btn) => {
+      btn.classList.toggle('is-pinned', nextPinned);
+      btn.setAttribute('aria-pressed', nextPinned ? 'true' : 'false');
+      btn.setAttribute(
+        'title',
+        nextPinned ? 'Pinned to My Courses (click to remove)' : 'Pin to My Courses',
+      );
+      btn.setAttribute(
+        'aria-label',
+        nextPinned ? `Unpin ${courseTitle}` : `Pin ${courseTitle} to My Courses`,
+      );
+    });
+    const utilCntEl = document.getElementById('hh-util-pin-count');
+    if (utilCntEl) {
+      utilCntEl.innerHTML = `<span class="lbl-desk">Pin Courses (${next.length}/6)</span><span class="lbl-mob">Pin (${next.length}/6)</span>`;
+    }
+    const railCntEl = document.getElementById('hh-rail-pin-count');
+    if (railCntEl) railCntEl.textContent = `${next.length}/6`;
+  }
+
+  syncMobileBottomNavActiveState();
+  showMobileShellToast(
+    nextPinned
+      ? `Pinned "${courseTitle}" to My Courses (${next.length}/6)`
+      : `Removed "${courseTitle}" from My Courses`,
+  );
+  return nextPinned;
+}
+
 function getSavedOfflineUnitsSet() {
   try {
     const raw = localStorage.getItem(STORAGE_OFFLINE_UNITS);
@@ -503,14 +589,29 @@ export function dismissInstallBanner() {
   if (el) el.remove();
 }
 
+export function syncSidebarInstallButton() {
+  if (typeof document === 'undefined') return;
+  const btn = document.getElementById('nav-sidebar-install-app');
+  if (!btn) return;
+  const installable =
+    !isStandaloneDisplayMode() && (Boolean(deferredInstallPrompt) || Boolean(getIosInstallState()));
+  btn.style.display = installable ? 'flex' : 'none';
+}
+
 export async function triggerAppInstall() {
-  if (!deferredInstallPrompt) return;
+  if (!deferredInstallPrompt) {
+    if (getIosInstallState()) {
+      showMobileShellToast('iPhone/iPad: Tap Share in Safari → Add to Home Screen');
+    }
+    return;
+  }
   try {
     deferredInstallPrompt.prompt();
     const choice = await deferredInstallPrompt.userChoice;
     if (choice && choice.outcome === 'accepted') {
       deferredInstallPrompt = null;
       dismissInstallBanner();
+      syncSidebarInstallButton();
       showMobileShellToast('App installed on your home screen!');
     }
   } catch (e) {}
@@ -632,9 +733,9 @@ function syncMobileDarkToggleIcon() {
 }
 
 /**
- * Renders the Strict 1-Screen Fold Mobile Home Launchpad Card at top of renderDashboard()
+ * Wave 4: Composable Dual-State Home Dashboard Chrome Builder (Cold vs Returning + Right Rail + KS2 Safeguards)
  */
-export function renderMobileHomeHeroHTML(units = []) {
+export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = {}) {
   applyUrlDeepLinkPins();
 
   const pinnedIds = getPinnedUnits();
@@ -642,9 +743,14 @@ export function renderMobileHomeHeroHTML(units = []) {
   const weakSummary = getDueWeakSpotSummary();
   const savedOfflineSet = getSavedOfflineUnitsSet();
   const gStats = readLocalGamificationSnapshot();
-  const showExamQuickChip = shouldShowMobileExamTab();
+  const showExamQuickChip = !isLockedKs2 && shouldShowMobileExamTab();
   const bestGcseUnit = resolveBestGcseTargetUnitId();
   const bestQuizUnit = resolveBestTargetUnitId() || bestGcseUnit;
+  const totalCourses = getAllowedCatalogueCount(units);
+  const exploredCount = countExploredTopicsLocal();
+  const isReturning = pinnedIds.length > 0 || Boolean(lastLesson);
+  const isKs2OnlyPinned =
+    pinnedIds.length > 0 && pinnedIds.every((id) => String(id).startsWith('ks2_'));
 
   const unitLookup = new Map();
   if (Array.isArray(units)) {
@@ -653,84 +759,73 @@ export function renderMobileHomeHeroHTML(units = []) {
     });
   }
 
+  let savedPassport = null;
+  try {
+    savedPassport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+  } catch (_) {}
+  const hasPassportClaimed = Boolean(savedPassport && savedPassport.callsign);
+
   const iosInstallState = !isInstallBannerDismissed() ? getIosInstallState() : null;
   const showIosInstall = Boolean(iosInstallState);
   const showAndroidInstall =
     !isInstallBannerDismissed() && Boolean(deferredInstallPrompt) && !isStandaloneDisplayMode();
-  const hasAnyPersonalState =
-    pinnedIds.length > 0 ||
-    Boolean(lastLesson) ||
-    weakSummary.dueCount > 0 ||
-    gStats.xp > 0 ||
-    showIosInstall ||
-    showAndroidInstall;
 
-  let installHtml = '';
-  if (showAndroidInstall) {
-    installHtml = `
-      <div class="hh-install-banner" id="hh-install-banner">
-        <div class="hh-install-banner-main">
-          <div class="hh-install-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
-          <div class="hh-install-copy">
-            <strong>Install History Hub App</strong> &mdash; 1-tap launch &amp; offline study.
-          </div>
-        </div>
-        <div class="hh-install-actions">
-          <button type="button" class="hh-install-cta-btn" onclick="window.hhTriggerAppInstall && window.hhTriggerAppInstall()">
-            <i class="fa-solid fa-download"></i> Install
-          </button>
-          <button type="button" class="hh-install-dismiss-btn" aria-label="Dismiss install banner" onclick="window.hhDismissInstallBanner && window.hhDismissInstallBanner()">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
-      </div>
-    `;
-  } else if (showIosInstall) {
-    const iosInstallCopy =
-      iosInstallState === 'non-safari'
-        ? `<strong>Install App:</strong> Open this page in <strong>Safari</strong>, then tap <strong>Share</strong> <i class="fa-solid fa-share-from-square" style="margin: 0 2px;"></i> &rarr; scroll down &rarr; <strong>Add to Home Screen</strong>.`
-        : `<strong>Add App:</strong> Tap <strong>Share</strong> <i class="fa-solid fa-share-from-square" style="margin: 0 2px;"></i> &rarr; scroll down &rarr; <strong>Add to Home Screen</strong>.`;
-    installHtml = `
-      <div class="hh-install-banner" id="hh-install-banner">
-        <div class="hh-install-banner-main">
-          <div class="hh-install-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
-          <div class="hh-install-copy">
-            ${iosInstallCopy}
-          </div>
-        </div>
-        <div class="hh-install-actions">
-          <button type="button" class="hh-install-dismiss-btn" aria-label="Dismiss install guide" onclick="window.hhDismissInstallBanner && window.hhDismissInstallBanner()">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
-      </div>
-    `;
-  }
-
-  // Compact Status Strip (Streak + Course Library Status + Zero-Account Backup)
-  const gamificationStripHtml = `
-    <div class="hh-gami-strip">
-      <div class="hh-gami-left">
-        <span class="hh-gami-pill streak" title="Daily revision streak">
-          <i class="fa-solid fa-fire"></i>
-          <span>${gStats.streak > 0 ? `${gStats.streak}d Streak` : 'Start Streak'}</span>
-        </span>
-        <span class="hh-gami-pill xp" title="Pinned &amp; Available History Courses">
-          <i class="fa-solid fa-compass"></i>
-          <span>${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${Math.max(1, units.length || CANONICAL_COURSES.filter((c) => isUnitAllowedForSchool(c.id)).length)} Courses`} &middot; KS2&ndash;GCSE</span>
-        </span>
-      </div>
-      <button type="button" class="hh-gami-backup-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
-        <i class="fa-solid fa-cloud-arrow-up"></i>
-        <span>Backup</span>
-      </button>
-    </div>
-  `;
-
-  // Primary Action Card: Compact Resume (when lastLesson exists) OR Choose Subjects (ONLY when 0 courses are pinned!)
-  const primaryCardHtml = lastLesson
+  // Band 1: Slim Utility Strip (replaces bulky dark gami strip + Personalise Your Hub box)
+  const utilityStripHtml = isReturning
     ? `
-      <div class="hh-lp-card hh-lp-card-resume">
+      <div class="hh-dash-utility-strip is-returning no-print">
+        <div class="hh-util-left">
+          <span class="hh-util-pill streak">
+            <span class="hh-util-streak-std"><i class="fa-solid fa-fire"></i> ${gStats.streak > 0 ? `${gStats.streak}d Streak` : 'Start Streak'}</span>
+            <span class="hh-util-streak-ks2"><i class="fa-solid fa-star"></i> ${exploredCount} ${exploredCount === 1 ? 'Topic' : 'Topics'} Explored</span>
+          </span>
+          <span class="hh-util-pill meta">
+            <i class="fa-solid ${pinnedIds.length > 0 ? 'fa-thumbtack' : 'fa-compass'}"></i>
+            <span>${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${totalCourses} Courses &middot; KS2&ndash;GCSE`}</span>
+          </span>
+        </div>
+        <div class="hh-util-right">
+          ${
+            pinnedIds.length === 0
+              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin your exact 1–6 courses for 1-tap access">
+                  <i class="fa-solid fa-thumbtack"></i>
+                  <span id="hh-util-pin-count">Pin Courses (0/6)</span>
+                </button>`
+              : ''
+          }
+          <button type="button" class="hh-util-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Backup</span>
+          </button>
+        </div>
+      </div>
+    `
+    : `
+      <div class="hh-dash-utility-strip is-cold no-print">
+        <div class="hh-util-left">
+          <span class="hh-util-pill meta">
+            <i class="fa-solid fa-compass"></i>
+            <span class="lbl-desk">${isLockedKs2 ? `KS2 Junior Hub &middot; ${totalCourses} Topics` : `${totalCourses} History Courses &middot; KS2&ndash;GCSE`}</span>
+            <span class="lbl-mob">${isLockedKs2 ? `${totalCourses} KS2 Topics` : `${totalCourses} Courses`}</span>
+          </span>
+        </div>
+        <div class="hh-util-right">
+          <button type="button" class="hh-util-btn primary" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin your exact 1–6 courses for 1-tap access">
+            <i class="fa-solid fa-thumbtack"></i>
+            <span id="hh-util-pin-count"><span class="lbl-desk">Pin Courses (${pinnedIds.length}/6)</span><span class="lbl-mob">Pin (${pinnedIds.length}/6)</span></span>
+          </button>
+          <button type="button" class="hh-util-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Backup</span>
+          </button>
+        </div>
+      </div>
+    `;
+
+  // Band 2 (Returning with lastLesson): Compact Resume Hero Strip
+  const resumeStripHtml = lastLesson
+    ? `
+      <div class="hh-lp-card hh-lp-card-resume no-print">
         <div class="hh-lp-meta">
           <div class="hh-lp-eyebrow">
             <i class="fa-solid fa-book-open" style="color: #059669;"></i>
@@ -739,68 +834,24 @@ export function renderMobileHomeHeroHTML(units = []) {
           <div class="hh-lp-title" title="${escapeHtml(lastLesson.lessonTitle)}">${escapeHtml(lastLesson.lessonTitle)}</div>
           <div class="hh-lp-sub">${escapeHtml(lastLesson.unitTitle)}</div>
         </div>
-        <button type="button" class="hh-lp-btn hh-lp-btn-green" onclick="window.hhResumeLastLesson && window.hhResumeLastLesson()">
-          <i class="fa-solid fa-play"></i>
-          <span>Resume</span>
-        </button>
-      </div>
-    `
-    : pinnedIds.length === 0
-      ? `
-      <div class="hh-lp-card hh-lp-card-setup">
-        <div class="hh-lp-meta">
-          <div class="hh-lp-eyebrow">
-            <i class="fa-solid fa-thumbtack" style="color: #2563eb;"></i>
-            <span>Personalise Your Hub</span>
-          </div>
-          <div class="hh-lp-title">Studying KS2, KS3 or GCSE History?</div>
-          <div class="hh-lp-sub">Pin your exact 1&ndash;6 courses for 1-tap access.</div>
+        <div class="hh-lp-actions">
+          <button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })" title="Quick warm-up questions">
+            <i class="fa-solid fa-bolt" style="color: #d97706;"></i>
+            <span class="hh-blitz-lbl-std">60s Blitz</span>
+            <span class="hh-blitz-lbl-ks2">Quick Recap</span>
+          </button>
+          <button type="button" class="hh-lp-btn hh-lp-btn-green" onclick="window.hhResumeLastLesson && window.hhResumeLastLesson()">
+            <i class="fa-solid fa-play"></i>
+            <span>Resume</span>
+          </button>
         </div>
-        <button type="button" class="hh-lp-btn hh-lp-btn-blue" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
-          <i class="fa-solid fa-sliders"></i>
-          <span>Choose</span>
-        </button>
       </div>
     `
-      : '';
+    : '';
 
-  // Single-Row Quick Strip: 60s Blitz | 1 Exam Q | Review Mistakes (X) [HIDDEN when X === 0]
-  const hasMistakes = weakSummary.dueCount > 0;
-  const quickStripHtml = `
-    <div class="hh-home-quick-strip" role="group" aria-label="Quick Revision Actions">
-      <button type="button" class="hh-quick-chip blitz" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })">
-        <i class="fa-solid fa-bolt" style="color:#f59e0b;"></i>
-        <span>60s Blitz</span>
-      </button>
-      ${
-        showExamQuickChip
-          ? `<button type="button" class="hh-quick-chip exam" onclick="window.switchView && window.switchView('exam-trainer', '${escapeHtml(bestGcseUnit)}')">
-              <i class="fa-solid fa-bullseye" style="color:#6366f1;"></i>
-              <span>1 Exam Q</span>
-            </button>`
-          : `<button type="button" class="hh-quick-chip flashcards" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'flashcards' })">
-              <i class="fa-solid fa-clone" style="color:#7c3aed;"></i>
-              <span>Flashcards</span>
-            </button>`
-      }
-      ${
-        hasMistakes
-          ? `<button type="button" class="hh-quick-chip mistakes" onclick="window.hhLaunchWeakSpotsDrill && window.hhLaunchWeakSpotsDrill()">
-              <i class="fa-solid fa-rotate-left" style="color:#dc2626;"></i>
-              <span>Mistakes (${weakSummary.dueCount})</span>
-            </button>`
-          : `<button type="button" class="hh-quick-chip gapfill" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'cloze' })">
-              <i class="fa-solid fa-puzzle-piece" style="color:#0284c7;"></i>
-              <span>Gap Fill</span>
-            </button>`
-      }
-    </div>
-  `;
-
-  // Shelf: My Pinned Courses Shelf
+  // Band 3 (Returning with pinned courses): My Pinned Courses Shelf
   let pinnedShelfHtml = '';
   if (pinnedIds.length > 0) {
-    const totalCatalogueCount = Math.max(30, units.length || 30);
     const cardsHtml = pinnedIds
       .map((uId) => {
         const meta = COURSE_MAP.get(uId) || {
@@ -852,38 +903,174 @@ export function renderMobileHomeHeroHTML(units = []) {
       })
       .join('');
 
+    const addCourseTileHtml =
+      pinnedIds.length < 6
+        ? `
+          <button type="button" class="hh-pinned-add-tile" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
+            <i class="fa-solid fa-plus"></i>
+            <span>Pin another course (${pinnedIds.length}/6)</span>
+          </button>
+        `
+        : '';
+
     pinnedShelfHtml = `
-      <section class="hh-pinned-shelf" aria-label="My Pinned Courses">
+      <section class="hh-pinned-shelf no-print" aria-label="My Pinned Courses">
         <div class="hh-pinned-header">
           <div class="hh-pinned-heading-group">
             <span class="hh-pinned-badge"><i class="fa-solid fa-thumbtack"></i> My Courses</span>
-            <h3 class="hh-pinned-title">My Pinned Subjects (${pinnedIds.length})</h3>
+            <h3 class="hh-pinned-title">
+              <span class="hh-pinned-lbl-std">My Courses (${pinnedIds.length})</span>
+              <span class="hh-pinned-lbl-ks2">My History Topics (${pinnedIds.length})</span>
+            </h3>
           </div>
           <div class="hh-pinned-controls">
             <button type="button" class="hh-shelf-ctrl-btn primary-outline" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
               <i class="fa-solid fa-sliders"></i>
-              <span>Edit</span>
+              <span>Manage</span>
             </button>
             <button type="button" class="hh-shelf-ctrl-btn" id="hh-btn-toggle-all-courses" onclick="window.hhToggleShowAllCourses && window.hhToggleShowAllCourses()">
               <i class="fa-solid ${showAllCoursesExpanded ? 'fa-chevron-up' : 'fa-layer-group'}"></i>
-              <span>${showAllCoursesExpanded ? 'Hide Others' : `All ${totalCatalogueCount}`}</span>
+              <span>${showAllCoursesExpanded ? 'Hide Others' : `All ${totalCourses}`}</span>
             </button>
           </div>
         </div>
         <div class="hh-pinned-grid">
           ${cardsHtml}
+          ${addCourseTileHtml}
         </div>
       </section>
     `;
   }
 
+  // Right Rail Card 1 (Returning Only): Streak / Calm Progress Summary
+  const progressRailCardHtml = isReturning
+    ? `
+      <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
+        <div class="hh-rail-card-head">
+          <span class="hh-rail-eyebrow">
+            <span class="hh-util-streak-std"><i class="fa-solid fa-fire" style="color:#ea580c;"></i> Revision Momentum</span>
+            <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
+          </span>
+          <span class="hh-rail-badge" id="hh-rail-pin-count">${pinnedIds.length}/6 pinned</span>
+        </div>
+        <div class="hh-rail-progress-metric">
+          <div class="hh-util-streak-std">
+            <strong>${gStats.streak > 0 ? `${gStats.streak}-day streak` : 'Ready to start'}</strong>
+            <span>${gStats.xp > 0 ? `${gStats.xp.toLocaleString()} pts &bull; ${escapeHtml(gStats.rank)}` : 'Complete a quick quiz or lesson to build a streak.'}</span>
+          </div>
+          <div class="hh-util-streak-ks2">
+            <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>
+            <span>Keep exploring stories, clues &amp; timelines at your own pace.</span>
+          </div>
+        </div>
+        <div class="hh-rail-mini-actions">
+          <button type="button" class="hh-rail-link-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
+            <i class="fa-solid fa-thumbtack"></i> Manage Courses
+          </button>
+          <button type="button" class="hh-rail-link-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()">
+            <i class="fa-solid fa-cloud-arrow-up"></i> Backup Code
+          </button>
+        </div>
+      </div>
+    `
+    : '';
+
+  // Right Rail / Screenful 2 Card: Quick Warm-Ups (zero mobile duplication above fold; swaps 1 Exam Q -> Flashcards cleanly in KS2)
+  const hasMistakes = weakSummary.dueCount > 0;
+  const quickWarmupsRailCardHtml = `
+    <div class="hh-rail-card hh-rail-warmups" id="hh-rail-quick-warmups">
+      <div class="hh-rail-card-head">
+        <span class="hh-rail-eyebrow">
+          <i class="fa-solid fa-bolt" style="color:#d97706;"></i>
+          <span class="hh-blitz-lbl-std">Quick Warm-Ups</span>
+          <span class="hh-blitz-lbl-ks2">Fun Quick Practice</span>
+        </span>
+      </div>
+      <div class="hh-rail-drill-list" role="group" aria-label="Quick Warm-Up Drills">
+        <button type="button" class="hh-rail-drill-btn" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })">
+          <i class="fa-solid fa-bolt" style="color:#f59e0b;"></i>
+          <span class="hh-blitz-lbl-std">60s Blitz</span>
+          <span class="hh-blitz-lbl-ks2">Quick Recap Quiz</span>
+        </button>
+        ${
+          showExamQuickChip
+            ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-exam" onclick="window.switchView && window.switchView('exam-trainer', '${escapeHtml(bestGcseUnit)}')">
+                <i class="fa-solid fa-bullseye" style="color:#6366f1;"></i>
+                <span>1 Exam Q</span>
+              </button>`
+            : ''
+        }
+        <button type="button" class="hh-rail-drill-btn ${showExamQuickChip ? 'hh-rail-drill-fc-ks2only' : ''}" id="hh-rail-drill-flashcards" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'flashcards' })">
+          <i class="fa-solid fa-clone" style="color:#7c3aed;"></i>
+          <span>Flashcards</span>
+        </button>
+        ${
+          hasMistakes
+            ? `<button type="button" class="hh-rail-drill-btn" onclick="window.hhLaunchWeakSpotsDrill && window.hhLaunchWeakSpotsDrill()">
+                <i class="fa-solid fa-rotate-left" style="color:#dc2626;"></i>
+                <span>Review Mistakes (${weakSummary.dueCount})</span>
+              </button>`
+            : `<button type="button" class="hh-rail-drill-btn" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'cloze' })">
+                <i class="fa-solid fa-puzzle-piece" style="color:#0284c7;"></i>
+                <span>Gap Fill</span>
+              </button>`
+        }
+      </div>
+    </div>
+  `;
+
+  // Conditional Install Card for Mobile Returning Screenful 2 ONLY (never above fold)
+  let installScreenful2CardHtml = '';
+  if (isReturning && (showAndroidInstall || showIosInstall)) {
+    const installDesc = showAndroidInstall
+      ? '<strong>Install History Hub</strong> &mdash; 1-tap launch &amp; offline study.'
+      : iosInstallState === 'non-safari'
+        ? '<strong>Install App:</strong> Open in <strong>Safari</strong>, tap <strong>Share</strong> &rarr; <strong>Add to Home Screen</strong>.'
+        : '<strong>Install App:</strong> Tap <strong>Share</strong> &rarr; <strong>Add to Home Screen</strong>.';
+    installScreenful2CardHtml = `
+      <div class="hh-rail-card hh-install-card-s2" id="hh-install-banner">
+        <div class="hh-install-s2-row">
+          <div class="hh-install-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <div class="hh-install-copy" style="font-size:0.78rem;line-height:1.35;">${installDesc}</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:8px;">
+          ${
+            showAndroidInstall
+              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhTriggerAppInstall && window.hhTriggerAppInstall()"><i class="fa-solid fa-download"></i> Install App</button>`
+              : ''
+          }
+          <button type="button" class="hh-util-btn" aria-label="Dismiss install reminder" onclick="window.hhDismissInstallBanner && window.hhDismissInstallBanner()">Dismiss</button>
+        </div>
+      </div>
+    `;
+  }
+
+  return {
+    isReturning,
+    isKs2OnlyPinned,
+    pinnedCount: pinnedIds.length,
+    totalCourses,
+    exploredCount,
+    hasPassportClaimed,
+    utilityStripHtml,
+    resumeStripHtml,
+    pinnedShelfHtml,
+    progressRailCardHtml,
+    quickWarmupsRailCardHtml,
+    installScreenful2CardHtml,
+  };
+}
+
+/**
+ * Backwards-compatible wrapper
+ */
+export function renderMobileHomeHeroHTML(units = []) {
+  const parts = buildDashboardChromeParts(units);
   return `
-    <div id="hh-home-launchpad" class="hh-home-launchpad ${hasAnyPersonalState ? 'hh-launchpad-active' : 'hh-launchpad-empty'} no-print">
-      ${installHtml}
-      ${gamificationStripHtml}
-      ${primaryCardHtml}
-      ${quickStripHtml}
-      ${pinnedShelfHtml}
+    <div id="hh-home-launchpad" class="no-print">
+      ${parts.utilityStripHtml}
+      ${parts.resumeStripHtml}
+      ${parts.pinnedShelfHtml}
     </div>
   `;
 }
@@ -897,9 +1084,10 @@ export function toggleShowAllCourses() {
   }
   const btn = document.getElementById('hh-btn-toggle-all-courses');
   if (btn) {
+    const total = getAllowedCatalogueCount();
     btn.innerHTML = `
       <i class="fa-solid ${showAllCoursesExpanded ? 'fa-chevron-up' : 'fa-layer-group'}"></i>
-      <span>${showAllCoursesExpanded ? 'Hide Others' : 'All 30'}</span>
+      <span>${showAllCoursesExpanded ? 'Hide Others' : `All ${total}`}</span>
     `;
   }
 }
@@ -1722,6 +1910,7 @@ export function initMobileAppShell() {
   window.hhRecordLastLesson = recordLastVisitedLesson;
   window.hhOpenPinUnitsModal = openPinUnitsModal;
   window.hhPinSingleUnit = pinSingleUnitQuick;
+  window.hhToggleUnitPin = toggleUnitPinInline;
   window.hhSaveUnitOffline = saveUnitOffline;
   window.hhResumeLastLesson = resumeLastVisitedLesson;
   window.hhLaunchWeakSpotsDrill = launchWeakSpotsPractice;
@@ -1736,6 +1925,7 @@ export function initMobileAppShell() {
   const bootDom = () => {
     injectMobileBottomBar();
     syncPupilMobileChromeClass();
+    syncSidebarInstallButton();
     initVirtualKeyboardGuard();
     if (
       didPinFromUrl &&
@@ -1764,20 +1954,13 @@ export function initMobileAppShell() {
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     deferredInstallPrompt = e;
-    const curView = window.currentView || state.currentView || 'dashboard';
-    if (
-      curView === 'dashboard' &&
-      !isInstallBannerDismissed() &&
-      typeof window.switchView === 'function' &&
-      window.db
-    ) {
-      window.switchView('dashboard', null, true);
-    }
+    syncSidebarInstallButton();
   });
 
   window.addEventListener('appinstalled', () => {
     deferredInstallPrompt = null;
     dismissInstallBanner();
+    syncSidebarInstallButton();
   });
 
   if ('serviceWorker' in navigator) {
@@ -1804,6 +1987,7 @@ if (typeof window !== 'undefined') {
   window.hhRecordLastLesson = recordLastVisitedLesson;
   window.hhOpenPinUnitsModal = openPinUnitsModal;
   window.hhPinSingleUnit = pinSingleUnitQuick;
+  window.hhToggleUnitPin = toggleUnitPinInline;
   window.hhSaveUnitOffline = saveUnitOffline;
   window.hhResumeLastLesson = resumeLastVisitedLesson;
   window.hhLaunchWeakSpotsDrill = launchWeakSpotsPractice;

@@ -1488,3 +1488,890 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   color: #ffffff;
   box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
 }
+
+/* ==========================================================================
+   6. Wave 4: Dual-State Adaptive Home Dashboard, 2-Tier Filter & Right Rail
+   ========================================================================== */
+.homepage-dashboard-container {
+  max-width: 1360px !important;
+  margin: 0 auto !important;
+  padding: 0 18px 60px !important;
+  box-sizing: border-box;
+}
+
+.hh-dash-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 20px;
+  align-items: start;
+}
+
+.hh-dash-main {
+  min-width: 0;
+}
+
+.hh-dash-main .modules-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hh-dash-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: sticky;
+  top: 14px;
+  min-width: 0;
+}
+
+@media (min-width: 1160px) and (max-width: 1339.98px) {
+  .hh-dash-layout {
+    grid-template-columns: minmax(0, 1fr) 256px;
+    gap: 16px;
+  }
+  .hh-dash-main .modules-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+}
+
+@media (max-width: 1159.98px) {
+  .hh-dash-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .hh-dash-rail {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+  }
+}
+
+/* Right-Rail Slot Ordering: Cold vs Returning vs KS2 Calm */
+.hh-dash-cold .hh-rail-slot-gallery { order: 1; }
+.hh-dash-cold #hh-rail-quick-warmups { order: 2; }
+.hh-dash-cold #hh-rail-term-challenge { order: 3; }
+
+.hh-dash-returning #hh-rail-progress { order: 1; }
+.hh-dash-returning #hh-rail-quick-warmups { order: 2; }
+.hh-dash-returning #hh-rail-term-challenge { order: 3; }
+.hh-dash-returning .hh-rail-slot-gallery { order: 4; }
+.hh-dash-returning .hh-install-card-s2 { order: 5; }
+
+.hh-dash-ks2-calm .hh-rail-slot-gallery { order: -1 !important; }
+.hh-dash-ks2-calm #hh-rail-term-challenge { display: none !important; }
+.hh-dash-ks2-calm #hh-rail-drill-exam { display: none !important; }
+.hh-dash-ks2-calm .hh-rail-drill-fc-ks2only { display: flex !important; }
+.hh-dash-ks2-calm .hh-blitz-lbl-std,
+.hh-dash-ks2-calm .hh-util-streak-std,
+.hh-dash-ks2-calm .hh-pinned-lbl-std {
+  display: none !important;
+}
+.hh-dash-ks2-calm .hh-blitz-lbl-ks2,
+.hh-dash-ks2-calm .hh-util-streak-ks2,
+.hh-dash-ks2-calm .hh-pinned-lbl-ks2 {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 5px;
+}
+
+.hh-rail-drill-fc-ks2only,
+.hh-blitz-lbl-ks2,
+.hh-util-streak-ks2,
+.hh-pinned-lbl-ks2 {
+  display: none;
+}
+
+/* Band 1: Slim Utility Strip */
+.hh-dash-utility-strip {
+  min-height: 36px;
+  padding: 2px 0 8px 0;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.hh-util-left,
+.hh-util-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.hh-util-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-glass, #e2e8f0);
+  background: var(--bg-card, #ffffff);
+  color: var(--text-muted, #475569);
+  white-space: nowrap;
+}
+
+.hh-dash-utility-strip .lbl-mob {
+  display: none;
+}
+
+.hh-util-pill.streak {
+  background: #fff7ed;
+  border-color: #fed7aa;
+  color: #9a3412;
+}
+
+.hh-dash-ks2-calm .hh-util-pill.streak {
+  background: #fefce8;
+  border-color: #fde68a;
+  color: #854d0e;
+}
+
+.hh-util-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border-glass, #cbd5e1);
+  background: var(--bg-card, #ffffff);
+  color: var(--text-main, #1e293b);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-util-btn:hover {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+
+.hh-util-btn.primary {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+}
+
+.hh-util-btn.primary:hover {
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+/* Inline Unpinned Passport Strip */
+.hh-unpinned-passport-inline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 7px 12px;
+  margin-bottom: 10px;
+  font-size: 0.78rem;
+  color: #1e3a8a;
+}
+
+/* Band 2 (Returning): Compact Resume Strip + Pinned Grid Add Tile */
+.hh-lp-card-resume {
+  padding: 9px 13px !important;
+  margin-bottom: 10px !important;
+}
+
+.hh-lp-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.hh-lp-btn-subtle {
+  background: #fffbeb !important;
+  color: #92400e !important;
+  border: 1px solid #fcd34d !important;
+  padding: 7px 11px !important;
+  font-size: 0.75rem !important;
+}
+
+.hh-pinned-shelf {
+  margin-bottom: 14px;
+}
+
+.hh-pinned-add-tile {
+  border: 1.5px dashed #cbd5e1;
+  background: rgba(248, 250, 252, 0.7);
+  color: #475569;
+  border-radius: 11px;
+  min-height: 92px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+
+.hh-pinned-add-tile:hover {
+  border-color: #2563eb;
+  color: #1d4ed8;
+  background: #eff6ff;
+}
+
+/* Band 2 (Cold / Browse All): Two-Tier Progressive Filter */
+.hh-filter-bar {
+  display: block !important;
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border-glass, #e2e8f0);
+  border-radius: 12px;
+  padding: 0 !important;
+  margin-bottom: 14px !important;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.hh-filter-tier1 {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0 6px;
+  background: var(--bg-card, #ffffff);
+}
+
+.hh-filter-tier1::-webkit-scrollbar {
+  display: none;
+}
+
+.hh-filter-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 14px;
+  min-height: 42px;
+  background: transparent;
+  border: none;
+  color: #475569;
+  font-size: 0.81rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.14s ease, background 0.14s ease;
+}
+
+.hh-filter-tab:hover {
+  color: #0f172a;
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.hh-filter-tab:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: -2px;
+}
+
+.hh-filter-tab[aria-selected='true'] {
+  color: #0f172a;
+  background: rgba(30, 58, 138, 0.05);
+}
+
+/* Non-color shape indicator for WCAG 1.4.1 & forced-colors mode */
+.hh-filter-tab[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  inset: auto 8px 0 8px;
+  border-block-end: 3px solid #1e3a8a;
+  border-radius: 2px 2px 0 0;
+}
+
+.hh-filter-tab .lbl-mob {
+  display: none;
+}
+
+.hh-tab-cnt {
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.hh-filter-tab[aria-selected='true'] .hh-tab-cnt {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.hh-filter-tier2 {
+  border-top: 1px solid var(--border-glass, #e2e8f0);
+  background: #f8fafc;
+  padding: 6px 10px;
+}
+
+.hh-filter-tier2[hidden],
+.hh-tier2-group[hidden] {
+  display: none !important;
+}
+
+.hh-tier2-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hh-tier2-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+}
+
+.hh-filter-subpill {
+  background: #ffffff;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-filter-subpill.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.hh-gcse-hub-link {
+  background: transparent;
+  border: none;
+  color: #4338ca;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 6px;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hh-gcse-hub-link:hover {
+  color: #312e81;
+}
+
+/* Calm Native Right Rail Cards */
+.hh-rail-card {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-glass, #e2e8f0);
+  border-radius: 12px;
+  padding: 13px 14px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+}
+
+.hh-rail-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.hh-rail-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #475569;
+}
+
+.hh-rail-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.hh-rail-progress-metric strong {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--text-main, #0f172a);
+  margin-bottom: 2px;
+}
+
+.hh-rail-progress-metric span {
+  display: block;
+  font-size: 0.74rem;
+  line-height: 1.38;
+  color: var(--text-muted, #64748b);
+}
+
+.hh-rail-mini-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--border-glass, #e2e8f0);
+}
+
+.hh-rail-link-btn {
+  flex: 1 1 0;
+  background: #f8fafc;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  padding: 5px 8px;
+  font-size: 0.71rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.hh-rail-link-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.hh-rail-drill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hh-rail-drill-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border-glass, #e2e8f0);
+  background: #f8fafc;
+  color: var(--text-main, #0f172a);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-rail-drill-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.hh-rail-dismiss-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hh-rail-dismiss-btn:hover {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.hh-rail-challenge-copy {
+  margin: 0 0 10px 0;
+  font-size: 0.75rem;
+  line-height: 1.42;
+  color: var(--text-muted, #475569);
+}
+
+.hh-rail-challenge-cta {
+  width: 100%;
+  background: #fffbeb;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  padding: 7px 11px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.hh-rail-challenge-cta:hover {
+  background: #fef3c7;
+}
+
+/* Vertical Museum Card Override for Today's Painting Inside Desktop Right Rail */
+@media (min-width: 1160px) {
+  .hh-dash-rail .hrh-home-gallery-strip {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 12px !important;
+    gap: 10px !important;
+    margin-bottom: 0 !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip > div:first-child {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 9px !important;
+    flex: initial !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip button[data-spot-open] {
+    width: 100% !important;
+    height: 126px !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip > div:first-child > div > div:nth-child(2),
+  .hh-dash-rail .hrh-home-gallery-strip > div:first-child > div > div:nth-child(3) {
+    white-space: normal !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip > div:last-child {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.hh-dash-rail .hrh-home-gallery-strip {
+  margin-bottom: 0 !important;
+}
+
+/* Inline Card-Level Pin Toggle Button */
+.hh-card-pin-btn {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  z-index: 12;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.65);
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(4px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.68rem;
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.hh-card-pin-btn::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+}
+
+.hh-card-pin-btn:hover {
+  transform: scale(1.06);
+  background: rgba(30, 58, 138, 0.85);
+}
+
+.hh-card-pin-btn.is-pinned {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #93c5fd;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.45);
+}
+
+.hh-card-inline-stage-tag {
+  display: none;
+  color: #ffffff;
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-bottom: 3px;
+  width: fit-content;
+}
+
+/* Hide redundant non-pinned browse chrome in returning pinned-focus mode until "All Courses" clicked */
+.homepage-dashboard-container.hh-pinned-only-mode .hh-rail-slot-gallery {
+  display: block;
+}
+
+/* KS2 Calm Mode Enlarged Readability */
+.hh-dash-ks2-calm .stage-block-ks2 .module-card h4 {
+  font-size: 1rem !important;
+  line-height: 1.28 !important;
+}
+
+/* Mobile Compact Responsive Adjustments (<= 640px & <= 560px Horizontal Cards) */
+@media (max-width: 640px) {
+  .homepage-dashboard-container {
+    padding: 0 10px 76px !important;
+  }
+  .hh-dash-utility-strip {
+    gap: 5px;
+    padding: 0 0 6px 0;
+  }
+  .hh-dash-utility-strip .lbl-desk {
+    display: none !important;
+  }
+  .hh-dash-utility-strip .lbl-mob {
+    display: inline !important;
+  }
+  .hh-util-pill {
+    padding: 3px 8px;
+    font-size: 0.71rem;
+  }
+  .hh-util-btn {
+    padding: 4px 8px;
+    font-size: 0.71rem;
+  }
+  .hh-filter-tier1 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 0 2px;
+    gap: 0;
+  }
+  .hh-filter-tab {
+    min-height: 44px;
+    padding: 6px 4px;
+    font-size: 0.78rem;
+    gap: 4px;
+  }
+  .hh-filter-tab .lbl-desk {
+    display: none;
+  }
+  .hh-filter-tab .lbl-mob {
+    display: inline;
+  }
+  .hh-filter-tab[aria-selected='true']::after {
+    inset: auto 4px 0 4px;
+  }
+  .hh-lp-card-resume {
+    flex-wrap: nowrap !important;
+    padding: 8px 10px !important;
+  }
+  .hh-lp-actions .hh-lp-btn-subtle {
+    display: none !important;
+  }
+  .hh-install-s2-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+}
+
+@media (max-width: 420px) {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #sidebar-toggle-btn,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-mobile-dark-toggle,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-display-access,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code {
+    min-width: 31px !important;
+    width: 31px !important;
+    min-height: 33px !important;
+    height: 33px !important;
+  }
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-header-pupil-pill {
+    padding: 4px 8px !important;
+    font-size: 0.71rem !important;
+    max-width: 112px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 390px) {
+  .hh-filter-tab .hh-tab-cnt {
+    font-size: 0.62rem;
+    padding: 1px 4px;
+  }
+}
+
+@media (max-width: 560px) {
+  .curriculum-stage-header {
+    margin-bottom: 10px !important;
+    padding-bottom: 6px !important;
+    gap: 6px !important;
+  }
+  .curriculum-stage-header > div > span {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    font-size: 0.66rem !important;
+    padding: 2px 7px !important;
+  }
+  .curriculum-stage-header h3 {
+    font-size: 1.05rem !important;
+  }
+  .hh-pinned-add-tile {
+    min-height: 44px;
+    flex-direction: row;
+    padding: 9px 12px;
+  }
+  .hh-dash-main .modules-grid {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
+  }
+  .hh-dash-main .module-card {
+    flex-direction: row !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    padding: 8px 10px !important;
+    min-height: 94px !important;
+  }
+  .hh-dash-main .module-card-img {
+    width: 84px !important;
+    height: auto !important;
+    min-height: 78px !important;
+    margin: 0 !important;
+    border-radius: 7px !important;
+    border-bottom: none !important;
+    flex-shrink: 0 !important;
+  }
+  .hh-dash-main .module-card-corner-badge,
+  .hh-dash-main .module-card-trailer-badge {
+    display: none !important;
+  }
+  .hh-dash-main .hh-card-inline-stage-tag {
+    display: inline-block;
+  }
+  .hh-dash-main .module-card h4 {
+    font-size: 0.94rem !important;
+    min-height: 0 !important;
+    margin-bottom: 2px !important;
+    padding-right: 26px;
+  }
+  .hh-dash-main .module-card p {
+    font-size: 0.74rem !important;
+    min-height: 0 !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .hh-dash-main .module-card-footer {
+    margin-top: 5px !important;
+    padding-top: 4px !important;
+    font-size: 0.71rem !important;
+  }
+}
+
+/* Dark Theme ([data-theme='space']) & Easy Read Contrast Parity */
+[data-theme='space'] .hh-filter-bar,
+[data-theme='space'] .hh-filter-tier1,
+[data-theme='space'] .hh-rail-card,
+[data-theme='space'] .hh-util-pill,
+[data-theme='space'] .hh-util-btn {
+  background: #111827 !important;
+  border-color: rgba(148, 163, 184, 0.25) !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme='space'] .hh-filter-tier2 {
+  background: #0f172a !important;
+  border-color: rgba(148, 163, 184, 0.22) !important;
+}
+
+[data-theme='space'] .hh-filter-tab {
+  color: #94a3b8;
+}
+
+[data-theme='space'] .hh-filter-tab[aria-selected='true'] {
+  color: #f8fafc;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+[data-theme='space'] .hh-filter-tab[aria-selected='true']::after {
+  border-block-end-color: #60a5fa;
+}
+
+[data-theme='space'] .hh-tab-cnt {
+  background: #1e293b;
+  color: #cbd5e1;
+}
+
+[data-theme='space'] .hh-filter-subpill {
+  background: #1e293b;
+  border-color: #334155;
+  color: #cbd5e1;
+}
+
+[data-theme='space'] .hh-filter-subpill.active {
+  background: #3b82f6;
+  border-color: #60a5fa;
+  color: #ffffff;
+}
+
+[data-theme='space'] .hh-gcse-hub-link {
+  color: #93c5fd;
+}
+
+[data-theme='space'] .hh-rail-drill-btn,
+[data-theme='space'] .hh-rail-link-btn,
+[data-theme='space'] .hh-pinned-add-tile {
+  background: #1e293b !important;
+  border-color: rgba(148, 163, 184, 0.24) !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme='space'] .hh-rail-eyebrow,
+[data-theme='space'] .hh-rail-challenge-copy,
+[data-theme='space'] .hh-rail-progress-metric span {
+  color: #cbd5e1 !important;
+}
+
+[data-theme='space'] .hh-rail-challenge-cta {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border-color: rgba(251, 191, 36, 0.45) !important;
+  color: #fde68a !important;
+}
+
+/* Contrast Guard: Space Dark Theme + Easy Read (sen-mode) combined */
+html[data-theme='space'] body.sen-mode #btn-header-pupil-pill,
+body.sen-mode #btn-header-pupil-pill {
+  background: #fef3c7 !important;
+  border-color: #f59e0b !important;
+  color: #78350f !important;
+}
+html[data-theme='space'] body.sen-mode #btn-header-pupil-pill .hh-hp-callsign,
+html[data-theme='space'] body.sen-mode #btn-header-pupil-pill .hh-hp-pts {
+  color: #78350f !important;
+}
