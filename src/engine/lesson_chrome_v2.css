@@ -413,7 +413,8 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 5px 8px;
+  justify-content: flex-start !important;
+  gap: 5px 10px;
   margin: 7px 0 0 0;
   padding: 0;
   background: transparent;
@@ -425,6 +426,21 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
 .classroom-desk-locator-strip.is-hero-inline .cdl-kicker {
   color: #cbd5e1;
   font-size: 0.67rem;
+  flex-shrink: 0;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-pills-row {
+  gap: 6px;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0;
+  background: rgba(15, 23, 42, 0.68) !important;
+  border: 1px solid rgba(148, 163, 184, 0.38) !important;
+  border-radius: 6px;
+  overflow: hidden;
 }
 
 .classroom-desk-locator-strip.is-hero-inline .cdl-pill-btn,
@@ -444,6 +460,19 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   cursor: pointer;
 }
 
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-btn,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-tb-pdf,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-wb-full {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-tb-main,
+.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-wb-main {
+  border-right: 1px solid rgba(148, 163, 184, 0.28);
+}
+
 .classroom-desk-locator-strip.is-hero-inline .cdl-pill-btn:hover,
 .classroom-desk-locator-strip.is-hero-inline .cdl-pill-tb-pdf:hover,
 .classroom-desk-locator-strip.is-hero-inline .cdl-pill-wb-full:hover {
@@ -452,10 +481,19 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   color: #ffffff;
 }
 
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
+/* Scope hero artwork caption tooltip to hovering the right-hand artwork only */
+@media (hover: hover) {
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-bottom-tools .lesson-banner-tooltip {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateY(4px) !important;
+  }
+
+  body.hh-lesson-route-active .lesson-hero.lesson-hero-split:has(.lesson-hero-media:hover):not(:has(.lesson-hero-cameo:hover)):not(:has(.spec-anchor-btn:hover)):not(:has(.btn-banner-gallery:hover)) .lesson-hero-bottom-tools .lesson-banner-tooltip {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+  }
 }
 
 /* Compact Single-Row Launchpad Strip */

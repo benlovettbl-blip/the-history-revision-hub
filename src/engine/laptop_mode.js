@@ -12,8 +12,10 @@
  *   plus Portable JSON Backup & Restore (with quiet 5-lesson backup nudge).
  */
 
+import './writing_workspace.css';
 import { attachCoachControlsToBox, resetLessonCoachSession } from './coach_lens.js';
 import { closeSmartPaperLensIfOpen, initSmartPaperLensForLesson } from './smart_paper_lens.js';
+import { createWritingWorkspaceController } from './writing_workspace.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
 
 const MODE_STORAGE_KEY = 'hh_laptop_mode_enabled';
@@ -31,6 +33,7 @@ let activeContext = null;
 let headerWired = false;
 let activeDictationSession = null;
 let escListenerWired = false;
+let workspaceCtrl = null;
 
 function escHtml(str) {
   if (str == null) return '';
@@ -121,7 +124,10 @@ function syncHeaderControls() {
 
   let jumpBtn = document.getElementById('btn-laptop-export-jump');
   const drawerExists = Boolean(document.getElementById('hh-laptop-export-drawer'));
-  if (!jumpBtn && enabled && drawerExists) {
+  const wave2Active =
+    document.body.classList.contains('hh-wave2-workspace-ready') ||
+    Boolean(document.getElementById('hh-bar-typing-pill'));
+  if (!jumpBtn && enabled && drawerExists && !wave2Active) {
     jumpBtn = document.createElement('button');
     jumpBtn.type = 'button';
     jumpBtn.id = 'btn-laptop-export-jump';
@@ -140,9 +146,9 @@ function syncHeaderControls() {
     document.body.appendChild(jumpBtn);
   }
   if (jumpBtn) {
-    jumpBtn.style.display = enabled && drawerExists ? 'inline-flex' : 'none';
+    jumpBtn.style.display = enabled && drawerExists && !wave2Active ? 'inline-flex' : 'none';
     const jumpLbl = document.getElementById('laptop-export-jump-label');
-    if (jumpLbl && enabled && drawerExists) {
+    if (jumpLbl && enabled && drawerExists && !wave2Active) {
       const items = getExportItemsForScope('lesson');
       const reqItems = items.filter((i) => i.required !== false);
       const answeredReq = reqItems.filter((i) => i.answerText && i.answerText.trim()).length;
@@ -161,7 +167,10 @@ export function setLaptopModeEnabled(enabled) {
   syncHeaderControls();
   if (next) {
     document.querySelectorAll('textarea.hh-laptop-textarea').forEach((ta) => autoResizeTextarea(ta));
+    workspaceCtrl?.syncTriggerPills?.();
     updateExportDrawerSummary();
+  } else {
+    workspaceCtrl?.closeDock?.();
   }
   return next;
 }
@@ -265,9 +274,12 @@ export function saveLaptopWorkRecord(record) {
   const store = getLaptopWorkStore();
   const key = buildRecordKey(record.unitId, record.lessonId, record.questionId);
   const trimmed = String(record.answerText || '').trim();
+  const trimmedPupil =
+    typeof record.pupilText === 'string' ? record.pupilText.trim() : trimmed;
+  const trimmedPrefix = String(record.lockedPrefix || '').trim();
   const nowIso = new Date().toISOString();
 
-  if (!trimmed) {
+  if (!trimmed && !trimmedPupil && !trimmedPrefix) {
     if (store[key]) {
       delete store[key];
       writeLaptopWorkStore(store);
@@ -285,7 +297,19 @@ export function saveLaptopWorkRecord(record) {
     questionType: record.questionType === 'exam' ? 'exam' : 'check',
     questionLabel: String(record.questionLabel || ''),
     questionText: String(record.questionText || ''),
-    answerText: String(record.answerText || ''),
+    answerText: trimmed ? String(record.answerText || '') : '',
+    pupilText:
+      typeof record.pupilText === 'string'
+        ? record.pupilText
+        : String(record.answerText || ''),
+    lockedPrefix: trimmedPrefix ? `${trimmedPrefix} ` : '',
+    insertedKeywords: Array.isArray(record.insertedKeywords) ? record.insertedKeywords : [],
+    tierUsed: Number(record.tierUsed) || 0,
+    originalWordCount:
+      typeof record.originalWordCount === 'number'
+        ? record.originalWordCount
+        : countWords(trimmedPupil),
+    readinessStatus: String(record.readinessStatus || ''),
     updatedAt: nowIso,
   };
   store[key] = savedObj;
@@ -353,9 +377,10 @@ function buildLessonExportItems(lessonSchema, savedByKey) {
       const key = buildRecordKey(lessonSchema.unitId, lessonSchema.lessonId, q.questionId);
       const saved = savedByKey.get(key);
       const hasAnswer = Boolean(saved && saved.answerText && saved.answerText.trim());
+      const hasStarterOnly = Boolean(!hasAnswer && saved && saved.lockedPrefix && saved.lockedPrefix.trim());
       // Always export required questions (Stages 1-5 + Green Workbook tasks), even if blank!
       // Optional Blue Extra Practice questions are exported ONLY if the pupil actually typed an answer.
-      if (q.required === false && !hasAnswer) return;
+      if (q.required === false && !hasAnswer && !hasStarterOnly) return;
       seenKeys.add(key);
       items.push({
         unitId: lessonSchema.unitId,
@@ -369,6 +394,9 @@ function buildLessonExportItems(lessonSchema, savedByKey) {
         questionText: q.questionText,
         required: q.required !== false,
         answerText: hasAnswer ? saved.answerText : '',
+        lockedPrefix: saved?.lockedPrefix || '',
+        originalWordCount: saved?.originalWordCount,
+        readinessStatus: saved?.readinessStatus || '',
         updatedAt: saved?.updatedAt || '',
         orderIdx: idx,
       });
@@ -402,7 +430,11 @@ function getExportItemsForScope(scope = 'lesson') {
 
   const savedByKey = new Map();
   Object.entries(store).forEach(([k, r]) => {
-    if (r && typeof r.answerText === 'string' && r.answerText.trim()) {
+    if (
+      r &&
+      ((typeof r.answerText === 'string' && r.answerText.trim()) ||
+        (typeof r.lockedPrefix === 'string' && r.lockedPrefix.trim()))
+    ) {
       savedByKey.set(k, r);
     }
   });
@@ -604,14 +636,21 @@ function buildPlainTextExport(scope, records, { includeGaps = false } = {}) {
       const tag =
         item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : `Question ${idx + 1}`);
       const trimmed = String(item.answerText || '').trim();
-      if (!trimmed && !showFullGaps) {
+      const isStarterOnly = Boolean(!trimmed && item.lockedPrefix && item.lockedPrefix.trim());
+      if (!trimmed && !isStarterOnly && !showFullGaps) {
         omittedGaps.push({ item, idx });
         return;
       }
-      const wc = countWords(trimmed);
+      const wc =
+        typeof item.originalWordCount === 'number' && item.lockedPrefix
+          ? item.originalWordCount
+          : countWords(trimmed);
       lines.push(`${tag}${trimmed ? ` (${wc} word${wc === 1 ? '' : 's'})` : ''}: ${item.questionText}`);
       if (trimmed) {
         lines.push(trimmed);
+      } else if (isStarterOnly) {
+        lines.push(`Starter: "${item.lockedPrefix.trim()}" [Starter chosen — explanation not yet added]`);
+        lines.push(`Jump to ${getShortJumpLabel(item, idx)}: ${buildQuestionDeepLink(item)}`);
       } else {
         lines.push('[NOT ANSWERED YET — GAP TO COMPLETE]');
         lines.push(`Jump to ${getShortJumpLabel(item, idx)}: ${buildQuestionDeepLink(item)}`);
@@ -661,36 +700,60 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps
           const qTextEsc = escHtml(item.questionText);
 
           if (isBlank) {
-            if (!showFullGaps) {
+            const isStarterOnly = Boolean(item.lockedPrefix && item.lockedPrefix.trim());
+            if (!showFullGaps && !isStarterOnly) {
               compactGaps.push({ shortJump, deepLink });
               return '';
             }
-            const boxMinH = item.questionType === 'exam' ? '105px' : '56px';
-            const innerBlankHtml = forWord
-              ? `<p style="margin:0;color:#92400e;font-size:9.5pt;font-weight:700;">Not answered yet (Gap) &mdash; <a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;font-weight:700;">Jump to ${shortJump} in Hub &#8599;</a></p>`
-              : `<span class="qa-blank-hint">Not answered yet — complete in space below or on laptop</span>`;
+            const statusText = isStarterOnly ? 'Starter chosen — finish your explanation' : 'Not answered yet';
+            const innerBlankHtml = isStarterOnly
+              ? `<p style="margin:0 0 4pt 0;font-weight:700;color:#92400e;">Starter: &ldquo;${escHtml(item.lockedPrefix.trim())}&rdquo; <span style="font-weight:400;color:#78350f;">[Starter chosen — explanation not yet added]</span></p>${
+                  forWord
+                    ? `<p style="margin:0;"><a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;font-weight:700;">Finish ${shortJump} in Hub &#8599;</a></p>`
+                    : ''
+                }`
+              : `<p style="margin:0;font-style:italic;color:#64748b;">${
+                  forWord
+                    ? `Gap to complete &mdash; <a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;font-weight:700;font-style:normal;">Jump to ${shortJump} in Hub &#8599;</a>`
+                    : 'Not answered yet — complete in space below or on laptop'
+                }</p>`;
             return `
               <div class="qa-item qa-item-blank">
-                <div class="qa-q">
-                  <span class="qa-tag">${label}</span>
-                  <span class="qa-gap-badge">GAP</span>
-                  ${qTextEsc}
-                </div>
-                <div class="qa-a-blank" style="min-height:${boxMinH};">${innerBlankHtml}</div>
+                <table class="qa-head-table">
+                  <tr>
+                    <td class="qa-head-left">${label} &bull; <span style="color:#b45309;">${statusText}</span></td>
+                    ${forWord ? `<td class="qa-head-right"><a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;">Edit in Hub &#8599;</a></td>` : ''}
+                  </tr>
+                </table>
+                <div class="qa-q-stem">${qTextEsc}</div>
+                <table class="qa-blank-table">
+                  <tr>
+                    <td class="qa-blank-cell">${innerBlankHtml}</td>
+                  </tr>
+                </table>
               </div>
             `;
           }
 
-          const wc = countWords(trimmed);
-          const wcHtml = `<span class="qa-wc">(${wc} word${wc === 1 ? '' : 's'})</span>`;
+          const wc =
+            typeof item.originalWordCount === 'number' && item.lockedPrefix
+              ? item.originalWordCount
+              : countWords(trimmed);
           const paras = escHtml(trimmed).replace(/\n+/g, '<br>');
-          const editLinkHtml = forWord
-            ? ` <a href="${escHtml(deepLink)}" style="font-size:8.5pt;color:#4338ca;text-decoration:underline;font-weight:400;margin-left:6px;">Jump to ${shortJump} &#8599;</a>`
-            : '';
           return `
             <div class="qa-item">
-              <div class="qa-q"><span class="qa-tag">${label}</span> ${qTextEsc} ${wcHtml}${editLinkHtml}</div>
-              <div class="qa-a">${paras}</div>
+              <table class="qa-head-table">
+                <tr>
+                  <td class="qa-head-left">${label} &bull; <span style="font-weight:400;color:#475569;">${wc} word${wc === 1 ? '' : 's'}</span></td>
+                  ${forWord ? `<td class="qa-head-right"><a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;">Edit in Hub &#8599;</a></td>` : ''}
+                </tr>
+              </table>
+              <div class="qa-q-stem">${qTextEsc}</div>
+              <table class="qa-answer-table">
+                <tr>
+                  <td class="qa-answer-cell">${paras}</td>
+                </tr>
+              </table>
             </div>
           `;
         })
@@ -698,16 +761,20 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps
 
       const compactGapBarHtml =
         compactGaps.length > 0
-          ? `<div class="gap-summary-bar">
-              <strong>Unanswered (${compactGaps.length}):</strong>
-              ${compactGaps
-                .map((cg) =>
-                  forWord
-                    ? `<a href="${escHtml(cg.deepLink)}" style="color:#1d4ed8;text-decoration:underline;margin-left:8px;font-weight:700;">${cg.shortJump} &#8599;</a>`
-                    : `<span style="margin-left:8px;">${cg.shortJump}</span>`,
-                )
-                .join(' &middot; ')}
-            </div>`
+          ? `<table class="gap-summary-table">
+              <tr>
+                <td class="gap-summary-cell">
+                  <strong>Still to finish (${compactGaps.length}):</strong>
+                  ${compactGaps
+                    .map((cg) =>
+                      forWord
+                        ? `<a href="${escHtml(cg.deepLink)}" style="color:#1d4ed8;text-decoration:underline;margin-left:10pt;font-weight:700;">${cg.shortJump} &#8599;</a>`
+                        : `<span style="margin-left:10pt;">${cg.shortJump}</span>`,
+                    )
+                    .join(' &middot; ')}
+                </td>
+              </tr>
+            </table>`
           : '';
 
       return `
@@ -723,160 +790,197 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps
   const wordAttrs = forWord
     ? `xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"`
     : '';
+  const wordXmlHead = forWord
+    ? `<!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom><w:DoNotOptimizeForBrowser/></w:WordDocument></xml><![endif]-->`
+    : '';
 
   return `<!DOCTYPE html>
 <html lang="en" ${wordAttrs}>
 <head>
   <meta charset="utf-8">
   <title>${escHtml(title)} — The History Revision Hub</title>
+  ${wordXmlHead}
   <style>
-    @page { size: A4; margin: 14mm; }
+    @page { size: 210mm 297mm; margin: ${forWord ? '18mm' : '15mm'}; }
+    @page WordSection1 { size: 210mm 297mm; margin: 18mm; }
+    div.WordSection1 { page: WordSection1; }
     body {
-      font-family: ${forWord ? 'Calibri, Arial, sans-serif' : "'Inter', 'Segoe UI', Arial, sans-serif"};
-      color: #000000;
+      font-family: ${forWord ? 'Arial, Calibri, sans-serif' : "'Inter', Arial, sans-serif"};
+      color: #0f172a;
       background: #ffffff;
-      font-size: 11pt;
-      line-height: 1.48;
+      font-size: ${forWord ? '13pt' : '12pt'};
+      line-height: 1.6;
       margin: 0;
       padding: ${forWord ? '0' : '14px'};
     }
     .sheet {
-      max-width: 760px;
+      max-width: 720px;
       margin: 0 auto;
-      ${forWord ? '' : 'border: 1.5px dashed #64748b; padding: 16px 20px; border-radius: 4px;'}
+      ${forWord ? '' : 'border: 1.5px dashed #64748b; padding: 18px 22px; border-radius: 4px;'}
     }
     .cut-note {
-      font-size: 8.5pt;
+      font-size: 9.5pt;
       color: #475569;
       text-align: right;
-      margin-bottom: 6px;
+      margin-bottom: 6pt;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
     }
     .header-box {
-      border-bottom: 2px solid #000000;
-      padding-bottom: 8px;
-      margin-bottom: 14px;
+      border-bottom: 2pt solid #1e293b;
+      padding-bottom: 10pt;
+      margin-bottom: 16pt;
     }
     .doc-brand {
-      font-size: 8.5pt;
+      font-size: 10pt;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #334155;
-      margin-bottom: 3px;
+      color: #475569;
+      margin-bottom: 4pt;
     }
     h1 {
-      font-size: 14.5pt;
-      margin: 0 0 8px 0;
-      color: #000000;
+      font-size: 17pt;
+      line-height: 1.3;
+      margin: 0 0 10pt 0;
+      color: #1e293b;
     }
-    .meta-row {
-      font-size: 10pt;
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12pt;
       color: #111827;
+      background: ${forWord ? '#f8fafc' : '#ffffff'};
+      border: 1pt solid #cbd5e1;
     }
-    .meta-row span {
-      display: inline-block;
-      margin-right: 18px;
+    .meta-table td {
+      padding: 6pt 10pt;
+      border-right: 1pt solid #cbd5e1;
+      text-align: left;
+    }
+    .meta-table td:last-child {
+      border-right: none;
     }
     .lesson-heading {
-      font-size: 12pt;
-      border-bottom: 1px solid #94a3b8;
-      padding-bottom: 3px;
-      margin: 16px 0 10px 0;
+      font-size: 14pt;
+      color: #1e293b;
+      border-bottom: 1pt solid #94a3b8;
+      padding-bottom: 4pt;
+      margin: 18pt 0 12pt 0;
       page-break-after: avoid;
     }
     .qa-item {
-      margin-bottom: 12px;
+      margin-bottom: 18pt;
       page-break-inside: avoid;
     }
-    .qa-q {
-      font-weight: 700;
+    .qa-head-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 4pt;
+    }
+    .qa-head-left {
       font-size: 10.5pt;
-      margin-bottom: 4px;
-      color: #000000;
-    }
-    .qa-tag {
-      display: inline-block;
-      border: 1px solid #334155;
-      padding: 0 5px;
-      font-size: 8.5pt;
-      margin-right: 5px;
-      text-transform: uppercase;
-    }
-    .qa-a {
-      margin-left: 4px;
-      padding-left: 10px;
-      border-left: 2px solid #94a3b8;
-      font-size: 10.8pt;
-      color: #111827;
-    }
-    .qa-gap-badge {
-      display: inline-block;
-      border: 1px solid #b45309;
-      background: #fef3c7;
-      color: #92400e;
-      padding: 0 5px;
-      font-size: 8pt;
       font-weight: 700;
-      margin-right: 5px;
-      text-transform: uppercase;
+      color: #1e3a8a;
+      text-align: left;
+      padding: 0;
     }
-    .qa-a-blank {
-      margin-left: 4px;
-      margin-top: 4px;
-      padding: 8px 10px;
-      border: 1.5px dashed #94a3b8;
-      background: #f8fafc;
-      border-radius: 4px;
-    }
-    .qa-blank-hint {
-      font-size: 9pt;
-      color: #64748b;
-      font-style: italic;
-    }
-    .qa-wc {
+    .qa-head-right {
+      font-size: 10pt;
       font-weight: 400;
-      font-size: 8.8pt;
-      color: #475569;
-      margin-left: 4px;
+      text-align: right;
+      padding: 0;
     }
-    .gap-summary-bar {
-      margin-top: 12px;
-      padding: 7px 10px;
-      border: 1px dashed #94a3b8;
-      background: #f8fafc;
-      font-size: 9.2pt;
-      color: #334155;
-      page-break-inside: avoid;
-    }
-    .teacher-feedback-box {
-      margin-top: 16px;
-      border: 1.5px solid #000000;
-      padding: 8px 11px;
-      page-break-inside: avoid;
-    }
-    .teacher-feedback-title {
-      font-size: 9pt;
+    .qa-q-stem {
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 3px;
-      margin-bottom: 6px;
-      color: #000000;
+      font-size: 13pt;
+      line-height: 1.45;
+      color: #0f172a;
+      margin: 0 0 8pt 0;
+      text-align: left;
     }
-    .teacher-feedback-row {
-      font-size: 9.5pt;
-      margin: 6px 0;
+    .qa-answer-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .qa-answer-cell {
+      border-left: 3.5pt solid #4f46e5;
+      background: ${forWord ? '#f8fafc' : '#ffffff'};
+      padding: 10pt 14pt;
+      font-size: ${forWord ? '13pt' : '12pt'};
+      line-height: 1.6;
       color: #111827;
+      text-align: left;
+    }
+    .qa-blank-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .qa-blank-cell {
+      border-left: 3.5pt solid #d97706;
+      background: ${forWord ? '#fffbeb' : '#ffffff'};
+      padding: 10pt 14pt;
+      font-size: 12pt;
+      line-height: 1.55;
+      color: #111827;
+      text-align: left;
+      ${forWord ? '' : 'min-height: 52pt;'}
+    }
+    .gap-summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10pt;
+      margin-bottom: 14pt;
+      page-break-inside: avoid;
+    }
+    .gap-summary-cell {
+      border: 1pt solid #cbd5e1;
+      background: ${forWord ? '#f8fafc' : '#ffffff'};
+      padding: 8pt 12pt;
+      font-size: 11.5pt;
+      line-height: 1.5;
+      color: #334155;
+      text-align: left;
+    }
+    .feedback-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18pt;
+      border: 1pt solid #94a3b8;
+      page-break-inside: avoid;
+      font-size: 11.5pt;
+      line-height: 1.5;
+    }
+    .feedback-title-cell {
+      background: ${forWord ? '#f1f5f9' : '#ffffff'};
+      border-bottom: 1pt solid #94a3b8;
+      padding: 7pt 12pt;
+      font-size: 11pt;
+      font-weight: 700;
+      color: #0f172a;
+      text-align: left;
+    }
+    .feedback-cell {
+      border-bottom: 1pt solid #cbd5e1;
+      padding: 9pt 12pt 16pt 12pt;
+      color: #111827;
+      text-align: left;
+      vertical-align: top;
+    }
+    .feedback-half-cell {
+      width: 50%;
+      padding: 8pt 12pt 12pt 12pt;
+      border-right: 1pt solid #cbd5e1;
+      color: #111827;
+      text-align: left;
+      vertical-align: top;
+    }
+    .feedback-half-cell:last-child {
+      border-right: none;
     }
     .footer-note {
-      margin-top: 14px;
-      padding-top: 6px;
-      border-top: 1px solid #cbd5e1;
-      font-size: 8.5pt;
+      margin-top: 12pt;
+      font-size: 10.5pt;
       color: #475569;
+      text-align: left;
     }
     @media print {
       body { padding: 0; }
@@ -885,26 +989,37 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps
   </style>
 </head>
 <body>
-  <div class="sheet">
+  <div class="${forWord ? 'WordSection1' : 'sheet'}">
     ${forWord ? '' : '<div class="cut-note">Cut &amp; Stick in Exercise Book</div>'}
     <div class="header-box">
-      <div class="doc-brand">The History Revision Hub &bull; Laptop Mode Work Sheet</div>
+      <div class="doc-brand">The History Revision Hub &bull; Lesson Work</div>
       <h1>${escHtml(title)}</h1>
-      <div class="meta-row">
-        <span><strong>Name:</strong> ${escHtml(meta.name || '________________________')}</span>
-        <span><strong>Class:</strong> ${escHtml(meta.className || '____________')}</span>
-        <span><strong>Date:</strong> ${escHtml(dateStr)}</span>
-      </div>
+      <table class="meta-table">
+        <tr>
+          <td><strong>Name:</strong> ${escHtml(meta.name || '')}</td>
+          <td><strong>Class:</strong> ${escHtml(meta.className || '')}</td>
+          <td><strong>Date:</strong> ${escHtml(dateStr)}</td>
+        </tr>
+      </table>
     </div>
     ${sectionsHtml}
-    <div class="teacher-feedback-box">
-      <div class="teacher-feedback-title">Teacher Feedback &amp; Marking</div>
-      <div class="teacher-feedback-row"><strong>WWW (What Went Well):</strong> ____________________________________________________________</div>
-      <div class="teacher-feedback-row"><strong>EBI (Even Better If):</strong> ______________________________________________________________</div>
-      <div class="teacher-feedback-row"><strong>Mark / Effort:</strong> ________________________ &nbsp;&nbsp;&nbsp; <strong>Checked by:</strong> ________________________</div>
-    </div>
+    <table class="feedback-table">
+      <tr>
+        <td colspan="2" class="feedback-title-cell">Teacher Feedback &amp; Marking</td>
+      </tr>
+      <tr>
+        <td colspan="2" class="feedback-cell"><strong>What Went Well (WWW):</strong></td>
+      </tr>
+      <tr>
+        <td colspan="2" class="feedback-cell"><strong>Even Better If (EBI):</strong></td>
+      </tr>
+      <tr>
+        <td class="feedback-half-cell"><strong>Mark / Effort:</strong></td>
+        <td class="feedback-half-cell"><strong>Checked By:</strong></td>
+      </tr>
+    </table>
     <div class="footer-note">
-      Completed: ${answeredCount} of ${records.length} question${records.length === 1 ? '' : 's'}${gapCount > 0 ? ` &bull; ${gapCount} gap${gapCount === 1 ? '' : 's'} remaining` : ' &bull; All complete'} &bull; Total words: ${records.reduce((s, r) => s + countWords(r.answerText), 0)}
+      Completed: ${answeredCount} of ${records.length} question${records.length === 1 ? '' : 's'}${gapCount > 0 ? ` &bull; ${gapCount} still to finish` : ' &bull; All complete'} &bull; Total words: ${records.reduce((s, r) => s + countWords(r.answerText), 0)}
     </div>
   </div>
 </body>
@@ -1087,6 +1202,7 @@ export function importBackupJsonText(jsonText) {
     }
 
     refreshVisibleInputsFromStore();
+    workspaceCtrl?.syncTriggerPills?.();
     updateExportDrawerSummary();
     showDrawerStatus(
       `Restored ${merged} saved answer${merged === 1 ? '' : 's'}${skipped ? ` (${skipped} newer local answers kept)` : ''}.`,
@@ -1182,6 +1298,7 @@ function updateExportDrawerSummary() {
     }
   }
   syncHeaderControls();
+  workspaceCtrl?.syncTriggerPills?.();
   updateBackupNudgeUI();
 }
 
@@ -1740,12 +1857,61 @@ function setPrecisionDictateEnabled(enabled) {
 }
 
 function stopActiveDictation() {
-  if (!activeDictationSession) return;
+  if (!activeDictationSession) return false;
   const session = activeDictationSession;
   activeDictationSession = null;
   try {
     session.stop();
   } catch (_) {}
+  return true;
+}
+
+function ensureWritingWorkspace() {
+  if (!workspaceCtrl) {
+    workspaceCtrl = createWritingWorkspaceController({
+      getContext: () => activeContext,
+      getQuestions: () => (Array.isArray(activeContext?.questions) ? activeContext.questions : []),
+      getStore: getLaptopWorkStore,
+      buildKey: buildRecordKey,
+      saveRecord: saveLaptopWorkRecord,
+      wireDictation: wireDictationControls,
+      stopDictation: stopActiveDictation,
+      getPupilMeta,
+      savePupilMeta,
+      onPrintExport: handlePrintExport,
+      onCopyExport: handleCopyExport,
+      onWordExport: handleWordExport,
+      onBackupJson: exportBackupJson,
+      onSyncSummary: updateExportDrawerSummary,
+    });
+  }
+  return workspaceCtrl;
+}
+
+function resolveSafeDictationRange(textarea) {
+  const val = String(textarea?.value || '');
+  if (!textarea || (typeof document !== 'undefined' && document.activeElement !== textarea)) {
+    return { start: val.length, end: val.length };
+  }
+  let start = typeof textarea.selectionStart === 'number' ? textarea.selectionStart : val.length;
+  let end = typeof textarea.selectionEnd === 'number' ? textarea.selectionEnd : start;
+
+  // Guard against stale selection at index 0 when text already exists
+  if (start === 0 && end === 0 && val.length > 0) {
+    return { start: val.length, end: val.length };
+  }
+
+  // Never split inside the middle of an existing word (e.g. "Ga|len's" -> snap to end of word)
+  if (start === end && start > 0 && start < val.length) {
+    const wordChar = /[A-Za-z0-9'\u2019]/;
+    if (wordChar.test(val[start - 1]) && wordChar.test(val[start])) {
+      while (start < val.length && wordChar.test(val[start])) {
+        start += 1;
+      }
+      end = start;
+    }
+  }
+  return { start, end: Math.max(start, end) };
 }
 
 function joinDictatedSegment(basePrefix, spokenText, baseSuffix) {
@@ -1834,10 +2000,9 @@ function float32ToPcm16Base64(float32, inputRate) {
 
 async function startPrecisionDictationSession({ textarea, btn, liveEl, chipsEl, key }) {
   const vocabTerms = activeContext?.vocabTerms || [];
-  const selStart = typeof textarea.selectionStart === 'number' ? textarea.selectionStart : textarea.value.length;
-  const selEnd = typeof textarea.selectionEnd === 'number' ? textarea.selectionEnd : selStart;
-  const basePrefix = textarea.value.slice(0, selStart);
-  const baseSuffix = textarea.value.slice(selEnd);
+  const initRange = resolveSafeDictationRange(textarea);
+  const basePrefix = textarea.value.slice(0, initRange.start);
+  const baseSuffix = textarea.value.slice(initRange.end);
 
   btn.classList.add('is-listening');
   btn.innerHTML = `<i class="fa-solid fa-stop"></i> <span>Stop</span>`;
@@ -1990,11 +2155,6 @@ function startBrowserSpeechDictation({ textarea, btn, liveEl, chipsEl, key }) {
   }
 
   const vocabTerms = activeContext?.vocabTerms || [];
-  const selStart = typeof textarea.selectionStart === 'number' ? textarea.selectionStart : textarea.value.length;
-  const selEnd = typeof textarea.selectionEnd === 'number' ? textarea.selectionEnd : selStart;
-  const basePrefix = textarea.value.slice(0, selStart);
-  const baseSuffix = textarea.value.slice(selEnd);
-  let finalAccum = '';
   let stopped = false;
 
   const rec = new SpeechRec();
@@ -2024,19 +2184,27 @@ function startBrowserSpeechDictation({ textarea, btn, liveEl, chipsEl, key }) {
 
   rec.onresult = (event) => {
     let interim = '';
-    let addedFinal = false;
+    let chunkFinal = '';
     for (let i = event.resultIndex; i < event.results.length; i++) {
       const transcript = event.results[i][0]?.transcript || '';
       if (event.results[i].isFinal) {
-        finalAccum += `${transcript.trim()} `;
-        addedFinal = true;
+        chunkFinal += `${transcript.trim()} `;
       } else {
         interim += transcript;
       }
     }
-    if (addedFinal) {
-      const normalized = applyVocabCasing(finalAccum.trim(), vocabTerms);
-      textarea.value = joinDictatedSegment(basePrefix, normalized, baseSuffix);
+    if (chunkFinal.trim()) {
+      const { start, end } = resolveSafeDictationRange(textarea);
+      const before = textarea.value.slice(0, start);
+      const after = textarea.value.slice(end);
+      const normalized = applyVocabCasing(chunkFinal.trim(), vocabTerms);
+      const needsLeftSpace = before.length > 0 && !/\s$/.test(before);
+      const nextCaretPos = before.length + (needsLeftSpace ? 1 : 0) + normalized.length;
+      textarea.value = joinDictatedSegment(before, normalized, after);
+      try {
+        textarea.selectionStart = nextCaretPos;
+        textarea.selectionEnd = nextCaretPos;
+      } catch (_) {}
       if (textarea.classList.contains('hh-laptop-textarea')) autoResizeTextarea(textarea);
       textarea.dispatchEvent(new Event('input', { bubbles: true }));
     }
@@ -2076,18 +2244,20 @@ function startBrowserSpeechDictation({ textarea, btn, liveEl, chipsEl, key }) {
   }
 }
 
-function wireDictationControls({ textarea, btn, liveEl, chipsEl, meta }) {
+function wireDictationControls({ textarea, btn, liveEl, chipsEl, meta, getMeta }) {
   if (!textarea || !btn) return;
-  const key = buildRecordKey(meta.unitId, meta.lessonId, meta.questionId);
   if (!escListenerWired && typeof document !== 'undefined') {
     escListenerWired = true;
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && activeDictationSession) {
+        e.preventDefault();
         stopActiveDictation();
       }
     });
   }
   btn.addEventListener('click', () => {
+    const resolvedMeta = typeof getMeta === 'function' ? getMeta() : meta;
+    const key = buildRecordKey(resolvedMeta?.unitId, resolvedMeta?.lessonId, resolvedMeta?.questionId);
     if (activeDictationSession?.key === key) {
       stopActiveDictation();
       setDictateStatus(liveEl, '');
@@ -2242,10 +2412,52 @@ function attachSyncBarToExistingTextarea(ta, meta) {
   wireDictationControls({ textarea: ta, btn: dictateBtn, liveEl, chipsEl, meta });
 }
 
+function createWriteTriggerPill(qMeta, extraClass = '') {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = `hh-write-trigger-pill hh-laptop-only-flex${extraClass ? ` ${extraClass}` : ''}`;
+  btn.setAttribute('data-hh-write-q', String(qMeta.questionId || ''));
+  btn.setAttribute('data-status', 'not_started');
+  btn.title = `Open Writing Workspace for ${qMeta.questionLabel || qMeta.questionId}`;
+  btn.innerHTML = `<span class="hh-write-status-dot" aria-hidden="true"></span><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i><span class="hh-write-pill-lbl">Write</span><span class="hh-write-pill-wc" hidden></span>`;
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    ensureWritingWorkspace().openQuestion(qMeta.questionId, { triggerEl: btn });
+  });
+  ensureWritingWorkspace().registerTriggerPill(qMeta.questionId, btn);
+  return btn;
+}
+
+function injectStickyBarTypingPill(container) {
+  document.querySelectorAll('#hh-bar-typing-pill').forEach((el) => el.remove());
+  const utilsHost =
+    container.querySelector('.sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-utils') ||
+    container.querySelector('.ocr-sticky-dock > div');
+  if (!utilsHost) return;
+
+  const pill = document.createElement('button');
+  pill.type = 'button';
+  pill.id = 'hh-bar-typing-pill';
+  pill.className = 'hh-laptop-only-flex no-print';
+  pill.title = 'Open Writing Workspace & Export Checklist';
+  pill.innerHTML = `<span class="hh-bar-typing-dot" aria-hidden="true"></span><span id="hh-bar-typing-pill-text">Typing: ON (0/0)</span>`;
+  pill.addEventListener('click', () => {
+    ensureWritingWorkspace().toggleOrOpen();
+  });
+  utilsHost.prepend(pill);
+}
+
 function injectTypingBoxes(container, ctx) {
   container
-    .querySelectorAll('.hh-laptop-box, .hh-laptop-exam-sync-bar, .hh-laptop-coach-panel, .hh-laptop-dictate-live, .hh-laptop-vocab-chips')
+    .querySelectorAll(
+      '.hh-laptop-box, .hh-laptop-exam-sync-bar, .hh-laptop-coach-panel, .hh-laptop-dictate-live, .hh-laptop-vocab-chips, .hh-write-trigger-pill',
+    )
     .forEach((el) => el.remove());
+
+  const ws = ensureWritingWorkspace();
+  ws.clearTriggers();
+  document.body?.classList.add('hh-wave2-workspace-ready');
 
   const stages = Array.isArray(ctx.lesson?.workbook_stages) ? ctx.lesson.workbook_stages : [];
   const registeredQuestions = [];
@@ -2255,7 +2467,10 @@ function injectTypingBoxes(container, ctx) {
       questionType: meta.questionType === 'exam' ? 'exam' : 'check',
       questionLabel: meta.questionLabel,
       questionText: meta.questionText,
+      stageNum: meta.stageNum,
+      stripIndex: meta.stripIndex,
       required: meta.required !== false,
+      anchorEl: meta.anchorEl || null,
     });
   };
 
@@ -2268,9 +2483,6 @@ function injectTypingBoxes(container, ctx) {
       const qText = String(stg.question || '').trim();
       if (!qText) return;
 
-      const checkDetails = Array.from(station.querySelectorAll(':scope > details')).find((d) =>
-        /Check Beat/i.test(d.textContent || ''),
-      );
       const qMeta = {
         ...ctx,
         questionId: `check_${stageNum}`,
@@ -2280,26 +2492,24 @@ function injectTypingBoxes(container, ctx) {
         stageNum,
         unitData: ctx.unitData,
         required: true,
+        anchorEl: station,
       };
       registerQ(qMeta);
-      const box = createCollapsibleTypingBox(
-        qMeta,
-        `Type your answer to Check Beat ${stageNum} here...`,
-      );
-      if (checkDetails) {
-        checkDetails.insertAdjacentElement('afterend', box);
-      } else {
-        station.appendChild(box);
-      }
+      const pill = createWriteTriggerPill(qMeta);
+      const headerActions =
+        station.querySelector('.stage-spotlight-btn, [data-action="open-stage-spotlight"], .btn-stage-spotlight')?.parentElement ||
+        station.firstElementChild;
+      if (headerActions) headerActions.appendChild(pill);
     });
 
-    // Bind existing OCR Exam Practice textareas so they auto-save & export without duplicate boxes
+    // Bind OCR Exam Practice strips cleanly with docked Write triggers
     const ocrExamStation = container.querySelector('#ocr-exam-practice-station');
     if (ocrExamStation) {
       const examTextareas = ocrExamStation.querySelectorAll('textarea[id$="_input"]');
       examTextareas.forEach((ta, idx) => {
         const detailsEl = ta.closest('details');
-        const summaryText = detailsEl?.querySelector('summary')?.innerText || `Exam Task ${idx + 1}`;
+        const summaryEl = detailsEl?.querySelector('summary');
+        const summaryText = summaryEl?.innerText || `Exam Task ${idx + 1}`;
         const cleanQ = summaryText
           .replace(/Practise\s*&\s*WAGOLL\s*▾?/i, '')
           .replace(/\s+/g, ' ')
@@ -2314,13 +2524,21 @@ function injectTypingBoxes(container, ctx) {
           stripIndex: idx,
           unitData: ctx.unitData,
           required: true,
+          anchorEl: detailsEl || ta.parentElement,
         };
         registerQ(qMeta);
-        attachSyncBarToExistingTextarea(ta, qMeta);
+        const pill = createWriteTriggerPill(qMeta);
+        if (summaryEl) {
+          summaryEl.appendChild(pill);
+        } else if (detailsEl) {
+          detailsEl.prepend(pill);
+        }
       });
     }
     ctx.questions = registeredQuestions;
     saveLessonSchema(ctx, registeredQuestions);
+    injectStickyBarTypingPill(container);
+    ws.syncTriggerPills();
     return;
   }
 
@@ -2343,19 +2561,15 @@ function injectTypingBoxes(container, ctx) {
       stageNum,
       unitData: ctx.unitData,
       required: true,
+      anchorEl: banner,
     };
     registerQ(qMeta);
-    const box = createCollapsibleTypingBox(
-      qMeta,
-      `Type your Stage ${stageNum} notes or answer here...`,
-    );
-    banner.insertAdjacentElement('afterend', box);
+    const pill = createWriteTriggerPill(qMeta);
+    const actionsSlot = banner.querySelector('.narrative-chunk-audio') || banner.querySelector('.stage-header-single-row') || banner;
+    actionsSlot.appendChild(pill);
   });
 
   // C. Standard Exam / Workbook Tasks (details.wb-question-strip)
-  // Green Workbook strips (wb-strip-green) are REQUIRED (exported even when blank).
-  // Blue Extra Practice strips (wb-strip-blue) are OPTIONAL (exported only when answered).
-  const wiredExistingTas = new Set();
   const wbStrips = container.querySelectorAll('details.wb-question-strip');
   wbStrips.forEach((strip, idx) => {
     const workspace = strip.querySelector('.wb-writing-workspace') || strip.querySelector('.wb-strip-body');
@@ -2378,24 +2592,19 @@ function injectTypingBoxes(container, ctx) {
       isBlueExtra,
       unitData: ctx.unitData,
       required: !isBlueExtra,
+      anchorEl: strip,
     };
     registerQ(qMeta);
-
-    const existingTa = workspace.querySelector('textarea.student-answer-input');
-    if (existingTa) {
-      wiredExistingTas.add(existingTa);
-      attachSyncBarToExistingTextarea(existingTa, qMeta);
+    const summaryEl = strip.querySelector(':scope > summary');
+    const pill = createWriteTriggerPill(qMeta);
+    if (summaryEl) {
+      summaryEl.appendChild(pill);
     } else {
-      const box = createCollapsibleTypingBox(
-        qMeta,
-        'Draft your full written answer here — auto-saves every keystroke on this laptop...',
-      );
-      workspace.prepend(box);
+      workspace.prepend(pill);
     }
   });
 
   // D. Standalone Extended Writing / Written Assessments outside wb-question-strip
-  // Strictly skip anything inside primary source drawers (.cme-source-drawer / .source-card / .primary-source-card)
   const standaloneBoxes = container.querySelectorAll(
     '.extended-writing-box, .extended-writing-task-card',
   );
@@ -2414,20 +2623,10 @@ function injectTypingBoxes(container, ctx) {
       questionText: stem,
       unitData: ctx.unitData,
       required: true,
+      anchorEl: card,
     };
     registerQ(qMeta);
-
-    const existingTa = card.querySelector('textarea.student-answer-input');
-    if (existingTa && !wiredExistingTas.has(existingTa)) {
-      wiredExistingTas.add(existingTa);
-      attachSyncBarToExistingTextarea(existingTa, qMeta);
-    } else if (!existingTa) {
-      const box = createCollapsibleTypingBox(
-        qMeta,
-        'Type your extended written response here — auto-saves on this laptop...',
-      );
-      card.appendChild(box);
-    }
+    card.appendChild(createWriteTriggerPill(qMeta, 'hh-write-trigger-pill--inline'));
   });
 
   // E. Essay Planning Matrix Scratchpads (.essay-planning-card)
@@ -2435,9 +2634,8 @@ function injectTypingBoxes(container, ctx) {
   let planIdx = 0;
   planCards.forEach((card) => {
     const existingTa = card.querySelector('textarea.student-answer-input');
-    if (!existingTa || wiredExistingTas.has(existingTa)) return;
+    if (!existingTa) return;
     planIdx += 1;
-    wiredExistingTas.add(existingTa);
     const stem =
       card.querySelector('div[style*="font-weight: 700"]')?.textContent?.replace(/\s+/g, ' ').trim() ||
       'Essay Planning Scratchpad';
@@ -2449,13 +2647,16 @@ function injectTypingBoxes(container, ctx) {
       questionText: stem,
       unitData: ctx.unitData,
       required: false,
+      anchorEl: card,
     };
     registerQ(qMeta);
-    attachSyncBarToExistingTextarea(existingTa, qMeta);
+    card.appendChild(createWriteTriggerPill(qMeta, 'hh-write-trigger-pill--inline'));
   });
 
   ctx.questions = registeredQuestions;
   saveLessonSchema(ctx, registeredQuestions);
+  injectStickyBarTypingPill(container);
+  ws.syncTriggerPills();
 }
 
 function injectExportDrawer(container) {
@@ -2649,6 +2850,19 @@ function handleDeepLinkFromUrl(container) {
     const targetQ = params.get('q');
     if (!wantsLaptop && !targetQ) return;
 
+    // Wait until the requested lesson is actually rendered before consuming ?q= / ?laptop=
+    // (on boot, switchView('lessons') may render Lesson 1 briefly before main.js jumps to Lesson N).
+    const reqLessonRaw = String(params.get('lesson') || '').trim();
+    if (reqLessonRaw && activeContext) {
+      const reqNum = /^\d+$/.test(reqLessonRaw) ? Number(reqLessonRaw) : null;
+      const curNum = Number(activeContext.lessonNum);
+      const curSlug = String(activeContext.lesson?.slug || '').trim();
+      const curId = String(activeContext.lessonId || '').trim();
+      const matchesNum = reqNum !== null && curNum === reqNum;
+      const matchesSlug = reqLessonRaw === curSlug || reqLessonRaw === curId;
+      if (!matchesNum && !matchesSlug) return;
+    }
+
     if ((wantsLaptop || targetQ) && !isLaptopModeEnabled()) {
       setLaptopModeEnabled(true);
     }
@@ -2658,9 +2872,15 @@ function handleDeepLinkFromUrl(container) {
       window._hhPendingLaptopDeepLink = true;
       setTimeout(() => {
         window._hhPendingLaptopDeepLink = false;
-      }, 1200);
+      }, 1500);
 
       const safeQ = targetQ.replace(/[^a-zA-Z0-9_-]/g, '');
+      const pillBtn = container.querySelector(`[data-hh-write-q="${safeQ}"]`);
+      if (pillBtn) {
+        setTimeout(() => {
+          ensureWritingWorkspace().openQuestion(safeQ, { triggerEl: pillBtn });
+        }, 260);
+      }
       const ta = container.querySelector(`[data-hh-question-id="${safeQ}"]`);
       if (ta) {
         let cur = ta.parentElement;
@@ -2715,6 +2935,7 @@ export function initLaptopModeForLesson({ container, unitData, unitId, lesson, l
   stopActiveDictation();
   resetLessonCoachSession();
   closeSmartPaperLensIfOpen();
+  workspaceCtrl?.closeDock?.();
   initGlobalLaptopModeHeader();
 
   const cleanUnitTitle = String(unitData?.title || unitId || 'History Unit')
@@ -2747,6 +2968,9 @@ if (typeof window !== 'undefined') {
     getStore: getLaptopWorkStore,
     saveRecord: saveLaptopWorkRecord,
     refreshInputs: refreshVisibleInputsFromStore,
+    openQuestion: (qId, opts) => ensureWritingWorkspace().openQuestion(qId, opts),
+    closeWorkspace: () => workspaceCtrl?.closeDock?.(),
+    openExportTab: () => ensureWritingWorkspace().openExportTab(),
     exportBackupJson,
     importBackupJsonText,
     initForLesson: initLaptopModeForLesson,

@@ -196,7 +196,7 @@ function wireLessonMenuPopovers(container) {
   return () => cleanups.forEach((fn) => fn());
 }
 
-export function cleanupLessonChromeV2() {
+export function cleanupLessonChromeV2({ keepWave2 = false } = {}) {
   if (typeof activeCleanup === 'function') {
     try {
       activeCleanup();
@@ -205,7 +205,17 @@ export function cleanupLessonChromeV2() {
   }
   if (typeof document !== 'undefined') {
     document.body?.classList.remove('hh-lesson-route-active', 'hh-mobile-chrome-hidden');
+    if (!keepWave2) {
+      document.body?.classList.remove('hh-writing-dock-open', 'hh-wave2-workspace-ready');
+    }
     document.documentElement?.classList.remove('hh-lesson-scroll-pad');
+  }
+  if (
+    !keepWave2 &&
+    typeof window !== 'undefined' &&
+    typeof window.hhLaptopMode?.closeWorkspace === 'function'
+  ) {
+    window.hhLaptopMode.closeWorkspace();
   }
 }
 
@@ -215,7 +225,7 @@ if (typeof window !== 'undefined') {
 
 export function initLessonChromeV2({ container, isOcr = false } = {}) {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
-  cleanupLessonChromeV2();
+  cleanupLessonChromeV2({ keepWave2: true });
 
   const root = container || document.getElementById('content-area') || document;
   document.body.classList.add('hh-lesson-route-active');

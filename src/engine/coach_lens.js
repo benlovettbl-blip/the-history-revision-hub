@@ -107,7 +107,7 @@ export function resolveCoachEndpoint() {
   return '/api/coach_feedback';
 }
 
-async function fetchStageAnswersForUnit(unitId) {
+export async function fetchStageAnswersForUnit(unitId) {
   if (!unitId) return null;
   if (stageAnswersCache.has(unitId)) return stageAnswersCache.get(unitId);
   try {
@@ -125,7 +125,7 @@ async function fetchStageAnswersForUnit(unitId) {
   }
 }
 
-function resolveStageAnswersEntry(bank, lessonId, lessonIndex, stageNum) {
+export function resolveStageAnswersEntry(bank, lessonId, lessonIndex, stageNum) {
   if (!bank || !bank.lessons) return null;
   let list = null;
   if (lessonId && Array.isArray(bank.lessons[lessonId])) {
@@ -142,7 +142,7 @@ function resolveStageAnswersEntry(bank, lessonId, lessonIndex, stageNum) {
   return list.find((s) => Number(s.stage) === Number(stageNum)) || list[stageNum - 1] || null;
 }
 
-function findMatchingExamQuestion(meta) {
+export function findMatchingExamQuestion(meta) {
   const lesson = meta?.lesson;
   if (!lesson) return null;
   const qTextNorm = stripHtml(meta.questionText || '').toLowerCase();
@@ -1232,4 +1232,50 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
 export function resetLessonCoachSession() {
   stopCoachSpeech(activeSpeakButton);
   stopActiveDictation();
+}
+
+export async function runOptionalAiCoachCheck({ meta, draft, panelEl, aiBtnEl } = {}) {
+  if (!panelEl || !meta) return { ok: false, silentOffline: true };
+  const cleanDraft = String(draft || '').trim();
+  if (countWords(cleanDraft) < 4) return { ok: false, reason: 'too_short' };
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return { ok: false, silentOffline: true };
+  }
+
+  const boxKey = `${meta.unitId}::${meta.lessonId}::${meta.questionId}`;
+  const cacheKey = `${boxKey}::${cleanDraft}`;
+  if (feedbackResultCache.has(cacheKey)) {
+    renderCoachPanelContent(panelEl, null, feedbackResultCache.get(cacheKey), meta, boxKey);
+    return { ok: true, cached: true };
+  }
+  if (sessionChecksUsed >= SESSION_SOFT_CAP) {
+    return { ok: false, reason: 'cap_reached', silentOffline: true };
+  }
+  const lastTs = boxLastCheckTs.get(boxKey) || 0;
+  if (COOLDOWN_MS - (Date.now() - lastTs) > 0) {
+    return { ok: false, reason: 'cooldown' };
+  }
+
+  if (aiBtnEl) aiBtnEl.disabled = true;
+  try {
+    const payload = await buildCoachRequestPayload(meta, cleanDraft);
+    const res = await fetch(resolveCoachEndpoint(), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const json = await res.json().catch(() => null);
+    if (res.ok && json?.ok && json?.coaching) {
+      sessionChecksUsed += 1;
+      boxLastCheckTs.set(boxKey, Date.now());
+      feedbackResultCache.set(cacheKey, json);
+      renderCoachPanelContent(panelEl, null, json, meta, boxKey);
+      return { ok: true };
+    }
+    return { ok: false, silentOffline: true };
+  } catch (_) {
+    return { ok: false, silentOffline: true };
+  } finally {
+    if (aiBtnEl) aiBtnEl.disabled = false;
+  }
 }
