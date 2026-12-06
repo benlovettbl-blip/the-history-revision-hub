@@ -44659,7 +44659,7 @@
       "key_stage": "Key Stage 4 (GCSE)",
       "exam_board": "Cambridge OCR GCSE (9–1) Ancient History (J198)",
       "total_lessons": 12,
-      "total_sources": 74,
+      "total_sources": 77,
       "sources": [
         {
           "lesson_num": 0,
@@ -45271,14 +45271,14 @@
           "lesson_num": 5,
           "lesson_title": "KT 2.2: Siege of Tyre, Issus Artefacts & Foundation Cities (333–331 BC)",
           "source_id": "Cinema Plate 5.20",
-          "artifact_title": "Carved limestone sanctuary relief inside Luxor Temple commissioned under Alexander III showing him offering before Egyptian deities as Pharaoh.",
-          "date": "2019-05-13 15:14",
+          "artifact_title": "Carved sandstone sanctuary relief inside Luxor Temple commissioned under Alexander III showing the king wearing the White Crown raising two sacred offering vessels before Hathor/Mut.",
+          "date": "2019-05-13",
           "creator": "Warren LeMay from Chicago, IL, United States",
           "repository": "Wikimedia Commons Archival Collection",
-          "accession_id": "File:Sanctuary of Alexander the Great, Luxor Temple, Luxor, LG, EGY (48009681782).jpg",
+          "accession_id": "File:Sanctuary of Alexander the Great, Luxor Temple, Luxor, LG, EGY (48009683602).jpg",
           "rights_status": "Public Domain / CC0 1.0 Universal (Commercial Use Permitted)",
           "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Alexander_the_Great,_Luxor_Temple,_Luxor,_LG,_EGY_(48009681782).jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Alexander_the_Great,_Luxor_Temple,_Luxor,_LG,_EGY_(48009683602).jpg",
           "asset_path": "/images/ocr_alexander/cinema/c05_luxor_sanctuary_alexander.jpg"
         },
         {
@@ -45481,14 +45481,14 @@
           "lesson_num": 8,
           "lesson_title": "KT 3.2: Persian Dress, Proskynesis & Callisthenes (330–327 BC)",
           "source_id": "Cinema Plate 8.35",
-          "artifact_title": "Stone treasury audience relief at Persepolis showing a courtier raising a hand to his lips in respectful Persian proskynesis before the enthroned Great King.",
-          "date": "Taken in May 2002",
-          "creator": "Philippe Chavin ( Simorg )",
+          "artifact_title": "Carved Achaemenid stone Treasury Audience Relief at Persepolis depicting a Median courtier raising fingertips to his lips in respectful proskynesis before the enthroned Great King (cropped focal view).",
+          "date": "2010-07-16",
+          "creator": "alisamii",
           "repository": "Wikimedia Commons Archival Collection",
-          "accession_id": "File:Persepolis - Royal audience low-relief.jpg",
-          "rights_status": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0 — Commercial Use Permitted)",
+          "accession_id": "File:Persepolis theasury.jpg",
+          "rights_status": "Creative Commons Attribution 2.0 Generic (CC BY 2.0 — Commercial Use Permitted)",
           "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:Persepolis_-_Royal_audience_low-relief.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Persepolis_theasury.jpg",
           "asset_path": "/images/ocr_alexander/cinema/c08_persepolis_royal_audience_relief.jpg"
         },
         {
@@ -45509,6 +45509,20 @@
           "lesson_num": 9,
           "lesson_title": "KT 3.3: Aornus Rock, Indus Valley & Mutiny at Hyphasis (327–325 BC)",
           "source_id": "Cinema Plate 9.37",
+          "artifact_title": "1890 historical tactical relief plan by Theodore Ayrault Dodge mapping Alexander's four-day timber ravine mound, stockade, and assault on the Rock of Aornus (326 BC).",
+          "date": "1890",
+          "creator": "Theodore Ayrault Dodge",
+          "repository": "Wikimedia Commons Archival Collection",
+          "accession_id": "File:Plan of the siege of Aornus (326 BC).jpg",
+          "rights_status": "Public Domain (Worldwide Public Domain — Expired Copyright / Released PD)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_siege_of_Aornus_(326_BC).jpg",
+          "asset_path": "/images/ocr_alexander/cinema/c09_aornus_siege_plan.jpg"
+        },
+        {
+          "lesson_num": 9,
+          "lesson_title": "KT 3.3: Aornus Rock, Indus Valley & Mutiny at Hyphasis (327–325 BC)",
+          "source_id": "Cinema Plate 9.38",
           "artifact_title": "NASA MODIS satellite image capturing the wide green Indus River floodplain and delta between desert ridges and coastal waters.",
           "date": "Taken on 23 June 2016",
           "creator": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
@@ -45522,7 +45536,7 @@
         {
           "lesson_num": 9,
           "lesson_title": "KT 3.3: Aornus Rock, Indus Valley & Mutiny at Hyphasis (327–325 BC)",
-          "source_id": "Cinema Plate 9.38",
+          "source_id": "Cinema Plate 9.39",
           "artifact_title": "André Castaigne illustration showing Alexander leading Macedonians up rocky cliffs against the walled Indus citadel of the Malli tribe in 325 BC.",
           "date": "Published in August 1899",
           "creator": "André Castaigne",
@@ -45536,7 +45550,7 @@
         {
           "lesson_num": 9,
           "lesson_title": "KT 3.3: Aornus Rock, Indus Valley & Mutiny at Hyphasis (327–325 BC)",
-          "source_id": "Cinema Plate 9.39",
+          "source_id": "Cinema Plate 9.40",
           "artifact_title": "Charles Le Brun's Louvre oil painting (c. 1665) depicting victorious Alexander sparing wounded King Porus after the hard-fought Battle of the Hydaspes.",
           "date": "1665",
           "creator": "Charles Le Brun",
@@ -45550,7 +45564,7 @@
         {
           "lesson_num": 9,
           "lesson_title": "KT 3.3: Aornus Rock, Indus Valley & Mutiny at Hyphasis (327–325 BC)",
-          "source_id": "Cinema Plate 9.40",
+          "source_id": "Cinema Plate 9.41",
           "artifact_title": "André Castaigne engraving depicting proud King Porus standing beside a caparisoned Indian war elephant surrendering to Alexander in 326 BC.",
           "date": "between 1898 and 1899",
           "creator": "André Castaigne",
@@ -45564,7 +45578,7 @@
         {
           "lesson_num": 9,
           "lesson_title": "KT 3.3: Aornus Rock, Indus Valley & Mutiny at Hyphasis (327–325 BC)",
-          "source_id": "Cinema Plate 9.41",
+          "source_id": "Cinema Plate 9.42",
           "artifact_title": "Steep snow-capped alpine granite peaks rising above the Swat Valley in northern Pakistan, landscape of the Rock of Aornus campaign.",
           "date": "2015-03-23 08:06:47",
           "creator": "Designer429",
@@ -45578,7 +45592,21 @@
         {
           "lesson_num": 10,
           "lesson_title": "KT 4.1: Gedrosia Return, Susa Mass Marriages & Opis (325–324 BC)",
-          "source_id": "Cinema Plate 10.42",
+          "source_id": "Cinema Plate 10.43",
+          "artifact_title": "Eroded arid sandstone ridges in Hingol along the Makran coastal corridor (ancient Gedrosian Desert), framed on the rocky terrain marched by Alexander's returning army in 325 BC.",
+          "date": "2016",
+          "creator": "Shahbaz Khan / Wikimedia Commons",
+          "repository": "Wikimedia Commons Archival Collection",
+          "accession_id": "File:Hingol National Park, Balochistan, Pakistan.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0 — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hingol_National_Park,_Balochistan,_Pakistan.jpg",
+          "asset_path": "/images/ocr_alexander/cinema/c10_gedrosia_makran_ridges.jpg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "KT 4.1: Gedrosia Return, Susa Mass Marriages & Opis (325–324 BC)",
+          "source_id": "Cinema Plate 10.44",
           "artifact_title": "André Castaigne engraving depicting Alexander confronting discontented veteran Macedonian troops outside the army camp during the 324 BC Opis mutiny.",
           "date": "between 1898 and 1899",
           "creator": "André Castaigne",
@@ -45592,7 +45620,7 @@
         {
           "lesson_num": 10,
           "lesson_title": "KT 4.1: Gedrosia Return, Susa Mass Marriages & Opis (325–324 BC)",
-          "source_id": "Cinema Plate 10.43",
+          "source_id": "Cinema Plate 10.45",
           "artifact_title": "Trilingual Achaemenid cuneiform inscription carved on Palace S stone anta at Pasargadae ('I am Cyrus the King, an Achaemenid').",
           "date": "22 April 2019, 13:07:33 (according to Exif data)",
           "creator": "Carole Raddato",
@@ -45606,7 +45634,7 @@
         {
           "lesson_num": 10,
           "lesson_title": "KT 4.1: Gedrosia Return, Susa Mass Marriages & Opis (325–324 BC)",
-          "source_id": "Cinema Plate 10.44",
+          "source_id": "Cinema Plate 10.46",
           "artifact_title": "NASA MODIS satellite image of the Strait of Hormuz along the Makran and Persian Gulf sea corridor navigated by Admiral Nearchus's fleet.",
           "date": "Taken on 2 December 2020",
           "creator": "MODIS Land Rapid Response Team, NASA GSFC",
@@ -45620,7 +45648,21 @@
         {
           "lesson_num": 11,
           "lesson_title": "KT 4.2: Hephaestion’s Death & Royal Grief (324–323 BC)",
-          "source_id": "Cinema Plate 11.45",
+          "source_id": "Cinema Plate 11.47",
+          "artifact_title": "Fourth-century BC hammered-gold Macedonian royal oak-leaf funerary wreath from Tomb II at Aigai (Vergina Museum), illustrating Argead royal ceremonial honours.",
+          "date": "2015-06-20",
+          "creator": "Rjdeadly",
+          "repository": "Wikimedia Commons Archival Collection",
+          "accession_id": "File:Royal crown Aigai.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0 — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Royal_crown_Aigai.jpg",
+          "asset_path": "/images/ocr_alexander/cinema/c11_aigai_gold_wreath.jpg"
+        },
+        {
+          "lesson_num": 11,
+          "lesson_title": "KT 4.2: Hephaestion’s Death & Royal Grief (324–323 BC)",
+          "source_id": "Cinema Plate 11.48",
           "artifact_title": "Colossal 4th-century BC marble Lion of Amphipolis funerary monument built near the Strymon crossing in eastern Macedonia.",
           "date": "2010-06",
           "creator": "Praxinoa",
@@ -45634,7 +45676,7 @@
         {
           "lesson_num": 11,
           "lesson_title": "KT 4.2: Hephaestion’s Death & Royal Grief (324–323 BC)",
-          "source_id": "Cinema Plate 11.46",
+          "source_id": "Cinema Plate 11.49",
           "artifact_title": "Ancient stone starting line and earthen running track inside the Sanctuary Stadium at Olympia, hosting grand pan-Hellenic athletic games.",
           "date": "2020-10-22 11:56",
           "creator": "dronepicr",
@@ -45648,7 +45690,7 @@
         {
           "lesson_num": 11,
           "lesson_title": "KT 4.2: Hephaestion’s Death & Royal Grief (324–323 BC)",
-          "source_id": "Cinema Plate 11.47",
+          "source_id": "Cinema Plate 11.50",
           "artifact_title": "Charles Le Brun's 'Tent of Darius' (c. 1661) depicting Alexander gesturing gently to companion Hephaestion before Darius III's kneeling family.",
           "date": "17 th century",
           "creator": "Charles Le Brun",
@@ -45662,7 +45704,7 @@
         {
           "lesson_num": 12,
           "lesson_title": "KT 4.3: Alexander’s Death in Babylon & Differing Explanations (323 BC)",
-          "source_id": "Cinema Plate 12.48",
+          "source_id": "Cinema Plate 12.51",
           "artifact_title": "Babylonian cuneiform Astronomical Diary clay tablet fragment in the British Museum recording ominous sky portents and 'the king died' in June 323 BC.",
           "date": "2006-08-22",
           "creator": "Shaunnol",
@@ -45676,7 +45718,7 @@
         {
           "lesson_num": 12,
           "lesson_title": "KT 4.3: Alexander’s Death in Babylon & Differing Explanations (323 BC)",
-          "source_id": "Cinema Plate 12.49",
+          "source_id": "Cinema Plate 12.52",
           "artifact_title": "Glazed cobalt and gold relief brickwork of a striding lion from the Processional Way of ancient Babylon (Pergamon / Staatliche Museen Berlin).",
           "date": "(604 BCE - 562 BCE)",
           "creator": "unknown artist Details on Google Art Project",
@@ -45690,7 +45732,7 @@
         {
           "lesson_num": 12,
           "lesson_title": "KT 4.3: Alexander’s Death in Babylon & Differing Explanations (323 BC)",
-          "source_id": "Cinema Plate 12.50",
+          "source_id": "Cinema Plate 12.53",
           "artifact_title": "André Castaigne engraving showing silent grieving Macedonian veterans filing past the dying Alexander in Nebuchadnezzar's Babylon palace in June 323 BC.",
           "date": "between circa 1898 and circa 1899",
           "creator": "André Castaigne",
@@ -45704,7 +45746,7 @@
         {
           "lesson_num": 12,
           "lesson_title": "KT 4.3: Alexander’s Death in Babylon & Differing Explanations (323 BC)",
-          "source_id": "Cinema Plate 12.51",
+          "source_id": "Cinema Plate 12.54",
           "artifact_title": "Karl Theodor von Piloty's painting portraying Alexander's weeping companions and Queen Roxane gathered beside his deathbed in Babylon.",
           "date": "Ancient / Historical Archive",
           "creator": "Karl von Piloty",

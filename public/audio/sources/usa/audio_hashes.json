@@ -23,11 +23,11 @@
       "updatedAt": "2026-11-20T17:27:56.231Z"
     },
     "usa_mock_2_i1": {
-      "hash": "4daa828cfdc9a169",
-      "bytes": 103820,
-      "voiceKey": "male_historian",
+      "hash": "2783403f8a7df3d4",
+      "bytes": 109196,
+      "voiceKey": "female_historian",
       "badge": "Historian 1 · Academic View",
-      "updatedAt": "2026-11-20T17:27:56.578Z"
+      "updatedAt": "2026-12-06T07:37:03.560Z"
     },
     "usa_mock_6_i2": {
       "hash": "75539e3638edd33d",
@@ -51,11 +51,11 @@
       "updatedAt": "2026-11-20T17:27:57.692Z"
     },
     "usa_mock_7_i1": {
-      "hash": "3db86600705180df",
-      "bytes": 108332,
-      "voiceKey": "male_historian",
+      "hash": "04b8d893dc71c58c",
+      "bytes": 106220,
+      "voiceKey": "female_historian",
       "badge": "Historian 1 · Academic View",
-      "updatedAt": "2026-11-20T17:27:58.060Z"
+      "updatedAt": "2026-12-06T07:37:04.030Z"
     },
     "lesson_4_4_i2": {
       "hash": "7b48fdec1c1aae41",
@@ -86,11 +86,11 @@
       "updatedAt": "2026-11-20T17:28:08.107Z"
     },
     "usa_mock_5_i2": {
-      "hash": "79c8ff31511ca21b",
-      "bytes": 104108,
-      "voiceKey": "male_historian",
+      "hash": "0ac202c75e3aebfd",
+      "bytes": 101516,
+      "voiceKey": "female_historian",
       "badge": "Historian 2 · Contrasting View",
-      "updatedAt": "2026-11-20T17:28:08.455Z"
+      "updatedAt": "2026-12-06T07:37:03.125Z"
     },
     "usa_mock_9_i1": {
       "hash": "8ee15a720d055b48",
@@ -128,11 +128,11 @@
       "updatedAt": "2026-11-20T17:28:12.769Z"
     },
     "lesson_3_4_i2": {
-      "hash": "92e978791f9f312c",
-      "bytes": 145388,
+      "hash": "231b39c0a62f0f81",
+      "bytes": 157772,
       "voiceKey": "male_historian",
       "badge": "Historian 2 · Domestic Backlash View",
-      "updatedAt": "2026-11-20T17:28:13.279Z"
+      "updatedAt": "2026-12-06T07:37:01.005Z"
     },
     "lesson_4_1_i1": {
       "hash": "b16a8f7fd94e5c0f",
@@ -149,11 +149,11 @@
       "updatedAt": "2026-11-20T17:29:19.272Z"
     },
     "usa_mock_2_i2": {
-      "hash": "1638e6a02cd30b10",
-      "bytes": 105068,
-      "voiceKey": "female_historian",
+      "hash": "6f88b9c42ee740bb",
+      "bytes": 100172,
+      "voiceKey": "male_historian",
       "badge": "Historian 2 · Contrasting View",
-      "updatedAt": "2026-11-20T17:29:19.638Z"
+      "updatedAt": "2026-12-06T07:37:02.029Z"
     },
     "usa_mock_6_i1": {
       "hash": "1388f13336ae1c62",
@@ -177,11 +177,11 @@
       "updatedAt": "2026-11-20T17:29:20.862Z"
     },
     "usa_mock_7_i2": {
-      "hash": "2d2350fd9cfdf606",
-      "bytes": 97292,
-      "voiceKey": "female_historian",
+      "hash": "f709269940d0ba5f",
+      "bytes": 96716,
+      "voiceKey": "male_historian",
       "badge": "Historian 2 · Contrasting View",
-      "updatedAt": "2026-11-20T17:29:21.219Z"
+      "updatedAt": "2026-12-06T07:37:02.562Z"
     },
     "lesson_4_4_i1": {
       "hash": "83495d12685e2e7d",
@@ -212,11 +212,11 @@
       "updatedAt": "2026-11-20T17:29:32.364Z"
     },
     "usa_mock_5_i1": {
-      "hash": "845a75798c44dce1",
-      "bytes": 105068,
-      "voiceKey": "female_historian",
+      "hash": "dc95b7b809723d01",
+      "bytes": 104492,
+      "voiceKey": "male_historian",
       "badge": "Historian 1 · Academic View",
-      "updatedAt": "2026-11-20T17:29:32.779Z"
+      "updatedAt": "2026-12-06T07:37:01.529Z"
     },
     "usa_mock_9_i2": {
       "hash": "2c7a7bcc8d1238d5",
@@ -240,46 +240,46 @@
       "updatedAt": "2026-11-20T17:30:02.719Z"
     },
     "lesson_1_3_i1": {
-      "hash": "b40743dd9d38c25e",
-      "bytes": 176492,
+      "hash": "6bb6c072d0c3253e",
+      "bytes": 182924,
       "voiceKey": "female_historian",
       "badge": "Historian 1 · Danielle L. McGuire",
-      "updatedAt": "2026-11-20T17:30:10.542Z"
+      "updatedAt": "2026-12-06T07:37:17.554Z"
     },
     "lesson_1_4_i2": {
-      "hash": "7dfaa865a59b3c5b",
-      "bytes": 197132,
+      "hash": "fa842aadf5f8f325",
+      "bytes": 200492,
       "voiceKey": "female_historian",
       "badge": "Historian 2 · Massive Resistance View",
-      "updatedAt": "2026-11-20T17:30:11.095Z"
+      "updatedAt": "2026-12-06T07:37:18.445Z"
     },
     "lesson_2_4_i2": {
-      "hash": "bd3a6c6c63c7fd71",
-      "bytes": 207788,
+      "hash": "7d6110c7ca64c25f",
+      "bytes": 186860,
       "voiceKey": "female_historian",
       "badge": "Historian 2 · Black Power View",
-      "updatedAt": "2026-11-20T17:30:11.589Z"
+      "updatedAt": "2026-12-06T07:37:19.194Z"
     },
     "lesson_3_3_i2": {
-      "hash": "c6af1868e32ad77f",
-      "bytes": 177068,
+      "hash": "8faa4ec70a784efa",
+      "bytes": 188876,
       "voiceKey": "female_historian",
       "badge": "Historian 2 · Guerrilla Strategy View",
-      "updatedAt": "2026-11-20T17:30:12.028Z"
+      "updatedAt": "2026-12-06T07:37:19.799Z"
     },
     "lesson_3_4_i1": {
-      "hash": "b4c79c58fa58362c",
-      "bytes": 153452,
+      "hash": "4f1a5cf9940cde21",
+      "bytes": 158348,
       "voiceKey": "female_historian",
       "badge": "Historian 1 · ARVN Weakness View",
-      "updatedAt": "2026-11-20T17:30:12.455Z"
+      "updatedAt": "2026-12-06T07:37:20.466Z"
     },
     "lesson_4_1_i2": {
-      "hash": "837db9eb5cbf4bb3",
-      "bytes": 188972,
+      "hash": "c55f23209c498404",
+      "bytes": 189932,
       "voiceKey": "female_historian",
       "badge": "Historian 2 · Conscription & Casualties View",
-      "updatedAt": "2026-11-20T17:30:12.931Z"
+      "updatedAt": "2026-12-06T07:37:21.220Z"
     },
     "lesson_2_3_sC": {
       "hash": "1312fe4951f05273",

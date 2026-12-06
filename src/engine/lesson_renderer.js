@@ -2529,7 +2529,7 @@ export function renderLesson(lesson) {
     let renderedOralHinge = false;
     let visualPlateCounter = 0;
     const renderedInlineExtSlugs = new Set();
-    const cachedLessonExts = !isTrip && !isKs2 ? getExtensionsForLessonSync(unitId, currentIndex) : [];
+    const cachedLessonExts = !isTrip ? getExtensionsForLessonSync(unitId, currentIndex) : [];
 
     const escHtmlSafe = (v) =>
       String(v || '')
@@ -11863,8 +11863,8 @@ export function renderLesson(lesson) {
   // Further Reading Cover-Card Row ('Further reading: two narratives')
   html += renderFurtherReadingShelfHTML(lesson, getAssetUrl);
 
-  // Sidecar "Go Deeper" Extension Sheet Stretch Bar (zero unit JSON bloat, zero KS2 leak)
-  if (!isTrip && !isKs2) {
+  // Sidecar "Go Deeper" / KS2 "History Detective" Extension Sheet Stretch Bar (strict KS2 allow-list in registry)
+  if (!isTrip) {
     html += renderEndOfLessonStretchSlotHTML(unitId, currentIndex);
   }
 

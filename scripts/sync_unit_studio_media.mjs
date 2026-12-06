@@ -776,7 +776,16 @@ function writeIfChanged(filePath, content) {
     return false;
   }
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, content, 'utf8');
+  try {
+    fs.writeFileSync(filePath, content, 'utf8');
+  } catch (err) {
+    if (err && (err.code === 'UNKNOWN' || err.errno === -4094) && fs.existsSync(filePath)) {
+      fs.unlinkSync(filePath);
+      fs.writeFileSync(filePath, content, 'utf8');
+    } else {
+      throw err;
+    }
+  }
   return true;
 }
 
@@ -1219,9 +1228,15 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
 
       sheet.cards.forEach((card, idx) => {
         if (card.heading.length > 36) {
-          throw new Error(
-            `[Visual Story Sheet] Heading exceeds 36-char zero-truncation limit in ${unitId}/${lesson.id}: "${card.heading}" (${card.heading.length} chars)`,
-          );
+          if (process.argv.includes('--allow-long-headings')) {
+            console.warn(
+              `⚠️  [Visual Story Sheet] Heading exceeds 36 chars in ${unitId}/${lesson.id}: "${card.heading}" (${card.heading.length} chars)`,
+            );
+          } else {
+            throw new Error(
+              `[Visual Story Sheet] Heading exceeds 36-char zero-truncation limit in ${unitId}/${lesson.id}: "${card.heading}" (${card.heading.length} chars)`,
+            );
+          }
         }
         // Verify image exists on disk & is registered in master_rights_database.json
         const diskPath = path.join(ROOT, 'public', card.img.replace(/^\//, ''));

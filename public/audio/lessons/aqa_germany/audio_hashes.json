@@ -3,10 +3,10 @@
   "voiceKey": "female_historian",
   "blocks": {
     "lesson_10_b1": {
-      "hash": "19736f76983fe17b",
-      "bytes": 240140,
-      "words": 111,
-      "updatedAt": "2026-11-29T23:28:52.287Z"
+      "hash": "03ad2168e7bb52e0",
+      "bytes": 271916,
+      "words": 126,
+      "updatedAt": "2026-12-06T08:20:54.918Z"
     },
     "lesson_10_b2": {
       "hash": "0ba8ad7f75a69b97",
@@ -63,10 +63,10 @@
       "updatedAt": "2026-11-29T23:29:11.040Z"
     },
     "lesson_12_b1": {
-      "hash": "194ea2b368982d11",
-      "bytes": 260396,
-      "words": 120,
-      "updatedAt": "2026-11-29T23:29:11.715Z"
+      "hash": "68a51fa3d39f084b",
+      "bytes": 272972,
+      "words": 125,
+      "updatedAt": "2026-12-06T08:20:55.802Z"
     },
     "lesson_12_b2": {
       "hash": "cb4e2d48b30e2646",
@@ -243,10 +243,10 @@
       "updatedAt": "2026-11-29T23:30:23.561Z"
     },
     "lesson_9_b1": {
-      "hash": "dddc09b244e47689",
-      "bytes": 253196,
-      "words": 117,
-      "updatedAt": "2026-11-29T23:30:24.168Z"
+      "hash": "337e534363adceb1",
+      "bytes": 259340,
+      "words": 120,
+      "updatedAt": "2026-12-06T08:20:53.419Z"
     },
     "lesson_9_b2": {
       "hash": "8129c7f7b5a0d7f0",
@@ -255,10 +255,10 @@
       "updatedAt": "2026-11-29T23:30:24.681Z"
     },
     "lesson_9_b3": {
-      "hash": "c8567057afb35bcf",
-      "bytes": 242252,
-      "words": 123,
-      "updatedAt": "2026-11-29T23:30:25.158Z"
+      "hash": "91ddf727de10bf7c",
+      "bytes": 267692,
+      "words": 126,
+      "updatedAt": "2026-12-06T08:20:54.167Z"
     },
     "lesson_9_b4": {
       "hash": "7d9b0d0985579c0f",
@@ -297,10 +297,10 @@
       "updatedAt": "2026-11-29T23:30:28.607Z"
     },
     "lesson_1_b5": {
-      "hash": "1be8534b656458d1",
-      "bytes": 237740,
+      "hash": "650edc81692cfef0",
+      "bytes": 240908,
       "words": 114,
-      "updatedAt": "2026-11-29T23:30:29.218Z"
+      "updatedAt": "2026-12-06T08:20:52.670Z"
     },
     "lesson_2_b1": {
       "hash": "3f03b21a9bb03119",

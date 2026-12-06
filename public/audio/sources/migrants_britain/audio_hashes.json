@@ -212,11 +212,11 @@
       "updatedAt": "2026-11-29T23:53:29.558Z"
     },
     "lesson_20_ep2_sA": {
-      "hash": "76e44e4e8c287d66",
-      "bytes": 85196,
+      "hash": "bd0aa13b9388a125",
+      "bytes": 68108,
       "voiceKey": "male_historian",
       "badge": "Evidentiary street photograph fr…",
-      "updatedAt": "2026-11-29T23:53:29.964Z"
+      "updatedAt": "2026-12-06T08:53:00.119Z"
     },
     "lesson_14_sB": {
       "hash": "e6722ec5648e3f8e",
@@ -422,18 +422,18 @@
       "updatedAt": "2026-11-30T00:05:00.503Z"
     },
     "lesson_19_ep2_sA": {
-      "hash": "367c47d2580655aa",
-      "bytes": 130796,
-      "voiceKey": "female_historian",
-      "badge": "From an editorial in the West In…",
-      "updatedAt": "2026-11-30T00:05:01.102Z"
+      "hash": "3c28554881daf320",
+      "bytes": 73868,
+      "voiceKey": "male_historian",
+      "badge": "Nubian Jak Community Trust memor…",
+      "updatedAt": "2026-12-06T08:52:59.503Z"
     },
     "lesson_19_ep2_sB": {
-      "hash": "de594200ccbdf0ea",
-      "bytes": 111596,
+      "hash": "367c47d2580655aa",
+      "bytes": 127052,
       "voiceKey": "female_historian",
-      "badge": "From a report in the local newsp…",
-      "updatedAt": "2026-11-30T00:05:01.567Z"
+      "badge": "From an editorial in the West In…",
+      "updatedAt": "2026-12-06T08:52:57.470Z"
     },
     "lesson_20_sC": {
       "hash": "46dbbae14a3baf18",
@@ -455,6 +455,20 @@
       "voiceKey": "female_historian",
       "badge": "From a confidential Home Office…",
       "updatedAt": "2026-11-30T00:05:02.954Z"
+    },
+    "lesson_17_ep2_sA": {
+      "hash": "c64cc34d27d9e450",
+      "bytes": 62828,
+      "voiceKey": "male_historian",
+      "badge": "Photograph of multi-storey Victo…",
+      "updatedAt": "2026-12-06T08:52:58.402Z"
+    },
+    "lesson_18_ep2_sA": {
+      "hash": "5ee3e9c9b9675374",
+      "bytes": 55148,
+      "voiceKey": "male_historian",
+      "badge": "Street photograph looking along…",
+      "updatedAt": "2026-12-06T08:52:58.868Z"
     }
   }
 }

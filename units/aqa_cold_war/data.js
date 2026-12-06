@@ -756,7 +756,9 @@ export default {
           },
           "quote": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
           "text": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
-          "content": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands."
+          "content": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_1_sB.mp3",
+          "studio_voice_label": "Winston Churchill’s Private Warn…"
         },
         {
           "id": "aqa_cold_war_l1_source_c",
@@ -2205,7 +2207,9 @@ export default {
           },
           "quote": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
           "text": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
-          "content": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?"
+          "content": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sB.mp3",
+          "studio_voice_label": "Joseph Stalin’s Interview in Pra…"
         },
         {
           "id": "aqa_cold_war_l2_source_c",
@@ -2248,7 +2252,9 @@ export default {
           },
           "quote": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
           "text": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
-          "content": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting."
+          "content": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sD.mp3",
+          "studio_voice_label": "US Embassy Telegram Reporting th…"
         },
         {
           "id": "aqa_cold_war_l2_source_e",
@@ -2269,7 +2275,9 @@ export default {
           },
           "quote": "No matter how much each of us loves the land of socialism, the USSR, he can in no case love his own country less. We study and take as an example the Soviet system, but we are developing socialism in our country in somewhat different forms.",
           "text": "No matter how much each of us loves the land of socialism, the USSR, he can in no case love his own country less. We study and take as an example the Soviet system, but we are developing socialism in our country in somewhat different forms.",
-          "content": "No matter how much each of us loves the land of socialism, the USSR, he can in no case love his own country less. We study and take as an example the Soviet system, but we are developing socialism in our country in somewhat different forms."
+          "content": "No matter how much each of us loves the land of socialism, the USSR, he can in no case love his own country less. We study and take as an example the Soviet system, but we are developing socialism in our country in somewhat different forms.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sE.mp3",
+          "studio_voice_label": "Marshal Tito Rejects Soviet Dema…"
         }
       ],
       "vocab": [
@@ -3658,7 +3666,9 @@ export default {
           },
           "quote": "At the present moment in world history nearly every nation must choose between alternative ways of life. One way of life is based upon the will of the majority, free elections, and freedom from political oppression. The second way of life relies upon terror and oppression, fixed elections, and the suppression of personal freedoms. I believe it must be the policy of the United States to support free peoples.",
           "text": "At the present moment in world history nearly every nation must choose between alternative ways of life. One way of life is based upon the will of the majority, free elections, and freedom from political oppression. The second way of life relies upon terror and oppression, fixed elections, and the suppression of personal freedoms. I believe it must be the policy of the United States to support free peoples.",
-          "content": "At the present moment in world history nearly every nation must choose between alternative ways of life. One way of life is based upon the will of the majority, free elections, and freedom from political oppression. The second way of life relies upon terror and oppression, fixed elections, and the suppression of personal freedoms. I believe it must be the policy of the United States to support free peoples."
+          "content": "At the present moment in world history nearly every nation must choose between alternative ways of life. One way of life is based upon the will of the majority, free elections, and freedom from political oppression. The second way of life relies upon terror and oppression, fixed elections, and the suppression of personal freedoms. I believe it must be the policy of the United States to support free peoples.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sB.mp3",
+          "studio_voice_label": "Harry S. Truman’s Address to Con…"
         },
         {
           "id": "aqa_cold_war_l3_source_c",
@@ -3679,7 +3689,9 @@ export default {
           },
           "quote": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.",
           "text": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.",
-          "content": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist."
+          "content": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sC.mp3",
+          "studio_voice_label": "George Marshall’s Speech at Harv…"
         },
         {
           "id": "aqa_cold_war_l3_source_d",
@@ -3700,7 +3712,9 @@ export default {
           },
           "quote": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
           "text": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
-          "content": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union."
+          "content": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sD.mp3",
+          "studio_voice_label": "Andrei Zhdanov’s \"Two Camps\" Spe…"
         },
         {
           "id": "aqa_cold_war_l3_source_e",
@@ -3721,7 +3735,9 @@ export default {
           },
           "quote": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
           "text": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
-          "content": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance."
+          "content": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sE.mp3",
+          "studio_voice_label": "Founding Communiqué of Comecon (…"
         }
       ],
       "vocab": [
@@ -5064,7 +5080,9 @@ export default {
           },
           "quote": "Owing to technical difficulties on the railway line between Berlin and the western zones, all passenger and freight traffic from the west into Berlin must cease from midnight tonight. Coal and barge traffic along the waterways is also suspended until essential repairs are finished.",
           "text": "Owing to technical difficulties on the railway line between Berlin and the western zones, all passenger and freight traffic from the west into Berlin must cease from midnight tonight. Coal and barge traffic along the waterways is also suspended until essential repairs are finished.",
-          "content": "Owing to technical difficulties on the railway line between Berlin and the western zones, all passenger and freight traffic from the west into Berlin must cease from midnight tonight. Coal and barge traffic along the waterways is also suspended until essential repairs are finished."
+          "content": "Owing to technical difficulties on the railway line between Berlin and the western zones, all passenger and freight traffic from the west into Berlin must cease from midnight tonight. Coal and barge traffic along the waterways is also suspended until essential repairs are finished.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sA.mp3",
+          "studio_voice_label": "Soviet Military Announcement Beg…"
         },
         {
           "id": "aqa_cold_war_l4_source_b",
@@ -5107,7 +5125,9 @@ export default {
           },
           "quote": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
           "text": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
-          "content": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny."
+          "content": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sC.mp3",
+          "studio_voice_label": "Mayor Ernst Reuter’s Speech to 3…"
         },
         {
           "id": "aqa_cold_war_l4_source_d",
@@ -5150,7 +5170,9 @@ export default {
           },
           "quote": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently each will assist the Party so attacked by taking such action as it deems necessary, including the use of armed force.",
           "text": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently each will assist the Party so attacked by taking such action as it deems necessary, including the use of armed force.",
-          "content": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently each will assist the Party so attacked by taking such action as it deems necessary, including the use of armed force."
+          "content": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently each will assist the Party so attacked by taking such action as it deems necessary, including the use of armed force.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sE.mp3",
+          "studio_voice_label": "Article 5 of the North Atlantic…"
         }
       ],
       "vocab": [
@@ -6468,7 +6490,9 @@ export default {
           },
           "quote": "Our nation will never again be an insulted nation. We have stood up! The Chinese people, comprising one quarter of humanity, have overturned imperialism and feudalism and established our independent democratic state.",
           "text": "Our nation will never again be an insulted nation. We have stood up! The Chinese people, comprising one quarter of humanity, have overturned imperialism and feudalism and established our independent democratic state.",
-          "content": "Our nation will never again be an insulted nation. We have stood up! The Chinese people, comprising one quarter of humanity, have overturned imperialism and feudalism and established our independent democratic state."
+          "content": "Our nation will never again be an insulted nation. We have stood up! The Chinese people, comprising one quarter of humanity, have overturned imperialism and feudalism and established our independent democratic state.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sA.mp3",
+          "studio_voice_label": "Mao Zedong Proclaiming the Peopl…"
         },
         {
           "id": "aqa_cold_war_l5_source_b",
@@ -6489,7 +6513,9 @@ export default {
           },
           "quote": "In the event of either the Soviet Union or the People’s Republic of China being attacked by Japan or any state allied with Japan, and thus being involved in a state of war, the other Contracting Party shall immediately render military and other assistance by all means at its disposal.",
           "text": "In the event of either the Soviet Union or the People’s Republic of China being attacked by Japan or any state allied with Japan, and thus being involved in a state of war, the other Contracting Party shall immediately render military and other assistance by all means at its disposal.",
-          "content": "In the event of either the Soviet Union or the People’s Republic of China being attacked by Japan or any state allied with Japan, and thus being involved in a state of war, the other Contracting Party shall immediately render military and other assistance by all means at its disposal."
+          "content": "In the event of either the Soviet Union or the People’s Republic of China being attacked by Japan or any state allied with Japan, and thus being involved in a state of war, the other Contracting Party shall immediately render military and other assistance by all means at its disposal.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sB.mp3",
+          "studio_voice_label": "Article 1 of the Sino-Soviet Tre…"
         },
         {
           "id": "aqa_cold_war_l5_source_c",
@@ -6554,7 +6580,9 @@ export default {
           },
           "quote": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south.",
           "text": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south.",
-          "content": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south."
+          "content": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sE.mp3",
+          "studio_voice_label": "Korean Civilian Survivor Account…"
         }
       ],
       "vocab": [
@@ -7843,7 +7871,9 @@ export default {
           },
           "quote": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
           "text": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
-          "content": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already."
+          "content": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sA.mp3",
+          "studio_voice_label": "Ho Chi Minh’s Vietnamese Declara…"
         },
         {
           "id": "aqa_cold_war_l6_source_b",
@@ -7864,7 +7894,9 @@ export default {
           },
           "quote": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
           "text": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
-          "content": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences."
+          "content": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sB.mp3",
+          "studio_voice_label": "President Eisenhower Explains th…"
         },
         {
           "id": "aqa_cold_war_l6_source_c",
@@ -7885,7 +7917,9 @@ export default {
           },
           "quote": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
           "text": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
-          "content": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956."
+          "content": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sC.mp3",
+          "studio_voice_label": "Final Declaration of the Geneva…"
         },
         {
           "id": "aqa_cold_war_l6_source_d",
@@ -9215,7 +9249,9 @@ export default {
           },
           "quote": "Taking into account the situation created in Europe by the ratification of the Paris Agreements, which provide for a new military grouping with the participation of a remilitarised Western Germany, the Contracting Parties shall immediately assist any member attacked in Europe.",
           "text": "Taking into account the situation created in Europe by the ratification of the Paris Agreements, which provide for a new military grouping with the participation of a remilitarised Western Germany, the Contracting Parties shall immediately assist any member attacked in Europe.",
-          "content": "Taking into account the situation created in Europe by the ratification of the Paris Agreements, which provide for a new military grouping with the participation of a remilitarised Western Germany, the Contracting Parties shall immediately assist any member attacked in Europe."
+          "content": "Taking into account the situation created in Europe by the ratification of the Paris Agreements, which provide for a new military grouping with the participation of a remilitarised Western Germany, the Contracting Parties shall immediately assist any member attacked in Europe.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_7_sB.mp3",
+          "studio_voice_label": "Preamble & Article 4 of the Wars…"
         },
         {
           "id": "aqa_cold_war_l7_source_c",
@@ -10506,7 +10542,9 @@ export default {
           },
           "quote": "Stalin acted not through persuasion, explanation, and patient cooperation with people, but by imposing his concepts and demanding absolute submission to his opinion. Whoever opposed this was doomed to removal from the leading collective and subsequent moral and physical annihilation.",
           "text": "Stalin acted not through persuasion, explanation, and patient cooperation with people, but by imposing his concepts and demanding absolute submission to his opinion. Whoever opposed this was doomed to removal from the leading collective and subsequent moral and physical annihilation.",
-          "content": "Stalin acted not through persuasion, explanation, and patient cooperation with people, but by imposing his concepts and demanding absolute submission to his opinion. Whoever opposed this was doomed to removal from the leading collective and subsequent moral and physical annihilation."
+          "content": "Stalin acted not through persuasion, explanation, and patient cooperation with people, but by imposing his concepts and demanding absolute submission to his opinion. Whoever opposed this was doomed to removal from the leading collective and subsequent moral and physical annihilation.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_8_sA.mp3",
+          "studio_voice_label": "Nikita Khrushchev’s \"Secret Spee…"
         },
         {
           "id": "aqa_cold_war_l8_source_b",
@@ -10549,7 +10587,9 @@ export default {
           },
           "quote": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at daybreak Soviet troops attacked our capital with the obvious intent of overthrowing the legal Hungarian democratic government. Our troops are in combat; the government is at its post. I notify the people of our country and the entire world of this fact.",
           "text": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at daybreak Soviet troops attacked our capital with the obvious intent of overthrowing the legal Hungarian democratic government. Our troops are in combat; the government is at its post. I notify the people of our country and the entire world of this fact.",
-          "content": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at daybreak Soviet troops attacked our capital with the obvious intent of overthrowing the legal Hungarian democratic government. Our troops are in combat; the government is at its post. I notify the people of our country and the entire world of this fact."
+          "content": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at daybreak Soviet troops attacked our capital with the obvious intent of overthrowing the legal Hungarian democratic government. Our troops are in combat; the government is at its post. I notify the people of our country and the entire world of this fact.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_8_sC.mp3",
+          "studio_voice_label": "Prime Minister Imre Nagy’s Final…"
         },
         {
           "id": "aqa_cold_war_l8_source_d",
@@ -11933,7 +11973,9 @@ export default {
           },
           "quote": "The Soviet Union cannot indefinitely accept an occupation regime in West Berlin sixteen years after the war. Unless a peaceful settlement is reached within six months, the USSR will sign a peace treaty with East Germany, transferring full control over all land and air access routes.",
           "text": "The Soviet Union cannot indefinitely accept an occupation regime in West Berlin sixteen years after the war. Unless a peaceful settlement is reached within six months, the USSR will sign a peace treaty with East Germany, transferring full control over all land and air access routes.",
-          "content": "The Soviet Union cannot indefinitely accept an occupation regime in West Berlin sixteen years after the war. Unless a peaceful settlement is reached within six months, the USSR will sign a peace treaty with East Germany, transferring full control over all land and air access routes."
+          "content": "The Soviet Union cannot indefinitely accept an occupation regime in West Berlin sixteen years after the war. Unless a peaceful settlement is reached within six months, the USSR will sign a peace treaty with East Germany, transferring full control over all land and air access routes.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sB.mp3",
+          "studio_voice_label": "Soviet Leader Khrushchev’s Vienn…"
         },
         {
           "id": "aqa_cold_war_l9_source_c",
@@ -11954,7 +11996,9 @@ export default {
           },
           "quote": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
           "text": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
-          "content": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken."
+          "content": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sC.mp3",
+          "studio_voice_label": "President Kennedy’s Televised Ad…"
         },
         {
           "id": "aqa_cold_war_l9_source_d",
@@ -11975,7 +12019,9 @@ export default {
           },
           "quote": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
           "text": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
-          "content": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin."
+          "content": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sD.mp3",
+          "studio_voice_label": "East German Government Decree Es…"
         },
         {
           "id": "aqa_cold_war_l9_source_e",
@@ -11996,7 +12042,9 @@ export default {
           },
           "quote": "There are many people in the world who really do not understand what is the great issue between the free world and the Communist world. Let them come to Berlin! Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in.",
           "text": "There are many people in the world who really do not understand what is the great issue between the free world and the Communist world. Let them come to Berlin! Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in.",
-          "content": "There are many people in the world who really do not understand what is the great issue between the free world and the Communist world. Let them come to Berlin! Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in."
+          "content": "There are many people in the world who really do not understand what is the great issue between the free world and the Communist world. Let them come to Berlin! Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sE.mp3",
+          "studio_voice_label": "President Kennedy’s \"Ich bin ein…"
         }
       ],
       "vocab": [
@@ -13370,7 +13418,9 @@ export default {
           },
           "quote": "If you have not lost your self-control and sensibly conceive what this might lead to, then let us not pull on the ends of the rope in which you have tied the knot of war. Should you give assurances that the United States will not participate in an attack upon Cuba, the necessity for our specialists and weapons there disappears.",
           "text": "If you have not lost your self-control and sensibly conceive what this might lead to, then let us not pull on the ends of the rope in which you have tied the knot of war. Should you give assurances that the United States will not participate in an attack upon Cuba, the necessity for our specialists and weapons there disappears.",
-          "content": "If you have not lost your self-control and sensibly conceive what this might lead to, then let us not pull on the ends of the rope in which you have tied the knot of war. Should you give assurances that the United States will not participate in an attack upon Cuba, the necessity for our specialists and weapons there disappears."
+          "content": "If you have not lost your self-control and sensibly conceive what this might lead to, then let us not pull on the ends of the rope in which you have tied the knot of war. Should you give assurances that the United States will not participate in an attack upon Cuba, the necessity for our specialists and weapons there disappears.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_10_sE.mp3",
+          "studio_voice_label": "Chairman Khrushchev’s First Pers…"
         }
       ],
       "vocab": [
@@ -14681,7 +14731,9 @@ export default {
           },
           "quote": "Socialism cannot mean only the liberation of working people from private exploitation; it must give citizens a fuller free life than any bourgeois democracy. Freedom of assembly, expression, and movement shall be guaranteed by law, while Czechoslovakia remains a loyal member of the Warsaw Treaty.",
           "text": "Socialism cannot mean only the liberation of working people from private exploitation; it must give citizens a fuller free life than any bourgeois democracy. Freedom of assembly, expression, and movement shall be guaranteed by law, while Czechoslovakia remains a loyal member of the Warsaw Treaty.",
-          "content": "Socialism cannot mean only the liberation of working people from private exploitation; it must give citizens a fuller free life than any bourgeois democracy. Freedom of assembly, expression, and movement shall be guaranteed by law, while Czechoslovakia remains a loyal member of the Warsaw Treaty."
+          "content": "Socialism cannot mean only the liberation of working people from private exploitation; it must give citizens a fuller free life than any bourgeois democracy. Freedom of assembly, expression, and movement shall be guaranteed by law, while Czechoslovakia remains a loyal member of the Warsaw Treaty.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sA.mp3",
+          "studio_voice_label": "The Czechoslovak Communist Party…"
         },
         {
           "id": "aqa_cold_war_l11_source_b",
@@ -14702,7 +14754,9 @@ export default {
           },
           "quote": "Power fell into the hands of wrong people who ruled through secret police and ruined our farms and factories. We must demand the departure of those who abused power, hold public rallies, and support the progressive wing—even defending our government with weapons if foreign forces intervene.",
           "text": "Power fell into the hands of wrong people who ruled through secret police and ruined our farms and factories. We must demand the departure of those who abused power, hold public rallies, and support the progressive wing—even defending our government with weapons if foreign forces intervene.",
-          "content": "Power fell into the hands of wrong people who ruled through secret police and ruined our farms and factories. We must demand the departure of those who abused power, hold public rallies, and support the progressive wing—even defending our government with weapons if foreign forces intervene."
+          "content": "Power fell into the hands of wrong people who ruled through secret police and ruined our farms and factories. We must demand the departure of those who abused power, hold public rallies, and support the progressive wing—even defending our government with weapons if foreign forces intervene.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sB.mp3",
+          "studio_voice_label": "Ludvík Vaculík’s \"Two Thousand W…"
         },
         {
           "id": "aqa_cold_war_l11_source_c",
@@ -14767,7 +14821,9 @@ export default {
           },
           "quote": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
           "text": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
-          "content": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism."
+          "content": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sE.mp3",
+          "studio_voice_label": "Leonid Brezhnev Explains the \"Br…"
         }
       ],
       "vocab": [
@@ -16107,7 +16163,9 @@ export default {
           },
           "quote": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
           "text": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
-          "content": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards."
+          "content": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_12_sB.mp3",
+          "studio_voice_label": "Poet Natalya Gorbanevskaya’s Acc…"
         },
         {
           "id": "aqa_cold_war_l12_source_c",
@@ -16172,7 +16230,9 @@ export default {
           },
           "quote": "The USA and the USSR will proceed from the common determination that in the nuclear age there is no alternative to conducting their mutual relations on the basis of peaceful coexistence. Differences in ideology and social systems are not obstacles to bilateral cooperation and arms limitation.",
           "text": "The USA and the USSR will proceed from the common determination that in the nuclear age there is no alternative to conducting their mutual relations on the basis of peaceful coexistence. Differences in ideology and social systems are not obstacles to bilateral cooperation and arms limitation.",
-          "content": "The USA and the USSR will proceed from the common determination that in the nuclear age there is no alternative to conducting their mutual relations on the basis of peaceful coexistence. Differences in ideology and social systems are not obstacles to bilateral cooperation and arms limitation."
+          "content": "The USA and the USSR will proceed from the common determination that in the nuclear age there is no alternative to conducting their mutual relations on the basis of peaceful coexistence. Differences in ideology and social systems are not obstacles to bilateral cooperation and arms limitation.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_12_sE.mp3",
+          "studio_voice_label": "US"
         }
       ],
       "vocab": [

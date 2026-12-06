@@ -881,7 +881,9 @@ export default {
           },
           "quote": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna.",
           "text": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna.",
-          "content": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna."
+          "content": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_1_sE.mp3",
+          "studio_voice_label": "Geoffrey Chaucer Describes a Med…"
         }
       ],
       "vocab": [
@@ -2256,7 +2258,9 @@ export default {
           },
           "quote": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God.",
           "text": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God.",
-          "content": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God."
+          "content": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_2_sC.mp3",
+          "studio_voice_label": "John of Arderne Advises Fellow S…"
         },
         {
           "id": "aqa_health_people_l2_source_d",
@@ -3604,7 +3608,9 @@ export default {
           },
           "quote": "Because dung and other filth have accumulated in diverse places within our City of London, causing the air to become greatly corrupted and infected to the peril of our subjects dwelling there, we strictly command the Mayor and Sheriffs to cause the streets and lanes to be cleansed of all filth immediately, under heavy penalty.",
           "text": "Because dung and other filth have accumulated in diverse places within our City of London, causing the air to become greatly corrupted and infected to the peril of our subjects dwelling there, we strictly command the Mayor and Sheriffs to cause the streets and lanes to be cleansed of all filth immediately, under heavy penalty.",
-          "content": "Because dung and other filth have accumulated in diverse places within our City of London, causing the air to become greatly corrupted and infected to the peril of our subjects dwelling there, we strictly command the Mayor and Sheriffs to cause the streets and lanes to be cleansed of all filth immediately, under heavy penalty."
+          "content": "Because dung and other filth have accumulated in diverse places within our City of London, causing the air to become greatly corrupted and infected to the peril of our subjects dwelling there, we strictly command the Mayor and Sheriffs to cause the streets and lanes to be cleansed of all filth immediately, under heavy penalty.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_3_sE.mp3",
+          "studio_voice_label": "King Edward III’s Ordinance on L…"
         }
       ],
       "vocab": [
@@ -4840,7 +4846,9 @@ export default {
           },
           "quote": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
           "text": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
-          "content": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages."
+          "content": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_4_sB.mp3",
+          "studio_voice_label": "Henry Knighton’s Chronicle on th…"
         },
         {
           "id": "aqa_health_people_l4_source_c",
@@ -4905,7 +4913,9 @@ export default {
           },
           "quote": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
           "text": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
-          "content": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma."
+          "content": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_4_sE.mp3",
+          "studio_voice_label": "Report of the Paris Medical Facu…"
         }
       ],
       "vocab": [
@@ -6193,7 +6203,9 @@ export default {
           },
           "quote": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling.",
           "text": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling.",
-          "content": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling."
+          "content": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_5_sE.mp3",
+          "studio_voice_label": "Ambroise Paré Recalls Running Ou…"
         }
       ],
       "vocab": [
@@ -7390,7 +7402,9 @@ export default {
           },
           "quote": "7 June 1665: This day, much against my will, I did in Drury Lane see two or three houses marked with a red cross upon the doors, and \"Lord have mercy upon us\" writ there—which was a sad sight to me, being the first of the kind that ever I saw. It put me into an ill conception of myself and my smell, so that I was forced to buy some roll-tobacco to smell and chew.",
           "text": "7 June 1665: This day, much against my will, I did in Drury Lane see two or three houses marked with a red cross upon the doors, and \"Lord have mercy upon us\" writ there—which was a sad sight to me, being the first of the kind that ever I saw. It put me into an ill conception of myself and my smell, so that I was forced to buy some roll-tobacco to smell and chew.",
-          "content": "7 June 1665: This day, much against my will, I did in Drury Lane see two or three houses marked with a red cross upon the doors, and \"Lord have mercy upon us\" writ there—which was a sad sight to me, being the first of the kind that ever I saw. It put me into an ill conception of myself and my smell, so that I was forced to buy some roll-tobacco to smell and chew."
+          "content": "7 June 1665: This day, much against my will, I did in Drury Lane see two or three houses marked with a red cross upon the doors, and \"Lord have mercy upon us\" writ there—which was a sad sight to me, being the first of the kind that ever I saw. It put me into an ill conception of myself and my smell, so that I was forced to buy some roll-tobacco to smell and chew.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_6_sB.mp3",
+          "studio_voice_label": "Samuel Pepys Describes the Great…"
         },
         {
           "id": "aqa_health_people_l6_source_c",
@@ -8661,7 +8675,9 @@ export default {
           },
           "quote": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
           "text": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
-          "content": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution."
+          "content": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sA.mp3",
+          "studio_voice_label": "John Hunter’s Letter to His Form…"
         },
         {
           "id": "aqa_health_people_l7_source_b",
@@ -8704,7 +8720,9 @@ export default {
           },
           "quote": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
           "text": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
-          "content": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole."
+          "content": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sC.mp3",
+          "studio_voice_label": "Account of John Hunter’s 1785 Po…"
         },
         {
           "id": "aqa_health_people_l7_source_d",
@@ -8725,7 +8743,9 @@ export default {
           },
           "quote": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed.",
           "text": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed.",
-          "content": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed."
+          "content": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sD.mp3",
+          "studio_voice_label": "Midwife Elizabeth Nihell Critici…"
         },
         {
           "id": "aqa_health_people_l7_source_e",
@@ -9928,7 +9948,9 @@ export default {
           },
           "quote": "The small-pox, so fatal and so general amongst us, is here entirely harmless by the invention of ingrafting. There is a set of old women who make it their business to perform the operation every autumn. They open a vein with a large needle and put into it as much venom as can lie upon the head of her needle. Thousands undergo this operation every year, and there is no example of any one that has died in it.",
           "text": "The small-pox, so fatal and so general amongst us, is here entirely harmless by the invention of ingrafting. There is a set of old women who make it their business to perform the operation every autumn. They open a vein with a large needle and put into it as much venom as can lie upon the head of her needle. Thousands undergo this operation every year, and there is no example of any one that has died in it.",
-          "content": "The small-pox, so fatal and so general amongst us, is here entirely harmless by the invention of ingrafting. There is a set of old women who make it their business to perform the operation every autumn. They open a vein with a large needle and put into it as much venom as can lie upon the head of her needle. Thousands undergo this operation every year, and there is no example of any one that has died in it."
+          "content": "The small-pox, so fatal and so general amongst us, is here entirely harmless by the invention of ingrafting. There is a set of old women who make it their business to perform the operation every autumn. They open a vein with a large needle and put into it as much venom as can lie upon the head of her needle. Thousands undergo this operation every year, and there is no example of any one that has died in it.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_8_sA.mp3",
+          "studio_voice_label": "Lady Mary Wortley Montagu Descri…"
         },
         {
           "id": "aqa_health_people_l8_source_b",
@@ -9993,7 +10015,9 @@ export default {
           },
           "quote": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny.",
           "text": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny.",
-          "content": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny."
+          "content": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_8_sD.mp3",
+          "studio_voice_label": "Petition Against the Compulsory…"
         },
         {
           "id": "aqa_health_people_l8_source_e",
@@ -10014,7 +10038,9 @@ export default {
           },
           "quote": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
           "text": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
-          "content": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets."
+          "content": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_8_sE.mp3",
+          "studio_voice_label": "Dr William Woodville Reports Ear…"
         }
       ],
       "vocab": [
@@ -11212,7 +11238,9 @@ export default {
           },
           "quote": "I caution medical officers strongly against the use of chloroform in severe gunshot wounds. However painful the surgeon’s knife may be, it is far better to hear a soldier bawl lustily under the knife than to see him sink silently into the grave from an overdose of this dangerous vapour.",
           "text": "I caution medical officers strongly against the use of chloroform in severe gunshot wounds. However painful the surgeon’s knife may be, it is far better to hear a soldier bawl lustily under the knife than to see him sink silently into the grave from an overdose of this dangerous vapour.",
-          "content": "I caution medical officers strongly against the use of chloroform in severe gunshot wounds. However painful the surgeon’s knife may be, it is far better to hear a soldier bawl lustily under the knife than to see him sink silently into the grave from an overdose of this dangerous vapour."
+          "content": "I caution medical officers strongly against the use of chloroform in severe gunshot wounds. However painful the surgeon’s knife may be, it is far better to hear a soldier bawl lustily under the knife than to see him sink silently into the grave from an overdose of this dangerous vapour.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_9_sB.mp3",
+          "studio_voice_label": "Dr John Hall Opposes Chloroform…"
         },
         {
           "id": "aqa_health_people_l9_source_c",
@@ -11233,7 +11261,9 @@ export default {
           },
           "quote": "It appears that all the local inflammatory mischief and general febrile disturbance which follow severe compound fractures are due to the decomposing influence of the atmosphere, caused not by oxygen, as was formerly supposed, but by minute organisms suspended in the air, as demonstrated by the remarkable researches of M. Pasteur.",
           "text": "It appears that all the local inflammatory mischief and general febrile disturbance which follow severe compound fractures are due to the decomposing influence of the atmosphere, caused not by oxygen, as was formerly supposed, but by minute organisms suspended in the air, as demonstrated by the remarkable researches of M. Pasteur.",
-          "content": "It appears that all the local inflammatory mischief and general febrile disturbance which follow severe compound fractures are due to the decomposing influence of the atmosphere, caused not by oxygen, as was formerly supposed, but by minute organisms suspended in the air, as demonstrated by the remarkable researches of M. Pasteur."
+          "content": "It appears that all the local inflammatory mischief and general febrile disturbance which follow severe compound fractures are due to the decomposing influence of the atmosphere, caused not by oxygen, as was formerly supposed, but by minute organisms suspended in the air, as demonstrated by the remarkable researches of M. Pasteur.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_9_sC.mp3",
+          "studio_voice_label": "Joseph Lister Reports His First…"
         },
         {
           "id": "aqa_health_people_l9_source_d",
@@ -11276,7 +11306,9 @@ export default {
           },
           "quote": "When I was a student in 1864, our chief wore a stiff black frock coat caked with ten years of dried blood, threaded silk ligatures through his buttonhole, and washed his hands only after cutting. Today, in our white-tiled theatre, we scrub for ten minutes, wear boiled linen gowns and rubber gloves, and open the abdomen with calm confidence.",
           "text": "When I was a student in 1864, our chief wore a stiff black frock coat caked with ten years of dried blood, threaded silk ligatures through his buttonhole, and washed his hands only after cutting. Today, in our white-tiled theatre, we scrub for ten minutes, wear boiled linen gowns and rubber gloves, and open the abdomen with calm confidence.",
-          "content": "When I was a student in 1864, our chief wore a stiff black frock coat caked with ten years of dried blood, threaded silk ligatures through his buttonhole, and washed his hands only after cutting. Today, in our white-tiled theatre, we scrub for ten minutes, wear boiled linen gowns and rubber gloves, and open the abdomen with calm confidence."
+          "content": "When I was a student in 1864, our chief wore a stiff black frock coat caked with ten years of dried blood, threaded silk ligatures through his buttonhole, and washed his hands only after cutting. Today, in our white-tiled theatre, we scrub for ten minutes, wear boiled linen gowns and rubber gloves, and open the abdomen with calm confidence.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_9_sE.mp3",
+          "studio_voice_label": "A British Surgeon Recalls Operat…"
         }
       ],
       "vocab": [
@@ -12549,7 +12581,9 @@ export default {
           },
           "quote": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
           "text": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
-          "content": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside."
+          "content": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sD.mp3",
+          "studio_voice_label": "Dr Henry Bastian Defends Spontan…"
         },
         {
           "id": "aqa_health_people_l10_source_e",
@@ -12570,7 +12604,9 @@ export default {
           },
           "quote": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched.",
           "text": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched.",
-          "content": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched."
+          "content": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sE.mp3",
+          "studio_voice_label": "Paul Ehrlich Explains the Concep…"
         }
       ],
       "vocab": [
@@ -13763,7 +13799,9 @@ export default {
           },
           "quote": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo.",
           "text": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo.",
-          "content": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo."
+          "content": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_11_sB.mp3",
+          "studio_voice_label": "Edwin Chadwick’s 1842 Sanitary R…"
         },
         {
           "id": "aqa_health_people_l11_source_c",
@@ -13828,7 +13866,9 @@ export default {
           },
           "quote": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
           "text": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
-          "content": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes."
+          "content": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_11_sE.mp3",
+          "studio_voice_label": "The Times Newspaper Attacks Edwi…"
         }
       ],
       "vocab": [
@@ -15088,7 +15128,9 @@ export default {
           },
           "quote": "A great scholar once wrote \"Vanity of vanities, all is vanity\"—yet a wise statesman today says \"Sanitas sanitatum, omnia sanitas\" [Cleanliness of cleanliness, all is cleanliness]. Pure air, pure water, the inspection of unhealthy homes, and the prevention of adulterated food are the very first duties of a British statesman.",
           "text": "A great scholar once wrote \"Vanity of vanities, all is vanity\"—yet a wise statesman today says \"Sanitas sanitatum, omnia sanitas\" [Cleanliness of cleanliness, all is cleanliness]. Pure air, pure water, the inspection of unhealthy homes, and the prevention of adulterated food are the very first duties of a British statesman.",
-          "content": "A great scholar once wrote \"Vanity of vanities, all is vanity\"—yet a wise statesman today says \"Sanitas sanitatum, omnia sanitas\" [Cleanliness of cleanliness, all is cleanliness]. Pure air, pure water, the inspection of unhealthy homes, and the prevention of adulterated food are the very first duties of a British statesman."
+          "content": "A great scholar once wrote \"Vanity of vanities, all is vanity\"—yet a wise statesman today says \"Sanitas sanitatum, omnia sanitas\" [Cleanliness of cleanliness, all is cleanliness]. Pure air, pure water, the inspection of unhealthy homes, and the prevention of adulterated food are the very first duties of a British statesman.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_12_sC.mp3",
+          "studio_voice_label": "Benjamin Disraeli’s \"Sanitas San…"
         },
         {
           "id": "aqa_health_people_l12_source_d",
@@ -15109,7 +15151,9 @@ export default {
           },
           "quote": "Every local authority shall cause to be made such sewers as may be necessary for effectually draining their district, and shall provide a supply of water proper and sufficient for public and private purposes. Every authority shall appoint a fit and proper person to be Medical Officer of Health and an Inspector of Nuisances.",
           "text": "Every local authority shall cause to be made such sewers as may be necessary for effectually draining their district, and shall provide a supply of water proper and sufficient for public and private purposes. Every authority shall appoint a fit and proper person to be Medical Officer of Health and an Inspector of Nuisances.",
-          "content": "Every local authority shall cause to be made such sewers as may be necessary for effectually draining their district, and shall provide a supply of water proper and sufficient for public and private purposes. Every authority shall appoint a fit and proper person to be Medical Officer of Health and an Inspector of Nuisances."
+          "content": "Every local authority shall cause to be made such sewers as may be necessary for effectually draining their district, and shall provide a supply of water proper and sufficient for public and private purposes. Every authority shall appoint a fit and proper person to be Medical Officer of Health and an Inspector of Nuisances.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_12_sD.mp3",
+          "studio_voice_label": "Extracts from the Compulsory Pub…"
         },
         {
           "id": "aqa_health_people_l12_source_e",
@@ -15130,7 +15174,9 @@ export default {
           },
           "quote": "The odour rising from the Thames beneath the windows of Parliament has become utterly intolerable. Hon. Members sit in committee rooms with soaked lime-water sheets hung over every window, yet still rush out gagging. Nothing has ever concentrated the parliamentary mind upon the drainage of London half so effectively as this intolerable stench.",
           "text": "The odour rising from the Thames beneath the windows of Parliament has become utterly intolerable. Hon. Members sit in committee rooms with soaked lime-water sheets hung over every window, yet still rush out gagging. Nothing has ever concentrated the parliamentary mind upon the drainage of London half so effectively as this intolerable stench.",
-          "content": "The odour rising from the Thames beneath the windows of Parliament has become utterly intolerable. Hon. Members sit in committee rooms with soaked lime-water sheets hung over every window, yet still rush out gagging. Nothing has ever concentrated the parliamentary mind upon the drainage of London half so effectively as this intolerable stench."
+          "content": "The odour rising from the Thames beneath the windows of Parliament has become utterly intolerable. Hon. Members sit in committee rooms with soaked lime-water sheets hung over every window, yet still rush out gagging. Nothing has ever concentrated the parliamentary mind upon the drainage of London half so effectively as this intolerable stench.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_12_sE.mp3",
+          "studio_voice_label": "The Illustrated London News Desc…"
         }
       ],
       "vocab": [
@@ -16340,7 +16386,9 @@ export default {
           },
           "quote": "In 1941 British chemical companies were stretched to the limit making explosives and aircraft fuel under nightly German air raids. Only when American government laboratories in Peoria and giant firms like Pfizer poured millions of dollars into deep-tank fermentation did our Oxford curiosity become a flood of life-saving medicine for every Allied soldier.",
           "text": "In 1941 British chemical companies were stretched to the limit making explosives and aircraft fuel under nightly German air raids. Only when American government laboratories in Peoria and giant firms like Pfizer poured millions of dollars into deep-tank fermentation did our Oxford curiosity become a flood of life-saving medicine for every Allied soldier.",
-          "content": "In 1941 British chemical companies were stretched to the limit making explosives and aircraft fuel under nightly German air raids. Only when American government laboratories in Peoria and giant firms like Pfizer poured millions of dollars into deep-tank fermentation did our Oxford curiosity become a flood of life-saving medicine for every Allied soldier."
+          "content": "In 1941 British chemical companies were stretched to the limit making explosives and aircraft fuel under nightly German air raids. Only when American government laboratories in Peoria and giant firms like Pfizer poured millions of dollars into deep-tank fermentation did our Oxford curiosity become a flood of life-saving medicine for every Allied soldier.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_13_sC.mp3",
+          "studio_voice_label": "Howard Florey Reflects on Why US…"
         },
         {
           "id": "aqa_health_people_l13_source_d",
@@ -16361,7 +16409,9 @@ export default {
           },
           "quote": "The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily underdose himself and, by exposing his microbes to non-lethal quantities of the drug, make them resistant.",
           "text": "The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily underdose himself and, by exposing his microbes to non-lethal quantities of the drug, make them resistant.",
-          "content": "The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily underdose himself and, by exposing his microbes to non-lethal quantities of the drug, make them resistant."
+          "content": "The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily underdose himself and, by exposing his microbes to non-lethal quantities of the drug, make them resistant.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_13_sD.mp3",
+          "studio_voice_label": "Alexander Fleming’s Nobel Prize…"
         },
         {
           "id": "aqa_health_people_l13_source_e",
@@ -16382,7 +16432,9 @@ export default {
           },
           "quote": "Millions of British patients now seek relief through acupuncture, osteopathy, and herbalism alongside NHS treatment, particularly for chronic back pain or stress. While doctors must insist that life-threatening diseases receive scientifically proven medicine, constructive dialogue with properly regulated complementary therapists benefits patient wellbeing.",
           "text": "Millions of British patients now seek relief through acupuncture, osteopathy, and herbalism alongside NHS treatment, particularly for chronic back pain or stress. While doctors must insist that life-threatening diseases receive scientifically proven medicine, constructive dialogue with properly regulated complementary therapists benefits patient wellbeing.",
-          "content": "Millions of British patients now seek relief through acupuncture, osteopathy, and herbalism alongside NHS treatment, particularly for chronic back pain or stress. While doctors must insist that life-threatening diseases receive scientifically proven medicine, constructive dialogue with properly regulated complementary therapists benefits patient wellbeing."
+          "content": "Millions of British patients now seek relief through acupuncture, osteopathy, and herbalism alongside NHS treatment, particularly for chronic back pain or stress. While doctors must insist that life-threatening diseases receive scientifically proven medicine, constructive dialogue with properly regulated complementary therapists benefits patient wellbeing.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_13_sE.mp3",
+          "studio_voice_label": "British Medical Association Stat…"
         }
       ],
       "vocab": [
@@ -17652,7 +17704,9 @@ export default {
           },
           "quote": "When I arrived at East Grinstead my hands were claws and my eyelids were gone. McIndoe never treated us like hopeless cripples hidden behind hospital curtains. He grafted new eyelids and lips patiently, let us wear our RAF blues into the local pubs, and made the whole town welcome the Guinea Pig Club back into normal life.",
           "text": "When I arrived at East Grinstead my hands were claws and my eyelids were gone. McIndoe never treated us like hopeless cripples hidden behind hospital curtains. He grafted new eyelids and lips patiently, let us wear our RAF blues into the local pubs, and made the whole town welcome the Guinea Pig Club back into normal life.",
-          "content": "When I arrived at East Grinstead my hands were claws and my eyelids were gone. McIndoe never treated us like hopeless cripples hidden behind hospital curtains. He grafted new eyelids and lips patiently, let us wear our RAF blues into the local pubs, and made the whole town welcome the Guinea Pig Club back into normal life."
+          "content": "When I arrived at East Grinstead my hands were claws and my eyelids were gone. McIndoe never treated us like hopeless cripples hidden behind hospital curtains. He grafted new eyelids and lips patiently, let us wear our RAF blues into the local pubs, and made the whole town welcome the Guinea Pig Club back into normal life.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_14_sE.mp3",
+          "studio_voice_label": "RAF Pilot Richard Hillary Recall…"
         }
       ],
       "vocab": [
@@ -18828,7 +18882,9 @@ export default {
           },
           "quote": "Nearly twenty-eight per cent of the entire population of York are living in poverty—unable to afford the minimum food, clothing, and shelter needed merely for physical efficiency. Over half of this primary poverty is caused simply by low regular wages paid to sober, hard-working fathers, alongside the sickness or death of the chief wage-earner.",
           "text": "Nearly twenty-eight per cent of the entire population of York are living in poverty—unable to afford the minimum food, clothing, and shelter needed merely for physical efficiency. Over half of this primary poverty is caused simply by low regular wages paid to sober, hard-working fathers, alongside the sickness or death of the chief wage-earner.",
-          "content": "Nearly twenty-eight per cent of the entire population of York are living in poverty—unable to afford the minimum food, clothing, and shelter needed merely for physical efficiency. Over half of this primary poverty is caused simply by low regular wages paid to sober, hard-working fathers, alongside the sickness or death of the chief wage-earner."
+          "content": "Nearly twenty-eight per cent of the entire population of York are living in poverty—unable to afford the minimum food, clothing, and shelter needed merely for physical efficiency. Over half of this primary poverty is caused simply by low regular wages paid to sober, hard-working fathers, alongside the sickness or death of the chief wage-earner.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_15_sA.mp3",
+          "studio_voice_label": "Seebohm Rowntree’s Poverty Surve…"
         },
         {
           "id": "aqa_health_people_l15_source_b",
@@ -18915,7 +18971,9 @@ export default {
           },
           "quote": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
           "text": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
-          "content": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain."
+          "content": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_15_sE.mp3",
+          "studio_voice_label": "A Country Host Mother Recalls Wa…"
         }
       ],
       "vocab": [
@@ -20196,7 +20254,9 @@ export default {
           },
           "quote": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
           "text": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
-          "content": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed."
+          "content": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_16_sD.mp3",
+          "studio_voice_label": "British Medical Association Lead…"
         },
         {
           "id": "aqa_health_people_l16_source_e",

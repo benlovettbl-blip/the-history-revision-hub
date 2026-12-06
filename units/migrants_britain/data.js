@@ -24771,7 +24771,8 @@ export default {
                 "content": "[Visual Photograph: Colour street photograph looking up at four- and five-storey pastel stucco-fronted Victorian terraced houses in Notting Hill, showing tall upper windows, classical porch columns, narrow basement stairs, and modern cars parked along the kerb.]",
                 "text": "[Visual Photograph: Four- and five-storey pastel Victorian terraced houses in Notting Hill showing tall upper storeys, porch columns, basement stairs, and modern parked cars.]",
                 "caption": "Four- and five-storey Victorian terraced houses in Notting Hill W11 — grand single-family townhouses that landlords subdivided into overcrowded HMOs in the 1950s.",
-                "studio_voice_label": "Source A: Photograph of multi-st…"
+                "studio_voice_label": "Photograph of multi-storey Victo…",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep2_sA.mp3"
               },
               {
                 "id": "mb_l17_wb_source_b",
@@ -26385,7 +26386,8 @@ export default {
                 "content": "[Visual Photograph: Street view looking east toward the tall Gothic stone tower of All Saints Church in Notting Hill, flanked by brick Victorian terraced shopfronts including an independent record shop, modern CCTV pole, and upper-floor flats.]",
                 "text": "[Visual Photograph: Gothic tower of All Saints Church framed by Victorian terraced shopfronts and independent record store in Notting Hill W11.]",
                 "caption": "All Saints Church tower and Talbot Road shopfronts beside All Saints Road — the physical streetscape that anchored Caribbean music, shops, and the Mangrove Restaurant.",
-                "studio_voice_label": "Source A: Street photograph look…"
+                "studio_voice_label": "Street photograph looking along…",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_ep2_sA.mp3"
               },
               {
                 "id": "mb_l18_wb_source_b",
@@ -27998,7 +28000,8 @@ export default {
                 "content": "[Visual Photograph: Close-up photograph of a dark-blue circular commemorative plaque reading “NUBIAN JAK COMMUNITY TRUST • KELSO COCHRANE 1927–1959 • ANTIGUAN CARPENTER WAS FATALLY WOUNDED ON THIS SITE. HIS DEATH OUTRAGED AND UNIFIED THE COMMUNITY, LEADING TO THE LASTING COSMOPOLITAN TRADITION IN NORTH KENSINGTON”, beside a Golborne Road W10 street sign.]",
                 "text": "[Visual Photograph: Nubian Jak Community Trust blue plaque on Golborne Road W10 honouring Antiguan carpenter Kelso Cochrane (1927–1959) and noting how his murder “outraged and unified the community”.]",
                 "caption": "Nubian Jak Blue Plaque at 59 Golborne Road W10 commemorating Kelso Cochrane’s May 1959 killing and its unifying civic legacy.",
-                "studio_voice_label": "Source A: Nubian Jak Community T…"
+                "studio_voice_label": "Nubian Jak Community Trust memor…",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3"
               },
               {
                 "id": "mb_l19_wb_source_b",
@@ -28009,7 +28012,7 @@ export default {
                 "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
                 "studio_voice_label": "From an editorial in the West In…",
                 "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
               }
@@ -28142,7 +28145,7 @@ export default {
                 "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
                 "studio_voice_label": "From an editorial in the West In…",
                 "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
               }
@@ -29615,7 +29618,8 @@ export default {
                 "content": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 outside Lansdowne Lodge in Notting Hill, showing peaceful community demonstrators holding British Black Panther Movement flags and placards closely flanked by lines of uniformed Metropolitan Police officers.]",
                 "text": "[Visual Photograph: 9 August 1970 ‘Hands Off the Mangrove’ marchers carrying Black Panther flags closely flanked by uniformed Metropolitan Police officers outside Lansdowne Lodge, W11.]",
                 "caption": "9 August 1970 ‘Hands Off the Mangrove’ demonstration in Notting Hill preserved in Old Bailey trial exhibit TNA CRIM 1/5261.",
-                "studio_voice_label": "Source A: Evidentiary street pho…"
+                "studio_voice_label": "Evidentiary street photograph fr…",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sA.mp3"
               },
               {
                 "id": "mb_l20_wb_source_b",
