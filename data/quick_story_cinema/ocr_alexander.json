@@ -282,7 +282,7 @@
           "midSourceTag": "338 BC · CHAERONEA",
           "midSourceMeta": "Monumental Lion of Chaeronea",
           "midCaption": "Marble Lion of Chaeronea marking where eighteen-year-old Alexander’s cavalry broke the Theban Sacred Band.",
-          "ttsText": "Under cool caves at Mee-yay-zah, philosopher Aristotle forged Alexander’s lifelong obsession with Homer’s Iliad. <short pause> By sixteen he ruled as regent, and at eighteen he smashed the Theban Sacred Band at Chaeronea."
+          "ttsText": "Under cool caves at Mee-ay-zah, philosopher Aristotle forged Alexander’s lifelong obsession with Homer’s Iliad. <short pause> By sixteen he ruled as regent, and at eighteen he smashed the Theban Sacred Band at Chaeronea."
         },
         {
           "id": "b5",
@@ -302,7 +302,8 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Macedonian royal polygamy nearly wrecked that bond in 337 BC. <short pause> When General Attalus toasted a legitimate heir for Philip’s seventh wife, Alexander hurled his cup, mocked Philip’s drunken stumble, and fled to Epirus.",
-          "driftScale": 1.14
+          "driftScale": 1.14,
+          "ttsText": "Macedonian royal polygamy nearly wrecked that bond in 337 BC. <short pause> When General Attalus toasted a legitimate heir for Philip’s seventh wife, Alexander hurled his cup, mocked Philip’s drunken stumble, and fled to Epp-eye-rus."
         },
         {
           "id": "b6",
@@ -321,14 +322,14 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Months after reconciliation, bodyguard Pausanias stabbed Philip at Aegae in 336 BC, clearing twenty-year-old Alexander’s throne. <short pause> Decades later, Lysimachus stamped this silver coin pairing royal diadems with Zeus Ammon’s horn.",
+          "text": "Months after reconciliation, bodyguard Pausanias stabbed Philip at Aegae in 336 BC, clearing twenty-year-old Alexander’s throne. <short pause> Decades later, Lysimachus stamped this silver coin pairing Zeus Ammon’s horn with royal diadems.",
           "driftScale": 1.13,
           "midAtFrac": 0.54,
           "midImage": "/images/ocr_ancient/alexander_lysimachus_tetradrachm_reverse.jpg",
           "midSourceTag": "LYSIMACHUS COIN · c. 305 BC",
           "midSourceMeta": "Athena Holding Winged Nike",
           "midCaption": "Reverse of Lysimachus’ prescribed silver tetradrachm showing Athena Nikephoros crowning the new king’s name.",
-          "ttsText": "Months after reconciliation, bodyguard Pausanias stabbed Philip at Eye-guy in 336 BC, clearing twenty-year-old Alexander’s throne. <short pause> Decades later, Lye-sim-uh-kus stamped this silver coin pairing royal diadems with Zeus Ammon’s horn."
+          "ttsText": "Months after reconciliation, bodyguard Por-say-nee-us stabbed Philip at Eye-guy in 336 BC, clearing twenty-year-old Alexander’s throne. <short pause> Decades later, Lye-sim-uh-kus stamped this silver coin pairing Zeus Ammon’s horn with royal diadems."
         },
         {
           "id": "b7",
@@ -347,7 +348,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Set all three together: Olympias’ snake mysteries and Ephesus omens fed Alexander’s superhuman pride, Philip’s Mieza tutoring and Chaeronea cavalry honed his blade, and Lysimachus’ coins immortalised that divine confidence.",
+          "text": "Set all three together: Olympias’ snake mysteries and Ephesus omens fed Alexander’s superhuman pride, Philip’s tutoring at Mieza and Chaeronea cavalry honed his blade, and Lysimachus’ coins immortalised that divine confidence.",
           "compareImages": [
             {
               "src": "/images/ocr_alexander/cinema/c01_ephesus_temple_artemis.jpg",
@@ -374,7 +375,7 @@
               "pos": "50% 50%"
             }
           ],
-          "ttsText": "Set all three together: Olympias’ snake mysteries and Ephesus omens fed Alexander’s superhuman pride, Philip’s Mee-yay-zah tutoring and Chaeronea cavalry honed his blade, and Lye-sim-uh-kus’s coins immortalised that divine confidence."
+          "ttsText": "Set all three together: Olympias’ snake mysteries and Ephesus omens fed Alexander’s superhuman pride, Philip’s tutoring at Mee-ay-zah and Chaeronea cavalry honed his blade, and Lye-sim-uh-kus’s coins immortalised that divine confidence."
         },
         {
           "id": "b8",
@@ -667,7 +668,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.7,
-          "text": "Focus right on that curved stone entrance ring — <short pause> Philip walked out in white, parading a thirteenth god-statue of himself, when bodyguard Pausanias lunged with a Celtic dagger and fled toward waiting horses."
+          "text": "Focus right on that curved stone entrance ring — <short pause> Philip walked out in white, parading a thirteenth god-statue of himself, when bodyguard Pausanias lunged with a Celtic dagger and fled toward waiting horses.",
+          "ttsText": "Focus right on that curved stone entrance ring — <short pause> Philip walked out in white, parading a thirteenth god-statue of himself, when bodyguard Por-say-nee-us lunged with a Celtic dagger and fled toward waiting horses."
         },
         {
           "id": "b2",
@@ -687,7 +689,8 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Guards speared Pausanias dead instantly, silencing answers forever. <short pause> Historian Diodorus blames Pausanias’ private fury over General Attalus’ unpunished banquet assault, while Plutarch notes dark whispers around Olympias, Alexander, and Persian bribery.",
-          "driftScale": 1.13
+          "driftScale": 1.13,
+          "ttsText": "Guards speared Por-say-nee-us dead instantly, silencing answers forever. <short pause> Historian Diodorus blames Por-say-nee-us’s private fury over General Attalus’ unpunished banquet assault, while Plutarch notes dark whispers around Olympias, Alexander, and Persian bribery."
         },
         {
           "id": "b3",
@@ -751,7 +754,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Before sailing away, Alexander refused veteran advice to delay and father an heir first. <short pause> Instead, he appointed loyal sixty-year-old Antipater regent over Macedonia and Greece with thirteen thousand five hundred troops behind him.",
+          "text": "Before sailing away, Alexander refused his generals’ advice to delay and father an heir first. <short pause> Instead, he appointed loyal sixty-year-old Antipater regent over Macedonia and Greece with thirteen thousand five hundred troops behind him.",
           "driftScale": 1.14
         },
         {
@@ -819,7 +822,7 @@
               "pos": "50% 54%"
             }
           ],
-          "ttsText": "Compare all three steps: Pausanias’ unanswered murder at Eye-guy put twenty-year-old Alexander on trial, Thebes’ destruction silenced Greek rebellion beside Antipater’s garrison, and crossing this strait launched an unstoppable Persian crusade."
+          "ttsText": "Compare all three steps: Por-say-nee-us’s unanswered murder at Eye-guy put twenty-year-old Alexander on trial, Thebes’ destruction silenced Greek rebellion beside Antipater’s garrison, and crossing this strait launched an unstoppable Persian crusade."
         },
         {
           "id": "b8",
@@ -839,7 +842,7 @@
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
           "text": "Pull back once more to Aegae’s grass-grown theatre. Whether Olympias whispered encouragement or Pausanias struck alone — <short pause> Attalus’ crime, dynastic fear, and Macedonian army loyalty forged an immediate king.",
-          "ttsText": "Pull back once more to Eye-guy’s grass-grown theatre. Whether Olympias whispered encouragement or Pausanias struck alone — <short pause> Attalus’ crime, dynastic fear, and Macedonian army loyalty forged an immediate king."
+          "ttsText": "Pull back once more to Eye-guy’s grass-grown theatre. Whether Olympias whispered encouragement or Por-say-nee-us struck alone — <short pause> Attalus’ crime, dynastic fear, and Macedonian army loyalty forged an immediate king."
         },
         {
           "id": "b9",
@@ -1194,7 +1197,8 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Between slow phalanx and charging horses marched three thousand elite hypaspists gripping flexible shield straps and light glued-linen linothorax armour. <short pause> Unarmoured Agrianes javelin-men, Cretan archers, slashing kopis blades, and engineer Diades’ catapults handled mountains and walls.",
-          "driftScale": 1.14
+          "driftScale": 1.14,
+          "ttsText": "Between slow phalanx and charging horses marched three thousand elite high-pass-pists gripping flexible shield straps and light glued-linen linothorax armour. <short pause> Unarmoured Agrianes javelin-men, Cretan archers, slashing kopis blades, and engineer Diades’ catapults handled mountains and walls."
         },
         {
           "id": "b6",
@@ -1215,7 +1219,7 @@
           "pauseAfterSec": 0.75,
           "text": "Every unit complemented the next. Light skirmishers cleared chariots, Foot Companions held enemy centres rigid, hypaspists sealed turning flanks, and Alexander aimed the Companions straight at enemy kings—guided by daily omens and Homeric longing.",
           "driftScale": 1.13,
-          "ttsText": "Every unit complemented the next. Light skirmishers cleared chariots, Foot Companions held enemy centres rigid, hypaspists sealed turning flanks, and Alexander aimed the Companions straight at enemy kings — guided by daily omens and Homeric longing."
+          "ttsText": "Every unit complemented the next. Light skirmishers cleared chariots, Foot Companions held enemy centres rigid, high-pass-pists sealed turning flanks, and Alexander aimed the Companions straight at enemy kings — guided by daily omens and Homeric longing."
         },
         {
           "id": "b7",
@@ -1298,7 +1302,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Still, Arrian’s admiration also warns us of blind spots. Beneath dazzling bravery and remorse lurked an explosive temper fuelled by wine. <short pause> First, though, this unbeatable military machine marched straight toward the River Granicus."
+          "text": "Still, Arrian’s admiration also warns us of blind spots. Beneath dazzling bravery and remorse lurked an explosive temper fuelled by wine. <short pause> First, though, this unbeatable military machine marched straight toward the River Granicus.",
+          "ttsText": "Still, Arrian’s admiration also warns us of blind spots. Beneath dazzling bravery and remorse lurked an explosive temper fuelled by wine. <short pause> First, though, this unbeatable military machine marched straight toward the River Gruh-nye-kus."
         }
       ],
       "quickCheck": [
@@ -1527,7 +1532,7 @@
           "pauseBeforeSec": 0,
           "pauseAfterSec": 0.7,
           "text": "Watch horses scramble up slick mud in May 334 BC. On the ridge sat twenty thousand Greek mercenaries. How did Alexander win Granicus—and Asia Minor?",
-          "ttsText": "Watch horses scramble up slick mud in May 334 BC. On the ridge sat twenty thousand Greek mercenaries. How did Alexander win Granicus — and Asia Minor?"
+          "ttsText": "Watch horses scramble up slick mud in May 334 BC. On the ridge sat twenty thousand Greek mercenaries. How did Alexander win Gruh-nye-kus — and Asia Minor?"
         },
         {
           "id": "b1",
@@ -1724,7 +1729,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back once more to that churning riverbed. Granicus revealed Alexander’s lasting battle template — <short pause> decoy horsemen fixing defenders in place before a ruthless diagonal wedge shattered cavalry and encircled stranded infantry."
+          "text": "Pull back once more to that churning riverbed. Granicus revealed Alexander’s lasting battle template — <short pause> decoy horsemen fixing defenders in place before a ruthless diagonal wedge shattered cavalry and encircled stranded infantry.",
+          "ttsText": "Pull back once more to that churning riverbed. Gruh-nye-kus revealed Alexander’s lasting battle template — <short pause> decoy horsemen fixing defenders in place before a ruthless diagonal wedge shattered cavalry and encircled stranded infantry."
         },
         {
           "id": "b9",
@@ -2064,7 +2070,7 @@
           "pauseAfterSec": 0.75,
           "text": "When ship-rams finally cracked southern stone in July 332 BC, Admetus led hypaspists up first before falling. <short pause> Enraged by Tyrians murdering captives atop the walls, troops slew eight thousand and enslaved thirty thousand—yet Alexander pardoned King Azemilcus inside Melqart’s shrine.",
           "driftScale": 1.13,
-          "ttsText": "When ship-rams finally cracked southern stone in July 332 BC, Admetus led hypaspists up first before falling. <short pause> Enraged by Tyrians murdering captives atop the walls, troops slew eight thousand and enslaved thirty thousand — yet Alexander pardoned King Azemilcus inside Melqart’s shrine."
+          "ttsText": "When ship-rams finally cracked southern stone in July 332 BC, Admetus led high-pass-pists up first before falling. <short pause> Enraged by Tyrians murdering captives atop the walls, troops slew eight thousand and enslaved thirty thousand — yet Alexander pardoned King Azemilcus inside Melqart’s shrine."
         },
         {
           "id": "b5",
@@ -2888,7 +2894,7 @@
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.7,
           "text": "Focus right on the veteran staggering beside those curtains — <short pause> this was Cleitus the Black, brother of Alexander’s childhood nurse and the very commander who had sliced off Spithridates’ sword-arm to save his king at the Granicus.",
-          "ttsText": "Focus right on the veteran staggering beside those curtains — <short pause> this was Cly-tus the Black, brother of Alexander’s childhood nurse and the very commander who had sliced off Spith-rih-day-teez’ sword-arm to save his king at the Granicus."
+          "ttsText": "Focus right on the veteran staggering beside those curtains — <short pause> this was Cly-tus the Black, brother of Alexander’s childhood nurse and the very commander who had sliced off Spith-rih-day-teez’ sword-arm to save his king at the Gruh-nye-kus."
         },
         {
           "id": "b2",
@@ -2930,7 +2936,7 @@
           "pauseAfterSec": 0.75,
           "text": "Succession tension quickly bred paranoia in autumn 330 BC. <short pause> When cavalry chief Philotas stayed quiet about Dimnus’ minor plot, he was tortured and executed—and fast camel riders raced across desert sands to assassinate seventy-year-old Parmenio uncondemned at Ecbatana.",
           "driftScale": 1.14,
-          "ttsText": "Succession tension quickly bred paranoia in autumn 330 BC. <short pause> When cavalry chief Philotas stayed quiet about Dimnus’ minor plot, he was tortured and executed — and fast camel riders raced across desert sands to assassinate seventy-year-old Parmenio uncondemned at Ecbatana."
+          "ttsText": "Succession tension quickly bred paranoia in autumn 330 BC. <short pause> When cavalry chief Filloh-tas stayed quiet about Dimnus’ minor plot, he was tortured and executed — and fast camel riders raced across desert sands to assassinate seventy-year-old Parmenio uncondemned at Ecbatana."
         },
         {
           "id": "b4",
@@ -2977,7 +2983,7 @@
           "pauseAfterSec": 0.75,
           "text": "Strain exploded at Maracanda in 328 BC when Alexander sacrificed to the Dioscuri instead of Dionysus. <short pause> Amid heavy wine, flatterers mocked beaten captains and Philip II until furious Cleitus thrust out his right hand recalling his Granicus rescue.",
           "driftScale": 1.14,
-          "ttsText": "Strain exploded at Maracanda in 328 BC when Alexander sacrificed to the Dioscuri instead of Dionysus. <short pause> Amid heavy wine, flatterers mocked beaten captains and Philip the Second until furious Cly-tus thrust out his right hand recalling his Granicus rescue."
+          "ttsText": "Strain exploded at Maracanda in 328 BC when Alexander sacrificed to the Dioscuri instead of Dionysus. <short pause> Amid heavy wine, flatterers mocked beaten captains and Philip the Second until furious Cly-tus thrust out his right hand recalling his Gruh-nye-kus rescue."
         },
         {
           "id": "b6",
@@ -3044,7 +3050,7 @@
               "pos": "52% 48%"
             }
           ],
-          "ttsText": "Trace all three shifts across Iran and Bactria: avenging Darius cast Alexander as Persian Great King, removing Philotas and Parmenio snapped old Macedonian guardlines, and gruelling Oxus campaigns left nerves raw enough for Cly-tus’s fatal feast."
+          "ttsText": "Trace all three shifts across Iran and Bactria: avenging Darius cast Alexander as Persian Great King, removing Filloh-tas and Parmenio snapped old Macedonian guardlines, and gruelling Oxus campaigns left nerves raw enough for Cly-tus’s fatal feast."
         },
         {
           "id": "b8",
@@ -3312,8 +3318,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0,
           "pauseAfterSec": 0.7,
-          "text": "Examine this carved stone relief from Persepolis palace. One simple gesture meant polite court manners to Persians—yet sparkled like tyranny to Greeks. Why did proskynesis ignite revolt?",
-          "ttsText": "Examine this carved stone relief from Persepolis palace. One simple gesture meant polite court manners to Persians — yet sparkled like tyranny to Greeks. Why did proskynesis ignite revolt?"
+          "text": "Examine this carved stone relief from Persepolis palace. One simple gesture meant polite court manners to Persians—yet smacked of tyranny to Greeks. Why did proskynesis ignite revolt?",
+          "ttsText": "Examine this carved stone relief from Persepolis palace. One simple gesture meant polite court manners to Persians — yet smacked of tyranny to Greeks. Why did pross-kih-nee-sis ignite revolt?"
         },
         {
           "id": "b1",
@@ -3333,7 +3339,7 @@
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.7,
           "text": "Zoom straight onto that courtier raising fingertips toward his mouth — <short pause> across Persia, proskynesis—from a blowing kiss to full prostration—honoured human rulers politely, whereas free Greeks reserved kneeling solely for immortal Olympian gods.",
-          "ttsText": "Zoom straight onto that courtier raising fingertips toward his mouth — <short pause> across Persia, proskynesis — from a blowing kiss to full prostration — honoured human rulers politely, whereas free Greeks reserved kneeling solely for immortal Olympian gods."
+          "ttsText": "Zoom straight onto that courtier raising fingertips toward his mouth — <short pause> across Persia, pross-kih-nee-sis — from a blowing kiss to full prostration — honoured human rulers politely, whereas free Greeks reserved kneeling solely for immortal Olympian gods."
         },
         {
           "id": "b2",
@@ -3353,7 +3359,8 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Crossing the Hellespont, Alexander echoed Aristotle’s contempt for barbarians. <short pause> Ruling Asia changed his strategy: forty thousand Greeks could not police millions alone, so he kept Persian satrap Mazaeus and trained thirty thousand noble Asian epigoni in sarissa warfare.",
-          "driftScale": 1.13
+          "driftScale": 1.13,
+          "ttsText": "Crossing the Hellespont, Alexander echoed Aristotle’s contempt for barbarians. <short pause> Ruling Asia changed his strategy: forty thousand Greeks could not police millions alone, so he kept Persian satrap Mazaeus and trained thirty thousand noble Asian epigoh-nigh in sarissa warfare."
         },
         {
           "id": "b3",
@@ -3400,7 +3407,7 @@
           "pauseAfterSec": 0.75,
           "text": "Friction exploded at Bactra in 327 BC when Alexander tested proskynesis across Greeks and Macedonians alike. <short pause> Arrian notes everyone knew Persian Great Kings were mortals—suspecting instead that Alexander wanted Greeks bowing to validate his Zeus Ammon parentage.",
           "driftScale": 1.13,
-          "ttsText": "Friction exploded at Bactra in 327 BC when Alexander tested proskynesis across Greeks and Macedonians alike. <short pause> Arrian notes everyone knew Persian Great Kings were mortals — suspecting instead that Alexander wanted Greeks bowing to validate his Zeus Ammon parentage."
+          "ttsText": "Friction exploded at Bactra in 327 BC when Alexander tested pross-kih-nee-sis across Greeks and Macedonians alike. <short pause> Arrian notes everyone knew Persian Great Kings were mortals — suspecting instead that Alexander wanted Greeks bowing to validate his Zeus Ammon parentage."
         },
         {
           "id": "b5",
@@ -3408,14 +3415,14 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/ocr_alexander/cinema/c05_luxor_sanctuary_alexander.jpg",
-          "caption": "Carved sandstone Luxor relief portraying Alexander wearing the White Crown offering jars before an Egyptian deity.",
+          "image": "/images/ocr_alexander/cinema/c08_achaemenid_gold_phiale.jpg",
+          "caption": "Hammered gold Achaemenid shallow banquet drinking bowl (phiale) inscribed to Darius I, Cincinnati Art Museum.",
           "sourceTag": "ARRIAN 4.10–12 · BACTRA",
-          "sourceMeta": "Luxor Relief: Alexander Offering",
+          "sourceMeta": "Achaemenid Gold Phiale (Cincinnati Art Museum)",
           "graphicIdx": 4,
           "scale": 1.14,
-          "originX": 62,
-          "originY": 42,
+          "originX": 50,
+          "originY": 50,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
@@ -3442,7 +3449,7 @@
           "pauseAfterSec": 0.75,
           "text": "Soon after, flogged teenager Hermolaus led Macedonian Royal Pages plotting regicide, only foiled when Alexander stayed drinking until dawn. <short pause> Before being stoned, pages denounced proskynesis—dragging Callisthenes down to death, ending his great-uncle Aristotle’s goodwill forever.",
           "driftScale": 1.13,
-          "ttsText": "Soon after, flogged teenager Hermolaus led Macedonian Royal Pages plotting regicide, only foiled when Alexander stayed drinking until dawn. <short pause> Before being stoned, pages denounced proskynesis — dragging Callisthenes down to death, ending his great-uncle Aristotle’s goodwill forever."
+          "ttsText": "Soon after, flogged teenager Hermolaus led Macedonian Royal Pages plotting regicide, only foiled when Alexander stayed drinking until dawn. <short pause> Before being stoned, pages denounced pross-kih-nee-sis — dragging Callisthenes down to death, ending his great-uncle Aristotle’s goodwill forever."
         },
         {
           "id": "b7",
@@ -3480,14 +3487,15 @@
               "pos": "54% 46%"
             },
             {
-              "src": "/images/ocr_alexander/cinema/c05_luxor_sanctuary_alexander.jpg",
+              "src": "/images/ocr_alexander/cinema/c08_achaemenid_gold_phiale.jpg",
               "label": "CALLISTHENES CLASH",
               "sub": "Divine kiss row",
               "tone": "red",
-              "fit": "cover",
-              "pos": "62% 40%"
+              "fit": "contain",
+              "pos": "50% 50%"
             }
-          ]
+          ],
+          "ttsText": "Weigh all three pressures together: enrolling thirty thousand Asian epigoh-nigh worried old phalangites, wearing Median robes and marrying Roxane looked foreign, and Callisthenes’ fatal resistance over pross-kih-nee-sis crystallised every Macedonian resentment before crossing into India."
         },
         {
           "id": "b8",
@@ -3796,7 +3804,7 @@
           "pauseAfterSec": 0.75,
           "text": "In 326 BC, Alexander reached the sheer Aornus Rock—legend claiming Heracles failed there, though Arrian suspects exaggeration. <short pause> Ptolemy climbed a secret trail, troops built a two-hundred-yard timber ramp daily, and seven hundred hypaspists stormed it.",
           "driftScale": 1.13,
-          "ttsText": "In 326 BC, Alexander reached the sheer Aornus Rock — legend claiming Heracles failed there, though Arrian suspects exaggeration. <short pause> Ptolemy climbed a secret trail, troops built a two-hundred-yard timber ramp daily, and seven hundred hypaspists stormed it."
+          "ttsText": "In 326 BC, Alexander reached the sheer Aornus Rock — legend claiming Heracles failed there, though Arrian suspects exaggeration. <short pause> Ptolemy climbed a secret trail, troops built a two-hundred-yard timber ramp daily, and seven hundred high-pass-pists stormed it."
         },
         {
           "id": "b3",
@@ -3868,7 +3876,8 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Pushing through seventy days of monsoon rain that rotted uniforms, scouts whispered of vast Ganges armies fielding thousands of elephants. <short pause> At the Hyphasis, veterans wept silently until Coenus begged return; sulking three days like Achilles failed, leaving twelve stone altars.",
-          "driftScale": 1.14
+          "driftScale": 1.14,
+          "ttsText": "Pushing through seventy days of monsoon rain that rotted uniforms, scouts whispered of vast Ganges armies fielding thousands of elephants. <short pause> At the HIGH-fuh-siss, veterans wept silently until Coenus begged return; sulking three days like Achilles failed, leaving twelve stone altars."
         },
         {
           "id": "b6",
@@ -3934,7 +3943,8 @@
               "fit": "cover",
               "pos": "46% 38%"
             }
-          ]
+          ],
+          "ttsText": "Hold those three glimpses side by side: timber mounds scaled Aornus like Tyre, Ptolemy’s silver coin turned elephant terror into timeless propaganda, yet monsoon rot at HIGH-fuh-siss and nearly fatal Malli blades finally set Alexander’s eastern boundary."
         },
         {
           "id": "b8",
@@ -4309,7 +4319,8 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Veteran gratitude evaporated days later when thirty thousand young Asian epigoni marched in drilling Greek commands with sarissa pikes, alongside Bactrian nobles joining Companion horsemen. <short pause> Proud Macedonians feared their ageing ranks were being replaced by eastern subjects.",
-          "driftScale": 1.14
+          "driftScale": 1.14,
+          "ttsText": "Veteran gratitude evaporated days later when thirty thousand young Asian epigoh-nigh marched in drilling Greek commands with sarissa pikes, alongside Bactrian nobles joining Companion horsemen. <short pause> Proud Macedonians feared their ageing ranks were being replaced by eastern subjects."
         },
         {
           "id": "b6",
@@ -4662,8 +4673,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.7,
-          "text": "Focus right on those two motionless figures gripping each other’s poise — <short pause> childhood friends from Pella and Mieza, Hephaestion backed Alexander’s Asian policies unconditionally while Parmenio, Cleitus, and Callisthenes all fell out and died.",
-          "ttsText": "Focus right on those two motionless figures gripping each other’s poise — <short pause> childhood friends from Pella and Mee-yay-zah, Hef-eye-stee-un backed Alexander’s Asian policies unconditionally while Parmenio, Cly-tus, and Callisthenes all fell out and died."
+          "text": "Focus right on those two motionless figures gripping each other’s poise — <short pause> childhood friends at Pella and at Mieza, Hephaestion backed Alexander’s Asian policies unconditionally while Parmenio, Cleitus, and Callisthenes all fell out and died.",
+          "ttsText": "Focus right on those two motionless figures gripping each other’s poise — <short pause> childhood friends at Pella and at Mee-ay-zah, Hef-eye-stee-un backed Alexander’s Asian policies unconditionally while Parmenio, Cly-tus, and Callisthenes all fell out and died."
         },
         {
           "id": "b2",
@@ -5125,9 +5136,9 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Chaldean priests warned Alexander against entering Babylon facing west. <short pause> Inside, ravens clawed overhead, wind swept his diadem onto old royal tombs, an escaped prisoner sat on his empty golden throne—and he slammed Antipater’s son Cassander’s head against stone for laughing at proskynesis.",
+          "text": "Chaldean priests warned Alexander against entering Babylon facing west. <short pause> Inside, ravens cawed overhead, wind swept his diadem onto old royal tombs, an escaped prisoner sat on his empty golden throne—and he slammed Antipater’s son Cassander’s head against stone for laughing at proskynesis.",
           "driftScale": 1.13,
-          "ttsText": "Chaldean priests warned Alexander against entering Babylon facing west. <short pause> Inside, ravens clawed overhead, wind swept his diadem onto old royal tombs, an escaped prisoner sat on his empty golden throne — and he slammed Antipater’s son Cassander’s head against stone for laughing at proskynesis."
+          "ttsText": "Chaldean priests warned Alexander against entering Babylon facing west. <short pause> Inside, ravens cawed overhead, wind swept his diadem onto old royal tombs, an escaped prisoner sat on his empty golden throne — and he slammed Antipater’s son Cassander’s head against stone for laughing at pross-kih-nee-sis."
         },
         {
           "id": "b3",
@@ -5278,7 +5289,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to those silent veterans mourning in Babylon. Across eleven unbroken campaigning years from the Granicus to the Hyphasis — <short pause> neither Persian chariots, icy Hindu Kush peaks, nor war elephants broke Alexander’s grip."
+          "text": "Step back now to those silent veterans mourning in Babylon. Across eleven unbroken campaigning years from the Granicus to the Hyphasis — <short pause> neither Persian chariots, icy Hindu Kush peaks, nor war elephants broke Alexander’s grip.",
+          "ttsText": "Step back now to those silent veterans mourning in Babylon. Across eleven unbroken campaigning years from the Gruh-nye-kus to the HIGH-fuh-siss — <short pause> neither Persian chariots, icy Hindu Kush peaks, nor war elephants broke Alexander’s grip."
         },
         {
           "id": "b9",

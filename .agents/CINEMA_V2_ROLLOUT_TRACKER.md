@@ -15,9 +15,9 @@
 ---
 
 ## Live Progress Summary
-- **Completed (v2):** **15 / 43 units** (**224 / 417 lessons**)
+- **Completed (v2):** **16 / 43 units** (**236 / 417 lessons**)
 - **Queued (Parked Chats Ready):** **0 units** (**0 lessons**)
-- **Pending:** **28 units** (**193 lessons**)
+- **Pending:** **27 units** (**181 lessons**)
 
 ---
 
@@ -45,7 +45,7 @@
 ---
 
 ## Phase 3: OCR GCSE Ancient History (4 Units / 48 Lessons)
-- [ ] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **⬜ PENDING**
+- [x] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **✅ DONE** (2026-12-06)
 - [ ] `ocr_cleopatra` — Cleopatra: Rome and Egypt, 69–30 BC (12 lessons) — **⬜ PENDING**
 - [ ] `ocr_foundations_of_rome` — Foundations of Rome, 753–440 BC (12 lessons) — **⬜ PENDING**
 - [ ] `ocr_persian_empire` — The Persian Empire, 559–465 BC (12 lessons) — **⬜ PENDING**

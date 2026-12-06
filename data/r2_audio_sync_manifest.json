@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-06T09:01:25.261Z",
+  "updatedAt": "2026-12-06T10:46:31.210Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -75030,67 +75030,67 @@
       "uploadedAt": "2026-12-06T07:27:55.973Z"
     },
     "audio/visual_sheets/ocr_alexander/l04_cinema.mp3": {
-      "sha256": "36517ea830c7621241463bf4206d556669128e2d7a3b5123bb144b4bd72a2d86",
-      "md5": "1be67fb18828121f3e009e5fea0ff3dd",
-      "bytes": 1455980,
-      "mtimeMs": 1796546943550,
-      "uploadedAt": "2026-12-06T08:49:21.435Z"
+      "sha256": "52a15102a050d9f270b38c7a9e8d71b40635d04934ade423016bc3c1146c4cdc",
+      "md5": "e66d992dc442b176e1246069cee78999",
+      "bytes": 1450604,
+      "mtimeMs": 1796549048891,
+      "uploadedAt": "2026-12-06T09:24:24.477Z"
     },
     "audio/visual_sheets/ocr_alexander/l03_cinema.mp3": {
-      "sha256": "22b9257d51692365380856e4f1cac80932f63e1868dfc08ff99c9113b2ad78c3",
-      "md5": "a35d09357449e1a676489b4d7917f0b9",
-      "bytes": 1526252,
-      "mtimeMs": 1796544946906,
-      "uploadedAt": "2026-12-06T08:16:20.102Z"
+      "sha256": "6c926845b43ca16a6125881dbdd4dd3dbb397ef1e94b66b4d61ae094d178bc84",
+      "md5": "bea337f616a556769abcabf0fa3fbc60",
+      "bytes": 1513772,
+      "mtimeMs": 1796552804948,
+      "uploadedAt": "2026-12-06T10:27:20.927Z"
     },
     "audio/visual_sheets/ocr_alexander/l08_cinema.mp3": {
-      "sha256": "303433b68d9dec08e3f6bef73f1150059884528139752f6d9872deabe9d63d66",
-      "md5": "5d0ca06e97d4862de6b66e4f8530f661",
-      "bytes": 1653740,
-      "mtimeMs": 1796542309555,
-      "uploadedAt": "2026-12-06T07:32:36.495Z"
+      "sha256": "e648e0b691faf808242dc94ac83964c495fb8aaf0156247c544e6fe80a3db045",
+      "md5": "d53097b2b5d8581cd7c9e43214d2fe55",
+      "bytes": 1672556,
+      "mtimeMs": 1796553792200,
+      "uploadedAt": "2026-12-06T10:43:43.720Z"
     },
     "audio/visual_sheets/ocr_alexander/l10_cinema.mp3": {
-      "sha256": "277337de9766a12bf171348568542f0ce05d4ff7086171fa82117dbd384da745",
-      "md5": "d1e28867ae905086350d6ce1dfc0dd10",
-      "bytes": 1662188,
-      "mtimeMs": 1796546953826,
-      "uploadedAt": "2026-12-06T08:49:21.442Z"
+      "sha256": "b9a1e3ed2cfd1cabd4cc484c88dc668585e4f30351f11e6d46c74fab57a9c29f",
+      "md5": "00ba2f47811ab74a465c09b5bee49b8a",
+      "bytes": 1668524,
+      "mtimeMs": 1796553814037,
+      "uploadedAt": "2026-12-06T10:43:44.272Z"
     },
     "audio/visual_sheets/ocr_alexander/l02_cinema.mp3": {
-      "sha256": "d97b7bbe592426bf0931028afcb89ea062849f539ac8a50d135dc4567314e6a5",
-      "md5": "1e7a6132557c33eaa2e7ddf472751b97",
-      "bytes": 1436396,
-      "mtimeMs": 1796544941969,
-      "uploadedAt": "2026-12-06T08:16:20.011Z"
+      "sha256": "7bdda143c29f20b396458588de4d41a412ba559a22c956a3dee315a21eaf8e3c",
+      "md5": "81320fc4b7ec5fee06c8202c4c105f38",
+      "bytes": 1444652,
+      "mtimeMs": 1796549038993,
+      "uploadedAt": "2026-12-06T09:24:24.634Z"
     },
     "audio/visual_sheets/ocr_alexander/l11_cinema.mp3": {
-      "sha256": "af10b5f12b95f74dab77c5474fc3b24433dbbfc7ad5a4c56bd6ae644f05b2e35",
-      "md5": "808c279887c53f75f79180559e6c113b",
-      "bytes": 1653548,
-      "mtimeMs": 1796547661105,
-      "uploadedAt": "2026-12-06T09:01:05.012Z"
+      "sha256": "4238ff984f9ddbd759b865152f16ff951165c7343bdf4a41369c5617b7c0c012",
+      "md5": "b43b9f5a3a79682c574d40ffd1f3e6f5",
+      "bytes": 1657772,
+      "mtimeMs": 1796553990121,
+      "uploadedAt": "2026-12-06T10:46:31.116Z"
     },
     "audio/visual_sheets/ocr_alexander/l07_cinema.mp3": {
-      "sha256": "68e25ce29e511232951aa95b908ec8ef668022fd43c8abf33697e577bfd97e78",
-      "md5": "a1c644adda630b57a41770331d6af491",
-      "bytes": 1619948,
-      "mtimeMs": 1796546948643,
-      "uploadedAt": "2026-12-06T08:49:21.624Z"
+      "sha256": "c39a26d1ace44d5eb1722d6c41e42473621751bf1a4770086817b932cfa411ce",
+      "md5": "8ce29cb62cd8638020ea09b5424364b4",
+      "bytes": 1601708,
+      "mtimeMs": 1796553787157,
+      "uploadedAt": "2026-12-06T10:43:43.436Z"
     },
     "audio/visual_sheets/ocr_alexander/l01_cinema.mp3": {
-      "sha256": "3c72a8f704fceab3a0139e9c779b4bcb10d181f9c8df3a1ceb6130df76e0a425",
-      "md5": "785e6f77d16534b3a9e36a973fb50ecf",
-      "bytes": 1436204,
-      "mtimeMs": 1796547656497,
-      "uploadedAt": "2026-12-06T09:01:05.039Z"
+      "sha256": "d8d2c61dca847e7740966cc1847915cece63dc8bcb9bdb2cc612c70fd86cbb50",
+      "md5": "ae34fb64fdcf34aaaf0e098c42eecb5e",
+      "bytes": 1437740,
+      "mtimeMs": 1796553986590,
+      "uploadedAt": "2026-12-06T10:46:31.210Z"
     },
     "audio/visual_sheets/ocr_alexander/l09_cinema.mp3": {
-      "sha256": "97bef502389d773a41e03eacfe97bc405e57a99b52154002d2fed89b92740fdd",
-      "md5": "c63930e7ea87a37203c47fa649700a2a",
-      "bytes": 1594796,
-      "mtimeMs": 1796542318027,
-      "uploadedAt": "2026-12-06T07:32:36.619Z"
+      "sha256": "8b907336bb27fd569ad55a57c1dbb4a1d86e69582000f88b04be7f5532ab1293",
+      "md5": "399469ae6c1b7fa245b7f9ad39e76c63",
+      "bytes": 1615724,
+      "mtimeMs": 1796553577824,
+      "uploadedAt": "2026-12-06T10:39:50.689Z"
     },
     "audio/visual_sheets/ocr_alexander/l06_cinema.mp3": {
       "sha256": "74a5c97ddad3882224803bbd67e8170204a4093f03149e0523f33b4206cd5707",
@@ -75100,18 +75100,18 @@
       "uploadedAt": "2026-12-06T07:35:48.580Z"
     },
     "audio/visual_sheets/ocr_alexander/l12_cinema.mp3": {
-      "sha256": "8c6f65c9ca000858f20e0451244e29ca18c3cb1fa3db73da8d10de3d755c2538",
-      "md5": "360eb574d92bc6cccbe0e2c3a6cc719c",
-      "bytes": 1742444,
-      "mtimeMs": 1796544973684,
-      "uploadedAt": "2026-12-06T08:16:20.861Z"
+      "sha256": "82bff27a09147f1b124943266e26a35b4d8908aa5d62e0d5e792855930cf5ad6",
+      "md5": "dcbfd6f242b3f3f066eebf0f31d6329d",
+      "bytes": 1718636,
+      "mtimeMs": 1796553588733,
+      "uploadedAt": "2026-12-06T10:39:50.649Z"
     },
     "audio/visual_sheets/ocr_alexander/l05_cinema.mp3": {
-      "sha256": "a35ccde148f4b3ce45e0eae5e7c690cabb37b378f3401aa12725bb1d6373eaf0",
-      "md5": "fa7708b48f76a6b77fbfbf693e021ede",
-      "bytes": 1558700,
-      "mtimeMs": 1796544953174,
-      "uploadedAt": "2026-12-06T08:16:20.258Z"
+      "sha256": "9f35000f6c11caa0b38ab31a930820af68edc804b712c632c6a24c19c094690f",
+      "md5": "d4e234b754f639659161ff91aeaad7ef",
+      "bytes": 1566188,
+      "mtimeMs": 1796552809218,
+      "uploadedAt": "2026-12-06T10:27:21.341Z"
     },
     "audio/visual_sheets/ocr_alexander/l01_s5.mp3": {
       "sha256": "fe712493153dff3f01e3c06913db2e3798c673c9545bbab16b181d34071722a4",
