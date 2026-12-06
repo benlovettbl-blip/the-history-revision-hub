@@ -1669,9 +1669,9 @@ function injectMobileBottomBar() {
       <i class="fa-solid fa-bullseye"></i>
       <span class="hh-bnav-label">Exam</span>
     </button>
-    <button type="button" class="hh-bnav-btn" id="hh-bnav-arcade" data-nav-key="arcade" title="Revision Arcade Games">
+    <button type="button" class="hh-bnav-btn" id="hh-bnav-arcade" data-nav-key="arcade" title="Games Hub">
       <i class="fa-solid fa-gamepad"></i>
-      <span class="hh-bnav-label">Arcade</span>
+      <span class="hh-bnav-label">Games</span>
     </button>
   `;
 

@@ -2766,6 +2766,38 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   if (navUnitRankings) {
     navUnitRankings.style.display = isRankingsBannerEnabledForSchool() ? 'flex' : 'none';
   }
+  const playGroupLbl = document.getElementById('sidebar-unit-group-play');
+  if (playGroupLbl) {
+    const anyPlayVisible =
+      isGamesHubEnabledForSchool() ||
+      isEscapeRoomsEnabledForSchool() ||
+      isRankingsBannerEnabledForSchool();
+    playGroupLbl.style.display = anyPlayVisible ? '' : 'none';
+  }
+  const reviseGroupLbl = document.getElementById('sidebar-unit-group-revise');
+  if (reviseGroupLbl) {
+    const isGcseForGroup =
+      unitId &&
+      ([
+        'crime_punishment',
+        'edexcel_medicine',
+        'anglo_saxon_norman',
+        'henry_viii_ministers',
+        'migrants_britain',
+        'eee',
+        'american_west',
+        'gcse_cold_war',
+        'cme_new',
+        'weimar_nazi_germany',
+        'usa',
+        'russia_soviet_union',
+        'warfare_through_time',
+        'richard_and_john',
+      ].includes(unitId) ||
+        String(unitId).startsWith('aqa_') ||
+        String(unitId).startsWith('ocr_'));
+    reviseGroupLbl.textContent = isGcseForGroup ? 'Revise & Exam' : 'Revise & Recall';
+  }
 
   // Interactive Quizzing & Flashcards
   if (navInteractive) {

@@ -346,7 +346,57 @@ export function bindEvents() {
     }
   };
 
-  // Bind theme selector clicks (both sidebar dots and header popover)
+  const syncDisplayAccessBadge = () => {
+    const triggerBtn = document.getElementById('btn-display-access');
+    const dotEl = document.getElementById('hh-da-active-dot');
+    const lblEl = document.getElementById('display-access-label');
+    const isSen = document.body.classList.contains('sen-mode');
+    const isDesktopViewport = typeof window === 'undefined' || window.innerWidth >= 933;
+    const isTyping = isDesktopViewport && document.body.classList.contains('hh-laptop-mode-active');
+    const hasOverlay =
+      document.body.classList.contains('overlay-blue') ||
+      document.body.classList.contains('overlay-yellow') ||
+      document.body.classList.contains('overlay-green') ||
+      document.body.classList.contains('overlay-rose');
+    const anyActive = isSen || isTyping || hasOverlay;
+    if (triggerBtn) triggerBtn.classList.toggle('is-has-active', anyActive);
+    if (dotEl) dotEl.style.display = anyActive ? 'inline-block' : 'none';
+    if (lblEl) {
+      lblEl.textContent = document.body.classList.contains('ks2-mode-active')
+        ? 'Reading Help'
+        : 'Display & Access';
+    }
+  };
+  if (typeof window !== 'undefined') {
+    window.syncDisplayAccessBadge = syncDisplayAccessBadge;
+  }
+
+  // Unified Display & Access Popover legacy fallback (native popover="auto" handles modern browsers)
+  const displayAccessBtn = document.getElementById('btn-display-access');
+  const displayAccessPopover = document.getElementById('display-access-popover');
+  if (displayAccessBtn && displayAccessPopover && !supportsNativePopover) {
+    displayAccessPopover.style.display = 'none';
+    displayAccessBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      displayAccessPopover.style.display =
+        displayAccessPopover.style.display === 'none' ? 'block' : 'none';
+    });
+    document.addEventListener('click', (e) => {
+      if (!displayAccessBtn.contains(e.target) && !displayAccessPopover.contains(e.target)) {
+        displayAccessPopover.style.display = 'none';
+      }
+    });
+  }
+
+  // Bind theme selector clicks (both sidebar dots and Display & Access popover)
+  const themeNames = { primary: 'Default', desert: 'Sand', space: 'Space', coral: 'Coral' };
+  const savedThemeInit = safeGetStorage('history_theme', 'primary') || 'primary';
+  const themeLabelInit = document.getElementById('theme-toggle-label');
+  if (themeLabelInit) themeLabelInit.textContent = themeNames[savedThemeInit] || 'Default';
+  document
+    .querySelectorAll(`.theme-btn[data-theme="${savedThemeInit}"]`)
+    .forEach((b) => b.classList.add('active'));
+
   document.querySelectorAll('.theme-btn').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       const themeName = e.currentTarget.getAttribute('data-theme');
@@ -360,36 +410,11 @@ export function bindEvents() {
         .querySelectorAll(`.theme-btn[data-theme="${themeName}"]`)
         .forEach((b) => b.classList.add('active'));
 
-      // Close the popover after selection and update label
-      hideHeaderPopover(document.getElementById('theme-popover'));
       const label = document.getElementById('theme-toggle-label');
-      const names = { primary: 'Theme', desert: 'Sand', space: 'Space', coral: 'Coral' };
-      if (label) label.textContent = names[themeName] || 'Theme';
+      if (label) label.textContent = themeNames[themeName] || 'Default';
+      hideHeaderPopover(document.getElementById('theme-popover'));
     });
   });
-
-  // Wire up the header palette toggle button (native popovertarget handles toggle/light-dismiss/Esc)
-  const themeToggleBtn = document.getElementById('theme-toggle-btn');
-  const themePopover = document.getElementById('theme-popover');
-  if (themeToggleBtn && themePopover) {
-    if (!supportsNativePopover) {
-      themePopover.style.display = 'none';
-      themeToggleBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        themePopover.style.display = themePopover.style.display === 'none' ? 'block' : 'none';
-      });
-      document.addEventListener('click', (e) => {
-        if (!themeToggleBtn.contains(e.target) && !themePopover.contains(e.target)) {
-          themePopover.style.display = 'none';
-        }
-      });
-    }
-    // Set initial label based on saved theme
-    const savedTheme = safeGetStorage('history_theme', 'primary') || 'primary';
-    const names = { primary: 'Theme', desert: 'Sand', space: 'Space', coral: 'Coral' };
-    const label = document.getElementById('theme-toggle-label');
-    if (label) label.textContent = names[savedTheme] || 'Theme';
-  }
 
   // SEN / Dyslexia Mode Toggle Button in Header
   const btnDyslexia = document.getElementById('btn-dyslexia');
@@ -410,6 +435,7 @@ export function bindEvents() {
       btnDyslexia.title = isSen
         ? 'Easy Read Mode: ON (Click to return to Standard Font)'
         : 'Toggle Easy Read Mode (Warm cream background & dyslexia-friendly font)';
+      syncDisplayAccessBadge();
     });
   }
 
@@ -419,11 +445,11 @@ export function bindEvents() {
   const overlayLabel = document.getElementById('overlay-toggle-label');
 
   const OVERLAYS = {
-    none: { id: 'none', label: 'Page Tint', class: '' },
-    blue: { id: 'blue', label: 'Blue Tint 🟦', class: 'overlay-blue' },
-    yellow: { id: 'yellow', label: 'Yellow Tint 🟨', class: 'overlay-yellow' },
-    green: { id: 'green', label: 'Mint Tint 🟩', class: 'overlay-green' },
-    rose: { id: 'rose', label: 'Peach Tint 🟧', class: 'overlay-rose' },
+    none: { id: 'none', label: 'Off', class: '' },
+    blue: { id: 'blue', label: 'Blue', class: 'overlay-blue' },
+    yellow: { id: 'yellow', label: 'Yellow', class: 'overlay-yellow' },
+    green: { id: 'green', label: 'Mint', class: 'overlay-green' },
+    rose: { id: 'rose', label: 'Peach', class: 'overlay-rose' },
   };
 
   function applyReadingOverlay(overlayId, persist = true) {
@@ -480,6 +506,7 @@ export function bindEvents() {
     if (persist) {
       safeSetStorage('reading_overlay', overlayId);
     }
+    syncDisplayAccessBadge();
   }
 
   window.setReadingOverlay = applyReadingOverlay;
@@ -488,31 +515,35 @@ export function bindEvents() {
   const savedOverlay = safeGetStorage('reading_overlay', 'none') || 'none';
   applyReadingOverlay(savedOverlay, false);
 
-  if (overlayBtn && overlayPopover) {
-    // Native popover="auto" handles toggle, outside-click light-dismiss, Esc, and closing sibling popovers.
-    // Fallback strictly for legacy pre-2023 browsers without Popover API support.
-    if (!supportsNativePopover) {
-      overlayPopover.style.display = 'none';
-      overlayBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const isVisible = overlayPopover.style.display === 'block';
-        overlayPopover.style.display = isVisible ? 'none' : 'block';
-        hideHeaderPopover(document.getElementById('theme-popover'));
-      });
-      document.addEventListener('click', (e) => {
-        if (!overlayBtn.contains(e.target) && !overlayPopover.contains(e.target)) {
-          overlayPopover.style.display = 'none';
-        }
-      });
-    }
+  // Bind overlay option buttons unconditionally (works inside unified Display & Access popover)
+  document.querySelectorAll('.overlay-option-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      const overlayId = e.currentTarget.getAttribute('data-overlay');
+      applyReadingOverlay(overlayId, true);
+      hideHeaderPopover(overlayPopover);
+    });
+  });
 
-    // Option buttons inside popover
-    document.querySelectorAll('.overlay-option-btn').forEach((btn) => {
-      btn.addEventListener('click', (e) => {
-        const overlayId = e.currentTarget.getAttribute('data-overlay');
-        applyReadingOverlay(overlayId, true);
-        hideHeaderPopover(overlayPopover);
-      });
+  syncDisplayAccessBadge();
+  if (typeof MutationObserver !== 'undefined' && document.body) {
+    new MutationObserver(() => syncDisplayAccessBadge()).observe(document.body, {
+      attributes: true,
+      attributeFilter: ['class'],
+    });
+  }
+
+  if (overlayBtn && overlayPopover && !supportsNativePopover) {
+    overlayPopover.style.display = 'none';
+    overlayBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isVisible = overlayPopover.style.display === 'block';
+      overlayPopover.style.display = isVisible ? 'none' : 'block';
+      hideHeaderPopover(document.getElementById('theme-popover'));
+    });
+    document.addEventListener('click', (e) => {
+      if (!overlayBtn.contains(e.target) && !overlayPopover.contains(e.target)) {
+        overlayPopover.style.display = 'none';
+      }
     });
   }
 

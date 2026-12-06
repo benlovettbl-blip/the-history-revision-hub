@@ -346,7 +346,7 @@ export function renderEscapeRoomsGallery(options = {}) {
         </div>
         <div class="er-hero-actions">
           <button type="button" class="er-btn-secondary" id="er-open-games-hub-btn">
-            <i class="fa-solid fa-gamepad"></i> <span>All Revision Games Hub</span>
+            <i class="fa-solid fa-gamepad"></i> <span>Games Hub</span>
           </button>
         </div>
       </header>

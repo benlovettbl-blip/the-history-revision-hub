@@ -250,13 +250,12 @@
     display: inline !important;
   }
 
-  /* Strip SEN/Overlay/Voice/Teacher/PDF/Sales/Club Clutter from Mobile Pupil View */
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-dyslexia,
+  /* Strip legacy top-level header clutter while keeping unified Aa Display & Access popover usable on mobile */
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-overlay-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-overlay-toggle,
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-voice-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-staff-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-theme-toggle,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-typing-mode-active-pill,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-quiet-copy-link,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #enrichment-section,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .lesson-schools-bridge,
@@ -293,21 +292,51 @@
 
   /* Compact Single-Row Mobile Pupil Top Header: fits 360px–430px with zero clipping */
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .app-header {
-    padding: 6px 8px !important;
+    padding: 6px 6px !important;
     min-height: 52px !important;
-    gap: 5px !important;
+    gap: 4px !important;
+  }
+
+  /* Compact Aa Display & Access icon button on Mobile (< 933px) */
+  #btn-display-access {
+    min-width: 34px !important;
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    justify-content: center !important;
+    position: relative;
+  }
+  #btn-display-access .hh-da-desktop-icon,
+  #btn-display-access .hh-da-desktop-lbl,
+  #btn-display-access .hh-da-caret {
+    display: none !important;
+  }
+  #btn-display-access .hh-da-mobile-lbl {
+    display: inline !important;
+  }
+  #btn-display-access .hh-da-active-dot {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+  }
+  #display-access-popover .hh-da-row-btn .btn-text {
+    display: inline !important;
+  }
+  #display-access-popover #btn-voice-toggle {
+    display: flex !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-left {
-    gap: 5px !important;
+    gap: 4px !important;
     min-width: 0 !important;
     flex-shrink: 1 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-mobile-brand {
-    font-size: 0.78rem !important;
-    gap: 4px !important;
+    font-size: 0.72rem !important;
+    gap: 3px !important;
     white-space: nowrap !important;
+    letter-spacing: -0.01em !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #sidebar-toggle-btn,
@@ -354,7 +383,7 @@
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-accessibility-bar {
     margin: 0 !important;
-    gap: 5px !important;
+    gap: 4px !important;
     flex-wrap: nowrap !important;
     flex-shrink: 0 !important;
   }

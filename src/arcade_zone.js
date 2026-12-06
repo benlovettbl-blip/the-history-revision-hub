@@ -456,7 +456,7 @@ export async function renderArcadeView(options = {}) {
             <div class="arcade-skel-card"></div>
           </div>
           <div class="arcade-skel-label">
-            <i class="fa-solid fa-gamepad"></i> Loading Revision Arcade decks...
+            <i class="fa-solid fa-gamepad"></i> Loading Games Hub decks...
           </div>
         </div>
       </div>
@@ -693,7 +693,7 @@ export async function renderArcadeView(options = {}) {
           <div class="arcade-brand">
             <div class="arcade-brand-icon" style="${isGraphicNovelMode ? 'width:34px;height:34px;font-size:1rem;' : ''}"><i class="fa-solid ${activeEscapeMeta ? 'fa-key' : 'fa-gamepad'}"></i></div>
             <div>
-              <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${activeEscapeMeta ? activeEscapeMeta.shortTitle : isKs2Context ? 'History Games Hub' : 'Revision Games Hub'}</h1>
+              <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${activeEscapeMeta ? activeEscapeMeta.shortTitle : isKs2Context ? 'History Games Hub' : 'Games Hub'}</h1>
               ${
                 activeEscapeMeta
                   ? `<p style="font-size:0.74rem;">The History Revision Hub &bull; ${activeEscapeMeta.boardTags.join(' • ')}</p>`

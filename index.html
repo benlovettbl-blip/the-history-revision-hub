@@ -471,25 +471,7 @@
               <h3 class="sidebar-unit-title" id="sidebar-unit-title">Active Unit</h3>
             </div>
 
-            <div
-              style="
-                padding: 0 10px 4px 10px;
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-              "
-            >
-              <span
-                style="
-                  font-size: 0.72rem;
-                  text-transform: uppercase;
-                  letter-spacing: 0.08em;
-                  color: rgba(255, 255, 255, 0.45);
-                  font-weight: 700;
-                "
-                >Unit Learning Tools</span
-              >
-            </div>
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-learn">Learn</div>
 
             <div class="nav-item" id="nav-lessons" style="display: none">
               <i class="fa-solid fa-book-open"></i>
@@ -507,14 +489,40 @@
               ></i>
             </div>
             <div id="sidebar-lessons-tree" class="sidebar-lessons-tree" style="display: none"></div>
-            <div class="nav-item" id="nav-unit-booklet" style="display: none">
-              <i class="fa-solid fa-file-pdf" style="color: #f59e0b"></i>
-              <span>PDFs &amp; Booklets</span>
-            </div>
             <div class="nav-item" id="nav-unit-infographics" style="display: none">
               <i class="fa-solid fa-image" style="color: #34d399"></i>
               <span>Quick Stories</span>
             </div>
+            <div class="nav-item" id="nav-reading" style="display: none">
+              <i class="fa-solid fa-book-open-reader" style="color: #be185d"></i>
+              <span>Literary Companion</span>
+            </div>
+            <div class="nav-item" id="nav-unit-booklet" style="display: none">
+              <i class="fa-solid fa-file-pdf" style="color: #f59e0b"></i>
+              <span>PDFs &amp; Booklets</span>
+            </div>
+
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-revise">Revise &amp; Exam</div>
+
+            <div class="nav-item" id="nav-interactive" style="display: none">
+              <i class="fa-solid fa-bolt" style="color: #a78bfa"></i>
+              <span>Quizzing &amp; Flashcards</span>
+            </div>
+            <div class="nav-item" id="nav-timeline" style="display: none">
+              <i class="fa-solid fa-clock-rotate-left" style="color: #10b981"></i>
+              <span>Living Chronology</span>
+            </div>
+            <div class="nav-item" id="nav-mindmap" style="display: none">
+              <i class="fa-solid fa-diagram-project" style="color: #f59e0b"></i>
+              <span>Mind Map Studio</span>
+            </div>
+            <div class="nav-item" id="nav-mock-exams" style="display: none">
+              <i class="fa-solid fa-file-signature" style="color: #6366f1"></i>
+              <span>Exam &amp; Spec Hub</span>
+            </div>
+
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-play">Play &amp; Compete</div>
+
             <div class="nav-item" id="nav-arcade" style="display: none">
               <i class="fa-solid fa-gamepad" style="color: #38bdf8"></i>
               <span>Games Hub</span>
@@ -535,30 +543,10 @@
               <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
               <span>School Rankings</span>
             </div>
-            <div class="nav-item" id="nav-interactive" style="display: none">
-              <i class="fa-solid fa-bolt" style="color: #a78bfa"></i>
-              <span>Quizzing &amp; Flashcards</span>
-            </div>
-            <div class="nav-item" id="nav-timeline" style="display: none">
-              <i class="fa-solid fa-clock-rotate-left" style="color: #10b981"></i>
-              <span>Living Chronology</span>
-            </div>
-            <div class="nav-item" id="nav-mindmap" style="display: none">
-              <i class="fa-solid fa-diagram-project" style="color: #f59e0b"></i>
-              <span>Mind Map Studio</span>
-            </div>
-            <div class="nav-item" id="nav-mock-exams" style="display: none">
-              <i class="fa-solid fa-file-signature" style="color: #6366f1"></i>
-              <span>Exam &amp; Spec Hub</span>
-            </div>
             <!-- Secondary/Legacy anchors maintained for backwards compatibility -->
             <div id="nav-decisions" style="display: none !important"></div>
             <div id="nav-taboo" style="display: none !important"></div>
             <div id="nav-individuals" style="display: none !important"></div>
-            <div class="nav-item" id="nav-reading" style="display: none">
-              <i class="fa-solid fa-book-open-reader" style="color: #be185d"></i>
-              <span>Literary Companion</span>
-            </div>
 
             <div class="sidebar-section-divider"></div>
           </div>
@@ -675,146 +663,131 @@
             id="header-accessibility-bar"
             style="display: flex; align-items: center; gap: 8px; margin: 0 8px; flex-wrap: wrap"
           >
-            <!-- Easy Read (SEN / Dyslexia) Mode Toggle -->
-            <button
-              id="btn-dyslexia"
-              class="btn-dyslexia header-tool-btn"
-              title="Toggle Easy Read Mode (Warm cream background & dyslexia-friendly font)"
-              aria-label="Toggle Easy Read Mode"
-            >
-              <i class="fa-solid fa-universal-access"></i>
-              <span class="btn-text">Easy Read</span>
-            </button>
-
-            <!-- Coloured Page Tint Selector -->
-            <div id="header-overlay-toggle" style="position: relative">
+            <!-- Unified Display & Access Popover (Easy Read, Page Tint, Voice, Typing Mode, Theme) -->
+            <div id="header-display-access-wrap" style="position: relative">
               <button
                 type="button"
-                id="btn-overlay-toggle"
-                class="header-tool-btn btn-overlay"
-                popovertarget="overlay-popover"
-                title="Coloured Page Tint (Blue, Yellow, Mint, Peach)"
-                aria-label="Toggle Coloured Page Tint"
+                id="btn-display-access"
+                class="header-tool-btn hh-da-trigger"
+                popovertarget="display-access-popover"
+                title="Display &amp; Access: Easy Read, Page Tint, Read-Aloud Voice, Typing Mode &amp; Theme"
+                aria-label="Display and Access settings"
               >
-                <i class="fa-solid fa-glasses"></i>
-                <span class="btn-text" id="overlay-toggle-label">Page Tint</span>
-                <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.6"></i>
+                <i class="fa-solid fa-sliders hh-da-desktop-icon"></i>
+                <span class="hh-da-mobile-lbl" aria-hidden="true">Aa</span>
+                <span class="btn-text hh-da-desktop-lbl" id="display-access-label">Display &amp; Access</span>
+                <span class="hh-da-active-dot" id="hh-da-active-dot" style="display: none" aria-hidden="true"></span>
+                <i class="fa-solid fa-chevron-down hh-da-caret" style="font-size: 0.62rem; opacity: 0.65"></i>
               </button>
+
               <div
-                id="overlay-popover"
-                class="overlay-popover header-native-popover"
+                id="display-access-popover"
+                class="header-native-popover hh-display-access-popover"
                 popover="auto"
               >
-                <div
-                  style="
-                    font-size: 0.72rem;
-                    font-weight: 700;
-                    text-transform: uppercase;
-                    letter-spacing: 0.05em;
-                    color: var(--text-muted, #64748b);
-                    margin-bottom: 8px;
-                    display: flex;
-                    align-items: center;
-                    justify-content: space-between;
-                  "
-                >
-                  <span>Reading Overlays</span>
+                <div class="hh-da-section">
+                  <div class="hh-da-section-head">Reading &amp; Access</div>
+                  <div class="hh-da-stack">
+                    <button
+                      type="button"
+                      id="btn-dyslexia"
+                      class="btn-dyslexia header-tool-btn hh-da-row-btn"
+                      title="Toggle Easy Read Mode (Warm cream background &amp; dyslexia-friendly font)"
+                      aria-label="Toggle Easy Read Mode"
+                    >
+                      <i class="fa-solid fa-universal-access"></i>
+                      <span class="btn-text">Easy Read (Dyslexia Font)</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      id="btn-laptop-mode"
+                      class="header-tool-btn btn-laptop-mode hh-da-row-btn"
+                      aria-pressed="false"
+                      title="Typing Mode: show inline typing boxes &amp; Word/Print export tools (saved on this device)"
+                      aria-label="Toggle Typing Mode"
+                    >
+                      <i class="fa-solid fa-keyboard"></i>
+                      <span class="btn-text" id="laptop-mode-label">Typing Mode</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      id="btn-voice-toggle"
+                      class="header-tool-btn hh-da-row-btn"
+                      data-action="toggle-speech-voice-gender"
+                      title="Voice: Natural UK Female (Click to switch to Male)"
+                      aria-label="Toggle Natural Read Aloud Voice"
+                    >
+                      <i class="fa-solid fa-volume-high"></i>
+                      <span class="btn-text" id="voice-toggle-label">Voice: UK ♀</span>
+                    </button>
+                  </div>
                 </div>
-                <div style="display: flex; flex-direction: column; gap: 6px">
-                  <button type="button" class="overlay-option-btn selected" data-overlay="none">
-                    <span
-                      class="overlay-swatch swatch-none"
-                      style="
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        font-size: 0.75rem;
-                        background: #e2e8f0;
-                        border-radius: 4px;
-                      "
-                      >✕</span
-                    >
-                    <span class="overlay-name">Standard (Off)</span>
-                  </button>
-                  <button type="button" class="overlay-option-btn" data-overlay="blue">
-                    <span
-                      class="overlay-swatch"
-                      style="background: #38bdf8; border: 1px solid #0284c7; border-radius: 4px"
-                    ></span>
-                    <span class="overlay-name">Soft Blue Overlay</span>
-                    <span class="overlay-tag" style="background: #e0f2fe; color: #0284c7"
-                      >Aqua</span
-                    >
-                  </button>
-                  <button type="button" class="overlay-option-btn" data-overlay="yellow">
-                    <span
-                      class="overlay-swatch"
-                      style="background: #facc15; border: 1px solid #ca8a04; border-radius: 4px"
-                    ></span>
-                    <span class="overlay-name">Soft Yellow Overlay</span>
-                    <span class="overlay-tag" style="background: #fef9c3; color: #a16207"
-                      >Canary</span
-                    >
-                  </button>
-                  <button type="button" class="overlay-option-btn" data-overlay="green">
-                    <span
-                      class="overlay-swatch"
-                      style="background: #4ade80; border: 1px solid #16a34a; border-radius: 4px"
-                    ></span>
-                    <span class="overlay-name">Soft Mint Overlay</span>
-                    <span class="overlay-tag" style="background: #dcfce7; color: #15803d"
-                      >Sage</span
-                    >
-                  </button>
-                  <button type="button" class="overlay-option-btn" data-overlay="rose">
-                    <span
-                      class="overlay-swatch"
-                      style="background: #fb7185; border: 1px solid #e11d48; border-radius: 4px"
-                    ></span>
-                    <span class="overlay-name">Soft Peach / Rose</span>
-                    <span class="overlay-tag" style="background: #ffe4e6; color: #be123c"
-                      >Warm</span
-                    >
-                  </button>
+
+                <div class="hh-da-section">
+                  <div class="hh-da-section-head">
+                    <span>Coloured Page Tint</span>
+                    <span id="overlay-toggle-label" class="hh-da-sub-val">Off</span>
+                  </div>
+                  <div class="hh-da-overlay-grid">
+                    <button type="button" class="overlay-option-btn selected" data-overlay="none" title="Standard (Off)">
+                      <span class="overlay-swatch swatch-none" style="display:flex;align-items:center;justify-content:center;font-size:0.7rem;background:#e2e8f0;border-radius:4px;">✕</span>
+                      <span>Off</span>
+                    </button>
+                    <button type="button" class="overlay-option-btn" data-overlay="blue" title="Soft Blue Tint">
+                      <span class="overlay-swatch" style="background:#38bdf8;border:1px solid #0284c7;border-radius:4px;"></span>
+                      <span>Blue</span>
+                    </button>
+                    <button type="button" class="overlay-option-btn" data-overlay="yellow" title="Soft Yellow Tint">
+                      <span class="overlay-swatch" style="background:#facc15;border:1px solid #ca8a04;border-radius:4px;"></span>
+                      <span>Yellow</span>
+                    </button>
+                    <button type="button" class="overlay-option-btn" data-overlay="green" title="Soft Mint Tint">
+                      <span class="overlay-swatch" style="background:#4ade80;border:1px solid #16a34a;border-radius:4px;"></span>
+                      <span>Mint</span>
+                    </button>
+                    <button type="button" class="overlay-option-btn" data-overlay="rose" title="Soft Peach / Rose Tint">
+                      <span class="overlay-swatch" style="background:#fb7185;border:1px solid #e11d48;border-radius:4px;"></span>
+                      <span>Peach</span>
+                    </button>
+                  </div>
                 </div>
-                <div
-                  style="
-                    margin-top: 10px;
-                    padding-top: 8px;
-                    border-top: 1px solid var(--border-glass, #e2e8f0);
-                    font-size: 0.7rem;
-                    color: var(--text-muted, #64748b);
-                    line-height: 1.35;
-                  "
-                >
-                  Calms glare &amp; stops visual vibration. Saved on this device.
+
+                <div class="hh-da-section hh-da-section-last">
+                  <div class="hh-da-section-head">
+                    <span>Colour Theme</span>
+                    <span id="theme-toggle-label" class="hh-da-sub-val">Default</span>
+                  </div>
+                  <div style="display: flex; gap: 10px; align-items: center; padding-top: 2px">
+                    <button type="button" class="theme-btn" data-theme="primary" title="History Hub (Default)">
+                      <span class="color-dot primary"></span>
+                    </button>
+                    <button type="button" class="theme-btn" data-theme="desert" title="Sand">
+                      <span class="color-dot desert"></span>
+                    </button>
+                    <button type="button" class="theme-btn" data-theme="space" title="Deep Space (Dark)">
+                      <span class="color-dot space"></span>
+                    </button>
+                    <button type="button" class="theme-btn" data-theme="coral" title="Coral">
+                      <span class="color-dot coral"></span>
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <!-- Natural Read Aloud Voice Toggle -->
-            <button
-              id="btn-voice-toggle"
-              class="header-tool-btn"
-              data-action="toggle-speech-voice-gender"
-              title="Voice: Natural UK Female (Click to switch to Male)"
-              aria-label="Toggle Natural Read Aloud Voice"
-            >
-              <i class="fa-solid fa-volume-high"></i>
-              <span class="btn-text" id="voice-toggle-label">Voice: UK ♀</span>
-            </button>
-
-            <!-- SEND / Access-Arrangement Laptop Mode Toggle (Hidden on small mobile screens) -->
+            <!-- Live Typing Mode Active Pill (Only visible on desktop while Typing Mode is ON) -->
             <button
               type="button"
-              id="btn-laptop-mode"
-              class="header-tool-btn btn-laptop-mode"
-              aria-pressed="false"
-              title="Laptop Mode: show inline typing boxes &amp; export tools (saved privately on this device)"
-              aria-label="Toggle Laptop Mode"
+              id="btn-typing-mode-active-pill"
+              class="header-tool-btn hh-typing-active-pill"
+              style="display: none"
+              title="Typing Mode is ON — click to turn off"
+              aria-label="Typing Mode is ON, click to turn off"
             >
-              <i class="fa-solid fa-laptop"></i>
-              <span class="btn-text" id="laptop-mode-label">Laptop</span>
+              <i class="fa-solid fa-keyboard"></i>
+              <span class="btn-text">Typing ON</span>
             </button>
 
             <!-- Persistent Pupil Handle, Points & Streak Pill (Live on Desktop & Mobile) -->
@@ -878,72 +851,6 @@
             >
               <i class="fa-solid fa-moon" id="hh-mobile-dark-icon"></i>
             </button>
-
-            <!-- Persistent Theme Toggle (always visible in header) -->
-            <div id="header-theme-toggle" style="position: relative">
-              <button
-                type="button"
-                id="theme-toggle-btn"
-                popovertarget="theme-popover"
-                title="Change Theme"
-                style="
-                  background: var(--bg-card, #f8fafc);
-                  border: 1.5px solid var(--border-glass, #e2e8f0);
-                  border-radius: 8px;
-                  padding: 6px 10px;
-                  cursor: pointer;
-                  display: flex;
-                  align-items: center;
-                  gap: 6px;
-                  font-size: 0.8rem;
-                  font-weight: 600;
-                  color: var(--text-primary, #1e293b);
-                  transition: all 0.2s;
-                "
-                onmouseover="this.style.borderColor = 'var(--primary, #1e3a8a)'"
-                onmouseout="this.style.borderColor = 'var(--border-glass, #e2e8f0)'"
-              >
-                <i class="fa-solid fa-palette"></i>
-                <span id="theme-toggle-label" style="font-size: 0.75rem">Theme</span>
-              </button>
-              <div
-                id="theme-popover"
-                class="header-native-popover"
-                popover="auto"
-              >
-                <p
-                  style="
-                    font-size: 0.7rem;
-                    font-weight: 600;
-                    text-transform: uppercase;
-                    letter-spacing: 1px;
-                    opacity: 0.5;
-                    margin: 0 0 8px;
-                  "
-                >
-                  Choose Theme
-                </p>
-                <div style="display: flex; gap: 10px; align-items: center">
-                  <button class="theme-btn" data-theme="primary" title="History Hub (Default)">
-                    <span class="color-dot primary"></span>
-                  </button>
-                  <button class="theme-btn" data-theme="desert" title="Sand">
-                    <span class="color-dot desert"></span>
-                  </button>
-                  <button class="theme-btn" data-theme="space" title="Deep Space">
-                    <span class="color-dot space"></span>
-                  </button>
-                  <button class="theme-btn" data-theme="coral" title="Coral">
-                    <span class="color-dot coral"></span>
-                  </button>
-                </div>
-                <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 10px">
-                  <span style="font-size: 0.7rem; opacity: 0.4"
-                    >History Hub · Sand · Space · Coral</span
-                  >
-                </div>
-              </div>
-            </div>
           </div>
           <div class="header-right header-actions"></div>
         </header>

@@ -547,7 +547,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             }
             <button type="button" id="unit-bar-btn-practice" onclick="window.toggleUnitResourceDrawer('practice')" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
               <i class="fa-solid fa-gamepad" style="color: #34d399;"></i>
-              <span>Games, Quiz, Timeline &amp; Mind Map</span>
+              <span>Revision &amp; Games</span>
               <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.75;"></i>
             </button>
             ${
@@ -635,7 +635,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             <button type="button" onclick="if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 13px 15px; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left;">
               <div style="width: 38px; height: 38px; border-radius: 8px; background: #f0f9ff; color: #0284c7; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0;"><i class="fa-solid fa-gamepad"></i></div>
               <div>
-                <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Revision Arcade</div>
+                <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Games Hub</div>
                 <div style="font-size: 0.73rem; color: #64748b;">Retrieval games &amp; boss sprints</div>
               </div>
             </button>
@@ -654,7 +654,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 <button type="button" onclick="window.switchView && window.switchView('timeline', '${unitId}')" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 13px 15px; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left;">
                   <div style="width: 38px; height: 38px; border-radius: 8px; background: #ecfdf5; color: #059669; display: flex; align-items: center; gap: 12px; justify-content: center; font-size: 1.05rem; flex-shrink: 0;"><i class="fa-solid fa-clock-rotate-left"></i></div>
                   <div>
-                    <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">${isKs2 ? 'Interactive Chronology' : 'Living Timeline'}</div>
+                    <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">${isKs2 ? 'Story Timeline' : 'Living Timeline'}</div>
                     <div style="font-size: 0.73rem; color: #64748b;">Explore turning-point milestones</div>
                   </div>
                 </button>`
