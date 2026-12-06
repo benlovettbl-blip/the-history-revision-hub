@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-06T01:48:38.323Z",
+  "updatedAt": "2026-12-06T07:32:36.853Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -4466,7 +4466,7 @@
       "sha256": "015df5622fb3b72d64fec2b03a7582c0def9e52ed1811569760b2156b116892a",
       "md5": "927b770fff8cdfda032659f5c7aa71d4",
       "bytes": 9518,
-      "mtimeMs": 1796023205906,
+      "mtimeMs": 1796541805315,
       "uploadedAt": "2026-11-30T09:23:33.554Z"
     },
     "audio/lessons/australia/lesson_5_prologue.mp3": {
@@ -7151,11 +7151,11 @@
       "uploadedAt": "2026-11-30T09:23:36.523Z"
     },
     "audio/lessons/eee/lesson_1_1_b4.mp3": {
-      "sha256": "c7c18dcb56542009df2e3351d021ffb98efdb6ffc3134dd577fa0fd23bd4978d",
-      "md5": "2049b8c819213daf2bc6db5672a3617d",
-      "bytes": 241676,
-      "mtimeMs": 1795993544585,
-      "uploadedAt": "2026-11-30T09:23:36.528Z"
+      "sha256": "bf622405fb1f894547c1064b26cdcf9fbf014e9a6dd52dd5059b8cc4d5cc0568",
+      "md5": "d5c84077137df9824a0122471fe7e4a5",
+      "bytes": 218828,
+      "mtimeMs": 1796541434966,
+      "uploadedAt": "2026-12-06T07:27:55.707Z"
     },
     "audio/lessons/eee/lesson_1_3_b1.mp3": {
       "sha256": "cf009e05b983eca905272969ec047fe6eaa32ee695a4cbd472b8149c1f2ed3b2",
@@ -7529,18 +7529,18 @@
       "uploadedAt": "2026-11-30T09:23:36.962Z"
     },
     "audio/lessons/eee/timings.json": {
-      "sha256": "4eaf6777b8587914418e398be3ee21d8a7c546b1ac64768025eac7a88b96bab5",
-      "md5": "6c15163ea282213f252b0b520c9ef969",
+      "sha256": "4cc5f9ec9475b19948e749f11cab6a271d8d2d7ebe547c9a417402f9d1d5f684",
+      "md5": "f4079e37577033382672438bcd1453e1",
       "bytes": 22882,
-      "mtimeMs": 1796233653775,
-      "uploadedAt": "2026-12-02T17:47:35.997Z"
+      "mtimeMs": 1796541471023,
+      "uploadedAt": "2026-12-06T07:27:55.682Z"
     },
     "audio/lessons/eee/lesson_3_4_b5.mp3": {
-      "sha256": "24a684517bdaea2d024edd656178853e965dbc38d6321e54f8f847de0dac8654",
-      "md5": "64df9135a31878a1dddaeea3011a525c",
-      "bytes": 221036,
-      "mtimeMs": 1795993528870,
-      "uploadedAt": "2026-11-30T09:23:36.973Z"
+      "sha256": "bc90c174f385ff1f21ae2f11fd1c65a7f1103f095b5e3f36e3284233048757f8",
+      "md5": "b94de26d705101ff82ca642cd89bd6cb",
+      "bytes": 216428,
+      "mtimeMs": 1796541440171,
+      "uploadedAt": "2026-12-06T07:27:55.629Z"
     },
     "audio/lessons/eee/lesson_3_3_b5.mp3": {
       "sha256": "2f617dada39fe3ea1f7208fbdd6eec1f7ee776e0cd780f75d01952e63cca4800",
@@ -7550,11 +7550,11 @@
       "uploadedAt": "2026-12-02T17:47:35.990Z"
     },
     "audio/lessons/eee/lesson_3_4_b1.mp3": {
-      "sha256": "70ea12c8bb9d6a6b9728da8c21deef37cffe76422b3935097cee2ab204252beb",
-      "md5": "c4c93656c0fc696c8d956d2daea65407",
-      "bytes": 221900,
-      "mtimeMs": 1796233596938,
-      "uploadedAt": "2026-12-02T17:47:36.020Z"
+      "sha256": "53cac18ae03d24824c89b4d71d92ab8e5c7bf80b4656fcbb572ae6aba6cfcac0",
+      "md5": "0228c4d4958c55f2f5cbdc4d200f2277",
+      "bytes": 213356,
+      "mtimeMs": 1796541436360,
+      "uploadedAt": "2026-12-06T07:27:55.741Z"
     },
     "audio/lessons/eee/lesson_3_2_prologue.mp3": {
       "sha256": "0e20a9f6409e4dd1f8f57d8b0af5249fbe89ae528470c2a12bc760f1ae139d61",
@@ -7606,18 +7606,18 @@
       "uploadedAt": "2026-11-30T09:23:37.025Z"
     },
     "audio/lessons/eee/lesson_3_4_b2.mp3": {
-      "sha256": "379b98f75dd560c55bc63de2be27de56aa90fd650cbfc487b410d1dbf1bef80b",
-      "md5": "3e0cc39d88c5af97ce70772a73eedea6",
-      "bytes": 202700,
-      "mtimeMs": 1795993527391,
-      "uploadedAt": "2026-11-30T09:23:37.029Z"
+      "sha256": "b9a0df84fbbbe3aac84c9c4ba066195ae434cfaa1f7c44e9edf111895ba9af13",
+      "md5": "70f51d89210549607070d2857da13fa0",
+      "bytes": 204620,
+      "mtimeMs": 1796541437551,
+      "uploadedAt": "2026-12-06T07:27:55.647Z"
     },
     "audio/lessons/eee/lesson_3_4_b3.mp3": {
-      "sha256": "da3ae931d65a6c0503115da7c7af0ff674d3fb9cc294b7f4e9825992c7631dc1",
-      "md5": "4b97e0b3a18d8de5a5d01e7286029c00",
-      "bytes": 193868,
-      "mtimeMs": 1796233597546,
-      "uploadedAt": "2026-12-02T17:47:36.089Z"
+      "sha256": "4dc3041aead9459a25a6e6354d6d5a2bb9914db69a71a9aa971b1f737227ed99",
+      "md5": "f674efb49040b85acfc70997e9a3ff44",
+      "bytes": 191948,
+      "mtimeMs": 1796541438823,
+      "uploadedAt": "2026-12-06T07:27:55.677Z"
     },
     "audio/lessons/first_british_empire/lesson_1_prologue.mp3": {
       "sha256": "23f4a1777d6ec37039fba3bd78ed906ae11a045255f5fcc52085eb89a8fd33c9",
@@ -7861,7 +7861,7 @@
       "sha256": "573ce6009f58fa48f1d46defe39f5cefd202e1f08d89a77cfc0cd7f96d6d3685",
       "md5": "164e8fea5e98ec0a6838e2c57e891b54",
       "bytes": 13298,
-      "mtimeMs": 1796024951192,
+      "mtimeMs": 1796542049100,
       "uploadedAt": "2026-11-30T09:23:37.307Z"
     },
     "audio/lessons/first_british_empire/lesson_6_b3.mp3": {
@@ -7942,11 +7942,11 @@
       "uploadedAt": "2026-11-30T09:23:37.399Z"
     },
     "audio/lessons/gcse_cold_war/lesson_10_b2.mp3": {
-      "sha256": "46875152f1988959f500196fefb6fd18b80648ff0860513cb0af9f7555de9776",
-      "md5": "74962e0906dfb3f8012eb58e5a2d9193",
-      "bytes": 220556,
-      "mtimeMs": 1795995358628,
-      "uploadedAt": "2026-11-30T09:23:37.406Z"
+      "sha256": "47964fa0a6638fe0981fb3e27886716b76e437562d4e7123f55a9a16b357e322",
+      "md5": "6f7be54b15df9a43f676b8ea28fbb4ec",
+      "bytes": 226028,
+      "mtimeMs": 1796541249612,
+      "uploadedAt": "2026-12-06T07:27:55.661Z"
     },
     "audio/lessons/gcse_cold_war/lesson_10_b5.mp3": {
       "sha256": "3a3085561c20eb05ac295925cb9240bf8f1a7f31d2f7540e1eb372caf18983ec",
@@ -8243,11 +8243,11 @@
       "uploadedAt": "2026-11-30T09:23:37.726Z"
     },
     "audio/lessons/gcse_cold_war/lesson_7_b5.mp3": {
-      "sha256": "09ad91af54945d39b8a5879f9674bccb41424be3b9ece530f8f3d473f0fa4b64",
-      "md5": "0e9dd6b871d67bdbf045db3b683ebfb3",
-      "bytes": 261548,
-      "mtimeMs": 1795995349325,
-      "uploadedAt": "2026-11-30T09:23:37.749Z"
+      "sha256": "1cc7e68f3a0d92c6ff1afdda1a3f33c3f5b5afeaab350fd4a76101156b93fc76",
+      "md5": "0368722d33793e0cf248e9db69cc2e4f",
+      "bytes": 259724,
+      "mtimeMs": 1796541247313,
+      "uploadedAt": "2026-12-06T07:27:55.745Z"
     },
     "audio/lessons/gcse_cold_war/lesson_8_b5.mp3": {
       "sha256": "858fb0d51e9c5cd8d3a2558b96730dc3ec75b62f0549739cb7d83f8cf969c99f",
@@ -8383,11 +8383,11 @@
       "uploadedAt": "2026-11-30T09:23:37.896Z"
     },
     "audio/lessons/gcse_cold_war/timings.json": {
-      "sha256": "920198189cbe5dd632ab6e4699c02cccf53446d4e78e6e5dd821c83acbc0d076",
-      "md5": "92a575b3f7439a17cd993f75675126d8",
-      "bytes": 21216,
-      "mtimeMs": 1796023164973,
-      "uploadedAt": "2026-11-30T09:23:37.913Z"
+      "sha256": "5ee40dc677abd1414cd54ebedf8ffff759eb5254cbf7b022825073d53f00372a",
+      "md5": "7d424cecf0ee77cc95126e0b7a7b1876",
+      "bytes": 21218,
+      "mtimeMs": 1796541284765,
+      "uploadedAt": "2026-12-06T07:27:55.728Z"
     },
     "audio/lessons/great_war_part2/lesson_2_trenches_haig_prologue.mp3": {
       "sha256": "87d3884d549b654c89d02d6c9534ea4e6f091bd23ccd0e7f260c19004fe7f340",
@@ -9569,7 +9569,7 @@
       "sha256": "78ff60ba17ea60b1110162cb68cbb62098127ac24e2f9a7a029056d04b717491",
       "md5": "c10436567bc7ab53fef1bec8d641ce41",
       "bytes": 9723,
-      "mtimeMs": 1796505848944,
+      "mtimeMs": 1796541934284,
       "uploadedAt": "2026-12-05T21:24:11.791Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_5_b1.mp3": {
@@ -14952,7 +14952,7 @@
       "sha256": "222fbbd9b878654f46d911c94d5a5d2f7144b5315640eedc6001957b412262bf",
       "md5": "5f3da50ba40e557bed107290ab310441",
       "bytes": 9633,
-      "mtimeMs": 1796023202111,
+      "mtimeMs": 1796541636408,
       "uploadedAt": "2026-11-30T09:23:45.197Z"
     },
     "audio/lessons/second_british_empire/lesson_5_b4.mp3": {
@@ -16349,11 +16349,11 @@
       "uploadedAt": "2026-11-30T09:23:46.835Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_b5.mp3": {
-      "sha256": "694f5a8a02788d8eef4bd0ed9dd013373672505e34aa5c6ae3aab718d11ebe86",
-      "md5": "65bfe4325045988fb61071e37ed6c88c",
-      "bytes": 238988,
-      "mtimeMs": 1795993846654,
-      "uploadedAt": "2026-11-30T09:23:46.844Z"
+      "sha256": "f3182d4aa86ff2ad25ef6a60b474eb4073c70a0afac6a7a9266e01db74f2c839",
+      "md5": "8df4a3547eeab5b81109144f3ca29f58",
+      "bytes": 246476,
+      "mtimeMs": 1796541818309,
+      "uploadedAt": "2026-12-06T07:27:55.725Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b1.mp3": {
       "sha256": "8ca5c1011d3829392d9ce5eea8280aab94b55f80109c340f3e336ce6e5ff2ac3",
@@ -16615,11 +16615,11 @@
       "uploadedAt": "2026-11-30T09:23:47.130Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_b3.mp3": {
-      "sha256": "c9cb8703a2da6b0d20762c85e4710824008d043e20868b9c358eb61d5840b454",
-      "md5": "37ce4b76d89f27fb7f0611f7505b93ac",
-      "bytes": 207596,
-      "mtimeMs": 1795993816885,
-      "uploadedAt": "2026-11-30T09:23:47.142Z"
+      "sha256": "b6464b2bc177788ab11363676b58386f690fb210368324d7b4ca38a73a08029b",
+      "md5": "d65b764ed5ed02796d9e941df763214a",
+      "bytes": 194156,
+      "mtimeMs": 1796541819005,
+      "uploadedAt": "2026-12-06T07:27:55.781Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_b2.mp3": {
       "sha256": "2351df4392e0f8b57047c90c6a44687c6de4aa9b2330f4d72c03ba858d31e122",
@@ -16685,11 +16685,11 @@
       "uploadedAt": "2026-11-30T09:23:47.217Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_prologue.mp3": {
-      "sha256": "3f209492b787de01fa576d5dfed7d44bac4bfc040111c83a37e1afb90d19f957",
-      "md5": "871f763acf464dc260bd27bcc946fe1a",
-      "bytes": 240620,
-      "mtimeMs": 1795474981897,
-      "uploadedAt": "2026-11-30T09:23:47.222Z"
+      "sha256": "2ac327936380f34b76cd067ca8becd2c539cc194ec8b0083d7079b8439274c90",
+      "md5": "2f22ed4550d547452ec615cb4067fbc8",
+      "bytes": 231692,
+      "mtimeMs": 1796541971692,
+      "uploadedAt": "2026-12-06T07:27:55.713Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_b4.mp3": {
       "sha256": "003118ed3c2914a797cc5801b4a454d1f429438406a5e94f770aafe6c745beed",
@@ -16951,11 +16951,11 @@
       "uploadedAt": "2026-11-30T09:23:47.558Z"
     },
     "audio/lessons/weimar_nazi_germany/timings.json": {
-      "sha256": "b0228eda99736bd29611277e474d99d6fcd5ed4240620d41d22201bd8c5c4ecd",
-      "md5": "948260b17eae803e3ba8642976a75800",
-      "bytes": 31228,
-      "mtimeMs": 1796024909362,
-      "uploadedAt": "2026-11-30T09:23:47.569Z"
+      "sha256": "df4420eb93174d0b14b4bd7f2ff50b02217e8afa8143bd0cd37da5e346bcad66",
+      "md5": "9a5469e9c199af199896154503c1a5f6",
+      "bytes": 31229,
+      "mtimeMs": 1796541975429,
+      "uploadedAt": "2026-12-06T07:27:55.686Z"
     },
     "audio/reading/first_british_empire/r2.mp3": {
       "sha256": "7cd6d5c36c52825e24f8c4923db2eb2facad279cde4248dcea3a6b86a58b846c",
@@ -25904,18 +25904,18 @@
       "uploadedAt": "2026-11-30T09:24:07.034Z"
     },
     "audio/sources/australia/lesson_2_sD.mp3": {
-      "sha256": "feb74d12616832830b575ee014f99b171204fc2abd0ac4f78510c7cb60827682",
-      "md5": "8da43525b82a503e2c52409107092797",
-      "bytes": 124268,
-      "mtimeMs": 1795475264396,
-      "uploadedAt": "2026-11-30T09:24:07.036Z"
+      "sha256": "f247dcc7bf85d86a165b27ed4fa485f7cc9300c6c6ad5785fcc876e94a8d3848",
+      "md5": "1e70d21e82136836c2fb25a5ecbdfdfd",
+      "bytes": 148556,
+      "mtimeMs": 1796541787518,
+      "uploadedAt": "2026-12-06T07:27:55.751Z"
     },
     "audio/sources/australia/lesson_3_sA.mp3": {
-      "sha256": "0e15bafa5f98852922f172e9271a45d1b2270a23dd8fbee6894bd641acaf1ba3",
-      "md5": "449449cb32398a27898084bd6d5dae34",
-      "bytes": 117932,
-      "mtimeMs": 1795475264809,
-      "uploadedAt": "2026-11-30T09:24:07.047Z"
+      "sha256": "fbc34b27504e35a5e57d2949314fb0734f3216969928d8eb132e26b0a464af0e",
+      "md5": "804806c6f11d4cd26743b4ebd9e27665",
+      "bytes": 142316,
+      "mtimeMs": 1796541788053,
+      "uploadedAt": "2026-12-06T07:27:55.874Z"
     },
     "audio/sources/aqa_germany/lesson_9_sC.mp3": {
       "sha256": "18e8c008052d44c4e88377884f60579d36141cdcdb21f382c949a3d80d1c27b3",
@@ -25946,11 +25946,11 @@
       "uploadedAt": "2026-11-30T09:24:07.073Z"
     },
     "audio/sources/australia/lesson_1_sE.mp3": {
-      "sha256": "9a1fc8b0e1871fe56c84e0d00b2d5508b9adb7c15a2554810dca51e6c133af00",
-      "md5": "96935983b831f300d25aa9c7416e7880",
-      "bytes": 116300,
-      "mtimeMs": 1795475263957,
-      "uploadedAt": "2026-11-30T09:24:07.084Z"
+      "sha256": "c305c8f0c837007dc233a349c41486a9372ddb62e7d8cc8bceb3d7af4d30ac7f",
+      "md5": "af17767ac389cf5ecb82c02d7c85309a",
+      "bytes": 109964,
+      "mtimeMs": 1796541801718,
+      "uploadedAt": "2026-12-06T07:27:55.710Z"
     },
     "audio/sources/australia/lesson_1_sA.mp3": {
       "sha256": "2fd6f04208e67478cde695ad6baf80e78e49e75d5aa69ea5b12e942ac47ee433",
@@ -25967,11 +25967,11 @@
       "uploadedAt": "2026-11-30T09:24:07.103Z"
     },
     "audio/sources/australia/lesson_2_sE.mp3": {
-      "sha256": "90c5708743ed945be65e3fd759250aa7587d0316aadb97dccc45fe301883950c",
-      "md5": "909e324785a2c753e1165165fca5a5e9",
-      "bytes": 134540,
-      "mtimeMs": 1795475543744,
-      "uploadedAt": "2026-11-30T09:24:07.109Z"
+      "sha256": "35f95608d8f2ef8a8d6685b49941b064ab4d5824ca80e81c1c4e23594dd64f94",
+      "md5": "356245d405e20a6b76288cd42585e270",
+      "bytes": 149996,
+      "mtimeMs": 1796541802412,
+      "uploadedAt": "2026-12-06T07:27:55.656Z"
     },
     "audio/sources/australia/lesson_4_sD.mp3": {
       "sha256": "671ef0f950363ba013e133c0c98255127d95d69695822687ffb106d9d8c200b4",
@@ -25988,11 +25988,11 @@
       "uploadedAt": "2026-11-30T09:24:07.124Z"
     },
     "audio/sources/australia/timings.json": {
-      "sha256": "1b36ca684425b613cb2cf5b9f708c761d9f421de2a44bc3b3d93431efc21254d",
-      "md5": "f3e4e05deff58918e44ee808ac03a012",
-      "bytes": 2412,
-      "mtimeMs": 1795475620633,
-      "uploadedAt": "2026-11-30T09:24:07.135Z"
+      "sha256": "b50bd2ae9c66ef24364b38e7f1dd6ac939242538ab33a9865e76d2a539433d9d",
+      "md5": "4d13db279cd23b32f1036dd580708a7b",
+      "bytes": 2795,
+      "mtimeMs": 1796541808236,
+      "uploadedAt": "2026-12-06T07:27:55.846Z"
     },
     "audio/sources/australia/lesson_5_sD.mp3": {
       "sha256": "161b3f854762fa3777cd826389779654facf44be483d9f02c9c1334ad54c742b",
@@ -26009,11 +26009,11 @@
       "uploadedAt": "2026-11-30T09:24:07.147Z"
     },
     "audio/sources/australia/lesson_4_sC.mp3": {
-      "sha256": "7b0e1d2fc70d8f1042995e5f053310dff5afcd5c7de9800388c2a3ccd60c82cd",
-      "md5": "ef301536e44e8d3eb6e89ca71b47d092",
-      "bytes": 119468,
-      "mtimeMs": 1795475533349,
-      "uploadedAt": "2026-11-30T09:24:07.154Z"
+      "sha256": "1833777c7844d1353490636495dd961f9d715ed101f6621ae757a4bb486c4e83",
+      "md5": "8967d6317d31d7a3604a8d203888e685",
+      "bytes": 164300,
+      "mtimeMs": 1796541803722,
+      "uploadedAt": "2026-12-06T07:27:55.853Z"
     },
     "audio/sources/cme_new/lesson_0_sA.mp3": {
       "sha256": "e333c6c11e6783dc4a542fdf81f5e836d260078f0e04db3aa02b019ee2178fe6",
@@ -26030,11 +26030,11 @@
       "uploadedAt": "2026-11-30T09:24:07.167Z"
     },
     "audio/sources/australia/lesson_5_sA.mp3": {
-      "sha256": "729dc6a3ccc1755f69ade23e691403a599b2126da5522dca7643a834dd6575a4",
-      "md5": "c688e1ffca87b03e044eeb317f9ad9f9",
-      "bytes": 84428,
-      "mtimeMs": 1795475534180,
-      "uploadedAt": "2026-11-30T09:24:07.173Z"
+      "sha256": "a43ad80d9169bf889ca32aba6329592a29b03b444b974236c6b4bf5dac8c9836",
+      "md5": "6c6b3e38b89263de57aec6df8f3eb1b9",
+      "bytes": 124172,
+      "mtimeMs": 1796541804210,
+      "uploadedAt": "2026-12-06T07:27:55.837Z"
     },
     "audio/sources/cme_new/lesson_2_sE.mp3": {
       "sha256": "ae273f28277b7b6cd3a08deb969540749ac4f8de3fbcd8afdeaf6986c41dd646",
@@ -27570,11 +27570,11 @@
       "uploadedAt": "2026-11-30T09:24:08.876Z"
     },
     "audio/sources/first_british_empire/timings.json": {
-      "sha256": "4533222cd022008ab5161d3f82d9f824bcfe372f55aaeb70c80e2bec5107bf4b",
-      "md5": "e699b0027e1f39fbe1fcabe9d0c58e3c",
-      "bytes": 2688,
-      "mtimeMs": 1796024952564,
-      "uploadedAt": "2026-11-30T09:24:08.894Z"
+      "sha256": "9e98fe7bea24c728f53ebd5703e9371fae746b47a583a2bb45f1ee0c5c87cd17",
+      "md5": "79abf38098263b228a071c24d92e6dea",
+      "bytes": 3094,
+      "mtimeMs": 1796542052248,
+      "uploadedAt": "2026-12-06T07:27:55.914Z"
     },
     "audio/sources/first_british_empire/lesson_2_sD.mp3": {
       "sha256": "c67d83adc9c4b2c135179eb3e76656943b5d673d48c8a176d006a22d88a448ba",
@@ -28417,11 +28417,11 @@
       "uploadedAt": "2026-11-30T09:24:09.740Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_1_sE.mp3": {
-      "sha256": "25f688e69bf5250f75cee0fd1b76e117ecd11ab11e0b4eee4d4e6375b94fe2e8",
-      "md5": "a05cbdf5d502b7db5a4f9f769425eeb0",
-      "bytes": 101228,
-      "mtimeMs": 1795475475095,
-      "uploadedAt": "2026-11-30T09:24:09.746Z"
+      "sha256": "aa2f902a7b90a3fad31b54cc80c51a7e93a9cb46e781d18b5b2985fc486c8d1e",
+      "md5": "c664c0c52fdd06f630ed79e8ac95ca17",
+      "bytes": 120140,
+      "mtimeMs": 1796541931066,
+      "uploadedAt": "2026-12-06T07:27:55.946Z"
     },
     "audio/sources/henry_viii_ministers/lesson_9_sB.mp3": {
       "sha256": "b0819b6c99650af8e44f60b1995453dc89338db08405bedc8a095e57be25198b",
@@ -28431,11 +28431,11 @@
       "uploadedAt": "2026-11-30T09:24:09.755Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_2_sD.mp3": {
-      "sha256": "6946957ff5b7d1ae875cfd2e6e1fbf1ff0b8a42b237cb1d8cce8f88101f0fa0c",
-      "md5": "5703caf94579cee73dc2c1fe45bb42b5",
-      "bytes": 125420,
-      "mtimeMs": 1795475246740,
-      "uploadedAt": "2026-11-30T09:24:09.761Z"
+      "sha256": "22966f6a1442fab0d07d811bd93abf6ea75cec7185c16064dc78365ffad5510d",
+      "md5": "c67e4f8b15da30aecaa1e115dc33febb",
+      "bytes": 112748,
+      "mtimeMs": 1796541916948,
+      "uploadedAt": "2026-12-06T07:27:55.905Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_2_sB.mp3": {
       "sha256": "b0f58018e5c67fba98571902f9145ea054d03e951c634a36c3f5796626a2a450",
@@ -28445,11 +28445,11 @@
       "uploadedAt": "2026-11-30T09:24:09.765Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_1_sD.mp3": {
-      "sha256": "80171d384898062b863cfdd6b771c4305a081427a85ffd98bd81ba9caf94cdb0",
-      "md5": "7008b7b47a1a921abe2a6057f2ff0c62",
-      "bytes": 202508,
-      "mtimeMs": 1795475245911,
-      "uploadedAt": "2026-11-30T09:24:09.785Z"
+      "sha256": "85608a4132757a83188cd606a3485a818508f3876a7acc8caaab8581a0896a4f",
+      "md5": "d3443849cfee7f706e71ef6ba96dc5dc",
+      "bytes": 109964,
+      "mtimeMs": 1796539523541,
+      "uploadedAt": "2026-12-06T06:45:34.767Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_4_sA.mp3": {
       "sha256": "1a0225f4355be5487bf1829e9773f3d35ae7474037ccd1a1b3d2da1be0a0d0d4",
@@ -28487,11 +28487,11 @@
       "uploadedAt": "2026-11-30T09:24:09.804Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_4_sD.mp3": {
-      "sha256": "cb924276fe28ba09f67166b5315c157c88371b33773ff44994559e821b31f913",
-      "md5": "de1e0895a051f8f6e383bece30c03a59",
-      "bytes": 134060,
-      "mtimeMs": 1795475248001,
-      "uploadedAt": "2026-11-30T09:24:09.809Z"
+      "sha256": "3a8b2ff1fce3690930754c133526987c1ac1fe2b24e10f792d0c0fcc18a5e974",
+      "md5": "7a13b8aeb528f19477391f8ff4ec469b",
+      "bytes": 158540,
+      "mtimeMs": 1796541931734,
+      "uploadedAt": "2026-12-06T07:27:55.923Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_4_sC.mp3": {
       "sha256": "e246eea6abd354eb436422864949bc6abdfa0d9512f88ab99e8a977b2376edf4",
@@ -28508,18 +28508,18 @@
       "uploadedAt": "2026-11-30T09:24:09.822Z"
     },
     "audio/sources/industrialisation_and_empire/lesson_5_sC.mp3": {
-      "sha256": "c16d85de4d3f9a9b775c2502080f259a1ae91f3787a7388a8ff2afb8f3248c1c",
-      "md5": "1583248ef43eb03fa5e9a8da1882e945",
-      "bytes": 151532,
-      "mtimeMs": 1795475551263,
-      "uploadedAt": "2026-11-30T09:24:09.831Z"
+      "sha256": "c0b681de0632d0217213ce3df0c36e44c9773bee3979de7ef943a5a98443dc66",
+      "md5": "af59e5bf8da9249a7a2eafa7c059f7a4",
+      "bytes": 141740,
+      "mtimeMs": 1796541933256,
+      "uploadedAt": "2026-12-06T07:27:55.943Z"
     },
     "audio/sources/industrialisation_and_empire/timings.json": {
-      "sha256": "57ecbca5ce3dee06450b422a7007de7281008c5e6ad3244bdc06ab21a48d603e",
-      "md5": "fb030a72ec8d9c083c8f970002241752",
-      "bytes": 3048,
-      "mtimeMs": 1795475615638,
-      "uploadedAt": "2026-11-30T09:24:09.838Z"
+      "sha256": "310e0f7a8262bf2152215f581f52f79b45df6e7bee40d9b6bad8389a01325ba4",
+      "md5": "b3f6355e6a160f5f0cbecfa146591eea",
+      "bytes": 3726,
+      "mtimeMs": 1796541938414,
+      "uploadedAt": "2026-12-06T07:27:55.968Z"
     },
     "audio/sources/ks2_ancient_egypt/lesson_1_sB.mp3": {
       "sha256": "69cf55e384f181dedb676cd4a39a4c0b345a8da5eada3681eaa1b474044f8002",
@@ -32288,11 +32288,11 @@
       "uploadedAt": "2026-11-30T09:24:14.144Z"
     },
     "audio/sources/second_british_empire/lesson_1_sE.mp3": {
-      "sha256": "1aea821f277b9f8efe4c375117cde115e5373770fc93bd5f6e313a578814e710",
-      "md5": "efcf3cea3ac83eedc6bec5041e211eac",
-      "bytes": 161132,
-      "mtimeMs": 1795475242051,
-      "uploadedAt": "2026-11-30T09:24:14.151Z"
+      "sha256": "3d621ec4d42960ed61dd2206631c7cbc076d4686741222b758240e5b3fbc473b",
+      "md5": "faa16d658d8fd259aebad22b37a10b06",
+      "bytes": 168620,
+      "mtimeMs": 1796541608566,
+      "uploadedAt": "2026-12-06T07:27:55.963Z"
     },
     "audio/sources/post_war_britain/timings.json": {
       "sha256": "f83063adfb8e0c8d6897a31a96718f0612528471089a5911ffb650ffe73dc323",
@@ -32330,11 +32330,11 @@
       "uploadedAt": "2026-11-30T09:24:14.180Z"
     },
     "audio/sources/second_british_empire/lesson_2_sD.mp3": {
-      "sha256": "290d3435c931c5ebae56803db2e0dc54e1c5340404e544001bba473736ba8074",
-      "md5": "9ac389aff159ca118b55372de9ed1d56",
-      "bytes": 115820,
-      "mtimeMs": 1795475552738,
-      "uploadedAt": "2026-11-30T09:24:14.186Z"
+      "sha256": "4aff7ac8cc559a7ad8770b04e482a78420679d0f6f2a9630b0ba06352c23dc91",
+      "md5": "abdb7b8861fecf0c58a4c25a2e2d8c79",
+      "bytes": 150764,
+      "mtimeMs": 1796541624104,
+      "uploadedAt": "2026-12-06T07:27:55.966Z"
     },
     "audio/sources/second_british_empire/lesson_3_sC.mp3": {
       "sha256": "efc5815c1102645ecefae28ca22169291d0efe77a3135132f3afea6cf1c10341",
@@ -32358,11 +32358,11 @@
       "uploadedAt": "2026-11-30T09:24:14.231Z"
     },
     "audio/sources/second_british_empire/lesson_3_sE.mp3": {
-      "sha256": "75e85b9917b5ea896aa3f96a78ddbb36215caaa0f3b5976823153005affa21c6",
-      "md5": "19a597d4813139eb7cf87b6dc6ee7553",
-      "bytes": 142892,
-      "mtimeMs": 1795475554206,
-      "uploadedAt": "2026-11-30T09:24:14.236Z"
+      "sha256": "6364ae9a9c6fe50e7ec6698d5bc75e1d6fb1851eb73520f2e32e84310ce00c5d",
+      "md5": "47050f4272001a8049785e0a5c248b1c",
+      "bytes": 173996,
+      "mtimeMs": 1796541628535,
+      "uploadedAt": "2026-12-06T07:27:56.005Z"
     },
     "audio/sources/second_british_empire/lesson_3_sB.mp3": {
       "sha256": "d90b5dc50692173218cc4309681a017a9509f3a7b9ccbb583193e22596f107a4",
@@ -32386,11 +32386,11 @@
       "uploadedAt": "2026-11-30T09:24:14.259Z"
     },
     "audio/sources/second_british_empire/timings.json": {
-      "sha256": "b3f9dee381861a3728c6f762d5bb085e5eedd45132744d645f6962f8e8ef2676",
-      "md5": "231bd8971b9391f0bfe445bde6d20638",
-      "bytes": 3981,
-      "mtimeMs": 1795475618709,
-      "uploadedAt": "2026-11-30T09:24:14.266Z"
+      "sha256": "8f7c6571c614945cb4fbf49426635237f7ed58282afef16d5ab51a73a7afc740",
+      "md5": "bfebd08e45ed3f897b1344b4496009ac",
+      "bytes": 4255,
+      "mtimeMs": 1796541642171,
+      "uploadedAt": "2026-12-06T07:27:55.988Z"
     },
     "audio/sources/second_british_empire/lesson_5_sD.mp3": {
       "sha256": "e8370f1049fee70099e68ca92a0ad017e30d49756f087a9a2e6980a904e9c030",
@@ -32400,11 +32400,11 @@
       "uploadedAt": "2026-11-30T09:24:14.270Z"
     },
     "audio/sources/second_british_empire/lesson_5_sB.mp3": {
-      "sha256": "efd4f9d018db26bb6bcaa96f0615fc76a9800b284931a352b8a89d7921a153fe",
-      "md5": "4ed2c1af31be682880577ea1d81b625d",
-      "bytes": 140972,
-      "mtimeMs": 1795475230900,
-      "uploadedAt": "2026-11-30T09:24:14.276Z"
+      "sha256": "75c93494a7bb4c0c44581745414819ad0d17d86433559ec71ee77af82067b894",
+      "md5": "437566efc167e49c8bec653a5befe3d9",
+      "bytes": 155756,
+      "mtimeMs": 1796541634619,
+      "uploadedAt": "2026-12-06T07:27:56.001Z"
     },
     "audio/sources/second_british_empire/lesson_4_sE.mp3": {
       "sha256": "585c114308c2316bd01289f8f0ce514002776139e93eca9c9098ffe0040f357f",
@@ -32498,11 +32498,11 @@
       "uploadedAt": "2026-11-30T09:24:14.380Z"
     },
     "audio/sources/second_british_empire/lesson_4_sD.mp3": {
-      "sha256": "036b077d38653f823ccc43f6e4531d1ab257638ad6f7566835cc542f9d458956",
-      "md5": "20d52366c578ca30cb51013490d32d21",
-      "bytes": 154796,
-      "mtimeMs": 1795475541740,
-      "uploadedAt": "2026-11-30T09:24:14.386Z"
+      "sha256": "0c7353838cbdab650daf5cd6569635769c10858af61da30d0e20fdc4e86b46c0",
+      "md5": "d5bff1a78a5580c8430b99cf12b83645",
+      "bytes": 158060,
+      "mtimeMs": 1796541633413,
+      "uploadedAt": "2026-12-06T07:27:56.007Z"
     },
     "audio/sources/the_shoah/lesson_5_sB.mp3": {
       "sha256": "f10c7cdba38ddff3ffced7e70c18487111f71b92e33189928a4cf6530d9f28b1",
@@ -33947,11 +33947,11 @@
       "uploadedAt": "2026-11-30T09:24:15.977Z"
     },
     "audio/sources/weimar_nazi_germany/mock_notebook_3_i2.mp3": {
-      "sha256": "94dc5b80e02fe13c6874e786e4699e97019e31d4fd9f446e58e654e0a4bae239",
-      "md5": "d80b164e888bacb1995993466f4b6797",
-      "bytes": 185420,
-      "mtimeMs": 1795447066887,
-      "uploadedAt": "2026-11-30T09:24:15.980Z"
+      "sha256": "8562374e0b477e88c1d310a76c0f5d4243864d072f5852bcde32534da4829db5",
+      "md5": "b7297b320e95e7eb3ddb08635442864d",
+      "bytes": 194444,
+      "mtimeMs": 1796542052044,
+      "uploadedAt": "2026-12-06T07:27:56.009Z"
     },
     "audio/visual_sheets/american_west/l01_s1.mp3": {
       "sha256": "50fad95e2b96857e54f7689facfeaebed71a677222e58b25d883c3a24f5657dc",
@@ -33996,11 +33996,11 @@
       "uploadedAt": "2026-11-30T09:24:16.032Z"
     },
     "audio/sources/weimar_nazi_germany/timings.json": {
-      "sha256": "f7ba39c72b86bf8bb30ea61ea87ae1ab6e07215ecf5833653677b43b1dae08f8",
-      "md5": "0f93999de9e8d6b20121d969dbeca205",
+      "sha256": "596b92453b536b721cdb4e26b7d21e6359cbfc9b8c0c17fdf15ebf539056e706",
+      "md5": "731ae8e132e6cbf0638a9a0f819dafc5",
       "bytes": 25470,
-      "mtimeMs": 1796024918881,
-      "uploadedAt": "2026-11-30T09:24:16.040Z"
+      "mtimeMs": 1796542057663,
+      "uploadedAt": "2026-12-06T07:27:56.028Z"
     },
     "audio/visual_sheets/american_west/l02_takeaway.mp3": {
       "sha256": "1d0cf244830d396f04be6b39d4f072e623390bc571252de0a9336d221e656039",
@@ -40695,564 +40695,564 @@
       "uploadedAt": "2026-12-06T01:22:02.023Z"
     },
     "audio/visual_sheets/gcse_cold_war/l01_s4.mp3": {
-      "sha256": "b56a70d00c2c1275966618d7805926c671fd9ea6c444d0a6a585dd837129679e",
-      "md5": "0c9acd8c94ea64163aa907bcab176865",
-      "bytes": 87644,
-      "mtimeMs": 1795223609217,
-      "uploadedAt": "2026-11-30T09:24:22.687Z"
+      "sha256": "b5bc4fe6fb2d42bd37c1d21cc700037b43d1bf81527f391780010589785f713c",
+      "md5": "3de5f4916bdf5871d561190db666a9fe",
+      "bytes": 54476,
+      "mtimeMs": 1796541133354,
+      "uploadedAt": "2026-12-06T07:27:56.069Z"
     },
     "audio/visual_sheets/gcse_cold_war/l01_s6.mp3": {
-      "sha256": "3eac6fffa2ef3f24b2c7b2ddf587e57663cde07d3d2effedbaa75f82fae577fc",
-      "md5": "7f30d121be4ccc1ec212befd8a07c8d6",
-      "bytes": 75260,
-      "mtimeMs": 1795223615915,
-      "uploadedAt": "2026-11-30T09:24:22.691Z"
+      "sha256": "35d1492cea277c8fd61b06d076a4fcf58492b082de7c0ddf0ffe7cad3aa6bcdf",
+      "md5": "b4da900bb9de755e2ddf3a5e87b6d74b",
+      "bytes": 44684,
+      "mtimeMs": 1796541140094,
+      "uploadedAt": "2026-12-06T07:27:56.067Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_s1.mp3": {
-      "sha256": "7a53cd130d1227a436216fa9d4e76050f9bd1f93d70da52860140b04ac9d3fb4",
-      "md5": "f583cb2949f98f35e66cc1eb18956093",
-      "bytes": 123212,
-      "mtimeMs": 1795223622975,
-      "uploadedAt": "2026-11-30T09:24:22.696Z"
+      "sha256": "27c447a2db218e331542576add48ef51448cc8b73c5d917ac28955448ffa3288",
+      "md5": "76dd8a42c979ae69be213ccb52c63600",
+      "bytes": 78764,
+      "mtimeMs": 1796541145028,
+      "uploadedAt": "2026-12-06T07:27:56.141Z"
     },
     "audio/visual_sheets/gcse_cold_war/l01_s5.mp3": {
-      "sha256": "643f8ab56fbdca5e6d75f3e622233ccd91b7c10da256104857c239414abe07d5",
-      "md5": "04915c0a19b32c53736752c6ec377e48",
-      "bytes": 76124,
-      "mtimeMs": 1795223617174,
-      "uploadedAt": "2026-11-30T09:24:22.716Z"
+      "sha256": "0dcdd72c3e9bffb65fa79fed8bbbb4dadbf2c10e9a16c11982f3f6da423634c3",
+      "md5": "a3972da46bf735897e1991192db1437f",
+      "bytes": 53228,
+      "mtimeMs": 1796541137438,
+      "uploadedAt": "2026-12-06T07:27:56.061Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_s4.mp3": {
-      "sha256": "f987a025c06587d3a57f9e840dc2c44357a5caf805e54b5559adcb491a301eb7",
-      "md5": "cf1ed4a56c6cd258f6831d7637afb6d7",
-      "bytes": 91532,
-      "mtimeMs": 1795223637008,
-      "uploadedAt": "2026-11-30T09:24:22.734Z"
+      "sha256": "29c42efbefafa9543a42ce9fcb6c4a25164217e02c57ebbab58e2e908e15514e",
+      "md5": "5fcf4234fca57a2a33e810a0d1209017",
+      "bytes": 56300,
+      "mtimeMs": 1796541151211,
+      "uploadedAt": "2026-12-06T07:27:56.119Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_s3.mp3": {
-      "sha256": "87f68a4fa7b39e2605975d3a3e74275d8f25653cee49c00c947540da3db47ca3",
-      "md5": "839a5afda0025e2a5d2b272fd4fa8b82",
-      "bytes": 87932,
-      "mtimeMs": 1795223628691,
-      "uploadedAt": "2026-11-30T09:24:22.739Z"
+      "sha256": "aa2bbac208f5decfaca21f5b4ddf655f3fffff3290fcc7b8aa3fa4f793f2ca51",
+      "md5": "f288ed77f8eaa7b9e43d51e193a39c6b",
+      "bytes": 52076,
+      "mtimeMs": 1796541148659,
+      "uploadedAt": "2026-12-06T07:27:56.125Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_s5.mp3": {
-      "sha256": "79c6ab074f611981cabbff7ba58007e779fbb5f7fd4e4bd076dc48e1f810398b",
-      "md5": "a0ece3abdb9ee938f911870e83364974",
-      "bytes": 98300,
-      "mtimeMs": 1795223635627,
-      "uploadedAt": "2026-11-30T09:24:22.743Z"
+      "sha256": "c72552a985541039ed98eca0d3847c50b85052fbbc257e55c974d1bdb778791d",
+      "md5": "5d953b78d80402ff80602658e8d1c63f",
+      "bytes": 47660,
+      "mtimeMs": 1796541152679,
+      "uploadedAt": "2026-12-06T07:27:56.121Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_s2.mp3": {
-      "sha256": "ddf0ae868821672d46c4d6ec231077385d1a0e5dcbee0ea10bc3251e51a8e806",
-      "md5": "2ee9a019a35bb09272a2d434a8fb4976",
-      "bytes": 76700,
-      "mtimeMs": 1795223630216,
-      "uploadedAt": "2026-11-30T09:24:22.745Z"
+      "sha256": "9722cb8900aa2a7718ee0889478e254ab91e0338d8e2a47f0a568b2403901d4f",
+      "md5": "12616433b76041eb3884f3c56b690de8",
+      "bytes": 57068,
+      "mtimeMs": 1796541147161,
+      "uploadedAt": "2026-12-06T07:27:56.092Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_s5.mp3": {
-      "sha256": "946ab0059e8fc07711b587632065ccbc8f603d8083b9863cff96484f659c1375",
-      "md5": "bd08d9dfb23d56a6a7357aaae0c0185f",
-      "bytes": 72380,
-      "mtimeMs": 1795223662436,
-      "uploadedAt": "2026-11-30T09:24:22.757Z"
+      "sha256": "22319ef035cfee78428cc6e564ec6c8a1ecad8f7f9e4df4c5d7514125e9453cd",
+      "md5": "7a098a73b1da68ed86bf015b53b0ba35",
+      "bytes": 48716,
+      "mtimeMs": 1796541069992,
+      "uploadedAt": "2026-12-06T07:27:56.172Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_takeaway.mp3": {
-      "sha256": "a7d40d48b0051a4fae6c5aef083b3dd9a2510f86db9dfa9ec449f953a41a9380",
-      "md5": "095272b47886b58b9fc4362ec861111b",
-      "bytes": 71948,
-      "mtimeMs": 1795549934731,
-      "uploadedAt": "2026-11-30T09:24:22.760Z"
+      "sha256": "93ce2223dcc5abd5f6f611ce77af96f4e7d69cd3cba667e23d7157980ff8e5fe",
+      "md5": "10c69be9e56322157cf97e974a3a2910",
+      "bytes": 64268,
+      "mtimeMs": 1796541155779,
+      "uploadedAt": "2026-12-06T07:27:56.151Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_s1.mp3": {
-      "sha256": "e5d604401afc4d13184a1e4fd16b30e73e9a599c6a4a1b7ea8aea53a01a9183b",
-      "md5": "b3714398ee61d86b046c796c868ddad7",
-      "bytes": 105500,
-      "mtimeMs": 1795223650611,
-      "uploadedAt": "2026-11-30T09:24:22.765Z"
+      "sha256": "30e239b5bd53e666524b1ed40a97e2bc9062d4196655015966af599a9539e0f8",
+      "md5": "fdf47c6baf6e6a060cddcfa7d1a450ca",
+      "bytes": 76556,
+      "mtimeMs": 1796541157440,
+      "uploadedAt": "2026-12-06T07:27:56.162Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_s2.mp3": {
-      "sha256": "36fa2a030aa4b93e52467ca78be5b7f128f7add32f43293315b1a23dfe1727d7",
-      "md5": "70e46937a44589c16a25c5641784c1f6",
-      "bytes": 100172,
-      "mtimeMs": 1795223648927,
-      "uploadedAt": "2026-11-30T09:24:22.771Z"
+      "sha256": "312a9764c4276e486d43f58fab748f8c17bb4e2c17d80a6e45a8ea2bea517cb5",
+      "md5": "00996c6825b546ed4a4e69d08a79ae84",
+      "bytes": 53516,
+      "mtimeMs": 1796541158511,
+      "uploadedAt": "2026-12-06T07:27:56.209Z"
     },
     "audio/visual_sheets/gcse_cold_war/l02_s6.mp3": {
-      "sha256": "80aef363d2d225af102a021587a87862282bf0519acece3fb11d644207afa87d",
-      "md5": "1dd9a64606e7893a2bc23656c6746f7e",
-      "bytes": 89660,
-      "mtimeMs": 1795223643714,
-      "uploadedAt": "2026-11-30T09:24:22.775Z"
+      "sha256": "9993b2b4d1a0fec850377f14b4697565fefcbde112eada5818fe5efd0c8de2ca",
+      "md5": "27b4a9847c257e070b21102de37eac23",
+      "bytes": 58892,
+      "mtimeMs": 1796541154329,
+      "uploadedAt": "2026-12-06T07:27:56.183Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_s3.mp3": {
-      "sha256": "e25a1fef03ceb382a9b96cdc1441cb876c94c4b7400b542d5631792dca8e09ea",
-      "md5": "81e6624ebfd35816257f84c8c71942c8",
-      "bytes": 56012,
-      "mtimeMs": 1795549935042,
-      "uploadedAt": "2026-11-30T09:24:22.779Z"
+      "sha256": "aa30f5e03975e99c692e237a2b62aa46f0a5313dcf759dd9787042d16128fa71",
+      "md5": "98e285929b2da6a03d29dbb203c95095",
+      "bytes": 56396,
+      "mtimeMs": 1796541159578,
+      "uploadedAt": "2026-12-06T07:27:56.154Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_s4.mp3": {
-      "sha256": "fe5f3dcc9ce1ff35fcbfc147f7199a25be7f35b540edc081faf658e11492d0fb",
-      "md5": "87a5de3ba730edc1880d585d89d51548",
-      "bytes": 84044,
-      "mtimeMs": 1795223654840,
-      "uploadedAt": "2026-11-30T09:24:22.784Z"
+      "sha256": "177e3a91c2fe4a6cbf748bb615ae4fd670c6eded4c203f1c182355eb9005d0d4",
+      "md5": "82ecfe4621f41d4746cd3cda05472fd7",
+      "bytes": 57260,
+      "mtimeMs": 1796541160493,
+      "uploadedAt": "2026-12-06T07:27:56.174Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_takeaway.mp3": {
-      "sha256": "3475d8d9959d0cd6d4ee855f26eb991a27e70c5eac186fe37b5f87292c73d7a7",
-      "md5": "3c5dc4cfb218c3d32e57a22a877f983c",
-      "bytes": 100892,
-      "mtimeMs": 1795223670444,
-      "uploadedAt": "2026-11-30T09:24:22.788Z"
+      "sha256": "f7d8aa94203260c51e41728c5500551fa24704a365e7099ee6e56366af7916cf",
+      "md5": "65d9032ee5a091676e6929f25b0832ec",
+      "bytes": 65228,
+      "mtimeMs": 1796541078325,
+      "uploadedAt": "2026-12-06T07:27:56.213Z"
     },
     "audio/visual_sheets/gcse_cold_war/l03_s6.mp3": {
-      "sha256": "5c7ca942f220ae17b5aac374f5d54348a063f7d8db36c3608322353c8f8fee87",
-      "md5": "e783e20b329da395a5ca235d44d9f7f9",
-      "bytes": 70220,
-      "mtimeMs": 1795223661231,
-      "uploadedAt": "2026-11-30T09:24:22.810Z"
+      "sha256": "3af05258919202140ff9f37ed60a313c17e00857120b36cc0769baeda85eac4c",
+      "md5": "b74eb0e5659f0fc8807c018d53aaeda0",
+      "bytes": 56108,
+      "mtimeMs": 1796541074479,
+      "uploadedAt": "2026-12-06T07:27:56.244Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_s5.mp3": {
-      "sha256": "0307a04446b29574c8c44e9e94b2e45e83f5a0961a607e450f9e6f25b4ab7d5f",
-      "md5": "8db64f927917cb51fe3b4cdef02ea458",
-      "bytes": 75260,
-      "mtimeMs": 1795223680942,
-      "uploadedAt": "2026-11-30T09:24:22.815Z"
+      "sha256": "5c4764b25154f0ee4ceb3056152547cb6a7f326e272abe397eb9521012249a28",
+      "md5": "eb56f8b1ba018fbd381520eb9941fb1a",
+      "bytes": 66860,
+      "mtimeMs": 1796541093446,
+      "uploadedAt": "2026-12-06T07:27:56.355Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_s2.mp3": {
-      "sha256": "6eec982dbdf1cd5f67b927cc784d6bcb9bb215203fd5e1750cd0c51ecadbae47",
-      "md5": "8e9f8047f746f7753958f3cd178eb7e9",
-      "bytes": 72380,
-      "mtimeMs": 1795223675727,
-      "uploadedAt": "2026-11-30T09:24:22.827Z"
+      "sha256": "f3b64f2a42eaadf7c01ffd1851f4031f0d91469e65973331828136b1d9597f8b",
+      "md5": "1f5f50ead7cebcfbd7fb7fcca46229ad",
+      "bytes": 46124,
+      "mtimeMs": 1796541084424,
+      "uploadedAt": "2026-12-06T07:27:56.246Z"
     },
     "audio/visual_sheets/gcse_cold_war/l01_takeaway.mp3": {
-      "sha256": "6d2c411879ae2363a04375b57abe620e4a6e035cf8c1e39a128ff01ddb0af95c",
-      "md5": "e7d96e7df28602411955c9ce57c607bc",
-      "bytes": 63980,
-      "mtimeMs": 1795549934346,
-      "uploadedAt": "2026-11-30T09:24:22.831Z"
+      "sha256": "2753c34e035d1f9d4011fd1dc40b0da5d30ceafcace22437e9fa627c42e78f5c",
+      "md5": "79fded55d20e1ccaa08a80eaf2355d55",
+      "bytes": 70700,
+      "mtimeMs": 1796541143213,
+      "uploadedAt": "2026-12-06T07:27:56.094Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_s4.mp3": {
-      "sha256": "22f0bba577f988afa70e0cdc79575b5d49158b8f47c8b9c1cf03a30411a8e4e2",
-      "md5": "9b1ce1e382d336feed4ffd40856d98eb",
-      "bytes": 102332,
-      "mtimeMs": 1795223683140,
-      "uploadedAt": "2026-11-30T09:24:22.835Z"
+      "sha256": "5d64415035788334727e633aff6f32bf601d8322ab4f5073242dd670ba934916",
+      "md5": "bbfe67b67748c6a9bc0031bc3a497ad0",
+      "bytes": 57836,
+      "mtimeMs": 1796541090694,
+      "uploadedAt": "2026-12-06T07:27:56.260Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_s3.mp3": {
-      "sha256": "6527dcb66d82f1750d3601ca65524fe84f434d230113bede85487a72296837a5",
-      "md5": "a83a19dcaaafe36fec71f11da44b95f7",
-      "bytes": 73244,
-      "mtimeMs": 1795223674269,
-      "uploadedAt": "2026-11-30T09:24:22.842Z"
+      "sha256": "14a0686cb99ab1e4550e57d966237f030736d5c04dc341de55e309f214434ab3",
+      "md5": "82824983e8983eb152ad819d4f170d04",
+      "bytes": 53132,
+      "mtimeMs": 1796541088213,
+      "uploadedAt": "2026-12-06T07:27:56.242Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_s2.mp3": {
-      "sha256": "b207bd63ab2e4766ff6c58c1aa4e397bbd75c612c9824999fb256421fe4c9a64",
-      "md5": "6ca5f767c02333325308fb7abcb513db",
-      "bytes": 89084,
-      "mtimeMs": 1795223694026,
-      "uploadedAt": "2026-11-30T09:24:22.847Z"
+      "sha256": "75f6ee1b095dc90faa8e6e7a0c55ca40c93c136124e250f4161193c1a2e6c110",
+      "md5": "3ede124eefb4142e2515c53ff718ecdc",
+      "bytes": 52556,
+      "mtimeMs": 1796541104742,
+      "uploadedAt": "2026-12-06T07:27:56.300Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_s6.mp3": {
-      "sha256": "536d695aa3315eea94be13fade8660f6bc2835dd61257a3bba4bcb7819f9b2a1",
-      "md5": "13396c7e77c343a41b855b4ae77112da",
-      "bytes": 78860,
-      "mtimeMs": 1795223688853,
-      "uploadedAt": "2026-11-30T09:24:22.852Z"
+      "sha256": "ccf297c1aa73843422f6425707413569e40e2cc60cbf7c0d11dab376edafe541",
+      "md5": "a913ab50d33d427f4fa5aaaa52f8f303",
+      "bytes": 54476,
+      "mtimeMs": 1796541095371,
+      "uploadedAt": "2026-12-06T07:27:56.305Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_s3.mp3": {
-      "sha256": "c931a908b9c4b4a6d4af62beaa12e2e893c8add0bdca197a50213cc1f317e1d4",
-      "md5": "41cd5f049b0163503ba61f46d2491c73",
-      "bytes": 94700,
-      "mtimeMs": 1795223702423,
-      "uploadedAt": "2026-11-30T09:24:22.857Z"
+      "sha256": "b1842ac7ef87ecae7db74f2c5df9ca8bb399c22e2a05f0cfa6f07c56b085f81b",
+      "md5": "b52fb95886dce8f2ec50f69b50e15c0d",
+      "bytes": 54668,
+      "mtimeMs": 1796541107900,
+      "uploadedAt": "2026-12-06T07:27:56.307Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_s1.mp3": {
-      "sha256": "1f5dc39efd724971472f512622c11dff55d459327ec5d20b1843218e17b6348e",
-      "md5": "671cd682cbdaa1d5f8b063dbbedcc930",
-      "bytes": 133580,
-      "mtimeMs": 1795223697310,
-      "uploadedAt": "2026-11-30T09:24:22.866Z"
+      "sha256": "053fec5ea94ad3eae62fe68bb924a51ad7bac7066bfc650d4d5151ebe01454e6",
+      "md5": "6a50a5ca67461e8665022b90324f7408",
+      "bytes": 75596,
+      "mtimeMs": 1796541101699,
+      "uploadedAt": "2026-12-06T07:27:56.294Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_takeaway.mp3": {
-      "sha256": "6587d86844f3ba0abb479f7e2e889601c4ad8e9e75cb6ad5f2feb680a9ccde33",
-      "md5": "78967cf4c7c79b0dd6124368967f8dd0",
-      "bytes": 87932,
-      "mtimeMs": 1795223687495,
-      "uploadedAt": "2026-11-30T09:24:22.870Z"
+      "sha256": "1128360fc6d5817933a29af6c5e6e6654ffb84ded046a30b8f267a220a8d9f9f",
+      "md5": "6fab4b9b70d93b6355574977d507ef36",
+      "bytes": 56780,
+      "mtimeMs": 1796541099597,
+      "uploadedAt": "2026-12-06T07:27:56.340Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_s4.mp3": {
-      "sha256": "ee89d6828295a844c10821e12f436b40c214789f6d6b7d0435c567d7c97f3c54",
-      "md5": "96020cc674b92371fb03f6e1c9ad1ed1",
-      "bytes": 90092,
-      "mtimeMs": 1795223700604,
-      "uploadedAt": "2026-11-30T09:24:22.878Z"
+      "sha256": "403489b9cd38d23df105315239afbec79d7f64326849c3e8235c6863afb30aa1",
+      "md5": "59ebbad2e73fd5bed714e06c6879403b",
+      "bytes": 50732,
+      "mtimeMs": 1796541109300,
+      "uploadedAt": "2026-12-06T07:27:56.296Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_s5.mp3": {
-      "sha256": "55535ba2144ef63399fe1b570dd958356e77c53018007cfc2a0ece436c68dcb9",
-      "md5": "c29eeb5abbfaeedcffb9bccaad2b2f5c",
-      "bytes": 90380,
-      "mtimeMs": 1795223708553,
-      "uploadedAt": "2026-11-30T09:24:22.882Z"
+      "sha256": "3bc50649c026c6ea9d7864b0c37fbcf7cca2bc52560df73133f6a2626f302823",
+      "md5": "2bf224cc7ae020a5a24a19cd048336a5",
+      "bytes": 51692,
+      "mtimeMs": 1796541110550,
+      "uploadedAt": "2026-12-06T07:27:56.321Z"
     },
     "audio/visual_sheets/gcse_cold_war/l04_s1.mp3": {
-      "sha256": "265756f5781a4884153be19f31f0c25eea009b80d024b9b91cd9f5cc4f5d35eb",
-      "md5": "12b77e3ceb2d9e4455215c117e88dbe3",
-      "bytes": 111260,
-      "mtimeMs": 1795223668542,
-      "uploadedAt": "2026-11-30T09:24:22.888Z"
+      "sha256": "de9e2ecba5f89c8b84cdcafef7981dfea0ef2e2b6eecd82f076d89d39b2b6a12",
+      "md5": "e4d64ae9f733e5c893719a5aa3e8f3ca",
+      "bytes": 79052,
+      "mtimeMs": 1796541081073,
+      "uploadedAt": "2026-12-06T07:27:56.304Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_s6.mp3": {
-      "sha256": "62b58daafe8dfe7c400c09926b581c9308aee100539603c3839eda66aaabd098",
-      "md5": "b510e747013507ce1eee194c5c00eded",
-      "bytes": 56780,
-      "mtimeMs": 1795549935357,
-      "uploadedAt": "2026-11-30T09:24:22.899Z"
+      "sha256": "b44b5bfcd5409c3f974a945f135fcf0c2beaf585298f54656ded16ecb7e1e48c",
+      "md5": "a38ceb74fec948a25e3a2dbb44891751",
+      "bytes": 50828,
+      "mtimeMs": 1796541111273,
+      "uploadedAt": "2026-12-06T07:27:56.324Z"
     },
     "audio/visual_sheets/gcse_cold_war/l05_takeaway.mp3": {
-      "sha256": "8ff15ee549263800795cb35cbab2ee89f33db6476599dbf1c87c662733ccf179",
-      "md5": "ed1951b55e58534647ce68deede35778",
-      "bytes": 105932,
-      "mtimeMs": 1795223715946,
-      "uploadedAt": "2026-11-30T09:24:22.905Z"
+      "sha256": "b6694b10ae0349078d0a1800c63700a2d9cc7142b1036b4654b9c1ec193f1d77",
+      "md5": "540672304df21defbf504035758c476b",
+      "bytes": 68204,
+      "mtimeMs": 1796541112095,
+      "uploadedAt": "2026-12-06T07:27:56.346Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_s1.mp3": {
-      "sha256": "9b264609c9e2e8f040cf9c3a7e5201ff5cbf78a48462091b4642dcc8bdb6ac0d",
-      "md5": "630b4e7b2a3f34bb2571a8632b8cc7c3",
-      "bytes": 84428,
-      "mtimeMs": 1795549935788,
-      "uploadedAt": "2026-11-30T09:24:22.910Z"
+      "sha256": "53df495333468e2ed4f611d564b1698a50ad9a3e1e6a94511f9ab70942ce8749",
+      "md5": "01038eb9a4d71fe40fbe344a3f6f1f36",
+      "bytes": 71468,
+      "mtimeMs": 1796541112653,
+      "uploadedAt": "2026-12-06T07:27:56.380Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_s2.mp3": {
-      "sha256": "b7cc66224134e2cd3deea34b18b88aad6b185e53e667d395045b05ad671220ec",
-      "md5": "f63e51ef073c2b149335d239254554e5",
-      "bytes": 91964,
-      "mtimeMs": 1795223721618,
-      "uploadedAt": "2026-11-30T09:24:22.918Z"
+      "sha256": "2486cacfa8b4b21cb1c77a94761fcae1cc6b4453431fe2dd58d219228cd1da5e",
+      "md5": "a0c6bfb1550c714b12a9f0b15e05c198",
+      "bytes": 56108,
+      "mtimeMs": 1796541113191,
+      "uploadedAt": "2026-12-06T07:27:56.367Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_s4.mp3": {
-      "sha256": "db47cbca59c572308156591db2bc73452306b5788dbbe320dc9ee33fa545b687",
-      "md5": "56b04453b20325a7f6e888ea1f4b1375",
-      "bytes": 86780,
-      "mtimeMs": 1795223728197,
-      "uploadedAt": "2026-11-30T09:24:22.923Z"
+      "sha256": "db62cfdcf68c3e4936e8eaf5f023520fe3a4cc8d4f151f692e7b23c1ad491707",
+      "md5": "7e19bd45397ab3d16245e64dbcaf3984",
+      "bytes": 52940,
+      "mtimeMs": 1796541114381,
+      "uploadedAt": "2026-12-06T07:27:56.424Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_takeaway.mp3": {
-      "sha256": "b10ce6d9f779e8f94c1600073d294707013fe7c9d52a9e62d1559e9c24c7a136",
-      "md5": "956995a21145007caebabef8f5471815",
-      "bytes": 72428,
-      "mtimeMs": 1795549936128,
-      "uploadedAt": "2026-11-30T09:24:22.933Z"
+      "sha256": "6c491d07233adff63c0825f8249ff13b2b5501784c4374815ad8310ed252d551",
+      "md5": "046bc7b52678b36913184ce11e3152c5",
+      "bytes": 66860,
+      "mtimeMs": 1796541116826,
+      "uploadedAt": "2026-12-06T07:27:56.465Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_s6.mp3": {
-      "sha256": "2b602661cfb08834bee260a624a9f0fa2a0a0f4290c97d12f1e5290c0ed92473",
-      "md5": "ebd689f9eab0501acecb79edaaeb4bae",
-      "bytes": 98300,
-      "mtimeMs": 1795223735187,
-      "uploadedAt": "2026-11-30T09:24:22.937Z"
+      "sha256": "a0d151971af11140ffc71526277679387555ff2b686b27ccaccbd5e9b237fde3",
+      "md5": "5568b71e5820e60e922a889757888e64",
+      "bytes": 56588,
+      "mtimeMs": 1796541115664,
+      "uploadedAt": "2026-12-06T07:27:56.426Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_s2.mp3": {
-      "sha256": "bfb62303381bdb163d3bc14b93a0e9ad298e4ed898a9e8322e623318b6973391",
-      "md5": "816a20900a793c8bcddbd6b513307d90",
-      "bytes": 94844,
-      "mtimeMs": 1795223739895,
-      "uploadedAt": "2026-11-30T09:24:22.943Z"
+      "sha256": "c9ac15e7f0223239302ca889361f971626f71a2beb469897ac4a1dbd4df873b6",
+      "md5": "a951dfdf3203857238da77d3c30f7088",
+      "bytes": 55148,
+      "mtimeMs": 1796541121099,
+      "uploadedAt": "2026-12-06T07:27:56.467Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_s1.mp3": {
-      "sha256": "1760d9a12e4090fb86b7f0660ebede4d6a0ebe0b83a22ca4ebc19a515d3bbb15",
-      "md5": "69951d46a4f8c4283512a45c4755bbde",
-      "bytes": 130412,
-      "mtimeMs": 1795223743372,
-      "uploadedAt": "2026-11-30T09:24:22.968Z"
+      "sha256": "dbd32bc4cfc08aab767b6b6d13131b60735e799f3e52b4403fbf18f7b15e346d",
+      "md5": "0243f3d9b85568a446c178ed5a3a13b7",
+      "bytes": 77132,
+      "mtimeMs": 1796541118277,
+      "uploadedAt": "2026-12-06T07:27:56.435Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_takeaway.mp3": {
-      "sha256": "85a08d271646b73c76e2bdc4387146f6a3808e3359bc4b9057d85983f1d64955",
-      "md5": "21fc4f8bc8e5a4b6074d98a48a9703b6",
-      "bytes": 107084,
-      "mtimeMs": 1795223762104,
-      "uploadedAt": "2026-11-30T09:24:22.975Z"
+      "sha256": "353c4294f1b0ba99f13f1e8ba97b73c45664743bd819c9717e8ab9636e874e09",
+      "md5": "a3973b329c9a9db18a75721b9f126ffb",
+      "bytes": 59468,
+      "mtimeMs": 1796541161556,
+      "uploadedAt": "2026-12-06T07:27:56.517Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_s5.mp3": {
-      "sha256": "ecb8548c6175863871aff7d9692675b78fafd40faa98328a7cf5db84df5468da",
-      "md5": "2fccaafa72107fc9c17b9fdb6810d99a",
-      "bytes": 93692,
-      "mtimeMs": 1795223726881,
-      "uploadedAt": "2026-11-30T09:24:22.987Z"
+      "sha256": "7edb8c70b14799bc2fa161ce95f8d0bac88ac8455e1057e9e4ba5bea160cd36a",
+      "md5": "2b735c68e172240ca073788dbcec55be",
+      "bytes": 52748,
+      "mtimeMs": 1796541115014,
+      "uploadedAt": "2026-12-06T07:27:56.421Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_s4.mp3": {
-      "sha256": "42c1aa8bfb9635ea3c1ef0dc046fe3f18330618679a5a7dc42a84f69ca4bad75",
-      "md5": "69e524d873abf940c107fb7ebb24dadd",
-      "bytes": 97580,
-      "mtimeMs": 1795223774761,
-      "uploadedAt": "2026-11-30T09:24:22.992Z"
+      "sha256": "baeae17bf43972068d6137d22dbcfa933d94d1ff074fd7edbbd900c97a75344f",
+      "md5": "00e32a5010c6c851adbf94d6740aba0a",
+      "bytes": 58316,
+      "mtimeMs": 1796541166226,
+      "uploadedAt": "2026-12-06T07:27:56.501Z"
     },
     "audio/visual_sheets/gcse_cold_war/l06_s3.mp3": {
-      "sha256": "97826aaece55cb36b7e93d5820c39a1b387dc762f01c4f0abe32f1b0861fc8a2",
-      "md5": "63fee6787987e76e213eef137d9756e7",
-      "bytes": 80444,
-      "mtimeMs": 1795223720013,
-      "uploadedAt": "2026-11-30T09:24:22.996Z"
+      "sha256": "c742281ffc098ffef35c1784b9c6ea7ad9a5c52dd87a31f5948785149edae57f",
+      "md5": "1d042ac652b2c04f61be0eb5b26355be",
+      "bytes": 43148,
+      "mtimeMs": 1796541113730,
+      "uploadedAt": "2026-12-06T07:27:56.369Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_s3.mp3": {
-      "sha256": "3e0b6f54bdbdde1d22a314a502ae764a55f37751a066921ef7796c1e494f79fa",
-      "md5": "51c3f0fbaa0b8da30f75a919f65daecf",
-      "bytes": 94844,
-      "mtimeMs": 1795223748533,
-      "uploadedAt": "2026-11-30T09:24:23.000Z"
+      "sha256": "dba2445a42043001177b1df6a00501c92be5202531eb2931b100677cdedd2c78",
+      "md5": "8c08950693afb3e39dd351d6508b2ac1",
+      "bytes": 55724,
+      "mtimeMs": 1796541124055,
+      "uploadedAt": "2026-12-06T07:27:56.459Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_s2.mp3": {
-      "sha256": "4ba52c5188ccbd33e9bb2e6f985951461ee379d574069fa3226ae97c1516b330",
-      "md5": "c038041cabbf5e0dfb38baadb3e5da03",
-      "bytes": 91820,
-      "mtimeMs": 1795223767706,
-      "uploadedAt": "2026-11-30T09:24:23.005Z"
+      "sha256": "1c8faefb2293abd1206d904d74a0f81723eff9b42acdd6f7506875e4671628cb",
+      "md5": "3176d8d2533e783ae9d155d791efb872",
+      "bytes": 48428,
+      "mtimeMs": 1796541164389,
+      "uploadedAt": "2026-12-06T07:27:56.539Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_s4.mp3": {
-      "sha256": "5b9deb0decf6151452a6ebb21f4c00b52dd9b201838020321ec59cf4b5ae1fc4",
-      "md5": "6096a0fc2d4429197f7964353b64dff7",
-      "bytes": 81884,
-      "mtimeMs": 1795223745900,
-      "uploadedAt": "2026-11-30T09:24:23.012Z"
+      "sha256": "1afbb9064b3fd03f1c3c6ddaf7c39a988bc05279bedad5719a394235e473f5a5",
+      "md5": "6aa114030431baa2dfcb9b23f66fbd20",
+      "bytes": 46508,
+      "mtimeMs": 1796541126358,
+      "uploadedAt": "2026-12-06T07:27:56.504Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_s6.mp3": {
-      "sha256": "feb771d9af4b3971987387017e9ad5a885de6411e5754067a24c382f10ae6be1",
-      "md5": "c3209345e7e0ab1cd118851346da39b0",
-      "bytes": 94124,
-      "mtimeMs": 1795223752991,
-      "uploadedAt": "2026-11-30T09:24:23.016Z"
+      "sha256": "212e362e0e629744fadd0c7874643571efb52464a0e52494e4d75c77148cdec0",
+      "md5": "0abaab338d17e3cf020cb95c1a05bce3",
+      "bytes": 63020,
+      "mtimeMs": 1796541131126,
+      "uploadedAt": "2026-12-06T07:27:56.476Z"
     },
     "audio/visual_sheets/gcse_cold_war/l07_s5.mp3": {
-      "sha256": "ba69d8065c5f90b9a8dd055f09ba08af9d4d7e2fe9d35b7f15ce5ec722d1cd0d",
-      "md5": "9e5243098326c633608c1ee7bd2562f4",
-      "bytes": 82172,
-      "mtimeMs": 1795223754682,
-      "uploadedAt": "2026-11-30T09:24:23.027Z"
+      "sha256": "6fdcba0698f186fd8f4019978593484f833ab3998a9dcc25bededaef789fcbfc",
+      "md5": "747f38d3e640042f8013a573707c5168",
+      "bytes": 46892,
+      "mtimeMs": 1796541127721,
+      "uploadedAt": "2026-12-06T07:27:56.455Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_s3.mp3": {
-      "sha256": "09293760a76d8f7fad78d4841d24efffa3c82ba5d864dc1d69e7e897946321ac",
-      "md5": "d8b20c06f53b464bf2d1ee78674d401b",
-      "bytes": 89084,
-      "mtimeMs": 1795223765595,
-      "uploadedAt": "2026-11-30T09:24:23.032Z"
+      "sha256": "56024b195504dceea9c7e976f3e876babed85790e3f5c223d2c4aa47b9a01fa8",
+      "md5": "9ed48efe3f9b5cf0d319e4cc9c70fa83",
+      "bytes": 49196,
+      "mtimeMs": 1796541165579,
+      "uploadedAt": "2026-12-06T07:27:56.510Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_s1.mp3": {
-      "sha256": "21130e2fb8396b6d4e13c46b7cdc74e7e28470230cb259e9e0a357ad7b4896bd",
-      "md5": "57e887448f8dd934ab493d66fe412ec1",
-      "bytes": 125084,
-      "mtimeMs": 1795223759774,
-      "uploadedAt": "2026-11-30T09:24:23.037Z"
+      "sha256": "607d065f1aeeee4c1e89135cc3f1d2376811aca8dafee135303335fc8ed7ee49",
+      "md5": "dbf05e68a0eab559879aaf6ad4f1d31e",
+      "bytes": 77420,
+      "mtimeMs": 1796541162849,
+      "uploadedAt": "2026-12-06T07:27:56.528Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_s5.mp3": {
-      "sha256": "628d0d301c5fb5301b9bc51fd74d87f02ae2a8d3a99fe5c4558fbed402f78159",
-      "md5": "ab07991fc62b5d79448de1de09be5a84",
-      "bytes": 65132,
-      "mtimeMs": 1795549936460,
-      "uploadedAt": "2026-11-30T09:24:23.044Z"
+      "sha256": "62d4f771409c4d836880294b002b07e7b8e2574f9847387411f0f8d43258b977",
+      "md5": "4fc6fb3ae73ad11b8345ad5948deb891",
+      "bytes": 49772,
+      "mtimeMs": 1796541166803,
+      "uploadedAt": "2026-12-06T07:27:56.571Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_takeaway.mp3": {
-      "sha256": "f465ef7ac7715c19eb51695c15ffb63568129634ed84d5e58cfa5a92ba458c16",
-      "md5": "419f3306e865f9fd96bed6e72102e3ea",
-      "bytes": 66188,
-      "mtimeMs": 1795549936791,
-      "uploadedAt": "2026-11-30T09:24:23.048Z"
+      "sha256": "a183daaefdf3fa0bc182f582dd3f2ffaa8ee370a3a56f235efdecfc69b467715",
+      "md5": "8fbd14557486801ce4fab40b35a8fde7",
+      "bytes": 71756,
+      "mtimeMs": 1796541168592,
+      "uploadedAt": "2026-12-06T07:27:56.595Z"
     },
     "audio/visual_sheets/gcse_cold_war/l08_s6.mp3": {
-      "sha256": "e0ba2c3284c78be9ed3aa4fe0ed07b7a8f46c81f11745be544bf6694a5c8069b",
-      "md5": "c91a40b0b69259e9e862e21ec0e618a3",
-      "bytes": 80444,
-      "mtimeMs": 1795223780249,
-      "uploadedAt": "2026-11-30T09:24:23.051Z"
+      "sha256": "0b92860fd1bb5080890b8f681384efbe56a2cc34196ebfe1e9091160d8a6c426",
+      "md5": "8fe35d12ebf6f9e2c427844fd3491df9",
+      "bytes": 52460,
+      "mtimeMs": 1796541167713,
+      "uploadedAt": "2026-12-06T07:27:56.566Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_s2.mp3": {
-      "sha256": "cfb2c745ac3d736acf3e7f1aadd1c468381b74231a0d26e14826e6e77245de35",
-      "md5": "e792082bda7e4d1fa15e0d2364ae6a2e",
-      "bytes": 100604,
-      "mtimeMs": 1795223785592,
-      "uploadedAt": "2026-11-30T09:24:23.056Z"
+      "sha256": "e3ad6e34eb7b87d15775ada281b3b019c39ad95deb2b8c403365ec633b698f4b",
+      "md5": "2eaab1a6292ad68d963389512054462a",
+      "bytes": 64556,
+      "mtimeMs": 1796541171155,
+      "uploadedAt": "2026-12-06T07:27:56.627Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_s1.mp3": {
-      "sha256": "c8292d79ea5671cb434af3d74164ee83dde3a53a663e71f1838b400c2f4e8dd0",
-      "md5": "c4f4d4d6dca8753916177304ee1327ac",
-      "bytes": 116300,
-      "mtimeMs": 1795223788103,
-      "uploadedAt": "2026-11-30T09:24:23.060Z"
+      "sha256": "830a279653a311b04312b7459f0c53f7c65f661755ab36078909596589008d17",
+      "md5": "b7d86a3f753f2fcf4cd371027cc7936f",
+      "bytes": 80780,
+      "mtimeMs": 1796541169391,
+      "uploadedAt": "2026-12-06T07:27:56.629Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_s4.mp3": {
-      "sha256": "fe6a58d63c7e82266eeea16cedb34ffc5914345c97748aad80889e8ec8a4367a",
-      "md5": "3836e938bdb9d3f5d21c0514ba4d6f8e",
-      "bytes": 115292,
-      "mtimeMs": 1795223791990,
-      "uploadedAt": "2026-11-30T09:24:23.064Z"
+      "sha256": "49c384640884b3d26d9ccc3559505a25d1260877ace2c4e3a8c60f7dd0a54195",
+      "md5": "1a5ba1681b1f5686d93e4ece01f5cb6c",
+      "bytes": 59276,
+      "mtimeMs": 1796541177665,
+      "uploadedAt": "2026-12-06T07:27:56.597Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_s6.mp3": {
-      "sha256": "cc2f0b5e7604509c7b2351512318f2b5e0f005757146ad2fe7091e56ebbba129",
-      "md5": "626e7ec2d0a54b8737c00087b3e3ef0e",
-      "bytes": 73820,
-      "mtimeMs": 1795223797974,
-      "uploadedAt": "2026-11-30T09:24:23.067Z"
+      "sha256": "b84944655d28250672b16423ee4cf9f9a27cd05d7662fce80e3d21d2b0218fdb",
+      "md5": "5f2eb41aa27177effd9f0ad79470b373",
+      "bytes": 52076,
+      "mtimeMs": 1796541180886,
+      "uploadedAt": "2026-12-06T07:27:56.606Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_s3.mp3": {
-      "sha256": "d96fd3cabf533467d21f1219e4dce22476b28b00e7f790088bbcf6727735a066",
-      "md5": "6ab7e243b5dc5e808197dab29fb93500",
-      "bytes": 94412,
-      "mtimeMs": 1795223794437,
-      "uploadedAt": "2026-11-30T09:24:23.078Z"
+      "sha256": "eaa95fa1ca34dee6c4c98408a534720c92d2919add2d800f5a3758afc5619611",
+      "md5": "aca66f2f8e272c639361074a567f3c67",
+      "bytes": 54188,
+      "mtimeMs": 1796541175483,
+      "uploadedAt": "2026-12-06T07:27:56.592Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_takeaway.mp3": {
-      "sha256": "e4784ebce19007b4e4a23730c8cb2ff559e7006f14f438e934618c7c5b516324",
-      "md5": "d047c6976a469f53ff6bed9116d0c58e",
-      "bytes": 89372,
-      "mtimeMs": 1795223806712,
-      "uploadedAt": "2026-11-30T09:24:23.083Z"
+      "sha256": "106cb56a0117433b5ba34eb5a7b0f1bda878325456b04c1d224437d5f6118824",
+      "md5": "05b9ae3d10aa7e07e6aae9125c7e9b20",
+      "bytes": 62156,
+      "mtimeMs": 1796541183802,
+      "uploadedAt": "2026-12-06T07:27:56.663Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_s2.mp3": {
-      "sha256": "6dcd02f5a7d51f5d1c345ce6aa527be35cc889ebd1db583aa1aa1c2dfede898b",
-      "md5": "4fd15e02649129e888ea43d5de1bf297",
-      "bytes": 91100,
-      "mtimeMs": 1795223813462,
-      "uploadedAt": "2026-11-30T09:24:23.086Z"
+      "sha256": "91c7f0b279a5005818c38c073af5ec38638b553a4b5aebe55d410fc915199c8f",
+      "md5": "c4eb0def9b7d9cbad50fd42e280da508",
+      "bytes": 55340,
+      "mtimeMs": 1796541207161,
+      "uploadedAt": "2026-12-06T07:27:56.696Z"
     },
     "audio/visual_sheets/gcse_cold_war/l09_s5.mp3": {
-      "sha256": "b354f5c1bec1d4346a0718347456a724887e8c4fc1f1bc79471ba00c8ef7b22b",
-      "md5": "71d95498a0a53281570d752cb06d1b7e",
-      "bytes": 105644,
-      "mtimeMs": 1795223801217,
-      "uploadedAt": "2026-11-30T09:24:23.094Z"
+      "sha256": "9d2f2d3325e5609fd1d4c5182487e66357e2b391df2eb517234259806737e7a4",
+      "md5": "24cf73759dfcc2ca390cb82440af00d1",
+      "bytes": 52556,
+      "mtimeMs": 1796541179323,
+      "uploadedAt": "2026-12-06T07:27:56.657Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_s1.mp3": {
-      "sha256": "7a4fe48c57495987cad21aa62e5184d9dafe43a0e28876dea4658a33f3fe22e6",
-      "md5": "eace76224c78ecdab7a73d430d2720de",
-      "bytes": 139484,
-      "mtimeMs": 1795223805507,
-      "uploadedAt": "2026-11-30T09:24:23.098Z"
+      "sha256": "b650643653c95d634d25fac2b0f2ba0c9a244ff86ae7eece7fb958b39dcea3a2",
+      "md5": "867d661d8d52ef0cf9a0454afca0342c",
+      "bytes": 96140,
+      "mtimeMs": 1796541205765,
+      "uploadedAt": "2026-12-06T07:27:56.661Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_s5.mp3": {
-      "sha256": "2eeb9a6dfd0630da73f48059889161f2c1fbc5f3c386682b58fd090b367c30a1",
-      "md5": "503fcc2b55db85111bc13956416d9413",
-      "bytes": 97580,
-      "mtimeMs": 1795223817744,
-      "uploadedAt": "2026-11-30T09:24:23.135Z"
+      "sha256": "ee1ddd23a0fd29ca83f113598388e4ef77bb27f857d676bafa83b8f5ec122bd2",
+      "md5": "f0ccbdf28365636b7feddfe0c5b89825",
+      "bytes": 57356,
+      "mtimeMs": 1796541212873,
+      "uploadedAt": "2026-12-06T07:27:56.703Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_s3.mp3": {
-      "sha256": "e7a2a46caeb9b1908c6f4d916499d11668db5c1f70cbe124ecf34657b9d9e019",
-      "md5": "f0251a8ed0153f804a9b1f9589363d65",
-      "bytes": 90092,
-      "mtimeMs": 1795223811059,
-      "uploadedAt": "2026-11-30T09:24:23.151Z"
+      "sha256": "b15fddbf042bb6a3ae214726397cfe50fd77e291f1fcf153d6a94f36b7bd0e74",
+      "md5": "672dd3227ff29c3cb268620c7a0a51b0",
+      "bytes": 51308,
+      "mtimeMs": 1796541208315,
+      "uploadedAt": "2026-12-06T07:27:56.659Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_takeaway.mp3": {
-      "sha256": "d02d45d380230a5b117225a76be831337cc95e4402cca41d4e60c3583faf70aa",
-      "md5": "4e6cedd5b98c5e702cc205e1d76cbeee",
-      "bytes": 114140,
-      "mtimeMs": 1795223824699,
-      "uploadedAt": "2026-11-30T09:24:23.157Z"
+      "sha256": "117d2ff4f9ca39cf5c479c658557a8708efee29e95cd49a2b11511dd0988f52d",
+      "md5": "cacf9b2a1c195bf109cc1829d22e8335",
+      "bytes": 71468,
+      "mtimeMs": 1796541214961,
+      "uploadedAt": "2026-12-06T07:27:56.705Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_s2.mp3": {
-      "sha256": "7071d51ff44342dfd269a62ebfdf593ce177d16ac08e05e73051c8ae4f24254e",
-      "md5": "fbbbdbc6c76260789da3451012f539d4",
-      "bytes": 81020,
-      "mtimeMs": 1795223830493,
-      "uploadedAt": "2026-11-30T09:24:23.161Z"
+      "sha256": "e947ac424c49dd1fd477f0610f6ea4cf123011e249f04baa50323f9d33ac9dc2",
+      "md5": "b8e32f05c0e560c8b81453c167845031",
+      "bytes": 51788,
+      "mtimeMs": 1796541219445,
+      "uploadedAt": "2026-12-06T07:27:56.793Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_s6.mp3": {
-      "sha256": "332223e9be6385600531139429ed54dff2638aa9a8d4cdccb8f0cc3da4930488",
-      "md5": "c42a6664a55e8aa6a3f38cccd9c1a089",
-      "bytes": 82460,
-      "mtimeMs": 1795223826198,
-      "uploadedAt": "2026-11-30T09:24:23.165Z"
+      "sha256": "61e0dd7634ec8a97527145ccde2105ebb5b05d9d72d796edccd835b014da01c7",
+      "md5": "1e61e45ccc0d17929993c5b389fd15c4",
+      "bytes": 51020,
+      "mtimeMs": 1796541213823,
+      "uploadedAt": "2026-12-06T07:27:56.698Z"
     },
     "audio/visual_sheets/gcse_cold_war/l10_s4.mp3": {
-      "sha256": "836383804024343ab3d7c4929d05043957c763b67ff908dee2ca46db7f893851",
-      "md5": "9c3c8a991e4c12c059e312a30d691e6b",
-      "bytes": 106652,
-      "mtimeMs": 1795223820240,
-      "uploadedAt": "2026-11-30T09:24:23.169Z"
+      "sha256": "97a8895ef221fb2e10053ff483f67d47d4da05f84e696e59bbc5ee46f93c97e2",
+      "md5": "4a9d846bcc2b363741b5faafec473ce2",
+      "bytes": 53900,
+      "mtimeMs": 1796541210555,
+      "uploadedAt": "2026-12-06T07:27:56.668Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_s1.mp3": {
-      "sha256": "6eb9daa07c5a93aef0843e51afc07a5e4240edba5aeeac0f90a1a8e7a59e2891",
-      "md5": "6c890b094bb5808519b3610582e1a820",
-      "bytes": 120764,
-      "mtimeMs": 1795223834244,
-      "uploadedAt": "2026-11-30T09:24:23.176Z"
+      "sha256": "69555fb56455487c8d796a4324b66b8e99d68c5c2750f0b3e1bc4691eb2b1bc6",
+      "md5": "9cb3dc23fc2eae9fcd2a7034297606a9",
+      "bytes": 79916,
+      "mtimeMs": 1796541216249,
+      "uploadedAt": "2026-12-06T07:27:56.709Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_s5.mp3": {
-      "sha256": "ec723d0e48f6bb53d81373179cbc3cb5d1758cfeabd62eaa63492bb5ae86c26b",
-      "md5": "ee441e7dd49e27b015707a0a97bc3754",
-      "bytes": 85484,
-      "mtimeMs": 1795223845695,
-      "uploadedAt": "2026-11-30T09:24:23.183Z"
+      "sha256": "61d71a1d84640d8d0eb3ac96153327c07c639042b5b2cff934a60f440588432c",
+      "md5": "d7f977224806c7d13ba7533f8caf2501",
+      "bytes": 58508,
+      "mtimeMs": 1796541225349,
+      "uploadedAt": "2026-12-06T07:27:56.814Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_s4.mp3": {
-      "sha256": "1686a39d614659c308e8854b9d344ef3e20b2109457116bab08da9f919569bfd",
-      "md5": "28ebadc527de7383e8b78a85784b05bf",
-      "bytes": 86492,
-      "mtimeMs": 1795223864289,
-      "uploadedAt": "2026-11-30T09:24:23.187Z"
+      "sha256": "7dc8e86262064482c4c4109a3b141f144383c7f81ee48811a52ee933c9c725be",
+      "md5": "0d012b5fee3511f5905433dc381a302a",
+      "bytes": 57164,
+      "mtimeMs": 1796541224346,
+      "uploadedAt": "2026-12-06T07:27:56.742Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_s6.mp3": {
-      "sha256": "5bd0b5a3795f26d006070f9ed9ca95705a8b77c39e2f5dae9dc807af6e892686",
-      "md5": "3701ffaa8ea9e39b27e403afea824286",
-      "bytes": 110540,
-      "mtimeMs": 1795223868081,
-      "uploadedAt": "2026-11-30T09:24:23.192Z"
+      "sha256": "db877abccd709d26591ed5364e1d4f537f473e49b4b0d35a120023ea200aede2",
+      "md5": "8e20a93aba0e269cfaf2c1f3dcb83d3e",
+      "bytes": 62348,
+      "mtimeMs": 1796541227644,
+      "uploadedAt": "2026-12-06T07:27:56.758Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_s1.mp3": {
-      "sha256": "a2b1ae25503246168a3eac80927bf69e6116f14aca7988cb3a0d7c888897704f",
-      "md5": "33e0fb8caba0ef567317d02b69e5e9a6",
-      "bytes": 85772,
-      "mtimeMs": 1795549937128,
-      "uploadedAt": "2026-11-30T09:24:23.196Z"
+      "sha256": "70d400aa6238a3c02359b742923fdf6018a893355b368b4ad00eca8cc68e760b",
+      "md5": "ad2015ce453cadd0f46840317d33a98c",
+      "bytes": 78668,
+      "mtimeMs": 1796541231147,
+      "uploadedAt": "2026-12-06T07:27:56.797Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_takeaway.mp3": {
-      "sha256": "7c0b8814bb10989909e5c328a2f0238d7e0437ea40585f7548b2ff7d0f6f90d1",
-      "md5": "37b2333e1b98ffc57f07d5813af1b5d9",
-      "bytes": 111260,
-      "mtimeMs": 1795223853196,
-      "uploadedAt": "2026-11-30T09:24:23.200Z"
+      "sha256": "1b1d6d83f09a11c1c826ccafaca2d9445b4686b942915afe8a8dbf7df9ace25e",
+      "md5": "657a572f69a1f6b418edd92e4b44d056",
+      "bytes": 68108,
+      "mtimeMs": 1796541229399,
+      "uploadedAt": "2026-12-06T07:27:56.808Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_takeaway.mp3": {
-      "sha256": "d09a0a15af26b0a68dafb5376105727733d4caa51e04fcf2968528a7b7628b55",
-      "md5": "9add3ca1156956f4b4152ac52c8e1cd7",
-      "bytes": 74348,
-      "mtimeMs": 1795549937439,
-      "uploadedAt": "2026-11-30T09:24:23.204Z"
+      "sha256": "d307f38654f04a96cb8e2e89da04d4bd5d3ebff1459667341bc431170f4d9f1a",
+      "md5": "3f2ba05dad7d825013fe71093ba02ba2",
+      "bytes": 68492,
+      "mtimeMs": 1796541243647,
+      "uploadedAt": "2026-12-06T07:27:56.843Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_s4.mp3": {
-      "sha256": "43d6e24d6a229007e28fd5c9d0e5847a14dc27064180659e270d720a75e58f98",
-      "md5": "03eae7ae9c0bdba9de4b40b63ff171ce",
-      "bytes": 87500,
-      "mtimeMs": 1795223865028,
-      "uploadedAt": "2026-11-30T09:24:23.208Z"
+      "sha256": "d91d3449fc4cd6ca297a0f1e08b5f31f0c3ddb1eea486a65a3086ca50cfd36fd",
+      "md5": "b640b7f00226a97b21a2a16388eace89",
+      "bytes": 51788,
+      "mtimeMs": 1796541239881,
+      "uploadedAt": "2026-12-06T07:27:56.837Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_s2.mp3": {
-      "sha256": "2a382f6576472dbc94bb8d6fc3e792e9670ed800961cafae2d92d7e82f41267f",
-      "md5": "25652b670275e82120bbae1ce937d192",
-      "bytes": 105644,
-      "mtimeMs": 1795223859474,
-      "uploadedAt": "2026-11-30T09:24:23.215Z"
+      "sha256": "01862d6bcccd4ce4a7c3c6c61a4b12ea13afe3e80f41be378efe22baf7599823",
+      "md5": "03ae934d8cf5bc23eb0026515c255b41",
+      "bytes": 57068,
+      "mtimeMs": 1796541236931,
+      "uploadedAt": "2026-12-06T07:27:56.829Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_s6.mp3": {
-      "sha256": "74f0b18c3be6d9364a1e409eedc4e5de88b57c18a407957992d3ebc651bf882e",
-      "md5": "d4226f6be5a331f6ff5c389975749632",
-      "bytes": 94700,
-      "mtimeMs": 1795223872359,
-      "uploadedAt": "2026-11-30T09:24:23.222Z"
+      "sha256": "a9206e266b5505f1efe9698541bca096d3d3e01038de09430099a7513663a6f6",
+      "md5": "62bf056339da50adf86ebbe8176a12c1",
+      "bytes": 48428,
+      "mtimeMs": 1796541242358,
+      "uploadedAt": "2026-12-06T07:27:56.949Z"
     },
     "audio/visual_sheets/gcse_cold_war/l11_s3.mp3": {
-      "sha256": "97757c6852d5bb879365df5177e51f44a9eb64bd0685941bd0ffbcf5e59097e2",
-      "md5": "0e6698d7211733640822d87dd45a94b9",
-      "bytes": 81884,
-      "mtimeMs": 1795223838962,
-      "uploadedAt": "2026-11-30T09:24:23.227Z"
+      "sha256": "92d616a5e3c33e89c215da1687fc181192980b08051196ec1dc6a53f8fb580c6",
+      "md5": "69fbbc33374fa6be60b3781c151bfba7",
+      "bytes": 59180,
+      "mtimeMs": 1796541222928,
+      "uploadedAt": "2026-12-06T07:27:56.796Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_s5.mp3": {
-      "sha256": "ff4d0467e6cff83ca4112f2b3aff71d9b5997ddb98717450351aa03e12d4ded1",
-      "md5": "898f848de2e9f86feb7516a1580dfc9c",
-      "bytes": 80300,
-      "mtimeMs": 1795223886999,
-      "uploadedAt": "2026-11-30T09:24:23.232Z"
+      "sha256": "e869280ffec41d5884b8b81082b0396eb1dd9b069921ae72deb7e5b31a8ff2ea",
+      "md5": "2dbbf26e49a3f3bf756bdc4d60ad0402",
+      "bytes": 55436,
+      "mtimeMs": 1796541241227,
+      "uploadedAt": "2026-12-06T07:27:56.857Z"
     },
     "audio/visual_sheets/great_war_part2/l01_s3.mp3": {
       "sha256": "56199de61506c2dfac3394794a96cf97babbb79de4e900c1351dc278d21200ab",
@@ -41262,11 +41262,11 @@
       "uploadedAt": "2026-11-30T09:24:23.238Z"
     },
     "audio/visual_sheets/gcse_cold_war/l12_s3.mp3": {
-      "sha256": "aed0a4f38a59c4bfee0d3c64872aaad65f11d51ca2756f791739dc653e1cdbc0",
-      "md5": "6124862f7ec200d58cb11b15f33b19e1",
-      "bytes": 70364,
-      "mtimeMs": 1795223880360,
-      "uploadedAt": "2026-11-30T09:24:23.248Z"
+      "sha256": "29bb1a895b63ccfc125c94bbd004f9571d25feae1a7b74479f5d08e93dba3a98",
+      "md5": "45e579c16d4ae8987ce0785a0077d6d8",
+      "bytes": 48524,
+      "mtimeMs": 1796541238599,
+      "uploadedAt": "2026-12-06T07:27:56.799Z"
     },
     "audio/visual_sheets/great_war_part2/l01_s2.mp3": {
       "sha256": "5dd54404c522b38801af224e8753b37727cdcf3f242438adb93c29f0aa78f796",
@@ -49333,11 +49333,11 @@
       "uploadedAt": "2026-11-30T09:24:31.293Z"
     },
     "audio/visual_sheets/usa/l01_s1.mp3": {
-      "sha256": "0cc667755faddcf9b8bbd9b96309b21bee4dd43dfb924ac0175aa03cb7b0fed8",
-      "md5": "ff23b7b5b7d3efe7f52970fa08a4edb7",
-      "bytes": 92492,
-      "mtimeMs": 1795124134099,
-      "uploadedAt": "2026-11-30T09:24:31.297Z"
+      "sha256": "0768a0b404cd16d49973c89478e31fdc9b82cddb7c41bdd649e820bf10057741",
+      "md5": "4397e9772913944503e2e4838aba9786",
+      "bytes": 92300,
+      "mtimeMs": 1796542354934,
+      "uploadedAt": "2026-12-06T07:32:36.517Z"
     },
     "audio/visual_sheets/usa/l01_takeaway.mp3": {
       "sha256": "e8a2575b2ef04368eca58f6557138f318459a474da5fdf53679ab7a630065fa9",
@@ -49473,11 +49473,11 @@
       "uploadedAt": "2026-11-30T09:24:31.428Z"
     },
     "audio/visual_sheets/usa/l04_takeaway.mp3": {
-      "sha256": "56bbdb6bdedb11598cd9657d194959359c04f28c3cbfee13a1155f853a0cd39d",
-      "md5": "f7cbe874928503a90cf5c3da69af6100",
-      "bytes": 77612,
-      "mtimeMs": 1795130745969,
-      "uploadedAt": "2026-11-30T09:24:31.432Z"
+      "sha256": "8fd54654033577a2ce8ba1c68f61fdd2cb4dcb23d6ced951435a2c965cb30b1b",
+      "md5": "71581ea93a6c1444c5bb42813909d368",
+      "bytes": 85868,
+      "mtimeMs": 1796542338419,
+      "uploadedAt": "2026-12-06T07:32:36.853Z"
     },
     "audio/visual_sheets/usa/l04_s4.mp3": {
       "sha256": "fb1a8419af512bd82d544286cf0ec8653b714f8b5e03dc680c00d3a109021b3d",
@@ -49487,11 +49487,11 @@
       "uploadedAt": "2026-11-30T09:24:31.436Z"
     },
     "audio/visual_sheets/usa/l04_s3.mp3": {
-      "sha256": "9296940d886a8db3c84be360022b7fef99a3096e2a5e5daf62fd29f78b66e221",
-      "md5": "378d640e0dde0a1bca1b55f28ee15d82",
-      "bytes": 92300,
-      "mtimeMs": 1795124120721,
-      "uploadedAt": "2026-11-30T09:24:31.440Z"
+      "sha256": "17a1662d8fe68491b2c757137567053d9f668cd8368079b7f532f8407952c449",
+      "md5": "386ffee8cdab5aec5ebc2b82a01ac940",
+      "bytes": 80300,
+      "mtimeMs": 1796542337145,
+      "uploadedAt": "2026-12-06T07:32:36.489Z"
     },
     "audio/visual_sheets/usa/l04_s6.mp3": {
       "sha256": "625cc34b45f88c41b89e0f86a251f6e6494de61106092fbf4990c7a502cc6796",
@@ -49501,18 +49501,18 @@
       "uploadedAt": "2026-11-30T09:24:31.444Z"
     },
     "audio/visual_sheets/usa/l05_s3.mp3": {
-      "sha256": "457d9668c114a6180fbe4345a554a1dfab85bc732daca97481d21a5536ce07bd",
-      "md5": "cbd37973bf5b215b880b63148d9d8bbc",
-      "bytes": 94508,
-      "mtimeMs": 1795124123034,
-      "uploadedAt": "2026-11-30T09:24:31.446Z"
+      "sha256": "b4c4462b7bdf301f053d43cb936045f93a9e1725df00fed1960fd4c16dcb7e96",
+      "md5": "413e40b84e95edb7360c2de1fd471600",
+      "bytes": 84236,
+      "mtimeMs": 1796542341048,
+      "uploadedAt": "2026-12-06T07:32:36.734Z"
     },
     "audio/visual_sheets/usa/l05_s5.mp3": {
-      "sha256": "4ec174e8b30784762c35d661f01efad5fe83afa0233932bb470f2def0d94dc7c",
-      "md5": "114b7ebaef9943f30c9660a10c8c8514",
-      "bytes": 92300,
-      "mtimeMs": 1795124123786,
-      "uploadedAt": "2026-11-30T09:24:31.449Z"
+      "sha256": "2a34e7deb8d41685c36cc2d9c478354f97c17d1edd9e9625a23b029956fb976c",
+      "md5": "e2989f9668737397e21dcdd1e922a624",
+      "bytes": 84428,
+      "mtimeMs": 1796542341932,
+      "uploadedAt": "2026-12-06T07:32:36.718Z"
     },
     "audio/visual_sheets/usa/l05_s4.mp3": {
       "sha256": "4880ea95b6432a10361a9d52423fa6b23e663d1426b6db5ed05917192ff92745",
@@ -49536,11 +49536,11 @@
       "uploadedAt": "2026-11-30T09:24:31.462Z"
     },
     "audio/visual_sheets/usa/l05_takeaway.mp3": {
-      "sha256": "eab9b2f5617566453bd2a195d92f7727cf773e1fa0de83ade0b839c8b0c0e441",
-      "md5": "2565583d2904846b3a620b3b863bc3fa",
-      "bytes": 77420,
-      "mtimeMs": 1795130762900,
-      "uploadedAt": "2026-11-30T09:24:31.492Z"
+      "sha256": "dd8296405a37030e9dc2799852fd1f06612899e0173cafdd5630be812506012e",
+      "md5": "08428f28cb49497ebc900ed2e6b30218",
+      "bytes": 66860,
+      "mtimeMs": 1796542343407,
+      "uploadedAt": "2026-12-06T07:32:36.699Z"
     },
     "audio/visual_sheets/usa/l06_s1.mp3": {
       "sha256": "1d258262c5bb0f818adb00d87dd304b3dd026dfdb1472de59d26f7666294064c",
@@ -49585,25 +49585,25 @@
       "uploadedAt": "2026-11-30T09:24:31.535Z"
     },
     "audio/visual_sheets/usa/l06_s5.mp3": {
-      "sha256": "c0e31111680772416a6fe0e77d1d61835fbf8790df56331336d227e67225883b",
-      "md5": "64832ff917a22062d22ade04ba064b23",
-      "bytes": 95660,
-      "mtimeMs": 1795124129858,
-      "uploadedAt": "2026-11-30T09:24:31.541Z"
+      "sha256": "8916845e23755c67d86720133c235ef3e2db670473966c503c0c3a9f8dcfaea5",
+      "md5": "28e11a05e72d9032cf6ca419c221b4a5",
+      "bytes": 88076,
+      "mtimeMs": 1796542344539,
+      "uploadedAt": "2026-12-06T07:32:36.718Z"
     },
     "audio/visual_sheets/usa/l05_s2.mp3": {
-      "sha256": "49f0974e3b08720d02e1fa703dc8ae090bd1ce107ef22e942910cc889ca8f985",
-      "md5": "c573f2d3551edb2f064c12d6de832d13",
-      "bytes": 89228,
-      "mtimeMs": 1795124122672,
-      "uploadedAt": "2026-11-30T09:24:31.544Z"
+      "sha256": "de5299ed2e43aa44f26b460f58b3fcead0271facf2a949fed038bb18bb352aad",
+      "md5": "afabbd812bef13993c5c061af5ae658d",
+      "bytes": 89036,
+      "mtimeMs": 1796542339984,
+      "uploadedAt": "2026-12-06T07:32:36.692Z"
     },
     "audio/visual_sheets/usa/l06_takeaway.mp3": {
-      "sha256": "2c3a27a7d3b52f15752e10fa0b63070d843106a967fd760c01c4fb68991729d2",
-      "md5": "2ccd333255faa4ff0a804724940b3f12",
-      "bytes": 88460,
-      "mtimeMs": 1795130771518,
-      "uploadedAt": "2026-11-30T09:24:31.548Z"
+      "sha256": "d2e57327ebf654b3d34d2cf6ec8fd424e5740a3f93eff89aa5d9a3366805f4c6",
+      "md5": "a3c0b128dd969022db807b8867b16069",
+      "bytes": 69644,
+      "mtimeMs": 1796542346237,
+      "uploadedAt": "2026-12-06T07:32:36.738Z"
     },
     "audio/visual_sheets/usa/l07_s3.mp3": {
       "sha256": "e460719e48ca21db8432e1e2868d03ba767b7d00e0757c6735cf8b33fc5d1af6",
@@ -49613,11 +49613,11 @@
       "uploadedAt": "2026-11-30T09:24:31.559Z"
     },
     "audio/visual_sheets/usa/l07_s5.mp3": {
-      "sha256": "1c10f11a8569d3bd1e770af3b64dee03b3f67075fea65d3dee77c53b40d297c0",
-      "md5": "5189f2d6d75e20cc0bbfc142ec5d343c",
-      "bytes": 86060,
-      "mtimeMs": 1795124132114,
-      "uploadedAt": "2026-11-30T09:24:31.563Z"
+      "sha256": "10a80fca4f38a18961670c16331ea03e098faf943ada1e4a8313c2635644aa80",
+      "md5": "58584b2d8fa3d1a75b9eb259450241a2",
+      "bytes": 85196,
+      "mtimeMs": 1796542348005,
+      "uploadedAt": "2026-12-06T07:32:36.657Z"
     },
     "audio/visual_sheets/usa/l07_s1.mp3": {
       "sha256": "24cc294cf1f4d5f2e11141db653e29a43bad05aaf696e9867d9dd018305c8984",
@@ -49641,18 +49641,18 @@
       "uploadedAt": "2026-11-30T09:24:31.582Z"
     },
     "audio/visual_sheets/usa/l08_s2.mp3": {
-      "sha256": "0f79ed0e221fa8a207e58f8f6673ab58eaefdcbc94af6bbca24889b30f53d831",
-      "md5": "472c9cc0866a8b71b2105ba9fd78d766",
-      "bytes": 87020,
-      "mtimeMs": 1795124133184,
-      "uploadedAt": "2026-11-30T09:24:31.585Z"
+      "sha256": "b74de5e6ec1a3713b3902683b81c7af44aa8661c12cbfab561fcda8ef21575d0",
+      "md5": "3de4bb25c527f8d1139b09b824cc737c",
+      "bytes": 82988,
+      "mtimeMs": 1796542350937,
+      "uploadedAt": "2026-12-06T07:32:36.760Z"
     },
     "audio/visual_sheets/usa/l07_takeaway.mp3": {
-      "sha256": "b42864a98cd0b44ece0ec505ed9e413fc51a0f9b70e979d45303cc558608869f",
-      "md5": "d6717d56c164c729614bb7836b78fa45",
-      "bytes": 75500,
-      "mtimeMs": 1795134525155,
-      "uploadedAt": "2026-11-30T09:24:31.592Z"
+      "sha256": "4ca084aedd82c2b4a980f891402de3f54a2bab2f817a3acf170db22f354d7098",
+      "md5": "84a304c1e02a367d6491aef98f474974",
+      "bytes": 68876,
+      "mtimeMs": 1796542349121,
+      "uploadedAt": "2026-12-06T07:32:36.712Z"
     },
     "audio/visual_sheets/usa/l07_s6.mp3": {
       "sha256": "9964a43a481964563344a4e4b9b1ea0be38fdd028fce271badc5f92eb40811af",
@@ -49662,11 +49662,11 @@
       "uploadedAt": "2026-11-30T09:24:31.596Z"
     },
     "audio/visual_sheets/usa/l08_s6.mp3": {
-      "sha256": "b5a7c24421bcbaf892c58351fba82c1d1bcba045940995e7091f82c002c6a5d0",
-      "md5": "5ab825baea299b6e07f8e296ae00d837",
-      "bytes": 90668,
-      "mtimeMs": 1795124085165,
-      "uploadedAt": "2026-11-30T09:24:31.600Z"
+      "sha256": "9add20fbc25525499c1ab503530654ec4cdf1dfcae9b7d2db4a386241a28481b",
+      "md5": "d5aed081a608e889876f844c95322f3a",
+      "bytes": 88364,
+      "mtimeMs": 1796542351888,
+      "uploadedAt": "2026-12-06T07:32:36.813Z"
     },
     "audio/visual_sheets/usa/l08_s3.mp3": {
       "sha256": "d2ff950f8c26ef2a64df0beddef45fc0b71bc311c6b392583e4a5db6bce1cdbc",
@@ -49676,25 +49676,25 @@
       "uploadedAt": "2026-11-30T09:24:31.604Z"
     },
     "audio/visual_sheets/usa/l07_s4.mp3": {
-      "sha256": "d5ddefcd1e1db21be9b4e44cd0e5c3a49457e438334333e4e5e61233e40ffbf1",
-      "md5": "1cc7bce5373f6ea3b2301119b00b3f81",
-      "bytes": 86828,
-      "mtimeMs": 1795134524188,
-      "uploadedAt": "2026-11-30T09:24:31.608Z"
+      "sha256": "263ec68b891cfdd03ba27ed1b2520f094ff6d508204aa2c1f399acfec74f8ed3",
+      "md5": "736ae0898e788978309129d5c803cada",
+      "bytes": 88940,
+      "mtimeMs": 1796542346904,
+      "uploadedAt": "2026-12-06T07:32:36.735Z"
     },
     "audio/visual_sheets/usa/l08_takeaway.mp3": {
-      "sha256": "b86d5b5daca2f9e87846daaf23adf03025d8f4dc87443a0f450d3f31dfa66620",
-      "md5": "5df0b808d0be91f462cc2056c18d551f",
-      "bytes": 88268,
-      "mtimeMs": 1795550663879,
-      "uploadedAt": "2026-11-30T09:24:31.625Z"
+      "sha256": "8674ca2b57b2976c8f3c5550ba577cc117487d445575b451ad0f37caab444149",
+      "md5": "fefc374874ce5b73d2280c2556316c19",
+      "bytes": 85484,
+      "mtimeMs": 1796542352566,
+      "uploadedAt": "2026-12-06T07:32:36.817Z"
     },
     "audio/visual_sheets/usa/l08_s1.mp3": {
-      "sha256": "0f94711655dabce7a340d097269bb5c7239261fda622a968269d12c53fd1e69b",
-      "md5": "aae7f94be7c2cc233e4e4b1f7d87fad3",
-      "bytes": 104012,
-      "mtimeMs": 1795124132842,
-      "uploadedAt": "2026-11-30T09:24:31.630Z"
+      "sha256": "acfdff63bec6a6b4d9eb480937068f726fc4cbb678c9fea8a568cd5f8f7f43d8",
+      "md5": "6a45d8fdf592ce07966e0b4cdd383c8b",
+      "bytes": 105932,
+      "mtimeMs": 1796542350073,
+      "uploadedAt": "2026-12-06T07:32:36.712Z"
     },
     "audio/visual_sheets/usa/l09_s2.mp3": {
       "sha256": "af3b6f5b65c773803f74b76bda5dfe6e1ac23f5b714af5125157d5cb655ed8ad",
@@ -50537,11 +50537,11 @@
       "uploadedAt": "2026-12-06T00:31:08.798Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s3.mp3": {
-      "sha256": "0d5793fb7ecc16a14ce98c09822c65fec2a0a31bbcd5fc691b042fb48376aeb5",
-      "md5": "1c1b4d6abb2ff3343210d1d2a4975cdf",
-      "bytes": 85388,
-      "mtimeMs": 1795123847394,
-      "uploadedAt": "2026-11-30T09:24:32.435Z"
+      "sha256": "c96d8810fe5728cddd8c1900fb80f447ce10bc984021badf52374d63bcca3e4c",
+      "md5": "96d1bc56e07799dcb675c4b825968f00",
+      "bytes": 72812,
+      "mtimeMs": 1796541674182,
+      "uploadedAt": "2026-12-06T07:27:56.872Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s1.mp3": {
       "sha256": "3a60d5809abc6ccbc14fc4e2303d62e5778b0bbd4ac62d6200832676efef50bc",
@@ -50551,18 +50551,18 @@
       "uploadedAt": "2026-11-30T09:24:32.443Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s6.mp3": {
-      "sha256": "7c5b271380b6a56e25e9120835c64c7acf780eddc7b67a63134acf998ed77e2a",
-      "md5": "06a1afd9dd781e608ac4b1142a2e4a5e",
-      "bytes": 68588,
-      "mtimeMs": 1795123848454,
-      "uploadedAt": "2026-11-30T09:24:32.453Z"
+      "sha256": "db7b28ace7fc83875f2cbd580026445d99b8fae3ba3f147749a73a063f2eb715",
+      "md5": "71e418b224e1adb6f09ff7d4c5dfe094",
+      "bytes": 69068,
+      "mtimeMs": 1796541675684,
+      "uploadedAt": "2026-12-06T07:27:56.909Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s2.mp3": {
-      "sha256": "918664624e2c2eea556791168477c38da45f031d1934db1bd146e29fa3016290",
-      "md5": "251f8edafde93c2094a9df3ffa132da2",
-      "bytes": 66092,
-      "mtimeMs": 1795550355472,
-      "uploadedAt": "2026-11-30T09:24:32.467Z"
+      "sha256": "e8e992fa6982808b60660e17d0ce4e54fdeafa683615c6dbe6eee6ad5056027b",
+      "md5": "43d1aee2b3ed4023f743b3fe48f29f55",
+      "bytes": 77228,
+      "mtimeMs": 1796541673695,
+      "uploadedAt": "2026-12-06T07:27:56.854Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_takeaway.mp3": {
       "sha256": "9bedd5a9cfd6a94c5a6a669291715a8a4be9092fb4284ee06e3e20b157116ffd",
@@ -50572,424 +50572,424 @@
       "uploadedAt": "2026-11-30T09:24:32.470Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s4.mp3": {
-      "sha256": "89c68fc72f8cfaca774959bea63c73b7989082bdf705a88f886d2c04e34e1c2f",
-      "md5": "73b2af94d5c46443a018d174ca815759",
-      "bytes": 87308,
-      "mtimeMs": 1795123847772,
-      "uploadedAt": "2026-11-30T09:24:32.474Z"
+      "sha256": "c8fd2e3f4c62fca4d9622f7a46745fef6682ca946b441e78698efcd5ebdb0952",
+      "md5": "c749e0a65c74b50a41a805415efc0b36",
+      "bytes": 70700,
+      "mtimeMs": 1796541674650,
+      "uploadedAt": "2026-12-06T07:27:56.845Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_s1.mp3": {
-      "sha256": "1e26307176d5019bb4531557f5fa451c55fa7297df134631948be58c0015f939",
-      "md5": "7865b4ce178421799aa1c53262daab4b",
-      "bytes": 81548,
-      "mtimeMs": 1795123848786,
-      "uploadedAt": "2026-11-30T09:24:32.487Z"
+      "sha256": "b7d712037f391d067a0e6e86613f4a20c16978bc77354ba1a509906585ae2d30",
+      "md5": "fbc55376f2de351f6373f2a4b908f89d",
+      "bytes": 77996,
+      "mtimeMs": 1796541676191,
+      "uploadedAt": "2026-12-06T07:27:56.927Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_s2.mp3": {
-      "sha256": "7dcf401963afa6a57654f8c300c325216de088913912442d0d4cab16c4c90100",
-      "md5": "b012d302cf769c1688ab7d6b70b5c267",
-      "bytes": 78188,
-      "mtimeMs": 1795550356397,
-      "uploadedAt": "2026-11-30T09:24:32.498Z"
+      "sha256": "38d7f1f049f45d6b94f83918865615171b94c659fc9c2ffc12ea4e37a8d180fa",
+      "md5": "940f581b8b263000b5a38557ed2fdf78",
+      "bytes": 67052,
+      "mtimeMs": 1796541676647,
+      "uploadedAt": "2026-12-06T07:27:56.977Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_s3.mp3": {
-      "sha256": "9479fefb7997f916724472b7b4e63d6d5a18649a6b525079d067d8d5e5456b34",
-      "md5": "4fd380ee52202e8c7759f6322f72a809",
-      "bytes": 71660,
-      "mtimeMs": 1795123849479,
-      "uploadedAt": "2026-11-30T09:24:32.501Z"
+      "sha256": "a36dce644081602ee9edc443ad30300337b9c19d2ed81db01d90387d1426acee",
+      "md5": "7f99b1e8924a964b007c9eea28059259",
+      "bytes": 62636,
+      "mtimeMs": 1796541677029,
+      "uploadedAt": "2026-12-06T07:27:56.964Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s5.mp3": {
-      "sha256": "13f93eb43ed920321379c4ab6986bca177005af4d612a472a9bad1928c63faf8",
-      "md5": "7c0534495afd31b9818fce70d1ae6d44",
-      "bytes": 70988,
-      "mtimeMs": 1795550355885,
-      "uploadedAt": "2026-11-30T09:24:32.504Z"
+      "sha256": "9d9febd6ebae2ab0476b9aa1a936cab3e647b0300e6928ac536bee853119a2a8",
+      "md5": "75917388d8f5a60812d62a7fb9feb547",
+      "bytes": 76748,
+      "mtimeMs": 1796541675178,
+      "uploadedAt": "2026-12-06T07:27:56.893Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_s4.mp3": {
-      "sha256": "8e121c2c25d908602158f890c239ed9d230c27fe8129af4cb88e2885341278f6",
-      "md5": "105ef4aa469b15ad63e180323d3a4c2e",
-      "bytes": 74540,
-      "mtimeMs": 1795123849821,
-      "uploadedAt": "2026-11-30T09:24:32.507Z"
+      "sha256": "61512f0529319dba3ca597ae2b702bb8d1d3bb8bacdfa2ad057f5bf4e888b0e4",
+      "md5": "b22496a7f2b49e3c2628121e4ff24084",
+      "bytes": 71084,
+      "mtimeMs": 1796541677454,
+      "uploadedAt": "2026-12-06T07:27:56.937Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_s5.mp3": {
-      "sha256": "86a04a0aff68246f1f0d6845b0842288c017250d405cfb7448ffc2962e53cae0",
-      "md5": "9f1417d271effdad91d919ac9db9a1e0",
-      "bytes": 83372,
-      "mtimeMs": 1795123850169,
-      "uploadedAt": "2026-11-30T09:24:32.511Z"
+      "sha256": "4bf811c8042ce53719da45926d70f9793a4a296afe9cbe40cabf797aa5f81c9b",
+      "md5": "cafd0a2501288d14f06e7b7d4b8ea095",
+      "bytes": 64940,
+      "mtimeMs": 1796541677880,
+      "uploadedAt": "2026-12-06T07:27:56.940Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_s6.mp3": {
-      "sha256": "14b7e4f658803ae87468b9dbea39c2ee9217eeaa85b1524d721c461b25daddf1",
-      "md5": "3afd05db6baf453e4ff4e1ea90e99a45",
-      "bytes": 74348,
-      "mtimeMs": 1795123850492,
-      "uploadedAt": "2026-11-30T09:24:32.519Z"
+      "sha256": "16992f0142c6a5c96124c8e7c18f219ebde6f31d7cdd05d2e47e13e4a6e7fcee",
+      "md5": "3da9a4b1e9974be8b3dec789ba60a01c",
+      "bytes": 69164,
+      "mtimeMs": 1796541678346,
+      "uploadedAt": "2026-12-06T07:27:56.970Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_s4.mp3": {
-      "sha256": "749f030a0a829e5a90722847c46b26d397d19026c991df2f65e2ffd83ad74341",
-      "md5": "28ed08dff7cfeace4ec6206483687f4b",
-      "bytes": 75500,
-      "mtimeMs": 1795550357248,
-      "uploadedAt": "2026-11-30T09:24:32.523Z"
+      "sha256": "db0062befc7aad6f81140bc01bd897273a1a9ac6b17c47f6c9ff23428b9ab653",
+      "md5": "e5540700bf395994ca3c1fb29fc0958b",
+      "bytes": 77228,
+      "mtimeMs": 1796541621819,
+      "uploadedAt": "2026-12-06T07:27:57.008Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l05_takeaway.mp3": {
-      "sha256": "d0a1b4e48cd87bf65aa4b9790945165415d8b00e862182d3b3fecfd8afadca53",
-      "md5": "44429ec924c7da5e47c1214e83f3a77d",
-      "bytes": 83948,
-      "mtimeMs": 1795550356833,
-      "uploadedAt": "2026-11-30T09:24:32.525Z"
+      "sha256": "31f5ae3dc0a83cc8665bb18cc92c20e62a08c6028ec3c47fb4d3d9fd1b1267cb",
+      "md5": "21f08eba1043800dff0cfe79e53b5f1f",
+      "bytes": 95372,
+      "mtimeMs": 1796541678933,
+      "uploadedAt": "2026-12-06T07:27:56.974Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_s1.mp3": {
-      "sha256": "9201eee4d619dc83ec5bf323cacc4fc74c9a0479595755171c9f95c9b14603dc",
-      "md5": "82f46d6328c98cbe29a4c15a29392dbb",
-      "bytes": 87692,
-      "mtimeMs": 1795123828999,
-      "uploadedAt": "2026-11-30T09:24:32.528Z"
+      "sha256": "09b7c9abfa7d843ddf269cdf81683eb84e92c47b38a977b402c7eb1137c74363",
+      "md5": "a0390a77c649678890b207e6368f47b2",
+      "bytes": 87308,
+      "mtimeMs": 1796541679483,
+      "uploadedAt": "2026-12-06T07:27:56.994Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_s6.mp3": {
-      "sha256": "5993f6ddea5134820f8d46a016085fe8338ffc1c59c2cd2464f12f14e4fdd740",
-      "md5": "50d74b5a61dc912b6df3bf9e6dd56df8",
-      "bytes": 69932,
-      "mtimeMs": 1795123830926,
-      "uploadedAt": "2026-11-30T09:24:32.541Z"
+      "sha256": "9090cf5edd620993475084755c02a355ca550d62d976282a9b1bce98bfd75821",
+      "md5": "e130b7623a18eb0d74b4b795d6a88ce4",
+      "bytes": 74252,
+      "mtimeMs": 1796541629267,
+      "uploadedAt": "2026-12-06T07:27:57.004Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_s2.mp3": {
-      "sha256": "eaadc09b2d25009d1e70a291e457922c7c8b65e69142ffaa140d247e942b6c3c",
-      "md5": "9796dd10999c75393086b3c9787766fa",
-      "bytes": 76652,
-      "mtimeMs": 1795123829371,
-      "uploadedAt": "2026-11-30T09:24:32.544Z"
+      "sha256": "e5d6976c83b9376771c0a99a62e1e47aa5ac3b84c0b5b04218a27589ba10613c",
+      "md5": "07871e40d76dfa52febb71b1fbd29986",
+      "bytes": 66668,
+      "mtimeMs": 1796541680199,
+      "uploadedAt": "2026-12-06T07:27:56.999Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_s2.mp3": {
-      "sha256": "44902089c3d5d297f4bf5dcc896a823289c3967f2fffc9a4a016b284a6f88916",
-      "md5": "8aff4ff206cb2a5ee1b7f8e7fbb371f3",
-      "bytes": 72812,
-      "mtimeMs": 1795550357693,
-      "uploadedAt": "2026-11-30T09:24:32.546Z"
+      "sha256": "a71b44dc97f8b0f1b00945bd148cc922d908187471dffba1fda751f303c5e631",
+      "md5": "a4c9b7696f3d60c1b49c810a7b2d9043",
+      "bytes": 68684,
+      "mtimeMs": 1796541635647,
+      "uploadedAt": "2026-12-06T07:27:57.081Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_s3.mp3": {
-      "sha256": "7c694810f7e0ff5fa6b5bdadea5eca81db75db1c4c365f9dd3195e4aaf4be277",
-      "md5": "0f9c1cbd4eb61770dd71bb53433cb40c",
-      "bytes": 81068,
-      "mtimeMs": 1795123832154,
-      "uploadedAt": "2026-11-30T09:24:32.549Z"
+      "sha256": "21117b63a13ac2711acfde1b0e2d6add85ec1cc925603671ba3ba62dcf9380ba",
+      "md5": "6fb8d641dd0052d347fabf1478d7d6df",
+      "bytes": 72236,
+      "mtimeMs": 1796541636350,
+      "uploadedAt": "2026-12-06T07:27:57.058Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_s5.mp3": {
-      "sha256": "6b01403530bf79b63acdcc9599fbb77fd3ab3ff67f01cf4c51142c1daa1723d7",
-      "md5": "8707f2ccf63e4b546df72422da209d20",
-      "bytes": 91820,
-      "mtimeMs": 1795123830590,
-      "uploadedAt": "2026-11-30T09:24:32.564Z"
+      "sha256": "19dc0aadcb8e5043a7a9763ee74967029d8b348db6ba65b9ddac73c2efdbf456",
+      "md5": "9b548cced658df4641529c0067fb9b74",
+      "bytes": 81068,
+      "mtimeMs": 1796541622841,
+      "uploadedAt": "2026-12-06T07:27:57.103Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_takeaway.mp3": {
-      "sha256": "ebbf09dec400bea5c3a131f912a9b60330dcec7c3a25889f7db39893c785bcd9",
-      "md5": "6f8120d8df6df11683b601fda6ccf315",
-      "bytes": 79532,
-      "mtimeMs": 1795130203047,
-      "uploadedAt": "2026-11-30T09:24:32.575Z"
+      "sha256": "97967fb9ac7e12aa89aee37f4b333235045e8779529f3a32dc7fad515bfc691a",
+      "md5": "e570b4c2816b14ceda8380a551a9e327",
+      "bytes": 82988,
+      "mtimeMs": 1796541633234,
+      "uploadedAt": "2026-12-06T07:27:57.045Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l06_s3.mp3": {
-      "sha256": "662c8673ab188e4b8de991fd11ca71bede6f2d71ccc62600b09b804665dd3c01",
-      "md5": "b39a014ce75ec47654a5b354a3bb8a5c",
-      "bytes": 80108,
-      "mtimeMs": 1795123829752,
-      "uploadedAt": "2026-11-30T09:24:32.578Z"
+      "sha256": "799055b45c34f90a7ecddc5cd9d11c975c3df5bc0d11ed5e2f86a46c7dfc6adf",
+      "md5": "cf7bc05893374c3cb9c62392ba0caf2d",
+      "bytes": 69260,
+      "mtimeMs": 1796541680632,
+      "uploadedAt": "2026-12-06T07:27:56.992Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_s6.mp3": {
-      "sha256": "2ff85dee175cdacc59c183e5ec3e6b28499fdc0646f47c6b2402b6c4aecfccc5",
-      "md5": "755739a56e8f1281657787af9bc78952",
-      "bytes": 68588,
-      "mtimeMs": 1795123833235,
-      "uploadedAt": "2026-11-30T09:24:32.581Z"
+      "sha256": "1052e8971b40e6d28a485935a2e42851183722d2347056294c23314e5f9fe3c6",
+      "md5": "f3dabee36bb970c69c64acd33658b839",
+      "bytes": 73388,
+      "mtimeMs": 1796541638634,
+      "uploadedAt": "2026-12-06T07:27:57.123Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_s4.mp3": {
-      "sha256": "27a0e9a9b1ff2409c904cf9ff8e2dfd3edd10380e2b2658e517ba6fda542c30d",
-      "md5": "58bc367c57cd174649b07b859bcdacdc",
-      "bytes": 60812,
-      "mtimeMs": 1795550358095,
-      "uploadedAt": "2026-11-30T09:24:32.594Z"
+      "sha256": "efc3ea9f4f4c2210f85c334f46879cf95ad8e3c89ee5e09865231d54e39e9c09",
+      "md5": "c356f12f54d598d7be9432324440848e",
+      "bytes": 69164,
+      "mtimeMs": 1796541637034,
+      "uploadedAt": "2026-12-06T07:27:57.085Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_takeaway.mp3": {
-      "sha256": "89fd81c3b90e50d84a7f7f94437addcc9b9db502930c3a5283568fb567381d53",
-      "md5": "7c751b7e00a7541f8cfcdf9fa6795d89",
-      "bytes": 74348,
-      "mtimeMs": 1795130203372,
-      "uploadedAt": "2026-11-30T09:24:32.597Z"
+      "sha256": "23663f3128bb2e416c61ca7df2a1e441f17bc05b6d50f26a2a37fffede963ff8",
+      "md5": "41d5f93bf679f885515516f3b37b8fe4",
+      "bytes": 87404,
+      "mtimeMs": 1796541639331,
+      "uploadedAt": "2026-12-06T07:27:57.162Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_s5.mp3": {
-      "sha256": "3c523d456bb939e0a5d3bff42929f23e86fd9a185eb0eb8cbc43e90205451863",
-      "md5": "8d8f754ff6fc6d87329dfa69a5e33ce2",
-      "bytes": 86060,
-      "mtimeMs": 1795123832881,
-      "uploadedAt": "2026-11-30T09:24:32.610Z"
+      "sha256": "8c82e30a8065967dc724aca2c8c26e48daf87a14ff02204853bd05d484260f24",
+      "md5": "8407880ca0d275c9aa432ef9c75a7669",
+      "bytes": 90188,
+      "mtimeMs": 1796541637984,
+      "uploadedAt": "2026-12-06T07:27:57.138Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l07_s1.mp3": {
-      "sha256": "ee4a9799a86f5084af8a5e58bab267501d4ac25a841ea2f8b54affbcf7e8d9fa",
-      "md5": "d0fc2748e2b498c113a4853c860c334d",
-      "bytes": 89228,
-      "mtimeMs": 1795123831326,
-      "uploadedAt": "2026-11-30T09:24:32.624Z"
+      "sha256": "b52a2d3b4d174cdf494d77fbc3253e97189adeac6e0143843c38db4fc4584919",
+      "md5": "3a87a24fe807ddff09633b4d79a92bf9",
+      "bytes": 92492,
+      "mtimeMs": 1796541634474,
+      "uploadedAt": "2026-12-06T07:27:57.089Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_s3.mp3": {
-      "sha256": "344a3242d5a4209765074e9a9b733a3d5600194a8126ff2fa17de32ee6fb4c58",
-      "md5": "2642f7691dfae2cd5a9b0e41f6b39bfa",
-      "bytes": 73580,
-      "mtimeMs": 1795123834275,
-      "uploadedAt": "2026-11-30T09:24:32.627Z"
+      "sha256": "c72432db4668516ea556c4bc086f9e8255e06e7d8e4451c451adf418a19f9a50",
+      "md5": "0700f9c4188ddcc187a27d229d335679",
+      "bytes": 76556,
+      "mtimeMs": 1796541641898,
+      "uploadedAt": "2026-12-06T07:27:57.146Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_s2.mp3": {
-      "sha256": "cf8224504f3f199180678e07a6fc69bfe727355d342359b2550e70ce9572d3e3",
-      "md5": "ccd25bbbd127d098a9826aa2dbe274bf",
-      "bytes": 83660,
-      "mtimeMs": 1795123833912,
-      "uploadedAt": "2026-11-30T09:24:32.631Z"
+      "sha256": "368bb96c7b145cf3c726120ed59a17dde000b88b608050b2493b5cdf007d256d",
+      "md5": "3dd9a8043e1eff35aea99086a116aa88",
+      "bytes": 78668,
+      "mtimeMs": 1796541641118,
+      "uploadedAt": "2026-12-06T07:27:57.130Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_s4.mp3": {
-      "sha256": "265a26720b7ee9103a957450b3dc40e7eba94703a1014d4d8e2cfc6efcb8991a",
-      "md5": "5a7f72faee804b8d32a3db902b61e1fa",
-      "bytes": 67628,
-      "mtimeMs": 1795123837981,
-      "uploadedAt": "2026-11-30T09:24:32.642Z"
+      "sha256": "a60f37dd0242f94d48368953c2dd4ba60c22286d2ffba190797fe6d42b134a7a",
+      "md5": "9b59c1f7967a1deef91d35fd201e79c0",
+      "bytes": 65612,
+      "mtimeMs": 1796541642692,
+      "uploadedAt": "2026-12-06T07:27:57.155Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_takeaway.mp3": {
-      "sha256": "0419028085d78177aa37f97bbd504ee5be40ff7624adf989e859c65ef89cc0ee",
-      "md5": "8c738937ce2a3a41a81ec04914edeaf3",
-      "bytes": 82220,
-      "mtimeMs": 1795130204147,
-      "uploadedAt": "2026-11-30T09:24:32.647Z"
+      "sha256": "583b95c39c2e5da2a93e178c9ec09bc2be804fb06476a291a91ddac2ade3cbcc",
+      "md5": "dd631a9467e40a66e7a7f209ab89b5f0",
+      "bytes": 82316,
+      "mtimeMs": 1796541665524,
+      "uploadedAt": "2026-12-06T07:27:57.150Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_s1.mp3": {
-      "sha256": "8f75b0c2534c36d02bfb8b23a480c8b6245eeafce0cfd5c7138c493ddc5e3cf9",
-      "md5": "4c57a0e2082ab4ad9325b5711db0fac9",
-      "bytes": 72140,
-      "mtimeMs": 1795123839142,
-      "uploadedAt": "2026-11-30T09:24:32.650Z"
+      "sha256": "0b6dc9d8f2165418c17fb3673b93866a1abb59f02d2602aa559818ab807437ce",
+      "md5": "65081f42432efecf98b3e80a0787be5a",
+      "bytes": 69260,
+      "mtimeMs": 1796541666018,
+      "uploadedAt": "2026-12-06T07:27:57.175Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_s5.mp3": {
-      "sha256": "70c020a4080c935557d568ec33306a14fa419226d1effb1674e354c4de56c83c",
-      "md5": "efb2327c1be0d92bc2f3aefb7139aa83",
-      "bytes": 65708,
-      "mtimeMs": 1795550366105,
-      "uploadedAt": "2026-11-30T09:24:32.661Z"
+      "sha256": "37f3ad8c2c9c8d4ed5516a7ce80db8dfc36b083accbc61989af5cb3a42fd985c",
+      "md5": "1c4bac057595dcd9b9ebf0c747c1d346",
+      "bytes": 73004,
+      "mtimeMs": 1796541668066,
+      "uploadedAt": "2026-12-06T07:27:57.240Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_s6.mp3": {
-      "sha256": "134c47901c948c5a9990ac040b4c78550b35bbee03971923f3f4786829175282",
-      "md5": "a5faa1dbd2c466cc12d817f3329e4c47",
-      "bytes": 78092,
-      "mtimeMs": 1795123838774,
-      "uploadedAt": "2026-11-30T09:24:32.665Z"
+      "sha256": "c715b97fa7b5a457e04b8e9fa8c6692d83abda01a3f71966375d07cad19f0e39",
+      "md5": "94f274ca1aeb6b7e9b5d72c1ab8cb55c",
+      "bytes": 69836,
+      "mtimeMs": 1796541665044,
+      "uploadedAt": "2026-12-06T07:27:57.172Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_s5.mp3": {
-      "sha256": "6933c3f29bfb41b0d21ad26928846e8dbb6660809cd256037966b1c6593090d0",
-      "md5": "368877662439bc1e71c51a427a9dc6e0",
-      "bytes": 87020,
-      "mtimeMs": 1795130203805,
-      "uploadedAt": "2026-11-30T09:24:32.671Z"
+      "sha256": "5d97e25f6a086c5bd3480118273cb1fcbf94583bd7a6c71fbcdfb9258299d723",
+      "md5": "5d2ede73d59394c33de59df7ba445e6f",
+      "bytes": 80684,
+      "mtimeMs": 1796541664482,
+      "uploadedAt": "2026-12-06T07:27:57.140Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_s2.mp3": {
-      "sha256": "752547c4365b0fd1b37b62a6d6a23e3b543fe1fc805c876337f61eec0103a172",
-      "md5": "eae586b5819afdfbef76ec520e19c361",
-      "bytes": 72332,
-      "mtimeMs": 1795550365705,
-      "uploadedAt": "2026-11-30T09:24:32.673Z"
+      "sha256": "2787dcaae00bc671d2236cdf68220eecb1e553e1c041bc82eac7d6dffc22da24",
+      "md5": "4b875f956d2ae23bde88d8dd25816aeb",
+      "bytes": 73676,
+      "mtimeMs": 1796541666465,
+      "uploadedAt": "2026-12-06T07:27:57.193Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_s4.mp3": {
-      "sha256": "3890ccf9776d1583cb43bbf784b337caa5fb7106f36cb7428bb2d3c3e3cf54e6",
-      "md5": "564d4b0e3e25b2411a5512bf10aeb527",
-      "bytes": 91052,
-      "mtimeMs": 1795130204582,
-      "uploadedAt": "2026-11-30T09:24:32.685Z"
+      "sha256": "e7e03e04096a3f69a43e18bd8666f9238bd29fea679903f950a98c8aa3fd3691",
+      "md5": "d92b9df7082fcc545877ea9c51e3de80",
+      "bytes": 95564,
+      "mtimeMs": 1796541667536,
+      "uploadedAt": "2026-12-06T07:27:57.237Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_s3.mp3": {
-      "sha256": "f9b6eedd23e7d805ce0ac0298458adf7cba6d46ee16726a7fc82885d82a6486e",
-      "md5": "5c81512aa7cbcfbf6af1cace11f94464",
-      "bytes": 95372,
-      "mtimeMs": 1795123839954,
-      "uploadedAt": "2026-11-30T09:24:32.688Z"
+      "sha256": "6b3326d1b9072100267ebe6d112200797d2660c35175a7cffb61be10c21cf714",
+      "md5": "d42601670be7fcf28d324bcdae6a1325",
+      "bytes": 99116,
+      "mtimeMs": 1796541666999,
+      "uploadedAt": "2026-12-06T07:27:57.242Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_s1.mp3": {
-      "sha256": "5c6eec08317d80faa1e52d6d78ec99a00f574efa0ff9462efc6dd85e84702fbf",
-      "md5": "c9d612be7c67e345f93c1888156a1715",
-      "bytes": 83372,
-      "mtimeMs": 1795550358522,
-      "uploadedAt": "2026-11-30T09:24:32.691Z"
+      "sha256": "0b3f3b5066e33ac52b3097606dfbda065497cf95df094f449e8705547e27a277",
+      "md5": "6db7cf8985f3528a064bc4f12b107c67",
+      "bytes": 77420,
+      "mtimeMs": 1796541640151,
+      "uploadedAt": "2026-12-06T07:27:57.108Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_s1.mp3": {
-      "sha256": "c336b987f3dae775bbb1d2319194b0b8e8805d710ac49fe549fcd3fb19a14516",
-      "md5": "50f55be321e1805fa706b37cbf5dcb42",
-      "bytes": 81740,
-      "mtimeMs": 1795123841462,
-      "uploadedAt": "2026-11-30T09:24:32.694Z"
+      "sha256": "cfd5844f455d7be4c48cafa6b1f5566a64923053d2552c4b1331506c622179e9",
+      "md5": "ff7817eff72a76ad9a776305dba15075",
+      "bytes": 75212,
+      "mtimeMs": 1796541670214,
+      "uploadedAt": "2026-12-06T07:27:57.244Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_takeaway.mp3": {
-      "sha256": "df7a2947ebf50ee7d5350a92155a888baca94dff6b3b0f0019d4d87100515d9c",
-      "md5": "fbe417603266d58c9773ef1ad5914957",
-      "bytes": 71564,
-      "mtimeMs": 1795115369906,
-      "uploadedAt": "2026-11-30T09:24:32.703Z"
+      "sha256": "9cc326fdcca18d24be669d7f10b026881a35f4743975d85ab19be2a68dda11bc",
+      "md5": "a17f7a84f24b2ae7887531ca88da1a63",
+      "bytes": 90956,
+      "mtimeMs": 1796541669683,
+      "uploadedAt": "2026-12-06T07:27:57.309Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_s4.mp3": {
-      "sha256": "efb2aefc8e09fb93a6ea0593e5d302340b0457c5ba5a4ee36d08e851fd974239",
-      "md5": "52d9e54c37e50583fc59ebd346aeb2a1",
-      "bytes": 76172,
-      "mtimeMs": 1795123842555,
-      "uploadedAt": "2026-11-30T09:24:32.710Z"
+      "sha256": "f87cd86954a989c9d3bf26fc45a72efb514ddcbcbf6452331539945149d5b3fd",
+      "md5": "f7b0e8f4a295349190474899ebc49c12",
+      "bytes": 72236,
+      "mtimeMs": 1796541671717,
+      "uploadedAt": "2026-12-06T07:27:57.296Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_s2.mp3": {
-      "sha256": "22856451bd502b03433416e96dc86d77991a78f42163387af3935ae62d9da71b",
-      "md5": "ad70b71a3651dc68fa60b13603448242",
-      "bytes": 78668,
-      "mtimeMs": 1795123841868,
-      "uploadedAt": "2026-11-30T09:24:32.713Z"
+      "sha256": "2f74a4a511f0ad033ba747950bfd55491883342b0b50ce95d1599fa7f83bc8ba",
+      "md5": "a7d6d01b5e5b77d783a544794c2155ac",
+      "bytes": 68684,
+      "mtimeMs": 1796541670710,
+      "uploadedAt": "2026-12-06T07:27:57.274Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l09_s6.mp3": {
-      "sha256": "7e9c61b05366bca162837e53d1d8982858c1a551bc76eaf2c06d6757d04586dc",
-      "md5": "20d53ac32b5e04f1449d810969f87607",
-      "bytes": 70220,
-      "mtimeMs": 1795123841103,
-      "uploadedAt": "2026-11-30T09:24:32.716Z"
+      "sha256": "b45a0f541a8adccae3a3b872f2ef5957822018c918f589edfa941766cd503ae4",
+      "md5": "662b85fb254373960ad39f654b88ee9f",
+      "bytes": 66764,
+      "mtimeMs": 1796541668899,
+      "uploadedAt": "2026-12-06T07:27:57.360Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_s3.mp3": {
-      "sha256": "60f1e7b6984277fa5073fb210bd5257f5d61c1d21d9c12ec5f72cde31da3d784",
-      "md5": "8341ee277077c38e2a616759ae2edbed",
-      "bytes": 64172,
-      "mtimeMs": 1795550366595,
-      "uploadedAt": "2026-11-30T09:24:32.719Z"
+      "sha256": "e040d010fed8ce43ed032adf09f8f894946be43a58b535360c15d855c94ed90b",
+      "md5": "82e67decde5a4e435947dff25afd4a39",
+      "bytes": 65708,
+      "mtimeMs": 1796541671197,
+      "uploadedAt": "2026-12-06T07:27:57.271Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_s5.mp3": {
-      "sha256": "73e994d9e5bbc70e226d74787cd8c5ee397ddf4b117db828d4b68fcae96f05bc",
-      "md5": "e3ccd336d794a5a651122abe8376d137",
-      "bytes": 78668,
-      "mtimeMs": 1795123842944,
-      "uploadedAt": "2026-11-30T09:24:32.726Z"
+      "sha256": "529dbfb9f35d93869a632ca28db97cf4ec9cfd8087e00d058622c42d0a4729da",
+      "md5": "701d2a033aa7e63b4d2a162f1d1d3f3f",
+      "bytes": 71948,
+      "mtimeMs": 1796541672280,
+      "uploadedAt": "2026-12-06T07:27:57.303Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_takeaway.mp3": {
-      "sha256": "c07df3712243cac80d2ca8aa2abb2543edbf2db123441b995eaa9fdaafacec99",
-      "md5": "1d014472669cfd86005ad0f1868477ca",
-      "bytes": 69644,
-      "mtimeMs": 1795115371528,
-      "uploadedAt": "2026-11-30T09:24:32.734Z"
+      "sha256": "b21767d5539cc5ff22303287202a5ca31c240abf1d2b13f6ef37546b635fd639",
+      "md5": "c81f54c6b1ac48d041eca707c36a46da",
+      "bytes": 68108,
+      "mtimeMs": 1796541649275,
+      "uploadedAt": "2026-12-06T07:27:57.298Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l10_s6.mp3": {
-      "sha256": "8b1dfd19fc11ebb33c8cd8b0dfbd1890321a613092d9c8121ee68820a07b1637",
-      "md5": "6517b6099b8222eb37418263b2934c37",
-      "bytes": 80300,
-      "mtimeMs": 1795123843336,
-      "uploadedAt": "2026-11-30T09:24:32.755Z"
+      "sha256": "9c699d92fdaaaf9702d3437760ec4e76008f0fb4dfc570d1df0269a0376f09c1",
+      "md5": "3c75e3474ee63ddfeaffd42f28aec68b",
+      "bytes": 76364,
+      "mtimeMs": 1796541648149,
+      "uploadedAt": "2026-12-06T07:27:57.293Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_s2.mp3": {
-      "sha256": "dd3f7c788c69ae62b6ea62008934b969b800ebfb47541166c5f87b4e03ed6d30",
-      "md5": "7ec0f607add6bd96fdfb015ab96dea58",
-      "bytes": 95468,
-      "mtimeMs": 1795123955643,
-      "uploadedAt": "2026-11-30T09:24:32.758Z"
+      "sha256": "de61edfab934c45f48bc5f7c8b0bc861e0c8d8d215c4623d5d6df11f7c262ce4",
+      "md5": "d72ca3ea5ae3f9acef3c85bdcf2d22bd",
+      "bytes": 78860,
+      "mtimeMs": 1796541651134,
+      "uploadedAt": "2026-12-06T07:27:57.335Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_s4.mp3": {
-      "sha256": "45624d87d53f0d42e9a3f4e4951d17d054ed3ffe7a6dc55699e538a617738007",
-      "md5": "9b793175a3442a07f4dbfd12d080d0fd",
-      "bytes": 93452,
-      "mtimeMs": 1795123956606,
-      "uploadedAt": "2026-11-30T09:24:32.760Z"
+      "sha256": "6774a267239bcec27b39e9db4201549f1dc629adedf59088dc215a2c89e0712a",
+      "md5": "ad4ee7e919dc4e5c23f31496aa450774",
+      "bytes": 81068,
+      "mtimeMs": 1796541652691,
+      "uploadedAt": "2026-12-06T07:27:57.314Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_s3.mp3": {
-      "sha256": "ddaa5808af01f0bfe3d1ddc0d80d14d14e59bc4aee713f46f94a6fbb7d941f80",
-      "md5": "97d2b36f11a06a76f7d0e496b3a32411",
-      "bytes": 78860,
-      "mtimeMs": 1795123956119,
-      "uploadedAt": "2026-11-30T09:24:32.763Z"
+      "sha256": "587afa0085de3f0121754f108cc7357a367382db69b70233d623ea19fabadd36",
+      "md5": "69e2476b9f5c67de4c8dffe9a8d73527",
+      "bytes": 67436,
+      "mtimeMs": 1796541652078,
+      "uploadedAt": "2026-12-06T07:27:57.331Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_s1.mp3": {
-      "sha256": "e9e723eaa50b89f7a2110c48e71e0437f45dc40a7e06dad90432a48ae26971dc",
-      "md5": "79cf859ac2ef3d2b3cb074872865e0c5",
-      "bytes": 66668,
-      "mtimeMs": 1795550367005,
-      "uploadedAt": "2026-11-30T09:24:32.787Z"
+      "sha256": "7d182bd9540b445c712b8de817373606753daaa1b430aaad593cd817a3d909d6",
+      "md5": "28ad406bec96914b2f5ea9b6490df263",
+      "bytes": 66764,
+      "mtimeMs": 1796541650430,
+      "uploadedAt": "2026-12-06T07:27:57.329Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_s5.mp3": {
-      "sha256": "59301f1dd185fb6fb6ab85889d736631bc2ed0300e225259a4651b850cabbd7a",
-      "md5": "82da3ab19f4b857284f6471ce6f32c76",
-      "bytes": 68108,
-      "mtimeMs": 1795550367404,
-      "uploadedAt": "2026-11-30T09:24:32.790Z"
+      "sha256": "e6a24923be2d89d1b3a5cb18319e997b8782cbf210345a29a0202dd038aaf49d",
+      "md5": "826b0e30f878f5b629a24752a449825e",
+      "bytes": 66380,
+      "mtimeMs": 1796541653893,
+      "uploadedAt": "2026-12-06T07:27:57.394Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_s1.mp3": {
-      "sha256": "f3f95f5b1233fce250e67761cb22057a1a94333fc3ff4e3afee82adb49a2cd5b",
-      "md5": "666e7bd6725def2187a3b8adebd18c2d",
-      "bytes": 83948,
-      "mtimeMs": 1795134140117,
-      "uploadedAt": "2026-11-30T09:24:32.794Z"
+      "sha256": "adcb71f0aea1efd99e22f8517a505902a8759a1b060fe1f33236b718967a2c64",
+      "md5": "e3d295d407f50d1074460e53adcb2f01",
+      "bytes": 76076,
+      "mtimeMs": 1796541656616,
+      "uploadedAt": "2026-12-06T07:27:57.389Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_s4.mp3": {
-      "sha256": "de70b4401756376b09f417c79272f11a60f50fda9bea8c318405928c7b5df792",
-      "md5": "045b7179c799ee91736adff40378d78c",
-      "bytes": 77420,
-      "mtimeMs": 1795123959651,
-      "uploadedAt": "2026-11-30T09:24:32.802Z"
+      "sha256": "83b30bf2e8a8ae6670aaafc5cd112e2b8759e4b0adcbb248c64a4e0c6d64539f",
+      "md5": "00b3ca6e9235b1382b1b24c84ab2cc80",
+      "bytes": 74252,
+      "mtimeMs": 1796541661329,
+      "uploadedAt": "2026-12-06T07:27:57.448Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_s6.mp3": {
-      "sha256": "e12586874c372caccdcea4d0235333a516ef7005f540e92046b791457bb2e213",
-      "md5": "af7f039da6002d6efd4f1ab3a3eeaf56",
-      "bytes": 75980,
-      "mtimeMs": 1795123957673,
-      "uploadedAt": "2026-11-30T09:24:32.805Z"
+      "sha256": "0a4fc3482b863f04f6f2f9d6dbb3faaba8f0a6a043c538688a426c97374d775f",
+      "md5": "5f2afcc8d850f24f7002881647ecc7a5",
+      "bytes": 60620,
+      "mtimeMs": 1796541654696,
+      "uploadedAt": "2026-12-06T07:27:57.457Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_s3.mp3": {
-      "sha256": "b47f0facaac7ca65b3c1bb278d0182bc60fa152349997cd2d82966c9cabdb552",
-      "md5": "44dc3ed55cf4bba807cdde880377ed38",
-      "bytes": 79820,
-      "mtimeMs": 1795123959153,
-      "uploadedAt": "2026-11-30T09:24:32.808Z"
+      "sha256": "aa3e8ccfa7f60623a04c53062ba4768659d59b6de24510dbc40fdab6906209e0",
+      "md5": "8c2ab80ff8800342a38093e0253ecbaf",
+      "bytes": 72140,
+      "mtimeMs": 1796541658920,
+      "uploadedAt": "2026-12-06T07:27:57.418Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_s1.mp3": {
-      "sha256": "1ab69a724846da191439be98f138a157e212e1efde87cdbd780c62ac5321d1f4",
-      "md5": "1f62a9bf31bd9b3f06e2b45ec7aad3c5",
-      "bytes": 74732,
-      "mtimeMs": 1795550367816,
-      "uploadedAt": "2026-11-30T09:24:32.811Z"
+      "sha256": "fab3a5ceb3aedbe684fbd97da8f3749340bd38c71d901cead2ed26479e26a02d",
+      "md5": "29b2b7936b255030ffa70dab468551d2",
+      "bytes": 73580,
+      "mtimeMs": 1796541794344,
+      "uploadedAt": "2026-12-06T07:27:57.424Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_s5.mp3": {
-      "sha256": "fe943424923f6abe0cc751095ec537b285f9d1c9375526e11c90484812b8c4b5",
-      "md5": "cc723ce78d6fa506b96ccf0a6a03df87",
-      "bytes": 85868,
-      "mtimeMs": 1795134141061,
-      "uploadedAt": "2026-11-30T09:24:32.819Z"
+      "sha256": "b7bd99a1a3875afb2717f0a3dc808be5e53ae403a8d57278b811a1a190f66f39",
+      "md5": "6b8cfb60b11673d5817c69390c6da487",
+      "bytes": 78860,
+      "mtimeMs": 1796541662744,
+      "uploadedAt": "2026-12-06T07:27:57.436Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l11_takeaway.mp3": {
-      "sha256": "d318c68be798db57a277d23031aa8e09ac70cf4f144b055ed76c2c2e76e4a186",
-      "md5": "1e3659668ee1721e2861a5abc49eb3a7",
-      "bytes": 59756,
-      "mtimeMs": 1795115363746,
-      "uploadedAt": "2026-11-30T09:24:32.822Z"
+      "sha256": "849d27974af8d99652ff7dec8feb7ab1809d6058678be89f7a9f8fa8d7bf2c74",
+      "md5": "566a5be5ca30cf86d1cee4f2156e1bb8",
+      "bytes": 75788,
+      "mtimeMs": 1796541655645,
+      "uploadedAt": "2026-12-06T07:27:57.369Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_s2.mp3": {
-      "sha256": "87cdb05761bc0db83280acca30f37e63c05124ca0e6850ca8af9fa4d6b67c304",
-      "md5": "5538e79691e1a80e19a9265e211b17cd",
-      "bytes": 77900,
-      "mtimeMs": 1795134140578,
-      "uploadedAt": "2026-11-30T09:24:32.828Z"
+      "sha256": "95413b847a0f45a1f816dcced3b540235f97ab43066bee4dd60eadf40e60b788",
+      "md5": "fa0538203868e7b670e3c06d4922300f",
+      "bytes": 73964,
+      "mtimeMs": 1796541657922,
+      "uploadedAt": "2026-12-06T07:27:57.427Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_s3.mp3": {
-      "sha256": "88611f003bebc0efa22a1afe25c40a22dff3dfa50b911a414e5b0217439ae81e",
-      "md5": "781efee02a598fe128c0f0ba33c516e0",
-      "bytes": 82700,
-      "mtimeMs": 1795123962436,
-      "uploadedAt": "2026-11-30T09:24:32.868Z"
+      "sha256": "6866cffd00e445ce507e855c004638d0b79b2b9339d25bd2c9ba829428b2c654",
+      "md5": "898d2461d34c1e9e901ee4adc8b559d3",
+      "bytes": 72812,
+      "mtimeMs": 1796541795182,
+      "uploadedAt": "2026-12-06T07:27:57.507Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_s2.mp3": {
-      "sha256": "9af5968fd2658d08a7da9cd00f95f4ae52b4664515391a34de42b9c7688d147a",
-      "md5": "ca1424d6fbcba811cd8eaaf29edc17ad",
-      "bytes": 74060,
-      "mtimeMs": 1795550368234,
-      "uploadedAt": "2026-11-30T09:24:32.877Z"
+      "sha256": "cba4b211c6e5969fff6ab0f35a30c9b21c706215aa55ac4a0e1513125b12cd52",
+      "md5": "1711d778ce17412139218c0cb3153259",
+      "bytes": 75404,
+      "mtimeMs": 1796541797474,
+      "uploadedAt": "2026-12-06T07:27:57.520Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_s6.mp3": {
-      "sha256": "9e5ae5c2e53a50bcea12c03d86d384fb49ab2d3d94c8ecbaf9c1d123f1e703fc",
-      "md5": "1b885f33a830e5f39f38abf41fb29c76",
-      "bytes": 78860,
-      "mtimeMs": 1795123960891,
-      "uploadedAt": "2026-11-30T09:24:32.880Z"
+      "sha256": "79a50b95853113ea92da55aa74eb826c0841fbbd85b60c5a29cd13d86f203ae8",
+      "md5": "dc3d09ae3124189709610779a0d50b90",
+      "bytes": 71756,
+      "mtimeMs": 1796541663409,
+      "uploadedAt": "2026-12-06T07:27:57.509Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_takeaway.mp3": {
       "sha256": "9eed1c7a9a615be7c81603fed421522c3327417c4493ce10c6c342642d2b9493",
@@ -50999,46 +50999,46 @@
       "uploadedAt": "2026-11-30T09:24:32.889Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_s6.mp3": {
-      "sha256": "3c9f32457cae5984159f3457b2f9a84033d86ea806e46f367e9b340c2441681c",
-      "md5": "3d1f95a9c6a43f98eb1a81a2dbb49a81",
-      "bytes": 67532,
-      "mtimeMs": 1795123967333,
-      "uploadedAt": "2026-11-30T09:24:32.893Z"
+      "sha256": "5b44ddd19b0a764cfd294fe0fecb27519dc95b75a89741d206d55379d262e7a8",
+      "md5": "df4cba5aa43f400d4578310c9ed1d47c",
+      "bytes": 66188,
+      "mtimeMs": 1796541796590,
+      "uploadedAt": "2026-12-06T07:27:57.527Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_s4.mp3": {
-      "sha256": "483e7ec705ff397b2e9c2ef6ea3612afcd6e7cd8f1f4ae13fcb9c72a2e003af1",
-      "md5": "1fbe5e1e9df7d8b147ce16ff8b0fddc3",
-      "bytes": 87212,
-      "mtimeMs": 1795123966341,
-      "uploadedAt": "2026-11-30T09:24:32.901Z"
+      "sha256": "b7850ad6882066c344b57ab8a049d4fd9030fe7448b8094b0665c9dec7cc27b5",
+      "md5": "9971b665b3f34e883ab68a4ab2469ca6",
+      "bytes": 84140,
+      "mtimeMs": 1796541795673,
+      "uploadedAt": "2026-12-06T07:27:57.600Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_s4.mp3": {
-      "sha256": "55321b2b4547b50b15764f68f05cb9856df39f005d1ab3fb3b5f0e40e5081997",
-      "md5": "450db019e738ef82feac817bdeebd072",
-      "bytes": 68300,
-      "mtimeMs": 1795550368639,
-      "uploadedAt": "2026-11-30T09:24:32.905Z"
+      "sha256": "239fd39f75e36a668f7e4102de21d6286f99bde3da9ae79a8088ed0c5b076472",
+      "md5": "39439d30af4c8acc7ee62ff587350127",
+      "bytes": 70796,
+      "mtimeMs": 1796541798304,
+      "uploadedAt": "2026-12-06T07:27:57.541Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_s5.mp3": {
-      "sha256": "f9666d6f8c2560bdd3050bd425f78142de4c3bb75ff1e18fc296eae1d88552d9",
-      "md5": "edabdeb42984c7dffb25735c6537f91f",
-      "bytes": 63692,
-      "mtimeMs": 1795550369070,
-      "uploadedAt": "2026-11-30T09:24:32.906Z"
+      "sha256": "cdaa6b0b64d4938eed5c67bd2e3f3853f33fb69c0f0d106cbb17da7bf5cf4858",
+      "md5": "80d4799f5643e79dac96bdb80123a484",
+      "bytes": 69452,
+      "mtimeMs": 1796541798740,
+      "uploadedAt": "2026-12-06T07:27:57.560Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_s6.mp3": {
-      "sha256": "9694a77089bd92c002804f51b2ffa0e55e3a8447c5e456bf1a9f5c891f487993",
-      "md5": "f86e6beaf2712dc9603027d8b557e477",
-      "bytes": 81260,
-      "mtimeMs": 1795123970206,
-      "uploadedAt": "2026-11-30T09:24:32.906Z"
+      "sha256": "e2d593d0fe9a7b158c360471d5b2e04f46e9216c6276aec57c70a2678ce71026",
+      "md5": "70b9f0175215b2d170cc411fbe7c89f5",
+      "bytes": 73196,
+      "mtimeMs": 1796541799186,
+      "uploadedAt": "2026-12-06T07:27:57.604Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_s3.mp3": {
-      "sha256": "0ba9cce2a51af88f8d2860ba0ecddf9a4792051cd95c9bf08bdb2fefaa791581",
-      "md5": "5f3173f9c66e3809c7b76dbfdcbd6678",
-      "bytes": 86060,
-      "mtimeMs": 1795123968829,
-      "uploadedAt": "2026-11-30T09:24:32.908Z"
+      "sha256": "8e5b6f962ff5030153eb4bd4dc9411ac9b4fa11c66d6e1cd2369a0e299ef5cd0",
+      "md5": "967af8173fb65abc7a62f5a15600f48a",
+      "bytes": 81644,
+      "mtimeMs": 1796541797890,
+      "uploadedAt": "2026-12-06T07:27:57.562Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l12_takeaway.mp3": {
       "sha256": "d28f63360e327dc29ac9c34bde348e21c2a885ebea358881078c7cbc9eee7cc6",
@@ -51048,130 +51048,130 @@
       "uploadedAt": "2026-11-30T09:24:32.923Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_s2.mp3": {
-      "sha256": "fdadfb15bfacc7263f007f95210b7cf3f7b83fb05fe21bec97e2a419ca99baf8",
-      "md5": "019974dba710d22b718332ad3b100b6a",
-      "bytes": 78860,
-      "mtimeMs": 1795123961954,
-      "uploadedAt": "2026-11-30T09:24:32.934Z"
+      "sha256": "16cc69f7d73b61568df53efffa4b2b2d8c5c677d98962f6335c820a435bae709",
+      "md5": "1ee385582fcc89c305d030f661724a38",
+      "bytes": 68492,
+      "mtimeMs": 1796541794740,
+      "uploadedAt": "2026-12-06T07:27:57.432Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_s6.mp3": {
-      "sha256": "b95a6a274b6ea9573bb284765397b9ff3bc89e70a5b1d26cc2a66aa83c0beb10",
-      "md5": "9f2f9973e25d7cf9ddfa7258a9517f78",
-      "bytes": 79052,
-      "mtimeMs": 1795123973148,
-      "uploadedAt": "2026-11-30T09:24:32.936Z"
+      "sha256": "1159749c31da745e6c75dba5ad45069d19cbbf33e87ca612d4215a93309a4cef",
+      "md5": "662831f9f283d5af2fb9723f8bdb9e91",
+      "bytes": 67436,
+      "mtimeMs": 1796541813153,
+      "uploadedAt": "2026-12-06T07:27:57.632Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l13_s5.mp3": {
-      "sha256": "f168c034302a962e0df23e6a80f4c8296550ee3eff445899d50dd37accdf9bd6",
-      "md5": "0daa5ed883b34c59c69c698118279387",
-      "bytes": 83948,
-      "mtimeMs": 1795123966876,
-      "uploadedAt": "2026-11-30T09:24:32.947Z"
+      "sha256": "3ed49a9e6da28624715077899f0c3d5b2ae71fc23976d607a658b23cd5f7382a",
+      "md5": "16e9edafaff4b9c77ea7f57402a67179",
+      "bytes": 82028,
+      "mtimeMs": 1796541796200,
+      "uploadedAt": "2026-12-06T07:27:57.454Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_takeaway.mp3": {
-      "sha256": "8d50de6d37b210f2b5ce2e1f43e9c626a552156be11e2401f541dbc7a535bf1e",
-      "md5": "c01bc83054804478249e72100814b4b3",
-      "bytes": 85868,
-      "mtimeMs": 1795550369503,
-      "uploadedAt": "2026-11-30T09:24:32.953Z"
+      "sha256": "50460a5b4e204f0b64ed933fb537050bf065889b55d5cdfdb016e58a9b393187",
+      "md5": "c875dfb48e9d1810cadad580315bc8ba",
+      "bytes": 80300,
+      "mtimeMs": 1796541799658,
+      "uploadedAt": "2026-12-06T07:27:57.552Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_s4.mp3": {
-      "sha256": "8ab38eeaf73d3f885debfa45e6f47acd318f303932c0570fa6b5512de0e35908",
-      "md5": "77bc6429ac0df2de16c6bec8019080de",
-      "bytes": 69548,
-      "mtimeMs": 1795550369927,
-      "uploadedAt": "2026-11-30T09:24:32.953Z"
+      "sha256": "ffc6b2210fa4fa3446f7b6a82519606580de7b2a3017df61e38dff73aafe72d5",
+      "md5": "5331136bf491a8ee17cbe0bfd2e7fa4a",
+      "bytes": 73292,
+      "mtimeMs": 1796541812000,
+      "uploadedAt": "2026-12-06T07:27:57.620Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_s3.mp3": {
-      "sha256": "48cad68a202ef66b589ddf55798c25becf65e0a67d3dcd5946334056eac58bcd",
-      "md5": "37164c9dd760a22379b69f77954ab340",
-      "bytes": 87788,
-      "mtimeMs": 1795123971687,
-      "uploadedAt": "2026-11-30T09:24:32.957Z"
+      "sha256": "952ea3f5bd9285b9d1106e5ff4ad25bdacf315dea921c249823cc60f60d349dd",
+      "md5": "dbe95ddb021e8a10e0cd5b18474446d3",
+      "bytes": 85772,
+      "mtimeMs": 1796541811580,
+      "uploadedAt": "2026-12-06T07:27:57.649Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_s1.mp3": {
-      "sha256": "b3fce0dbffb2bb2139e85b8dcfdb07df4e98e2b1540d26e5edf9a9d408688d5e",
-      "md5": "99d186da1af072559775d2e5a4ebc889",
-      "bytes": 88460,
-      "mtimeMs": 1795130205675,
-      "uploadedAt": "2026-11-30T09:24:32.960Z"
+      "sha256": "a56509570a029998bba4f1186bb36efcf6c15ebefe943a14a07b706b54185e48",
+      "md5": "7bcd87a921de4d73065beeeaacf52410",
+      "bytes": 84524,
+      "mtimeMs": 1796541800202,
+      "uploadedAt": "2026-12-06T07:27:57.673Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_s2.mp3": {
-      "sha256": "dee4b0ff3740cffffd5ad306e6eb3ce572059aca128881625b900a14b5e268a8",
-      "md5": "4c5b713cee23b8c0365ff7490f0aff03",
-      "bytes": 88268,
-      "mtimeMs": 1795124955662,
-      "uploadedAt": "2026-11-30T09:24:32.968Z"
+      "sha256": "1c7d1b69cdef0781cdc1ca9e08fee6b23496df7e0659caa8a7037eeb1dd0da67",
+      "md5": "1c5b9790dc4f4d47550e63eae2e46736",
+      "bytes": 83564,
+      "mtimeMs": 1796541800837,
+      "uploadedAt": "2026-12-06T07:27:57.558Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_s1.mp3": {
-      "sha256": "a3530d5f334905891448c6b989e98ec4e46cf9e05b3db9e9e46ab9ce2d69b5be",
-      "md5": "1ec754d75178eca899841a6ca02b289c",
-      "bytes": 76268,
-      "mtimeMs": 1795550370347,
-      "uploadedAt": "2026-11-30T09:24:32.969Z"
+      "sha256": "14ac5e4a76d9ea53c48d8cc651c3c5ebc07a0f163c04bf91d321a8bd0433d619",
+      "md5": "364169e338ab37b75beee8745504eba6",
+      "bytes": 82700,
+      "mtimeMs": 1796541814197,
+      "uploadedAt": "2026-12-06T07:27:57.720Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_s2.mp3": {
-      "sha256": "ce1c46e0f99a47d59e5aa41fa2d2a6e7cd69f0f77f52154b88a5e1b94d6a59ed",
-      "md5": "84dcf1ee0d4cc525f0810b13f8f10c75",
-      "bytes": 82028,
-      "mtimeMs": 1795123917802,
-      "uploadedAt": "2026-11-30T09:24:32.978Z"
+      "sha256": "4c936796dfc1b3baf689ee742dabe2386e99901b6a5e3bf809f07c6e0f0a4bc6",
+      "md5": "ac7e961943aa5856915ec5bfc0116fbf",
+      "bytes": 67052,
+      "mtimeMs": 1796541814818,
+      "uploadedAt": "2026-12-06T07:27:57.659Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_takeaway.mp3": {
-      "sha256": "9c1c9e4118fa6de6ca95e51d9993f94da6b20e909e5e2dd82098c601ec92e577",
-      "md5": "145ced2b90bf2d40798c4aabea3be7c2",
-      "bytes": 87308,
-      "mtimeMs": 1795130206102,
-      "uploadedAt": "2026-11-30T09:24:32.979Z"
+      "sha256": "b1c7432c39f3e3130f17474ebdd486459ac97c0af5668de7162ff67be59d9de3",
+      "md5": "415bd66e1d50dfdc5ffa934f3b9deb0e",
+      "bytes": 77804,
+      "mtimeMs": 1796541813605,
+      "uploadedAt": "2026-12-06T07:27:57.644Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l14_s1.mp3": {
-      "sha256": "8a6c850a1c3f6dc79b06350f02892d04eb382967297aa03f4f74f7751b525c5d",
-      "md5": "ff0958e4b06c9631f732699927177e68",
-      "bytes": 75500,
-      "mtimeMs": 1795134141561,
-      "uploadedAt": "2026-11-30T09:24:32.994Z"
+      "sha256": "d837faacc349c8e65959a80ce68d5cefb92adf2aca238d1948f7e9f62825a9cb",
+      "md5": "af5a2293ae40ca9713a6e8bd68fd946b",
+      "bytes": 79628,
+      "mtimeMs": 1796541797040,
+      "uploadedAt": "2026-12-06T07:27:57.512Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l15_s5.mp3": {
-      "sha256": "30f049ecd30837782059033b72672af278d1e1186adc64c42f84671beaae4a7d",
-      "md5": "6a6b8fcb35e9ea5f379c2f7fe3a93edd",
-      "bytes": 81452,
-      "mtimeMs": 1795123972677,
-      "uploadedAt": "2026-11-30T09:24:33.006Z"
+      "sha256": "d4d39761518eaa980eca3f60237155258d3d00f3b759c4aac3f2c85e67a37aff",
+      "md5": "983ede6a6ffe1bc0db1604b8a0f1d229",
+      "bytes": 82508,
+      "mtimeMs": 1796541812603,
+      "uploadedAt": "2026-12-06T07:27:57.631Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_s3.mp3": {
-      "sha256": "40ef14f0f710d72d0027c1a72171f3343d6caee67884a3f02cd8a7a262414eaf",
-      "md5": "0aee74da593ba567f43665aaa8afc3fa",
-      "bytes": 78860,
-      "mtimeMs": 1795550370777,
-      "uploadedAt": "2026-11-30T09:24:33.023Z"
+      "sha256": "7d0700a3263994294b1d5c47a4c56e71436b07a4d2e88e934b194e36195d1557",
+      "md5": "18ca772dfea8153e4f8035253963283e",
+      "bytes": 84812,
+      "mtimeMs": 1796541815387,
+      "uploadedAt": "2026-12-06T07:27:57.693Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_s5.mp3": {
-      "sha256": "c94ff0f4a780c7c16e81f522427228bea009d500226ded21a9cc5100ba1d1856",
-      "md5": "e4f4ff39e41871af062e849c024e8543",
-      "bytes": 86540,
-      "mtimeMs": 1795123918988,
-      "uploadedAt": "2026-11-30T09:24:33.023Z"
+      "sha256": "70001f5b6c1c192fd16d0a77baa4e599ae05165f52096b06d76e2f7b01360b82",
+      "md5": "041cc87abda41c7b02589a9cee4c2583",
+      "bytes": 72332,
+      "mtimeMs": 1796541816502,
+      "uploadedAt": "2026-12-06T07:27:57.724Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_takeaway.mp3": {
-      "sha256": "ca91ffc6ce27fcbba92e74e581207f7b4593bd791e4948510dc41334832d6f84",
-      "md5": "825d2030ffa840a09f91a99fe524a32d",
-      "bytes": 87020,
-      "mtimeMs": 1795134142777,
-      "uploadedAt": "2026-11-30T09:24:33.026Z"
+      "sha256": "7d2ffcbca0719d499af1376ed714479580cdc72d06d8669520eecbad5b710240",
+      "md5": "cb40ba4a00e5667552dfd30451208ed0",
+      "bytes": 90956,
+      "mtimeMs": 1796541817569,
+      "uploadedAt": "2026-12-06T07:27:57.712Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_s4.mp3": {
-      "sha256": "63a040659782066e32676e354bbfd66c591c3c0c5f0212ba2485ab315a7ab7df",
-      "md5": "556f59024ae58a7c779394912f271693",
-      "bytes": 97772,
-      "mtimeMs": 1795123918585,
-      "uploadedAt": "2026-11-30T09:24:33.030Z"
+      "sha256": "bd025089dacfc2d85afeb90c3eb4cfa32988014d4e3825ba369133ff23d4ea63",
+      "md5": "24f0850f01bb01048cc086dc1b42bedf",
+      "bytes": 93836,
+      "mtimeMs": 1796541816037,
+      "uploadedAt": "2026-12-06T07:27:57.705Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l16_s6.mp3": {
-      "sha256": "474aa82dd22c63cb5da2f73a9569e483b4f127ec2373f12571e752ad2d941f65",
-      "md5": "57e83574604e39ded877b89c1c5b9b73",
-      "bytes": 81932,
-      "mtimeMs": 1795134142404,
-      "uploadedAt": "2026-11-30T09:24:33.065Z"
+      "sha256": "46577ddde3ccb053452eb5f5dc276e2e79032614d36142101b1e522312c3ae83",
+      "md5": "9b0fe574f98df3a0cd69291349f19584",
+      "bytes": 88460,
+      "mtimeMs": 1796541817054,
+      "uploadedAt": "2026-12-06T07:27:57.683Z"
     },
     "audio/lessons/cme_new/lesson_12_b3.mp3": {
       "sha256": "c760ca6ee79c3d749c0d78b551b0a2d953f264c4aa943191c146ab72906bae94",
@@ -74120,11 +74120,11 @@
       "uploadedAt": "2026-12-05T19:45:42.650Z"
     },
     "audio/sources/warfare_british_society/lesson_20_sB.mp3": {
-      "sha256": "28b75be6e728acee085f49d385d8425e66376733911541296f98b7d1159dd1ba",
-      "md5": "b6ce612dc01910820b39729d47e2d8f8",
-      "bytes": 81356,
-      "mtimeMs": 1796499928987,
-      "uploadedAt": "2026-12-05T19:45:42.655Z"
+      "sha256": "72e3e5d634df48b6a37805da278e9ca364992fdb2dc2768e4f22180fdfe3fa66",
+      "md5": "a14e94c20f1140a8fbfef9a50bfd7a50",
+      "bytes": 87884,
+      "mtimeMs": 1796542191756,
+      "uploadedAt": "2026-12-06T07:32:36.469Z"
     },
     "audio/sources/warfare_british_society/lesson_20_sE.mp3": {
       "sha256": "0b4aa882ee4c14eb0bb4a8d04b0c425b6b1530abed9d78689488ddb16cd83a7d",
@@ -74386,11 +74386,11 @@
       "uploadedAt": "2026-12-05T19:45:43.104Z"
     },
     "audio/sources/warfare_british_society/timings.json": {
-      "sha256": "758424739dc7eb11997a905b0494f4add5878571adbf2e22725e8c5bb15894ba",
-      "md5": "926dab1c6a3c5ef97e34c873b933b683",
-      "bytes": 8586,
-      "mtimeMs": 1796499941019,
-      "uploadedAt": "2026-12-05T19:45:43.106Z"
+      "sha256": "5ba5894b0519fb3d9a585f6fc5e97544bf9a69c41b88889fc28946b8ae5487ee",
+      "md5": "aae94ce96bc312db9e593e33fd0eaa10",
+      "bytes": 8588,
+      "mtimeMs": 1796542206925,
+      "uploadedAt": "2026-12-06T07:32:36.616Z"
     },
     "audio/visual_sheets/warfare_british_society/l18_s4.mp3": {
       "sha256": "ff56f862d73517a222a8e22f722e3bf149300625033e5ecd8f344378aa657bf1",
@@ -74958,6 +74958,160 @@
       "bytes": 1689260,
       "mtimeMs": 1796520843482,
       "uploadedAt": "2026-12-06T01:34:11.001Z"
+    },
+    "audio/source_tours/parallel_cw_1948_berlin_blockade_v7.mp3": {
+      "sha256": "1616e93a607430adf5c16d7616c43fed3e77a6921daf96eb9a5f9f72a49a0f12",
+      "md5": "e50e07a808db1e106f79e8cc8d8fc3fd",
+      "bytes": 1141292,
+      "mtimeMs": 1796540629589,
+      "uploadedAt": "2026-12-06T07:05:09.861Z"
+    },
+    "audio/source_tours/parallel_cw_1962_cuban_missile_crisis_v7.mp3": {
+      "sha256": "dd3c0d85d7eb95043e164549ec067c8b59b7b52a0fb88256956f9846d7b08055",
+      "md5": "1b9a9aabc64a97802c1a7ab255c3363f",
+      "bytes": 1160876,
+      "mtimeMs": 1796540657605,
+      "uploadedAt": "2026-12-06T07:05:09.897Z"
+    },
+    "audio/source_tours/parallel_cw_1961_berlin_wall_v7.mp3": {
+      "sha256": "9048201ead0e851f196241ac9b6a2c9dfdf9217f3698a98b83bbfa7218a6f202",
+      "md5": "dc38ec6d9c82523d78374a30b252e69b",
+      "bytes": 1099052,
+      "mtimeMs": 1796540650929,
+      "uploadedAt": "2026-12-06T07:05:09.953Z"
+    },
+    "audio/source_tours/parallel_cw_1989_fall_of_wall_v7.mp3": {
+      "sha256": "50124a69caca6d00ee7e29401eb2c813f2ebe766694b4c4c408c1b7c25cdc95c",
+      "md5": "8d93526c55d9d1d69c1528d49d96a275",
+      "bytes": 1157420,
+      "mtimeMs": 1796540663266,
+      "uploadedAt": "2026-12-06T07:05:10.098Z"
+    },
+    "audio/source_tours/parallel_cw_1956_hungarian_uprising_v7.mp3": {
+      "sha256": "de3a4c738fe4715476c08508acc03b4dd3fdae08e7d6b79026c1e032d1e74db1",
+      "md5": "2f9ca07d953820e4f7e78a9a58fa6817",
+      "bytes": 1155692,
+      "mtimeMs": 1796540638944,
+      "uploadedAt": "2026-12-06T07:05:10.098Z"
+    },
+    "audio/sources/australia/lesson_3_sD.mp3": {
+      "sha256": "4931424dd6b6ad09382b2c7280b7fd7874127ba54744b50c529d9be774aa4a8f",
+      "md5": "539315399de3269a009e31071171df28",
+      "bytes": 195020,
+      "mtimeMs": 1796541803171,
+      "uploadedAt": "2026-12-06T07:27:55.797Z"
+    },
+    "audio/sources/first_british_empire/lesson_5_sB.mp3": {
+      "sha256": "94809aff38060360bd9e95192cb61e453f84cec74d7511ae960994b262c069b1",
+      "md5": "79a32d0ab3c867dfdb792a1f43102298",
+      "bytes": 162956,
+      "mtimeMs": 1796542047819,
+      "uploadedAt": "2026-12-06T07:27:55.816Z"
+    },
+    "audio/sources/first_british_empire/lesson_1_sA.mp3": {
+      "sha256": "cb9b4255230abe37c8ad778aaa4e3b7da007a46792766bc2c2b32743a6e59b23",
+      "md5": "0fbd2f162dbd0e3507e7c3e0eaa476d7",
+      "bytes": 127052,
+      "mtimeMs": 1796542047160,
+      "uploadedAt": "2026-12-06T07:27:55.850Z"
+    },
+    "audio/sources/industrialisation_and_empire/lesson_5_sB.mp3": {
+      "sha256": "1be85f262c7f98ac6aed13335b5891cc8ed0adae88bfba552fefbe69504abed0",
+      "md5": "d140144efaf39b8943d28d0a6886c28b",
+      "bytes": 165836,
+      "mtimeMs": 1796541932449,
+      "uploadedAt": "2026-12-06T07:27:55.949Z"
+    },
+    "audio/sources/industrialisation_and_empire/lesson_3_sB.mp3": {
+      "sha256": "0ad43b4f58a5f446e0e634dc00bd2940949d1833a3dcde55cfb1c58507cb2719",
+      "md5": "c639e32cd7e2c06fe00b3d28311e22c0",
+      "bytes": 149036,
+      "mtimeMs": 1796541917517,
+      "uploadedAt": "2026-12-06T07:27:55.973Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l04_cinema.mp3": {
+      "sha256": "44522f4f68a8273dc200f837da387279fcde33a599873030850789e1802829c8",
+      "md5": "eb7f6f54549dafbcf74319eab522af2f",
+      "bytes": 1460972,
+      "mtimeMs": 1796542282748,
+      "uploadedAt": "2026-12-06T07:32:36.471Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l03_cinema.mp3": {
+      "sha256": "31c6d3eafa8a380b723daef7353bb2ab5ad0358688b2ca0dbbcfe47dcce78c0e",
+      "md5": "09faaac12e543e546e480bad7ed1453a",
+      "bytes": 1504940,
+      "mtimeMs": 1796542276034,
+      "uploadedAt": "2026-12-06T07:32:36.485Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l08_cinema.mp3": {
+      "sha256": "303433b68d9dec08e3f6bef73f1150059884528139752f6d9872deabe9d63d66",
+      "md5": "5d0ca06e97d4862de6b66e4f8530f661",
+      "bytes": 1653740,
+      "mtimeMs": 1796542309555,
+      "uploadedAt": "2026-12-06T07:32:36.495Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l10_cinema.mp3": {
+      "sha256": "8cb56b79f4ac2da80d37664c2a5845e19046824621b8b9eba4c83c0b89426a83",
+      "md5": "53a3a04a36ba4293d438396e65ca8981",
+      "bytes": 1650476,
+      "mtimeMs": 1796542331175,
+      "uploadedAt": "2026-12-06T07:32:36.498Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l02_cinema.mp3": {
+      "sha256": "2840894d853b9c633a421902009bfbac697e1c9e5a7967300ae5272ce71b399d",
+      "md5": "9700061f5baa1c90ac22794ad8f4c400",
+      "bytes": 1423532,
+      "mtimeMs": 1796542268287,
+      "uploadedAt": "2026-12-06T07:32:36.500Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l11_cinema.mp3": {
+      "sha256": "d5c666ae3e99a76baac722b0a99a65bc8b0fb917301c97a68d2f566233edc971",
+      "md5": "c67e72817158c437658dfe4e31c8404d",
+      "bytes": 1691372,
+      "mtimeMs": 1796542343906,
+      "uploadedAt": "2026-12-06T07:32:36.502Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l07_cinema.mp3": {
+      "sha256": "18bd4882bc18acfb4bf1da925e75b3cbbcc12e38583faa9f906fc2ce40a21b99",
+      "md5": "3c57a334e941b8e71b5a490701a7ad63",
+      "bytes": 1613996,
+      "mtimeMs": 1796542302023,
+      "uploadedAt": "2026-12-06T07:32:36.534Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l01_cinema.mp3": {
+      "sha256": "6e0c06d2508979559049799321139d953f937f6e056fdca618379fb932203ac1",
+      "md5": "03fe63251d5b59f408176a1b81162186",
+      "bytes": 1432556,
+      "mtimeMs": 1796542261775,
+      "uploadedAt": "2026-12-06T07:32:36.567Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l09_cinema.mp3": {
+      "sha256": "97bef502389d773a41e03eacfe97bc405e57a99b52154002d2fed89b92740fdd",
+      "md5": "c63930e7ea87a37203c47fa649700a2a",
+      "bytes": 1594796,
+      "mtimeMs": 1796542318027,
+      "uploadedAt": "2026-12-06T07:32:36.619Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l06_cinema.mp3": {
+      "sha256": "f3a8a36ac5546440f36fed8dddd72131b19ea07dd42b5ed913789f2614243f1f",
+      "md5": "e48074f7f72b45f922ec7925863a338c",
+      "bytes": 1671212,
+      "mtimeMs": 1796542295772,
+      "uploadedAt": "2026-12-06T07:32:36.645Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l12_cinema.mp3": {
+      "sha256": "d52dbe1883e9a08cad502fb250fbdef87969d59f9bef7e4addc6c3949ae5029b",
+      "md5": "19bc4f2cf40474d6b43d9ada9e5a7f12",
+      "bytes": 1738604,
+      "mtimeMs": 1796542352973,
+      "uploadedAt": "2026-12-06T07:32:36.682Z"
+    },
+    "audio/visual_sheets/ocr_alexander/l05_cinema.mp3": {
+      "sha256": "5740b77fff4c14de382d11d6ef165cb006bf30a65c1aa3342bc675d6f3c5f328",
+      "md5": "a1d8f0a8a1f4df9d6e73eb62b652c6c9",
+      "bytes": 1562540,
+      "mtimeMs": 1796542288873,
+      "uploadedAt": "2026-12-06T07:32:36.717Z"
     }
   }
 }

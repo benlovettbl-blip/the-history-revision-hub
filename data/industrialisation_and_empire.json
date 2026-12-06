@@ -24,12 +24,13 @@
   "key_individuals": [
     {
       "name": "Henry Cort",
-      "dates": "1740 – 1800",
+      "dates": "1741 – 1800",
       "title": "Fareham Ironmaster & Metallurgical Pioneer",
       "role": "Industrial Pioneer",
-      "significance": "Invented the puddling process at Funtley Ironworks in Hampshire. His breakthrough liberated Britain from foreign iron imports, providing the structural wrought iron that built the Royal Navy and the world’s railways.",
-      "actions": "Patented grooved rolling (January 1783) and puddling (February 1784); produced naval iron tested at Portsmouth Dockyard; transformed Britain from an iron importer into the world’s leading exporter.",
-      "lifespan": "1740 – 1800",
+      "image": "/images/henry_cort.jpg",
+      "significance": "Developed the grooved-roller and dry-puddling workflow at Fontley (Funtley) Ironworks in Hampshire. Later adapted by Welsh ironmasters Richard Crawshay and Samuel Homfray for coke pig iron, his system freed Britain from foreign iron imports and supplied wrought iron for the Royal Navy and Britain’s railways.",
+      "actions": "Began as a London Navy agent (1757); patented grooved rollers (No. 1351, Jan 1783) and dry puddling (No. 1420, Feb 1784); passed Portsmouth Dockyard anchor trials (1784–1787); bankrupted in 1789 after partner Adam Jellicoe’s £39,676 Navy embezzlement scandal.",
+      "lifespan": "1741 – 1800",
       "entity_type": "person"
     },
     {
@@ -189,8 +190,8 @@
           "Source A": "Philipp Jakob de Loutherbourg’s 1801 painting captures the violent energy transition of the Industrial Revolution in Shropshire. Blast furnaces replaced tranquil rural darkness with 24-hour smoke and fire. **Hinge Question:** Why did the shift from water power to coal-fired blast furnaces transform both Britain’s physical landscape and the daily autonomy of its workers?",
           "Source B": "Carl Frederik von Breda’s 1792 portrait depicts James Watt seated beside his drafting table, with mechanical engineering drawings of his separate condenser steam engine. **Hinge Question:** Why did Watt’s separate condenser liberate British factories from their dependence on remote river valleys?",
           "Source C": "1873 technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
-          "Source D": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
-          "Source E": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars. **Hinge Question:** How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?"
+          "Source D": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+          "Source E": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
         },
         "curriculum_link": "KS3 Industrial Britain & Local History Study (1750–1800): Analysing technological causation — James Watt's rotary steam engine and Henry Cort's puddling and rolling revolution at Funtley.",
         "hinge_question": "Why couldn't Britain build its Industrial Revolution or Royal Navy anchors using ordinary coal-smelted pig iron before 1783—and how did Henry Cort solve BOTH quality and speed at Funtley?",
@@ -823,15 +824,6 @@
             "src": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
             "image_alt": "Technical cross-section and plan engraving of a reverberatory puddling furnace (Four à puddler) showing the separate coal fire-grate on the left, brick bridge wall, arched reverberating roof over the central molten iron hearth, and tall flue chimney on the right"
           },
-          "photo_slider": {
-            "type": "photo_slider",
-            "title": "Cartographic Forensic Slider: 1890s Ordnance Survey vs. Modern Funtley",
-            "description": "Slide back and forth to compare the late Victorian Ordnance Survey 25-inch (1:2,500) map against modern Funtley. Observe how the 1890s survey preserves the exact anatomy of Henry Cort’s industrial ironworks: the extensive Mill Pond (complete with marsh reeds and sluice gates), the mill race aqueduct, the forge workshops (plot 316), and Samuel Jellicoe’s Georgian residence at Fontley House.",
-            "before_image": "/images/funtley/funtley_historic_os_map_1890s.jpg",
-            "after_image": "/images/funtley/funtley_modern_map.jpg",
-            "before_label": "1890s OS 25-Inch Map (Forge Mill & Sluices)",
-            "after_label": "Modern Street Map (Iron Mill Lane & Meon)"
-          },
           "sources": [
             {
               "letter": "C",
@@ -969,18 +961,18 @@
           "source": {
             "letter": "D",
             "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)",
-            "context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
-            "text": "“I, the said Henry Cort, have discovered a new and peculiar method of preparing, welding, and working various sorts of iron... by passing the blooms through rollers having collars and grooves of different forms and dimensions. By this operation, the fibrous texture of the iron is preserved, the liquid slag and impurities are squeezed out, and the heated iron is manufactured into bars, bolts, and plates with a speed fifteen times greater than can be performed by the heaviest forge hammer. The iron so produced possesses the highest degree of malleability and toughness, capable of supplying the Royal Navy with bolts, stays, and anchors of unyielding strength.”",
-            "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1351, enrolled in the Court of Chancery in January 1783, detailing the mechanisation of iron rolling.",
+            "context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks.",
+            "text": "“In case thick bars, or squares, or round bolts are intended to be welded through the rollers, grooves of the shape and dimensions required for any of these uses are made in the under roller and collars in the upper roller to work exactly within such grooves, the surface of such collars being either plane for squares and flats, or concave for bolts and the like, as the case may require.”",
+            "caption": "Source D: Verbatim extract from Henry Cort’s Patent Specification No. 1351 (sealed 7 January 1783, enrolled 16 May 1783), describing matched grooved under-rollers and collared upper rollers.",
             "id": "iae_l1_src_d",
-            "question": "How did Henry Cort’s grooved rollers revolutionise the speed and quality of iron production according to this patent?",
+            "question": "How did Henry Cort’s matched grooves and collars shape iron into exact naval sizes according to this patent?",
             "question_badge": "Technological Innovation & Economy",
             "question_type": "Technological Innovation & Economy",
-            "model_answer": "Cort explains that grooved rollers squeezed out impurities and shaped hot iron into tough, durable naval bars fifteen times faster than traditional hand hammering.",
-            "citation": "Henry Cort, Patent Specification No. 1351, Enrolled January 1783, Court of Chancery / The National Archives, Kew.",
-            "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+            "model_answer": "Cort explains that matching grooves cut into the bottom roller and collars on the top roller pressed hot iron directly into flat squares or round naval bolts without slow hand hammering.",
+            "citation": "Henry Cort, English Patent Specification No. 1351 (sealed 7 January 1783, enrolled 16 May 1783), Court of Chancery / The National Archives, Kew.",
+            "source_context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks.",
             "teacher_notes": {
-              "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+              "source_context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
               "hinge_question": "Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?"
             },
             "type": "written",
@@ -993,18 +985,18 @@
             {
               "letter": "D",
               "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)",
-              "context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
-              "text": "“I, the said Henry Cort, have discovered a new and peculiar method of preparing, welding, and working various sorts of iron... by passing the blooms through rollers having collars and grooves of different forms and dimensions. By this operation, the fibrous texture of the iron is preserved, the liquid slag and impurities are squeezed out, and the heated iron is manufactured into bars, bolts, and plates with a speed fifteen times greater than can be performed by the heaviest forge hammer. The iron so produced possesses the highest degree of malleability and toughness, capable of supplying the Royal Navy with bolts, stays, and anchors of unyielding strength.”",
-              "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1351, enrolled in the Court of Chancery in January 1783, detailing the mechanisation of iron rolling.",
+              "context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks.",
+              "text": "“In case thick bars, or squares, or round bolts are intended to be welded through the rollers, grooves of the shape and dimensions required for any of these uses are made in the under roller and collars in the upper roller to work exactly within such grooves, the surface of such collars being either plane for squares and flats, or concave for bolts and the like, as the case may require.”",
+              "caption": "Source D: Verbatim extract from Henry Cort’s Patent Specification No. 1351 (sealed 7 January 1783, enrolled 16 May 1783), describing matched grooved under-rollers and collared upper rollers.",
               "id": "iae_l1_src_d",
-              "question": "How did Henry Cort’s grooved rollers revolutionise the speed and quality of iron production according to this patent?",
+              "question": "How did Henry Cort’s matched grooves and collars shape iron into exact naval sizes according to this patent?",
               "question_badge": "Technological Innovation & Economy",
               "question_type": "Technological Innovation & Economy",
-              "model_answer": "Cort explains that grooved rollers squeezed out impurities and shaped hot iron into tough, durable naval bars fifteen times faster than traditional hand hammering.",
-              "citation": "Henry Cort, Patent Specification No. 1351, Enrolled January 1783, Court of Chancery / The National Archives, Kew.",
-              "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+              "model_answer": "Cort explains that matching grooves cut into the bottom roller and collars on the top roller pressed hot iron directly into flat squares or round naval bolts without slow hand hammering.",
+              "citation": "Henry Cort, English Patent Specification No. 1351 (sealed 7 January 1783, enrolled 16 May 1783), Court of Chancery / The National Archives, Kew.",
+              "source_context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks.",
               "teacher_notes": {
-                "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+                "source_context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
                 "hinge_question": "Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?"
               },
               "type": "written",
@@ -1025,46 +1017,48 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Admiralty officials running the Royal Navy trusted no new metal until they tried to break it themselves. In 1787, officers hauled Cort’s Funtley bars into the great smithies at Portsmouth Dockyard. There, master naval blacksmiths twisted, bent, and hammered the cold Hampshire bars under heavy sledgehammers.</p>\n<p class=\"prose-p\">To the surprise of doubters, Cort’s wrought iron proved tougher and more resilient than expensive Swedish imports. Dockyard smiths forged shatter-resistant anchors and hull fittings built to withstand fierce Atlantic gales. Partner debt lawsuits soon ruined Cort into poverty, yet his Funtley furnaces armed Britain’s fleets for a century of naval independence.</p>",
           "source": {
             "letter": "E",
-            "title": "Source E (Official Admiralty Minutes): Admiralty Navy Board Portsmouth Dockyard Trial Minutes (1787)",
-            "context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars.",
-            "text": "“Pursuant to your directions, we have caused trials to be made of Mr Henry Cort’s iron manufactured at Fontley. We find it to exceed in strength and toughness any iron manufactured in this kingdom, and fully equal to the best Swedish Orgrounds iron for ship bolts, mast hoops, and anchors for His Majesty’s Fleet.”",
-            "caption": "Source E: Official Navy Board trials conducted at Portsmouth Royal Navy Dockyard in March 1787, testing Funtley wrought iron against imported Swedish Orgrounds iron.",
-            "question_badge": "Reliability & Provenance",
-            "question": "Why can historians trust this official Navy report when studying the strength of Henry Cort's new iron?",
-            "model_answer": "Historians can trust this report because Navy inspectors strictly tested the iron against top-quality Swedish metal to make sure British warships would not break apart at sea.",
-            "source_context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars.",
+            "title": "Source E (Miner’s Poetry): Thomas Wilson, The Pitman’s Pay (1826 / 1843)",
+            "context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
+            "text": "I sing the Pitman's plagues and cares—\nTheir labour hard and lowly cot—\nTheir homely joys and humble fares—\nTheir pay-night o'er a foaming pot.\nTheir week's work done, the coally craft,\nThese horny-handed sons of toil,\nRequire 'a right gude willie-waught',\nThe creaking wheels of life to oil...\nTo drink and crack, and get their pay.",
+            "caption": "Opening lines of Tyneside former pit-boy Thomas Wilson’s dialect poem celebrating the hard labour and community life of North East coal miners.",
+            "question_badge": "Miner’s Perspective",
+            "question": "What does Thomas Wilson’s poem reveal about the working lives and community pride of coal miners that inventors’ patents leave out?",
+            "model_answer": "Wilson highlights the exhausting physical toil (\"horny-handed sons of toil\"), modest cottages, and hard-earned comradeship on pay-night—reminding historians that coal and iron breakthroughs relied on human endurance underground.",
+            "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
             "teacher_notes": {
-              "source_context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars. **Hinge Question:** How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?",
-              "hinge_question": "How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?"
+              "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?",
+              "hinge_question": "Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
             },
             "id": "iae_l1_src_e",
             "type": "written",
             "src": "",
             "image": "",
+            "citation": "Thomas Wilson, The Pitman’s Pay, and Other Poems (Gateshead: William Douglas, 1843), Project Gutenberg #40048.",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sE.mp3",
-            "studio_voice_label": "Admiralty Navy Board Portsmouth…"
+            "studio_voice_label": "Thomas Wilson"
           },
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Official Admiralty Minutes): Admiralty Navy Board Portsmouth Dockyard Trial Minutes (1787)",
-              "context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars.",
-              "text": "“Pursuant to your directions, we have caused trials to be made of Mr Henry Cort’s iron manufactured at Fontley. We find it to exceed in strength and toughness any iron manufactured in this kingdom, and fully equal to the best Swedish Orgrounds iron for ship bolts, mast hoops, and anchors for His Majesty’s Fleet.”",
-              "caption": "Source E: Official Navy Board trials conducted at Portsmouth Royal Navy Dockyard in March 1787, testing Funtley wrought iron against imported Swedish Orgrounds iron.",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why can historians trust this official Navy report when studying the strength of Henry Cort's new iron?",
-              "model_answer": "Historians can trust this report because Navy inspectors strictly tested the iron against top-quality Swedish metal to make sure British warships would not break apart at sea.",
-              "source_context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars.",
+              "title": "Source E (Miner’s Poetry): Thomas Wilson, The Pitman’s Pay (1826 / 1843)",
+              "context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
+              "text": "I sing the Pitman's plagues and cares—\nTheir labour hard and lowly cot—\nTheir homely joys and humble fares—\nTheir pay-night o'er a foaming pot.\nTheir week's work done, the coally craft,\nThese horny-handed sons of toil,\nRequire 'a right gude willie-waught',\nThe creaking wheels of life to oil...\nTo drink and crack, and get their pay.",
+              "caption": "Opening lines of Tyneside former pit-boy Thomas Wilson’s dialect poem celebrating the hard labour and community life of North East coal miners.",
+              "question_badge": "Miner’s Perspective",
+              "question": "What does Thomas Wilson’s poem reveal about the working lives and community pride of coal miners that inventors’ patents leave out?",
+              "model_answer": "Wilson highlights the exhausting physical toil (\"horny-handed sons of toil\"), modest cottages, and hard-earned comradeship on pay-night—reminding historians that coal and iron breakthroughs relied on human endurance underground.",
+              "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
               "teacher_notes": {
-                "source_context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars. **Hinge Question:** How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?",
-                "hinge_question": "How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?"
+                "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?",
+                "hinge_question": "Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
               },
               "id": "iae_l1_src_e",
               "type": "written",
               "src": "",
               "image": "",
+              "citation": "Thomas Wilson, The Pitman’s Pay, and Other Poems (Gateshead: William Douglas, 1843), Project Gutenberg #40048.",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sE.mp3",
-              "studio_voice_label": "Admiralty Navy Board Portsmouth…"
+              "studio_voice_label": "Thomas Wilson"
             }
           ],
           "heading": "The Portsmouth Dockyard Trials & Naval Supremacy (1787–1800)",
@@ -1568,18 +1562,18 @@
         {
           "letter": "D",
           "title": "Source D (Patent Specification): Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)",
-          "context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
-          "text": "“I, the said Henry Cort, have discovered a new and peculiar method of preparing, welding, and working various sorts of iron... by passing the blooms through rollers having collars and grooves of different forms and dimensions. By this operation, the fibrous texture of the iron is preserved, the liquid slag and impurities are squeezed out, and the heated iron is manufactured into bars, bolts, and plates with a speed fifteen times greater than can be performed by the heaviest forge hammer. The iron so produced possesses the highest degree of malleability and toughness, capable of supplying the Royal Navy with bolts, stays, and anchors of unyielding strength.”",
-          "caption": "Source D: Extract from Henry Cort’s Patent Specification No. 1351, enrolled in the Court of Chancery in January 1783, detailing the mechanisation of iron rolling.",
+          "context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks.",
+          "text": "“In case thick bars, or squares, or round bolts are intended to be welded through the rollers, grooves of the shape and dimensions required for any of these uses are made in the under roller and collars in the upper roller to work exactly within such grooves, the surface of such collars being either plane for squares and flats, or concave for bolts and the like, as the case may require.”",
+          "caption": "Source D: Verbatim extract from Henry Cort’s Patent Specification No. 1351 (sealed 7 January 1783, enrolled 16 May 1783), describing matched grooved under-rollers and collared upper rollers.",
           "id": "iae_l1_src_d",
-          "question": "How did Henry Cort’s grooved rollers revolutionise the speed and quality of iron production according to this patent?",
+          "question": "How did Henry Cort’s matched grooves and collars shape iron into exact naval sizes according to this patent?",
           "question_badge": "Technological Innovation & Economy",
           "question_type": "Technological Innovation & Economy",
-          "model_answer": "Cort explains that grooved rollers squeezed out impurities and shaped hot iron into tough, durable naval bars fifteen times faster than traditional hand hammering.",
-          "citation": "Henry Cort, Patent Specification No. 1351, Enrolled January 1783, Court of Chancery / The National Archives, Kew.",
-          "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling.",
+          "model_answer": "Cort explains that matching grooves cut into the bottom roller and collars on the top roller pressed hot iron directly into flat squares or round naval bolts without slow hand hammering.",
+          "citation": "Henry Cort, English Patent Specification No. 1351 (sealed 7 January 1783, enrolled 16 May 1783), Court of Chancery / The National Archives, Kew.",
+          "source_context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks.",
           "teacher_notes": {
-            "source_context": "In January 1783, Henry Cort registered Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this first breakthrough automated the shaping of red-hot iron using water-powered grooved rollers at Funtley Ironworks, accelerating production from slow manual blacksmith hammering to rapid continuous mechanical rolling. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
+            "source_context": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
             "hinge_question": "Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?"
           },
           "type": "written",
@@ -1590,24 +1584,25 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Official Admiralty Minutes): Admiralty Navy Board Portsmouth Dockyard Trial Minutes (1787)",
-          "context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars.",
-          "text": "“Pursuant to your directions, we have caused trials to be made of Mr Henry Cort’s iron manufactured at Fontley. We find it to exceed in strength and toughness any iron manufactured in this kingdom, and fully equal to the best Swedish Orgrounds iron for ship bolts, mast hoops, and anchors for His Majesty’s Fleet.”",
-          "caption": "Source E: Official Navy Board trials conducted at Portsmouth Royal Navy Dockyard in March 1787, testing Funtley wrought iron against imported Swedish Orgrounds iron.",
-          "question_badge": "Reliability & Provenance",
-          "question": "Why can historians trust this official Navy report when studying the strength of Henry Cort's new iron?",
-          "model_answer": "Historians can trust this report because Navy inspectors strictly tested the iron against top-quality Swedish metal to make sure British warships would not break apart at sea.",
-          "source_context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars.",
+          "title": "Source E (Miner’s Poetry): Thomas Wilson, The Pitman’s Pay (1826 / 1843)",
+          "context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
+          "text": "I sing the Pitman's plagues and cares—\nTheir labour hard and lowly cot—\nTheir homely joys and humble fares—\nTheir pay-night o'er a foaming pot.\nTheir week's work done, the coally craft,\nThese horny-handed sons of toil,\nRequire 'a right gude willie-waught',\nThe creaking wheels of life to oil...\nTo drink and crack, and get their pay.",
+          "caption": "Opening lines of Tyneside former pit-boy Thomas Wilson’s dialect poem celebrating the hard labour and community life of North East coal miners.",
+          "question_badge": "Miner’s Perspective",
+          "question": "What does Thomas Wilson’s poem reveal about the working lives and community pride of coal miners that inventors’ patents leave out?",
+          "model_answer": "Wilson highlights the exhausting physical toil (\"horny-handed sons of toil\"), modest cottages, and hard-earned comradeship on pay-night—reminding historians that coal and iron breakthroughs relied on human endurance underground.",
+          "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
           "teacher_notes": {
-            "source_context": "Official Navy Board trials conducted at Portsmouth Dockyard in March 1787 testing Funtley wrought iron against imported Swedish Orgrounds iron (ADM 106/2347). Proving that domestic iron equaled Swedish ore secured Royal Navy self-sufficiency before the French Revolutionary Wars. **Hinge Question:** How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?",
-            "hinge_question": "How does this trial report demonstrate that the Industrial Revolution was driven as much by naval military necessity as commercial profit?"
+            "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?",
+            "hinge_question": "Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
           },
           "id": "iae_l1_src_e",
           "type": "written",
           "src": "",
           "image": "",
+          "citation": "Thomas Wilson, The Pitman’s Pay, and Other Poems (Gateshead: William Douglas, 1843), Project Gutenberg #40048.",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sE.mp3",
-          "studio_voice_label": "Admiralty Navy Board Portsmouth…"
+          "studio_voice_label": "Thomas Wilson"
         }
       ],
       "visual_story_sheet": {
@@ -1845,7 +1840,7 @@
               {
                 "time": "30–45m",
                 "label": "Archival & Local Analysis",
-                "instruction": "Study Source C (Matthew Crabtree’s 1832 Sadler Committee testimony) and Source D (1881 Fareham Census). Compare northern textile child scavengers with local Hampshire 10-year-old \"pug boys\" in the Funtley clay pits."
+                "instruction": "Study Source D (Elizabeth Bentley’s 1832 Sadler Committee testimony) and Source D (1881 Fareham Census). Compare northern textile child scavengers with local Hampshire 10-year-old \"pug boys\" in the Funtley clay pits."
               },
               {
                 "time": "45–50m",
@@ -1901,7 +1896,7 @@
           "Source A": "Thomas Allom’s 1835 engraving captures the deafening, machine-dominated landscape of a steam-driven cotton mill. Small children work as scavengers and piecers under fast-moving, unguarded drive belts and looms. **Hinge Question:** How does the physical danger of child labour in steam factories illustrate the human cost of industrial mechanization?",
           "Source B": "Official workplace regulations posted at the entrance of a Lancashire cotton mill in 1823. Mill masters enforced absolute obedience through monetary wage deductions and locked gates. **Hinge Question:** Why did factory owners choose monetary wage fines rather than dismissals to discipline industrial workers?",
           "Source C": "An 1840 illustration from Frances Trollope’s Michael Armstrong, the Factory Boy. Visual exposés published in Victorian popular fiction campaigned alongside parliamentary reports to mobilise public outrage against child labour. **Hinge Question:** Why were visual depictions of child labour often more politically powerful in shifting public opinion than dry statistical reports?",
-          "Source D": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities. **Hinge Question:** Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?",
+          "Source D": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
           "Source E": "Passed by Parliament in August 1833 after intense public campaigning by Lord Ashley (later Lord Shaftesbury), the Factory Act 1833 marked the first time the British state intervened directly in private capitalist enterprise to protect child workers. Crucially, the Act created four salaried Crown Factory Inspectors empowered to enter any mill unannounced. **Hinge Question:** Why was the creation of independent factory inspectors more important than merely passing laws restricting child labour?"
         },
         "curriculum_link": "KS3 Social Impact of Industrialisation (1780–1833): Evaluating primary evidence on factory discipline, child labour, and the 1833 Factory Act.",
@@ -2415,46 +2410,48 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>\n<p class=\"prose-p\">Whenever tired children nodded off toward evening, overlookers gave them heavy beatings across the shoulders with a leather strap to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>",
           "source": {
             "letter": "D",
-            "title": "Source D (Parliamentary Inquiry): Parliamentary Sadler Committee Report (1832)",
-            "context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities.",
-            "text": "“I began work at eight years old... our common hours of labour were from six in the morning till half-past eight at night... fourteen hours and a half of actual labour. We had no time allowed for breakfast or afternoon refreshment; we had to eat our meals before the machines. If we were a minute too late, we were beaten with a leather strap; I have been severely strapped myself... my limbs are deformed from standing so long.”",
-            "caption": "Source D: Minutes of Evidence before the Parliamentary Select Committee on the Labour of Factory Children, 15 March 1832 (Testimony of 22-year-old former child worker Matthew Crabtree).",
-            "question_badge": "Cross-Referencing & Motive",
-            "question": "How does Matthew Crabtree’s eyewitness testimony support the claim that factory hours ruined children's health?",
-            "model_answer": "Crabtree explains under oath that working fourteen-hour days without breaks left children physically deformed and beaten with straps if fatigue made them late.",
-            "source_context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities.",
+            "title": "Source D (Parliamentary Testimony): Evidence of Elizabeth Bentley to the Sadler Committee (4 June 1832)",
+            "context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
+            "text": "What time did you begin to work at a factory? — When I was six years old.\nWhat was your business in that mill? — I was a little doffer...\nAnd if you had been too late you were under the apprehension of being cruelly beaten? — I generally was beaten when I happened to be too late; and when I got up in the morning the apprehension of that was so great, that I used to run, and cry all the way as I went to the mill.",
+            "caption": "Sworn testimony of 23-year-old Leeds flax mill worker Elizabeth Bentley before Michael Sadler’s Parliamentary Select Committee on child labour (1832).",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did firsthand testimonies like Elizabeth Bentley’s before the 1832 Sadler Committee shock the British public into demanding factory reform?",
+            "model_answer": "Bentley gave sworn, personal evidence of starting work at age six and crying in terror of beatings on her way to the mill—providing undeniable human proof of cruelty that led directly to the 1833 Factory Act.",
+            "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
             "teacher_notes": {
-              "source_context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities. **Hinge Question:** Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?",
-              "hinge_question": "Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?"
+              "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
+              "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?"
             },
             "id": "iae_l2_src_d",
             "type": "written",
             "src": "",
             "image": "",
+            "citation": "British Parliamentary Papers, 1831–32, Vol. XV, p. 195 (Sadler Committee Minutes of Evidence, 4 June 1832).",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_2_sD.mp3",
-            "studio_voice_label": "Parliamentary Sadler Committee R…"
+            "studio_voice_label": "Evidence of Elizabeth Bentley to…"
           },
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Parliamentary Inquiry): Parliamentary Sadler Committee Report (1832)",
-              "context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities.",
-              "text": "“I began work at eight years old... our common hours of labour were from six in the morning till half-past eight at night... fourteen hours and a half of actual labour. We had no time allowed for breakfast or afternoon refreshment; we had to eat our meals before the machines. If we were a minute too late, we were beaten with a leather strap; I have been severely strapped myself... my limbs are deformed from standing so long.”",
-              "caption": "Source D: Minutes of Evidence before the Parliamentary Select Committee on the Labour of Factory Children, 15 March 1832 (Testimony of 22-year-old former child worker Matthew Crabtree).",
-              "question_badge": "Cross-Referencing & Motive",
-              "question": "How does Matthew Crabtree’s eyewitness testimony support the claim that factory hours ruined children's health?",
-              "model_answer": "Crabtree explains under oath that working fourteen-hour days without breaks left children physically deformed and beaten with straps if fatigue made them late.",
-              "source_context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities.",
+              "title": "Source D (Parliamentary Testimony): Evidence of Elizabeth Bentley to the Sadler Committee (4 June 1832)",
+              "context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
+              "text": "What time did you begin to work at a factory? — When I was six years old.\nWhat was your business in that mill? — I was a little doffer...\nAnd if you had been too late you were under the apprehension of being cruelly beaten? — I generally was beaten when I happened to be too late; and when I got up in the morning the apprehension of that was so great, that I used to run, and cry all the way as I went to the mill.",
+              "caption": "Sworn testimony of 23-year-old Leeds flax mill worker Elizabeth Bentley before Michael Sadler’s Parliamentary Select Committee on child labour (1832).",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did firsthand testimonies like Elizabeth Bentley’s before the 1832 Sadler Committee shock the British public into demanding factory reform?",
+              "model_answer": "Bentley gave sworn, personal evidence of starting work at age six and crying in terror of beatings on her way to the mill—providing undeniable human proof of cruelty that led directly to the 1833 Factory Act.",
+              "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
               "teacher_notes": {
-                "source_context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities. **Hinge Question:** Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?",
-                "hinge_question": "Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?"
+                "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
+                "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?"
               },
               "id": "iae_l2_src_d",
               "type": "written",
               "src": "",
               "image": "",
+              "citation": "British Parliamentary Papers, 1831–32, Vol. XV, p. 195 (Sadler Committee Minutes of Evidence, 4 June 1832).",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_2_sD.mp3",
-              "studio_voice_label": "Parliamentary Sadler Committee R…"
+              "studio_voice_label": "Evidence of Elizabeth Bentley to…"
             }
           ],
           "heading": "The Sadler Committee & Matthew Crabtree’s Testimony (1832)",
@@ -3123,24 +3120,25 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Parliamentary Inquiry): Parliamentary Sadler Committee Report (1832)",
-          "context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities.",
-          "text": "“I began work at eight years old... our common hours of labour were from six in the morning till half-past eight at night... fourteen hours and a half of actual labour. We had no time allowed for breakfast or afternoon refreshment; we had to eat our meals before the machines. If we were a minute too late, we were beaten with a leather strap; I have been severely strapped myself... my limbs are deformed from standing so long.”",
-          "caption": "Source D: Minutes of Evidence before the Parliamentary Select Committee on the Labour of Factory Children, 15 March 1832 (Testimony of 22-year-old former child worker Matthew Crabtree).",
-          "question_badge": "Cross-Referencing & Motive",
-          "question": "How does Matthew Crabtree’s eyewitness testimony support the claim that factory hours ruined children's health?",
-          "model_answer": "Crabtree explains under oath that working fourteen-hour days without breaks left children physically deformed and beaten with straps if fatigue made them late.",
-          "source_context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities.",
+          "title": "Source D (Parliamentary Testimony): Evidence of Elizabeth Bentley to the Sadler Committee (4 June 1832)",
+          "context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
+          "text": "What time did you begin to work at a factory? — When I was six years old.\nWhat was your business in that mill? — I was a little doffer...\nAnd if you had been too late you were under the apprehension of being cruelly beaten? — I generally was beaten when I happened to be too late; and when I got up in the morning the apprehension of that was so great, that I used to run, and cry all the way as I went to the mill.",
+          "caption": "Sworn testimony of 23-year-old Leeds flax mill worker Elizabeth Bentley before Michael Sadler’s Parliamentary Select Committee on child labour (1832).",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did firsthand testimonies like Elizabeth Bentley’s before the 1832 Sadler Committee shock the British public into demanding factory reform?",
+          "model_answer": "Bentley gave sworn, personal evidence of starting work at age six and crying in terror of beatings on her way to the mill—providing undeniable human proof of cruelty that led directly to the 1833 Factory Act.",
+          "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
           "teacher_notes": {
-            "source_context": "Minutes of Evidence before Michael Sadler’s 1832 Parliamentary Committee on child labour. Matthew Crabtree testified under oath regarding fourteen-hour shifts, lack of meal breaks, corporal punishment with leather straps, and physical limb deformities. **Hinge Question:** Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?",
-            "hinge_question": "Why did firsthand testimonies before the Sadler Committee shock the British public into demanding parliamentary factory legislation?"
+            "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
+            "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?"
           },
           "id": "iae_l2_src_d",
           "type": "written",
           "src": "",
           "image": "",
+          "citation": "British Parliamentary Papers, 1831–32, Vol. XV, p. 195 (Sadler Committee Minutes of Evidence, 4 June 1832).",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_2_sD.mp3",
-          "studio_voice_label": "Parliamentary Sadler Committee R…"
+          "studio_voice_label": "Evidence of Elizabeth Bentley to…"
         },
         {
           "letter": "E",
@@ -3454,7 +3452,7 @@
         ],
         "source_context": {
           "Source A": "Gustave Doré's celebrated 1872 engraving captures the claustrophobic reality of Victorian urbanisation. Packed into narrow yards without gardens or drainage, back-to-back houses were overshadowed by industrial transport infrastructure. **Hinge Question:** Does Doré portray the railway as a triumph of modern engineering or as an intrusive monster dominating the lives of the working poor?",
-          "Source B": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements. **Hinge Question:** How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?",
+          "Source B": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
           "Source C": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
           "Source D": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London. **Hinge Question:** How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?",
           "Source E": "Contemporary photograph of the cavernous Abbey Mills pumping station and underground brick interceptor sewers engineered by Sir Joseph Bazalgette following the 1858 Great Stink. **Hinge Question:** How did the construction of underground interceptor sewers demonstrate a decisive shift from individual laissez-faire to collective state public health engineering?"
@@ -3905,40 +3903,48 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>\n<p class=\"prose-p\">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>",
           "source": {
             "letter": "B",
-            "title": "Source B (Political Cartoon): John Leech, A Court for King Cholera (Punch, 1852)",
-            "context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements.",
-            "image": "/images/court_for_king_cholera.png",
-            "caption": "Source B: John Leech, \"A Court for King Cholera\", Punch magazine (September 1852). A satirical cartoon depicting cholera presiding over a filthy, neglected London slum court.",
-            "question_badge": "Symbolism & Social Satire",
-            "question": "How does John Leech use the character of 'King Cholera' to attack town leaders for neglecting filthy slums?",
-            "model_answer": "Leech draws cholera as a skeletal king ruling over rubbish heaps and dirty cesspools to warn town leaders that their neglect is killing thousands of poor citizens.",
-            "source_context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements.",
+            "title": "Source B (Working-Class Petition): \"A Sanitary Remonstrance\" by 54 Residents of St Giles, London (5 July 1849)",
+            "context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
+            "image": "",
+            "caption": "Collective letter signed by 54 poor working-class residents of Carrier Street, St Giles, published in The Times during the 1849 London cholera epidemic.",
+            "question_badge": "Working-Class Voice",
+            "question": "What does the language and tone of \"A Sanitary Remonstrance\" reveal about how working-class Londoners viewed the authorities during the 1849 cholera outbreak?",
+            "model_answer": "Writing directly to The Times despite limited formal schooling, the residents angrily accuse rich officials and the Sewer Company of ignoring their pleas and leaving them in \"muck and filth\" without toilets, water, or drains.",
+            "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
             "teacher_notes": {
-              "source_context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements. **Hinge Question:** How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?",
-              "hinge_question": "How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?"
+              "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+              "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
             },
             "id": "iae_l3_src_b",
-            "type": "visual",
-            "src": "/images/court_for_king_cholera.png"
+            "type": "written",
+            "src": "",
+            "text": "Sur, — May we beg and beseech your proteckshion and power. We are Sur, as it may be, livin in a Wilderniss, so far as the rest of London knows anything of us, or as the rich and great people care about. We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints. The Stenche of a Gully-hole is disgustin.",
+            "citation": "The Times (London), 5 July 1849 (\"A Sanitary Remonstrance\").",
+            "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sB.mp3",
+            "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…"
           },
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Political Cartoon): John Leech, A Court for King Cholera (Punch, 1852)",
-              "context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements.",
-              "image": "/images/court_for_king_cholera.png",
-              "caption": "Source B: John Leech, \"A Court for King Cholera\", Punch magazine (September 1852). A satirical cartoon depicting cholera presiding over a filthy, neglected London slum court.",
-              "question_badge": "Symbolism & Social Satire",
-              "question": "How does John Leech use the character of 'King Cholera' to attack town leaders for neglecting filthy slums?",
-              "model_answer": "Leech draws cholera as a skeletal king ruling over rubbish heaps and dirty cesspools to warn town leaders that their neglect is killing thousands of poor citizens.",
-              "source_context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements.",
+              "title": "Source B (Working-Class Petition): \"A Sanitary Remonstrance\" by 54 Residents of St Giles, London (5 July 1849)",
+              "context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
+              "image": "",
+              "caption": "Collective letter signed by 54 poor working-class residents of Carrier Street, St Giles, published in The Times during the 1849 London cholera epidemic.",
+              "question_badge": "Working-Class Voice",
+              "question": "What does the language and tone of \"A Sanitary Remonstrance\" reveal about how working-class Londoners viewed the authorities during the 1849 cholera outbreak?",
+              "model_answer": "Writing directly to The Times despite limited formal schooling, the residents angrily accuse rich officials and the Sewer Company of ignoring their pleas and leaving them in \"muck and filth\" without toilets, water, or drains.",
+              "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
               "teacher_notes": {
-                "source_context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements. **Hinge Question:** How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?",
-                "hinge_question": "How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?"
+                "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+                "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
               },
               "id": "iae_l3_src_b",
-              "type": "visual",
-              "src": "/images/court_for_king_cholera.png"
+              "type": "written",
+              "src": "",
+              "text": "Sur, — May we beg and beseech your proteckshion and power. We are Sur, as it may be, livin in a Wilderniss, so far as the rest of London knows anything of us, or as the rich and great people care about. We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints. The Stenche of a Gully-hole is disgustin.",
+              "citation": "The Times (London), 5 July 1849 (\"A Sanitary Remonstrance\").",
+              "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sB.mp3",
+              "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…"
             }
           ],
           "heading": "Cesspools, Privies & Contaminated Pumps (1830–1840)",
@@ -4641,21 +4647,25 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Political Cartoon): John Leech, A Court for King Cholera (Punch, 1852)",
-          "context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements.",
-          "image": "/images/court_for_king_cholera.png",
-          "caption": "Source B: John Leech, \"A Court for King Cholera\", Punch magazine (September 1852). A satirical cartoon depicting cholera presiding over a filthy, neglected London slum court.",
-          "question_badge": "Symbolism & Social Satire",
-          "question": "How does John Leech use the character of 'King Cholera' to attack town leaders for neglecting filthy slums?",
-          "model_answer": "Leech draws cholera as a skeletal king ruling over rubbish heaps and dirty cesspools to warn town leaders that their neglect is killing thousands of poor citizens.",
-          "source_context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements.",
+          "title": "Source B (Working-Class Petition): \"A Sanitary Remonstrance\" by 54 Residents of St Giles, London (5 July 1849)",
+          "context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
+          "image": "",
+          "caption": "Collective letter signed by 54 poor working-class residents of Carrier Street, St Giles, published in The Times during the 1849 London cholera epidemic.",
+          "question_badge": "Working-Class Voice",
+          "question": "What does the language and tone of \"A Sanitary Remonstrance\" reveal about how working-class Londoners viewed the authorities during the 1849 cholera outbreak?",
+          "model_answer": "Writing directly to The Times despite limited formal schooling, the residents angrily accuse rich officials and the Sewer Company of ignoring their pleas and leaving them in \"muck and filth\" without toilets, water, or drains.",
+          "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
           "teacher_notes": {
-            "source_context": "Published in Punch in 1852 during Britain's second cholera pandemic, John Leech's cartoon attacked municipal apathy. The image depicts children playing on an open dunghill and an unlined cesspool pump surrounded by dilapidated tenements. **Hinge Question:** How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?",
-            "hinge_question": "How did satirical magazines like Punch use dark visual humor to pressure politicians into taking public health reform seriously?"
+            "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+            "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
           },
           "id": "iae_l3_src_b",
-          "type": "visual",
-          "src": "/images/court_for_king_cholera.png"
+          "type": "written",
+          "src": "",
+          "text": "Sur, — May we beg and beseech your proteckshion and power. We are Sur, as it may be, livin in a Wilderniss, so far as the rest of London knows anything of us, or as the rich and great people care about. We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints. The Stenche of a Gully-hole is disgustin.",
+          "citation": "The Times (London), 5 July 1849 (\"A Sanitary Remonstrance\").",
+          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sB.mp3",
+          "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…"
         },
         {
           "letter": "C",
@@ -5008,7 +5018,7 @@
           "Source A": "Contemporary warning handbill delivered to stocking manufacturers in Nottinghamshire during the height of the 1811 machine-breaking raids. **Hinge Question:** Why did skilled handloom weavers direct their rage at the machinery rather than solely demanding higher wages from factory owners?",
           "Source B": "George Cruikshank’s scathing satirical print attacked the Manchester magistrates and Yeomanry cavalry who charged 60,000 peaceful protesters listening to Henry Hunt. **Hinge Question:** How does Cruikshank’s satirical caption connect parliamentary disenfranchisement to economic class oppression?",
           "Source C": "Authentic threatening letter preserved in the Home Office records at The National Archives, Kew (HO 52/6). Between October and December 1830, anonymous handwritten notices signed \"Captain Swing\" were delivered to Hampshire squires, parsons, and magistrates, warning that barns and hayricks would be burned if wages were not raised and threshing machines destroyed. **Hinge Question:** Why did agricultural labourers invoke a mythical military commander (\"Captain Swing\") rather than naming real village leaders?",
-          "Source D": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall. **Hinge Question:** Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?",
+          "Source D": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies (Manchester Observer, 31 July 1819). **Class Discussion:** Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?",
           "Source E": "George Loveless was the leader of the Tolpuddle Martyrs—six Dorset agricultural labourers prosecuted under an obscure 1797 naval mutiny statute against unlawful oaths. **Hinge Question:** Why did the British government treat the formation of a peaceful agricultural trade union as an act of treason?"
         },
         "curriculum_link": "KS3 Popular Protest & State Repression (1811–1834): Comparing urban and local Hampshire rural protest from the Luddites and Peterloo to Captain Swing and Tolpuddle.",
@@ -5643,46 +5653,48 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>\n<p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>",
           "source": {
             "letter": "D",
-            "title": "Source D (Newspaper Record): Contemporary Report of the Winchester Special Assizes (Hampshire Chronicle, 1830)",
-            "context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall.",
-            "text": "“The Special Assizes at Winchester concluded this week. The sentences passed upon the rioters who have disturbed the peace of this county demonstrate that His Majesty’s government will tolerate no acts of insubordination or destruction of property. Six prisoners have received sentence of death, and upwards of one hundred are to be transported beyond the seas for life or for fourteen years. It is hoped that this severe example will restore tranquility to our agricultural districts.”",
-            "caption": "Source D: Report from the Hampshire Chronicle (December 1830), detailing the mass sentencing and penal transportation of over one hundred Hampshire farmworkers.",
-            "question_badge": "Reliability & Provenance",
-            "question": "How does this local newspaper report show the government's determination to crush rural unrest?",
-            "model_answer": "The report shows government determination by praising death sentences and mass transportations to Australia as a severe warning to keep farmworkers obedient.",
-            "source_context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall.",
+            "title": "Source D (Women’s Manifesto): Address of the Manchester Female Reform Society (July 1819)",
+            "context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies, asserting their right to campaign publicly to feed and protect their families.",
+            "text": "Dear Sisters of the Earth, It is with a spirit of peaceful consideration and due respect that we are induced to address you, upon the causes that have compelled us to associate together in aid of our suffering children, our dying parents, and the miserable partners of our woes. Bereft, not only of that support, the calls of nature require for existence; but the balm of sweet repose hath long been a stranger to us. Every succeeding night brings with it new terrors, so that we are sick of life...",
+            "caption": "Manifesto issued by the Manchester Female Reform Society (led by Mary Fildes and Susannah Saxton) in the Manchester Observer on 31 July 1819, shortly before Peterloo.",
+            "question_badge": "Gender & Protest",
+            "question": "How did the Manchester Female Reform Society justify stepping into public politics in 1819?",
+            "model_answer": "They argued that extreme poverty and the starvation of their children and families left women no choice but to organise peacefully alongside men for parliamentary reform.",
+            "source_context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies, asserting their right to campaign publicly to feed and protect their families.",
             "teacher_notes": {
-              "source_context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall. **Hinge Question:** Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?",
-              "hinge_question": "Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?"
+              "source_context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies (Manchester Observer, 31 July 1819). **Class Discussion:** Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?",
+              "hinge_question": "Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?"
             },
             "id": "iae_l4_src_d",
             "type": "written",
             "src": "",
             "image": "",
+            "citation": "Manchester Observer, 31 July 1819 (Address of the Manchester Female Reform Society, 20 July 1819).",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_4_sD.mp3",
-            "studio_voice_label": "Contemporary Report of the Winch…"
+            "studio_voice_label": "Address of the Manchester Female…"
           },
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Newspaper Record): Contemporary Report of the Winchester Special Assizes (Hampshire Chronicle, 1830)",
-              "context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall.",
-              "text": "“The Special Assizes at Winchester concluded this week. The sentences passed upon the rioters who have disturbed the peace of this county demonstrate that His Majesty’s government will tolerate no acts of insubordination or destruction of property. Six prisoners have received sentence of death, and upwards of one hundred are to be transported beyond the seas for life or for fourteen years. It is hoped that this severe example will restore tranquility to our agricultural districts.”",
-              "caption": "Source D: Report from the Hampshire Chronicle (December 1830), detailing the mass sentencing and penal transportation of over one hundred Hampshire farmworkers.",
-              "question_badge": "Reliability & Provenance",
-              "question": "How does this local newspaper report show the government's determination to crush rural unrest?",
-              "model_answer": "The report shows government determination by praising death sentences and mass transportations to Australia as a severe warning to keep farmworkers obedient.",
-              "source_context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall.",
+              "title": "Source D (Women’s Manifesto): Address of the Manchester Female Reform Society (July 1819)",
+              "context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies, asserting their right to campaign publicly to feed and protect their families.",
+              "text": "Dear Sisters of the Earth, It is with a spirit of peaceful consideration and due respect that we are induced to address you, upon the causes that have compelled us to associate together in aid of our suffering children, our dying parents, and the miserable partners of our woes. Bereft, not only of that support, the calls of nature require for existence; but the balm of sweet repose hath long been a stranger to us. Every succeeding night brings with it new terrors, so that we are sick of life...",
+              "caption": "Manifesto issued by the Manchester Female Reform Society (led by Mary Fildes and Susannah Saxton) in the Manchester Observer on 31 July 1819, shortly before Peterloo.",
+              "question_badge": "Gender & Protest",
+              "question": "How did the Manchester Female Reform Society justify stepping into public politics in 1819?",
+              "model_answer": "They argued that extreme poverty and the starvation of their children and families left women no choice but to organise peacefully alongside men for parliamentary reform.",
+              "source_context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies, asserting their right to campaign publicly to feed and protect their families.",
               "teacher_notes": {
-                "source_context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall. **Hinge Question:** Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?",
-                "hinge_question": "Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?"
+                "source_context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies (Manchester Observer, 31 July 1819). **Class Discussion:** Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?",
+                "hinge_question": "Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?"
               },
               "id": "iae_l4_src_d",
               "type": "written",
               "src": "",
               "image": "",
+              "citation": "Manchester Observer, 31 July 1819 (Address of the Manchester Female Reform Society, 20 July 1819).",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_4_sD.mp3",
-              "studio_voice_label": "Contemporary Report of the Winch…"
+              "studio_voice_label": "Address of the Manchester Female…"
             }
           ],
           "heading": "The Winchester Special Assizes & State Vengeance (December 1830)",
@@ -6315,24 +6327,25 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Newspaper Record): Contemporary Report of the Winchester Special Assizes (Hampshire Chronicle, 1830)",
-          "context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall.",
-          "text": "“The Special Assizes at Winchester concluded this week. The sentences passed upon the rioters who have disturbed the peace of this county demonstrate that His Majesty’s government will tolerate no acts of insubordination or destruction of property. Six prisoners have received sentence of death, and upwards of one hundred are to be transported beyond the seas for life or for fourteen years. It is hoped that this severe example will restore tranquility to our agricultural districts.”",
-          "caption": "Source D: Report from the Hampshire Chronicle (December 1830), detailing the mass sentencing and penal transportation of over one hundred Hampshire farmworkers.",
-          "question_badge": "Reliability & Provenance",
-          "question": "How does this local newspaper report show the government's determination to crush rural unrest?",
-          "model_answer": "The report shows government determination by praising death sentences and mass transportations to Australia as a severe warning to keep farmworkers obedient.",
-          "source_context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall.",
+          "title": "Source D (Women’s Manifesto): Address of the Manchester Female Reform Society (July 1819)",
+          "context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies, asserting their right to campaign publicly to feed and protect their families.",
+          "text": "Dear Sisters of the Earth, It is with a spirit of peaceful consideration and due respect that we are induced to address you, upon the causes that have compelled us to associate together in aid of our suffering children, our dying parents, and the miserable partners of our woes. Bereft, not only of that support, the calls of nature require for existence; but the balm of sweet repose hath long been a stranger to us. Every succeeding night brings with it new terrors, so that we are sick of life...",
+          "caption": "Manifesto issued by the Manchester Female Reform Society (led by Mary Fildes and Susannah Saxton) in the Manchester Observer on 31 July 1819, shortly before Peterloo.",
+          "question_badge": "Gender & Protest",
+          "question": "How did the Manchester Female Reform Society justify stepping into public politics in 1819?",
+          "model_answer": "They argued that extreme poverty and the starvation of their children and families left women no choice but to organise peacefully alongside men for parliamentary reform.",
+          "source_context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies, asserting their right to campaign publicly to feed and protect their families.",
           "teacher_notes": {
-            "source_context": "Newspaper report published in the Hampshire Chronicle during the Special Commission trials in Winchester Castle’s Great Hall. **Hinge Question:** Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?",
-            "hinge_question": "Why did the British state choose transportation to Australia rather than imprisonment inside local English county gaols?"
+            "source_context": "Weeks before the Peterloo Massacre of 16 August 1819 (where 168 of the 654 recorded casualties were women), working-class women in Manchester formed Female Reform Societies (Manchester Observer, 31 July 1819). **Class Discussion:** Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?",
+            "hinge_question": "Why did female reformers marching in white dresses at St Peter’s Field alarm the local magistrates so deeply?"
           },
           "id": "iae_l4_src_d",
           "type": "written",
           "src": "",
           "image": "",
+          "citation": "Manchester Observer, 31 July 1819 (Address of the Manchester Female Reform Society, 20 July 1819).",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_4_sD.mp3",
-          "studio_voice_label": "Contemporary Report of the Winch…"
+          "studio_voice_label": "Address of the Manchester Female…"
         },
         {
           "letter": "E",
@@ -6611,7 +6624,7 @@
               {
                 "time": "10–25m",
                 "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Interrogate the 1872 Pontefract liquorice ballot box (Source C) and debate: Was democracy conceded from above by fearful elites or won from below by popular agitation?"
+                "instruction": "Read Acts 3 & 4. Interrogate the 1872 Pontefract liquorice ballot box (Source E) and debate: Was democracy conceded from above by fearful elites or won from below by popular agitation?"
               },
               {
                 "time": "25–45m",
@@ -6645,8 +6658,8 @@
         ],
         "source_context": {
           "Source A": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
-          "Source B": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\"). **Hinge Question:** How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?",
-          "Source C": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners. **Hinge Question:** Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?",
+          "Source B": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+          "Source C": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
           "Source D": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
           "Source E": "In August 1872, Hugh Childers won re-election in Pontefract in the first British election where voters cast their ballots in private voting compartments. The box was sealed with liquorice stamps from a local confectionery factory to prevent fraud. **Hinge Question:** Why was the introduction of the secret ballot box the decisive turning point that allowed the working class to vote freely?"
         },
@@ -7246,40 +7259,48 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In October 1831, Whig Prime Minister Earl Grey introduced a Reform Bill, but the unelected Tory House of Lords rejected it. Nationwide fury erupted in the Bristol Reform riots and fires, where crowds burned the Bishop’s Palace and Queen Square while freeing imprisoned radicals. Aristocratic estates braced for open revolution.</p>\n<p class=\"prose-p\">When the Duke of Wellington blocked reform again in the May 1832 \"Days of May\" crisis, Francis Place targeted the banks. Placards reading \"Stop the Duke, go for gold\" urged savers to drain Bank of England vaults. Faced with a panic bank run for gold and King William IV’s threat to create pro-reform peers, the Tory House of Lords surrendered.</p>",
           "source": {
             "letter": "B",
-            "title": "Source B (Satirical Print): The School of Reform (Satirical Lithograph on the 1832 Reform Bill)",
-            "context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\").",
-            "image": "/images/school_of_reform.jpg",
-            "caption": "Source B: S. Gans (May 1831): \"The School of Reform: Conjugation of the Verb to Reform\", depicting Earl Grey forcing Tory opponents of the Reform Bill into submission (British Museum).",
-            "question_badge": "Symbolism & Social Satire",
-            "question": "Why did the cartoonist draw the Duke of Wellington wearing a dunce's cap inside a classroom?",
-            "model_answer": "The cartoonist made Wellington wear a dunce's cap to mock him for foolishly refusing to accept that Britain desperately needed political reform.",
-            "source_context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\").",
+            "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
+            "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+            "image": "",
+            "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
+            "question_badge": "Chartist Perspective",
+            "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
+            "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
+            "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
             "teacher_notes": {
-              "source_context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\"). **Hinge Question:** How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?",
-              "hinge_question": "How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?"
+              "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+              "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
             },
             "id": "iae_l5_src_b",
-            "type": "visual",
-            "src": "/images/school_of_reform.jpg"
+            "type": "written",
+            "src": "",
+            "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
+            "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+            "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
+            "studio_voice_label": "Address of the Female Political…"
           },
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Satirical Print): The School of Reform (Satirical Lithograph on the 1832 Reform Bill)",
-              "context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\").",
-              "image": "/images/school_of_reform.jpg",
-              "caption": "Source B: S. Gans (May 1831): \"The School of Reform: Conjugation of the Verb to Reform\", depicting Earl Grey forcing Tory opponents of the Reform Bill into submission (British Museum).",
-              "question_badge": "Symbolism & Social Satire",
-              "question": "Why did the cartoonist draw the Duke of Wellington wearing a dunce's cap inside a classroom?",
-              "model_answer": "The cartoonist made Wellington wear a dunce's cap to mock him for foolishly refusing to accept that Britain desperately needed political reform.",
-              "source_context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\").",
+              "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
+              "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+              "image": "",
+              "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
+              "question_badge": "Chartist Perspective",
+              "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
+              "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
+              "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
               "teacher_notes": {
-                "source_context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\"). **Hinge Question:** How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?",
-                "hinge_question": "How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?"
+                "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+                "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
               },
               "id": "iae_l5_src_b",
-              "type": "visual",
-              "src": "/images/school_of_reform.jpg"
+              "type": "written",
+              "src": "",
+              "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
+              "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+              "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
+              "studio_voice_label": "Address of the Female Political…"
             }
           ],
           "heading": "Bristol in Flames & The Days of May (1831–1832)",
@@ -7298,22 +7319,23 @@
             "letter": "C",
             "id": "iae_l5_src_c",
             "type": "written",
-            "title": "Source C (Statute Law): The Representation of the People Act 1832 (The Great Reform Act, 2 & 3 Will. IV, c. 45)",
-            "context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners.",
-            "text": "“Be it enacted that each of the boroughs enumerated in Schedule (A) shall cease to return any member to serve in Parliament... and each of the cities and towns enumerated in Schedule (C) [including Manchester, Birmingham, Leeds, and Sheffield] shall return two members... And be it enacted that every male person of full age, who shall occupy as owner or tenant any house, warehouse, or counting-house of the clear yearly value of not less than ten pounds, shall be entitled to vote.”",
-            "caption": "Source C: Key clauses of the Representation of the People Act 1832 (The Great Reform Act), showing the disenfranchisement of rotten boroughs and the £10 property requirement.",
-            "question_badge": "Political Power & Reform",
-            "question": "How did the terms of the 1832 Great Reform Act expand representation while still denying working-class men the vote?",
-            "model_answer": "The Act granted seats to large industrial cities like Manchester and Birmingham, but restricted voting to men owning or renting property worth £10 a year, excluding working-class wage earners.",
-            "source_context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners.",
+            "title": "Source C (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
+            "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+            "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
+            "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
+            "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
+            "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
             "teacher_notes": {
-              "source_context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners. **Hinge Question:** Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?",
-              "hinge_question": "Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?"
+              "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
+              "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
             },
             "src": "",
             "image": "",
+            "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sC.mp3",
-            "studio_voice_label": "The Representation of the People…"
+            "studio_voice_label": "William Cuffay’s Speech from the…"
           },
           "image": "/images/ks3_ind/ind_l5_b2_earl_grey_lawrence_npg.jpg",
           "image_alt": "Portrait of Whig Prime Minister Charles Grey, 2nd Earl Grey in dark double-breasted coat and high white cravat against a crimson background, after Sir Thomas Lawrence",
@@ -7323,22 +7345,23 @@
               "letter": "C",
               "id": "iae_l5_src_c",
               "type": "written",
-              "title": "Source C (Statute Law): The Representation of the People Act 1832 (The Great Reform Act, 2 & 3 Will. IV, c. 45)",
-              "context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners.",
-              "text": "“Be it enacted that each of the boroughs enumerated in Schedule (A) shall cease to return any member to serve in Parliament... and each of the cities and towns enumerated in Schedule (C) [including Manchester, Birmingham, Leeds, and Sheffield] shall return two members... And be it enacted that every male person of full age, who shall occupy as owner or tenant any house, warehouse, or counting-house of the clear yearly value of not less than ten pounds, shall be entitled to vote.”",
-              "caption": "Source C: Key clauses of the Representation of the People Act 1832 (The Great Reform Act), showing the disenfranchisement of rotten boroughs and the £10 property requirement.",
-              "question_badge": "Political Power & Reform",
-              "question": "How did the terms of the 1832 Great Reform Act expand representation while still denying working-class men the vote?",
-              "model_answer": "The Act granted seats to large industrial cities like Manchester and Birmingham, but restricted voting to men owning or renting property worth £10 a year, excluding working-class wage earners.",
-              "source_context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners.",
+              "title": "Source C (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
+              "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+              "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
+              "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
+              "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
+              "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
               "teacher_notes": {
-                "source_context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners. **Hinge Question:** Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?",
-                "hinge_question": "Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?"
+                "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
+                "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
               },
               "src": "",
               "image": "",
+              "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sC.mp3",
-              "studio_voice_label": "The Representation of the People…"
+              "studio_voice_label": "William Cuffay’s Speech from the…"
             }
           ],
           "heading": "The 1832 Great Reform Act: Triumph or \"Great Betrayal\"? (1832)",
@@ -7863,42 +7886,47 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Satirical Print): The School of Reform (Satirical Lithograph on the 1832 Reform Bill)",
-          "context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\").",
-          "image": "/images/school_of_reform.jpg",
-          "caption": "Source B: S. Gans (May 1831): \"The School of Reform: Conjugation of the Verb to Reform\", depicting Earl Grey forcing Tory opponents of the Reform Bill into submission (British Museum).",
-          "question_badge": "Symbolism & Social Satire",
-          "question": "Why did the cartoonist draw the Duke of Wellington wearing a dunce's cap inside a classroom?",
-          "model_answer": "The cartoonist made Wellington wear a dunce's cap to mock him for foolishly refusing to accept that Britain desperately needed political reform.",
-          "source_context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\").",
+          "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
+          "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+          "image": "",
+          "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
+          "question_badge": "Chartist Perspective",
+          "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
+          "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
+          "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
           "teacher_notes": {
-            "source_context": "Contemporary satirical print published by S. Gans (May 1831) during the national debate over the Great Reform Act. Prime Minister Earl Grey stands at the classroom lectern drilling anti-reform Tory politicians to conjugate \"the verb to reform\", while Lord Chancellor Brougham brandishes a giant birch rod and the Duke of Wellington weeps in a dunce’s cap (\"I cant Reform\"). **Hinge Question:** How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?",
-            "hinge_question": "How does Source B illustrate that parliamentary reform was viewed as a strict national discipline imposed on reluctant defenders of rotten boroughs?"
+            "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+            "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
           },
           "id": "iae_l5_src_b",
-          "type": "visual",
-          "src": "/images/school_of_reform.jpg"
+          "type": "written",
+          "src": "",
+          "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
+          "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
+          "studio_voice_label": "Address of the Female Political…"
         },
         {
           "letter": "C",
           "id": "iae_l5_src_c",
           "type": "written",
-          "title": "Source C (Statute Law): The Representation of the People Act 1832 (The Great Reform Act, 2 & 3 Will. IV, c. 45)",
-          "context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners.",
-          "text": "“Be it enacted that each of the boroughs enumerated in Schedule (A) shall cease to return any member to serve in Parliament... and each of the cities and towns enumerated in Schedule (C) [including Manchester, Birmingham, Leeds, and Sheffield] shall return two members... And be it enacted that every male person of full age, who shall occupy as owner or tenant any house, warehouse, or counting-house of the clear yearly value of not less than ten pounds, shall be entitled to vote.”",
-          "caption": "Source C: Key clauses of the Representation of the People Act 1832 (The Great Reform Act), showing the disenfranchisement of rotten boroughs and the £10 property requirement.",
-          "question_badge": "Political Power & Reform",
-          "question": "How did the terms of the 1832 Great Reform Act expand representation while still denying working-class men the vote?",
-          "model_answer": "The Act granted seats to large industrial cities like Manchester and Birmingham, but restricted voting to men owning or renting property worth £10 a year, excluding working-class wage earners.",
-          "source_context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners.",
+          "title": "Source C (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
+          "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+          "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
+          "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
+          "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
+          "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
           "teacher_notes": {
-            "source_context": "Enacted in June 1832, the Great Reform Act stripped 56 rotten boroughs of their MPs and created 143 new parliamentary seats for industrial towns. However, it introduced a strict £10 annual property threshold, granting the vote to middle-class factory owners while excluding working-class wage earners. **Hinge Question:** Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?",
-            "hinge_question": "Why did the £10 property qualification in the 1832 Reform Act deliberately empower factory owners while denying the vote to the working class who operated the mills?"
+            "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
+            "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
           },
           "src": "",
           "image": "",
+          "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sC.mp3",
-          "studio_voice_label": "The Representation of the People…"
+          "studio_voice_label": "William Cuffay’s Speech from the…"
         },
         {
           "letter": "D",

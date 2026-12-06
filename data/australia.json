@@ -705,7 +705,7 @@
           "Source B": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters. **Hinge Question:** Why did European imperial histories celebrate Cook as a \"lone discoverer\" while erasing the indispensable guidance of Polynesian navigator Tupaia?",
           "Source C": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
           "Source D": "At Possession Island in the Torres Strait, Cook hoisted the English flag and fired three volleys of musketry, declaring British sovereignty without consulting any First Nations people. **Hinge Question:** Why did Cook feel legally justified in claiming over 2,000 miles of inhabited coastline based solely on hoisting a flag on an offshore islet?",
-          "Source E": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius). **Hinge Question:** Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
+          "Source E": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -745,7 +745,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Possession Island & The Royal Claim\" and \"The Legal Fiction of Terra Nullius\") to complete the Verso spine, then interrogate Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal…), Source D (Manuscript Journal of Lieutenant James Cook Claiming…), Source E (Sir William Blackstone on the Legal Classification of…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Possession Island & The Royal Claim\" and \"The Legal Fiction of Terra Nullius\") to complete the Verso spine, then interrogate Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal…), Source D (Manuscript Journal of Lieutenant James Cook Claiming…), Source E (Dharawal Oral History of the 1770 Endeavour Arrival by Dr Shayne Williams) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -1055,50 +1055,50 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, eighteenth-century European property law judged land ownership by iron ploughs, stone walls, fences and permanent towns. Relying on Cook’s misleading journal notes calling First Nations peoples primitive nomads, British lawyers declared Australia <em>terra nullius</em>. That Latin legal phrase meant \"land belonging to nobody\".</p>\n<p class=\"prose-p\">By claiming Indigenous clans did not farm or own their homelands, London erased 65,000 years of lawful care on paper. Unlike in North America, the British Crown left no treaties signed with Indigenous clan elders. One false Latin label stripped First Nations peoples of legal land rights for the next two centuries.</p>",
           "source": {
             "letter": "E",
-            "title": "Source E (Written Document): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
+            "title": "Source E (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
             "type": "written",
-            "author": "Sir William Blackstone (Jurist and Judge)",
-            "date": "1765",
+            "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
+            "date": "2020 (recounting 1770 oral tradition)",
             "format": "written",
-            "caption": "Extract from Sir William Blackstone, Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal distinction between conquered lands and uninhabited territories.",
-            "content": "\"Plantations or colonies in distant countries are either such where the lands are claimed by right of occupancy only, by finding them desert and uncultivated, and peopling them from the mother-country; or where, when already cultivated, they have been either gained by conquest, or ceded to us by treaties. And both these rights are founded upon the law of nature, or at least upon that of nations.\"",
-            "context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
-            "model_answer": "Blackstone's legal treatise created the ideological framework that allowed the British Crown to treat inhabited Aboriginal lands as legally empty, denying First Nations customary ownership without firing a shot.",
-            "source_context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
+            "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
+            "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
+            "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+            "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
+            "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
             "teacher_notes": {
-              "source_context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius). **Hinge Question:** Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
-              "hinge_question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
+              "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
+              "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
             },
             "id": "aus_l1_src_e",
             "src": "",
             "image": "",
-            "question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
+            "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
             "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
-            "studio_voice_label": "Sir William Blackstone on the Le…"
+            "studio_voice_label": "Dharawal Oral History of the 177…"
           },
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Written Document): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
+              "title": "Source E (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
               "type": "written",
-              "author": "Sir William Blackstone (Jurist and Judge)",
-              "date": "1765",
+              "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
+              "date": "2020 (recounting 1770 oral tradition)",
               "format": "written",
-              "caption": "Extract from Sir William Blackstone, Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal distinction between conquered lands and uninhabited territories.",
-              "content": "\"Plantations or colonies in distant countries are either such where the lands are claimed by right of occupancy only, by finding them desert and uncultivated, and peopling them from the mother-country; or where, when already cultivated, they have been either gained by conquest, or ceded to us by treaties. And both these rights are founded upon the law of nature, or at least upon that of nations.\"",
-              "context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
-              "model_answer": "Blackstone's legal treatise created the ideological framework that allowed the British Crown to treat inhabited Aboriginal lands as legally empty, denying First Nations customary ownership without firing a shot.",
-              "source_context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
+              "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
+              "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
+              "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+              "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
+              "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
               "teacher_notes": {
-                "source_context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius). **Hinge Question:** Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
-                "hinge_question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
+                "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
+                "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
               },
               "id": "aus_l1_src_e",
               "src": "",
               "image": "",
-              "question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
+              "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
               "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
-              "studio_voice_label": "Sir William Blackstone on the Le…"
+              "studio_voice_label": "Dharawal Oral History of the 177…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, eighteenth-century European property law judged land ownership by iron ploughs, stone walls, fences and permanent towns. Relying on Cook’s misleading journal notes calling First Nations peoples primitive nomads, British lawyers declared Australia <em>terra nullius</em>. That Latin legal phrase meant \"land belonging to nobody\".</p>\n<p class=\"prose-p\">By claiming Indigenous clans did not farm or own their homelands, London erased 65,000 years of lawful care on paper. Unlike in North America, the British Crown left no treaties signed with Indigenous clan elders. One false Latin label stripped First Nations peoples of legal land rights for the next two centuries.</p>",
@@ -1619,26 +1619,26 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Written Document): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
+          "title": "Source E (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
           "type": "written",
-          "author": "Sir William Blackstone (Jurist and Judge)",
-          "date": "1765",
+          "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
+          "date": "2020 (recounting 1770 oral tradition)",
           "format": "written",
-          "caption": "Extract from Sir William Blackstone, Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal distinction between conquered lands and uninhabited territories.",
-          "content": "\"Plantations or colonies in distant countries are either such where the lands are claimed by right of occupancy only, by finding them desert and uncultivated, and peopling them from the mother-country; or where, when already cultivated, they have been either gained by conquest, or ceded to us by treaties. And both these rights are founded upon the law of nature, or at least upon that of nations.\"",
-          "context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
-          "model_answer": "Blackstone's legal treatise created the ideological framework that allowed the British Crown to treat inhabited Aboriginal lands as legally empty, denying First Nations customary ownership without firing a shot.",
-          "source_context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
+          "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
+          "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
+          "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+          "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
+          "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
           "teacher_notes": {
-            "source_context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius). **Hinge Question:** Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
-            "hinge_question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
+            "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
+            "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
           },
           "id": "aus_l1_src_e",
           "src": "",
           "image": "",
-          "question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
+          "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
           "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
-          "studio_voice_label": "Sir William Blackstone on the Le…"
+          "studio_voice_label": "Dharawal Oral History of the 177…"
         }
       ],
       "tasks": [
@@ -2574,8 +2574,8 @@
           "Source A": "Following the American Revolution (1775–1783), Britain lost its primary destination for transported convicts, forcing thousands into squalid, disease-ridden prison hulks along the Thames and southern ports. **Hinge Question:** Why did the British government choose an expensive 15,000-mile voyage to Australia rather than constructing permanent prisons in Britain?",
           "Source B": "Bowes Smyth served as surgeon to over 100 female convicts aboard the Lady Penrhyn. **Hinge Question:** How does Bowes Smyth's meticulous medical record reflect Governor Phillip's emphasis on convict survival and health during the voyage?",
           "Source C": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?",
-          "Source D": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived. **Hinge Question:** Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
-          "Source E": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
+          "Source D": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches (London Chronicle, 1789 / HRNSW Vol. 2). **Class Discussion:** Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?",
+          "Source E": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour and the intense relief of winning conditional liberty (Penrith, 1794). **Class Discussion:** Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -2615,7 +2615,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Starvation Years\" and \"Convict Labour, The Lash & Emancipists\") to complete the Verso spine, then interrogate Source C (Francis Fowkes, Convict Sketch and Plan of Sydney…), Source D (Captain Watkin Tench on the Desperation of the…), Source E (Colonial Bench of Magistrates Record on Convict…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"The Starvation Years\" and \"Convict Labour, The Lash & Emancipists\") to complete the Verso spine, then interrogate Source C (Francis Fowkes, Convict Sketch and Plan of Sydney…), Source D (Anonymous Letter from a Female Convict at Port Jackson, 1788), Source E (Thomas Watling, Letters from an Exile at Botany-Bay, 1794) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -3114,50 +3114,50 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Between 1788 and 1790, the isolated penal settlement tottered on the brink of starvation. Most urban convicts lacked farming skills, while cheap iron hoes and axes snapped against dense Australian hardwood tree roots. Worse still, damp English seed grain rotted inside the sandy unproductive soil around Sydney Cove.</p>\n<p class=\"prose-p\">Disaster deepened in December 1789 when the relief supply ship HMS <em>Guardian</em> struck an Antarctic iceberg, ruining vital flour stores. While nearby Eora families fished plentifully from the harbour, Phillip enforced slashed rations equally for convicts, soldiers, and himself. To ease hunger, he shipped two hundred prisoners to fertile Norfolk Island to survive.</p>",
           "source": {
             "letter": "D",
-            "title": "Source D (Written Document): Captain Watkin Tench on the Desperation of the Starvation Years (1789–1790)",
+            "title": "Source D (Convict Letter): Anonymous Letter from a Female Convict at Port Jackson (14 November 1788)",
             "type": "written",
-            "author": "Captain Watkin Tench (Marine Corps)",
-            "date": "1793 (describing 1789–1790)",
+            "author": "Anonymous Female Convict (First Fleet)",
+            "date": "14 November 1788",
             "format": "written",
-            "caption": "Extract from Watkin Tench, A Complete Account of the Settlement at Port Jackson (1793), recounting the near-collapse of the penal colony during the food shortages of 1789–1790.",
-            "content": "\"Our flour was now nearly expended, and the meat was so rancid and decayed that it could hardly be eaten... The daily ration was reduced to two pounds of pork, two pounds and a half of flour, and two pounds of rice for seven days. Emaciation and debility were visible in every countenance. The distress of the people was heightened by the loss of the Sirius, our only hope of relief from abroad.\"",
-            "context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived.",
-            "model_answer": "Tench's account exposes how close the penal colony came to starvation due to poor planning, inadequate agricultural equipment, and complete isolation from imperial supply chains.",
-            "source_context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived.",
+            "caption": "Extract from a letter written by a First Fleet female convict at Sydney Cove in November 1788 and printed in the London Chronicle (1789; Historical Records of New South Wales, Vol. 2).",
+            "content": "I take the first opportunity that has been given us to acquaint you with our disconsolate situation in this solitary waste of the creation. Our passage, you may have heard by the first ships, was tolerably favourable; but the inconveniences since suffered for want of shelter, bedding, &c., are not to be imagined by any stranger. However, we have now two streets, if four rows of the most miserable huts you can possibly conceive of deserve that name.",
+            "context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches.",
+            "model_answer": "While official plans pictured an orderly penal settlement, this convict reveals extreme deprivation, missing bedding and shelter, and \"miserable huts\" barely surviving on the edge of starvation.",
+            "source_context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches.",
             "teacher_notes": {
-              "source_context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived. **Hinge Question:** Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
-              "hinge_question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?"
+              "source_context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches (London Chronicle, 1789 / HRNSW Vol. 2). **Class Discussion:** Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?",
+              "hinge_question": "Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?"
             },
             "id": "aus_l2_src_d",
             "src": "",
             "image": "",
-            "question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
+            "question": "How does this female convict’s description of Sydney Cove as a \"solitary waste of the creation\" contrast with official British plans for the penal colony?",
             "studio_audio": "/audio/sources/australia/lesson_2_sD.mp3",
-            "studio_voice_label": "Captain Watkin Tench on the Desp…"
+            "studio_voice_label": "Anonymous Letter from a Female C…"
           },
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Written Document): Captain Watkin Tench on the Desperation of the Starvation Years (1789–1790)",
+              "title": "Source D (Convict Letter): Anonymous Letter from a Female Convict at Port Jackson (14 November 1788)",
               "type": "written",
-              "author": "Captain Watkin Tench (Marine Corps)",
-              "date": "1793 (describing 1789–1790)",
+              "author": "Anonymous Female Convict (First Fleet)",
+              "date": "14 November 1788",
               "format": "written",
-              "caption": "Extract from Watkin Tench, A Complete Account of the Settlement at Port Jackson (1793), recounting the near-collapse of the penal colony during the food shortages of 1789–1790.",
-              "content": "\"Our flour was now nearly expended, and the meat was so rancid and decayed that it could hardly be eaten... The daily ration was reduced to two pounds of pork, two pounds and a half of flour, and two pounds of rice for seven days. Emaciation and debility were visible in every countenance. The distress of the people was heightened by the loss of the Sirius, our only hope of relief from abroad.\"",
-              "context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived.",
-              "model_answer": "Tench's account exposes how close the penal colony came to starvation due to poor planning, inadequate agricultural equipment, and complete isolation from imperial supply chains.",
-              "source_context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived.",
+              "caption": "Extract from a letter written by a First Fleet female convict at Sydney Cove in November 1788 and printed in the London Chronicle (1789; Historical Records of New South Wales, Vol. 2).",
+              "content": "I take the first opportunity that has been given us to acquaint you with our disconsolate situation in this solitary waste of the creation. Our passage, you may have heard by the first ships, was tolerably favourable; but the inconveniences since suffered for want of shelter, bedding, &c., are not to be imagined by any stranger. However, we have now two streets, if four rows of the most miserable huts you can possibly conceive of deserve that name.",
+              "context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches.",
+              "model_answer": "While official plans pictured an orderly penal settlement, this convict reveals extreme deprivation, missing bedding and shelter, and \"miserable huts\" barely surviving on the edge of starvation.",
+              "source_context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches.",
               "teacher_notes": {
-                "source_context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived. **Hinge Question:** Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
-                "hinge_question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?"
+                "source_context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches (London Chronicle, 1789 / HRNSW Vol. 2). **Class Discussion:** Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?",
+                "hinge_question": "Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?"
               },
               "id": "aus_l2_src_d",
               "src": "",
               "image": "",
-              "question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
+              "question": "How does this female convict’s description of Sydney Cove as a \"solitary waste of the creation\" contrast with official British plans for the penal colony?",
               "studio_audio": "/audio/sources/australia/lesson_2_sD.mp3",
-              "studio_voice_label": "Captain Watkin Tench on the Desp…"
+              "studio_voice_label": "Anonymous Letter from a Female C…"
             }
           ],
           "image": "/images/ks3_aus/aus_l2_b3_sydney_cove_port_jackson_bradley_1788.jpg",
@@ -3174,50 +3174,50 @@
           "caption": "The 1830 lithograph A Government Jail Gang, Sydney, N.S.W. by colonial artist Augustus Earle (National Library of Australia): Convict labour gangs cleared bush and quarried Sydney sandstone under harsh discipline, though Governor Phillip also granted 30-acre farms to industrious emancipists like James Ruse.",
           "source": {
             "letter": "E",
-            "title": "Source E (Written Document): Colonial Bench of Magistrates Record on Convict Discipline and Emancipist Land (1789–1791)",
+            "title": "Source E (Convict Letter): Thomas Watling, Letters from an Exile at Botany-Bay (1794)",
             "type": "written",
-            "author": "Colonial Court of Criminal Jurisdiction, Sydney",
-            "date": "1789–1791",
+            "author": "Thomas Watling (Transported Convict)",
+            "date": "1794",
             "format": "written",
-            "caption": "Official colonial court minutes recording corporal punishment for theft of food, contrasted with Governor Phillip's first land grant to emancipated convict James Ruse in 1791 (State Archives of NSW).",
-            "content": "\"At a Court of Criminal Jurisdiction... Prisoner John Caesar, convict, found guilty of absconding into the woods and stealing provisions from the public store. Ordered to receive 300 lashes with the cat-o'-nine-tails... By His Excellency Arthur Phillip Esq... Grant unto James Ruse, late convict, thirty acres of land at Rose Hill, having proved he can support himself and family without public assistance.\"",
-            "context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
-            "model_answer": "The judicial records illustrate that while the lash maintained totalitarian discipline, Phillip's policy of granting land to emancipists like James Ruse laid the foundation for a permanent free settler society.",
-            "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
+            "caption": "Published letter from Scottish artist and convict Thomas Watling to his aunt in Dumfries upon receiving his conditional emancipation (Penrith, 1794).",
+            "content": "My Dearest Aunt, Your loved Watling is at liberty! to say ought else is almost unnecessary, as I am conscious your amiable, tender heart, will now hope every thing. Indeed I am very incapable to write more at present; nor will I ever be master of sufficient language to give any semblance to these sensations I just now experience. True, I am in a remote clime, where Slavery wields her iron sceptre, and where slaves are at this moment attending me—yet blessed be Divine Mercy, I enjoy freedom!",
+            "context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour (\"where Slavery wields her iron sceptre\") and the intense relief of winning conditional liberty.",
+            "model_answer": "Although Watling had just gained personal liberty, he was surrounded by bound convicts forced into unpaid labour—showing how harsh penal servitude remained for those still under sentence.",
+            "source_context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour (\"where Slavery wields her iron sceptre\") and the intense relief of winning conditional liberty.",
             "teacher_notes": {
-              "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
-              "hinge_question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
+              "source_context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour and the intense relief of winning conditional liberty (Penrith, 1794). **Class Discussion:** Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?",
+              "hinge_question": "Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?"
             },
             "id": "aus_l2_src_e",
             "src": "",
             "image": "",
-            "question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+            "question": "Why does Thomas Watling describe the penal colony as a place \"where Slavery wields her iron sceptre\", even while celebrating his own freedom?",
             "studio_audio": "/audio/sources/australia/lesson_2_sE.mp3",
-            "studio_voice_label": "Colonial Bench of Magistrates Re…"
+            "studio_voice_label": "Thomas Watling (1794)"
           },
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Written Document): Colonial Bench of Magistrates Record on Convict Discipline and Emancipist Land (1789–1791)",
+              "title": "Source E (Convict Letter): Thomas Watling, Letters from an Exile at Botany-Bay (1794)",
               "type": "written",
-              "author": "Colonial Court of Criminal Jurisdiction, Sydney",
-              "date": "1789–1791",
+              "author": "Thomas Watling (Transported Convict)",
+              "date": "1794",
               "format": "written",
-              "caption": "Official colonial court minutes recording corporal punishment for theft of food, contrasted with Governor Phillip's first land grant to emancipated convict James Ruse in 1791 (State Archives of NSW).",
-              "content": "\"At a Court of Criminal Jurisdiction... Prisoner John Caesar, convict, found guilty of absconding into the woods and stealing provisions from the public store. Ordered to receive 300 lashes with the cat-o'-nine-tails... By His Excellency Arthur Phillip Esq... Grant unto James Ruse, late convict, thirty acres of land at Rose Hill, having proved he can support himself and family without public assistance.\"",
-              "context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
-              "model_answer": "The judicial records illustrate that while the lash maintained totalitarian discipline, Phillip's policy of granting land to emancipists like James Ruse laid the foundation for a permanent free settler society.",
-              "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
+              "caption": "Published letter from Scottish artist and convict Thomas Watling to his aunt in Dumfries upon receiving his conditional emancipation (Penrith, 1794).",
+              "content": "My Dearest Aunt, Your loved Watling is at liberty! to say ought else is almost unnecessary, as I am conscious your amiable, tender heart, will now hope every thing. Indeed I am very incapable to write more at present; nor will I ever be master of sufficient language to give any semblance to these sensations I just now experience. True, I am in a remote clime, where Slavery wields her iron sceptre, and where slaves are at this moment attending me—yet blessed be Divine Mercy, I enjoy freedom!",
+              "context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour (\"where Slavery wields her iron sceptre\") and the intense relief of winning conditional liberty.",
+              "model_answer": "Although Watling had just gained personal liberty, he was surrounded by bound convicts forced into unpaid labour—showing how harsh penal servitude remained for those still under sentence.",
+              "source_context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour (\"where Slavery wields her iron sceptre\") and the intense relief of winning conditional liberty.",
               "teacher_notes": {
-                "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
-                "hinge_question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
+                "source_context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour and the intense relief of winning conditional liberty (Penrith, 1794). **Class Discussion:** Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?",
+                "hinge_question": "Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?"
               },
               "id": "aus_l2_src_e",
               "src": "",
               "image": "",
-              "question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+              "question": "Why does Thomas Watling describe the penal colony as a place \"where Slavery wields her iron sceptre\", even while celebrating his own freedom?",
               "studio_audio": "/audio/sources/australia/lesson_2_sE.mp3",
-              "studio_voice_label": "Colonial Bench of Magistrates Re…"
+              "studio_voice_label": "Thomas Watling (1794)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sydney Cove had no stone prison walls, so harsh physical punishments enforced order in the open air. Convicts quarried stone and cleared bush all day to build early roads and storehouses. Guards flogged offenders with the multi-tailed cat-o’-nine-tails lash for theft, drunkenness, or answering back.</p>\n<p class=\"prose-p\">Yet Phillip also offered hope to freed prisoners—known as emancipists—who completed their sentences. Industrious emancipists received 30-acre land grants, tools, and seed to become independent colonial farmers. At Rose Hill in 1791, pardoned Cornish convict James Ruse harvested thriving wheat and corn, nudging the hungry camp toward grain self-sufficiency.</p>"
@@ -3619,49 +3619,49 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Written Document): Captain Watkin Tench on the Desperation of the Starvation Years (1789–1790)",
+          "title": "Source D (Convict Letter): Anonymous Letter from a Female Convict at Port Jackson (14 November 1788)",
           "type": "written",
-          "author": "Captain Watkin Tench (Marine Corps)",
-          "date": "1793 (describing 1789–1790)",
+          "author": "Anonymous Female Convict (First Fleet)",
+          "date": "14 November 1788",
           "format": "written",
-          "caption": "Extract from Watkin Tench, A Complete Account of the Settlement at Port Jackson (1793), recounting the near-collapse of the penal colony during the food shortages of 1789–1790.",
-          "content": "\"Our flour was now nearly expended, and the meat was so rancid and decayed that it could hardly be eaten... The daily ration was reduced to two pounds of pork, two pounds and a half of flour, and two pounds of rice for seven days. Emaciation and debility were visible in every countenance. The distress of the people was heightened by the loss of the Sirius, our only hope of relief from abroad.\"",
-          "context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived.",
-          "model_answer": "Tench's account exposes how close the penal colony came to starvation due to poor planning, inadequate agricultural equipment, and complete isolation from imperial supply chains.",
-          "source_context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived.",
+          "caption": "Extract from a letter written by a First Fleet female convict at Sydney Cove in November 1788 and printed in the London Chronicle (1789; Historical Records of New South Wales, Vol. 2).",
+          "content": "I take the first opportunity that has been given us to acquaint you with our disconsolate situation in this solitary waste of the creation. Our passage, you may have heard by the first ships, was tolerably favourable; but the inconveniences since suffered for want of shelter, bedding, &c., are not to be imagined by any stranger. However, we have now two streets, if four rows of the most miserable huts you can possibly conceive of deserve that name.",
+          "context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches.",
+          "model_answer": "While official plans pictured an orderly penal settlement, this convict reveals extreme deprivation, missing bedding and shelter, and \"miserable huts\" barely surviving on the edge of starvation.",
+          "source_context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches.",
           "teacher_notes": {
-            "source_context": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived. **Hinge Question:** Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
-            "hinge_question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?"
+            "source_context": "Written ten months after the First Fleet landed at Port Jackson, this rare letter from an ordinary female convict reveals the acute shortage of shelter, bedding, and food behind official governors’ dispatches (London Chronicle, 1789 / HRNSW Vol. 2). **Class Discussion:** Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?",
+            "hinge_question": "Why are letters written by female convicts so much rarer in colonial archives than naval officers’ journals?"
           },
           "id": "aus_l2_src_d",
           "src": "",
           "image": "",
-          "question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
+          "question": "How does this female convict’s description of Sydney Cove as a \"solitary waste of the creation\" contrast with official British plans for the penal colony?",
           "studio_audio": "/audio/sources/australia/lesson_2_sD.mp3",
-          "studio_voice_label": "Captain Watkin Tench on the Desp…"
+          "studio_voice_label": "Anonymous Letter from a Female C…"
         },
         {
           "letter": "E",
-          "title": "Source E (Written Document): Colonial Bench of Magistrates Record on Convict Discipline and Emancipist Land (1789–1791)",
+          "title": "Source E (Convict Letter): Thomas Watling, Letters from an Exile at Botany-Bay (1794)",
           "type": "written",
-          "author": "Colonial Court of Criminal Jurisdiction, Sydney",
-          "date": "1789–1791",
+          "author": "Thomas Watling (Transported Convict)",
+          "date": "1794",
           "format": "written",
-          "caption": "Official colonial court minutes recording corporal punishment for theft of food, contrasted with Governor Phillip's first land grant to emancipated convict James Ruse in 1791 (State Archives of NSW).",
-          "content": "\"At a Court of Criminal Jurisdiction... Prisoner John Caesar, convict, found guilty of absconding into the woods and stealing provisions from the public store. Ordered to receive 300 lashes with the cat-o'-nine-tails... By His Excellency Arthur Phillip Esq... Grant unto James Ruse, late convict, thirty acres of land at Rose Hill, having proved he can support himself and family without public assistance.\"",
-          "context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
-          "model_answer": "The judicial records illustrate that while the lash maintained totalitarian discipline, Phillip's policy of granting land to emancipists like James Ruse laid the foundation for a permanent free settler society.",
-          "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
+          "caption": "Published letter from Scottish artist and convict Thomas Watling to his aunt in Dumfries upon receiving his conditional emancipation (Penrith, 1794).",
+          "content": "My Dearest Aunt, Your loved Watling is at liberty! to say ought else is almost unnecessary, as I am conscious your amiable, tender heart, will now hope every thing. Indeed I am very incapable to write more at present; nor will I ever be master of sufficient language to give any semblance to these sensations I just now experience. True, I am in a remote clime, where Slavery wields her iron sceptre, and where slaves are at this moment attending me—yet blessed be Divine Mercy, I enjoy freedom!",
+          "context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour (\"where Slavery wields her iron sceptre\") and the intense relief of winning conditional liberty.",
+          "model_answer": "Although Watling had just gained personal liberty, he was surrounded by bound convicts forced into unpaid labour—showing how harsh penal servitude remained for those still under sentence.",
+          "source_context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour (\"where Slavery wields her iron sceptre\") and the intense relief of winning conditional liberty.",
           "teacher_notes": {
-            "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
-            "hinge_question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
+            "source_context": "Transported for forging banknotes, Thomas Watling wrote home to Scotland describing both the crushing unfreedom of convict labour and the intense relief of winning conditional liberty (Penrith, 1794). **Class Discussion:** Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?",
+            "hinge_question": "Why should historians be cautious about treating an educated artist like Watling as typical of every convict transported to Botany Bay?"
           },
           "id": "aus_l2_src_e",
           "src": "",
           "image": "",
-          "question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+          "question": "Why does Thomas Watling describe the penal colony as a place \"where Slavery wields her iron sceptre\", even while celebrating his own freedom?",
           "studio_audio": "/audio/sources/australia/lesson_2_sE.mp3",
-          "studio_voice_label": "Colonial Bench of Magistrates Re…"
+          "studio_voice_label": "Thomas Watling (1794)"
         }
       ],
       "tasks": [
@@ -4603,10 +4603,10 @@
           }
         ],
         "source_context": {
-          "Source A": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates. **Hinge Question:** How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
+          "Source A": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong dictated this 1796 letter to Mr Phillips (NLA MS 4005), maintaining diplomatic ties across the ocean while declaring he was home. **Class Discussion:** Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?",
           "Source B": "In April 1789, a catastrophic smallpox epidemic struck the Eora. The disease killed between 50% and 70% of the Indigenous population around Sydney within months, crippling clan leadership and armed resistance. **Hinge Question:** Was the 1789 smallpox outbreak an accidental transmission from First Fleet medical vials, or a catastrophic consequence of European arrival?",
           "Source C": "Governor Phillip kidnapped Bennelong in 1789 to establish communication. Bennelong mastered English, negotiated between cultures, and visited London in 1792, but struggled upon returning to find acceptance in either society. **Hinge Question:** Did Bennelong's adoption of European clothing and diplomacy represent cultural collaboration or a strategic survival effort for his people?",
-          "Source D": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
+          "Source D": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes (SOAS MS 41645), candidly explaining that Aboriginal anger came from British settlement and fear of guns. **Class Discussion:** How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?",
           "Source E": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
         },
         "delivery_plan": {
@@ -4627,12 +4627,12 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Watkin Tench on Eora Custodianship and Marine Ecology…) and Source B (Surgeon John White's Journal on the 1789 Smallpox…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Woollarawarre Bennelong’s 1796 Letter to Mr Phillips) and Source B (Surgeon John White's Journal on the 1789 Smallpox…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
                 "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?\""
+                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does Bennelong’s 1796 letter show both diplomatic engagement with the British and his refusal to abandon his own Country?\""
               }
             ]
           },
@@ -4647,7 +4647,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Pemulwuy: The Rainbow Warrior\" and \"The Hawkesbury River Frontier War\") to complete the Verso spine, then interrogate Source C (Portrait of Woollarawarre Bennelong in European Dress…), Source D (Contemporary Engraving of Bidjigal Warrior in Bark…), Source E (Governor Philip Gidley King's Government Proclamation…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Pemulwuy: The Rainbow Warrior\" and \"The Hawkesbury River Frontier War\") to complete the Verso spine, then interrogate Source C (Portrait of Woollarawarre Bennelong in European Dress…), Source D (Patyegarang’s Dialogue in William Dawes’s Notebooks, 1790–1791), Source E (Governor Philip Gidley King's Government Proclamation…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -4737,50 +4737,50 @@
           "caption": "The ancient Eora sandstone rock engraving on the Sydney coast (Bondi, Gadigal/Birrabirragal Country): Across more than 65,000 years before 1788, over 250 First Nations cared for ancestral Country and marine ecosystems through Songlines, customary law, and seasonal fire-stick farming.",
           "source": {
             "letter": "A",
-            "title": "Source A (Written Document): Watkin Tench on Eora Custodianship and Marine Ecology (1789)",
+            "title": "Source A (Manuscript Letter): Woollarawarre Bennelong’s Letter to Mr Phillips (29 August 1796)",
             "type": "written",
-            "author": "Captain Watkin Tench",
-            "date": "1789",
+            "author": "Woollarawarre Bennelong (Wangal Elder)",
+            "date": "29 August 1796",
             "format": "written",
-            "caption": "Extract from Watkin Tench, A Narrative of the Expedition to Botany Bay (1789), describing Eora resource management and seasonal spearfishing along the shores of Port Jackson.",
-            "content": "\"Their dexterity in spearing fish is astonishing... They glide along the rocks with the stealth of cats, and strike their fish with an unerring aim. They never kill more than suffices for the immediate wants of the clan, and possess an intimate knowledge of every inlet, cove, and watercourse. They consider every tree and bay as belonging to particular families, inherited through immemorial custom.\"",
-            "context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates.",
-            "model_answer": "Tench's account proves that First Nations clans maintained clear territorial boundaries and sustainable ecological practices, directly contradicting British legal justifications that the continent was unowned.",
-            "source_context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates.",
+            "caption": "The earliest known letter written or dictated in English by an Aboriginal Australian, sent by Wangal diplomat Woollarawarre Bennelong to Lord Sydney’s steward Mr Phillips (National Library of Australia, MS 4005).",
+            "content": "Sir, I am very well. I hope you are very well. I live at the Governor's. I have every day dinner there. I have not my wife: another black man took her away: we have had muray doings: he speard me in the back, but I better now: his name is now farroway, all my friends alive & well, not me go to England no more I am at home now. I hope for you send me anything you pleas fers, hope all are well in England.",
+            "context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong returned to Sydney Cove and dictated this 1796 letter to Mr Phillips, maintaining diplomatic ties across the ocean while firmly declaring he was staying home.",
+            "model_answer": "It shows that Bennelong navigated British diplomacy and wrote to English contacts on his own terms, yet refused permanent assimilation and remained firmly rooted in his own Country and community.",
+            "source_context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong returned to Sydney Cove and dictated this 1796 letter to Mr Phillips, maintaining diplomatic ties across the ocean while firmly declaring he was staying home.",
             "teacher_notes": {
-              "source_context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates. **Hinge Question:** How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
-              "hinge_question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?"
+              "source_context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong dictated this 1796 letter to Mr Phillips (NLA MS 4005), maintaining diplomatic ties across the ocean while declaring he was home. **Class Discussion:** Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?",
+              "hinge_question": "Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?"
             },
             "id": "aus_l3_src_a",
             "src": "",
             "image": "",
-            "question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
+            "question": "What does Bennelong’s statement \"not me go to England no more I am at home now\" reveal about his relationship with the British?",
             "studio_audio": "/audio/sources/australia/lesson_3_sA.mp3",
-            "studio_voice_label": "Watkin Tench on Eora Custodiansh…"
+            "studio_voice_label": "Woollarawarre Bennelong’s Letter…"
           },
           "sources": [
             {
               "letter": "A",
-              "title": "Source A (Written Document): Watkin Tench on Eora Custodianship and Marine Ecology (1789)",
+              "title": "Source A (Manuscript Letter): Woollarawarre Bennelong’s Letter to Mr Phillips (29 August 1796)",
               "type": "written",
-              "author": "Captain Watkin Tench",
-              "date": "1789",
+              "author": "Woollarawarre Bennelong (Wangal Elder)",
+              "date": "29 August 1796",
               "format": "written",
-              "caption": "Extract from Watkin Tench, A Narrative of the Expedition to Botany Bay (1789), describing Eora resource management and seasonal spearfishing along the shores of Port Jackson.",
-              "content": "\"Their dexterity in spearing fish is astonishing... They glide along the rocks with the stealth of cats, and strike their fish with an unerring aim. They never kill more than suffices for the immediate wants of the clan, and possess an intimate knowledge of every inlet, cove, and watercourse. They consider every tree and bay as belonging to particular families, inherited through immemorial custom.\"",
-              "context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates.",
-              "model_answer": "Tench's account proves that First Nations clans maintained clear territorial boundaries and sustainable ecological practices, directly contradicting British legal justifications that the continent was unowned.",
-              "source_context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates.",
+              "caption": "The earliest known letter written or dictated in English by an Aboriginal Australian, sent by Wangal diplomat Woollarawarre Bennelong to Lord Sydney’s steward Mr Phillips (National Library of Australia, MS 4005).",
+              "content": "Sir, I am very well. I hope you are very well. I live at the Governor's. I have every day dinner there. I have not my wife: another black man took her away: we have had muray doings: he speard me in the back, but I better now: his name is now farroway, all my friends alive & well, not me go to England no more I am at home now. I hope for you send me anything you pleas fers, hope all are well in England.",
+              "context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong returned to Sydney Cove and dictated this 1796 letter to Mr Phillips, maintaining diplomatic ties across the ocean while firmly declaring he was staying home.",
+              "model_answer": "It shows that Bennelong navigated British diplomacy and wrote to English contacts on his own terms, yet refused permanent assimilation and remained firmly rooted in his own Country and community.",
+              "source_context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong returned to Sydney Cove and dictated this 1796 letter to Mr Phillips, maintaining diplomatic ties across the ocean while firmly declaring he was staying home.",
               "teacher_notes": {
-                "source_context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates. **Hinge Question:** How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
-                "hinge_question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?"
+                "source_context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong dictated this 1796 letter to Mr Phillips (NLA MS 4005), maintaining diplomatic ties across the ocean while declaring he was home. **Class Discussion:** Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?",
+                "hinge_question": "Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?"
               },
               "id": "aus_l3_src_a",
               "src": "",
               "image": "",
-              "question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
+              "question": "What does Bennelong’s statement \"not me go to England no more I am at home now\" reveal about his relationship with the British?",
               "studio_audio": "/audio/sources/australia/lesson_3_sA.mp3",
-              "studio_voice_label": "Watkin Tench on Eora Custodiansh…"
+              "studio_voice_label": "Woollarawarre Bennelong’s Letter…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> When British officers admired the open, park-like grasslands around Sydney Harbour, they mistook careful human management for wild nature. For over 65,000 years, First Nations peoples sustained the world’s oldest continuous living culture across Australia. More than 250 distinct language nations cared for defined homelands, from coastal Eora fishing clans to desert peoples.</p>\n<p class=\"prose-p\">Through seasonal fire-stick farming, elders lit cool mosaic grass burns that prevented destructive bushfires and encouraged fresh green shoots for grazing kangaroos. Across every river and ridge ran sacred Songlines. Those ancient spiritual tracks wove Dreaming creation stories, customary law, and memory maps into lifelong care for Country.</p>"
@@ -4994,24 +4994,26 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Other Eora leaders answered invasion with armed resistance rather than negotiation. From 1790, Bidjigal warrior and elder Pemulwuy united Bidjigal, Eora, and Dharug clans across the Sydney Basin in twelve years of guerrilla warfare. Knowing the British colony depended on harvests, his fighters speared livestock, raided grain stores, and kept burning settler farms.</p>\n<p class=\"prose-p\">In March 1797, Pemulwuy led around a hundred warriors into a bold daylight raid against British redcoats at the Battle of Parramatta. Cut down by seven buckshot wounds, he was chained inside a guarded prison infirmary. Weeks later, Pemulwuy escaped hospital with an iron leg-fetter still on his ankle, becoming a symbol of unconquered resistance.</p>",
           "source": {
             "letter": "D",
-            "title": "Source D (Visual Record): Contemporary Engraving of Bidjigal Warrior in Bark Canoe (c. 1798)",
-            "type": "visual",
-            "src": "/images/ks3_aus/aus_l3_s3_pemulwuy_canoe_spearfishing_1798.jpg",
-            "image": "/images/ks3_aus/aus_l3_s3_pemulwuy_canoe_spearfishing_1798.jpg",
-            "author": "David Collins (Published Engraving)",
-            "date": "c. 1798",
-            "format": "visual",
-            "caption": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798).",
-            "context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
-            "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilised the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
-            "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
+            "title": "Source D (Linguistic Dialogue): Patyegarang’s Words in William Dawes’s Sydney Language Notebooks (1790–1791)",
+            "type": "written",
+            "src": "",
+            "image": "",
+            "author": "Patyegarang (Cammeraygal Woman) & Lt William Dawes",
+            "date": "1790–1791",
+            "format": "written",
+            "caption": "Verbatim recorded exchange from Book B (pages 21 and 34) of Lieutenant William Dawes’s Sydney language notebooks preserved at SOAS Library, University of London (MS 41645).",
+            "context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes, candidly explaining that Aboriginal anger came from British settlement and fear of guns.",
+            "model_answer": "Patyegarang explains directly that frontier violence was triggered by permanent British occupation of Eora land and the threat of firearms, rather than random hostility.",
+            "source_context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes, candidly explaining that Aboriginal anger came from British settlement and fear of guns.",
             "teacher_notes": {
-              "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
-              "hinge_question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
+              "source_context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes (SOAS MS 41645), candidly explaining that Aboriginal anger came from British settlement and fear of guns. **Class Discussion:** How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?",
+              "hinge_question": "How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?"
             },
             "id": "aus_l3_src_d",
-            "image_alt": "1798 copperplate engraving published in David Collins's Account of the English Colony in New South Wales showing an Eora warrior kneeling in a tied bark canoe (nawi) on Port Jackson poised to strike fish with a multi-pronged spear.",
-            "question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
+            "question": "What do Patyegarang’s two short answers—\"Because the white men are settled here\" and \"Because of the Guns\"—reveal about the real causes of frontier conflict?",
+            "content": "In Book B, page 34, when Lieutenant William Dawes asked Patyegarang why Aboriginal people (\"black men\") were angry and why a white man had been wounded between Parramatta (Kadi) and Sydney (Waráŋ), Patyegarang replied: \"Inyám ŋal wí̇ w. m.\" — translated by Dawes as \"Because the white men are settled here.\" Asked further why her Cammeraygal people were afraid, Patyegarang answered simply: \"Gūnin\" — \"Because of the Guns.\" Elsewhere (Book B, page 21), she taught Dawes the word \"Putuwá\" — \"To warm one's hand by the fire & then to squeeze gently the fingers of another person.\"",
+            "studio_audio": "/audio/sources/australia/lesson_3_sD.mp3",
+            "studio_voice_label": "Patyegarang’s Words in William D…"
           },
           "image": "/images/ks3_aus/aus_l3_b3_aborigines_spears_clash_lycett.jpg",
           "image_alt": "c. 1820 watercolour by Joseph Lycett showing First Nations warriors massed along sandstone cliffs and a rocky foreshore hurling barbed spears at Europeans in a rowing boat.",
@@ -5019,24 +5021,26 @@
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Visual Record): Contemporary Engraving of Bidjigal Warrior in Bark Canoe (c. 1798)",
-              "type": "visual",
-              "src": "/images/ks3_aus/aus_l3_s3_pemulwuy_canoe_spearfishing_1798.jpg",
-              "image": "/images/ks3_aus/aus_l3_s3_pemulwuy_canoe_spearfishing_1798.jpg",
-              "author": "David Collins (Published Engraving)",
-              "date": "c. 1798",
-              "format": "visual",
-              "caption": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798).",
-              "context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
-              "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilised the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
-              "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
+              "title": "Source D (Linguistic Dialogue): Patyegarang’s Words in William Dawes’s Sydney Language Notebooks (1790–1791)",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "author": "Patyegarang (Cammeraygal Woman) & Lt William Dawes",
+              "date": "1790–1791",
+              "format": "written",
+              "caption": "Verbatim recorded exchange from Book B (pages 21 and 34) of Lieutenant William Dawes’s Sydney language notebooks preserved at SOAS Library, University of London (MS 41645).",
+              "context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes, candidly explaining that Aboriginal anger came from British settlement and fear of guns.",
+              "model_answer": "Patyegarang explains directly that frontier violence was triggered by permanent British occupation of Eora land and the threat of firearms, rather than random hostility.",
+              "source_context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes, candidly explaining that Aboriginal anger came from British settlement and fear of guns.",
               "teacher_notes": {
-                "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
-                "hinge_question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
+                "source_context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes (SOAS MS 41645), candidly explaining that Aboriginal anger came from British settlement and fear of guns. **Class Discussion:** How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?",
+                "hinge_question": "How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?"
               },
               "id": "aus_l3_src_d",
-              "image_alt": "1798 copperplate engraving published in David Collins's Account of the English Colony in New South Wales showing an Eora warrior kneeling in a tied bark canoe (nawi) on Port Jackson poised to strike fish with a multi-pronged spear.",
-              "question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
+              "question": "What do Patyegarang’s two short answers—\"Because the white men are settled here\" and \"Because of the Guns\"—reveal about the real causes of frontier conflict?",
+              "content": "In Book B, page 34, when Lieutenant William Dawes asked Patyegarang why Aboriginal people (\"black men\") were angry and why a white man had been wounded between Parramatta (Kadi) and Sydney (Waráŋ), Patyegarang replied: \"Inyám ŋal wí̇ w. m.\" — translated by Dawes as \"Because the white men are settled here.\" Asked further why her Cammeraygal people were afraid, Patyegarang answered simply: \"Gūnin\" — \"Because of the Guns.\" Elsewhere (Book B, page 21), she taught Dawes the word \"Putuwá\" — \"To warm one's hand by the fire & then to squeeze gently the fingers of another person.\"",
+              "studio_audio": "/audio/sources/australia/lesson_3_sD.mp3",
+              "studio_voice_label": "Patyegarang’s Words in William D…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Other Eora leaders answered invasion with armed resistance rather than negotiation. From 1790, Bidjigal warrior and elder Pemulwuy united Bidjigal, Eora, and Dharug clans across the Sydney Basin in twelve years of guerrilla warfare. Knowing the British colony depended on harvests, his fighters speared livestock, raided grain stores, and kept burning settler farms.</p>\n<p class=\"prose-p\">In March 1797, Pemulwuy led around a hundred warriors into a bold daylight raid against British redcoats at the Battle of Parramatta. Cut down by seven buckshot wounds, he was chained inside a guarded prison infirmary. Weeks later, Pemulwuy escaped hospital with an iron leg-fetter still on his ankle, becoming a symbol of unconquered resistance.</p>"
@@ -5421,26 +5425,26 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Written Document): Watkin Tench on Eora Custodianship and Marine Ecology (1789)",
+          "title": "Source A (Manuscript Letter): Woollarawarre Bennelong’s Letter to Mr Phillips (29 August 1796)",
           "type": "written",
-          "author": "Captain Watkin Tench",
-          "date": "1789",
+          "author": "Woollarawarre Bennelong (Wangal Elder)",
+          "date": "29 August 1796",
           "format": "written",
-          "caption": "Extract from Watkin Tench, A Narrative of the Expedition to Botany Bay (1789), describing Eora resource management and seasonal spearfishing along the shores of Port Jackson.",
-          "content": "\"Their dexterity in spearing fish is astonishing... They glide along the rocks with the stealth of cats, and strike their fish with an unerring aim. They never kill more than suffices for the immediate wants of the clan, and possess an intimate knowledge of every inlet, cove, and watercourse. They consider every tree and bay as belonging to particular families, inherited through immemorial custom.\"",
-          "context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates.",
-          "model_answer": "Tench's account proves that First Nations clans maintained clear territorial boundaries and sustainable ecological practices, directly contradicting British legal justifications that the continent was unowned.",
-          "source_context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates.",
+          "caption": "The earliest known letter written or dictated in English by an Aboriginal Australian, sent by Wangal diplomat Woollarawarre Bennelong to Lord Sydney’s steward Mr Phillips (National Library of Australia, MS 4005).",
+          "content": "Sir, I am very well. I hope you are very well. I live at the Governor's. I have every day dinner there. I have not my wife: another black man took her away: we have had muray doings: he speard me in the back, but I better now: his name is now farroway, all my friends alive & well, not me go to England no more I am at home now. I hope for you send me anything you pleas fers, hope all are well in England.",
+          "context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong returned to Sydney Cove and dictated this 1796 letter to Mr Phillips, maintaining diplomatic ties across the ocean while firmly declaring he was staying home.",
+          "model_answer": "It shows that Bennelong navigated British diplomacy and wrote to English contacts on his own terms, yet refused permanent assimilation and remained firmly rooted in his own Country and community.",
+          "source_context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong returned to Sydney Cove and dictated this 1796 letter to Mr Phillips, maintaining diplomatic ties across the ocean while firmly declaring he was staying home.",
           "teacher_notes": {
-            "source_context": "Tench was one of the few British officers who attempted to understand Indigenous society, noting that land and water were divided into familial estates. **Hinge Question:** How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
-            "hinge_question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?"
+            "source_context": "After travelling to London with Governor Phillip in 1792–1795, Wangal leader Woollarawarre Bennelong dictated this 1796 letter to Mr Phillips (NLA MS 4005), maintaining diplomatic ties across the ocean while declaring he was home. **Class Discussion:** Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?",
+            "hinge_question": "Why is Bennelong’s 1796 letter such an extraordinary milestone for historians studying early Aboriginal–British relations?"
           },
           "id": "aus_l3_src_a",
           "src": "",
           "image": "",
-          "question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
+          "question": "What does Bennelong’s statement \"not me go to England no more I am at home now\" reveal about his relationship with the British?",
           "studio_audio": "/audio/sources/australia/lesson_3_sA.mp3",
-          "studio_voice_label": "Watkin Tench on Eora Custodiansh…"
+          "studio_voice_label": "Woollarawarre Bennelong’s Letter…"
         },
         {
           "letter": "B",
@@ -5488,24 +5492,26 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Visual Record): Contemporary Engraving of Bidjigal Warrior in Bark Canoe (c. 1798)",
-          "type": "visual",
-          "src": "/images/ks3_aus/aus_l3_s3_pemulwuy_canoe_spearfishing_1798.jpg",
-          "image": "/images/ks3_aus/aus_l3_s3_pemulwuy_canoe_spearfishing_1798.jpg",
-          "author": "David Collins (Published Engraving)",
-          "date": "c. 1798",
-          "format": "visual",
-          "caption": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798).",
-          "context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
-          "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilised the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
-          "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
+          "title": "Source D (Linguistic Dialogue): Patyegarang’s Words in William Dawes’s Sydney Language Notebooks (1790–1791)",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "author": "Patyegarang (Cammeraygal Woman) & Lt William Dawes",
+          "date": "1790–1791",
+          "format": "written",
+          "caption": "Verbatim recorded exchange from Book B (pages 21 and 34) of Lieutenant William Dawes’s Sydney language notebooks preserved at SOAS Library, University of London (MS 41645).",
+          "context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes, candidly explaining that Aboriginal anger came from British settlement and fear of guns.",
+          "model_answer": "Patyegarang explains directly that frontier violence was triggered by permanent British occupation of Eora land and the threat of firearms, rather than random hostility.",
+          "source_context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes, candidly explaining that Aboriginal anger came from British settlement and fear of guns.",
           "teacher_notes": {
-            "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
-            "hinge_question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
+            "source_context": "Around 1790–1791, a young Cammeraygal woman named Patyegarang taught the Gadigal/Sydney language to Royal Marine officer William Dawes (SOAS MS 41645), candidly explaining that Aboriginal anger came from British settlement and fear of guns. **Class Discussion:** How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?",
+            "hinge_question": "How does Patyegarang’s dialogue with Dawes show both rare cross-cultural trust and the underlying terror of armed colonisation?"
           },
           "id": "aus_l3_src_d",
-          "image_alt": "1798 copperplate engraving published in David Collins's Account of the English Colony in New South Wales showing an Eora warrior kneeling in a tied bark canoe (nawi) on Port Jackson poised to strike fish with a multi-pronged spear.",
-          "question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
+          "question": "What do Patyegarang’s two short answers—\"Because the white men are settled here\" and \"Because of the Guns\"—reveal about the real causes of frontier conflict?",
+          "content": "In Book B, page 34, when Lieutenant William Dawes asked Patyegarang why Aboriginal people (\"black men\") were angry and why a white man had been wounded between Parramatta (Kadi) and Sydney (Waráŋ), Patyegarang replied: \"Inyám ŋal wí̇ w. m.\" — translated by Dawes as \"Because the white men are settled here.\" Asked further why her Cammeraygal people were afraid, Patyegarang answered simply: \"Gūnin\" — \"Because of the Guns.\" Elsewhere (Book B, page 21), she taught Dawes the word \"Putuwá\" — \"To warm one's hand by the fire & then to squeeze gently the fingers of another person.\"",
+          "studio_audio": "/audio/sources/australia/lesson_3_sD.mp3",
+          "studio_voice_label": "Patyegarang’s Words in William D…"
         },
         {
           "letter": "E",
@@ -6509,7 +6515,7 @@
         "source_context": {
           "Source A": "The first major armed clash in Tasmania occurred at Risdon Cove in 1804 when British troops fired on a peaceful kangaroo hunting party, setting the precedent for violent conflict. **Hinge Question:** Why did the British military respond to an Indigenous kangaroo hunt with lethal artillery fire?",
           "Source B": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
-          "Source C": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak. **Hinge Question:** Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
+          "Source C": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 (CSO 11/26 / CO 280/200) to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken. **Class Discussion:** How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?",
           "Source D": "The British Parliament investigated colonial frontier violence following reports from humanitarians and missionaries, producing a devastating condemnation of pastoral expansion. **Hinge Question:** Why did the British Parliament express \"deepest sorrow and national humiliation\" in London, yet fail to stop pastoral squatters from seizing Indigenous land in Australia?",
           "Source E": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?"
         },
@@ -6551,7 +6557,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Squatters and the Great Merino Land Grab\" and \"The Myall Creek Reckoning\") to complete the Verso spine, then interrogate Source C (George Augustus Robinson, Tasmanian Journals on the…), Source D (Report of the British Parliamentary Select Committee…), Source E (Deposition of William Hobbs on the Myall Creek…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Squatters and the Great Merino Land Grab\" and \"The Myall Creek Reckoning\") to complete the Verso spine, then interrogate Source C (The 1846 Wybalenna Petition to Queen Victoria), Source D (Report of the British Parliamentary Select Committee…), Source E (Deposition of William Hobbs on the Myall Creek…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -6905,50 +6911,50 @@
           "caption": "The 1866 Hobart studio portrait of Nuennonne envoy Truganini wearing a traditional shell necklace (photographed by Charles Woolley, National Library of Australia): Betrayed after negotiating an end to fighting, Truganini and 200 Palawa survivors were exiled to windswept Wybalenna on Flinders Island.",
           "source": {
             "letter": "C",
-            "title": "Source C (Written Document): George Augustus Robinson, Tasmanian Journals on the Exile to Wybalenna (1831–1835)",
+            "title": "Source C (Petition): The Wybalenna (Flinders Island) Petition to Queen Victoria (17 February 1846)",
             "type": "written",
-            "author": "George Augustus Robinson (Colonial Conciliator)",
-            "date": "1831–1835",
+            "author": "Walter George Arthur, Davy Bruny, King Tippo, Washington, Neptune & Palawa Petitioners",
+            "date": "17 February 1846",
             "format": "written",
-            "caption": "Extracts from George Augustus Robinson's journals recounting his \"Friendly Mission\" persuading surviving Tasmanian Aboriginal people to surrender their lands and relocate to Flinders Island (State Library of NSW).",
-            "content": "\"I told them that the Governor was good, and that if they accompanied me across the waters to the islands, they should have houses built, clothes given them, and plenty of food, and that no white man should ever harm them again... But when they arrived at Flinders Island, the damp and cold winds brought sickness among them. They sat gazing across the sea towards their native mountains, weeping bitterly for country.\"",
-            "context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak.",
-            "model_answer": "Robinson's journal records the devastating human cost of forced exile, showing that promises of British imperial protection resulted in tragic disease, despair, and cultural loss at Wybalenna.",
-            "source_context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak.",
+            "caption": "Petition drafted by Walter George Arthur and signed by eight Aboriginal Tasmanian elders at Wybalenna on Flinders Island, appealed directly to Queen Victoria (Tasmanian Archives CSO 11/26 / TNA CO 280/200).",
+            "content": "The Humble Petition of the Free Aborigines Inhabitants of Van Diemens who live upon Flinders Island in Bass Strait. …. we your Majestys Petitioners are your Free Children, that we were not taken Prisoners but freely gave up our Country to Colonel Arthur then the Governor after defending ourselves. Your Petitioners humbly state to you Majesty that Mr Robinson made for us and with Colonel Arthur an agreement which we have not lost from our Minds since and we have made our part of it good.",
+            "context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken.",
+            "model_answer": "By presenting themselves as free people who had negotiated terms after defending their homeland, they used British legal language to hold the Crown accountable for breaking promises of care and eventual return.",
+            "source_context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken.",
             "teacher_notes": {
-              "source_context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak. **Hinge Question:** Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
-              "hinge_question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?"
+              "source_context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 (CSO 11/26 / CO 280/200) to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken. **Class Discussion:** How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?",
+              "hinge_question": "How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?"
             },
             "id": "aus_l4_src_c",
             "src": "",
             "image": "",
-            "question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
+            "question": "Why did the Palawa petitioners insist to Queen Victoria that they were \"not taken Prisoners\" and had kept their side of an \"agreement\"?",
             "studio_audio": "/audio/sources/australia/lesson_4_sC.mp3",
-            "studio_voice_label": "George Augustus Robinson"
+            "studio_voice_label": "The Wybalenna (Flinders Island)…"
           },
           "sources": [
             {
               "letter": "C",
-              "title": "Source C (Written Document): George Augustus Robinson, Tasmanian Journals on the Exile to Wybalenna (1831–1835)",
+              "title": "Source C (Petition): The Wybalenna (Flinders Island) Petition to Queen Victoria (17 February 1846)",
               "type": "written",
-              "author": "George Augustus Robinson (Colonial Conciliator)",
-              "date": "1831–1835",
+              "author": "Walter George Arthur, Davy Bruny, King Tippo, Washington, Neptune & Palawa Petitioners",
+              "date": "17 February 1846",
               "format": "written",
-              "caption": "Extracts from George Augustus Robinson's journals recounting his \"Friendly Mission\" persuading surviving Tasmanian Aboriginal people to surrender their lands and relocate to Flinders Island (State Library of NSW).",
-              "content": "\"I told them that the Governor was good, and that if they accompanied me across the waters to the islands, they should have houses built, clothes given them, and plenty of food, and that no white man should ever harm them again... But when they arrived at Flinders Island, the damp and cold winds brought sickness among them. They sat gazing across the sea towards their native mountains, weeping bitterly for country.\"",
-              "context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak.",
-              "model_answer": "Robinson's journal records the devastating human cost of forced exile, showing that promises of British imperial protection resulted in tragic disease, despair, and cultural loss at Wybalenna.",
-              "source_context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak.",
+              "caption": "Petition drafted by Walter George Arthur and signed by eight Aboriginal Tasmanian elders at Wybalenna on Flinders Island, appealed directly to Queen Victoria (Tasmanian Archives CSO 11/26 / TNA CO 280/200).",
+              "content": "The Humble Petition of the Free Aborigines Inhabitants of Van Diemens who live upon Flinders Island in Bass Strait. …. we your Majestys Petitioners are your Free Children, that we were not taken Prisoners but freely gave up our Country to Colonel Arthur then the Governor after defending ourselves. Your Petitioners humbly state to you Majesty that Mr Robinson made for us and with Colonel Arthur an agreement which we have not lost from our Minds since and we have made our part of it good.",
+              "context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken.",
+              "model_answer": "By presenting themselves as free people who had negotiated terms after defending their homeland, they used British legal language to hold the Crown accountable for breaking promises of care and eventual return.",
+              "source_context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken.",
               "teacher_notes": {
-                "source_context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak. **Hinge Question:** Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
-                "hinge_question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?"
+                "source_context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 (CSO 11/26 / CO 280/200) to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken. **Class Discussion:** How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?",
+                "hinge_question": "How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?"
               },
               "id": "aus_l4_src_c",
               "src": "",
               "image": "",
-              "question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
+              "question": "Why did the Palawa petitioners insist to Queen Victoria that they were \"not taken Prisoners\" and had kept their side of an \"agreement\"?",
               "studio_audio": "/audio/sources/australia/lesson_4_sC.mp3",
-              "studio_voice_label": "George Augustus Robinson"
+              "studio_voice_label": "The Wybalenna (Flinders Island)…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Between 1830 and 1835, British missionary George Augustus Robinson trekked through the Tasmanian bush seeking a truce. Travelling beside him as diplomat was Truganini, a Nuenonne Palawa woman whose mother, uncle, and fiancé had been murdered by colonists. Expecting temporary safety and eventual return to Country, around 200 surviving Palawa people agreed to relocate.</p>\n<p class=\"prose-p\">Colonial officials broke that promise, locking the families into permanent Flinders Island exile at cold, windswept Wybalenna camp. Strict mission rules banned traditional ceremony and language to erase Palawa culture. Freezing gales, salted rations, and chest disease killed over 150 exiles within a decade—though Truganini and the Palawa community endured.</p>"
@@ -7441,26 +7447,26 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Written Document): George Augustus Robinson, Tasmanian Journals on the Exile to Wybalenna (1831–1835)",
+          "title": "Source C (Petition): The Wybalenna (Flinders Island) Petition to Queen Victoria (17 February 1846)",
           "type": "written",
-          "author": "George Augustus Robinson (Colonial Conciliator)",
-          "date": "1831–1835",
+          "author": "Walter George Arthur, Davy Bruny, King Tippo, Washington, Neptune & Palawa Petitioners",
+          "date": "17 February 1846",
           "format": "written",
-          "caption": "Extracts from George Augustus Robinson's journals recounting his \"Friendly Mission\" persuading surviving Tasmanian Aboriginal people to surrender their lands and relocate to Flinders Island (State Library of NSW).",
-          "content": "\"I told them that the Governor was good, and that if they accompanied me across the waters to the islands, they should have houses built, clothes given them, and plenty of food, and that no white man should ever harm them again... But when they arrived at Flinders Island, the damp and cold winds brought sickness among them. They sat gazing across the sea towards their native mountains, weeping bitterly for country.\"",
-          "context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak.",
-          "model_answer": "Robinson's journal records the devastating human cost of forced exile, showing that promises of British imperial protection resulted in tragic disease, despair, and cultural loss at Wybalenna.",
-          "source_context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak.",
+          "caption": "Petition drafted by Walter George Arthur and signed by eight Aboriginal Tasmanian elders at Wybalenna on Flinders Island, appealed directly to Queen Victoria (Tasmanian Archives CSO 11/26 / TNA CO 280/200).",
+          "content": "The Humble Petition of the Free Aborigines Inhabitants of Van Diemens who live upon Flinders Island in Bass Strait. …. we your Majestys Petitioners are your Free Children, that we were not taken Prisoners but freely gave up our Country to Colonel Arthur then the Governor after defending ourselves. Your Petitioners humbly state to you Majesty that Mr Robinson made for us and with Colonel Arthur an agreement which we have not lost from our Minds since and we have made our part of it good.",
+          "context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken.",
+          "model_answer": "By presenting themselves as free people who had negotiated terms after defending their homeland, they used British legal language to hold the Crown accountable for breaking promises of care and eventual return.",
+          "source_context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken.",
           "teacher_notes": {
-            "source_context": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak. **Hinge Question:** Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
-            "hinge_question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?"
+            "source_context": "Exiled to Wybalenna on Flinders Island after the Black War, Aboriginal Tasmanian leaders used British legal petitioning in 1846 (CSO 11/26 / CO 280/200) to remind Queen Victoria that they were free negotiators whose agreement with Governor Arthur had been broken. **Class Discussion:** How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?",
+            "hinge_question": "How does the Wybalenna Petition overturn the colonial myth that Aboriginal Tasmanians surrendered passively?"
           },
           "id": "aus_l4_src_c",
           "src": "",
           "image": "",
-          "question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
+          "question": "Why did the Palawa petitioners insist to Queen Victoria that they were \"not taken Prisoners\" and had kept their side of an \"agreement\"?",
           "studio_audio": "/audio/sources/australia/lesson_4_sC.mp3",
-          "studio_voice_label": "George Augustus Robinson"
+          "studio_voice_label": "The Wybalenna (Flinders Island)…"
         },
         {
           "letter": "D",
@@ -8465,7 +8471,7 @@
           }
         ],
         "source_context": {
-          "Source A": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+          "Source A": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour (London, 1853). **Class Discussion:** Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?",
           "Source B": "Miners were compelled to pay exorbitant fees and carry this physical paper licence at all times, subject to twice-weekly armed police 'digger hunts'. This exact licence was issued to Italian-born digger leader Raffaello Carboni just weeks before the Eureka uprising. **Hinge Question:** Why was the requirement to produce a physical licence on demand so deeply resented by free miners?",
           "Source C": "On 1 December 1854, over 500 miners knelt beneath the blue-and-white Southern Cross flag and swore: \"We swear by the Southern Cross to stand truly by each other, and fight to defend our rights and liberties.\" Two days later, British troops stormed the stockade, killing 22 diggers. **Hinge Question:** Why did the Eureka rebellion become the foundational myth of Australian democracy despite being a military defeat?",
           "Source D": "The first major piece of legislation passed by the new Australian Federal Parliament in 1901 was the Immigration Restriction Act. Customs officers intentionally chose obscure European languages (like Gaelic or Lithuanian) to fail Chinese, Japanese, and Pacific Islander applicants. **Hinge Question:** Why did the Australian government implement a deceitful \"dictation test\" rather than passing an explicit ban based on race or skin colour?",
@@ -8489,12 +8495,12 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Edward Hargraves, Letter to the Colonial Secretary…) and Source B (Colony of Victoria Gold Mining Licence Issued to…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53) and Source B (Colony of Victoria Gold Mining Licence Issued to…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
                 "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?\""
+                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How did women’s daily labour on the Victorian goldfields differ from the myth of instant fortune?\""
               }
             ]
           },
@@ -8599,50 +8605,50 @@
           "caption": "The c. 1855 oil painting Australian Gold Diggings by Edwin Stocqueler (National Library of Australia): Following 1851 discoveries near Bathurst, Ballarat, and Bendigo, gold rush migration tripled Australia's colonial population to 1.2 million within a decade and transformed Melbourne.",
           "source": {
             "letter": "A",
-            "title": "Source A (Written Document): Edward Hargraves, Letter to the Colonial Secretary Announcing Payable Gold (May 1851)",
+            "title": "Source A (Goldfields Memoir): Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53 (1853)",
             "type": "written",
-            "author": "Edward Hammond Hargraves (Prospector)",
-            "date": "May 1851",
+            "author": "Mrs Charles (Ellen) Clacy",
+            "date": "1853",
             "format": "written",
-            "caption": "Official correspondence from prospector Edward Hargraves to Colonial Secretary Edward Deas Thomson, officially confirming the discovery of payable gold at Summerhill Creek near Bathurst (State Archives of NSW).",
-            "content": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will be awarded to me for this immense addition to the wealth and prosperity of the colony.\"",
-            "context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
-            "model_answer": "Hargraves' letter initiated the Australian Gold Rush, transforming the continent from an isolated pastoral and penal colony into one of the wealthiest and most ethnically diverse destinations in the world.",
-            "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+            "caption": "Eyewitness memoir by Ellen Clacy describing everyday meals and canvas tent life on the Victorian goldfields (London, 1853).",
+            "content": "Tin plates and pannicans, the same as are used for camping up, compose the breakfast, dinner, and tea service, which meals usually consist of the same dishes—mutton, damper, and tea. In some tents the soft influence of our sex is pleasingly apparent: the tins are as bright as silver, there are sheets as well as blankets on the beds, and perhaps a clean counterpane, with the addition of a dry sack or piece of carpet on the ground...",
+            "context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour—offering a vital corrective to male-dominated gold-rush tales.",
+            "model_answer": "Clacy reveals a monotonous, rough existence of mutton, damper, tea, and tinware in dirt-floor canvas tents, showing the exhausting domestic labour required just to keep diggings camps habitable.",
+            "source_context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour—offering a vital corrective to male-dominated gold-rush tales.",
             "teacher_notes": {
-              "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
-              "hinge_question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
+              "source_context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour (London, 1853). **Class Discussion:** Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?",
+              "hinge_question": "Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?"
             },
             "id": "aus_l5_src_a",
             "src": "",
             "image": "",
-            "question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+            "question": "How does Ellen Clacy’s description of daily food and tent life change the glamorous image of the 1850s Australian Gold Rush?",
             "studio_audio": "/audio/sources/australia/lesson_5_sA.mp3",
-            "studio_voice_label": "Edward Hargraves"
+            "studio_voice_label": "Ellen Clacy (1853)"
           },
           "sources": [
             {
               "letter": "A",
-              "title": "Source A (Written Document): Edward Hargraves, Letter to the Colonial Secretary Announcing Payable Gold (May 1851)",
+              "title": "Source A (Goldfields Memoir): Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53 (1853)",
               "type": "written",
-              "author": "Edward Hammond Hargraves (Prospector)",
-              "date": "May 1851",
+              "author": "Mrs Charles (Ellen) Clacy",
+              "date": "1853",
               "format": "written",
-              "caption": "Official correspondence from prospector Edward Hargraves to Colonial Secretary Edward Deas Thomson, officially confirming the discovery of payable gold at Summerhill Creek near Bathurst (State Archives of NSW).",
-              "content": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will be awarded to me for this immense addition to the wealth and prosperity of the colony.\"",
-              "context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
-              "model_answer": "Hargraves' letter initiated the Australian Gold Rush, transforming the continent from an isolated pastoral and penal colony into one of the wealthiest and most ethnically diverse destinations in the world.",
-              "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+              "caption": "Eyewitness memoir by Ellen Clacy describing everyday meals and canvas tent life on the Victorian goldfields (London, 1853).",
+              "content": "Tin plates and pannicans, the same as are used for camping up, compose the breakfast, dinner, and tea service, which meals usually consist of the same dishes—mutton, damper, and tea. In some tents the soft influence of our sex is pleasingly apparent: the tins are as bright as silver, there are sheets as well as blankets on the beds, and perhaps a clean counterpane, with the addition of a dry sack or piece of carpet on the ground...",
+              "context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour—offering a vital corrective to male-dominated gold-rush tales.",
+              "model_answer": "Clacy reveals a monotonous, rough existence of mutton, damper, tea, and tinware in dirt-floor canvas tents, showing the exhausting domestic labour required just to keep diggings camps habitable.",
+              "source_context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour—offering a vital corrective to male-dominated gold-rush tales.",
               "teacher_notes": {
-                "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
-                "hinge_question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
+                "source_context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour (London, 1853). **Class Discussion:** Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?",
+                "hinge_question": "Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?"
               },
               "id": "aus_l5_src_a",
               "src": "",
               "image": "",
-              "question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+              "question": "How does Ellen Clacy’s description of daily food and tent life change the glamorous image of the 1850s Australian Gold Rush?",
               "studio_audio": "/audio/sources/australia/lesson_5_sA.mp3",
-              "studio_voice_label": "Edward Hargraves"
+              "studio_voice_label": "Ellen Clacy (1853)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In February 1851, prospector Edward Hargraves washed gravel in a creek near Bathurst and found specks of payable gold. Within months, far richer gold strikes at Ballarat and Bendigo in Victoria ended convict shipments to eastern Australia. London saw little point giving prisoners free sea passage to a booming goldfield.</p>\n<p class=\"prose-p\">Over 500,000 free fortune-seekers arrived from Europe, America, and China, tripling Australia’s population from 400,000 to 1.2 million within ten years. Free migrants now outnumbered former convicts and reshaped colonial society. Vast gold exports paid for railways, banks, and grand stone avenues that turned Melbourne into one of the Empire’s richest cities.</p>"
@@ -9295,26 +9301,26 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Written Document): Edward Hargraves, Letter to the Colonial Secretary Announcing Payable Gold (May 1851)",
+          "title": "Source A (Goldfields Memoir): Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53 (1853)",
           "type": "written",
-          "author": "Edward Hammond Hargraves (Prospector)",
-          "date": "May 1851",
+          "author": "Mrs Charles (Ellen) Clacy",
+          "date": "1853",
           "format": "written",
-          "caption": "Official correspondence from prospector Edward Hargraves to Colonial Secretary Edward Deas Thomson, officially confirming the discovery of payable gold at Summerhill Creek near Bathurst (State Archives of NSW).",
-          "content": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will be awarded to me for this immense addition to the wealth and prosperity of the colony.\"",
-          "context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
-          "model_answer": "Hargraves' letter initiated the Australian Gold Rush, transforming the continent from an isolated pastoral and penal colony into one of the wealthiest and most ethnically diverse destinations in the world.",
-          "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+          "caption": "Eyewitness memoir by Ellen Clacy describing everyday meals and canvas tent life on the Victorian goldfields (London, 1853).",
+          "content": "Tin plates and pannicans, the same as are used for camping up, compose the breakfast, dinner, and tea service, which meals usually consist of the same dishes—mutton, damper, and tea. In some tents the soft influence of our sex is pleasingly apparent: the tins are as bright as silver, there are sheets as well as blankets on the beds, and perhaps a clean counterpane, with the addition of a dry sack or piece of carpet on the ground...",
+          "context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour—offering a vital corrective to male-dominated gold-rush tales.",
+          "model_answer": "Clacy reveals a monotonous, rough existence of mutton, damper, tea, and tinware in dirt-floor canvas tents, showing the exhausting domestic labour required just to keep diggings camps habitable.",
+          "source_context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour—offering a vital corrective to male-dominated gold-rush tales.",
           "teacher_notes": {
-            "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
-            "hinge_question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
+            "source_context": "Accompanying her brother to Eaglehawk Gully near Bendigo in 1852, Ellen Clacy recorded the harsh physical reality of tent cities and women’s daily labour (London, 1853). **Class Discussion:** Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?",
+            "hinge_question": "Why do women’s memoirs like Ellen Clacy’s provide essential details about frontier boomtowns that government mining records miss?"
           },
           "id": "aus_l5_src_a",
           "src": "",
           "image": "",
-          "question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+          "question": "How does Ellen Clacy’s description of daily food and tent life change the glamorous image of the 1850s Australian Gold Rush?",
           "studio_audio": "/audio/sources/australia/lesson_5_sA.mp3",
-          "studio_voice_label": "Edward Hargraves"
+          "studio_voice_label": "Ellen Clacy (1853)"
         },
         {
           "letter": "B",

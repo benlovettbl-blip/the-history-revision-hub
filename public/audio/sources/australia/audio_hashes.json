@@ -9,25 +9,25 @@
       "updatedAt": "2026-11-23T23:07:12.381Z"
     },
     "lesson_1_sE": {
-      "hash": "790c331d689ffd6c",
-      "bytes": 116300,
-      "voiceKey": "male_historian",
-      "badge": "Sir William Blackstone on the Le…",
-      "updatedAt": "2026-11-23T23:07:43.971Z"
+      "hash": "7db511246e40436b",
+      "bytes": 109964,
+      "voiceKey": "female_historian",
+      "badge": "Dharawal Oral History of the 177…",
+      "updatedAt": "2026-12-06T07:23:21.736Z"
     },
     "lesson_2_sD": {
-      "hash": "476c919126849e60",
-      "bytes": 124268,
+      "hash": "4ec6f36f66b55091",
+      "bytes": 148556,
       "voiceKey": "male_historian",
-      "badge": "Captain Watkin Tench on the Desp…",
-      "updatedAt": "2026-11-23T23:07:44.415Z"
+      "badge": "Anonymous Letter from a Female C…",
+      "updatedAt": "2026-12-06T07:23:07.534Z"
     },
     "lesson_3_sA": {
-      "hash": "2811bd61e351eeb3",
-      "bytes": 117932,
+      "hash": "545ae4675fb74a82",
+      "bytes": 142316,
       "voiceKey": "male_historian",
-      "badge": "Watkin Tench on Eora Custodiansh…",
-      "updatedAt": "2026-11-23T23:07:44.827Z"
+      "badge": "Woollarawarre Bennelong’s Letter…",
+      "updatedAt": "2026-12-06T07:23:08.070Z"
     },
     "lesson_3_sB": {
       "hash": "513348236a6ace00",
@@ -58,25 +58,25 @@
       "updatedAt": "2026-11-23T23:07:46.705Z"
     },
     "lesson_4_sC": {
-      "hash": "964a5fa2bd4d834d",
-      "bytes": 119468,
+      "hash": "74db1ee3e4fad41e",
+      "bytes": 164300,
       "voiceKey": "female_historian",
-      "badge": "George Augustus Robinson",
-      "updatedAt": "2026-11-23T23:12:13.390Z"
+      "badge": "The Wybalenna (Flinders Island)…",
+      "updatedAt": "2026-12-06T07:23:23.746Z"
     },
     "lesson_5_sA": {
-      "hash": "aed6b954a9c743d1",
-      "bytes": 84428,
+      "hash": "6820c62d4b773097",
+      "bytes": 124172,
       "voiceKey": "female_historian",
-      "badge": "Edward Hargraves",
-      "updatedAt": "2026-11-23T23:12:14.196Z"
+      "badge": "Ellen Clacy (1853)",
+      "updatedAt": "2026-12-06T07:23:24.223Z"
     },
     "lesson_2_sE": {
-      "hash": "ae7ac166cd3ea6c2",
-      "bytes": 134540,
+      "hash": "6a033084a4a0d4d8",
+      "bytes": 149996,
       "voiceKey": "female_historian",
-      "badge": "Colonial Bench of Magistrates Re…",
-      "updatedAt": "2026-11-23T23:12:23.761Z"
+      "badge": "Thomas Watling (1794)",
+      "updatedAt": "2026-12-06T07:23:22.432Z"
     },
     "lesson_4_sA": {
       "hash": "def825ae320c0ea4",
@@ -84,6 +84,13 @@
       "voiceKey": "female_historian",
       "badge": "Deposition of Convict Edward Whi…",
       "updatedAt": "2026-11-23T23:12:25.208Z"
+    },
+    "lesson_3_sD": {
+      "hash": "c2599919de730e7d",
+      "bytes": 195020,
+      "voiceKey": "female_historian",
+      "badge": "Patyegarang’s Words in William D…",
+      "updatedAt": "2026-12-06T07:23:23.185Z"
     }
   }
 }

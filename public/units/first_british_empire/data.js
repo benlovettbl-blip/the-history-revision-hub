@@ -590,45 +590,49 @@ export default {
           "source": {
             "id": "fbe_l1_src_a",
             "letter": "A",
-            "type": "visual",
-            "src": "/images/first_british_empire/eic_royal_charter_arms.svg",
-            "image": "/images/first_british_empire/eic_royal_charter_arms.svg",
-            "title": "Source A (Constitutional Charter & Official Arms): The Royal Charter Arms of the East India Company (1600)",
-            "caption": "Official heraldic achievement and coat of arms granted under Queen Elizabeth I's Royal Charter to the Governor and Company of Merchants of London Trading into the East Indies (31 December 1600).",
-            "citation": "College of Arms, London / British Library Asian & African Collections (IOR/A/1).",
-            "provenance": "Granted under royal letters patent on 31 December 1600, establishing the legal monopoly of the Company.",
-            "context": "On 31 December 1600, Queen Elizabeth I affixed the Great Seal of England to a royal charter addressed to Thomas Smythe and 218 London merchants, formally incorporating the Governor and Company of Merchants of London Trading into the East Indies.",
-            "question": "What exclusive commercial and legal powers did Queen Elizabeth I grant to the Company in her 1600 Royal Charter?",
-            "disciplinary_focus": "CHARTER MONOPOLY",
-            "question_badge": "CHARTER MONOPOLY",
-            "model_answer": "The Charter granted the Company an exclusive 15-year commercial monopoly over all English trade east of the Cape of Good Hope, along with the extraordinary legal authority to govern its servants, erect forts, and wage defensive war.",
-            "source_context": "On 31 December 1600, Queen Elizabeth I affixed the Great Seal of England to a royal charter addressed to Thomas Smythe and 218 London merchants, formally incorporating the Governor and Company of Merchants of London Trading into the East Indies.",
+            "type": "written",
+            "title": "Source A (Official Dispatch): Governor Warren Hastings on the 1770 Bengal Famine (3 November 1772)",
+            "caption": "Official letter from Governor Warren Hastings and the Fort William Council to the East India Company Court of Directors admitting that Bengal tax revenue was \"violently kept up\" despite mass starvation.",
+            "citation": "Fort William Council Letter to the Court of Directors, 3 November 1772; reproduced in W. W. Hunter, The Annals of Rural Bengal (London, 1868), Appendix A, p. 381.",
+            "provenance": "Written by East India Company Governor Warren Hastings at Fort William, Calcutta, on 3 November 1772.",
+            "context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic famine across Bengal. Rather than cancelling taxes, East India Company officials enforced the \"najay\" levy on survivors to protect shareholders’ revenue.",
+            "question": "What does Warren Hastings’s admission that Bengal taxes were \"violently kept up to its former standard\" reveal about the East India Company’s priorities during the 1770 famine?",
+            "disciplinary_focus": "CORPORATE EXTRACTION",
+            "question_badge": "CORPORATE EXTRACTION",
+            "model_answer": "It reveals that the Company placed maintaining shareholder tax profits above human survival—using force to extract higher revenues in 1771 than in 1768 even after at least a third of Bengal’s population had perished.",
+            "source_context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic famine across Bengal. Rather than cancelling taxes, East India Company officials enforced the \"najay\" levy on survivors to protect shareholders’ revenue.",
             "teacher_notes": {
-              "source_context": "Elizabeth I granted 218 London merchants a 15-year exclusive trade monopoly east of the Cape of Good Hope. The charter granted extraordinary sovereign powers to pass laws, build forts, and maintain armed vessels. **Class Discussion:** Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?",
-              "hinge_question": "Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?"
-            }
+              "source_context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic Bengal famine. In November 1772, Governor Warren Hastings admitted to Company directors that tax collections were \"violently kept up\" on survivors. **Class Discussion:** Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?",
+              "hinge_question": "Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?"
+            },
+            "text": "Notwithstanding the loss of at least one-third of the inhabitants of the province, and the consequent decrease of the cultivation, the net collections of the year 1771 exceeded even those of 1768... It was naturally to be expected that the diminution of the revenue should have kept an equal pace with the other consequences of so great a calamity. That it did not was owing to its being violently kept up to its former standard.",
+            "text_type": "verbatim",
+            "studio_audio": "/audio/sources/first_british_empire/lesson_1_sA.mp3",
+            "studio_voice_label": "Governor Warren Hastings on the…"
           },
           "sources": [
             {
               "id": "fbe_l1_src_a",
               "letter": "A",
-              "type": "visual",
-              "src": "/images/first_british_empire/eic_royal_charter_arms.svg",
-              "image": "/images/first_british_empire/eic_royal_charter_arms.svg",
-              "title": "Source A (Constitutional Charter & Official Arms): The Royal Charter Arms of the East India Company (1600)",
-              "caption": "Official heraldic achievement and coat of arms granted under Queen Elizabeth I's Royal Charter to the Governor and Company of Merchants of London Trading into the East Indies (31 December 1600).",
-              "citation": "College of Arms, London / British Library Asian & African Collections (IOR/A/1).",
-              "provenance": "Granted under royal letters patent on 31 December 1600, establishing the legal monopoly of the Company.",
-              "context": "On 31 December 1600, Queen Elizabeth I affixed the Great Seal of England to a royal charter addressed to Thomas Smythe and 218 London merchants, formally incorporating the Governor and Company of Merchants of London Trading into the East Indies.",
-              "question": "What exclusive commercial and legal powers did Queen Elizabeth I grant to the Company in her 1600 Royal Charter?",
-              "disciplinary_focus": "CHARTER MONOPOLY",
-              "question_badge": "CHARTER MONOPOLY",
-              "model_answer": "The Charter granted the Company an exclusive 15-year commercial monopoly over all English trade east of the Cape of Good Hope, along with the extraordinary legal authority to govern its servants, erect forts, and wage defensive war.",
-              "source_context": "On 31 December 1600, Queen Elizabeth I affixed the Great Seal of England to a royal charter addressed to Thomas Smythe and 218 London merchants, formally incorporating the Governor and Company of Merchants of London Trading into the East Indies.",
+              "type": "written",
+              "title": "Source A (Official Dispatch): Governor Warren Hastings on the 1770 Bengal Famine (3 November 1772)",
+              "caption": "Official letter from Governor Warren Hastings and the Fort William Council to the East India Company Court of Directors admitting that Bengal tax revenue was \"violently kept up\" despite mass starvation.",
+              "citation": "Fort William Council Letter to the Court of Directors, 3 November 1772; reproduced in W. W. Hunter, The Annals of Rural Bengal (London, 1868), Appendix A, p. 381.",
+              "provenance": "Written by East India Company Governor Warren Hastings at Fort William, Calcutta, on 3 November 1772.",
+              "context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic famine across Bengal. Rather than cancelling taxes, East India Company officials enforced the \"najay\" levy on survivors to protect shareholders’ revenue.",
+              "question": "What does Warren Hastings’s admission that Bengal taxes were \"violently kept up to its former standard\" reveal about the East India Company’s priorities during the 1770 famine?",
+              "disciplinary_focus": "CORPORATE EXTRACTION",
+              "question_badge": "CORPORATE EXTRACTION",
+              "model_answer": "It reveals that the Company placed maintaining shareholder tax profits above human survival—using force to extract higher revenues in 1771 than in 1768 even after at least a third of Bengal’s population had perished.",
+              "source_context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic famine across Bengal. Rather than cancelling taxes, East India Company officials enforced the \"najay\" levy on survivors to protect shareholders’ revenue.",
               "teacher_notes": {
-                "source_context": "Elizabeth I granted 218 London merchants a 15-year exclusive trade monopoly east of the Cape of Good Hope. The charter granted extraordinary sovereign powers to pass laws, build forts, and maintain armed vessels. **Class Discussion:** Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?",
-                "hinge_question": "Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?"
-              }
+                "source_context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic Bengal famine. In November 1772, Governor Warren Hastings admitted to Company directors that tax collections were \"violently kept up\" on survivors. **Class Discussion:** Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?",
+                "hinge_question": "Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?"
+              },
+              "text": "Notwithstanding the loss of at least one-third of the inhabitants of the province, and the consequent decrease of the cultivation, the net collections of the year 1771 exceeded even those of 1768... It was naturally to be expected that the diminution of the revenue should have kept an equal pace with the other consequences of so great a calamity. That it did not was owing to its being violently kept up to its former standard.",
+              "text_type": "verbatim",
+              "studio_audio": "/audio/sources/first_british_empire/lesson_1_sA.mp3",
+              "studio_voice_label": "Governor Warren Hastings on the…"
             }
           ],
           "theme_heading": "The London Charter & Elizabethan Monopoly (1600–1615)",
@@ -718,7 +722,9 @@ export default {
             "teacher_notes": {
               "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
               "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
+            "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
           },
           "sources": [
             {
@@ -1007,7 +1013,9 @@ export default {
               "hinge_question": "Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?"
             },
             "text": "Historian’s Lens — Edward W. Said, Orientalism (1978, p. 3):\n“Orientalism can be discussed and analyzed as the corporate institution for dealing with the Orient—dealing with it by making statements about it, authorizing views of it, describing it, by teaching it, settling it, ruling over it: in short, Orientalism as a Western style for dominating, restructuring, and having authority over the Orient.”\n\n[Plain-English Guide: In reality, defeated Emperor Shah Alam II was forced to sign the 1765 treaty inside Robert Clive’s canvas army tent. Yet London painter Benjamin West—who never visited India—painted a grand palace ceremony where the Emperor calmly hands Clive a scroll like a willing gift. Historian Edward Said called this habit Orientalism: Western art and writing inventing convenient images of Asian societies to make British domination look natural and rightful.]",
-            "text_type": "verbatim"
+            "text_type": "verbatim",
+            "studio_audio": "/audio/sources/first_british_empire/lesson_1_sE.mp3",
+            "studio_voice_label": "Benjamin West’s Painting of the…"
           },
           "sources": [
             {
@@ -1087,23 +1095,25 @@ export default {
         {
           "id": "fbe_l1_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/first_british_empire/eic_royal_charter_arms.svg",
-          "image": "/images/first_british_empire/eic_royal_charter_arms.svg",
-          "title": "Source A (Constitutional Charter & Official Arms): The Royal Charter Arms of the East India Company (1600)",
-          "caption": "Official heraldic achievement and coat of arms granted under Queen Elizabeth I's Royal Charter to the Governor and Company of Merchants of London Trading into the East Indies (31 December 1600).",
-          "citation": "College of Arms, London / British Library Asian & African Collections (IOR/A/1).",
-          "provenance": "Granted under royal letters patent on 31 December 1600, establishing the legal monopoly of the Company.",
-          "context": "On 31 December 1600, Queen Elizabeth I affixed the Great Seal of England to a royal charter addressed to Thomas Smythe and 218 London merchants, formally incorporating the Governor and Company of Merchants of London Trading into the East Indies.",
-          "question": "What exclusive commercial and legal powers did Queen Elizabeth I grant to the Company in her 1600 Royal Charter?",
-          "disciplinary_focus": "CHARTER MONOPOLY",
-          "question_badge": "CHARTER MONOPOLY",
-          "model_answer": "The Charter granted the Company an exclusive 15-year commercial monopoly over all English trade east of the Cape of Good Hope, along with the extraordinary legal authority to govern its servants, erect forts, and wage defensive war.",
-          "source_context": "On 31 December 1600, Queen Elizabeth I affixed the Great Seal of England to a royal charter addressed to Thomas Smythe and 218 London merchants, formally incorporating the Governor and Company of Merchants of London Trading into the East Indies.",
+          "type": "written",
+          "title": "Source A (Official Dispatch): Governor Warren Hastings on the 1770 Bengal Famine (3 November 1772)",
+          "caption": "Official letter from Governor Warren Hastings and the Fort William Council to the East India Company Court of Directors admitting that Bengal tax revenue was \"violently kept up\" despite mass starvation.",
+          "citation": "Fort William Council Letter to the Court of Directors, 3 November 1772; reproduced in W. W. Hunter, The Annals of Rural Bengal (London, 1868), Appendix A, p. 381.",
+          "provenance": "Written by East India Company Governor Warren Hastings at Fort William, Calcutta, on 3 November 1772.",
+          "context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic famine across Bengal. Rather than cancelling taxes, East India Company officials enforced the \"najay\" levy on survivors to protect shareholders’ revenue.",
+          "question": "What does Warren Hastings’s admission that Bengal taxes were \"violently kept up to its former standard\" reveal about the East India Company’s priorities during the 1770 famine?",
+          "disciplinary_focus": "CORPORATE EXTRACTION",
+          "question_badge": "CORPORATE EXTRACTION",
+          "model_answer": "It reveals that the Company placed maintaining shareholder tax profits above human survival—using force to extract higher revenues in 1771 than in 1768 even after at least a third of Bengal’s population had perished.",
+          "source_context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic famine across Bengal. Rather than cancelling taxes, East India Company officials enforced the \"najay\" levy on survivors to protect shareholders’ revenue.",
           "teacher_notes": {
-            "source_context": "Elizabeth I granted 218 London merchants a 15-year exclusive trade monopoly east of the Cape of Good Hope. The charter granted extraordinary sovereign powers to pass laws, build forts, and maintain armed vessels. **Class Discussion:** Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?",
-            "hinge_question": "Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?"
-          }
+            "source_context": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic Bengal famine. In November 1772, Governor Warren Hastings admitted to Company directors that tax collections were \"violently kept up\" on survivors. **Class Discussion:** Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?",
+            "hinge_question": "Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?"
+          },
+          "text": "Notwithstanding the loss of at least one-third of the inhabitants of the province, and the consequent decrease of the cultivation, the net collections of the year 1771 exceeded even those of 1768... It was naturally to be expected that the diminution of the revenue should have kept an equal pace with the other consequences of so great a calamity. That it did not was owing to its being violently kept up to its former standard.",
+          "text_type": "verbatim",
+          "studio_audio": "/audio/sources/first_british_empire/lesson_1_sA.mp3",
+          "studio_voice_label": "Governor Warren Hastings on the…"
         },
         {
           "id": "fbe_l1_src_b",
@@ -1216,7 +1226,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Elizabeth I granted 218 London merchants a 15-year exclusive trade monopoly east of the Cape of Good Hope. The charter granted extraordinary sovereign powers to pass laws, build forts, and maintain armed vessels. **Class Discussion:** Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?",
+          "Source A": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic Bengal famine. In November 1772, Governor Warren Hastings admitted to Company directors that tax collections were \"violently kept up\" on survivors. **Class Discussion:** Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?",
           "Source B": "Even after seizing total political and economic control of Bengal, the Company continued minting silver coins displaying the name and regnal year of Mughal Emperor Shah 'Alam II. **Class Discussion:** Why is maintaining familiar symbols and currency often more effective in securing imperial conquest than imposing alien foreign institutions?",
           "Source C": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
           "Source D": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
@@ -1240,12 +1250,12 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The Royal Charter Arms of the East India Company (1600)) and Source B (Silver Rupee of the Bengal Presidency Struck in the…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Governor Warren Hastings’s 1772 Dispatch on the Bengal Famine) and Source B (Silver Rupee of the Bengal Presidency Struck in the…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
                 "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did European monarchs rely on chartered joint-stock companies to expand overseas rather than running imperial expeditions directly?\""
+                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why does Warren Hastings’s own 1772 letter provide such revealing evidence of the human cost of Company tax rule in Bengal?\""
               }
             ]
           },
@@ -2936,7 +2946,9 @@ export default {
             "teacher_notes": {
               "source_context": "Equiano’s 1789 autobiography went through nine editions in his lifetime, directly refuting Liverpool merchants who claimed slave ships were comfortable. **Class Discussion:** Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?",
               "hinge_question": "Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_2_sC.mp3",
+            "studio_voice_label": "Olaudah Equiano Describes Below…"
           },
           "sources": [
             {
@@ -2994,7 +3006,9 @@ export default {
             "teacher_notes": {
               "source_context": "Born in Ajumako (modern Ghana), Ottobah Cugoano published Thoughts and Sentiments in 1787—two years before Equiano’s Narrative—explicitly citing the Zong massacre as proof of British moral corruption. **Class Discussion:** How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?",
               "hinge_question": "How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_2_sD.mp3",
+            "studio_voice_label": "Ottobah Cugoano Condemns Chattel…"
           },
           "sources": [
             {
@@ -4788,7 +4802,9 @@ export default {
             "teacher_notes": {
               "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source A) with Mary Prince’s 1831 testimony from Antigua (Source B) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
               "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
+            "studio_voice_label": "Mary Prince Rebukes Claims That…"
           },
           "sources": [
             {
@@ -6929,7 +6945,9 @@ export default {
             "teacher_notes": {
               "source_context": "Minavavana’s 1761 council speech foreshadowed Pontiac’s War (1763), in which an Indigenous confederacy captured eight British forts and forced London to issue the Royal Proclamation of 1763. **Class Discussion:** How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?",
               "hinge_question": "How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_4_sB.mp3",
+            "studio_voice_label": "Ojibwe Chief Minavavana Confront…"
           },
           "sources": [
             {
@@ -7040,7 +7058,9 @@ export default {
             "teacher_notes": {
               "source_context": "Remarkably, this 1774 letter links two marginalised voices in revolutionary New England: West African-born poet Phillis Wheatley writing to Mohegan Indigenous minister Samson Occom, reprinted across colonial newspapers. **Class Discussion:** Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?",
               "hinge_question": "Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_4_sD.mp3",
+            "studio_voice_label": "Phillis Wheatley Writes to Moheg…"
           },
           "sources": [
             {
@@ -8774,47 +8794,49 @@ export default {
           "source": {
             "id": "fbe_l5_src_b",
             "letter": "B",
-            "type": "visual",
-            "src": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
-            "image": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
-            "title": "Source B (Revolutionary Discourse): Thomas Paine's Common Sense Title Page (Philadelphia, January 1776)",
-            "caption": "Title page of the first edition of Thomas Paine's explosive political pamphlet Common Sense, published anonymously in Philadelphia on 10 January 1776.",
-            "citation": "Library of Congress, Rare Book and Special Collections Division (Call number: E211 .P145 1776).",
-            "provenance": "Published anonymously in Philadelphia by printer Robert Bell in January 1776.",
-            "context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic.",
-            "question": "Why was Thomas Paine's pamphlet Common Sense so uniquely persuasive in convincing ordinary colonists to demand total independence?",
-            "disciplinary_focus": "REVOLUTIONARY DISCOURSE",
-            "question_badge": "REVOLUTIONARY DISCOURSE",
-            "model_answer": "Written in vigorous, accessible, plain English avoiding elite Latin phrases, Paine attacked hereditary monarchy as absurd and argued that it was common sense for an entire continent not to be ruled by a distant island.",
-            "source_context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic.",
+            "type": "written",
+            "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
+            "caption": "Verbatim speech delivered in London by Mohawk leader Thayendanegea (Joseph Brant) to British Colonial Secretary Lord George Germain, invoking the Haudenosaunee Covenant Chain alliance.",
+            "citation": "Documents Relative to the Colonial History of the State of New-York, Vol. 8 (Albany, 1857), pp. 670–671.",
+            "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord George Germain.",
+            "context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
+            "question": "How does Thayendanegea’s decision to address the British minister as \"Brother\" rather than \"Master\" show that the Haudenosaunee negotiated as equal allies?",
+            "disciplinary_focus": "INDIGENOUS DIPLOMACY",
+            "question_badge": "INDIGENOUS DIPLOMACY",
+            "model_answer": "Addressing Germain as \"Brother\" drew on the Covenant Chain tradition of mutual respect between sovereign nations, reminding Britain that Six Nations warriors had defended Canada alone and expected their homelands to be protected in return.",
+            "source_context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
             "teacher_notes": {
-              "source_context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic. **Class Discussion:** What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?",
-              "hinge_question": "What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?"
+              "source_context": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
+              "hinge_question": "Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?"
             },
-            "image_alt": "First-edition title page printed in Philadelphia by R. Bell in MDCCLXXVI reading COMMON SENSE; ADDRESSED TO THE INHABITANTS OF AMERICA on the Origin and Design of Government and Of Monarchy and Hereditary Succession"
+            "text": "Brother Gorah, We have cross’d the great Lake and come to this kingdom with our Superintendent Col. Johnson from our Confederacy the Six Nations and their allies, that we might see our Father the Great King, and joyn in informing him, his Councilors and wise men, of the good intentions of the Indians our brethren, and of their attachment to His Majesty and his Government... The Six Nations who always loved the King, sent a number of their Chiefs and Warriors with their Superintendent to Canada last summer... and when it was invaded by the New England people, they alone defeated them.",
+            "text_type": "verbatim",
+            "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
+            "studio_voice_label": "Speech of Thayendanegea (Joseph…"
           },
           "sources": [
             {
               "id": "fbe_l5_src_b",
               "letter": "B",
-              "type": "visual",
-              "src": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
-              "image": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
-              "title": "Source B (Revolutionary Discourse): Thomas Paine's Common Sense Title Page (Philadelphia, January 1776)",
-              "caption": "Title page of the first edition of Thomas Paine's explosive political pamphlet Common Sense, published anonymously in Philadelphia on 10 January 1776.",
-              "citation": "Library of Congress, Rare Book and Special Collections Division (Call number: E211 .P145 1776).",
-              "provenance": "Published anonymously in Philadelphia by printer Robert Bell in January 1776.",
-              "context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic.",
-              "question": "Why was Thomas Paine's pamphlet Common Sense so uniquely persuasive in convincing ordinary colonists to demand total independence?",
-              "disciplinary_focus": "REVOLUTIONARY DISCOURSE",
-              "question_badge": "REVOLUTIONARY DISCOURSE",
-              "model_answer": "Written in vigorous, accessible, plain English avoiding elite Latin phrases, Paine attacked hereditary monarchy as absurd and argued that it was common sense for an entire continent not to be ruled by a distant island.",
-              "source_context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic.",
+              "type": "written",
+              "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
+              "caption": "Verbatim speech delivered in London by Mohawk leader Thayendanegea (Joseph Brant) to British Colonial Secretary Lord George Germain, invoking the Haudenosaunee Covenant Chain alliance.",
+              "citation": "Documents Relative to the Colonial History of the State of New-York, Vol. 8 (Albany, 1857), pp. 670–671.",
+              "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord George Germain.",
+              "context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
+              "question": "How does Thayendanegea’s decision to address the British minister as \"Brother\" rather than \"Master\" show that the Haudenosaunee negotiated as equal allies?",
+              "disciplinary_focus": "INDIGENOUS DIPLOMACY",
+              "question_badge": "INDIGENOUS DIPLOMACY",
+              "model_answer": "Addressing Germain as \"Brother\" drew on the Covenant Chain tradition of mutual respect between sovereign nations, reminding Britain that Six Nations warriors had defended Canada alone and expected their homelands to be protected in return.",
+              "source_context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
               "teacher_notes": {
-                "source_context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic. **Class Discussion:** What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?",
-                "hinge_question": "What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?"
+                "source_context": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
+                "hinge_question": "Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?"
               },
-              "image_alt": "First-edition title page printed in Philadelphia by R. Bell in MDCCLXXVI reading COMMON SENSE; ADDRESSED TO THE INHABITANTS OF AMERICA on the Origin and Design of Government and Of Monarchy and Hereditary Succession"
+              "text": "Brother Gorah, We have cross’d the great Lake and come to this kingdom with our Superintendent Col. Johnson from our Confederacy the Six Nations and their allies, that we might see our Father the Great King, and joyn in informing him, his Councilors and wise men, of the good intentions of the Indians our brethren, and of their attachment to His Majesty and his Government... The Six Nations who always loved the King, sent a number of their Chiefs and Warriors with their Superintendent to Canada last summer... and when it was invaded by the New England people, they alone defeated them.",
+              "text_type": "verbatim",
+              "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
+              "studio_voice_label": "Speech of Thayendanegea (Joseph…"
             }
           ],
           "theme_heading": "The 1776 Declaration & The Paradox of Liberty (July 1776)",
@@ -9053,7 +9075,9 @@ export default {
             "teacher_notes": {
               "source_context": "Boston King escaped slavery in South Carolina to join the British forces, survived smallpox, was registered in the 1783 Book of Negroes alongside his wife Violet, sailed to Nova Scotia, and migrated to Freetown in 1792. **Class Discussion:** Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?",
               "hinge_question": "Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_5_sE.mp3",
+            "studio_voice_label": "Boston King Recalls the Terror o…"
           },
           "sources": [
             {
@@ -9257,24 +9281,25 @@ export default {
         {
           "id": "fbe_l5_src_b",
           "letter": "B",
-          "type": "visual",
-          "src": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
-          "image": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
-          "title": "Source B (Revolutionary Discourse): Thomas Paine's Common Sense Title Page (Philadelphia, January 1776)",
-          "caption": "Title page of the first edition of Thomas Paine's explosive political pamphlet Common Sense, published anonymously in Philadelphia on 10 January 1776.",
-          "citation": "Library of Congress, Rare Book and Special Collections Division (Call number: E211 .P145 1776).",
-          "provenance": "Published anonymously in Philadelphia by printer Robert Bell in January 1776.",
-          "context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic.",
-          "question": "Why was Thomas Paine's pamphlet Common Sense so uniquely persuasive in convincing ordinary colonists to demand total independence?",
-          "disciplinary_focus": "REVOLUTIONARY DISCOURSE",
-          "question_badge": "REVOLUTIONARY DISCOURSE",
-          "model_answer": "Written in vigorous, accessible, plain English avoiding elite Latin phrases, Paine attacked hereditary monarchy as absurd and argued that it was common sense for an entire continent not to be ruled by a distant island.",
-          "source_context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic.",
+          "type": "written",
+          "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
+          "caption": "Verbatim speech delivered in London by Mohawk leader Thayendanegea (Joseph Brant) to British Colonial Secretary Lord George Germain, invoking the Haudenosaunee Covenant Chain alliance.",
+          "citation": "Documents Relative to the Colonial History of the State of New-York, Vol. 8 (Albany, 1857), pp. 670–671.",
+          "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord George Germain.",
+          "context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
+          "question": "How does Thayendanegea’s decision to address the British minister as \"Brother\" rather than \"Master\" show that the Haudenosaunee negotiated as equal allies?",
+          "disciplinary_focus": "INDIGENOUS DIPLOMACY",
+          "question_badge": "INDIGENOUS DIPLOMACY",
+          "model_answer": "Addressing Germain as \"Brother\" drew on the Covenant Chain tradition of mutual respect between sovereign nations, reminding Britain that Six Nations warriors had defended Canada alone and expected their homelands to be protected in return.",
+          "source_context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
           "teacher_notes": {
-            "source_context": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic. **Class Discussion:** What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?",
-            "hinge_question": "What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?"
+            "source_context": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
+            "hinge_question": "Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?"
           },
-          "image_alt": "First-edition title page printed in Philadelphia by R. Bell in MDCCLXXVI reading COMMON SENSE; ADDRESSED TO THE INHABITANTS OF AMERICA on the Origin and Design of Government and Of Monarchy and Hereditary Succession"
+          "text": "Brother Gorah, We have cross’d the great Lake and come to this kingdom with our Superintendent Col. Johnson from our Confederacy the Six Nations and their allies, that we might see our Father the Great King, and joyn in informing him, his Councilors and wise men, of the good intentions of the Indians our brethren, and of their attachment to His Majesty and his Government... The Six Nations who always loved the King, sent a number of their Chiefs and Warriors with their Superintendent to Canada last summer... and when it was invaded by the New England people, they alone defeated them.",
+          "text_type": "verbatim",
+          "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
+          "studio_voice_label": "Speech of Thayendanegea (Joseph…"
         },
         {
           "id": "fbe_l5_src_c",
@@ -9363,7 +9388,7 @@ export default {
         ],
         "source_context": {
           "Source A": "Facing armed rebellion in Virginia, Lord Dunmore issued an ultimatum declaring martial law and offering freedom to enslaved men who joined the British Army. Over 800 African Americans joined his 'Ethiopian Regiment' wearing sashes reading 'Liberty to Slaves'. **Class Discussion:** Did Lord Dunmore issue his proclamation out of genuine humanitarian concern for enslaved Africans or as a cynical military weapon?",
-          "Source B": "Before Common Sense, most colonists claimed they were only fighting for their traditional rights as British subjects. Paine demolished the divine right of kings, ridiculed the British monarchy, and argued that America had a moral duty to create an independent democratic republic. **Class Discussion:** What made Thomas Paine's writing style so revolutionary compared to the formal legal petitions previously sent to the King?",
+          "Source B": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
           "Source C": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness. **Class Discussion:** How did Thomas Jefferson reconcile writing that 'all men are created equal' while personally enslaving over 600 human beings?",
           "Source D": "At the end of the Revolutionary War, George Washington demanded that all runaway slaves within British lines be returned to their American masters. British Commander-in-Chief Sir Guy Carleton refused, declaring it an insult to British honour, and created The Book of Negroes to evacuate 3,000 Black Loyalists to Nova Scotia. **Class Discussion:** Why did thousands of African Americans choose to fight for the British King rather than the American Patriots who claimed to be fighting for 'liberty'?",
           "Source E": "Boston King escaped slavery in South Carolina to join the British forces, survived smallpox, was registered in the 1783 Book of Negroes alongside his wife Violet, sailed to Nova Scotia, and migrated to Freetown in 1792. **Class Discussion:** Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?"
@@ -9386,7 +9411,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Lord Dunmore's Proclamation of Freedom to Enslaved…) and Source B (Thomas Paine's Common Sense Title Page (Philadelphia,…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Lord Dunmore's Proclamation of Freedom to Enslaved…) and Source B (Speech of Thayendanegea / Joseph Brant to Lord George Germain, 1776), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -10835,7 +10860,9 @@ export default {
               "hinge_question": "Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?"
             },
             "text": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.”\n— Olaudah Equiano, direct appeal addressed to the Lords and Commons of Parliament in The Interesting Narrative (London, March 1789).",
-            "text_type": "verbatim"
+            "text_type": "verbatim",
+            "studio_audio": "/audio/sources/first_british_empire/lesson_6_sC.mp3",
+            "studio_voice_label": "Frontispiece of The Interesting…"
           },
           "sources": [
             {
@@ -10970,7 +10997,9 @@ export default {
             "teacher_notes": {
               "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?",
               "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_6_sD.mp3",
+            "studio_voice_label": "General Toussaint Louverture’s C…"
           },
           "sources": [
             {
@@ -12361,7 +12390,9 @@ export default {
             "teacher_notes": {
               "source_context": "Sharpe initially planned a peaceful post-Christmas sit-down strike demanding half the going wage rate to cut ripe sugar cane. Colonial reprisals killed over 500 Jamaicans, yet missionary testimony to Parliament’s 1832 inquiries made Sharpe’s defiance impossible to ignore. **Class Discussion:** Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?",
               "hinge_question": "Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?"
-            }
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_7_sC.mp3",
+            "studio_voice_label": "Deacon Samuel Sharpe’s Final Wor…"
           },
           "sources": [
             {
@@ -12590,7 +12621,9 @@ export default {
               "hinge_question": "How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?"
             },
             "text": "“Next morning they put me on the tread-mill along with the others: At first, not knowing how to dance it, I cut all my shin with the steps... It was miserable to see when the mill going, the people bawling and crying most dreadful—so they can’t dance, so the driver keep on flogging; them holla out, ‘massa me no able! my ’tomach, oh! Me da dead, oh!’—but no use, the driver never stop... them flog the people as if them was flogging Cow.”\n— James Williams, A Narrative of Events, since the First of August, 1834, by James Williams, an Apprenticed Labourer in Jamaica (London, 1837).",
-            "text_type": "verbatim"
+            "text_type": "verbatim",
+            "studio_audio": "/audio/sources/first_british_empire/lesson_7_sD.mp3",
+            "studio_voice_label": "Eighteen-Year-Old Apprentice Jam…"
           },
           "sources": [
             {

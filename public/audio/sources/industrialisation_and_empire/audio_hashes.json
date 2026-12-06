@@ -2,11 +2,11 @@
   "version": 1,
   "clips": {
     "lesson_1_sD": {
-      "hash": "3e3481130e3c1a6f",
-      "bytes": 202508,
+      "hash": "4a483c00fa367535",
+      "bytes": 109964,
       "voiceKey": "male_historian",
-      "badge": "Henry Cort (1784)",
-      "updatedAt": "2026-11-23T23:07:25.931Z"
+      "badge": "Henry Cort (1783)",
+      "updatedAt": "2026-12-06T06:45:23.585Z"
     },
     "lesson_2_sB": {
       "hash": "f239a97f535d3ecb",
@@ -16,11 +16,11 @@
       "updatedAt": "2026-11-23T23:07:26.353Z"
     },
     "lesson_2_sD": {
-      "hash": "f779748ddc9e478d",
-      "bytes": 125420,
+      "hash": "7129bdf3e5a1cb3d",
+      "bytes": 112748,
       "voiceKey": "male_historian",
-      "badge": "Parliamentary Sadler Committee R…",
-      "updatedAt": "2026-11-23T23:07:26.763Z"
+      "badge": "Evidence of Elizabeth Bentley to…",
+      "updatedAt": "2026-12-06T07:25:16.963Z"
     },
     "lesson_3_sC": {
       "hash": "9d1488027c51743a",
@@ -37,18 +37,18 @@
       "updatedAt": "2026-11-23T23:07:27.541Z"
     },
     "lesson_4_sD": {
-      "hash": "3410a6f79646ec25",
-      "bytes": 134060,
-      "voiceKey": "male_historian",
-      "badge": "Contemporary Report of the Winch…",
-      "updatedAt": "2026-11-23T23:07:28.020Z"
+      "hash": "912310a500945c5b",
+      "bytes": 158540,
+      "voiceKey": "female_historian",
+      "badge": "Address of the Manchester Female…",
+      "updatedAt": "2026-12-06T07:25:31.762Z"
     },
     "lesson_1_sE": {
-      "hash": "95887e6e6302109d",
-      "bytes": 101228,
+      "hash": "fc2c5cfb5e317df1",
+      "bytes": 120140,
       "voiceKey": "female_historian",
-      "badge": "Admiralty Navy Board Portsmouth…",
-      "updatedAt": "2026-11-23T23:11:15.119Z"
+      "badge": "Thomas Wilson",
+      "updatedAt": "2026-12-06T07:25:31.088Z"
     },
     "lesson_2_sE": {
       "hash": "47569bd19c5a5dd5",
@@ -79,11 +79,25 @@
       "updatedAt": "2026-11-23T23:11:18.287Z"
     },
     "lesson_5_sC": {
-      "hash": "ba744869b760fae6",
-      "bytes": 151532,
+      "hash": "6828541da4103c74",
+      "bytes": 141740,
       "voiceKey": "female_historian",
-      "badge": "The Representation of the People…",
-      "updatedAt": "2026-11-23T23:12:31.284Z"
+      "badge": "William Cuffay’s Speech from the…",
+      "updatedAt": "2026-12-06T07:25:33.279Z"
+    },
+    "lesson_3_sB": {
+      "hash": "2bd16d9ffd3830f8",
+      "bytes": 149036,
+      "voiceKey": "male_historian",
+      "badge": "\"A Sanitary Remonstrance\" by 54…",
+      "updatedAt": "2026-12-06T07:25:17.535Z"
+    },
+    "lesson_5_sB": {
+      "hash": "d22192020a39859a",
+      "bytes": 165836,
+      "voiceKey": "female_historian",
+      "badge": "Address of the Female Political…",
+      "updatedAt": "2026-12-06T07:25:32.466Z"
     }
   }
 }

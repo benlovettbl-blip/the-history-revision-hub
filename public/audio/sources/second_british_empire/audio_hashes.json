@@ -16,11 +16,11 @@
       "updatedAt": "2026-11-23T23:07:10.446Z"
     },
     "lesson_5_sB": {
-      "hash": "2802e1c6cd1b2c4a",
-      "bytes": 140972,
-      "voiceKey": "male_historian",
-      "badge": "Friedrich Engels (1845)",
-      "updatedAt": "2026-11-23T23:07:10.927Z"
+      "hash": "33377017d983c8a1",
+      "bytes": 155756,
+      "voiceKey": "female_historian",
+      "badge": "Letter from the Bryant & May Mat…",
+      "updatedAt": "2026-12-06T07:20:34.669Z"
     },
     "lesson_5_sD": {
       "hash": "f27debe03a8d4c8f",
@@ -37,11 +37,11 @@
       "updatedAt": "2026-11-23T23:07:11.933Z"
     },
     "lesson_1_sE": {
-      "hash": "054694beea90f537",
-      "bytes": 161132,
+      "hash": "6c764ecb0fad4961",
+      "bytes": 168620,
       "voiceKey": "male_historian",
-      "badge": "Lord George Hamilton Introducing…",
-      "updatedAt": "2026-11-23T23:07:22.072Z"
+      "badge": "William Robinson (1836)",
+      "updatedAt": "2026-12-06T07:20:08.680Z"
     },
     "lesson_2_sA": {
       "hash": "08910fe129135df0",
@@ -86,11 +86,11 @@
       "updatedAt": "2026-11-23T23:07:29.071Z"
     },
     "lesson_4_sD": {
-      "hash": "bc4e2f5b340fe1a4",
-      "bytes": 154796,
+      "hash": "136a481776684536",
+      "bytes": 158060,
       "voiceKey": "female_historian",
-      "badge": "E. D. Morel (1920)",
-      "updatedAt": "2026-11-23T23:12:21.757Z"
+      "badge": "Testimony of Epondo in the Casem…",
+      "updatedAt": "2026-12-06T07:20:33.443Z"
     },
     "lesson_4_sE": {
       "hash": "88565f56845d6cbe",
@@ -114,11 +114,11 @@
       "updatedAt": "2026-11-23T23:12:32.306Z"
     },
     "lesson_2_sD": {
-      "hash": "9a7643719fd3286f",
-      "bytes": 115820,
+      "hash": "a06c3ead27f49cc2",
+      "bytes": 150764,
       "voiceKey": "female_historian",
-      "badge": "Evidence on the Collapse of the…",
-      "updatedAt": "2026-11-23T23:12:32.756Z"
+      "badge": "Petition from the Weavers of Dac…",
+      "updatedAt": "2026-12-06T07:20:24.178Z"
     },
     "lesson_3_sB": {
       "hash": "bdb03ac4fd1dcf03",
@@ -135,11 +135,11 @@
       "updatedAt": "2026-11-23T23:12:33.709Z"
     },
     "lesson_3_sE": {
-      "hash": "fd007179bec82ce4",
-      "bytes": 142892,
+      "hash": "ed4288c94dea9031",
+      "bytes": 173996,
       "voiceKey": "female_historian",
-      "badge": "Queen Victoria’s Royal Proclamat…",
-      "updatedAt": "2026-11-23T23:12:34.233Z"
+      "badge": "Begum Hazrat Mahal’s Reply to Qu…",
+      "updatedAt": "2026-12-06T07:20:29.046Z"
     }
   }
 }

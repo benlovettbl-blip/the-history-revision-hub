@@ -234,7 +234,7 @@
               {
                 "time": "30–45m",
                 "label": "Archival & Technological Analysis",
-                "instruction": "Study Source B (Portsmouth Dockyard and HMS Warrior). Analyse how Marc Brunel’s automated block mills and steam ironclads enforced global gunboat diplomacy and the Two-Power Standard."
+                "instruction": "Study Source B (Portsmouth Dockyard and HMS Warrior). Analyse how Marc Brunel’s automated block mills and steam ironclads enforced global gunboat diplomacy and enforced global naval supremacy while Source E reveals the harsh discipline endured by ordinary sailors below decks."
               },
               {
                 "time": "45–50m",
@@ -291,7 +291,7 @@
           "Source B": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
           "Source C": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade. **Hinge Question:** How did forcing colonies to use only British ships help fund the growth of the Royal Navy?",
           "Source D": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet. **Hinge Question:** Why did smashing both the French and Spanish fleets in a single battle usher in a century of \"Pax Britannica\"?",
-          "Source E": "In March 1889, First Lord of the Admiralty Lord George Hamilton asked Parliament for £21.5 million to build 70 warships, enshrining the Two-Power Standard in law. **Hinge Question:** Why did the rise of industrial rivals like France, Russia, and Germany force Britain to pass the 1889 Naval Defence Act?"
+          "Source E": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline endured by lower-deck sailors during the Napoleonic Wars. **Class Discussion:** Why is an ordinary sailor’s memoir valuable to historians alongside official Admiralty dispatches like Source D?"
         },
         "curriculum_link": "KS3 Industry & Empire (1783–1914): Naval supremacy and local history — linking mercantilist trade, Trafalgar (1805), Portsmouth Dockyard mass production, HMS Warrior, and the 1889 Two-Power Standard.",
         "hinge_question": "Why couldn't Britain maintain a global trading empire after 1805 with wooden sailing ships alone—and how did Portsmouth Royal Dockyard keep the Royal Navy ahead of every rival?",
@@ -1092,27 +1092,27 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Parliamentary Debate): Lord George Hamilton Introducing the Naval Defence Act (7 March 1889)",
-          "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
-          "text": "Our supremacy upon the sea is not a matter of national vanity; it is the absolute condition of our national existence and the sole bond that holds our scattered Empire together. The leading idea of Her Majesty’s Government is that our naval establishment should be maintained upon such a scale that it shall be at least equal to the naval strength of any two other foreign countries combined, and for this purpose we ask Parliament to sanction the immediate construction of seventy vessels at an expenditure of £21,500,000.",
-          "caption": "First Lord of the Admiralty Lord George Hamilton justifying the £21.5 million Naval Defence Act and the Two-Power Standard before MPs in 1889.",
+          "title": "Source E (Sailor Memoir): William Robinson (\"Jack Nastyface\"), Nautical Economy (1836)",
+          "context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline experienced by lower-deck sailors during the Napoleonic Wars.",
+          "text": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
+          "caption": "Ordinary Royal Navy lower-deck sailor William Robinson recalling the loss of personal freedom aboard a Napoleonic-era warship.",
           "id": "sbe_l1_src_e",
-          "question": "How did the British government justify spending £21.5 million on new warships in Source E?",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "model_answer": "Hamilton framed naval dominance not as luxury or pride, but as an existential necessity to protect food imports and maritime links across a global empire—persuading MPs to fund seventy warships so Britain could outmatch any two rival powers.",
-          "citation": "UK Parliamentary Archives, Hansard (7 March 1889).",
-          "source_context": "In March 1889, First Lord of the Admiralty Lord George Hamilton asked Parliament for £21.5 million to build 70 warships, enshrining the Two-Power Standard in law.",
+          "question": "How does this ordinary sailor’s account of life in the Royal Navy challenge the claim that the British Empire was a \"boasted land of liberty\"?",
+          "question_badge": "Lower-Deck Perspective",
+          "question_type": "Lower-Deck Perspective",
+          "model_answer": "Robinson shows that ordinary sailors lost their freedom to speak or complain the moment they stepped aboard a naval warship, proving that British naval supremacy depended on strict obedience and discipline at the bottom as well as admirals at the top.",
+          "citation": "William Robinson (\"Jack Nastyface\"), Nautical Economy; or, Forecastle Recollections of Events during the Last War (London, 1836).",
+          "source_context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline experienced by lower-deck sailors during the Napoleonic Wars.",
           "teacher_notes": {
-            "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
-            "hinge_question": "Why did the rise of industrial rivals like France, Russia, and Germany force Britain to pass the 1889 Naval Defence Act?"
+            "source_context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline endured by lower-deck sailors during the Napoleonic Wars. **Class Discussion:** Why is an ordinary sailor’s memoir valuable to historians alongside official Admiralty dispatches like Source D?",
+            "hinge_question": "Why is an ordinary sailor’s memoir valuable to historians alongside official Admiralty dispatches like Source D?"
           },
           "type": "written",
-          "provenance": "Lord George Hamilton, First Lord of the Admiralty, Speech to the House of Commons on the Naval Defence Bill, Hansard Parliamentary Debates, 3rd Series, Vol. 333 (7 March 1889).",
-          "content": "Our supremacy upon the sea is not a matter of national vanity; it is the absolute condition of our national existence and the sole bond that holds our scattered Empire together. The leading idea of Her Majesty’s Government is that our naval establishment should be maintained upon such a scale that it shall be at least equal to the naval strength of any two other foreign countries combined, and for this purpose we ask Parliament to sanction the immediate construction of seventy vessels at an expenditure of £21,500,000.",
+          "provenance": "Published in London in 1836 by former Royal Navy lower-deck sailor William Robinson.",
+          "content": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
           "badge": "Reliability & Provenance",
           "studio_audio": "/audio/sources/second_british_empire/lesson_1_sE.mp3",
-          "studio_voice_label": "Lord George Hamilton Introducing…"
+          "studio_voice_label": "William Robinson (1836)"
         }
       ],
       "tasks": [
@@ -1621,7 +1621,7 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–C)",
-                "instruction": "Interrogate Benjamin West’s 1795 Diwani painting (Source A), Bolton’s 1862 Crompton monument print (Source B), and the 1721 Calico Act (Source C)."
+                "instruction": "Interrogate Benjamin West’s 1795 Diwani painting (Source A), a surviving Dhaka muslin jamdani sari (Source B), and the 1721 Calico Act (Source C)."
               },
               {
                 "time": "44–50m",
@@ -1641,7 +1641,7 @@
               {
                 "time": "08–22m",
                 "label": "Stages 4–5 & Sources D–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 on the collapse of Dhaka muslin and raw-cotton dependency, comparing Trevelyan’s 1840 parliamentary figures (Source D) with Bentinck’s 1834 minute (Source E)."
+                "instruction": "Read Stages 4–5 on the collapse of Dhaka muslin and raw-cotton dependency, comparing the 1775 Bengali weavers’ petition (Source D) with Bentinck’s 1834 minute (Source E)."
               },
               {
                 "time": "22–44m",
@@ -1658,9 +1658,9 @@
         },
         "source_context": {
           "Source A": "Commissioned decades later in 1795, Benjamin West's oil painting depicts Mughal Emperor Shah Alam II at Allahabad in August 1765 handing Robert Clive the Diwani—the legal right to collect land taxes from roughly twenty million people across Bengal, Bihar, and Orissa. **Hinge Question:** Why did East India Company patrons commission a grand ceremonial painting of the 1765 Diwani rather than showing the battlefield violence at Plassey and Buxar that forced the Emperor to sign it?",
-          "Source B": "Unveiled in Bolton in September 1862 by public subscription and sculpted by W. Calder Marshall RA, this monument honoured Samuel Crompton (with his ancestral home Hall i' th' Wood carved on the plinth) for inventing the 1779 spinning mule that powered Lancashire's cotton boom. **Hinge Question:** How could the exact same invention be celebrated on a bronze pedestal in Lancashire as heroic progress while being experienced in Dhaka as economic ruin?",
+          "Source B": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs (Met Museum Acc. 2019.452.4, CC0). **Class Discussion:** How does inspecting real Dhaka muslin change how pupils understand the phrase \"de-industrialisation\"?",
           "Source C": "Passed under fierce lobbying from English woollen and silk weavers, the 1721 Calico Act outlawed wearing or selling printed Indian cotton cloth in Britain, imposing heavy £5 fines on wearers and £20 fines on merchants to shut Indian textiles out of the British market. **Hinge Question:** Why is the 1721 Calico Act crucial evidence against the claim that Lancashire cotton triumphed over Indian textiles purely through fair free-market competition?",
-          "Source D": "Giving sworn evidence before a British Parliamentary Select Committee in 1840, colonial administrator Sir Charles Trevelyan documented how high British import tariffs (70–80% on Indian cloth vs 2–3.5% on British factory cotton entering India) emptied historic weaving cities like Dhaka. **Hinge Question:** What does the collapse of Dhaka's population from 150,000 to 30,000 reveal about how colonial trade rules reshaped Indian cities as well as British industrial towns?",
+          "Source D": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts. **Class Discussion:** Why did the Company need armed guards and forced contracts if British cloth was simply better or cheaper?",
           "Source E": "Attributed to Governor-General Lord William Bentinck's 1834 administrative minute, this famous warning came from the very top of British rule in India—making it especially striking evidence because a colonial governor had no motive to exaggerate British-caused suffering. **Hinge Question:** Why does this bleak verdict carry particular weight coming from Britain's own Governor-General of India rather than from an opponent of British rule?"
         },
         "curriculum_link": "KS3 Global Economic History & Empire (1700–1850): Analysing how protectionist tariffs, the 1765 Diwani, and Lancashire steam mills de-industrialised Mughal India's textile economy.",
@@ -2412,26 +2412,27 @@
         {
           "id": "sbe_l2_src_b",
           "label": "Source B",
-          "title": "Source B (Commemorative Print): Public Statue of Samuel Crompton, 'Inventor of the Spinning Mule' (Bolton, 1862)",
-          "author": "Samuel Crompton (1779)",
-          "date": "1779",
-          "type": "engraving",
-          "image": "/images/spinning_mule.jpg",
-          "caption": "September 1862 lithograph published with the Bolton Chronicle showing W. Calder Marshall's public-subscription monument to Samuel Crompton (1753–1827), inventor of the 1779 spinning mule.",
-          "text": "Presented with the Bolton Chronicle on 27 September 1862 ('Samuel Crompton, Inventor of the Spinning Mule — Erected by Public Subscription Sept 24th 1862'), this lithograph celebrates Bolton's civic monument to Crompton, whose 1779 spinning mule enabled Lancashire mill workers to spin fine, strong cotton thread in vast factory quantities.",
-          "provenance": "Invented in Bolton, Lancashire, in 1779; rapidly adopted by steam-powered cotton mills across Manchester.",
-          "question": "Why did Victorian Lancashire towns erect heroic public monuments to Samuel Crompton in 1862, and what side of Britain's cotton empire does a civic statue leave out?",
+          "title": "Source B (Material Culture): Dhaka Muslin Jamdani Sari (19th–Early 20th Century, Met Museum)",
+          "author": "Anonymous Dhaka Jamdani Weavers (Bangladesh)",
+          "date": "19th–early 20th century",
+          "type": "visual",
+          "image": "/images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg",
+          "caption": "Handwoven Dhaka muslin jamdani sari (523.2 × 108 cm) in sheer undyed cotton with deep indigo supplementary-weft borders and kalka corner motifs (Metropolitan Museum of Art, 2019.452.4, CC0).",
+          "provenance": "Handwoven in Dhaka (Dacca), Bengal; Metropolitan Museum of Art, New York (Acc. 2019.452.4, CC0 Open Access).",
+          "question": "What does the extreme length and intricate handwoven detail of this Dhaka muslin sari tell us about the skill of Bengali artisans before British factory competition?",
           "letter": "B",
-          "model_answer": "Bolton citizens erected a grand monument to Samuel Crompton because his 1779 spinning mule made Lancashire wealthy by mass-producing fine cotton yarn, yet civic celebrations left out how cheap British factory cloth and unfair tariffs simultaneously ruined skilled handloom weavers in Bengal.",
-          "context": "Unveiled in Bolton in September 1862 by public subscription and sculpted by W. Calder Marshall RA, this monument honoured Samuel Crompton (with his ancestral home Hall i' th' Wood carved on the plinth) for inventing the 1779 spinning mule that powered Lancashire's cotton boom.",
-          "source_context": "Unveiled in Bolton in September 1862 by public subscription and sculpted by W. Calder Marshall RA, this monument honoured Samuel Crompton (with his ancestral home Hall i' th' Wood carved on the plinth) for inventing the 1779 spinning mule that powered Lancashire's cotton boom.",
-          "src": "/images/spinning_mule.jpg",
-          "image_alt": "September 1862 Bolton Chronicle lithograph showing W. Calder Marshall’s seated bronze statue of spinning-mule inventor Samuel Crompton atop a stepped stone pedestal",
+          "model_answer": "The sheer cotton weave and intricate indigo-woven corner motifs show that Dhaka artisans were world-leading textile specialists—proving India’s industry did not fail through lack of skill, but through unequal colonial tariffs and mechanised competition.",
+          "context": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs.",
+          "source_context": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs.",
+          "src": "/images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg",
+          "image_alt": "Dhaka muslin jamdani sari held at the Metropolitan Museum of Art (Acc. 2019.452.4), showing sheer undyed cotton muslin woven with delicate indigo floral patterns and bold kalka mango corner medallions.",
           "teacher_notes": {
-            "hinge_question": "How could the exact same invention be celebrated on a bronze pedestal in Lancashire as heroic progress while being experienced in Dhaka as economic ruin?"
+            "source_context": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs (Met Museum Acc. 2019.452.4, CC0). **Class Discussion:** How does inspecting real Dhaka muslin change how pupils understand the phrase \"de-industrialisation\"?",
+            "hinge_question": "How does inspecting real Dhaka muslin change how pupils understand the phrase \"de-industrialisation\"?"
           },
-          "studio_audio": "/audio/sources/second_british_empire/lesson_2_sB.mp3",
-          "studio_voice_label": "Public Statue of Samuel Crompton…"
+          "citation": "The Metropolitan Museum of Art, New York, Acc. 2019.452.4 (CC0 1.0 Public Domain Dedication).",
+          "question_badge": "Material Culture",
+          "question_type": "Material Culture"
         },
         {
           "id": "sbe_l2_src_c",
@@ -2456,22 +2457,27 @@
         {
           "id": "sbe_l2_src_d",
           "label": "Source D",
-          "title": "Source D (Parliamentary Evidence): Evidence on the Collapse of the Bengal Handloom Weavers (1840)",
-          "author": "Charles Trevelyan, British Colonial Civil Servant (1840)",
-          "date": "1840",
+          "title": "Source D (Weaver Petition): Petition from the Weavers of Dacca and Santipore to the East India Company (1775)",
+          "author": "Weavers of Dacca and Santipore",
+          "date": "1775",
           "type": "written",
-          "text": "\"The peculiar species of manufacture called Dhaka muslins has ceased altogether. The commercial residency has been abolished, and the once flourishing town of Dhaka is now reduced from a population of 150,000 to barely 30,000. The jungle is encroaching upon the city... British machine-made cotton goods have completely supplanted the native manufacture across the country.\"",
-          "provenance": "Testimony delivered before the House of Commons Select Committee on the Affairs of the East India Company, London, 1840.",
-          "question": "What evidence does Charles Trevelyan provide to demonstrate the devastation of the Bengali textile trade by 1840?",
+          "text": "...having dismissed the Dellols and Pycars [brokers]... Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances and give receipts for them and obligations were demanded from us that we would furnish no other merchants with goods. To this, we made great objections but were forced to comply. We complained of this, but were driven out of this Factory.",
+          "provenance": "Submitted in 1775 by Bengali weavers of Dacca and Santipore; recorded in Parliamentary Select Committee papers on the East India Company.",
+          "question": "According to this petition, how did the East India Company use both money (\"advances\") and physical force (\"peons\") to trap Indian weavers?",
           "letter": "D",
-          "model_answer": "Sir Charles Trevelyan shows Bengal's textile collapse by testifying that world-famous Dhaka muslin manufacture had stopped completely and that Dhaka's population had plunged from 150,000 residents down to barely 30,000 or 40,000.",
-          "context": "Giving sworn evidence before a British Parliamentary Select Committee in 1840, colonial administrator Sir Charles Trevelyan documented how high British import tariffs (70–80% on Indian cloth vs 2–3.5% on British factory cotton entering India) emptied historic weaving cities like Dhaka.",
-          "source_context": "Giving sworn evidence before a British Parliamentary Select Committee in 1840, colonial administrator Sir Charles Trevelyan documented how high British import tariffs (70–80% on Indian cloth vs 2–3.5% on British factory cotton entering India) emptied historic weaving cities like Dhaka.",
+          "model_answer": "The Company placed armed guards (peons) over weavers and forced them to accept cash advances at cut-price rates (8 to 10 annas per rupee’s worth), legally blocking them from selling cloth to rival merchants.",
+          "context": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts.",
+          "source_context": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts.",
           "teacher_notes": {
-            "hinge_question": "What does the collapse of Dhaka's population from 150,000 to 30,000 reveal about how colonial trade rules reshaped Indian cities as well as British industrial towns?"
+            "source_context": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts. **Class Discussion:** Why did the Company need armed guards and forced contracts if British cloth was simply better or cheaper?",
+            "hinge_question": "Why did the Company need armed guards and forced contracts if British cloth was simply better or cheaper?"
           },
+          "caption": "Verbatim extract from the 1775 petition submitted by Bengali handloom weavers protesting East India Company forced advances and armed coercion.",
+          "citation": "Reports of the Select Committee of the House of Commons on the Affairs of the East India Company (1775).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sD.mp3",
-          "studio_voice_label": "Evidence on the Collapse of the…"
+          "studio_voice_label": "Petition from the Weavers of Dac…"
         },
         {
           "id": "sbe_l2_src_e",
@@ -3005,7 +3011,7 @@
               {
                 "time": "08–22m",
                 "label": "Stages 4–5 & Sources D–E Analysis",
-                "instruction": "Read Stages 4–5 on British military reconquest and the 1858 Government of India Act, pairing the Northern India campaign map (Source D) with Queen Victoria’s November 1858 Proclamation (Source E)."
+                "instruction": "Read Stages 4–5 on British military reconquest and the 1858 Government of India Act, pairing the Northern India campaign map (Source D) with Begum Hazrat Mahal’s December 1858 Counter-Proclamation (Source E)."
               },
               {
                 "time": "22–44m",
@@ -3025,7 +3031,7 @@
           "Source B": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858. **Hinge Question:** How did Lord Dalhousie's Doctrine of Lapse turn previously allied Indian princely rulers like Rani Lakshmibai into determined military leaders of the 1857 uprising?",
           "Source C": "Issued in August 1857 in the name of Mughal Emperor Bahadur Shah Zafar’s court, the Azamgarh Manifesto deliberately reached beyond army barracks—calling on Hindu and Muslim landowners, merchants, civil servants, and weavers to overthrow East India Company rule together. **Hinge Question:** How does the Azamgarh Proclamation challenge the Victorian British label that 1857 was merely a narrow military 'Sepoy Mutiny'?",
           "Source D": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives. **Hinge Question:** Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?",
-          "Source E": "Following the Government of India Act (August 1858), which liquidated East India Company rule and transferred sovereignty directly to the British Crown (the British Raj), Queen Victoria's proclamation was read aloud at Allahabad on 1 November 1858 to win back princely loyalty. **Hinge Question:** Did the 1858 creation of the British Raj genuinely empower ordinary Indians, or did it simply replace unstable Company greed with more cautious direct imperial rule?"
+          "Source E": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory. **Class Discussion:** How does reading Begum Hazrat Mahal’s reply change how we judge the 1858 transition from Company rule to the British Raj?"
         },
         "curriculum_link": "KS3 Empire & Resistance in India (1848–1858): Distinguishing long-term political/economic grievances from immediate religious triggers in the 1857 Indian Rebellion and birth of the British Raj.",
         "hinge_question": "Were the greased Pattern 1853 Enfield rifle cartridges the REAL cause of the 1857 Indian Rebellion, or merely the spark that lit a barrel of gunpowder stacked up by Lord Dalhousie?",
@@ -3981,23 +3987,27 @@
         {
           "id": "sbe_l3_src_e",
           "label": "Source E",
-          "title": "Source E (Royal Proclamation): Queen Victoria’s Royal Proclamation to the Princes, Chiefs, and People of India (1 November 1858)",
-          "author": "Queen Victoria & Prime Minister Lord Derby (1 November 1858)",
-          "date": "1 November 1858",
+          "title": "Source E (Counter-Proclamation): Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858)",
+          "author": "Begum Hazrat Mahal, Regent of Awadh",
+          "date": "December 1858",
           "type": "written",
-          "caption": "Queen Victoria, proclaimed Empress of India (Kaisar-i-Hind) in 1876 following the 1858 liquidation of the East India Company and the direct assumption of Crown rule.",
-          "text": "\"We hereby announce to the native princes of India, that all treaties and engagements made with them by the Honourable East India Company are by us accepted, and will be scrupulously maintained... We disclaim alike the right and the desire to impose our convictions on any of our subjects. We strictly charge all those who may be in authority under us, that they abstain from all interference with the religious beliefs or worship of our subjects.\"",
-          "provenance": "Read publicly by Viceroy Lord Canning in Allahabad on 1 November 1858, inaugurating direct Crown rule over India.",
-          "question": "How did Queen Victoria’s 1858 proclamation attempt to reassure Indian princes and religious communities following the suppression of the rebellion?",
+          "caption": "Counter-proclamation issued by Begum Hazrat Mahal of Awadh challenging Queen Victoria’s November 1858 Proclamation.",
+          "text": "In the Proclamation it is written, that the Christian religion is true, but no other creed will suffer oppression, and that the laws will be observed towards all. What has the administration of justice to do with the truth or falsehood of a religion? That religion is true which acknowledges one God, and knows no other. ... In the Proclamation it is written that all contracts and agreements entered into by the Company will be accepted by the Queen. Let the people carefully observe this artifice. The Company has seized on the whole of Hindoostan and if this arrangement be accepted, what is then new in it?",
+          "provenance": "National Archives of India, Foreign Political Consultations (December 1858); contemporary English translation in Charles Ball, The History of the Indian Mutiny, Vol. 2.",
+          "question": "Why does Begum Hazrat Mahal warn the people of India not to trust Queen Victoria’s promise to honour old East India Company agreements?",
           "letter": "E",
-          "model_answer": "Queen Victoria’s November 1858 proclamation sought to calm Indian anger by abolishing East India Company rule, promising to honour all existing treaties with Indian princes without further territorial annexations, and pledging strict non-interference in Hindu and Muslim religious beliefs.",
-          "context": "Following the Government of India Act (August 1858), which liquidated East India Company rule and transferred sovereignty directly to the British Crown (the British Raj), Queen Victoria's proclamation was read aloud at Allahabad on 1 November 1858 to win back princely loyalty.",
-          "source_context": "Following the Government of India Act (August 1858), which liquidated East India Company rule and transferred sovereignty directly to the British Crown (the British Raj), Queen Victoria's proclamation was read aloud at Allahabad on 1 November 1858 to win back princely loyalty.",
+          "model_answer": "She argues that Queen Victoria’s promise is a trick (\"artifice\") because the Company had already used those agreements to seize land across India—meaning Crown rule simply locked in the Company’s conquests under a new name.",
+          "context": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory.",
+          "source_context": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory.",
           "teacher_notes": {
-            "hinge_question": "Did the 1858 creation of the British Raj genuinely empower ordinary Indians, or did it simply replace unstable Company greed with more cautious direct imperial rule?"
+            "source_context": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory. **Class Discussion:** How does reading Begum Hazrat Mahal’s reply change how we judge the 1858 transition from Company rule to the British Raj?",
+            "hinge_question": "How does reading Begum Hazrat Mahal’s reply change how we judge the 1858 transition from Company rule to the British Raj?"
           },
+          "citation": "Foreign Political Consultations, National Archives of India / Charles Ball, The History of the Indian Mutiny, Vol. 2 (c. 1859).",
+          "question_badge": "Cross-Referencing & Bias",
+          "question_type": "Cross-Referencing & Bias",
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sE.mp3",
-          "studio_voice_label": "Queen Victoria’s Royal Proclamat…"
+          "studio_voice_label": "Begum Hazrat Mahal’s Reply to Qu…"
         }
       ],
       "tasks": [
@@ -4524,7 +4534,7 @@
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Ideological Clashes: Kipling vs. Morel & Extended Writing (50 mins)",
+            "title": "Lesson 2: Ideological Clashes: Kipling vs. Epondo’s Testimony & Extended Writing (50 mins)",
             "phases": [
               {
                 "time": "00–10m",
@@ -4570,7 +4580,7 @@
           "Source A": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Hinge Question:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
           "Source B": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanized slaughter?",
           "Source C": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
-          "Source D": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa. **Hinge Question:** According to Morel, what was the real motivation that drove European trading companies into the African interior?",
+          "Source D": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report. **Class Discussion:** Why is Epondo’s direct testimony more powerful evidence of colonial violence than European speeches alone?",
           "Source E": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Hinge Question:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?"
         },
         "curriculum_link": "KS3 New Imperialism & The Scramble for Africa (1879–1914): Evaluating diplomatic partition, technological asymmetry (Maxim gun & quinine), colonial ideology, and African resistance.",
@@ -5393,26 +5403,27 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Anti-Imperial Treatise): E. D. Morel, The Black Man’s Burden (1920)",
-          "context": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa.",
-          "text": "“It is the Africans who carry the true burden. What has modern European imperialism brought to their ancestral lands? It was not the desire to 'fill the mouth of famine' that drove European syndicates into Africa, but the insatiable lust for rubber, ivory, palm oil, and gold. Under the mask of a 'civilising mission', the capitalist powers have dispossessed ancient peoples of their soil, forced them into slave-like labour through military terror, and disrupted tribal systems that had endured for a thousand years.”",
-          "caption": "Source D: Excerpt from E. D. Morel’s landmark book challenging the moral justifications of European imperialism in Africa.",
+          "title": "Source D (Eyewitness Testimony): Testimony of Epondo in the Casement Report (Congo Free State, 1904)",
+          "context": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report.",
+          "text": "...a boy of about 15 years of age appeared, whose left arm was wrapped up in a dirty rag. Removing this, I found the left hand had been hacked off by the wrist, and that a shot hole appeared in the fleshy part of the forearm. The boy, who gave his name as Epondo, in answer to my inquiry, said that a sentry of the La Lulanga Company now in the town had cut off his hand. I proceeded to look for this man, who at first could not be found, the natives to a considerable number gathering behind me as I walked through the town.",
+          "caption": "Witness statement recorded by British Consul Roger Casement in Parliamentary Command Paper Cd. 1933 regarding a mutilated Congolese teenager.",
           "id": "sbe_l4_src_d",
-          "question": "How does Morel's text directly challenge Kipling's poem about the purpose of empire?",
-          "question_badge": "Corroboration & Counter-Narrative",
-          "question_type": "Corroboration & Counter-Narrative",
-          "model_answer": "Morel exposes the truth that Europeans invaded Africa for rubber, gold, and forced labour, proving that colonisation brought misery and mass slaughter rather than civilisation.",
-          "citation": "E. D. Morel • National Labour Press, Manchester, 1920 / British Library.",
-          "source_context": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa.",
+          "question": "How does the testimony of 15-year-old Epondo directly contradict Rudyard Kipling’s claim in Source C of an imperial \"civilising mission\"?",
+          "question_badge": "Eyewitness Evidence",
+          "question_type": "Eyewitness Evidence",
+          "model_answer": "Epondo’s severed hand and gunshot wound prove that European rubber companies ruled through terror and mutilation to extract profit—exposing Kipling’s claim of selfless civilisation as propaganda.",
+          "citation": "Roger Casement, Correspondence and Report from His Majesty’s Consul at Boma respecting the Administration of the Independent State of the Congo, Cd. 1933 (London, 1904).",
+          "source_context": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report.",
           "teacher_notes": {
-            "source_context": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa. **Hinge Question:** According to Morel, what was the real motivation that drove European trading companies into the African interior?",
-            "hinge_question": "According to Morel, what was the real motivation that drove European trading companies into the African interior?"
+            "source_context": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report. **Class Discussion:** Why is Epondo’s direct testimony more powerful evidence of colonial violence than European speeches alone?",
+            "hinge_question": "Why is Epondo’s direct testimony more powerful evidence of colonial violence than European speeches alone?"
           },
           "type": "written",
           "src": "",
           "image": "",
+          "provenance": "UK Parliamentary Command Paper Cd. 1933 (1904), recording eyewitness interviews in the Congo Free State.",
           "studio_audio": "/audio/sources/second_british_empire/lesson_4_sD.mp3",
-          "studio_voice_label": "E. D. Morel (1920)"
+          "studio_voice_label": "Testimony of Epondo in the Casem…"
         },
         {
           "letter": "E",
@@ -5939,7 +5950,7 @@
               {
                 "time": "30–45m",
                 "label": "Statistical & Imperial Analysis",
-                "instruction": "Interrogate Source A (1850–1900 real wages chart), Source B (Friedrich Engels’ Manchester slum report), and Source C (Dadabhai Naoroji’s imperial Drain Theory calculation)."
+                "instruction": "Interrogate Source A (1850–1900 real wages chart), Source B (the 1888 Bryant & May Matchgirls’ letter to Annie Besant), and Source C (Dadabhai Naoroji’s imperial Drain Theory calculation)."
               },
               {
                 "time": "45–50m",
@@ -5993,7 +6004,7 @@
         ],
         "source_context": {
           "Source A": "Economic data frequently cited by Optimist historians like Sir John Clapham and T.S. Ashton to demonstrate that the second half of the 19th century witnessed a substantial rise in working-class material living standards. **Hinge Question:** Why do statistical increases in sugar and tea consumption not necessarily prove that workers were happier or healthier?",
-          "Source B": "Friedrich Engels spent two years investigating Manchester textile factories for his family firm, documenting the human alienation and bodily destruction of the proletariat. **Hinge Question:** How does Engels' critique challenge the cold economic statistics presented by Optimist historians?",
+          "Source B": "In 1888, teenage girls and women at the Bryant & May match factory in Bow, East London, risked toxic white-phosphorus poisoning (\"phossy jaw\") for low pay, yet refused to sign management’s false denials in July 1888. **Class Discussion:** How does the matchgirls’ letter challenge the optimistic view that rising wages benefited all Victorian workers equally?",
           "Source C": "John Leech's celebrated 1843 engraving visually divided Victorian society into two distinct worlds: the gilded, lavish salon of the capitalist bourgeoisie above, and the dark, subterranean pit of working-class toil below. **Hinge Question:** How does Leech use visual contrast in Source C to challenge the Victorian narrative of universal industrial progress?",
           "Source D": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment. **Hinge Question:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
           "Source E": "Lord Curzon served as Viceroy of India from 1899 to 1905, presiding over the British Raj at its zenith. Curzon firmly believed in the \"civilising mission\", arguing that British imperial governance was a selfless moral duty that brought peace, impartial courts of law, irrigation canals, and modern railway infrastructure to millions of subjects. **Hinge Question:** Why did Victorian imperial administrators like Curzon view British rule as a \"providential instrument for good\", while Indian nationalists viewed it as systematic economic exploitation?"
@@ -6673,26 +6684,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Social Investigation): Friedrich Engels, The Condition of the Working Class in England (1845)",
-          "context": "Friedrich Engels spent two years investigating Manchester textile factories for his family firm, documenting the human alienation and bodily destruction of the proletariat.",
-          "text": "“The social war, the war of each against all, is here openly declared. People regard each other only as useful objects; each exploits the other, and the end of it is that the stronger treads the weaker under foot. And the vast majority, the poor, are left to endure the unmerciful misery of the slums, their life expectancy shortened by toxic dust, unventilated garrets, and relentless machine toil, solely to pile up gold for the capitalist.”",
-          "caption": "Source B: Friedrich Engels, eyewitness study of working-class conditions in industrial Manchester, published in 1845.",
+          "title": "Source B (Workers’ Letter): Letter from the Bryant & May Matchgirls to Annie Besant (14 July 1888)",
+          "context": "In 1888, teenage girls and women at the Bryant & May match factory in Bow, East London, risked toxic white-phosphorus poisoning (\"phossy jaw\") for low pay. When managers tried to force workers to sign denials after journalist Annie Besant exposed the abuse, the women refused and launched a successful strike.",
+          "text": "My Dear Lady, – we thank you very much for the kind interest you have taken in us poor girls, and hope that you will succeed in your undertakings. Dear lady, you need not trouble yourself about the letter I read in the Link that Mr. Bryant sent you, because you have spoken the truth, and we are very pleased to read it. Dear lady, they are trying to get the poor girls to say that it is all lies that has been printed, and trying to make them sign papers to say it is lies; dear lady, no one knows what we have to put up with, and we will not sign them.",
+          "caption": "Letter from East London match-factory women published in The Link during the 1888 Matchgirls’ Strike.",
           "id": "sbe_l5_src_b",
-          "question": "How does Engels’ eyewitness description challenge the idea that the British Empire made everyone in Britain rich?",
-          "question_badge": "Cross-Referencing & Witness",
-          "question_type": "Cross-Referencing & Witness",
-          "model_answer": "Engels witnessed children and families trapped in disease-ridden slums with no clean water, proving that imperial profits enriched factory owners while leaving workers in squalor.",
-          "citation": "Friedrich Engels • Published Leipzig, 1845; translated London, 1887 / British Library.",
-          "source_context": "Friedrich Engels spent two years investigating Manchester textile factories for his family firm, documenting the human alienation and bodily destruction of the proletariat.",
+          "question": "What does the matchgirls’ refusal to sign the company’s false papers reveal about both factory conditions and working-class women’s courage in 1888?",
+          "question_badge": "Working-Class Agency",
+          "question_type": "Working-Class Agency",
+          "model_answer": "It shows that factory owners used intimidation to cover up dangerous conditions and poverty wages, yet working-class women stood together, told the truth publicly, and organised a strike despite risking their livelihoods.",
+          "citation": "The Link, Issue 24 (14 July 1888), TUC Library Collections / Marx Memorial Library.",
+          "source_context": "In 1888, teenage girls and women at the Bryant & May match factory in Bow, East London, risked toxic white-phosphorus poisoning (\"phossy jaw\") for low pay. When managers tried to force workers to sign denials after journalist Annie Besant exposed the abuse, the women refused and launched a successful strike.",
           "teacher_notes": {
-            "source_context": "Friedrich Engels spent two years investigating Manchester textile factories for his family firm, documenting the human alienation and bodily destruction of the proletariat. **Hinge Question:** How does Engels' critique challenge the cold economic statistics presented by Optimist historians?",
-            "hinge_question": "How does Engels' critique challenge the cold economic statistics presented by Optimist historians?"
+            "source_context": "In 1888, teenage girls and women at the Bryant & May match factory in Bow, East London, risked toxic white-phosphorus poisoning (\"phossy jaw\") for low pay, yet refused to sign management’s false denials in July 1888. **Class Discussion:** How does the matchgirls’ letter challenge the optimistic view that rising wages benefited all Victorian workers equally?",
+            "hinge_question": "How does the matchgirls’ letter challenge the optimistic view that rising wages benefited all Victorian workers equally?"
           },
           "type": "written",
           "src": "",
           "image": "",
+          "provenance": "Published in The Link on 14 July 1888 during the Bryant & May Matchgirls’ Strike in East London.",
           "studio_audio": "/audio/sources/second_british_empire/lesson_5_sB.mp3",
-          "studio_voice_label": "Friedrich Engels (1845)"
+          "studio_voice_label": "Letter from the Bryant & May Mat…"
         },
         {
           "letter": "C",
