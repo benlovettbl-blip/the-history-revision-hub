@@ -1,0 +1,433 @@
+/* ==========================================================================
+   Research Labs — Global Hub Gallery
+   Lazy-loaded alongside src/research_labs_gallery.js
+   ========================================================================== */
+
+.hh-rlab-page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 20px 20px 48px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.hh-rlab-hero {
+  background: linear-gradient(135deg, #3b0764 0%, #4c1d95 55%, #1e3a8a 100%);
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 28px 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 28px rgba(49, 46, 129, 0.18);
+}
+
+.hh-rlab-kicker-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.hh-rlab-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #f5f3ff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hh-rlab-progress-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.34);
+  color: #fef08a;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.hh-rlab-hero-title {
+  margin: 0 0 8px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.hh-rlab-hero-sub {
+  margin: 0;
+  max-width: 78ch;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #e2e8f0;
+}
+
+.hh-rlab-hero-sub strong {
+  color: #ffffff;
+}
+
+/* Filter Controls */
+.hh-rlab-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.hh-rlab-stage-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hh-rlab-stage-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.hh-rlab-stage-tab:hover {
+  border-color: #6366f1;
+  color: #1e1b4b;
+}
+
+.hh-rlab-stage-tab.is-active {
+  background: #4c1d95;
+  border-color: #4c1d95;
+  color: #ffffff;
+}
+
+.hh-rlab-count {
+  font-size: 0.72rem;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+}
+
+.hh-rlab-stage-tab.is-active .hh-rlab-count {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hh-rlab-filter-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  justify-content: flex-end;
+  min-width: 240px;
+}
+
+.hh-rlab-select {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.84rem;
+  font-weight: 600;
+  max-width: 280px;
+  cursor: pointer;
+}
+
+.hh-rlab-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 210px;
+  flex: 0 1 260px;
+}
+
+.hh-rlab-search-wrap i {
+  position: absolute;
+  left: 11px;
+  color: #64748b;
+  font-size: 0.82rem;
+  pointer-events: none;
+}
+
+.hh-rlab-search {
+  width: 100%;
+  padding: 8px 12px 8px 32px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.84rem;
+}
+
+.hh-rlab-search:focus,
+.hh-rlab-select:focus {
+  outline: 2px solid #6366f1;
+  outline-offset: 1px;
+  border-color: #6366f1;
+}
+
+/* Case Card Grid */
+.hh-rlab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 16px;
+}
+
+.hh-rlab-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-top: 4px solid #4c1d95;
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-rlab-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(49, 46, 129, 0.1);
+  border-color: #a5b4fc;
+}
+
+.hh-rlab-card.is-solemn {
+  border-top-color: #334155;
+}
+
+.hh-rlab-card.is-completed {
+  background: #fafdfb;
+}
+
+.hh-rlab-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.hh-rlab-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-rlab-stage-pill {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.hh-rlab-stage-pill.is-ks3 {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.hh-rlab-stage-pill.is-gcse {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.hh-rlab-unit-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.hh-rlab-done-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #15803d;
+  background: #dcfce7;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.hh-rlab-card-title {
+  margin: 0 0 8px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: #0f172a;
+}
+
+.hh-rlab-card-lesson {
+  margin: 0 0 6px;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-rlab-card-lesson i {
+  color: #6366f1;
+  font-size: 0.75rem;
+}
+
+.hh-rlab-card-link {
+  margin: 0 0 14px;
+  font-size: 0.76rem;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.hh-rlab-card-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hh-rlab-card-meta {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #64748b;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hh-rlab-launch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #4c1d95;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.14s ease, transform 0.12s ease;
+}
+
+.hh-rlab-card.is-solemn .hh-rlab-launch-btn {
+  background: #1e293b;
+}
+
+.hh-rlab-launch-btn:hover {
+  background: #3b0764;
+}
+
+.hh-rlab-card.is-solemn .hh-rlab-launch-btn:hover {
+  background: #0f172a;
+}
+
+/* Loading & Empty States */
+.hh-rlab-loading,
+.hh-rlab-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 48px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  color: #475569;
+}
+
+.hh-rlab-loading i,
+.hh-rlab-empty i {
+  font-size: 1.8rem;
+  color: #6366f1;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.hh-rlab-empty h3 {
+  margin: 0 0 6px;
+  color: #0f172a;
+}
+
+.hh-rlab-empty p {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+}
+
+.hh-rlab-btn-primary,
+.hh-rlab-btn-secondary {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hh-rlab-btn-primary {
+  background: #4c1d95;
+  color: #ffffff;
+  border: none;
+}
+
+.hh-rlab-btn-secondary {
+  background: #ffffff;
+  color: #334155;
+  border: 1.5px solid #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .hh-rlab-page {
+    padding: 12px 12px 96px;
+  }
+
+  .hh-rlab-hero {
+    padding: 20px 18px;
+  }
+
+  .hh-rlab-select,
+  .hh-rlab-search {
+    font-size: 16px;
+    max-width: none;
+    width: 100%;
+  }
+
+  .hh-rlab-filter-inputs,
+  .hh-rlab-search-wrap {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .hh-rlab-grid {
+    grid-template-columns: 1fr;
+  }
+}

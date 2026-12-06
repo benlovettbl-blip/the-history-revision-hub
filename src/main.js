@@ -765,6 +765,14 @@ const bootHistoryHubApp = async () => {
     ) {
       normView = 'escape-rooms';
       normUnit = null;
+    } else if (
+      normView === 'research-labs' ||
+      normView === 'research_labs' ||
+      normView === 'research-lab' ||
+      normView === 'catch-the-ai'
+    ) {
+      normView = 'research-labs';
+      normUnit = null;
     } else if (normView === 'usa' || normView === 'gcse_usa' || normView === 'gcse_usa_1954_1975') {
       normView = 'lessons';
       normUnit = 'usa';

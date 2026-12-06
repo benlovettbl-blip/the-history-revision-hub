@@ -84,6 +84,25 @@ function findSourceInUnitData(unitData, lessonIndex, letter) {
   };
 }
 
+function buildShortCue(cleanTitle, fallback) {
+  const base = String(cleanTitle || '').trim();
+  if (!base) return fallback;
+  // Strip trailing parenthetical dates/locations and subtitle after colon/dash for crisp pill cue
+  const trimmed = base
+    .replace(/\s*\([^)]*\)\s*$/g, '')
+    .split(/[:—–]/)[0]
+    .trim();
+  const candidate = trimmed.length >= 6 ? trimmed : base;
+  if (candidate.length <= 26) return candidate;
+  const words = candidate.split(/\s+/);
+  let out = '';
+  for (const w of words) {
+    if ((out + ' ' + w).trim().length > 24) break;
+    out = (out + ' ' + w).trim();
+  }
+  return out ? `${out}…` : `${candidate.slice(0, 23).trim()}…`;
+}
+
 async function resolveCaseSources(caseObj) {
   const uids = Array.isArray(caseObj.sourceUids) ? caseObj.sourceUids : [];
   const unitIds = Array.from(new Set(uids.map((u) => String(u).split('::')[0]).filter(Boolean)));
@@ -98,18 +117,27 @@ async function resolveCaseSources(caseObj) {
   const distinctLessons = new Set(uids.map((u) => String(u).split('::')[1]));
   const spansMultipleLessons = distinctLessons.size > 1;
 
-  return uids.map((uid) => {
+  return uids.map((uid, idx) => {
     const [uId, liStr, ltr] = String(uid).split('::');
     const li = Number(liStr);
     const src = findSourceInUnitData(unitMap.get(uId), li, ltr);
-    const shortTag = spansMultipleLessons ? `Source ${ltr} (L${li + 1})` : `Source ${ltr}`;
+    const dossierNum = idx + 1;
+    const rawTitle = src?.title || `Source ${ltr}`;
+    const cleanTitle = rawTitle.replace(/^Source\s+[A-G]\s*[:\-–—]?\s*/i, '').trim() || rawTitle;
+    const shortCue = buildShortCue(cleanTitle, `Source ${ltr}`);
+    const originRef = spansMultipleLessons ? `Lesson ${li + 1} · Source ${ltr}` : `Source ${ltr}`;
+    const shortTag = `Evidence ${dossierNum}`;
+    const pillLabel = `${dossierNum} · ${shortCue}`;
     return {
       uid,
       unitId: uId,
       lessonIndex: li,
       letter: ltr,
+      dossierNum,
       shortTag,
-      title: src?.title || shortTag,
+      pillLabel,
+      originRef,
+      title: cleanTitle,
       text: src?.text || src?.content || src?.quote || '',
       image: src?.image || src?.image_url || '',
       caption: src?.caption || src?.image_caption || src?.context || '',
@@ -117,6 +145,33 @@ async function resolveCaseSources(caseObj) {
       lessonTitle: src?._lessonTitle || '',
     };
   });
+}
+
+function getCitePromptForVerdict(verdict) {
+  switch (verdict) {
+    case 'accurate':
+      return {
+        heading: 'Step 2 · Confirm it:',
+        hint: 'Which source(s) prove this claim is accurate? (Pick 1–2)',
+      };
+    case 'fact_slip':
+      return {
+        heading: 'Step 2 · Disprove it:',
+        hint: 'Which source(s) show the AI got this fact or date wrong? (Pick 1–2)',
+      };
+    case 'too_sweeping':
+      return {
+        heading: 'Step 2 · Challenge it:',
+        hint: 'Which source(s) show the other side or exception? (Pick 1–2)',
+      };
+    case 'missing_voice':
+      return {
+        heading: 'Step 2 · Spot the gap:',
+        hint: 'Which source(s) show only one side or reveal who was left out? (Pick 1–2)',
+      };
+    default:
+      return null;
+  }
 }
 
 function getOrCreateDialog() {
@@ -198,8 +253,10 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
         const spottedFlawWrongTag = s.isFlawed && chosenVerdict && chosenVerdict !== 'accurate' && !exactMatch;
         if (exactMatch) verdictScore++;
 
-        const matchedCite = chosenCites.some((u) => validUids.includes(u));
-        if (matchedCite) citationMatches++;
+        const hasValidCite = chosenCites.some((u) => validUids.includes(u));
+        const hasExtraWrongCite = chosenCites.some((u) => !validUids.includes(u));
+        const cleanCiteMatch = hasValidCite && !hasExtraWrongCite;
+        if (cleanCiteMatch) citationMatches++;
 
         cardStateClass = exactMatch ? 'is-correct' : spottedFlawWrongTag ? 'is-partial' : 'is-wrong';
 
@@ -215,16 +272,18 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
         const citeFeedback =
           validUids.length === 0
             ? ''
-            : matchedCite
-              ? '<span style="color:#15803d;">✓ Evidence Cited</span>'
-              : chosenCites.length > 0
-                ? '<span style="color:#b45309;">Check best supporting source below</span>'
-                : '<span style="color:#64748b;">Tip: Cite a source to prove your claim</span>';
+            : cleanCiteMatch
+              ? '<span style="color:#15803d;">✓ Evidence Spot-On</span>'
+              : hasValidCite
+                ? '<span style="color:#b45309;">~ Right source included, plus an unrelated one</span>'
+                : chosenCites.length > 0
+                  ? '<span style="color:#b45309;">Check best supporting evidence below</span>'
+                  : '<span style="color:#64748b;">Tip: Pick 1–2 sources next time to back up your verdict</span>';
 
         const jumpBtns = validUids
           .map((uid) => {
             const srcObj = sourceByUid.get(uid);
-            const lbl = srcObj ? srcObj.shortTag : uid;
+            const lbl = srcObj ? srcObj.pillLabel : uid;
             return `<button type="button" class="hh-cai-jump-source-btn" data-cai-jump-source="${escHtml(uid)}">${escHtml(lbl)}</button>`;
           })
           .join('');
@@ -288,12 +347,32 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
               data-sentence-id="${escHtml(s.id)}"
               aria-pressed="${isCited ? 'true' : 'false'}"
               ${state.checked ? 'disabled' : ''}
-              title="Cite ${escHtml(src.title)}">
-              ${escHtml(src.shortTag)}
+              title="Toggle ${escHtml(src.shortTag)}: ${escHtml(src.title)}">
+              ${isCited ? '<i class="fa-solid fa-check" aria-hidden="true"></i> ' : ''}${escHtml(src.pillLabel)}
             </button>
           `;
         })
         .join('');
+
+      const citePrompt = getCitePromptForVerdict(chosenVerdict);
+      const citeBlockHtml = citePrompt
+        ? `
+          <div class="hh-cai-cite-box" role="group" aria-label="Supporting evidence for claim ${idx + 1}">
+            <div class="hh-cai-cite-prompt">
+              <strong class="hh-cai-cite-heading">${escHtml(citePrompt.heading)}</strong>
+              <span class="hh-cai-cite-hint">${escHtml(citePrompt.hint)}</span>
+            </div>
+            <div class="hh-cai-cite-pills">
+              ${citePills}
+            </div>
+          </div>
+        `
+        : `
+          <div class="hh-cai-cite-placeholder">
+            <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            Step 1: Choose a verdict above first — then pick the evidence that backs it up.
+          </div>
+        `;
 
       return `
         <article class="hh-cai-sentence-card ${cardStateClass}" data-cai-card="${escHtml(s.id)}">
@@ -304,10 +383,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           <div class="hh-cai-verdict-row" role="group" aria-label="Audit verdict for sentence ${idx + 1}">
             ${verdictBtns}
           </div>
-          <div class="hh-cai-cite-row" role="group" aria-label="Supporting sources for sentence ${idx + 1}">
-            <span class="hh-cai-cite-label">Prove it (optional):</span>
-            ${citePills}
-          </div>
+          ${citeBlockHtml}
           ${feedbackHtml}
         </article>
       `;
@@ -343,17 +419,39 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
     `;
   }
 
+  const activeIdx = sentences.findIndex((s) => s.id === state.activeSentenceId);
+  const activeSentence = activeIdx >= 0 ? sentences[activeIdx] : sentences[0] || null;
+  const activeSentenceNum = activeIdx >= 0 ? activeIdx + 1 : 1;
+  const activeVerdict = activeSentence ? state.verdicts[activeSentence.id] || '' : '';
+  const activeCitations = activeSentence ? state.citations[activeSentence.id] || [] : [];
+
   const sourcesHtml = resolvedSources
     .map((src) => {
       const imgUrl = src.image ? getAssetUrl(src.image, src.unitId) : '';
       const isHighlighted = state.highlightedSourceUid === src.uid;
+      const isCitedForActive = activeSentence && activeCitations.includes(src.uid);
+      const citeActionHtml =
+        !state.checked && activeSentence && activeVerdict
+          ? `<button type="button"
+               class="hh-cai-source-cite-btn ${isCitedForActive ? 'is-cited' : ''}"
+               data-cai-cite="${escHtml(src.uid)}"
+               data-sentence-id="${escHtml(activeSentence.id)}"
+               aria-pressed="${isCitedForActive ? 'true' : 'false'}">
+               <i class="fa-solid ${isCitedForActive ? 'fa-check' : 'fa-plus'}" aria-hidden="true"></i>
+               ${isCitedForActive ? `Cited for Claim ${activeSentenceNum}` : `Use for Claim ${activeSentenceNum}`}
+             </button>`
+          : '';
       return `
-        <article class="hh-cai-source-card ${isHighlighted ? 'is-highlighted' : ''}" data-cai-source-card="${escHtml(src.uid)}">
+        <article class="hh-cai-source-card ${isHighlighted ? 'is-highlighted' : ''} ${isCitedForActive ? 'is-cited-card' : ''}" data-cai-source-card="${escHtml(src.uid)}">
           <div class="hh-cai-source-head">
             <div class="hh-cai-source-title-wrap">
-              <span class="hh-cai-source-badge">${escHtml(src.shortTag)}</span>
+              <div class="hh-cai-source-meta-row">
+                <span class="hh-cai-source-badge">${escHtml(src.shortTag)}</span>
+                <span class="hh-cai-source-origin">${escHtml(src.originRef)}</span>
+              </div>
               <span class="hh-cai-source-title">${escHtml(src.title)}</span>
             </div>
+            ${citeActionHtml}
           </div>
           ${
             imgUrl
@@ -449,7 +547,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           </h2>
         </div>
         <p class="hh-cai-intro-note">
-          <strong>Your task:</strong> Cross-check each sentence against the primary sources on the right. Decide whether each sentence is <strong>Accurate</strong> or contains a <strong>Fact Slip</strong>, <strong>Too Sweeping</strong> generalisation, or <strong>Missing Voice</strong> — then cite the source(s) that prove it.
+          <strong>How to audit:</strong> <strong>1.</strong> Check each claim against the Evidence Dossier on the right and pick a verdict. <strong>2.</strong> Select 1–2 sources that confirm, disprove, or challenge the AI's claim.
         </p>
         <div class="hh-cai-sentence-list">
           ${sentencesHtml}
@@ -542,6 +640,16 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
     const zoomImg = e.target.closest('[data-cai-zoom-src]');
     if (zoomImg && typeof window.openModal === 'function') {
       window.openModal(zoomImg.dataset.caiZoomSrc, zoomImg.dataset.caiZoomCaption || '');
+      return;
+    }
+
+    const cardClick = e.target.closest('[data-cai-card]');
+    if (cardClick && !state.checked) {
+      const sid = cardClick.dataset.caiCard;
+      if (sid && sid !== state.activeSentenceId) {
+        state.activeSentenceId = sid;
+        renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      }
     }
   };
 

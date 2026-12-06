@@ -20,6 +20,7 @@ import {
   renderMarkingView,
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import {
   isUnitAllowedForSchool,
   isGamesHubEnabledForSchool,
@@ -1353,6 +1354,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   ) {
     viewName = 'escape-rooms';
     param = null;
+  } else if (
+    rawView === 'research-labs' ||
+    rawView === 'research_labs' ||
+    rawView === 'research-lab' ||
+    rawView === 'catch-the-ai'
+  ) {
+    viewName = 'research-labs';
+    param = null;
   } else if (rawView === 'usa' || rawView === 'gcse_usa' || rawView === 'gcse_usa_1954_1975') {
     viewName = 'lessons';
     param = 'usa';
@@ -1532,6 +1541,13 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       param = null;
     }
   } else if (viewName === 'escape-rooms' && !isEscapeRoomsEnabledForSchool()) {
+    viewName = 'dashboard';
+    param = null;
+  } else if (
+    viewName === 'research-labs' &&
+    !isStaffModeActive() &&
+    (isKs2PortalSession() || hasOnlyKs2PinnedUnits())
+  ) {
     viewName = 'dashboard';
     param = null;
   } else if (viewName === 'chess' && !isChessClubEnabledForSchool()) {
@@ -1940,6 +1956,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'dashboard' ||
     viewName === 'schools' ||
     viewName === 'escape-rooms' ||
+    viewName === 'research-labs' ||
     viewName === 'rankings' ||
     viewName === 'profile' ||
     viewName === 'curriculum' ||
@@ -1972,19 +1989,26 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (unitWorkspace) unitWorkspace.style.display = 'none';
 
     if (globalNav) {
+      const researchLabsNavEl = document.getElementById('nav-global-research-labs');
+      if (researchLabsNavEl) {
+        const hideForKs2 = !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
+        researchLabsNavEl.style.display = hideForKs2 ? 'none' : '';
+      }
       globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
       const activeGlobalId =
         viewName === 'escape-rooms'
           ? 'nav-global-escape-rooms'
-          : viewName === 'rankings'
-            ? 'nav-school-rankings'
-            : viewName === 'department-portal' || viewName === 'curriculum'
-              ? 'nav-department-portal'
-              : viewName === 'competitions'
-                ? 'nav-competitions'
-                : viewName === 'chess'
-                  ? 'nav-chess'
-                  : 'nav-dashboard';
+          : viewName === 'research-labs'
+            ? 'nav-global-research-labs'
+            : viewName === 'rankings'
+              ? 'nav-school-rankings'
+              : viewName === 'department-portal' || viewName === 'curriculum'
+                ? 'nav-department-portal'
+                : viewName === 'competitions'
+                  ? 'nav-competitions'
+                  : viewName === 'chess'
+                    ? 'nav-chess'
+                    : 'nav-dashboard';
       const activeGlobalEl = document.getElementById(activeGlobalId);
       if (activeGlobalEl) activeGlobalEl.classList.add('active');
     }
@@ -2024,6 +2048,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'escape-rooms') {
     const { renderEscapeRoomsGallery } = await import('./escape_rooms_gallery.js');
     renderEscapeRoomsGallery(options || {});
+  } else if (viewName === 'research-labs') {
+    const { renderResearchLabsGallery } = await import('./research_labs_gallery.js');
+    renderResearchLabsGallery(options || {});
   } else if (viewName === 'arcade') {
     const targetUnit =
       param || state.selectedUnitId || window.currentUnitId || 'edexcel_medicine';
@@ -2234,6 +2261,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         document.title = SCHOOLS_SEO_PAGE.seoTitle;
       } else if (viewName === 'escape-rooms') {
         document.title = ESCAPE_ROOMS_GALLERY_SEO.seoTitle;
+      } else if (viewName === 'research-labs') {
+        document.title = 'Research Labs — Catch the AI | The History Revision Hub';
       } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
         document.title = unitTitleClean
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`
