@@ -96,7 +96,11 @@
             "edexcel_medicine::4::B"
           ],
           "historianNote": "Overstated! While Flagellants (Source C) sought God's forgiveness, King Edward III's April 1349 proclamation (Source D) ordered London's streets cleared of dung and butchered entrails to stop bad air (miasma), and physicians (Source B) checked pulses and used aromatic sponges.",
-          "correctedSentence": "Alongside religious penance like the Flagellants, medieval authorities and doctors also acted on rational miasma theories by ordering street cleaning and using sweet-smelling herbs."
+          "correctedSentence": "Alongside religious penance like the Flagellants, medieval authorities and doctors also acted on rational miasma theories by ordering street cleaning and using sweet-smelling herbs.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -154,7 +158,11 @@
             "edexcel_medicine::9::D"
           ],
           "historianNote": "Contradicted! The Royal College of Physicians' 1665 Directions (Source B) still ordered fires of pitch and frankincense and holding angelica root in the mouth to fight 'pestilential miasmas' — huge continuity with 1348.",
-          "correctedSentence": "Despite Renaissance advances in anatomy, the Royal College of Physicians in 1665 still relied on fires, frankincense, and herbs to ward off miasma."
+          "correctedSentence": "Despite Renaissance advances in anatomy, the Royal College of Physicians in 1665 still relied on fires, frankincense, and herbs to ward off miasma.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s2",
@@ -187,7 +195,11 @@
             "edexcel_medicine::9::A"
           ],
           "historianNote": "Beyond the Archive! Killing cats and dogs (Source D) actually left plague-carrying rats unchecked, and the orders (Source C) give us the magistrates' view — not the terror of poor families locked inside quarantined homes.",
-          "correctedSentence": "Magistrates ordered dogs and cats slaughtered on miasma grounds, while official decrees hide the fear and hardship suffered by ordinary families locked inside quarantined houses."
+          "correctedSentence": "Magistrates ordered dogs and cats slaughtered on miasma grounds, while official decrees hide the fear and hardship suffered by ordinary families locked inside quarantined houses.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -251,7 +263,8 @@
           "validSourceUids": [
             "edexcel_medicine::14::A",
             "edexcel_medicine::14::D",
-            "edexcel_medicine::14::E"
+            "edexcel_medicine::14::E",
+            "edexcel_medicine::14::B"
           ],
           "historianNote": "Beyond the Archive! Chadwick (Source A), Snow (Source B), Punch cartoonists (Source D), and Parliament (Source E) all speak from official, medical, or middle-class viewpoints — ordinary Soho residents' own words are missing.",
           "correctedSentence": "While reformers, doctors, and Punch cartoons exposed slum squalor, the surviving lesson sources rarely let ordinary Soho families speak in their own words."
@@ -383,7 +396,11 @@
             "weimar_nazi_germany::1::E"
           ],
           "historianNote": "Beyond the Archive! Freikorps troops marched into Berlin (Source C) while the regular army refused to fire on them — it was ordinary Berlin workers' general strike that defeated the Kapp Putsch, and ordinary savers bore the brunt of billion-mark hyperinflation (Source E).",
-          "correctedSentence": "Conservative elites often undermined democracy; ordinary Berlin workers helped defeat the Kapp Putsch by striking, and everyday families were devastated by 1923 hyperinflation."
+          "correctedSentence": "Conservative elites often undermined democracy; ordinary Berlin workers helped defeat the Kapp Putsch by striking, and everyday families were devastated by 1923 hyperinflation.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -428,7 +445,11 @@
             "weimar_nazi_germany::7::E"
           ],
           "historianNote": "Overstated! Von Papen's boast (Source C), the Punch 'Temporary Triangle' cartoon (Source D), and the 30 January 1933 cabinet photo (Source E) prove Hindenburg and von Papen lifted Hitler into office thinking they could control him.",
-          "correctedSentence": "Hitler was lifted into the Chancellorship on 30 January 1933 through a backroom deal with Hindenburg and Franz von Papen, who mistakenly believed they could 'box Hitler in'."
+          "correctedSentence": "Hitler was lifted into the Chancellorship on 30 January 1933 through a backroom deal with Hindenburg and Franz von Papen, who mistakenly believed they could 'box Hitler in'.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -448,7 +469,11 @@
             "weimar_nazi_germany::7::A"
           ],
           "historianNote": "Beyond the Archive! Source A shows that the SPD (121 seats, 20.4%) and KPD (100 seats, 16.9%) together won 221 seats — MORE seats than the Nazis' 196 — representing millions of anti-Nazi voters.",
-          "correctedSentence": "Millions of Germans opposed Hitler in November 1932: the SPD and KPD together held 221 Reichstag seats, outnumbering the Nazis' 196 seats."
+          "correctedSentence": "Millions of Germans opposed Hitler in November 1932: the SPD and KPD together held 221 Reichstag seats, outnumbering the Nazis' 196 seats.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -490,7 +515,11 @@
             "weimar_nazi_germany::8::B"
           ],
           "historianNote": "Contradicted! On 23 March 1933, SPD leader Otto Wels (Source B, Lesson 9) publicly defied Hitler in the Reichstag, declaring that 'no Enabling Act gives you the power to extinguish ideas that are eternal'.",
-          "correctedSentence": "Even surrounded by armed SA men in March 1933, SPD leader Otto Wels openly spoke and voted against the Enabling Act."
+          "correctedSentence": "Even surrounded by armed SA men in March 1933, SPD leader Otto Wels openly spoke and voted against the Enabling Act.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s3",
@@ -515,7 +544,11 @@
             "weimar_nazi_germany::11::C"
           ],
           "historianNote": "Beyond the Archive! Even Cologne's own 1938 Gestapo report (Source C) admits that working-class teenagers aged 14 to 18 formed Edelweiss Pirate groups who rejected Hitler Youth drills and mocked regime rules.",
-          "correctedSentence": "Police records themselves show that thousands of teenagers pushed back through independent groups like the Edelweiss Pirates and Swing Youth."
+          "correctedSentence": "Police records themselves show that thousands of teenagers pushed back through independent groups like the Edelweiss Pirates and Swing Youth.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -541,7 +574,7 @@
       "sentences": [
         {
           "id": "s1",
-          "text": "Official Reich Ministry of Labour statistics claimed unemployment fell from over 6 million in January 1933 to about 302,000 by mid-1939.",
+          "text": "According to official Reich Ministry of Labour figures, registered unemployment fell from over 6 million in January 1933 to about 302,000 by mid-1939.",
           "isFlawed": false,
           "validSourceUids": [
             "weimar_nazi_germany::14::C"
@@ -558,7 +591,11 @@
             "weimar_nazi_germany::14::D"
           ],
           "historianNote": "Beyond the Archive! Source C reveals 'invisible unemployment' (Jews, married women, and camp prisoners were deleted from the count), and Robert Ley dissolved independent trade unions on 2 May 1933 (Source D).",
-          "correctedSentence": "Official figures hid 'invisible unemployment' by excluding Jews and many women, while independent trade unions were abolished on 2 May 1933."
+          "correctedSentence": "Official figures hid 'invisible unemployment' by excluding Jews and many women, while independent trade unions were abolished on 2 May 1933.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -570,7 +607,11 @@
             "weimar_nazi_germany::15::C"
           ],
           "historianNote": "Contradicted! Persecution began immediately in 1933 with the nationwide SA boycott of Jewish shops on 1 April 1933 (Source B) and escalated through the September 1935 Nuremberg Laws stripping Jews of citizenship (Source C).",
-          "correctedSentence": "State-backed persecution started in April 1933 with the SA shop boycott and stripped Jewish Germans of citizenship under the 1935 Nuremberg Laws, years before Kristallnacht."
+          "correctedSentence": "State-backed persecution started in April 1933 with the SA shop boycott and stripped Jewish Germans of citizenship under the 1935 Nuremberg Laws, years before Kristallnacht.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s4",
@@ -581,7 +622,11 @@
             "weimar_nazi_germany::15::D"
           ],
           "historianNote": "Overstated! Reinhard Heydrich's secret 1:20 AM telex of 10 November 1938 (Source D) proves the SS and State Police centrally coordinated the attacks and arrests.",
-          "correctedSentence": "Although portrayed as spontaneous anger, Reinhard Heydrich's secret 10 November 1938 instructions prove Kristallnacht was centrally coordinated by Nazi leaders."
+          "correctedSentence": "Although portrayed as spontaneous anger, Reinhard Heydrich's secret 10 November 1938 instructions prove Kristallnacht was centrally coordinated by Nazi leaders.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -624,7 +669,11 @@
             "first_british_empire::1::D"
           ],
           "historianNote": "Beyond the Archive! Survivors Olaudah Equiano (Source C) and Ottobah Cugoano (Source D) published powerful first-hand accounts of kidnap and the suffocating conditions below decks.",
-          "correctedSentence": "Alongside British merchant and court records, survivors such as Olaudah Equiano and Ottobah Cugoano left vital written testimonies of the Middle Passage."
+          "correctedSentence": "Alongside British merchant and court records, survivors such as Olaudah Equiano and Ottobah Cugoano left vital written testimonies of the Middle Passage.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -702,7 +751,11 @@
             "first_british_empire::2::E"
           ],
           "historianNote": "Overstated! Led by commanders like Queen Nanny (Source D) and Captain Leonard Parkinson (Source C), Jamaican Maroons fought guerrilla wars that forced Britain into the 1739 Maroon Peace Treaty with Captain Cudjoe (Source E).",
-          "correctedSentence": "Armed Maroon resistance in Jamaica, led by figures such as Queen Nanny and Captain Cudjoe, forced British authorities to sign the 1739 Peace Treaty."
+          "correctedSentence": "Armed Maroon resistance in Jamaica, led by figures such as Queen Nanny and Captain Cudjoe, forced British authorities to sign the 1739 Peace Treaty.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -713,7 +766,11 @@
             "first_british_empire::4::E"
           ],
           "historianNote": "Contradicted! Black Loyalist Boston King's memoir (Source E, Lesson 5) recalls the terror many emancipated Black Loyalists felt in 1783 lest American enslavers recapture them before evacuation.",
-          "correctedSentence": "While the 1783 peace brought relief to Patriots, Black Loyalists like Boston King feared being handed back into slavery."
+          "correctedSentence": "While the 1783 peace brought relief to Patriots, Black Loyalists like Boston King feared being handed back into slavery.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         }
       ]
     },
@@ -757,7 +814,11 @@
             "first_british_empire::6::A"
           ],
           "historianNote": "Overstated! Toussaint Louverture's Haitian Revolution (Source D), women's anti-slavery societies (Source A), and enslaved resistance leaders like Deacon Samuel Sharpe (Source C) all drove the collapse of slavery.",
-          "correctedSentence": "Alongside parliamentary campaigns, Caribbean revolutions like Haiti, women's anti-slavery groups, and enslaved resistance pushed Britain toward abolition and emancipation."
+          "correctedSentence": "Alongside parliamentary campaigns, Caribbean revolutions like Haiti, women's anti-slavery groups, and enslaved resistance pushed Britain toward abolition and emancipation.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -834,7 +895,11 @@
             "industrialisation_and_empire::1::D"
           ],
           "historianNote": "Beyond the Archive! The 1832 Parliamentary Sadler Committee Report (Source D) recorded direct witness testimony from workers who began at age eight and worked 14.5 hours a day.",
-          "correctedSentence": "Alongside factory rulebooks, the 1832 Sadler Committee recorded workers' own accounts of beginning mill work at eight years old for over fourteen hours a day."
+          "correctedSentence": "Alongside factory rulebooks, the 1832 Sadler Committee recorded workers' own accounts of beginning mill work at eight years old for over fourteen hours a day.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -899,7 +964,11 @@
             "industrialisation_and_empire::2::E"
           ],
           "historianNote": "Overstated! It took the 1858 Great Stink (mocked in Punch's 'Father Thames', Source D) to push Parliament into funding Joseph Bazalgette's 82-mile brick interceptor sewers (Source E, c. 1862).",
-          "correctedSentence": "Parliament only funded Bazalgette's massive London sewer network after the 1858 Great Stink forced MPs to act."
+          "correctedSentence": "Parliament only funded Bazalgette's massive London sewer network after the 1858 Great Stink forced MPs to act.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -979,7 +1048,11 @@
             "industrialisation_and_empire::3::E"
           ],
           "historianNote": "Beyond the Archive! George Loveless's own 1834 courtroom statement (Source E) directly explains that the labourers united peacefully 'to preserve ourselves, our wives, and our children from utter starvation'.",
-          "correctedSentence": "George Loveless's 1834 courtroom statement gives historians the labourers' own explanation that they organised simply to protect their families from starvation."
+          "correctedSentence": "George Loveless's 1834 courtroom statement gives historians the labourers' own explanation that they organised simply to protect their families from starvation.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -1024,7 +1097,11 @@
             "the_shoah::1::B"
           ],
           "historianNote": "Contradicted! State-backed persecution began in 1933 with the 1 April 1933 SA shop boycott (Source A) and stripped citizenship through the September 1935 Nuremberg Laws (Source B).",
-          "correctedSentence": "Nazi persecution began immediately in April 1933 with the SA boycott and removed citizenship under the 1935 Nuremberg Laws, years before Kristallnacht."
+          "correctedSentence": "Nazi persecution began immediately in April 1933 with the SA boycott and removed citizenship under the 1935 Nuremberg Laws, years before Kristallnacht.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s3",
@@ -1046,7 +1123,11 @@
             "the_shoah::1::C"
           ],
           "historianNote": "Beyond the Archive! Professor Victor Klemperer's Dresden diary (Source C) documents blow by blow how daily bans on radios, lending libraries, and public life affected ordinary families.",
-          "correctedSentence": "Personal diaries such as Victor Klemperer's reveal the lived human toll of escalating daily restrictions beyond cold Nazi legal charts."
+          "correctedSentence": "Personal diaries such as Victor Klemperer's reveal the lived human toll of escalating daily restrictions beyond cold Nazi legal charts.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -1093,7 +1174,11 @@
             "the_shoah::4::E"
           ],
           "historianNote": "Overstated! Historians in Warsaw hid the Oneg Shabbat milk-can archive (Source E, Lesson 3), ŻOB fighters waged the 1943 Warsaw Ghetto Uprising (Source D), and women including Roza Robota smuggled gunpowder for the October 1944 Crematorium IV revolt at Auschwitz-Birkenau (Source E).",
-          "correctedSentence": "Despite extreme terror, victims resisted through clandestine documentation like the Oneg Shabbat archive and armed uprisings in Warsaw and Auschwitz-Birkenau."
+          "correctedSentence": "Despite extreme terror, victims resisted through clandestine documentation like the Oneg Shabbat archive and armed uprisings in Warsaw and Auschwitz-Birkenau.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -1186,7 +1271,11 @@
             "the_shoah::5::E"
           ],
           "historianNote": "Beyond the Archive! On 3 October 1943 the Bishops of Denmark issued a public church protest against persecution (Source E), and German students of the White Rose openly condemned the regime in print (Source C).",
-          "correctedSentence": "Public church protests in Denmark and the White Rose student leaflets show that voices of conscience spoke out even under Nazi rule."
+          "correctedSentence": "Public church protests in Denmark and the White Rose student leaflets show that voices of conscience spoke out even under Nazi rule.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         }
       ]
     },
@@ -1230,7 +1319,11 @@
             "water_and_sanitation::1::A"
           ],
           "historianNote": "Overstated! Christ Church Priory in Canterbury piped spring water through an elaborate waterworks system around 1165 (Source B), and Parliament passed the 1388 Statute of Cambridge (Source E) while local courts fined polluters (Source A).",
-          "correctedSentence": "Although Roman urban infrastructure collapsed, medieval monasteries engineered sophisticated piped water systems and both Parliament and town courts passed laws against dumping filth."
+          "correctedSentence": "Although Roman urban infrastructure collapsed, medieval monasteries engineered sophisticated piped water systems and both Parliament and town courts passed laws against dumping filth.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -1368,7 +1461,11 @@
             "second_british_empire::2::A"
           ],
           "historianNote": "Overstated! While Enfield cartridge grievances sparked mutiny in barracks like Barrackpore (Source A, L3), the Azamgarh Proclamation (Source C, L3) and evidence of weavers' ruin (Source D, L2) reveal deep anger over British rule, taxation, and trade.",
-          "correctedSentence": "Although greased Enfield cartridges were an immediate trigger in 1857, rebels also fought over deeper political, religious, and economic grievances against East India Company rule."
+          "correctedSentence": "Although greased Enfield cartridges were an immediate trigger in 1857, rebels also fought over deeper political, religious, and economic grievances against East India Company rule.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -1516,7 +1613,11 @@
             "great_war::1::D"
           ],
           "historianNote": "Overstated! Bernhard von Bülow's 1897 demand for Germany's 'Place in the Sun' (Source B, L2) and Kaiser Wilhelm II's 1905 Tangier telegram (Source D, L2) demonstrate sharp imperial and diplomatic clashes over Morocco.",
-          "correctedSentence": "Pre-1914 tension combined the naval arms race with fierce imperial rivalries and crises such as Kaiser Wilhelm II's 1905 intervention in Morocco."
+          "correctedSentence": "Pre-1914 tension combined the naval arms race with fierce imperial rivalries and crises such as Kaiser Wilhelm II's 1905 intervention in Morocco.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -1583,7 +1684,11 @@
             "great_war::5::C"
           ],
           "historianNote": "Overstated! While Fritz Fischer argued Germany deliberately engineered the war (Source C, L6), Christopher Clark argued in The Sleepwalkers (Source B, L6) that Europe's powers stumbled into war collectively rather than one nation acting alone.",
-          "correctedSentence": "Historians remain divided: while Fritz Fischer placed primary blame on German leaders, historians such as Christopher Clark emphasise shared responsibility across European capitals."
+          "correctedSentence": "Historians remain divided: while Fritz Fischer placed primary blame on German leaders, historians such as Christopher Clark emphasise shared responsibility across European capitals.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -1639,7 +1744,11 @@
             "great_war_part2::1::D"
           ],
           "historianNote": "Contradicted! Private George Coppard's Somme memoir (Source D, L2) explicitly confirms the wire was not cut and stood in tangled coils twenty yards wide.",
-          "correctedSentence": "In many sectors the preliminary bombardment failed to cut German barbed wire, leaving British infantry exposed as they advanced on 1 July 1916."
+          "correctedSentence": "In many sectors the preliminary bombardment failed to cut German barbed wire, leaving British infantry exposed as they advanced on 1 July 1916.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s3",
@@ -1710,7 +1819,11 @@
             "great_war_part2::2::A"
           ],
           "historianNote": "Contradicted! Indian infantry of the 129th Baluchis were fighting in Flanders as early as October 1914 (Source B, L3), and Chinese Labour Corps personnel worked on the Western Front by 1917 (Source D, L3).",
-          "correctedSentence": "From October 1914 onwards, Indian, Caribbean, African, Dominion, and Chinese troops and labourers served Britain on the Western Front and beyond."
+          "correctedSentence": "From October 1914 onwards, Indian, Caribbean, African, Dominion, and Chinese troops and labourers served Britain on the Western Front and beyond.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s3",
@@ -1788,7 +1901,11 @@
             "cold_war::3::E"
           ],
           "historianNote": "Overstated! Aboard Soviet submarine B-59 trapped under US depth charges in October 1962, nuclear torpedo launch required all three senior officers' consent — Chief of Staff Vasili Arkhipov refused, averting catastrophe at sea (Source E, L4).",
-          "correctedSentence": "Even alongside superpower diplomacy, nuclear war nearly broke out at sea until Soviet officer Vasili Arkhipov refused consent to fire a nuclear torpedo aboard submarine B-59."
+          "correctedSentence": "Even alongside superpower diplomacy, nuclear war nearly broke out at sea until Soviet officer Vasili Arkhipov refused consent to fire a nuclear torpedo aboard submarine B-59.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -1857,7 +1974,11 @@
             "cold_war::6::E"
           ],
           "historianNote": "Overstated! Both the 1968 frontline Vietnam medical account under B-52 bombing (Source C, L5) and global Third World proxy conflict analysis (Source E, L7) show catastrophic warfare outside Europe.",
-          "correctedSentence": "While Europe avoided direct superpower war, the Cold War fuelled devastating proxy conflicts across Asia, Africa, and Latin America, including Korea and Vietnam."
+          "correctedSentence": "While Europe avoided direct superpower war, the Cold War fuelled devastating proxy conflicts across Asia, Africa, and Latin America, including Korea and Vietnam.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -1980,7 +2101,11 @@
             "post_war_britain::2::A"
           ],
           "historianNote": "Overstated! Firsthand housing testimony recalls window signs reading 'No Irish, No Blacks, No Dogs' (Source D, L3), and the Bristol Omnibus Company openly defended excluding Black and Asian bus crews in May 1963 (Source A, L4).",
-          "correctedSentence": "Despite holding legal British citizenship under the 1948 Act, Caribbean migrants frequently faced an informal 'colour bar' in 1950s housing and 1960s employment."
+          "correctedSentence": "Despite holding legal British citizenship under the 1948 Act, Caribbean migrants frequently faced an informal 'colour bar' in 1950s housing and 1960s employment.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -2048,7 +2173,11 @@
             "medieval_england::0::A"
           ],
           "historianNote": "Overstated! While the Bayeux Tapestry shows Harold swearing a sacred oath to William (Source A, L1), Harold's London-minted silver penny proclaimed his sovereign legitimacy as King of the English (Source B, L1).",
-          "correctedSentence": "Norman propaganda in the Bayeux Tapestry depicted Harold as an oath-breaker, whereas English coinage shows he was crowned and accepted as sovereign king."
+          "correctedSentence": "Norman propaganda in the Bayeux Tapestry depicted Harold as an oath-breaker, whereas English coinage shows he was crowned and accepted as sovereign king.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -2128,7 +2257,11 @@
             "medieval_england::4::E"
           ],
           "historianNote": "Overstated! John Ball's sermon at Blackheath ('When Adam delved and Eve span, who was then the gentleman?', Source C, L5) and Wat Tyler's direct negotiations with Richard II at Smithfield (Source E, L5) show clear political demands.",
-          "correctedSentence": "The 1381 rebels marched with clear demands against serfdom and unfair taxes, voiced in John Ball's preaching and negotiations with King Richard II."
+          "correctedSentence": "The 1381 rebels marched with clear demands against serfdom and unfair taxes, voiced in John Ball's preaching and negotiations with King Richard II.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -2266,7 +2399,11 @@
             "australia::3::B"
           ],
           "historianNote": "Contradicted! Convict Edward White's deposition records the Risdon Cove Massacre in Van Diemen's Land on 3 May 1804 (Source A, L4), and Arthur's 1829 Proclamation Board was issued during the bitter Black War decades before the 1851 gold rush (Source B, L4).",
-          "correctedSentence": "Deadly frontier violence broke out decades before 1851, beginning with killings like the 1804 Risdon Cove Massacre and escalating into Tasmania's Black War."
+          "correctedSentence": "Deadly frontier violence broke out decades before 1851, beginning with killings like the 1804 Risdon Cove Massacre and escalating into Tasmania's Black War.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s4",
@@ -2402,7 +2539,11 @@
             "eee::7::A"
           ],
           "historianNote": "Overstated! While English fireships and gunnery at Gravelines scattered the fleet (Source A, L8), Medina Sidonia's report to Philip II describes devastating supply shortages, storms, and shipwrecks (Source D, L8).",
-          "correctedSentence": "English fireships and tactics at Gravelines combined with Spanish logistical failures, poor communication with Parma, and violent storms to defeat the Armada."
+          "correctedSentence": "English fireships and tactics at Gravelines combined with Spanish logistical failures, poor communication with Parma, and violent storms to defeat the Armada.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -2459,7 +2600,11 @@
             "eee::9::D"
           ],
           "historianNote": "Overstated! While pamphlets feared armed 'sturdy beggars' (Source D, L10), William Harrison carefully separated the 'impotent' poor (sick, aged, orphaned) from idle rogues (Source C, L10), and the 1576 Act provided raw materials to set the unemployed to work (Source E, L10).",
-          "correctedSentence": "Although Elizabethans harshly feared idle vagabonds, commentators and statutes distinguished between the helpless poor deserving relief and able-bodied vagrants."
+          "correctedSentence": "Although Elizabethans harshly feared idle vagabonds, commentators and statutes distinguished between the helpless poor deserving relief and able-bodied vagrants.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -2677,7 +2822,11 @@
             "cme_new::11::B"
           ],
           "historianNote": "Contradicted! Local underground leaflets issued by the Unified National Leadership of the Uprising (UNLU) in January 1988 organised strikes and boycotts across cities, camps, and villages (Source B, L12).",
-          "correctedSentence": "During the First Intifada, local committees issued underground leaflets such as the January 1988 UNLU call to coordinate general strikes and boycotts."
+          "correctedSentence": "During the First Intifada, local committees issued underground leaflets such as the January 1988 UNLU call to coordinate general strikes and boycotts.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s4",
@@ -2869,7 +3018,11 @@
             "gcse_cold_war::9::E"
           ],
           "historianNote": "Overstated! Following the Soviet invasion of Afghanistan, Carter proclaimed the Carter Doctrine in January 1980 (Source B, L10), and Reagan unveiled SDI ('Star Wars') in March 1983 during the Second Cold War (Source E, L10).",
-          "correctedSentence": "Détente collapsed in the late 1970s and gave way to a renewed 'Second Cold War' marked by the 1980 Carter Doctrine and Reagan's 1983 SDI announcement before Gorbachev's reforms."
+          "correctedSentence": "Détente collapsed in the late 1970s and gave way to a renewed 'Second Cold War' marked by the 1980 Carter Doctrine and Reagan's 1983 SDI announcement before Gorbachev's reforms.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -2948,7 +3101,11 @@
             "usa::2::B"
           ],
           "historianNote": "Contradicted! While local boycotters sustained economic pressure for over a year after Robinson's leaflet (Source B, L3), bus segregation was legally overturned by the federal court ruling in Browder v. Gayle (Source E, L3).",
-          "correctedSentence": "Sustained community boycott action worked alongside federal litigation in Browder v. Gayle (1956) to force the desegregation of Montgomery's buses."
+          "correctedSentence": "Sustained community boycott action worked alongside federal litigation in Browder v. Gayle (1956) to force the desegregation of Montgomery's buses.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s4",
@@ -3231,7 +3388,8 @@
           "validSourceUids": [
             "crime_punishment::9::C",
             "crime_punishment::11::D",
-            "crime_punishment::9::B"
+            "crime_punishment::9::B",
+            "crime_punishment::11::A"
           ],
           "historianNote": "Beyond the Archive! Frampton's poster (Source B, L10) and Jebb's blueprints (Source A, L12) show the authorities' viewpoint — George Loveless's defence (Source C, L10) and Mayhew's prison inspection (Source D, L12) are essential to capture the human experience of punishment.",
           "correctedSentence": "Official posters and architectural drawings reflect magistrates and planners, so workers' statements and investigative accounts like Mayhew's are needed to show human impact."
@@ -3290,7 +3448,11 @@
             "crime_punishment::16::A"
           ],
           "historianNote": "Overstated! Thames Police Court evidence shows Yiddish-speaking migrants needed court interpreters against local gangs like the Bessarabian Tigers (Source E, L19), alongside dense rookery poverty charted by Booth (Source A, L17).",
-          "correctedSentence": "Whitechapel policing was hindered by extreme poverty, dark rookery layouts, gang intimidation, and language barriers among diverse immigrant communities."
+          "correctedSentence": "Whitechapel policing was hindered by extreme poverty, dark rookery layouts, gang intimidation, and language barriers among diverse immigrant communities.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -3497,7 +3659,11 @@
             "migrants_britain::19::C"
           ],
           "historianNote": "Overstated! Residents organised mutual 'pardner' banking clubs (Source A, L18), Claudia Jones launched the 1959 Caribbean Carnival (Source C, L20), and activists mobilised behind the Mangrove Nine in 1970 (Source B, L20).",
-          "correctedSentence": "Alongside battling slum exploitation and racism, Notting Hill's Caribbean residents created mutual 'pardner' savings schemes, Carnival culture, and organised resistance."
+          "correctedSentence": "Alongside battling slum exploitation and racism, Notting Hill's Caribbean residents created mutual 'pardner' savings schemes, Carnival culture, and organised resistance.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -3576,7 +3742,8 @@
           "validSourceUids": [
             "american_west::1::D",
             "american_west::3::C",
-            "american_west::4::E"
+            "american_west::4::E",
+            "american_west::4::B"
           ],
           "historianNote": "Beyond the Archive! Posters (Source E, L5) and laws (Source B, L5) are commercial and government documents — diaries by migrant women like Amelia Stewart Knight (Source D, L2) and Lakota speeches at Horse Creek (Source C, L4) reveal human endurance and Indigenous perspectives.",
           "correctedSentence": "Railroad advertising and federal laws leave out human grief and Indigenous objections, making trail diaries and council speeches essential."
@@ -3759,7 +3926,11 @@
             "anglo_saxon_norman::1::E"
           ],
           "historianNote": "Overstated! While William of Poitiers asserted Harold's Norman oath bound him to William (Source E, L2), the Vita Ædwardi Regis recorded King Edward on his deathbed commending the kingdom to Harold's protection (Source C, L2).",
-          "correctedSentence": "Norman writers claimed Harold broke a sacred oath to William, whereas English sources such as Vita Ædwardi Regis reported that Edward named Harold on his deathbed."
+          "correctedSentence": "Norman writers claimed Harold broke a sacred oath to William, whereas English sources such as Vita Ædwardi Regis reported that Edward named Harold on his deathbed.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -3840,7 +4011,11 @@
             "anglo_saxon_norman::6::A"
           ],
           "historianNote": "Overstated! Countess Gytha inspired Exeter's 1068 defiance (Source A, L6), Countess Emma commanded the garrison holding Norwich Castle for months in 1075 (Source E, L8), and even Anglo-Norman Orderic Vitalis condemned William's Harrying as ruthless cruelty starving the innocent (Source A, L7).",
-          "correctedSentence": "High-status women like Countess Gytha and Countess Emma played active roles in resistance, and chroniclers like Orderic Vitalis strongly condemned William's Harrying of the North."
+          "correctedSentence": "High-status women like Countess Gytha and Countess Emma played active roles in resistance, and chroniclers like Orderic Vitalis strongly condemned William's Harrying of the North.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -4100,7 +4275,11 @@
             "henry_viii_ministers::10::E"
           ],
           "historianNote": "Overstated! County gentry commissioners in 1536 found 'no manner of slander or evil fame' at Lacock nunnery (Source B, L11), and in 1538 London's Mayor and citizens petitioned Henry VIII warning that poor, sick people were left lying in the streets after monastic hospitals closed (Source E, L11).",
-          "correctedSentence": "While visitors hunted scandals in some abbeys, local commissioners praised well-run houses like Lacock and Londoners petitioned Henry VIII over lost monastic hospital care."
+          "correctedSentence": "While visitors hunted scandals in some abbeys, local commissioners praised well-run houses like Lacock and Londoners petitioned Henry VIII over lost monastic hospital care.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s3",
@@ -4111,7 +4290,11 @@
             "henry_viii_ministers::8::D"
           ],
           "historianNote": "Contradicted! Cromwell's November 1534 Treason Act explicitly made it high treason to 'maliciously wish, will, or desire, by words or writing' any harm to the King's title or declare him a heretic or tyrant (Source D, L9).",
-          "correctedSentence": "The November 1534 Treason Act criminalised even spoken or written criticism of Henry VIII's royal title and supremacy."
+          "correctedSentence": "The November 1534 Treason Act criminalised even spoken or written criticism of Henry VIII's royal title and supremacy.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s4",
@@ -4250,7 +4433,11 @@
             "monarchy_religion_power::4::C"
           ],
           "historianNote": "Overstated! Despite James I claiming kings sat 'upon God's throne' (Source C, L5), MPs presented the Grand Remonstrance on 1 December 1641 condemning royal misgovernment and demands for reform (Source B, L4).",
-          "correctedSentence": "Stuart Divine Right claims sparked fierce parliamentary opposition, culminating in protests such as the 1641 Grand Remonstrance before civil war broke out."
+          "correctedSentence": "Stuart Divine Right claims sparked fierce parliamentary opposition, culminating in protests such as the 1641 Grand Remonstrance before civil war broke out.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -4516,7 +4703,11 @@
             "aqa_cold_war::10::D"
           ],
           "historianNote": "Contradicted! The April 1968 Action Programme explicitly committed Czechoslovakia to remain inside the Warsaw Pact (Source A, L11), and Romania publicly refused and condemned the invasion before 100,000 people in Bucharest (Source D, L11).",
-          "correctedSentence": "Dubček vowed to keep Czechoslovakia inside the Warsaw Pact, and Warsaw Pact member Romania openly condemned the August 1968 invasion."
+          "correctedSentence": "Dubček vowed to keep Czechoslovakia inside the Warsaw Pact, and Warsaw Pact member Romania openly condemned the August 1968 invasion.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s3",
@@ -4719,7 +4910,11 @@
             "aqa_america_opportunity::6::B"
           ],
           "historianNote": "Beyond the Archive! The 1936 photograph of an Arkansas sharecropper family (Source B) shows thousands of Black tenant farmers displaced by AAA cuts and excluded from Social Security.",
-          "correctedSentence": "Social Security exclusions and local administration of AAA crop cuts left Black southern sharecroppers in states like Arkansas deeply vulnerable to eviction and poverty."
+          "correctedSentence": "Social Security exclusions and local administration of AAA crop cuts left Black southern sharecroppers in states like Arkansas deeply vulnerable to eviction and poverty.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
@@ -4823,7 +5018,11 @@
             "aqa_norman_england::0::D"
           ],
           "historianNote": "Contradicted! The Witan judged young Edgar too inexperienced to defend England against Tostig and foreign claimants, crowning Earl Harold Godwinson on 6 January 1066 instead (Sources C–D).",
-          "correctedSentence": "Although Edgar Ætheling held royal blood, the Witan chose experienced Earl Harold Godwinson to defend England in January 1066."
+          "correctedSentence": "Although Edgar Ætheling held royal blood, the Witan chose experienced Earl Harold Godwinson to defend England in January 1066.",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ]
         },
         {
           "id": "s2",
@@ -4946,7 +5145,11 @@
             "aqa_norman_england::5::E"
           ],
           "historianNote": "Beyond the Archive! The Anglo-Saxon Chronicle reports deep shame at every ox and pig recorded in Domesday (Source D), and says both rich and poor resented blinding penalties for hunting royal deer (Source E).",
-          "correctedSentence": "Both rich landowners and poor villagers deeply resented the Domesday survey’s intrusive counting and the blinding punishments enforced under William’s Forest Laws."
+          "correctedSentence": "Both rich landowners and poor villagers deeply resented the Domesday survey’s intrusive counting and the blinding punishments enforced under William’s Forest Laws.",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ]
         },
         {
           "id": "s2",
@@ -5100,7 +5303,8 @@
           "expectedTag": "missing_voice",
           "validSourceUids": [
             "russia_soviet_union::1::D",
-            "russia_soviet_union::1::B"
+            "russia_soviet_union::1::B",
+            "russia_soviet_union::1::E"
           ],
           "historianNote": "Beyond the Archive! Official state documents (Source E) mask moral shock inside barracks, whereas Sergeant Kirpichnikov (Source D) and Sukhanov (Source B) reveal ordinary women’s hunger and soldiers’ refusal to shoot fellow citizens.",
           "correctedSentence": "Official abdication documents reflect high politics, so historians rely on rank-and-file soldiers and witnesses to uncover ordinary protesters’ motives."
@@ -5232,7 +5436,8 @@
           "validSourceUids": [
             "russia_soviet_union::9::A",
             "russia_soviet_union::9::C",
-            "russia_soviet_union::9::E"
+            "russia_soviet_union::9::E",
+            "russia_soviet_union::9::D"
           ],
           "historianNote": "Beyond the Archive! Official prosecution rhetoric (Source D) and stage-managed publicity photos later doctored when Yezhov fell (Source A) erase waiting families (Source C) and camp prisoners (Source E).",
           "correctedSentence": "State propaganda photos and courtroom speeches reveal official narratives, while eyewitness poetry and camp testimonies expose quiet daily terror."
@@ -5289,7 +5494,11 @@
             "russia_soviet_union::12::E"
           ],
           "historianNote": "Overstated! Anti-kulak propaganda (Source B) and draconian property-protection laws (Source E) reflect fierce rural resistance, forced deportations, and brutal state coercion.",
-          "correctedSentence": "Collectivisation relied heavily on anti-kulak agitation and severe coercion because millions of peasants resisted giving up private land and livestock."
+          "correctedSentence": "Collectivisation relied heavily on anti-kulak agitation and severe coercion because millions of peasants resisted giving up private land and livestock.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
         },
         {
           "id": "s4",
