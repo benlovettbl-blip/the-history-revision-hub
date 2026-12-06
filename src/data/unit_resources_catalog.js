@@ -4264,10 +4264,10 @@ export const UNIT_RESOURCES_CATALOG = {
       ],
     },
     schemeOfWork: {
-      title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
+      title: 'Walk-In GCSE Teacher Guide & 13-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
-      pages: '13 Pages',
-      desc: 'Complete Paper 2 Option P5 (1HI0/P5) staff scheme of work across KT1–KT3 with statutory impartiality notes, walk-in cribs, and exam keys.',
+      pages: '17 Pages',
+      desc: 'Complete Paper 2 Option P5 (1HI0/P5) staff scheme of work across KT1–KT3 with walk-in cribs, exam keys, UK DfE Political Impartiality Toolkit, 6 classroom scripts, and 15-term neutral glossary.',
       htmlUrl: '/units/cme_new/cme_new_scheme_of_work.html',
       pdfUrl: '/pdfs/cme_new_scheme_of_work.pdf',
       downloadName: 'GCSE_Middle_East_Teacher_Guide_and_SOW.pdf',

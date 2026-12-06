@@ -1,0 +1,99 @@
+{
+  "slug": "henry_cort_iron_debate",
+  "unitId": "industrialisation_and_empire",
+  "lessonIndex": 0,
+  "keyStage": "KS3",
+  "badge": "Historiography Debate • 2023–25",
+  "readingMinutes": 5,
+  "title": "Henry Cort & the Jamaica Ironworks Debate",
+  "subtitle": "Did Henry Cort invent Britain’s iron breakthrough at Funtley, or did ideas travel from 76 Black metallurgists in Jamaica?",
+  "mysteryHook": "At Funtley Mill in Hampshire, Henry Cort patented grooved iron rollers in 1783 and coal puddling in 1784. For two centuries, British books called him the lone inventor of modern wrought iron. Then, in 2023, a fierce row erupted when a historian linked Cort’s breakthrough to 76 Black ironworkers at a foundry in Jamaica.",
+  "debateSections": [
+    {
+      "roleLabel": "The Traditional View",
+      "tone": "traditional",
+      "heading": "Funtley Mill, Navy Trials, and Ruin (1781–1790)",
+      "paragraphs": [
+        "Henry Cort worked as a Royal Navy pay agent before taking over a Gosport forge and Funtley Mill around 1775. Heavy losses on a Navy iron-hoop contract pushed him into partnership with Navy official Adam Jellicoe in 1781. Cort patented grooved rollers in 1783 and coal puddling in 1784. At Portsmouth Dockyard, master smiths tested thirty tons of his iron made from old ship ballast. His anchors proved as strong as costly Swedish metal.",
+        "Yet Cort did not build Britain’s iron boom alone. Welsh ironmasters Richard Crawshay and Samuel Homfray had to add an extra refinery step to make puddling work on coke iron. When Jellicoe died suddenly in 1789 owing £39,676 of Navy money, £27,500 was traced to Cort’s firm. The Crown seized Cort’s works and patents, valuing them at £100 because rivals could not yet make them pay."
+      ]
+    },
+    {
+      "roleLabel": "The Modern Challenge",
+      "tone": "challenge",
+      "heading": "Dr Jenny Bulstrode & Reeder’s Pen, Jamaica (2023)",
+      "paragraphs": [
+        "In 2023, historian Dr Jenny Bulstrode challenged the old story in the journal History and Technology. She studied a large ironworks near Morant Bay in Jamaica called Reeder’s Pen, open from 1772 to 1782. Around 76 Black metallurgists—enslaved ironworkers, free Black craftspeople, and Maroon experts—cast sugar-mill parts and forged heavy ship iron there.",
+        "In March 1782, British Governor Archibald Campbell ordered the foundry pulled down during a French and Spanish invasion scare. Bulstrode argued that Reeder’s skilled Black workers had invented a grooved-roller iron process inspired by sugar-cane crushing cylinders. She claimed British ships carried the dismantled machinery back to Portsmouth Dockyard, where Henry Cort inspected the ironworks and patented the idea himself."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Checking the Archives and Naming Lost Skill (2023–2025)",
+      "paragraphs": [
+        "Between 2023 and 2025, historians Oliver Jelf, Anton Howes, David Wootton, and John van Laun checked the original Jamaican records and ship logs. They found that a key quote about Reeder’s workers stopped just before listing cast sugar-mill cases, cannon, and boilers. Reeder’s 1783 petition also admitted his bar-iron machinery stayed useless without English engineers. Smooth cane-crushing rolls worked very differently from hot horizontal grooved iron rolls. In addition, the ship cited first docked in November 1781, four months before the 1782 demolition.",
+        "Historians still debate how we write fairly about people erased by slavery. Colonial petitions protected white owners’ money, while British patents recorded white inventors’ names and omitted enslaved workshop skill. Today, most historians reject the Jamaican transfer claim, yet rightly honour the 76 Morant Bay metallurgists for their proven foundry mastery."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "The Royal Dockyard Ship-Ballast & Anchor Trials",
+      "date": "March 1787",
+      "sourceAttribution": "A Brief Statement of Facts (Joseph Black Papers, Edinburgh University Library)",
+      "quoteOrSummary": "“Mr Cort manufactured about thirty tons of this Iron, under the inspection of two master smiths belonging to the King’s dockyards, from old ship-ballast delivered to him out of the dockyard at Portsmouth... The Bar Iron so made by Mr Cort was afterwards distributed to all the Royal Dockyards, and being there wrought into anchors... underwent a series of experiments, against the like instruments wrought from the best Orground’s Iron.”",
+      "whyItMatters": "Navy smiths carefully inspected and tested Cort’s Hampshire bar iron. They wanted proof that home-made iron could replace costly Swedish imports.",
+      "rightsTier": "Public Domain (1787 printed report)"
+    },
+    {
+      "label": "Clue 2",
+      "title": "John Reeder’s Petition on His Morant Bay Workforce",
+      "date": "1783 & c. 1789",
+      "sourceAttribution": "Devon Heritage Centre (DHC 1160 M/C/J/1 & J/20)",
+      "quoteOrSummary": "The later petition describes Reeder’s Black workers as “perfect in every branch of the Iron Manufactory so far as relates to casting and turning Mill Cases, Cannon, Iron Boilers & & and in wrought Iron Anchors, Mill Gudgeons, Axels & &.” Meanwhile, his 1783 petition noted his “Machinery for making barr Iron” stayed “totally useless” until “proper people are procured from England to put it in order.”",
+      "whyItMatters": "This proves enslaved workers in Jamaica were master founders and blacksmiths, but points away from them inventing Cort’s bar-iron rollers.",
+      "rightsTier": "Public Domain archival record"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Parliament’s Verdict on Coningsby Cort’s Petition",
+      "date": "20 March 1812",
+      "sourceAttribution": "Journals of the House of Commons, Vol. 67",
+      "quoteOrSummary": "“Mr. Cort appears to have possessed a considerable share of merit; but your Committee have not been able to satisfy themselves that either of the two Inventions claimed by him... were so novel in their principles, or in their application, as fairly to entitle the Petitioners to a Parliamentary reward.”",
+      "whyItMatters": "Rival ironmasters showed MPs that Cort improved earlier British ideas, such as John Payne’s 1728 rollers and Peter Onions’s 1783 puddling.",
+      "rightsTier": "Public Domain (Parliamentary record)"
+    }
+  ],
+  "verdictPrompt": {
+    "heading": "Who Deserves Credit for the Iron Revolution?",
+    "question": "How should fair historians honour Jamaica’s 76 Black metallurgists while keeping strictly to what the archives prove about Henry Cort?",
+    "starterStems": [
+      "The evidence proves Cort did not work alone because...",
+      "At Reeder’s Pen in Jamaica, the petitions prove Black ironworkers really...",
+      "Fair historians should separate proven skill from unproven links because..."
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Henry Cort Tribute Portrait (1856 Lithograph)",
+      "archiveOrMuseum": "Royal Museums Greenwich (RMG PAF3486)",
+      "note": "No portrait painted during Cort’s lifetime survives; this famous print was made fifty-six years after his death.",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-127621"
+    },
+    {
+      "title": "Coningsby Cort’s 1812 Petition to Parliament",
+      "archiveOrMuseum": "UK Parliament Historic Hansard (24 January 1812)",
+      "note": "Read how Cort’s eldest son asked MPs to recognise his late father’s work on behalf of his mother and nine siblings.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1812/jan/24/petition-of-mr-cort-respecting-his"
+    },
+    {
+      "title": "Funtley Iron Mill Scheduled Monument",
+      "archiveOrMuseum": "Fareham, Hampshire (Hampshire HER MWC5291)",
+      "note": "Explore the quiet River Meon watermill site where Cort tested his puddling furnace and grooved rolls in the 1780s.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in primary archival records (1782–1812) and the 2023–2025 historical debate"
+}

@@ -6,6 +6,11 @@ import {
   isUnitSourceToursLoaded,
   preloadUnitSourceTours,
 } from './engine/source_tour_engine.js';
+import {
+  getExtensionsForPersonSync,
+  renderInlineExtensionPillHTML,
+  hydrateKeyIndividualExtensions,
+} from './extension_registry.js';
 
 export function isOrganisationEntity(entity) {
   if (!entity || typeof entity !== 'object') return false;
@@ -290,9 +295,16 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
       ? 'View in People &amp; Organisations &rarr;'
       : 'View Full Dossier in People &amp; Organisations &rarr;';
   const embedPortraitAudioBtnHtml = buildEntityPortraitAudioBtnHTML(person, false);
+  const embedUnitId = person?.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '';
+  const embedExts = !isKs2 ? getExtensionsForPersonSync(embedUnitId, person?.name) : [];
+  const embedExtHtml =
+    embedExts.length > 0
+      ? embedExts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('')
+      : '';
+  const hasLeftExtras = Boolean(embedPortraitAudioBtnHtml || embedExtHtml);
   const profileJumpFooterHtml = `
-    <div class="key-individual-dossier-footer no-print" style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: ${embedPortraitAudioBtnHtml ? 'space-between' : 'flex-end'}; align-items: center; flex-wrap: wrap; gap: 10px;">
-      ${embedPortraitAudioBtnHtml}
+    <div class="key-individual-dossier-footer no-print" style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: ${hasLeftExtras ? 'space-between' : 'flex-end'}; align-items: center; flex-wrap: wrap; gap: 10px;">
+      ${hasLeftExtras ? `<div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;">${embedPortraitAudioBtnHtml}${embedExtHtml}</div>` : ''}
       <button
         type="button"
         class="btn-dossier-profile-jump"
@@ -611,6 +623,12 @@ export function generateKeyIndividualCardHTML(person) {
 
   if (!hasDetailedContent) {
     backHtml += `<div style="padding: 20px; text-align: center; color: var(--text-muted); font-style: italic; background: rgba(0,0,0,0.02); border-radius: 8px;">Detailed revision notes for this dossier are currently being compiled.</div>`;
+  }
+
+  const cardUnitId = person?.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '';
+  const cardExts = !isKs2 ? getExtensionsForPersonSync(cardUnitId, person?.name) : [];
+  if (cardExts.length > 0) {
+    backHtml += `<div class="hh-ext-card-slot no-print">${cardExts.map((ext) => renderInlineExtensionPillHTML(ext, 'card')).join('')}</div>`;
   }
 
   backHtml += `<div style="text-align: center; margin-top: auto; padding-top: 12px; font-size: 0.8rem; color: var(--text-muted);"><i class="fas fa-undo"></i> Tap to flip back</div>`;
@@ -1052,6 +1070,9 @@ export function initKeyIndividualsTask(
   }
 
   container.appendChild(wrapper);
+  if (!isKs2Gallery && activeUnitId) {
+    hydrateKeyIndividualExtensions(wrapper, activeUnitId);
+  }
 }
 
 export async function jumpToKeyIndividual(personName) {

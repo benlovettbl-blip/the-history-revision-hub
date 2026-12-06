@@ -21,6 +21,7 @@ import { getAssetUrl } from './assets.js';
 import { isOrganisationEntity } from '../key_individuals.js';
 import { highlightGlossaryInProse } from './disciplinary_glossary.js';
 import { isKs2UnitId, extractKs2ShortHook } from '../utils/ks2_mode.js';
+import { getExtensionsForPersonSync, renderInlineExtensionPillHTML } from '../extension_registry.js';
 
 // Singleton registry shared across Vite code-split chunks (main + lesson-engine)
 const DOSSIER_ENTITY_REGISTRY =
@@ -897,6 +898,12 @@ export function initDossierPopover() {
       ? `<div class="dossier-pop-distinction"><strong>${distinctionLabel}</strong> ${fmtDossierRichText(entity.key_distinction)}</div>`
       : '';
 
+    const dossierExts = getExtensionsForPersonSync(entity.unitId, entity.displayName);
+    const dossierExtHtml =
+      dossierExts.length > 0
+        ? dossierExts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('')
+        : '';
+
     popover.innerHTML = `
       <div class="dossier-pop-header" style="border-bottom-color: ${accentBg};">
         ${thumbHtml}
@@ -918,12 +925,21 @@ export function initDossierPopover() {
         ${distinctionHtml}
       </div>
       <div class="dossier-pop-footer">
+        ${dossierExtHtml}
         <button type="button" class="dossier-pop-jump-btn" style="color: ${accentBg}; border-color: ${isOrg ? '#99f6e4' : '#bfdbfe'}; background: ${isOrg ? '#f0fdfa' : '#eff6ff'};" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
           <i class="fa-solid ${isOrg ? 'fa-building-columns' : 'fa-id-card'}"></i>
           <span>Open Full Card in Dossiers Gallery &rarr;</span>
         </button>
       </div>
     `;
+
+    if (dossierExtHtml) {
+      popover.querySelectorAll('[data-action="open-extension-sheet"]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          hideDossierPopover();
+        });
+      });
+    }
 
     popover.classList.add('visible');
     positionPopover(chipEl);

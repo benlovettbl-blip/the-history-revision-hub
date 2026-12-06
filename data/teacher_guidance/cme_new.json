@@ -298,5 +298,223 @@
       "stretch_challenge": "Assess whether the 1993–95 Oslo process was undermined primarily by violent extremists on both sides (Goldstein, Hamas, Yigal Amir) or by intrinsic flaws in the phased Oslo I and II design itself.",
       "safeguarding_impartiality": "Maintain strict statutory impartiality right up to the specification's 1995 boundary: pair Prime Minister Rabin's defence of Oslo with Palestinian scholar Edward Said's contemporary critique in Source D, and avoid extrapolating into post-1995 or present-day events not examined in Option P5."
     }
+  },
+  "impartiality_toolkit": {
+    "title": "UK DfE Political Impartiality & Contested Terminology Toolkit (1945–95)",
+    "subtitle": "Aligned to Education Act 1996 (ss. 406–407), DfE Political Impartiality Guidance (Updated Mar 2025), Pearson Edexcel 1HI0/P5 & BBC Editorial Guidelines (2025)",
+    "legal_summary": "Under Sections 406 and 407 of the Education Act 1996 (mirrored for academies and independent schools via Master Funding Agreements and Part 2, para. 5(c)–(d) of the Independent School Standards Regulations 2014), schools must prohibit the promotion of partisan political views and secure a balanced presentation of opposing views where political issues arise. DfE guidance \"Political impartiality in schools\" (Feb 2022; updated 21 Mar 2025) confirms under Scenario C that contentious modern history linked to contemporary debate should be taught fairly and dispassionately with multiple perspectives—without giving false equivalence to misinformation. Teachers should maintain strict procedural neutrality, keep enquiry anchored to 1945–95, and uphold post-October 2023 DfE advice, the Prevent Duty (Dec 2023), and Equality Act 2010 s.149 (PSED) against antisemitism, Islamophobia, and anti-Palestinian prejudice.",
+    "legal_links": [
+      {
+        "label": "Education Act 1996 s.406",
+        "url": "https://www.legislation.gov.uk/ukpga/1996/56/section/406"
+      },
+      {
+        "label": "Education Act 1996 s.407",
+        "url": "https://www.legislation.gov.uk/ukpga/1996/56/section/407"
+      },
+      {
+        "label": "Independent School Standards Regs 2014 (Pt 2)",
+        "url": "https://www.legislation.gov.uk/uksi/2014/3283/schedule/part/2"
+      },
+      {
+        "label": "DfE Political Impartiality in Schools (Mar 2025)",
+        "url": "https://www.gov.uk/government/publications/political-impartiality-in-schools/political-impartiality-in-schools"
+      },
+      {
+        "label": "DfE Education Hub: Advice for Schools (Oct 2023)",
+        "url": "https://educationhub.blog.gov.uk/2023/10/israel-hamas-conflict-advice-schools-ministers/"
+      },
+      {
+        "label": "Prevent Duty Guidance (2023)",
+        "url": "https://www.gov.uk/government/publications/prevent-duty-guidance"
+      },
+      {
+        "label": "Equality Act 2010 s.149 (PSED)",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/149"
+      },
+      {
+        "label": "BBC Editorial Guidelines Sec. 12.4 (2025)",
+        "url": "https://www.bbc.co.uk/editorialguidelines/guidelines/war-terror-and-extreme-violence-disaster-and-disorder/guidelines"
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Historical Association (T.E.A.C.H. Report & Teaching History)",
+        "summary": "Rejects black-and-white binaries; anchors discussion in chronological context and frames enquiry questions around why competing perspectives existed.",
+        "url": "https://www.history.org.uk/secondary/resource/780/the-teach-report"
+      },
+      {
+        "name": "Parallel Histories",
+        "summary": "Dual-narrative primary-source pedagogy placing Israeli and Palestinian accounts side-by-side so pupils interrogate evidence rather than expecting the teacher to arbitrate.",
+        "url": "https://parallelhistories.org.uk/"
+      },
+      {
+        "name": "Solutions Not Sides (DfE Educate Against Hate)",
+        "summary": "Humanisation, non-binary framing, and separating governments or armed factions from ordinary Israeli, Jewish, Palestinian, Arab, and Muslim people.",
+        "url": "https://www.educateagainsthate.com/resources/solutions-not-sides-guide-to-responding-to-conversations-about-israel-palestine/"
+      },
+      {
+        "name": "Facing History & Ourselves (UK)",
+        "summary": "Classroom contracting (co-creating shared norms before emotive units) and civil discourse protocols combining safe and brave spaces.",
+        "url": "https://www.facinghistory.org/civil-discourse-resources"
+      }
+    ],
+    "department_statement": "At The History Department, our teaching of the Pearson Edexcel GCSE (9–1) History unit Conflict in the Middle East, 1945–95 (1HI0/P5), hosted through The History Revision Hub, is grounded in rigorous academic enquiry and full statutory impartiality. In strict compliance with Sections 406 and 407 of the Education Act 1996, the Education (Independent School Standards) Regulations 2014, and Department for Education guidance on Political impartiality in schools, our curriculum never promotes partisan political views or takes sides in contemporary geopolitical events. Instead, drawing on recognised dual-narrative and historical-enquiry methodologies recommended by the Historical Association, Parallel Histories, and Solutions Not Sides, lessons remain strictly focused on the examined 1945–1995 historical record—equipping students to evaluate primary evidence, understand multiple historical perspectives, and analyse cause and consequence in a calm, respectful, and intellectually demanding classroom free from prejudice or intimidation.",
+    "ground_rules": [
+      {
+        "title": "Be a Historian, Not a Judge",
+        "detail": "Investigate why events happened and how different people experienced them between 1945 and 1995—not who was \"good\" or \"bad\"."
+      },
+      {
+        "title": "Separate People from Politics",
+        "detail": "Name the exact government, party, army, or armed faction—never generalise about all Jewish, Israeli, Arab, Palestinian, or Muslim people."
+      },
+      {
+        "title": "Respect the 1945–1995 Timeframe",
+        "detail": "Modern headlines are painful and important, but our GCSE syllabus and exam examine historical causes, wars, and diplomacy strictly from 1945 to 1995."
+      },
+      {
+        "title": "Challenge Ideas with Evidence, Never People",
+        "detail": "Listen carefully to understand why opposing historical views were held at the time, and back every point with verified primary evidence."
+      },
+      {
+        "title": "Handle Human Loss with Maturity",
+        "detail": "This period involves war, terror, displacement, and grief on every side. Speak with empathy, calm tone, and respect for everyone in the room."
+      }
+    ],
+    "teacher_scripts": [
+      {
+        "scenario": "Redirecting post-1995 / current-events questions without shutting down empathy",
+        "script": "\"I hear how strongly you care about what is happening in the news right now, and it is completely natural to feel moved by human suffering. In this History classroom, however, our job—and your Pearson Edexcel GCSE exam—is strictly focused on understanding how this situation developed between 1945 and 1995. Let's channel that curiosity into our enquiry today. If anyone wants space to process current news outside lesson, let me know at the end so I can link you with pastoral support.\""
+      },
+      {
+        "scenario": "Handling accusations of curriculum or teacher bias",
+        "script": "\"Thank you for raising that—spotting perspective and questioning whether an account leaves a voice out is real historical thinking. As your History teacher, it is against UK law and my professional standards to take a political side. Our syllabus requires us to examine both Israeli and Palestinian experiences. Let's check whose perspective this source shows, and which paired source gives us the contrasting view.\""
+      },
+      {
+        "scenario": "Handling emotional distress or personal / family connections in the room",
+        "script": "\"This period is not distant textbook history—for pupils across the country, including potentially people in this room, these events touch family histories, faith, and personal grief. You are never expected to act as a spokesperson for any community. If any source or discussion feels overwhelming today, give me a quiet signal or step out to our agreed quiet space—no explanation needed.\""
+      },
+      {
+        "scenario": "Challenging sweeping generalisations or identity conflations",
+        "script": "\"Pause right there—let's tighten our historical language. Using 'the Jews' when you mean the Israeli government or the Irgun, or using 'the Arabs' or 'Muslims' when you mean Nasser's army, the PLO, or Hamas, is historically inaccurate and unfairly stereotypes whole communities. Antisemitism and anti-Muslim or anti-Palestinian hostility have zero place here. Let's rephrase naming the exact 1945–95 actor.\""
+      },
+      {
+        "scenario": "Defusing binary \"Who started it?\" / \"Who is right?\" traps",
+        "script": "\"Asking 'who started it?' or 'who is right?' traps us in a dead end, because each side traces its grievances to a different turning point—1917, 1948, 1967, or 1987. GCSE examiners do not award marks for choosing a side; they award marks for explaining how competing fears, actions, and reprisals caused escalation. Let's map the causal chain instead.\""
+      },
+      {
+        "scenario": "Handling viral social-media claims brought into class",
+        "script": "\"Short clips on TikTok, Instagram, or X are often designed to trigger outrage rather than explain context. Just like any Paper 2 source, we test a viral claim: Who posted it? What 1945–95 evidence does it cite or ignore? Does it match verified archival records? Let's check that claim against our 1945–95 evidence.\""
+      }
+    ],
+    "terminology_note": "Cross-checked against Pearson Edexcel 1HI0/P5, Historical Association guidance, and BBC Editorial Guidelines (2025 ed., Sec. 12.4.8: attribute \"terrorist\" to governments/sources and use precise factual actors in neutral prose, while directly teaching Edexcel's specification phrasing for 1970s PFLP/Munich terrorism and Arafat's 1988 UN renunciation).",
+    "terminology_table": [
+      {
+        "term": "1. War of Independence / Nakba (al-Nakba) (1948–49)",
+        "israeli_perspective": "Existential survival struggle (\"War of Independence\") in which the newly proclaimed State of Israel defeated local Arab irregulars and five invading Arab armies despite ~6,000 Israeli deaths.",
+        "palestinian_perspective": "\"al-Nakba\" (\"The Catastrophe\"): violent collapse of Palestinian Arab society, depopulation of 400+ villages, and flight or expulsion of ~700,000–750,000 refugees barred from returning.",
+        "neutral_wording": "\"The 1948–49 Arab-Israeli War\" (1HI0/P5), explicitly teaching both \"War of Independence\" and \"al-Nakba\" to show dual lived experiences.",
+        "pitfall": "Teaching only Israeli state-building or only Palestinian displacement—both are essential for AO2 consequence analysis."
+      },
+      {
+        "term": "2. 1949 Armistice Lines / Green Line (1949)",
+        "israeli_perspective": "Hard-won ceasefire lines securing ~78% of former Mandatory Palestine, though pre-1967 planners viewed Israel's narrow ~9-mile waist as militarily vulnerable.",
+        "palestinian_perspective": "Temporary Rhodes military demarcation lines exceeding UN Resolution 181's 56%, leaving no independent Palestinian state (Jordan held the West Bank; Egypt held Gaza).",
+        "neutral_wording": "\"The 1949 Armistice Lines (commonly known as the Green Line)\".",
+        "pitfall": "Calling the Green Line a permanent peace-treaty border rather than a temporary military armistice line."
+      },
+      {
+        "term": "3. Occupied Territories vs Disputed Territories (Post-1967)",
+        "israeli_perspective": "Successive Israeli governments (especially post-1977 Likud) argue the West Bank and Gaza are \"Disputed Territories\" captured from Jordan/Egypt in self-defence, subject to negotiation.",
+        "palestinian_perspective": "\"Occupied Palestinian Territories\" under belligerent military occupation since June 1967, governed by the Fourth Geneva Convention (1949) and UN Resolution 242.",
+        "neutral_wording": "\"The occupied territories\" (exact 1HI0/P5 & UN/BBC usage), while noting that Israeli governments dispute this legal classification.",
+        "pitfall": "Using \"Disputed Territories\" as unattributed neutral text, or misapplying \"disputed\" outside specific DMZ contexts (e.g. 1967 Syria fields)."
+      },
+      {
+        "term": "4. West Bank / Judea & Samaria / Gaza / Golan / East Jerusalem",
+        "israeli_perspective": "Religious/right-wing Zionists call the West Bank \"Judea and Samaria\" (ancient biblical ties); 1980 Jerusalem Law and 1981 Golan Heights Law extended Israeli claim/law.",
+        "palestinian_perspective": "West Bank, Gaza Strip, and East Jerusalem form the basis for an independent Palestinian state (East Jerusalem as capital); Golan Heights is occupied Syrian territory.",
+        "neutral_wording": "Use exact 1HI0/P5 names: \"West Bank, Gaza Strip, East Jerusalem, and Golan Heights\". Attribute \"Judea and Samaria\" solely to Gush Emunim / Likud ideology.",
+        "pitfall": "Using \"Judea and Samaria\" as neutral geography, or forgetting Jordan ruled the West Bank (1948–67)."
+      },
+      {
+        "term": "5. Palestinian Refugees / Right of Return / UNRWA (1948–95)",
+        "israeli_perspective": "Reject mass return into pre-1967 Israel as ending Israel's Jewish majority; argue many fled wartime chaos and Arab host states kept refugees unintegrated.",
+        "palestinian_perspective": "Assert an inalienable \"Right of Return\" anchored in UNGA Resolution 194 (Dec 1948), citing Plan Dalet and expulsions; view UNRWA (1949) as vital protection.",
+        "neutral_wording": "\"Palestinian Arab refugees\" (1HI0/P5), \"demands for a Right of Return (UNGA Res 194)\", and \"fled or were expelled during the fighting\".",
+        "pitfall": "Claiming all refugees left voluntarily OR claiming every single case was a planned expulsion—teach multiple overlapping causes."
+      },
+      {
+        "term": "6. Mizrahi Jews / Arab Jews / Ma'abarot (1948–60s)",
+        "israeli_perspective": "Highlight persecution, pogroms, and exodus/expulsion of ~800,000–850,000 Mizrahi and Sephardi Jews from Arab lands (~600,000+ absorbed via 1950 Law of Return & Ma'abarot).",
+        "palestinian_perspective": "Argue emigration was accelerated by Zionist operations and 1948 regional fallout; some scholars use \"Arab Jews\" to stress shared pre-1948 roots (rejected by many Mizrahim).",
+        "neutral_wording": "\"Mizrahi (Middle Eastern) and Sephardi Jewish immigrants/refugees\" and \"ma'abarot (1950s transit camps)\" linked to the 1950 Law of Return.",
+        "pitfall": "Omitting Mizrahi displacement or ignoring the harsh socio-economic inequalities inside 1950s Ma'abarot."
+      },
+      {
+        "term": "7. Pre-1948 Zionist Paramilitaries: Haganah / Irgun / Lehi (Stern Gang)",
+        "israeli_perspective": "Distinguish mainstream Haganah (precursor to the IDF) from Revisionist breakaways Irgun and Lehi, viewed by some as anti-colonial fighters and criticised by mainstream Zionists.",
+        "palestinian_perspective": "View Irgun and Lehi (and Haganah operations) as colonial/terrorist militias responsible for civilian killings (Deir Yassin) and bombings (King David Hotel). British Mandate classified Irgun/Lehi as terrorist.",
+        "neutral_wording": "\"Zionist paramilitary groups\" distinguishing Haganah from radical Irgun and Lehi (\"Stern Gang\"); cite 1HI0/P5 \"bombing of the King David Hotel\".",
+        "pitfall": "Calling pre-May 1948 militias the \"IDF\", or applying inconsistent labels between Jewish and Arab armed groups."
+      },
+      {
+        "term": "8. Post-1948 Armed Groups: Fedayeen / Militants / Terrorists (PLO, PFLP, Black September, Hezbollah, Hamas to 1995)",
+        "israeli_perspective": "Classify 1950s fedayeen raids, PFLP hijackings (1970), Black September (Munich 1972), Hezbollah (post-1982), and Hamas bombings (1994–95) as terrorism targeting civilians.",
+        "palestinian_perspective": "Often frame fedayeen (\"those who sacrifice themselves\") and PLO/Fatah fighters as armed struggle/resistance against displacement and occupation, while debating PFLP/Hamas tactics.",
+        "neutral_wording": "Name exact actors (PFLP hijackers, Black September gunmen, fedayeen, Hamas) and attribute \"terrorist\" (BBC Sec. 12.4.8), while explicitly teaching Edexcel's \"use of terrorism\" (1970s) & \"renunciation of terrorism\" (1988).",
+        "pitfall": "Projecting post-2006/2023 Gaza governance onto pre-1995 Hamas, or conflating secular Marxist PFLP/PLO with Islamist Hamas."
+      },
+      {
+        "term": "9. Israeli Settlements / Settlers (Post-1967 to 1995)",
+        "israeli_perspective": "Labour's Allon Plan framed Jordan Valley/Golan settlements as strategic security buffers; post-1977 Likud and Gush Emunim framed West Bank settlement as returning to biblical Eretz Yisrael.",
+        "palestinian_perspective": "Illegal civilian colonies built on confiscated land violating Article 49 of the Fourth Geneva Convention, fragmenting the West Bank to block a viable Palestinian state.",
+        "neutral_wording": "\"Israeli settlements\" and \"settlers\", noting both strategic (Allon Plan) and ideological (Gush Emunim) motives plus the international-law view (which Israel disputes).",
+        "pitfall": "Calling settlements \"suburbs/neighbourhoods\" in neutral prose, or claiming settlements started only after 1977."
+      },
+      {
+        "term": "10. First Intifada (Dec 1987–93)",
+        "israeli_perspective": "Initially framed as violent unrest requiring firm IDF policing (\"Iron Fist\") to restore order—though prolonged repression damaged Israel's economy, global image, and domestic consensus.",
+        "palestinian_perspective": "al-Intifada (\"shaking off\"): spontaneous, grassroots popular uprising steered locally by the UNLU using strikes, boycotts, demonstrations, and stone-throwing against 20 years of military rule.",
+        "neutral_wording": "\"The First Palestinian Intifada (1987–93)\" (exact 1HI0/P5 phrase), explaining its grassroots civil-disobedience character and diplomatic impact.",
+        "pitfall": "Claiming Arafat planned the Dec 1987 outbreak from Tunis (it erupted spontaneously in Jabalia/Gaza and surprised the exiled PLO)."
+      },
+      {
+        "term": "11. Zionism (Origins to 1995)",
+        "israeli_perspective": "National liberation and self-determination movement of the Jewish people seeking sovereign refuge in their ancestral homeland after persecution and the Holocaust (diverse Labour, Revisionist & Religious strands).",
+        "palestinian_perspective": "European settler-colonial movement backed by British imperialism (1917 Balfour Declaration) requiring indigenous Arab displacement; UNGA Res 3379 (1975, repealed 1991) equated Zionism with racism.",
+        "neutral_wording": "\"Zionism: the national movement supporting the establishment and defence of a Jewish state in historic Palestine/Israel\", noting ideological diversity.",
+        "pitfall": "Conflating Zionism (a political/national movement) with Judaism (a religion/people), or treating all Zionists as monolithic."
+      },
+      {
+        "term": "12. Arab Nationalism / Pan-Arabism / Palestinian Nationalism (1945–95)",
+        "israeli_perspective": "Perceived Nasser's Pan-Arabism and the 1958 UAR as hostile regional encirclement aimed at Israel's destruction, evolving into distinct Palestinian rejectionism after 1967.",
+        "palestinian_perspective": "Pan-Arabism (Nasser, Ba'athism) pursued decolonisation and Arab unity; distinct Palestinian Nationalism (Fatah/PLO from 1969) asserted independent Palestinian agency after Arab armies' 1967 defeat.",
+        "neutral_wording": "Distinguish \"Pan-Arabism (Arab unity under leaders like Nasser)\" from \"Palestinian Nationalism (self-determination led by Fatah/PLO)\".",
+        "pitfall": "Treating Arab state rulers and Palestinians as having identical aims (King Abdullah 1948, Nasser 1964, and King Hussein in 1970 all clashed with independent Palestinian factions)."
+      },
+      {
+        "term": "13. Security / Pre-Emptive Strike vs Expansionism (1955–56, 1967, 1982)",
+        "israeli_perspective": "Frame Operation Focus (5 June 1967, after UNEF expulsion & Straits of Tiran blockade) and 1982 Lebanon invasion as defensive, pre-emptive survival actions.",
+        "palestinian_perspective": "Frame 1955 Gaza, 1956 Suez (Sèvres), June 1967, and 1982 Lebanon as calculated preventive or expansionist wars to seize territory and crush Palestinian nationalism.",
+        "neutral_wording": "\"Israel's pre-emptive air strike of 5 June 1967\" / \"Israel's 1982 invasion of Lebanon\", explicitly teaching security imperatives vs expansionism as rival explanations.",
+        "pitfall": "Teaching 1967 as purely unprovoked aggression OR ignoring Egypt's May 1967 Tiran closure, or blurring preventive (1956) and pre-emptive (1967) warfare."
+      },
+      {
+        "term": "14. UN Security Council Resolution 242 (\"Land for Peace\", Nov 1967)",
+        "israeli_perspective": "Stress the English text (\"from territories occupied\"—omitting \"the\"/\"all\") plus \"secure and recognised boundaries\" to argue against total return to pre-1967 lines.",
+        "palestinian_perspective": "Stress the preamble banning territory acquisition by war and the French text (\"des territoires occupés\") for full withdrawal; note PLO rejected 242 for omitting Palestinian statehood.",
+        "neutral_wording": "\"UN Security Council Resolution 242 (Nov 1967): Land for Peace and constructive ambiguity over withdrawal wording\".",
+        "pitfall": "Claiming Resolution 242 called for an independent Palestinian state (it referred only to a \"refugee problem\"—crucial to 1967–88 diplomacy)."
+      },
+      {
+        "term": "15. Oslo Accords (1993–95) & Palestinian National Authority (PNA)",
+        "israeli_perspective": "Rabin/Peres supporters saw a courageous gamble trading interim self-rule for PLO recognition; right-wing opponents (and Rabin's assassin Yigal Amir, Nov 1995) condemned surrendering biblical land.",
+        "palestinian_perspective": "Arafat saw a realistic foothold via the PNA; critics (Hamas, PFLP, Edward Said) argued Oslo failed to freeze settlements, omitted sovereignty, and fragmented the West Bank into Oslo II Areas A, B, and C.",
+        "neutral_wording": "\"Oslo I (1993) and Oslo II (1995) interim agreements establishing mutual recognition and limited PNA self-government across Areas A, B, and C\".",
+        "pitfall": "Teaching Oslo as creating an independent State of Palestine—it was a 5-year interim framework deferring Jerusalem, refugees, borders, and settlements beyond 1995."
+      }
+    ]
   }
 }

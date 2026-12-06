@@ -209,6 +209,7 @@ function getMergedTeacherNotes(lesson, unitData, sidecar) {
       sideLesson.source_context && typeof sideLesson.source_context === 'object'
         ? { ...(typeof baseTn.source_context === 'object' ? baseTn.source_context : {}), ...sideLesson.source_context }
         : baseTn.source_context || sideLesson.source_context || null,
+    impartiality_toolkit: sidecar?.impartiality_toolkit || null,
     unitOverview,
   };
 }
@@ -259,6 +260,129 @@ function renderSafeguardingCalloutHTML(tn) {
         ${formatRichText(tn.safeguarding_impartiality)}
       </div>
     </div>
+  `;
+}
+
+function renderImpartialityToolkitHTML(toolkit) {
+  if (!toolkit || typeof toolkit !== 'object') return '';
+  const rules = Array.isArray(toolkit.ground_rules) ? toolkit.ground_rules : [];
+  const scripts = Array.isArray(toolkit.teacher_scripts) ? toolkit.teacher_scripts : [];
+  const terms = Array.isArray(toolkit.terminology_table) ? toolkit.terminology_table : [];
+  const links = Array.isArray(toolkit.legal_links) ? toolkit.legal_links : [];
+  const frameworks = Array.isArray(toolkit.frameworks) ? toolkit.frameworks : [];
+
+  return `
+    <details style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 5px solid #1e3a8a; border-radius: 8px; padding: 12px 16px; margin-bottom: 18px;">
+      <summary style="cursor: pointer; font-size: 0.88rem; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px; user-select: none;">
+        <i class="fa-solid fa-shield-halved" style="color: #1e3a8a;"></i>
+        <span>${escHtml(toolkit.title || 'UK DfE Political Impartiality & Contested Terminology Toolkit')}</span>
+        <span style="margin-left: auto; font-size: 0.72rem; font-weight: 700; color: #1e40af; background: #dbeafe; padding: 2px 8px; border-radius: 999px;">SLT Statement &bull; ${rules.length} Rules &bull; ${scripts.length} Scripts &bull; ${terms.length} Terms</span>
+      </summary>
+      <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 14px; font-size: 0.83rem; color: #1e293b; line-height: 1.58;">
+        ${
+          toolkit.department_statement
+            ? `<div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #1d4ed8; border-radius: 6px; padding: 11px 14px;">
+                 <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #1e40af; margin-bottom: 4px;">Department Impartiality Statement (Ready for SLT &amp; Parents)</div>
+                 <div style="font-style: italic; color: #0f172a;">${formatRichText(toolkit.department_statement)}</div>
+               </div>`
+            : ''
+        }
+
+        ${
+          toolkit.legal_summary
+            ? `<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
+                 <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #475569; margin-bottom: 4px;">Statutory Legal Basis &amp; Recognised UK Frameworks</div>
+                 <div>${formatRichText(toolkit.legal_summary)}</div>
+                 ${
+                   frameworks.length
+                     ? `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-top: 8px;">
+                          ${frameworks
+                            .map(
+                              (f) => `<div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 5px; padding: 7px 10px; font-size: 0.78rem;">
+                                <a href="${escHtml(f.url)}" target="_blank" rel="noopener" style="font-weight: 800; color: #1e3a8a; text-decoration: none;">${escHtml(f.name)} &#8599;</a>
+                                <div style="color: #475569; margin-top: 2px;">${formatRichText(f.summary)}</div>
+                              </div>`,
+                            )
+                            .join('')}
+                        </div>`
+                     : ''
+                 }
+                 ${
+                   links.length
+                     ? `<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;">
+                          ${links
+                            .map(
+                              (l) => `<a href="${escHtml(l.url)}" target="_blank" rel="noopener" style="font-size: 0.73rem; font-weight: 700; color: #1e40af; background: #eff6ff; border: 1px solid #bfdbfe; padding: 2px 8px; border-radius: 4px; text-decoration: none;">${escHtml(l.label)} &#8599;</a>`,
+                            )
+                            .join('')}
+                        </div>`
+                     : ''
+                 }
+               </div>`
+            : ''
+        }
+
+        ${
+          rules.length
+            ? `<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
+                 <div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e; margin-bottom: 6px;">5 Pupil-Friendly Classroom Ground Rules (Ages 14–16)</div>
+                 <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px;">
+                   ${rules.map((r) => `<li><strong>${escHtml(r.title)}:</strong> ${formatRichText(r.detail)}</li>`).join('')}
+                 </ol>
+               </div>`
+            : ''
+        }
+
+        ${
+          scripts.length
+            ? `<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
+                 <div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #92400e; margin-bottom: 6px;">6 Neutral "How to Respond" Teacher Scripts</div>
+                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px;">
+                   ${scripts
+                     .map(
+                       (s, idx) => `<div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 5px; padding: 8px 11px; font-size: 0.79rem;">
+                         <div style="font-weight: 800; color: #92400e; margin-bottom: 3px;">${idx + 1}. ${escHtml(s.scenario)}</div>
+                         <div style="color: #1e293b;">${formatRichText(s.script)}</div>
+                       </div>`,
+                     )
+                     .join('')}
+                 </div>
+               </div>`
+            : ''
+        }
+
+        ${
+          terms.length
+            ? `<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px; overflow-x: auto;">
+                 <div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #1e3a8a; margin-bottom: 4px;">Contested Terminology &amp; Neutral Framing Reference (${terms.length} Terms, 1945–95)</div>
+                 ${toolkit.terminology_note ? `<div style="font-size: 0.77rem; color: #475569; margin-bottom: 8px;">${formatRichText(toolkit.terminology_note)}</div>` : ''}
+                 <table style="width: 100%; border-collapse: collapse; font-size: 0.77rem; line-height: 1.45;">
+                   <thead>
+                     <tr style="background: #0f172a; color: #ffffff; text-align: left;">
+                       <th style="padding: 6px 8px; width: 18%;">Term &amp; Context</th>
+                       <th style="padding: 6px 8px; width: 25%;">Israeli / Zionist Framing</th>
+                       <th style="padding: 6px 8px; width: 25%;">Palestinian / Arab Framing</th>
+                       <th style="padding: 6px 8px; width: 32%;">Neutral 1HI0/P5 Wording &amp; Pitfall</th>
+                     </tr>
+                   </thead>
+                   <tbody>
+                     ${terms
+                       .map(
+                         (t, idx) => `<tr style="background: ${idx % 2 === 0 ? '#ffffff' : '#f8fafc'}; border-bottom: 1px solid #e2e8f0; vertical-align: top;">
+                           <td style="padding: 6px 8px; font-weight: 800; color: #0f172a;">${escHtml(t.term)}</td>
+                           <td style="padding: 6px 8px; color: #334155;">${formatRichText(t.israeli_perspective)}</td>
+                           <td style="padding: 6px 8px; color: #334155;">${formatRichText(t.palestinian_perspective)}</td>
+                           <td style="padding: 6px 8px; color: #0f172a;"><strong>Use:</strong> ${formatRichText(t.neutral_wording)}<br><span style="color: #991b1b;"><strong>Avoid:</strong> ${formatRichText(t.pitfall)}</span></td>
+                         </tr>`,
+                       )
+                       .join('')}
+                   </tbody>
+                 </table>
+               </div>`
+            : ''
+        }
+      </div>
+    </details>
   `;
 }
 
@@ -1102,6 +1226,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
         <!-- TAB 2: SUBJECT KNOWLEDGE PRIMER -->
         <div id="tg-primer" class="tg-section" style="display: none;">
           ${safeguardingHtml}
+          ${renderImpartialityToolkitHTML(tn.impartiality_toolkit)}
 
           ${
             tn.primer

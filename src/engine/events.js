@@ -6,6 +6,7 @@ import { appStore } from './store.js';
 import { readAloudText, setSpeechRate, cancelSpeech, toggleVoiceGender } from './speech.js';
 import { formatInteractiveTimestamps } from './video_utils.js';
 import { openSourceTour } from './source_tour_engine.js';
+import { openExtensionSheet, printExtensionSheet } from '../extension_registry.js';
 
 export function initEventDelegation() {
   // Vocabulary Matching Game State
@@ -396,6 +397,32 @@ export function initEventDelegation() {
         import('../interactive_labs/funtley_1784_lab.js')
           .then((mod) => mod.openFuntley1784Lab({ initialTab }))
           .catch((err) => console.error('Failed to load Funtley 1784 Lab:', err));
+        break;
+      }
+
+      case 'open-extension-sheet': {
+        const extTarget = e.target.closest('[data-extension-slug]') || target;
+        const slug = extTarget?.dataset?.extensionSlug;
+        const unitId = extTarget?.dataset?.unitId || window.currentUnitId || '';
+        const lessonIndex = extTarget?.dataset?.lessonIndex;
+        if (slug) {
+          openExtensionSheet(slug, {
+            unitId,
+            lessonIndex: lessonIndex !== undefined ? Number(lessonIndex) : undefined,
+          }).catch((err) => console.error('Failed to open extension sheet:', err));
+        }
+        break;
+      }
+
+      case 'print-extension-sheet': {
+        const extTarget = e.target.closest('[data-extension-slug]') || target;
+        const slug = extTarget?.dataset?.extensionSlug;
+        const unitId = extTarget?.dataset?.unitId || window.currentUnitId || '';
+        if (slug) {
+          printExtensionSheet(slug, { unitId }).catch((err) =>
+            console.error('Failed to print extension sheet:', err),
+          );
+        }
         break;
       }
 

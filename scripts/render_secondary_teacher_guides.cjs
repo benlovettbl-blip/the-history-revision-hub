@@ -612,6 +612,7 @@ function loadEnrichedUnit(unitId) {
     sidecarLoaded: Boolean(sidecar),
     overview: mergedOverview,
     unitSafeguarding,
+    impartialityToolkit: sidecar?.impartiality_toolkit || null,
     lessons,
   };
 }
@@ -1694,14 +1695,177 @@ function buildClientScript() {
   </script>`;
 }
 
+function renderImpartialityAppendixPages(enriched, startPageNum, totalPages) {
+  const tk = enriched.impartialityToolkit;
+  if (!tk) return [];
+  const { meta, cat, unitData, unitId } = enriched;
+  const unitTitle = cleanText(cat.unitTitle || unitData.title || unitId);
+  const rules = Array.isArray(tk.ground_rules) ? tk.ground_rules : [];
+  const scripts = Array.isArray(tk.teacher_scripts) ? tk.teacher_scripts : [];
+  const terms = Array.isArray(tk.terminology_table) ? tk.terminology_table : [];
+  const links = Array.isArray(tk.legal_links) ? tk.legal_links : [];
+  const frameworks = Array.isArray(tk.frameworks) ? tk.frameworks : [];
+
+  const splitAt = Math.ceil(terms.length / 2);
+  const termsPart1 = terms.slice(0, splitAt);
+  const termsPart2 = terms.slice(splitAt);
+
+  const renderTermTable = (rows) => `
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f172a; color:#ffffff;">
+          <th class="body-copy" style="padding:1.1mm 1.4mm; text-align:left; width:20%; font-weight:800;">Term &amp; Date Context</th>
+          <th class="body-copy" style="padding:1.1mm 1.4mm; text-align:left; width:24%; font-weight:800;">Israeli / Zionist Framing</th>
+          <th class="body-copy" style="padding:1.1mm 1.4mm; text-align:left; width:24%; font-weight:800;">Palestinian / Arab Framing</th>
+          <th class="body-copy" style="padding:1.1mm 1.4mm; text-align:left; width:32%; font-weight:800;">Neutral 1HI0/P5 Wording &amp; Pitfall</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${rows
+          .map(
+            (r, idx) => `
+          <tr style="background:${idx % 2 === 0 ? '#ffffff' : '#f8fafc'}; border-bottom:1px solid #cbd5e1;">
+            <td class="body-copy" style="padding:1.05mm 1.4mm; font-weight:800; color:var(--accent-dark); vertical-align:top;">${escapeHtml(r.term)}</td>
+            <td class="body-copy" style="padding:1.05mm 1.4mm; color:#1e293b; vertical-align:top;">${escapeHtml(r.israeli_perspective)}</td>
+            <td class="body-copy" style="padding:1.05mm 1.4mm; color:#1e293b; vertical-align:top;">${escapeHtml(r.palestinian_perspective)}</td>
+            <td class="body-copy" style="padding:1.05mm 1.4mm; color:#0f172a; vertical-align:top;">
+              <strong>Use:</strong> ${escapeHtml(r.neutral_wording)}<br>
+              <strong style="color:#991b1b;">Avoid:</strong> ${escapeHtml(r.pitfall)}
+            </td>
+          </tr>`
+          )
+          .join('')}
+      </tbody>
+    </table>`;
+
+  const pages = [];
+
+  // Appendix Page 1: SLT Statement, Legal Basis, 5 Ground Rules & 6 Teacher Scripts
+  pages.push(`
+  <section class="page sow-page" data-page="${startPageNum}" data-page-kind="appendix">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>${escapeHtml(unitTitle)} &bull; STAFF APPENDIX A: UK DfE POLITICAL IMPARTIALITY &amp; SCRIPTS</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="crib-card" style="background:var(--accent-soft); border-left:4px solid var(--accent-dark);">
+        <div class="card-heading">Department Impartiality Statement (Ready for SLT &amp; Parents)</div>
+        <p class="body-copy" style="font-style:italic; color:#0f172a;">${escapeHtml(tk.department_statement || '')}</p>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.05fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Statutory Basis &amp; UK Frameworks (2022–2026)</div>
+          <p class="body-copy" style="margin-bottom:1mm;">${escapeHtml(tk.legal_summary || '')}</p>
+          <div class="body-copy" style="border-top:1px dashed #cbd5e1; padding-top:0.8mm;">
+            ${frameworks.map((f) => `<strong>${escapeHtml(f.name)}:</strong> ${escapeHtml(f.summary)}`).join(' &bull; ')}
+          </div>
+        </div>
+        <div class="crib-card" style="background:#f0fdf4; border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">5 Pupil-Friendly Classroom Ground Rules (Ages 14–16)</div>
+          <ol class="crib-ul" style="list-style:decimal; padding-left:4.5mm;">
+            ${rules.map((r) => `<li class="body-copy"><strong>${escapeHtml(r.title)}:</strong> ${escapeHtml(r.detail)}</li>`).join('')}
+          </ol>
+        </div>
+      </div>
+
+      <div class="crib-card" style="flex:1; background:#fffbeb; border-left-color:#b45309;">
+        <div class="card-heading" style="color:#92400e;">6 Neutral "How to Respond" Classroom Teacher Scripts</div>
+        <div class="two-col-grid" style="grid-template-columns: 1fr 1fr; gap:1.6mm;">
+          ${scripts
+            .map(
+              (s, idx) => `
+            <div style="background:#ffffff; border:1px solid #fde68a; border-radius:3px; padding:1.2mm 1.8mm;">
+              <div class="body-copy" style="font-weight:800; color:#92400e; margin-bottom:0.4mm;">${idx + 1}. ${escapeHtml(s.scenario)}</div>
+              <div class="body-copy" style="color:#1e293b;">${escapeHtml(s.script)}</div>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span class="sow-pill">Page ${startPageNum} of ${totalPages}</span>
+    </div>
+  </section>`);
+
+  // Appendix Page 2: Contested Terminology Table (Part 1)
+  pages.push(`
+  <section class="page sow-page" data-page="${startPageNum + 1}" data-page-kind="appendix">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>${escapeHtml(unitTitle)} &bull; STAFF APPENDIX B: CONTESTED TERMINOLOGY (PART 1 OF 2)</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="crib-card" style="background:var(--accent-soft); padding:1.2mm 2.2mm;">
+        <div class="body-copy">
+          <strong style="color:var(--accent-dark);">Neutral Framing Protocol (1945–95):</strong>
+          ${escapeHtml(tk.terminology_note || '')}
+        </div>
+      </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>CONTESTED TERMINOLOGY &amp; NEUTRAL FRAMING MATRIX (TERMS 1–${termsPart1.length})</span>
+          <span>PEARSON EDEXCEL 1HI0/P5 &bull; HA &bull; BBC (2025)</span>
+        </div>
+        ${renderTermTable(termsPart1)}
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span class="sow-pill">Page ${startPageNum + 1} of ${totalPages}</span>
+    </div>
+  </section>`);
+
+  // Appendix Page 3: Contested Terminology Table (Part 2) + Verified URLs
+  pages.push(`
+  <section class="page sow-page" data-page="${startPageNum + 2}" data-page-kind="appendix">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>${escapeHtml(unitTitle)} &bull; STAFF APPENDIX C: CONTESTED TERMINOLOGY (PART 2 OF 2)</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>CONTESTED TERMINOLOGY &amp; NEUTRAL FRAMING MATRIX (TERMS ${termsPart1.length + 1}–${terms.length})</span>
+          <span>PEARSON EDEXCEL 1HI0/P5 &bull; HA &bull; BBC (2025)</span>
+        </div>
+        ${renderTermTable(termsPart2)}
+      </div>
+
+      <div class="crib-card" style="background:#f8fafc; padding:1.2mm 2.2mm;">
+        <div class="card-heading">Verified Official UK Statutory &amp; Editorial References</div>
+        <div class="body-copy" style="color:#334155;">
+          ${links.map((l) => `<strong>${escapeHtml(l.label)}:</strong> ${escapeHtml(l.url)}`).join(' &bull; ')}
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span class="sow-pill">Page ${startPageNum + 2} of ${totalPages}</span>
+    </div>
+  </section>`);
+
+  return pages;
+}
+
 function buildUnitGuideHtml(unitId) {
   const enriched = loadEnrichedUnit(unitId);
-  const { meta, cat, unitData, lessons, sidecarLoaded } = enriched;
+  const { meta, cat, unitData, lessons, sidecarLoaded, impartialityToolkit } = enriched;
   const overviewPagesCount =
     unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'warfare_british_society'
       ? 2
       : 1;
-  const expectedPages = overviewPagesCount + lessons.length;
+  const appendixPagesCount = impartialityToolkit ? 3 : 0;
+  const expectedPages = overviewPagesCount + lessons.length + appendixPagesCount;
   const unitTitle = cleanText(cat.unitTitle || unitData.title || unitId);
 
   const pages = [];
@@ -1714,6 +1878,16 @@ function buildUnitGuideHtml(unitId) {
         lessons[i],
         i,
         overviewPagesCount + i + 1,
+        expectedPages
+      )
+    );
+  }
+
+  if (impartialityToolkit) {
+    pages.push(
+      ...renderImpartialityAppendixPages(
+        enriched,
+        overviewPagesCount + lessons.length + 1,
         expectedPages
       )
     );

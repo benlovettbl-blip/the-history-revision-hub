@@ -43,6 +43,7 @@ import {
 import { initShareUtilsGlobals } from './engine/share_utils.js';
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
 import { yieldToMain } from './engine/yield_helper.js';
+import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { initMobileAppShell } from './mobile_app_shell.js';
 import './mobile_app_shell.css';
 import './mobile_revision_tools.css';
@@ -1176,6 +1177,21 @@ const bootHistoryHubApp = async () => {
         }
       }, 120);
     });
+  }
+
+  // Direct "Go Deeper" Extension Sheet Overlay (?extension=<slug>)
+  const extensionParam = (urlParams.get('extension') || '').trim();
+  if (extensionParam && !isKs2ActiveContext(unit)) {
+    import('./extension_sheet_modal.js')
+      .then(({ openExtensionSheetModal }) => {
+        setTimeout(() => {
+          openExtensionSheetModal(extensionParam, {
+            unitId: unit || '',
+            fromUrlBoot: true,
+          });
+        }, 180);
+      })
+      .catch(() => {});
   }
 
   if (window.location.hash && window.location.hash.includes('-section')) {

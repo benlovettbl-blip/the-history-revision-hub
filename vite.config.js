@@ -1305,7 +1305,7 @@ export default defineConfig({
             },
             {
               name: 'core-boot-utils',
-              test: /(?:src[\\/](?:state|storage)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events))\.js/,
+              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events))\.js/,
               priority: 98,
             },
             {

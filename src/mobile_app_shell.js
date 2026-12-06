@@ -1196,6 +1196,18 @@ export function openPinUnitsModal(options = {}) {
 export function closeAnyOpenMobileModalOrDrawer() {
   if (typeof document === 'undefined') return { closed: false, hadHistoryEntry: false };
 
+  // 0. Native "Go Deeper" Extension Sheet <dialog>
+  const extDialog = document.getElementById('hh-extension-sheet-dialog');
+  if (extDialog && extDialog.open) {
+    const hadHistoryEntry = Boolean(window.__hhExtensionPushedHistory);
+    if (typeof window.__hhCloseExtensionSheet === 'function') {
+      window.__hhCloseExtensionSheet({ fromPopstate: true });
+    } else {
+      extDialog.close();
+    }
+    return { closed: true, hadHistoryEntry };
+  }
+
   // 1. Pin Units or Backup Modal
   const pinModal = document.getElementById('hh-pin-units-modal');
   if (pinModal) {
