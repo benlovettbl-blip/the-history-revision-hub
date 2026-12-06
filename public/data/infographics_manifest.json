@@ -7737,6 +7737,7 @@
       "title": "Supernatural & Natural Beliefs: Hippocrates, Galen, Four Humours & Medieval Doctors (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l01_banner_galen_illuminated.jpg",
@@ -7747,7 +7748,7 @@
         "Stage 3 (AD 129–1500): Galen, Opposites & Miasma — 1,300 Years Unchallenged",
         "Stage 4 (c1100–1500): Training Medieval Doctors — 7 Years Study • Fewer Than 100 in England",
         "Stage 5 (c1000–1500): Bloodletting & Purging — Lancets, Leeches & Emetics",
-        "Stage 6 (AQA 8145/2A/A • KT 1.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)"
+        "Stage 6 (By c1500): Five Centuries of Medical Stasis — Church Authority Froze Galen"
       ]
     },
     {
@@ -7757,6 +7758,7 @@
       "title": "Medieval Surgery, Barber-Surgeons, John of Arderne & Islamic Medicine (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l02_banner_medieval_surgery.jpg",
@@ -7767,7 +7769,7 @@
         "Stage 3 (c1100–1450): Barber-Surgeons & Wound Men — 3 Deadly Barriers • No Safe Anaesthetic",
         "Stage 4 (1307–1392): John of Arderne’s Practica — 50%+ Survival Rate • Guild of Surgeons",
         "Stage 5 (c1000–1500): Apothecaries & Wise Women — 95% Treated by Everyday Healers",
-        "Stage 6 (AQA 8145/2A/A • KT 1.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)"
+        "Stage 6 (By c1500): Surgical Craft Without Germ Theory — Better Skill, Deadly Sepsis"
       ]
     },
     {
@@ -7777,6 +7779,7 @@
       "title": "Medieval Public Health: Monasteries vs Towns & the Christian Church (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
@@ -7787,7 +7790,7 @@
         "Stage 3 (c1150–1500): Monastic Hygiene Systems — 1165 Canterbury • Lead Pipes & Flushing Drains",
         "Stage 4 (c1200–1500): Medieval Towns: Cesspits & Rakers — Cesspits, Conduits & Rakers",
         "Stage 5 (1349–1480): Limits of Councils & Ordinances — 1388 Statute • Weak Local Enforcement",
-        "Stage 6 (AQA 8145/2A/A • KT 1.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q3 Compare (8m)"
+        "Stage 6 (By c1500): Monastic Islands of Hygiene — Clean Abbeys vs Filthy Towns"
       ]
     },
     {
@@ -7797,6 +7800,7 @@
       "title": "The Black Death in Britain (1348–1350): Beliefs, Treatments & Consequences (1348–1350)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l04_banner_black_death_1348.jpg",
@@ -7807,7 +7811,7 @@
         "Stage 3 (1348–1349): Flagellants, Prayer & Penance — 1349 • Public Whipping & Fasting",
         "Stage 4 (1348–1349): Posies, Buboes & Quarantine — Herbal Posies • 40-Day Quarantine",
         "Stage 5 (1349–1381): Social & Public Health Impact — around 40% Dead • Wages Rose • 1381 Revolt",
-        "Stage 6 (AQA 8145/2A/A • KT 1.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
+        "Stage 6 (1348–1350): Social Shock, Medical Stasis — Up to 40% Dead • Theory Unchanged"
       ]
     },
     {
@@ -7817,6 +7821,7 @@
       "title": "Challenging Galen: Vesalius, Ambroise Paré & William Harvey’s Circulation of Blood (c1500–1660)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l05_banner_vesalius_dissection.jpg",
@@ -7827,7 +7832,7 @@
         "Stage 3 (1536–1575): Ambroise Paré’s Battlefield Surgery — 1536 Turin • Ointment & Silk Ligatures",
         "Stage 4 (1628): William Harvey: Blood Circulation — 1628 • One-Way Heart Pump Proven",
         "Stage 5 (1543–1700): Limits of Renaissance Breakthroughs — Theory Transformed • Cures Lagged Behind",
-        "Stage 6 (AQA 8145/2A/A • KT 2.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q2 Significance (8m) + Q3 Compare (8m)"
+        "Stage 6 (1543–1660): Anatomy Broken, Bedside Lagged — Galen Disproved • Bedside Lagged"
       ]
     },
     {
@@ -7837,6 +7842,7 @@
       "title": "Dealing with Disease: Great Plague of 1665, Quackery & Voluntary Hospitals (Thomas Coram) (c1500–1760)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l06_banner_great_plague_1665.jpg",
@@ -7847,7 +7853,7 @@
         "Stage 3 (1665): Great Plague & Plague Doctors (1665) — 1665 • Up to 100,000 Londoners Dead",
         "Stage 4 (1665): Lord Mayor’s Orders (1665) — 40-Day Lock-Ins • 40,000 Dogs Killed",
         "Stage 5 (1720–1760): Voluntary Hospitals & Coram — Guy’s (1724) • Coram’s Foundling (1741)",
-        "Stage 6 (AQA 8145/2A/A • KT 2.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q3 Compare (8m)"
+        "Stage 6 (1665–1750): Stricter Rules & New Hospitals — Civic Action Grew • Cures Lacked Proof"
       ]
     },
     {
@@ -7857,6 +7863,7 @@
       "title": "Scientific Surgery & Enlightenment Practice: John Hunter & Changing Medical Training (c1745–c1800)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l07_banner_barber_surgeons.jpg",
@@ -7867,7 +7874,7 @@
         "Stage 3 (1760–1793): Hunter’s 14,000-Specimen Museum — 14,000 Preserved Specimens",
         "Stage 4 (1768–1800): Training British Surgeons — Surgeon to King • Mentored Edward Jenner",
         "Stage 5 (1750–1800): Limits of 18th-Century Surgery — Still No Anaesthetics or Antiseptics",
-        "Stage 6 (AQA 8145/2A/A • KT 2.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)"
+        "Stage 6 (1750–1800): Surgery Becomes a Science — Evidence & Anatomy Elevated Surgeons"
       ]
     },
     {
@@ -7877,6 +7884,7 @@
       "title": "Prevention of Disease: Edward Jenner, Smallpox Vaccination & Public Opposition (1717–1871)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l08_banner_jenner_vaccination.jpg",
@@ -7887,7 +7895,7 @@
         "Stage 3 (1798–1820): Opposition to Jenner’s Vaccine — 1802 Gillray Cartoon • No Germ Proof Yet",
         "Stage 4 (1802–1840): Royal Jennerian Society (1803) — £30,000 Grants • 1840 Free Act",
         "Stage 5 (1853–1980): 1853 Compulsory Act & Legacy — 1853 Compulsory • Eradicated Globally 1980",
-        "Stage 6 (AQA 8145/2A/A • KT 2.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
+        "Stage 6 (1796–1871): Observation Plus State Law — First True Vaccine • Compulsory by 1871"
       ]
     },
     {
@@ -7897,6 +7905,7 @@
       "title": "Fighting Pain & Infection: James Simpson (Chloroform), Joseph Lister & Aseptic Surgery (c1800–c1900)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
@@ -7907,7 +7916,7 @@
         "Stage 3 (1865–1867): Joseph Lister & Carbolic Acid (1865) — 1865 Glasgow • Deaths Cut 46% → 15%",
         "Stage 4 (1867–1880): Opposition to Joseph Lister — Cracked Hands • Doubted Microbes",
         "Stage 5 (1880–1900): Aseptic Surgery & Women Doctors — 1886 Steam Autoclave • 1889 Rubber Gloves",
-        "Stage 6 (AQA 8145/2A/A • KT 3.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)"
+        "Stage 6 (1846–1900): Pain & Sepsis Conquered — Anaesthetics + Antiseptics → Asepsis"
       ]
     },
     {
@@ -7917,6 +7926,7 @@
       "title": "The Germ Theory Revolution: Louis Pasteur, Robert Koch, Paul Ehrlich & Magic Bullets (1861–1909)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
@@ -7927,7 +7937,7 @@
         "Stage 3 (1879–1895): New Vaccines & British Acceptance — 1885 Rabies • British Typhoid Vaccine",
         "Stage 4 (1890–1909): Paul Ehrlich’s Magic Bullets (1909) — 606 Trials • 1909 Salvarsan 606",
         "Stage 5 (1861–1910): Germ Theory: Turning Point & Limits — Causes Solved • Antibiotics Still Ahead",
-        "Stage 6 (AQA 8145/2A/A • KT 3.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q2 Significance (8m) + Q3 Compare (8m)"
+        "Stage 6 (1861–1910): Microbes Mapped & Targeted — Germ Theory Unlocked Vaccines & Drugs"
       ]
     },
     {
@@ -7937,6 +7947,7 @@
       "title": "Industrial Towns, Cholera & John Snow’s Broad Street Pump (1854) (c1800–1854)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l11_banner_monster_soup_thames.jpg",
@@ -7947,7 +7958,7 @@
         "Stage 3 (1842): Edwin Chadwick’s 1842 Report — 1842 Report • Sold 10,000+ Copies",
         "Stage 4 (1848–1854): 1848 Public Health Act & Limits — 1848 Act • Voluntary Only • Closed 1854",
         "Stage 5 (Aug–Sep 1854): John Snow: Broad Street Pump (1854) — 1854 Soho • Removed Pump Handle",
-        "Stage 6 (AQA 8145/2A/A • KT 3.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)"
+        "Stage 6 (1800–1855): Water Proof Before Action — Snow Proved Water • Laissez-Faire Held"
       ]
     },
     {
@@ -7957,6 +7968,7 @@
       "title": "Public Health Reform: The Great Stink, Joseph Bazalgette & the 1875 Public Health Act (1858–1900)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
@@ -7967,7 +7979,7 @@
         "Stage 3 (1861–1867): Germ Theory & 1867 Reform Act — 1867 Act • 1 Million Urban Men Enfranchised",
         "Stage 4 (1875): Compulsory 1875 Public Health Act — 1875 • Mandatory Nationwide Standards",
         "Stage 5 (1875–1900): The End of Laissez-Faire (1875–1900) — Laissez-Faire Ended • Cholera Eliminated",
-        "Stage 6 (AQA 8145/2A/A • KT 3.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
+        "Stage 6 (1858–1875): Laissez-Faire Finally Defeated — Compulsory Sewers & Clean Water by Law"
       ]
     },
     {
@@ -7977,6 +7989,7 @@
       "title": "Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin & Antibiotic Resistance (1928–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l13_banner_penicillin_production.jpg",
@@ -7987,7 +8000,7 @@
         "Stage 3 (1941–1945): US Wartime Mass Production (1941–44) — 2.3 Million Doses Ready for D-Day (1944)",
         "Stage 4 (1932–1990): Pharma Industry & Drug Safety — 1943 Streptomycin • 1968 Safety Act",
         "Stage 5 (1980–Present): Antibiotic Resistance & Alternatives — MRSA Superbugs • Holistic Choices",
-        "Stage 6 (AQA 8145/2A/A • KT 4.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)"
+        "Stage 6 (1928–Present): Miracle Drug Meets Resistance — War Scaled Penicillin • Superbugs Loom"
       ]
     },
     {
@@ -7997,6 +8010,7 @@
       "title": "Impact of War & Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA & Keyhole Surgery (1900–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l14_banner_ww1_operating_theatre.jpg",
@@ -8007,7 +8021,7 @@
         "Stage 3 (1953–2003): DNA & Modern Genetics (1953–2003) — 1953 DNA • 2003 Human Genome Mapped",
         "Stage 4 (1950–Present): CT/MRI Scanners & Radiation Therapy — 1971 British CT Scanner • MRI & Radiotherapy",
         "Stage 5 (1967–Present): Transplants & Keyhole Surgery — 1967 1st Heart Transplant • Tiny Incisions",
-        "Stage 6 (AQA 8145/2A/A • KT 4.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
+        "Stage 6 (1914–Present): War & Tech Remade Surgery — Trauma Innovation + Genetics & Robotics"
       ]
     },
     {
@@ -8017,6 +8031,7 @@
       "title": "Welfare State Origins: Booth & Rowntree, Liberal Social Reforms (1906–11) & Beveridge Report (1942) (1889–1945)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
@@ -8027,16 +8042,17 @@
         "Stage 3 (1911): 1911 National Insurance & Limits — 1911 • 10s/Week & Free GP for Insured Workers",
         "Stage 4 (1939–1945): WWII & Changing State Expectations — 1.5m Evacuees • Wartime EMS Hospitals",
         "Stage 5 (Dec 1942): 1942 Beveridge Report (Five Giants) — 600,000 Sold • 5 Giants Blueprint",
-        "Stage 6 (AQA 8145/2A/A • KT 4.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q3 Compare (8m)"
+        "Stage 6 (1889–1945): Blueprint for the Welfare State — From Surveys to Cradle-to-Grave Care"
       ]
     },
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_16",
       "slug": "aqa_health_people_l16_visual_story_sheet",
-      "title": "Creation of the NHS (1948), Modern Public Health Debates & Weighing AQA’s 7 Factors (1948–Present)",
+      "title": "Creation of the NHS (1948), Modern Public Health Debates & Weighing the 7 Factors of Change (1948–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_health_people/l16_banner_nhs_hospital_ward.jpg",
@@ -8046,8 +8062,8 @@
         "Stage 2 (1948–1970): Immediate Impact of the NHS — 5m Spectacles • 8.5m Dental Treatments (Yr 1)",
         "Stage 3 (1970–Present): Rising Costs & Ageing Population — Life Expectancy 80+ • £180bn+ Budget",
         "Stage 4 (1950–Present): Smoking, Obesity & Epidemics — 2007 Smoking Ban • 2018 Sugar Tax",
-        "Stage 5 (c1000–Present): Weighing AQA’s 7 Factors (c1000–Now) — 7 Factors Interlocking Across 4 Eras",
-        "Stage 6 (AQA 8145/2A/A • KT 4.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
+        "Stage 5 (c1000–Present): Weighing the 7 Factors (c1000–Now) — 7 Factors Interlocking Across 4 Eras",
+        "Stage 6 (1948–Present): Interlocking Factors Since c1000 — Universal NHS • Prevention & Funding"
       ]
     }
   ],

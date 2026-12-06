@@ -1810,39 +1810,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 1.1",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "By c1500",
+            "heading": "Five Centuries of Medical Stasis",
             "img": "/images/aqa_health_people/l01_s1_doom_painting.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "ORTHODOXY",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Church Universities",
+                  "sub": "Taught Galen by heart"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Copied Books",
+                  "sub": "Zero printing press"
+                }
+              ],
+              "rightHeader": "CONTINUITY",
+              "rightItems": [
+                {
+                  "title": "Heresy Risk",
+                  "sub": "Critics silenced"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Humours Endured",
+                  "sub": "c1000–c1500 stasis"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Supernatural Beliefs: God & Astrology</strong> through to <strong>Humoral Treatments: Bloodletting & Purging</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 1.1. Link Supernatural Beliefs: God & Astrology through to Humoral Treatments: Bloodletting & Purging using AQA's seven factors and exact dates."
+            "stat": "Church Authority Froze Galen",
+            "html": "Because the Church controlled <strong>universities and libraries</strong>, questioning Galen risked heresy—keeping medieval medical theory virtually unchanged <strong>for five hundred years</strong>.",
+            "spoken": "Outcome: Five Centuries of Stasis. Because the Church controlled universities and libraries, questioning Galen risked heresy, keeping medieval medical theory virtually unchanged for five hundred years."
           }
         ],
-        "takeaway": "Across c1000–c1500, supernatural beliefs: god & astrology connected directly to humoral treatments: bloodletting & purging—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1000–c1500, supernatural beliefs: god & astrology connected directly to humoral treatments: bloodletting & purging—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Because the medieval Church controlled universities, manuscripts, and daily worship, beliefs in sin, astrology, and Galen’s Four Humours kept British medical theory almost unchanged from c1000 to c1500.",
+        "spokenTakeaway": "Because the medieval Church controlled universities, manuscripts, and daily worship, beliefs in sin, astrology, and Galen’s Four Humours kept British medical theory almost unchanged from c1000 to c1500.",
         "vocab": [
           {
             "term": "Four Humours",
@@ -3110,39 +3114,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 1.2",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "By c1500",
+            "heading": "Surgical Craft Without Germ Theory",
             "img": "/images/aqa_health_people/l02_banner_medieval_surgery.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "PROGRESS",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Islamic Texts",
+                  "sub": "Rhazes, Avicenna, Abulcasis"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Field Experience",
+                  "sub": "Arderne’s wound manuals"
+                }
+              ],
+              "rightHeader": "HARD LIMITS",
+              "rightItems": [
+                {
+                  "title": "No Anaesthetic",
+                  "sub": "Shock during amputations"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "No Antiseptic",
+                  "sub": "Sepsis killed survivors"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Islamic Medicine: Rhazes & Avicenna</strong> through to <strong>Apothecaries, Wise Women & Herbal Remedies</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 1.2. Link Islamic Medicine: Rhazes & Avicenna through to Apothecaries, Wise Women & Herbal Remedies using AQA's seven factors and exact dates."
+            "stat": "Better Skill, Deadly Sepsis",
+            "html": "Islamic translations and <strong>battlefield surgeons</strong> like John of Arderne improved wound craft, yet <strong>pain, bleeding, and infection</strong> still made deep surgery lethal.",
+            "spoken": "Outcome: Craft Without Germ Theory. Islamic translations and battlefield surgeons like John of Arderne improved wound craft, yet pain, bleeding, and infection still made deep surgery lethal."
           }
         ],
-        "takeaway": "Across c1000–c1500, islamic medicine: rhazes & avicenna connected directly to apothecaries, wise women & herbal remedies—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1000–c1500, islamic medicine: rhazes & avicenna connected directly to apothecaries, wise women & herbal remedies—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Although Islamic medical texts and battlefield practice sharpened medieval surgical craft, the lack of effective pain relief and knowledge of infection kept deep operations perilous until the nineteenth century.",
+        "spokenTakeaway": "Although Islamic medical texts and battlefield practice sharpened medieval surgical craft, the lack of effective pain relief and knowledge of infection kept deep operations perilous until the nineteenth century.",
         "vocab": [
           {
             "term": "Islamic medicine",
@@ -4400,39 +4408,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 1.3",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "By c1500",
+            "heading": "Monastic Islands of Hygiene",
             "img": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "MONASTERIES",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Piped Water",
+                  "sub": "Settling tanks & washrooms"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Care Hospitals",
+                  "sub": "1,100+ foundations by 1500"
+                }
+              ],
+              "rightHeader": "MEDIEVAL TOWNS",
+              "rightItems": [
+                {
+                  "title": "Leaking Cesspits",
+                  "sub": "Butchers fouled rivers"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Weak Enforcement",
+                  "sub": "1388 Statute lacked funds"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q3 Compare (8m)",
-            "html": "Link <strong>Christianity: Helping & Hindering Medicine</strong> through to <strong>Limits of Town Councils & King’s Ordinances</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 1.3. Link Christianity: Helping & Hindering Medicine through to Limits of Town Councils & King’s Ordinances using AQA's seven factors and exact dates."
+            "stat": "Clean Abbeys vs Filthy Towns",
+            "html": "Rich <strong>monasteries</strong> built piped waterworks and flushing drains, yet cash-strapped <strong>medieval towns</strong> lacked taxes and authority to enforce royal clean-up laws.",
+            "spoken": "Outcome: Monastic Islands of Hygiene. Rich monasteries built piped waterworks and flushing drains, yet cash-strapped medieval towns lacked taxes and authority to enforce royal clean-up laws."
           }
         ],
-        "takeaway": "Across c1000–c1500, christianity: helping & hindering medicine connected directly to limits of town councils & king’s ordinances—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1000–c1500, christianity: helping & hindering medicine connected directly to limits of town councils & king’s ordinances—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "While wealthy monasteries ran engineered water systems and over 1,100 care hospitals, medieval towns struggled with leaking cesspits because councils lacked the funds and legal power to enforce clean-up rules.",
+        "spokenTakeaway": "While wealthy monasteries ran engineered water systems and over 1,100 care hospitals, medieval towns struggled with leaking cesspits because councils lacked the funds and legal power to enforce clean-up rules.",
         "vocab": [
           {
             "term": "Monastic hygiene",
@@ -5691,39 +5703,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 1.4",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1348–1350",
+            "heading": "Social Shock, Medical Stasis",
             "img": "/images/aqa_health_people/l04_s3_st_sebastian_plague.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "SOCIAL UPHEAVAL",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Mass Mortality",
+                  "sub": "30–40% of Britain died"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Rising Wages",
+                  "sub": "Feudal ties weakened"
+                }
+              ],
+              "rightHeader": "MEDICAL STASIS",
+              "rightItems": [
+                {
+                  "title": "Miasma & Sin",
+                  "sub": "False causes persisted"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Quarantine Only",
+                  "sub": "Isolation slowed spread"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)",
-            "html": "Link <strong>Arrival & Symptoms of the Black Death</strong> through to <strong>Social, Economic & Public Health Impact</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 1.4. Link Arrival & Symptoms of the Black Death through to Social, Economic & Public Health Impact using AQA's seven factors and exact dates."
+            "stat": "Up to 40% Dead • Theory Unchanged",
+            "html": "The Black Death killed <strong>up to forty per cent</strong> of Britain and raised survivors’ wages, yet without microscopes <strong>supernatural and miasma theories</strong> stayed intact.",
+            "spoken": "Outcome: Social Shock, Medical Stasis. The Black Death killed up to forty per cent of Britain and raised survivors’ wages, yet without microscopes supernatural and miasma theories stayed intact."
           }
         ],
-        "takeaway": "Across 1348–1350, arrival & symptoms of the black death connected directly to social, economic & public health impact—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1348–1350, arrival & symptoms of the black death connected directly to social, economic & public health impact—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "The Black Death of 1348–1350 devastated up to forty per cent of Britain’s population and reshaped wages and society, yet left religious, humoral, and miasma theories of disease completely unshaken.",
+        "spokenTakeaway": "The Black Death of 1348–1350 devastated up to forty per cent of Britain’s population and reshaped wages and society, yet left religious, humoral, and miasma theories of disease completely unshaken.",
         "vocab": [
           {
             "term": "Black Death",
@@ -6980,39 +6996,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 2.1",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1543–1660",
+            "heading": "Anatomy Broken, Bedside Lagged",
             "img": "/images/aqa_health_people/l05_s1_vesalius_fabrica_frontispiece.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "SCIENTIFIC LEAP",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Vesalius & Harvey",
+                  "sub": "Disproved Galenic anatomy"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Printing Press",
+                  "sub": "Spread diagrams across Europe"
+                }
+              ],
+              "rightHeader": "CLINICAL LAG",
+              "rightItems": [
+                {
+                  "title": "No Germ Theory",
+                  "sub": "Causes remained unknown"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Bleeding Continued",
+                  "sub": "Humours survived at bedside"
                 }
               ]
             },
-            "stat": "AQA 2A • Q2 Significance (8m) + Q3 Compare (8m)",
-            "html": "Link <strong>Renaissance, Print & the Royal Society</strong> through to <strong>Limits of Renaissance Change on Everyday Care</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 2.1. Link Renaissance, Print & the Royal Society through to Limits of Renaissance Change on Everyday Care using AQA's seven factors and exact dates."
+            "stat": "Galen Disproved • Bedside Lagged",
+            "html": "<strong>Vesalius, Paré, and Harvey</strong> shattered Galen’s anatomy through dissection and print, yet <strong>everyday treatments</strong> barely changed because doctors still lacked germ theory.",
+            "spoken": "Outcome: Anatomy Broken, Cures Slow. Vesalius, Paré, and Harvey shattered Galen’s anatomy through dissection and print, yet everyday treatments barely changed because doctors still lacked germ theory."
           }
         ],
-        "takeaway": "Across c1500–1660, renaissance, print & the royal society connected directly to limits of renaissance change on everyday care—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1500–1660, renaissance, print & the royal society connected directly to limits of renaissance change on everyday care—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "During the Renaissance, Vesalius, Paré, and Harvey overturned ancient Galenic anatomy with human dissection and printed books, yet ordinary patients saw few immediate new cures without understanding germs.",
+        "spokenTakeaway": "During the Renaissance, Vesalius, Paré, and Harvey overturned ancient Galenic anatomy with human dissection and printed books, yet ordinary patients saw few immediate new cures without understanding germs.",
         "vocab": [
           {
             "term": "Renaissance",
@@ -8239,39 +8259,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 2.2",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1665–1750",
+            "heading": "Stricter Rules & New Hospitals",
             "img": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "CONTINUITY",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Miasma & Prayer",
+                  "sub": "Still blamed in 1665"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Quack Nostrums",
+                  "sub": "Unregulated cure-alls boomed"
+                }
+              ],
+              "rightHeader": "NEW SHIFTS",
+              "rightItems": [
+                {
+                  "title": "Civic Plague Orders",
+                  "sub": "Shut-up houses & watchmen"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Voluntary Hospitals",
+                  "sub": "Medical wards & training"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q3 Compare (8m)",
-            "html": "Link <strong>Traditional vs New Treatments & Sydenham</strong> through to <strong>Voluntary Hospitals: Guy’s & Foundling Hospital</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 2.2. Link Traditional vs New Treatments & Sydenham through to Voluntary Hospitals: Guy’s & Foundling Hospital using AQA's seven factors and exact dates."
+            "stat": "Civic Action Grew • Cures Lacked Proof",
+            "html": "The <strong>1665 Great Plague</strong> showed firmer council quarantine despite old miasma beliefs, while <strong>voluntary hospitals</strong> like Coram’s Foundling Hospital began shifting care towards treatment.",
+            "spoken": "Outcome: Stricter Rules, New Hospitals. The 1665 Great Plague showed firmer council quarantine despite old miasma beliefs, while voluntary hospitals like Coram’s Foundling Hospital began shifting care towards treatment."
           }
         ],
-        "takeaway": "Across c1500–1760, traditional vs new treatments & sydenham connected directly to voluntary hospitals: guy’s & foundling hospital—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1500–1760, traditional vs new treatments & sydenham connected directly to voluntary hospitals: guy’s & foundling hospital—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Between 1665 and 1750, London’s Plague Orders and new philanthropic voluntary hospitals marked rising civic action, even as miasma theories and quack remedies continued to dominate everyday medicine.",
+        "spokenTakeaway": "Between 1665 and 1750, London’s Plague Orders and new philanthropic voluntary hospitals marked rising civic action, even as miasma theories and quack remedies continued to dominate everyday medicine.",
         "vocab": [
           {
             "term": "Cinchona bark",
@@ -9532,39 +9556,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 2.3",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1750–1800",
+            "heading": "Surgery Becomes a Science",
             "img": "/images/aqa_health_people/cinema/l07_hogarth_anatomy_theatre_1751.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "HUNTER’S METHOD",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "13,000+ Specimens",
+                  "sub": "Comparative anatomy"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Guided Healing",
+                  "sub": "Avoided needless amputations"
+                }
+              ],
+              "rightHeader": "LASTING IMPACT",
+              "rightItems": [
+                {
+                  "title": "Scientific Training",
+                  "sub": "Taught Edward Jenner"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Professional Status",
+                  "sub": "Royal College of Surgeons 1800"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Rising Status & Training of Surgeons</strong> through to <strong>Limits of 18th-Century Surgery & Exclusion</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 2.3. Link Rising Status & Training of Surgeons through to Limits of 18th-Century Surgery & Exclusion using AQA's seven factors and exact dates."
+            "stat": "Evidence & Anatomy Elevated Surgeons",
+            "html": "<strong>John Hunter’s</strong> specimen museum, clinical experiments, and <strong>teaching hospitals</strong> turned surgeons from craft apprentices into respected scientific practitioners.",
+            "spoken": "Outcome: Surgery Becomes a Science. John Hunter’s specimen museum, clinical experiments, and teaching hospitals turned surgeons from craft apprentices into respected scientific practitioners."
           }
         ],
-        "takeaway": "Across c1745–c1800, rising status & training of surgeons connected directly to limits of 18th-century surgery & exclusion—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1745–c1800, rising status & training of surgeons connected directly to limits of 18th-century surgery & exclusion—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "John Hunter’s relentless anatomical dissection, experimental testing, and hospital teaching transformed eighteenth-century surgery from a lowly barber-craft into an evidence-based scientific profession.",
+        "spokenTakeaway": "John Hunter’s relentless anatomical dissection, experimental testing, and hospital teaching transformed eighteenth-century surgery from a lowly barber-craft into an evidence-based scientific profession.",
         "vocab": [
           {
             "term": "Company of Surgeons",
@@ -10790,39 +10818,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 2.4",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1796–1871",
+            "heading": "Observation Plus State Law",
             "img": "/images/aqa_health_people/l08_banner_jenner_vaccination.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "BREAKTHROUGH",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "1796 Phipps Trial",
+                  "sub": "Proved cowpox immunity"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "1853–1871 Laws",
+                  "sub": "Compulsory & enforced"
+                }
+              ],
+              "rightHeader": "LIMITATIONS",
+              "rightItems": [
+                {
+                  "title": "No Germ Theory",
+                  "sub": "Mechanism stayed a mystery"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Anti-Vaccine Critics",
+                  "sub": "Feared compulsion & harm"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)",
-            "html": "Link <strong>Smallpox & Lady Mary Wortley Montagu</strong> through to <strong>1853 Compulsory Act & Global Legacy</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 2.4. Link Smallpox & Lady Mary Wortley Montagu through to 1853 Compulsory Act & Global Legacy using AQA's seven factors and exact dates."
+            "stat": "First True Vaccine • Compulsory by 1871",
+            "html": "<strong>Edward Jenner</strong> proved cowpox stopped smallpox without knowing why, yet conquering the disease nationwide required <strong>parliamentary funding and the 1853–1871 Acts</strong>.",
+            "spoken": "Outcome: Observation Plus State Law. Edward Jenner proved cowpox stopped smallpox without knowing why, yet conquering the disease nationwide required parliamentary funding and the 1853 to 1871 Acts."
           }
         ],
-        "takeaway": "Across 1717–1871, smallpox & lady mary wortley montagu connected directly to 1853 compulsory act & global legacy—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1717–1871, smallpox & lady mary wortley montagu connected directly to 1853 compulsory act & global legacy—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Edward Jenner’s 1796 cowpox experiment delivered Britain’s first true vaccine, yet overcoming public opposition and curbing smallpox nationwide depended on parliamentary funding and compulsory nineteenth-century laws.",
+        "spokenTakeaway": "Edward Jenner’s 1796 cowpox experiment delivered Britain’s first true vaccine, yet overcoming public opposition and curbing smallpox nationwide depended on parliamentary funding and compulsory nineteenth-century laws.",
         "vocab": [
           {
             "term": "Smallpox",
@@ -12053,39 +12085,39 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 3.1",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1846–1900",
+            "heading": "Pain & Sepsis Conquered",
             "img": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
               "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
+              "kicker": "THE SURGICAL REVOLUTION (1846–1900)",
               "steps": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "label": "1846–1847",
+                  "sub1": "Ether & Chloroform",
+                  "sub2": "Solved pain"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "label": "1865–1867",
+                  "sub1": "Lister’s Carbolic",
+                  "sub2": "Killed germs"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "label": "1890s",
+                  "sub1": "Aseptic Theatres",
+                  "sub2": "Kept germs out"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Three Surgical Barriers & Early Anaesthetics</strong> through to <strong>Aseptic Operating Theatres & Women Doctors</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 3.1. Link Three Surgical Barriers & Early Anaesthetics through to Aseptic Operating Theatres & Women Doctors using AQA's seven factors and exact dates."
+            "stat": "Anaesthetics + Antiseptics → Asepsis",
+            "html": "<strong>Simpson’s chloroform</strong> ended pain, <strong>Lister’s carbolic acid</strong> slashed surgical deaths, and sterile <strong>aseptic theatres</strong> finally opened deep surgery safely.",
+            "spoken": "Outcome: Pain and Sepsis Conquered. Simpson’s chloroform ended pain, Lister’s carbolic acid slashed surgical deaths, and sterile aseptic theatres finally opened deep surgery safely."
           }
         ],
-        "takeaway": "Across c1800–c1900, three surgical barriers & early anaesthetics connected directly to aseptic operating theatres & women doctors—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1800–c1900, three surgical barriers & early anaesthetics connected directly to aseptic operating theatres & women doctors—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Between 1846 and 1900, anaesthetics ended surgical agony while Joseph Lister’s carbolic antisepsis and modern aseptic theatres conquered infection, turning Victorian operating rooms into life-saving spaces.",
+        "spokenTakeaway": "Between 1846 and 1900, anaesthetics ended surgical agony while Joseph Lister’s carbolic antisepsis and modern aseptic theatres conquered infection, turning Victorian operating rooms into life-saving spaces.",
         "vocab": [
           {
             "term": "Anaesthetics",
@@ -13341,39 +13373,39 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 3.2",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1861–1910",
+            "heading": "Microbes Mapped & Targeted",
             "img": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
               "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
+              "kicker": "THE GERM THEORY CHAIN (1861–1910)",
               "steps": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "label": "1861",
+                  "sub1": "Pasteur’s Flasks",
+                  "sub2": "Proved germs"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "label": "1876–1883",
+                  "sub1": "Koch’s Stains",
+                  "sub2": "Named microbes"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "label": "1909",
+                  "sub1": "Salvarsan 606",
+                  "sub2": "First magic bullet"
                 }
               ]
             },
-            "stat": "AQA 2A • Q2 Significance (8m) + Q3 Compare (8m)",
-            "html": "Link <strong>Louis Pasteur’s Germ Theory (1861)</strong> through to <strong>Why Germ Theory Was a Turning Point — & Its Limits</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 3.2. Link Louis Pasteur’s Germ Theory (1861) through to Why Germ Theory Was a Turning Point — & Its Limits using AQA's seven factors and exact dates."
+            "stat": "Germ Theory Unlocked Vaccines & Drugs",
+            "html": "<strong>Pasteur</strong> disproved spontaneous generation, <strong>Koch</strong> isolated killer bacteria, and <strong>Ehrlich’s Salvarsan 606</strong> launched targeted chemical cures.",
+            "spoken": "Outcome: Microbes Mapped and Targeted. Pasteur disproved spontaneous generation, Koch isolated killer bacteria, and Ehrlich’s Salvarsan 606 launched targeted chemical cures."
           }
         ],
-        "takeaway": "Across 1861–1909, louis pasteur’s germ theory (1861) connected directly to why germ theory was a turning point — & its limits—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1861–1909, louis pasteur’s germ theory (1861) connected directly to why germ theory was a turning point — & its limits—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Louis Pasteur’s Germ Theory, Robert Koch’s microbe-staining techniques, and Paul Ehrlich’s Salvarsan 606 finally replaced miasma guesswork with scientific vaccines and targeted chemical treatments.",
+        "spokenTakeaway": "Louis Pasteur’s Germ Theory, Robert Koch’s microbe-staining techniques, and Paul Ehrlich’s Salvarsan 606 finally replaced miasma guesswork with scientific vaccines and targeted chemical treatments.",
         "vocab": [
           {
             "term": "Germ Theory",
@@ -14610,39 +14642,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 3.3",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1800–1855",
+            "heading": "Water Proof Before Action",
             "img": "/images/aqa_health_people/l11_banner_monster_soup_thames.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "NEW EVIDENCE",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Chadwick (1842)",
+                  "sub": "Linked filth to poverty"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Snow (1854)",
+                  "sub": "Broad Street pump proof"
+                }
+              ],
+              "rightHeader": "OBSTACLES",
+              "rightItems": [
+                {
+                  "title": "Voluntary 1848 Act",
+                  "sub": "Councils ignored it"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Miasma Orthodoxy",
+                  "sub": "Parliament rejected Snow"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Overcrowding & Back-to-Back Housing</strong> through to <strong>John Snow & the Broad Street Pump (1854)</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 3.3. Link Overcrowding & Back-to-Back Housing through to John Snow & the Broad Street Pump (1854) using AQA's seven factors and exact dates."
+            "stat": "Snow Proved Water • Laissez-Faire Held",
+            "html": "<strong>Chadwick’s 1842 report</strong> and <strong>John Snow’s 1854 map</strong> proved dirty water spread cholera, yet without Germ Theory <strong>laissez-faire</strong> still blocked compulsory reform.",
+            "spoken": "Outcome: Proof Before Action. Chadwick’s 1842 report and John Snow’s 1854 map proved dirty water spread cholera, yet without Germ Theory laissez-faire still blocked compulsory reform."
           }
         ],
-        "takeaway": "Across c1800–1854, overcrowding & back-to-back housing connected directly to john snow & the broad street pump (1854)—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across c1800–1854, overcrowding & back-to-back housing connected directly to john snow & the broad street pump (1854)—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Despite Edwin Chadwick’s 1842 sanitary report and John Snow’s 1854 Broad Street pump proof, entrenched laissez-faire attitudes and miasma beliefs prevented Parliament from passing compulsory public health laws before 1858.",
+        "spokenTakeaway": "Despite Edwin Chadwick’s 1842 sanitary report and John Snow’s 1854 Broad Street pump proof, entrenched laissez-faire attitudes and miasma beliefs prevented Parliament from passing compulsory public health laws before 1858.",
         "vocab": [
           {
             "term": "Back-to-back housing",
@@ -15892,39 +15928,39 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 3.4",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1858–1875",
+            "heading": "Laissez-Faire Finally Defeated",
             "img": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
               "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
+              "kicker": "BREAKING LAISSEZ-FAIRE (1858–1875)",
               "steps": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "label": "1858",
+                  "sub1": "Great Stink",
+                  "sub2": "Funded Bazalgette"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "label": "1861 & 1867",
+                  "sub1": "Germs + Votes",
+                  "sub2": "Scientific & voter pressure"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "label": "1875",
+                  "sub1": "Compulsory Act",
+                  "sub2": "Forced councils to clean"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)",
-            "html": "Link <strong>The Great Stink of London (1858)</strong> through to <strong>The End of Laissez-Faire & Turning Point</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 3.4. Link The Great Stink of London (1858) through to The End of Laissez-Faire & Turning Point using AQA's seven factors and exact dates."
+            "stat": "Compulsory Sewers & Clean Water by Law",
+            "html": "The <strong>1858 Great Stink</strong>, <strong>1867 working-class votes</strong>, and <strong>Germ Theory</strong> forced Parliament to fund Bazalgette’s sewers and pass the compulsory <strong>1875 Public Health Act</strong>.",
+            "spoken": "Outcome: Laissez-Faire Defeated. The 1858 Great Stink, 1867 working-class votes, and Germ Theory forced Parliament to fund Bazalgette’s sewers and pass the compulsory 1875 Public Health Act."
           }
         ],
-        "takeaway": "Across 1858–1900, the great stink of london (1858) connected directly to the end of laissez-faire & turning point—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1858–1900, the great stink of london (1858) connected directly to the end of laissez-faire & turning point—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "The 1858 Great Stink, Joseph Bazalgette’s London sewer network, the 1867 Reform Act, and Germ Theory combined to shatter laissez-faire and secure Britain’s compulsory 1875 Public Health Act.",
+        "spokenTakeaway": "The 1858 Great Stink, Joseph Bazalgette’s London sewer network, the 1867 Reform Act, and Germ Theory combined to shatter laissez-faire and secure Britain’s compulsory 1875 Public Health Act.",
         "vocab": [
           {
             "term": "Great Stink",
@@ -17160,39 +17196,39 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 4.1",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1928–Present",
+            "heading": "Miracle Drug Meets Resistance",
             "img": "/images/aqa_health_people/l13_banner_penicillin_production.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
               "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
+              "kicker": "FROM CHANCE TO SUPERBUGS (1928–PRESENT)",
               "steps": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "label": "1928",
+                  "sub1": "Fleming’s Dish",
+                  "sub2": "Chance discovery"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "label": "1940–1944",
+                  "sub1": "Florey & US War Funds",
+                  "sub2": "2.3m D-Day doses"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "label": "Today",
+                  "sub1": "MRSA Resistance",
+                  "sub2": "Stewardship crisis"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Alexander Fleming’s Chance Discovery (1928)</strong> through to <strong>Antibiotic Resistance & Alternative Treatments</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 4.1. Link Alexander Fleming’s Chance Discovery (1928) through to Antibiotic Resistance & Alternative Treatments using AQA's seven factors and exact dates."
+            "stat": "War Scaled Penicillin • Superbugs Loom",
+            "html": "<strong>Fleming’s chance find</strong> needed <strong>Florey, Chain, and US wartime funds</strong> to save millions, yet modern overuse has triggered dangerous <strong>antibiotic resistance</strong> like MRSA.",
+            "spoken": "Outcome: Miracle Drug Meets Resistance. Fleming’s chance find needed Florey, Chain, and US wartime funds to save millions, yet modern overuse has triggered dangerous antibiotic resistance like MRSA."
           }
         ],
-        "takeaway": "Across 1928–Present, alexander fleming’s chance discovery (1928) connected directly to antibiotic resistance & alternative treatments—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1928–Present, alexander fleming’s chance discovery (1928) connected directly to antibiotic resistance & alternative treatments—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Alexander Fleming’s chance 1928 discovery of penicillin only became a mass life-saver through Florey and Chain’s research and wartime American funding—a triumph now threatened by antibiotic-resistant superbugs.",
+        "spokenTakeaway": "Alexander Fleming’s chance 1928 discovery of penicillin only became a mass life-saver through Florey and Chain’s research and wartime American funding—a triumph now threatened by antibiotic-resistant superbugs.",
         "vocab": [
           {
             "term": "Penicillin",
@@ -18424,39 +18460,39 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 4.2",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1914–Present",
+            "heading": "War & Tech Remade Surgery",
             "img": "/images/aqa_health_people/l14_banner_ww1_operating_theatre.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
               "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
+              "kicker": "SURGERY & TECHNOLOGY (1914–PRESENT)",
               "steps": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "label": "1914–1945",
+                  "sub1": "Two World Wars",
+                  "sub2": "Blood banks & grafts"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "label": "1953–2003",
+                  "sub1": "DNA & Genome",
+                  "sub2": "Hereditary screening"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "label": "Modern Era",
+                  "sub1": "Scans & Robotics",
+                  "sub2": "Keyhole precision"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)",
-            "html": "Link <strong>WWI Surgery: X-Rays, Blood Banks & Shell Shock</strong> through to <strong>Transplants, Keyhole & Robotic Surgery</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 4.2. Link WWI Surgery: X-Rays, Blood Banks & Shell Shock through to Transplants, Keyhole & Robotic Surgery using AQA's seven factors and exact dates."
+            "stat": "Trauma Innovation + Genetics & Robotics",
+            "html": "Two <strong>World Wars</strong> fast-tracked blood banks and reconstructive plastic surgery, while <strong>DNA mapping, CT/MRI scans, and keyhole robotics</strong> transformed precision care.",
+            "spoken": "Outcome: War and Tech Remade Surgery. Two World Wars fast-tracked blood banks and reconstructive plastic surgery, while DNA mapping, CT and MRI scans, and keyhole robotics transformed precision care."
           }
         ],
-        "takeaway": "Across 1900–Present, wwi surgery: x-rays, blood banks & shell shock connected directly to transplants, keyhole & robotic surgery—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1900–Present, wwi surgery: x-rays, blood banks & shell shock connected directly to transplants, keyhole & robotic surgery—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "The urgent casualties of two World Wars accelerated blood transfusion and plastic surgery, while the 1953 discovery of DNA, medical scanning, and keyhole robotics ushered in high-precision modern medicine.",
+        "spokenTakeaway": "The urgent casualties of two World Wars accelerated blood transfusion and plastic surgery, while the 1953 discovery of DNA, medical scanning, and keyhole robotics ushered in high-precision modern medicine.",
         "vocab": [
           {
             "term": "Blood transfusions",
@@ -19688,39 +19724,39 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 4.3",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1889–1945",
+            "heading": "Blueprint for the Welfare State",
             "img": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
               "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
+              "kicker": "ROAD TO THE WELFARE STATE (1889–1945)",
               "steps": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "label": "1889–1902",
+                  "sub1": "Booth & Rowntree",
+                  "sub2": "Proved poverty causes"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "label": "1906–1911",
+                  "sub1": "Liberal Reforms",
+                  "sub2": "Meals, pensions, insurance"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "label": "1942",
+                  "sub1": "Beveridge Report",
+                  "sub2": "Targeted Five Giants"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q3 Compare (8m)",
-            "html": "Link <strong>Booth, Rowntree & the Boer War Crisis</strong> through to <strong>The 1942 Beveridge Report & the Five Giants</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 4.3. Link Booth, Rowntree & the Boer War Crisis through to The 1942 Beveridge Report & the Five Giants using AQA's seven factors and exact dates."
+            "stat": "From Surveys to Cradle-to-Grave Care",
+            "html": "<strong>Booth and Rowntree’s</strong> poverty surveys spurred the <strong>1906–1911 Liberal Reforms</strong>, before shared WWII hardship rallied Britain behind the <strong>1942 Beveridge Report</strong>.",
+            "spoken": "Outcome: Blueprint for the Welfare State. Booth and Rowntree’s poverty surveys spurred the 1906 to 1911 Liberal Reforms, before shared Second World War hardship rallied Britain behind the 1942 Beveridge Report."
           }
         ],
-        "takeaway": "Across 1889–1945, booth, rowntree & the boer war crisis connected directly to the 1942 beveridge report & the five giants—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1889–1945, booth, rowntree & the boer war crisis connected directly to the 1942 beveridge report & the five giants—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Social investigations by Booth and Rowntree launched the 1906–1911 Liberal Reforms, and the shared sacrifices of the Second World War built overwhelming public support for Beveridge’s 1942 welfare blueprint.",
+        "spokenTakeaway": "Social investigations by Booth and Rowntree launched the 1906–1911 Liberal Reforms, and the shared sacrifices of the Second World War built overwhelming public support for Beveridge’s 1942 welfare blueprint.",
         "vocab": [
           {
             "term": "Charles Booth",
@@ -20846,15 +20882,15 @@ export default {
         "ktBadge": "Part 4.4 • KT 4.4",
         "topicLabel": "Part 4 (KT4): Modern Medicine, c1900–Present",
         "datesBadge": "1948–Present",
-        "title": "Creation of the NHS (1948), Modern Public Health Debates & Weighing AQA’s 7 Factors",
-        "spokenTitle": "KT 4.4: Creation of the NHS (1948), Modern Public Health Debates & Weighing AQA’s 7 Factors. How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
-        "enquiry": "How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
+        "title": "Creation of the NHS (1948), Modern Public Health Debates & Weighing the 7 Factors of Change",
+        "spokenTitle": "Creation of the NHS (1948), Modern Public Health Debates and Weighing the Seven Factors of Change. How did the NHS transform British life after 1948, and which factors shaped health most since c1000?",
+        "enquiry": "How did the NHS transform British life after 1948, and which factors shaped health most since c1000?",
         "bridges": [
           "Bevan vs BMA (1948)",
           "Immediate NHS Impact",
           "Costs & Ageing Britain",
           "Modern Health Campaigns",
-          "7 AQA Factors"
+          "7 Factors of Change"
         ],
         "cards": [
           {
@@ -20957,16 +20993,16 @@ export default {
             "num": 5,
             "step": 5,
             "date": "c1000–Present",
-            "heading": "Weighing AQA’s 7 Factors (c1000–Now)",
+            "heading": "Weighing the 7 Factors (c1000–Now)",
             "img": "/images/aqa_health_people/l16_b5_nhs_modern_hospital.jpg",
             "mode": "caviglioli_svg",
             "stat": "7 Factors Interlocking Across 4 Eras",
-            "html": "Top AQA Q4 essays weigh <strong>Science, Government, Individuals, War, Communication, Chance & Religion</strong>—showing how they enabled each other.",
-            "spoken": "c1000–Present. Weighing AQA’s 7 Factors (c1000–Now). Top AQA Q4 essays weigh Science, Government, Individuals, War, Communication, Chance & Religion —showing how they enabled each other.",
-            "question": "How have AQA’s seven factors interacted to transform British health since c1000?",
+            "html": "Across a millennium, <strong>Science, Government, Individuals, War, Communication, Chance &amp; Religion</strong> constantly enabled each other.",
+            "spoken": "c1000 to Present. Weighing the Seven Factors. Across a millennium, Science, Government, Individuals, War, Communication, Chance and Religion constantly enabled each other.",
+            "question": "How have the seven factors interacted to transform British health since c1000?",
             "svgConfig": {
               "type": "flow",
-              "kicker": "HOW AQA’S 7 FACTORS INTERLOCK (Q4)",
+              "kicker": "HOW THE 7 FACTORS INTERLOCK (c1000–NOW)",
               "steps": [
                 {
                   "label": "Spark",
@@ -20991,39 +21027,43 @@ export default {
             "badge": "Stage 6",
             "num": 6,
             "step": 6,
-            "date": "AQA 8145/2A/A • KT 4.4",
-            "heading": "AQA Paper 2A Exam & Factor Link",
+            "date": "1948–Present",
+            "heading": "Interlocking Factors Since c1000",
             "img": "/images/aqa_health_people/l16_banner_nhs_hospital_ward.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
-              "type": "flow",
-              "kicker": "AQA PAPER 2A (8145/2A/A) TARIFF LINK",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "NHS IMPACT (1948+)",
+              "leftItems": [
                 {
-                  "label": "Q1 (8m)",
-                  "sub1": "Source utility",
-                  "sub2": "Content + Date"
+                  "title": "Free Healthcare",
+                  "sub": "2,600+ hospitals in 1948"
                 },
                 {
-                  "label": "Q2 / Q3",
-                  "sub1": "Significance /",
-                  "sub2": "Compare 2 eras"
+                  "title": "Longer Lives",
+                  "sub": "Life expectancy past 80"
+                }
+              ],
+              "rightHeader": "MODERN PRESSURES",
+              "rightItems": [
+                {
+                  "title": "Rising Costs",
+                  "sub": "Ageing care & new tech"
                 },
                 {
-                  "label": "Q4 (16+4)",
-                  "sub1": "3+ AQA Factors",
-                  "sub2": "3+ Eras Verdict"
+                  "title": "Prevention Drive",
+                  "sub": "Smoking, sugar & vaccines"
                 }
               ]
             },
-            "stat": "AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)",
-            "html": "Link <strong>Aneurin Bevan, BMA Opposition & the NHS</strong> through to <strong>Weighing AQA’s 7 Factors Across 1,000 Years</strong> using AQA’s 7 factors and exact dates.",
-            "spoken": "Exam Link for KT 4.4. Link Aneurin Bevan, BMA Opposition & the NHS through to Weighing AQA’s 7 Factors Across 1,000 Years using AQA's seven factors and exact dates."
+            "stat": "Universal NHS • Prevention & Funding",
+            "html": "The <strong>1948 NHS</strong> made care free at the point of use, proving that across a millennium <strong>science, war, individuals, and government</strong> had to interlock to transform public health.",
+            "spoken": "Outcome: Interlocking Factors Across One Thousand Years. The 1948 NHS made care free at the point of use, proving that across a millennium science, war, individuals, and government had to interlock to transform public health."
           }
         ],
-        "takeaway": "Across 1948–Present, aneurin bevan, bma opposition & the nhs connected directly to weighing aqa’s 7 factors across 1,000 years—proving how science, individuals, government, and belief interacted in British health.",
-        "spokenTakeaway": "Across 1948–Present, aneurin bevan, bma opposition & the nhs connected directly to weighing aqa’s 7 factors across 1,000 years—proving how science, individuals, government, and belief interacted in British health.",
+        "takeaway": "Creating the free National Health Service in 1948 revolutionised British life, showing how science, brave individuals, war, and determined government action had to interlock across a thousand years to improve public health.",
+        "spokenTakeaway": "Creating the free National Health Service in 1948 revolutionised British life, showing how science, brave individuals, war, and determined government action had to interlock across a thousand years to improve public health.",
         "vocab": [
           {
             "term": "National Health Service",

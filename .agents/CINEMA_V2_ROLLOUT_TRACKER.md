@@ -15,9 +15,9 @@
 ---
 
 ## Live Progress Summary
-- **Completed (v2):** **14 / 43 units** (**208 / 417 lessons**)
+- **Completed (v2):** **15 / 43 units** (**224 / 417 lessons**)
 - **Queued (Parked Chats Ready):** **0 units** (**0 lessons**)
-- **Pending:** **29 units** (**209 lessons**)
+- **Pending:** **28 units** (**193 lessons**)
 
 ---
 
@@ -40,7 +40,7 @@
 - [x] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons, v1 → v2) — **✅ DONE** (2026-12-05)
 - [x] `aqa_germany` — Germany, 1890–1945: Democracy and Dictatorship (12 lessons) — **✅ DONE** (2026-12-05)
 - [x] `aqa_elizabethan_england` — Elizabethan England, c.1568–1603 (13 lessons) — **✅ DONE** (2026-12-06)
-- [ ] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split into 2 × 8-lesson batches) — **⬜ PENDING**
+- [x] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split into 2 × 8-lesson batches) — **✅ DONE** (2026-12-06)
 
 ---
 
