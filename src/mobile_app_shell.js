@@ -11,6 +11,7 @@ import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
+import { getAssetUrl } from './engine/assets.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -874,29 +875,40 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         } catch (e) {}
 
         const isOfflineReady = savedOfflineSet.has(uId);
+        const rawThumb = liveUnit.homepage_background || liveUnit.cover_image || '';
+        const thumbUrl = rawThumb ? getAssetUrl(rawThumb, uId) : '';
+        const thumbPos = liveUnit.cover_image_position || 'center 24%';
+        const thumbHtml = thumbUrl
+          ? `<div class="hh-pinned-thumb" aria-hidden="true">
+               <img src="${escapeHtml(thumbUrl)}" alt="" loading="lazy" decoding="async" style="object-position: ${escapeHtml(thumbPos)};" />
+             </div>`
+          : '';
         return `
-          <div class="hh-pinned-card" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">
-            <div>
-              <div class="hh-pinned-card-top">
-                <span class="hh-pinned-stage-tag">${escapeHtml(meta.badge)}</span>
-                <span class="hh-pinned-resume-meta">${escapeHtml(savedLessonBadge)}</span>
+          <div class="hh-pinned-card ${thumbUrl ? 'has-thumb' : ''}" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">
+            ${thumbHtml}
+            <div class="hh-pinned-card-body">
+              <div>
+                <div class="hh-pinned-card-top">
+                  <span class="hh-pinned-stage-tag">${escapeHtml(meta.badge)}</span>
+                  <span class="hh-pinned-resume-meta">${escapeHtml(savedLessonBadge)}</span>
+                </div>
+                <h4 class="hh-pinned-card-name">${escapeHtml(meta.title)}</h4>
               </div>
-              <h4 class="hh-pinned-card-name">${escapeHtml(meta.title)}</h4>
-            </div>
-            <div class="hh-pinned-card-footer">
-              <button
-                type="button"
-                class="hh-offline-pill ${isOfflineReady ? 'is-saved' : ''}"
-                onclick="event.stopPropagation(); window.hhSaveUnitOffline && window.hhSaveUnitOffline('${escapeHtml(uId)}', this)"
-                title="Save lessons, quizzes &amp; exam trainer for offline study"
-              >
-                <i class="fa-solid ${isOfflineReady ? 'fa-check' : 'fa-download'}"></i>
-                <span>${isOfflineReady ? 'Saved Offline' : 'Save Offline'}</span>
-              </button>
-              <span class="hh-pinned-open-lbl">
-                <span>Open</span>
-                <i class="fa-solid fa-arrow-right" style="font-size: 0.66rem;"></i>
-              </span>
+              <div class="hh-pinned-card-footer">
+                <button
+                  type="button"
+                  class="hh-offline-pill ${isOfflineReady ? 'is-saved' : ''}"
+                  onclick="event.stopPropagation(); window.hhSaveUnitOffline && window.hhSaveUnitOffline('${escapeHtml(uId)}', this)"
+                  title="Save lessons, quizzes &amp; exam trainer for offline study"
+                >
+                  <i class="fa-solid ${isOfflineReady ? 'fa-check' : 'fa-download'}"></i>
+                  <span>${isOfflineReady ? 'Saved Offline' : 'Save Offline'}</span>
+                </button>
+                <span class="hh-pinned-open-lbl">
+                  <span>Open</span>
+                  <i class="fa-solid fa-arrow-right" style="font-size: 0.66rem;"></i>
+                </span>
+              </div>
             </div>
           </div>
         `;
