@@ -10,11 +10,13 @@
 
 import './catch_the_ai_modal.css';
 import { getAssetUrl } from './engine/assets.js';
+import { shareResearchLabCase } from './engine/share_utils.js';
 
 let casesDataPromise = null;
 const unitDataCache = new Map();
 let dialogEl = null;
 let lightDismissFallbackBound = false;
+let activeRestoreContext = null;
 
 const STORAGE_PREFIX = 'hh_cai_completed_v1_';
 
@@ -193,9 +195,51 @@ function getOrCreateDialog() {
 
   dlg.addEventListener('close', () => {
     dlg.returnValue = '';
+    const ctx = activeRestoreContext;
+    activeRestoreContext = null;
+    if (!ctx) return;
+
+    if (ctx.prevTitle) {
+      document.title = ctx.prevTitle;
+    }
+
+    const pushed = Boolean(window.__hhResearchLabPushedHistory);
+    window.__hhResearchLabPushedHistory = false;
+
+    if (!ctx.fromPopstate) {
+      try {
+        if (pushed && window.history?.back) {
+          window.__hhSuppressPopstateOnce = true;
+          window.history.back();
+        } else if (window.history?.replaceState) {
+          const cleanUrl = new URL(window.location.href);
+          if (cleanUrl.searchParams.has('case')) {
+            cleanUrl.searchParams.delete('case');
+            window.history.replaceState(
+              { ...(window.history.state || {}) },
+              '',
+              cleanUrl.pathname + cleanUrl.search + cleanUrl.hash,
+            );
+          }
+        }
+      } catch (_) {}
+    }
   });
 
   return dlg;
+}
+
+export function closeCatchTheAiModal({ fromPopstate = false } = {}) {
+  const dlg = dialogEl;
+  if (!dlg || !dlg.open) return;
+  if (fromPopstate && activeRestoreContext) {
+    activeRestoreContext.fromPopstate = true;
+  }
+  dlg.close();
+}
+
+if (typeof window !== 'undefined') {
+  window.__hhCloseCatchTheAiModal = closeCatchTheAiModal;
 }
 
 function saveCaseCompletion(caseId, score, total) {
@@ -607,6 +651,10 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       </div>
       <div class="hh-cai-header-actions">
         ${switcherHtml}
+        <button type="button" class="hh-cai-share-btn" data-cai-share title="Copy direct link to this Evidence Audit task" aria-label="Share direct link to this Evidence Audit task">
+          <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+          <span>Share</span>
+        </button>
         <button type="button" class="hh-cai-close-btn" data-cai-close aria-label="Close Research Lab">
           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
@@ -686,6 +734,17 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
 
   // Bind delegated interactions for this render pass
   dlg.onclick = (e) => {
+    const shareBtn = e.target.closest('[data-cai-share]');
+    if (shareBtn) {
+      shareResearchLabCase({
+        lab: 'evidence-audit',
+        caseId: caseObj.id,
+        title: caseObj.title,
+        btnEl: shareBtn,
+      });
+      return;
+    }
+
     const closeBtn = e.target.closest('[data-cai-close]');
     if (closeBtn) {
       dlg.close();
@@ -805,7 +864,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
     selectEl.onchange = () => {
       const nextId = selectEl.value;
       if (nextId && nextId !== caseObj.id) {
-        openCatchTheAiCase(nextId, { unitId: caseObj.unitId });
+        openCatchTheAiCase(nextId, { unitId: caseObj.unitId, replaceHistory: true });
       }
     };
   }
@@ -823,8 +882,17 @@ function scrollToSourceCard(dlg, uid) {
   }
 }
 
-export async function openCatchTheAiCase(caseId, { unitId = '' } = {}) {
+export async function openCatchTheAiCase(
+  caseId,
+  { unitId = '', fromUrlBoot = false, replaceHistory = false } = {},
+) {
   const dlg = getOrCreateDialog();
+  if (!activeRestoreContext) {
+    activeRestoreContext = {
+      prevTitle: typeof document !== 'undefined' ? document.title : '',
+      fromPopstate: false,
+    };
+  }
   dlg.classList.remove('is-solemn');
   dlg.innerHTML = `
     <div class="hh-cai-loading">
@@ -839,18 +907,52 @@ export async function openCatchTheAiCase(caseId, { unitId = '' } = {}) {
   try {
     const db = await loadCasesDatabase();
     const allCases = Array.isArray(db?.cases) ? db.cases : [];
-    const caseObj =
-      allCases.find((c) => c.id === caseId) ||
-      (unitId ? allCases.find((c) => c.unitId === unitId) : null);
+    const requestedId = String(caseId || '').trim();
+    const caseObj = requestedId
+      ? allCases.find((c) => c.id === requestedId)
+      : unitId
+        ? allCases.find((c) => c.unitId === unitId)
+        : null;
 
     if (!caseObj) {
       dlg.innerHTML = `
         <div class="hh-cai-error">
-          <p><strong>Case not found:</strong> ${escHtml(caseId || 'Unknown')}</p>
-          <button type="button" class="hh-cai-btn hh-cai-btn-primary" onclick="this.closest('dialog').close()">Close</button>
+          <p><strong>We couldn't find that exact Evidence Audit task.</strong> Browse all Research Labs below.</p>
+          <button type="button" class="hh-cai-btn hh-cai-btn-primary" onclick="this.closest('dialog').close()">Browse Research Labs</button>
         </div>
       `;
       return;
+    }
+
+    if (typeof document !== 'undefined') {
+      document.title = `${caseObj.title} — Evidence Audit | The History Revision Hub`;
+    }
+
+    if (typeof window !== 'undefined' && window.history) {
+      try {
+        const nextUrl = new URL('/', window.location.origin);
+        nextUrl.searchParams.set('view', 'research-labs');
+        nextUrl.searchParams.set('lab', 'evidence-audit');
+        nextUrl.searchParams.set('case', caseObj.id);
+        const currentUrl = new URL(window.location.href);
+        const alreadySameCase =
+          currentUrl.searchParams.get('view') === 'research-labs' &&
+          currentUrl.searchParams.get('case') === caseObj.id;
+        const historyState = {
+          ...(window.history.state || {}),
+          hhNav: true,
+          hhModal: true,
+          view: 'research-labs',
+          opts: { lab: 'evidence-audit', caseId: caseObj.id },
+        };
+        const nextHref = nextUrl.pathname + nextUrl.search + nextUrl.hash;
+        if (fromUrlBoot || replaceHistory) {
+          window.history.replaceState(historyState, '', nextHref);
+        } else if (!alreadySameCase && typeof window.history.pushState === 'function') {
+          window.history.pushState(historyState, '', nextHref);
+          window.__hhResearchLabPushedHistory = true;
+        }
+      } catch (_) {}
     }
 
     const unitCases = allCases.filter((c) => c.unitId === caseObj.unitId);

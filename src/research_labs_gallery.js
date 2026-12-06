@@ -10,6 +10,7 @@ import './research_labs_gallery.css';
 import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
+import { shareResearchLabCase } from './engine/share_utils.js';
 
 const CAI_STORAGE_PREFIX = 'hh_cai_completed_v1_';
 const HCUT_STORAGE_PREFIX = 'hh_hcut_completed_v1_';
@@ -124,7 +125,25 @@ export async function renderResearchLabsGallery(options = {}) {
     return isUnitAllowedForSchool(c.unitId);
   });
 
-  const initialLab = String(options.lab || '').toLowerCase() === 'historians-cut' ? 'hcut' : 'audit';
+  const urlParams =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+  const requestedLabRaw = String(options.lab || urlParams?.get('lab') || '').trim().toLowerCase();
+  const requestedCaseId = String(
+    options.caseId || options.case || urlParams?.get('case') || '',
+  ).trim();
+
+  const matchedHcut = requestedCaseId ? allHcutCases.find((c) => c.id === requestedCaseId) : null;
+  const matchedAudit = requestedCaseId ? allCases.find((c) => c.id === requestedCaseId) : null;
+
+  const initialLab = matchedHcut
+    ? 'hcut'
+    : matchedAudit
+      ? 'audit'
+      : requestedLabRaw === 'historians-cut' ||
+          requestedLabRaw === 'historians_cut' ||
+          requestedLabRaw === 'hcut'
+        ? 'hcut'
+        : 'audit';
   const filterState = {
     activeLab: initialLab,
     stage: String(options.stage || 'all').toUpperCase() === 'KS3'
@@ -229,15 +248,29 @@ export async function renderResearchLabsGallery(options = {}) {
                       <i class="fa-solid fa-scissors" aria-hidden="true"></i>
                       2 Views · ${sourceCount} Sources
                     </span>
-                    <button
-                      type="button"
-                      class="hh-rlab-launch-btn"
-                      data-rlab-launch-hcut="${escHtml(c.id)}"
-                      data-rlab-unit="${escHtml(c.unitId)}"
-                    >
-                      ${rec ? 'Re-open Cut' : "Launch Historian's Cut"}
-                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                    </button>
+                    <div class="hh-rlab-card-actions">
+                      <button
+                        type="button"
+                        class="hh-rlab-share-btn"
+                        data-icon-only="1"
+                        data-rlab-share-lab="historians-cut"
+                        data-rlab-share-case="${escHtml(c.id)}"
+                        data-rlab-share-title="${escHtml(c.title)}"
+                        title="Copy direct link to this task"
+                        aria-label="Copy direct link to ${escHtml(c.title)}"
+                      >
+                        <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+                      </button>
+                      <button
+                        type="button"
+                        class="hh-rlab-launch-btn"
+                        data-rlab-launch-hcut="${escHtml(c.id)}"
+                        data-rlab-unit="${escHtml(c.unitId)}"
+                      >
+                        ${rec ? 'Re-open Cut' : "Launch Historian's Cut"}
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                      </button>
+                    </div>
                   </div>
                 </article>
               `;
@@ -300,15 +333,29 @@ export async function renderResearchLabsGallery(options = {}) {
                       <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
                       ${claimCount} Claims · ${sourceCount} Sources
                     </span>
-                    <button
-                      type="button"
-                      class="hh-rlab-launch-btn"
-                      data-rlab-launch="${escHtml(c.id)}"
-                      data-rlab-unit="${escHtml(c.unitId)}"
-                    >
-                      ${rec ? 'Audit Again' : 'Launch Lab'}
-                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                    </button>
+                    <div class="hh-rlab-card-actions">
+                      <button
+                        type="button"
+                        class="hh-rlab-share-btn"
+                        data-icon-only="1"
+                        data-rlab-share-lab="evidence-audit"
+                        data-rlab-share-case="${escHtml(c.id)}"
+                        data-rlab-share-title="${escHtml(c.title)}"
+                        title="Copy direct link to this task"
+                        aria-label="Copy direct link to ${escHtml(c.title)}"
+                      >
+                        <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+                      </button>
+                      <button
+                        type="button"
+                        class="hh-rlab-launch-btn"
+                        data-rlab-launch="${escHtml(c.id)}"
+                        data-rlab-unit="${escHtml(c.unitId)}"
+                      >
+                        ${rec ? 'Audit Again' : 'Launch Lab'}
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                      </button>
+                    </div>
                   </div>
                 </article>
               `;
@@ -450,6 +497,25 @@ export async function renderResearchLabsGallery(options = {}) {
           filterState.unitId = 'ALL';
           filterState.stage = 'ALL';
           filterState.query = '';
+          const labSlug = nextLab === 'hcut' ? 'historians-cut' : 'evidence-audit';
+          if (typeof document !== 'undefined') {
+            document.title =
+              nextLab === 'hcut'
+                ? "Research Labs — The Historian's Cut | The History Revision Hub"
+                : 'Research Labs — Evidence Audit | The History Revision Hub';
+          }
+          if (typeof window !== 'undefined' && window.history?.replaceState) {
+            try {
+              const tabUrl = new URL('/', window.location.origin);
+              tabUrl.searchParams.set('view', 'research-labs');
+              tabUrl.searchParams.set('lab', labSlug);
+              window.history.replaceState(
+                { ...(window.history.state || {}), hhNav: true, view: 'research-labs', opts: { lab: labSlug } },
+                '',
+                tabUrl.pathname + tabUrl.search + tabUrl.hash,
+              );
+            } catch (_) {}
+          }
           renderView();
         }
       });
@@ -496,6 +562,17 @@ export async function renderResearchLabsGallery(options = {}) {
       });
     }
 
+    container.querySelectorAll('[data-rlab-share-case]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        shareResearchLabCase({
+          lab: btn.dataset.rlabShareLab || 'evidence-audit',
+          caseId: btn.dataset.rlabShareCase || '',
+          title: btn.dataset.rlabShareTitle || '',
+          btnEl: btn,
+        });
+      });
+    });
+
     container.querySelectorAll('[data-rlab-launch]').forEach((btn) => {
       btn.addEventListener('click', async () => {
         const caseId = btn.dataset.rlabLaunch;
@@ -536,4 +613,28 @@ export async function renderResearchLabsGallery(options = {}) {
   };
 
   renderView();
+
+  if (requestedCaseId) {
+    if (filterState.activeLab === 'hcut') {
+      const { openHistoriansCutCase } = await import('./historians_cut_modal.js');
+      await openHistoriansCutCase(requestedCaseId, {
+        unitId: matchedHcut?.unitId || '',
+        fromUrlBoot: true,
+      });
+      const dlg = document.getElementById('hh-historians-cut-dialog');
+      if (dlg) {
+        dlg.addEventListener('close', () => renderView(), { once: true });
+      }
+    } else {
+      const { openCatchTheAiCase } = await import('./catch_the_ai_modal.js');
+      await openCatchTheAiCase(requestedCaseId, {
+        unitId: matchedAudit?.unitId || '',
+        fromUrlBoot: true,
+      });
+      const dlg = document.getElementById('hh-catch-the-ai-dialog');
+      if (dlg) {
+        dlg.addEventListener('close', () => renderView(), { once: true });
+      }
+    }
+  }
 }

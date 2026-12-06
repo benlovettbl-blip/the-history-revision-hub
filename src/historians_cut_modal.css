@@ -138,6 +138,35 @@ dialog.hh-hcut-dialog::backdrop {
   background: rgba(255, 255, 255, 0.26);
 }
 
+.hh-hcut-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-hcut-share-btn:hover,
+.hh-hcut-share-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.26);
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.hh-hcut-share-btn.is-copied {
+  background: rgba(16, 185, 129, 0.25);
+  border-color: rgba(52, 211, 153, 0.85);
+}
+
 /* Toolbar */
 .hh-hcut-toolbar {
   display: flex;
@@ -952,12 +981,16 @@ dialog.hh-hcut-dialog::backdrop {
 
   .hh-hcut-header-actions {
     width: 100%;
+    flex-wrap: nowrap;
+    gap: 6px;
   }
 
   .hh-hcut-case-select {
     font-size: 16px;
     max-width: none;
-    width: 100%;
+    flex: 1;
+    min-width: 0;
+    width: auto;
     padding: 6px 10px;
   }
 

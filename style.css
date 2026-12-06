@@ -10366,6 +10366,12 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
   }
 }
 
+@media (max-width: 1120px) {
+  #btn-copy-class-link .btn-text {
+    display: none;
+  }
+}
+
 @media (max-width: 900px) {
   .header-search-bar {
     min-width: 36px;
@@ -18140,6 +18146,7 @@ blockquote {
 
 .hh-ext-btn-primary,
 .hh-ext-btn-print,
+.hh-ext-btn-share,
 .hh-ext-btn-close {
   font-family: 'Inter', system-ui, sans-serif;
   font-size: 0.85rem;
@@ -18168,15 +18175,23 @@ blockquote {
   transform: translateY(-1px);
 }
 
-.hh-ext-btn-print {
+.hh-ext-btn-print,
+.hh-ext-btn-share {
   background: #ffffff;
   color: #1e293b;
   border: 1.5px solid #cbd5e1;
 }
 
-.hh-ext-btn-print:hover {
+.hh-ext-btn-print:hover,
+.hh-ext-btn-share:hover {
   background: #f1f5f9;
   border-color: #94a3b8;
+}
+
+.hh-ext-btn-share.is-copied {
+  background: #ecfdf5;
+  border-color: #10b981;
+  color: #059669;
 }
 
 .hh-ext-btn-close {

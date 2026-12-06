@@ -1400,6 +1400,30 @@ export function closeAnyOpenMobileModalOrDrawer() {
     return { closed: true, hadHistoryEntry };
   }
 
+  // 0b. Research Labs: Evidence Audit <dialog>
+  const caiDialog = document.getElementById('hh-catch-the-ai-dialog');
+  if (caiDialog && caiDialog.open) {
+    const hadHistoryEntry = Boolean(window.__hhResearchLabPushedHistory);
+    if (typeof window.__hhCloseCatchTheAiModal === 'function') {
+      window.__hhCloseCatchTheAiModal({ fromPopstate: true });
+    } else {
+      caiDialog.close();
+    }
+    return { closed: true, hadHistoryEntry };
+  }
+
+  // 0c. Research Labs: The Historian's Cut <dialog>
+  const hcutDialog = document.getElementById('hh-historians-cut-dialog');
+  if (hcutDialog && hcutDialog.open) {
+    const hadHistoryEntry = Boolean(window.__hhResearchLabPushedHistory);
+    if (typeof window.__hhCloseHistoriansCutModal === 'function') {
+      window.__hhCloseHistoriansCutModal({ fromPopstate: true });
+    } else {
+      hcutDialog.close();
+    }
+    return { closed: true, hadHistoryEntry };
+  }
+
   // 1. Pin Units or Backup Modal
   const pinModal = document.getElementById('hh-pin-units-modal');
   if (pinModal) {

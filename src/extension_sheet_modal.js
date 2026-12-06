@@ -11,6 +11,7 @@
  */
 
 import { getAssetUrl } from './engine/assets.js';
+import { shareCurrentPage } from './engine/share_utils.js';
 import { isExtensionBlockedContext, isKs2ExtensionEntry } from './extension_registry.js';
 import {
   WAVE2_FORMATS,
@@ -1062,6 +1063,10 @@ export function renderExtensionSheetDialogHTML(data) {
           <span class="hh-ext-time-pill"><i class="fa-regular fa-clock" aria-hidden="true"></i> ${mins}-min read</span>
         </div>
         <div class="hh-ext-topbar-actions">
+          <button type="button" class="hh-ext-btn-share" data-ext-share="1" title="Copy direct link to this extension sheet" aria-label="Share direct link to this extension sheet">
+            <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+            <span>Share</span>
+          </button>
           <button type="button" class="hh-ext-btn-print" data-ext-print="${slug}">
             <i class="fa-solid fa-print" aria-hidden="true"></i>
             <span>Print A4 Sheet</span>
@@ -2385,6 +2390,12 @@ export async function openExtensionSheetModal(slug, options = {}) {
     dialog.querySelectorAll('[data-ext-print]').forEach((btn) => {
       btn.addEventListener('click', () => {
         printExtensionSheetBySlug(data.slug, { unitId: data.unitId });
+      });
+    });
+
+    dialog.querySelectorAll('[data-ext-share]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        shareCurrentPage(btn, { includeStaffSeed: false });
       });
     });
 

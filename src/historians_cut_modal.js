@@ -9,11 +9,13 @@
 
 import './historians_cut_modal.css';
 import { getAssetUrl } from './engine/assets.js';
+import { shareResearchLabCase } from './engine/share_utils.js';
 
 let casesDataPromise = null;
 const unitDataCache = new Map();
 let dialogEl = null;
 let lightDismissFallbackBound = false;
+let activeRestoreContext = null;
 
 const STORAGE_PREFIX = 'hh_hcut_completed_v1_';
 
@@ -174,9 +176,51 @@ function getOrCreateDialog() {
 
   dlg.addEventListener('close', () => {
     dlg.returnValue = '';
+    const ctx = activeRestoreContext;
+    activeRestoreContext = null;
+    if (!ctx) return;
+
+    if (ctx.prevTitle) {
+      document.title = ctx.prevTitle;
+    }
+
+    const pushed = Boolean(window.__hhResearchLabPushedHistory);
+    window.__hhResearchLabPushedHistory = false;
+
+    if (!ctx.fromPopstate) {
+      try {
+        if (pushed && window.history?.back) {
+          window.__hhSuppressPopstateOnce = true;
+          window.history.back();
+        } else if (window.history?.replaceState) {
+          const cleanUrl = new URL(window.location.href);
+          if (cleanUrl.searchParams.has('case')) {
+            cleanUrl.searchParams.delete('case');
+            window.history.replaceState(
+              { ...(window.history.state || {}) },
+              '',
+              cleanUrl.pathname + cleanUrl.search + cleanUrl.hash,
+            );
+          }
+        }
+      } catch (_) {}
+    }
   });
 
   return dlg;
+}
+
+export function closeHistoriansCutModal({ fromPopstate = false } = {}) {
+  const dlg = dialogEl;
+  if (!dlg || !dlg.open) return;
+  if (fromPopstate && activeRestoreContext) {
+    activeRestoreContext.fromPopstate = true;
+  }
+  dlg.close();
+}
+
+if (typeof window !== 'undefined') {
+  window.__hhCloseHistoriansCutModal = closeHistoriansCutModal;
 }
 
 function saveCaseCompletion(caseId, score, total) {
@@ -531,6 +575,10 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
       </div>
       <div class="hh-hcut-header-actions">
         ${switcherHtml}
+        <button type="button" class="hh-hcut-share-btn" data-hcut-share title="Copy direct link to this Historian's Cut task" aria-label="Share direct link to this Historian's Cut task">
+          <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+          <span>Share</span>
+        </button>
         <button type="button" class="hh-hcut-close-btn" data-hcut-close aria-label="Close The Historian's Cut">
           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
@@ -664,6 +712,17 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
   `;
 
   dlg.onclick = (e) => {
+    const shareBtn = e.target.closest('[data-hcut-share]');
+    if (shareBtn) {
+      shareResearchLabCase({
+        lab: 'historians-cut',
+        caseId: caseObj.id,
+        title: caseObj.title,
+        btnEl: shareBtn,
+      });
+      return;
+    }
+
     if (e.target.closest('[data-hcut-close]')) {
       dlg.close();
       return;
@@ -768,7 +827,7 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
     selectEl.onchange = () => {
       const nextId = selectEl.value;
       if (nextId && nextId !== caseObj.id) {
-        openHistoriansCutCase(nextId);
+        openHistoriansCutCase(nextId, { replaceHistory: true });
       }
     };
   }
@@ -779,8 +838,17 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
   if (nextSources && prevSourcesScroll > 0) nextSources.scrollTop = prevSourcesScroll;
 }
 
-export async function openHistoriansCutCase(caseId, { unitId = '' } = {}) {
+export async function openHistoriansCutCase(
+  caseId,
+  { unitId = '', fromUrlBoot = false, replaceHistory = false } = {},
+) {
   const dlg = getOrCreateDialog();
+  if (!activeRestoreContext) {
+    activeRestoreContext = {
+      prevTitle: typeof document !== 'undefined' ? document.title : '',
+      fromPopstate: false,
+    };
+  }
   dlg.classList.remove('is-solemn');
   dlg.innerHTML = `
     <div class="hh-hcut-loading">
@@ -795,19 +863,52 @@ export async function openHistoriansCutCase(caseId, { unitId = '' } = {}) {
   try {
     const db = await loadCasesDatabase();
     const allCases = Array.isArray(db?.cases) ? db.cases : [];
-    const caseObj =
-      allCases.find((c) => c.id === caseId) ||
-      (unitId ? allCases.find((c) => c.unitId === unitId) : null) ||
-      allCases[0];
+    const requestedId = String(caseId || '').trim();
+    const caseObj = requestedId
+      ? allCases.find((c) => c.id === requestedId)
+      : unitId
+        ? allCases.find((c) => c.unitId === unitId)
+        : allCases[0];
 
     if (!caseObj) {
       dlg.innerHTML = `
         <div class="hh-hcut-error">
-          <p><strong>Investigation not found:</strong> ${escHtml(caseId || 'Unknown')}</p>
-          <button type="button" class="hh-hcut-btn hh-hcut-btn-primary" onclick="this.closest('dialog').close()">Close</button>
+          <p><strong>We couldn't find that exact Historian's Cut task.</strong> Browse all Research Labs below.</p>
+          <button type="button" class="hh-hcut-btn hh-hcut-btn-primary" onclick="this.closest('dialog').close()">Browse Research Labs</button>
         </div>
       `;
       return;
+    }
+
+    if (typeof document !== 'undefined') {
+      document.title = `${caseObj.title} — The Historian's Cut | The History Revision Hub`;
+    }
+
+    if (typeof window !== 'undefined' && window.history) {
+      try {
+        const nextUrl = new URL('/', window.location.origin);
+        nextUrl.searchParams.set('view', 'research-labs');
+        nextUrl.searchParams.set('lab', 'historians-cut');
+        nextUrl.searchParams.set('case', caseObj.id);
+        const currentUrl = new URL(window.location.href);
+        const alreadySameCase =
+          currentUrl.searchParams.get('view') === 'research-labs' &&
+          currentUrl.searchParams.get('case') === caseObj.id;
+        const historyState = {
+          ...(window.history.state || {}),
+          hhNav: true,
+          hhModal: true,
+          view: 'research-labs',
+          opts: { lab: 'historians-cut', caseId: caseObj.id },
+        };
+        const nextHref = nextUrl.pathname + nextUrl.search + nextUrl.hash;
+        if (fromUrlBoot || replaceHistory) {
+          window.history.replaceState(historyState, '', nextHref);
+        } else if (!alreadySameCase && typeof window.history.pushState === 'function') {
+          window.history.pushState(historyState, '', nextHref);
+          window.__hhResearchLabPushedHistory = true;
+        }
+      } catch (_) {}
     }
 
     const resolvedSources = await resolveCaseSources(caseObj);

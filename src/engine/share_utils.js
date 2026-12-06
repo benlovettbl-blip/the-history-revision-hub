@@ -77,19 +77,94 @@ export function buildPublicShareUrl({
   return urlObj.toString();
 }
 
+export function normalizeResearchLabSlug(rawLab = '') {
+  const s = String(rawLab || '').trim().toLowerCase();
+  return s === 'hcut' || s === 'historians-cut' || s === 'historians_cut'
+    ? 'historians-cut'
+    : 'evidence-audit';
+}
+
+export function buildResearchLabShareUrl(lab = 'evidence-audit', caseId = '') {
+  const isLocal =
+    typeof window !== 'undefined' &&
+    (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+  const origin = isLocal ? window.location.origin : SITE_ORIGIN;
+  const normLab = normalizeResearchLabSlug(lab);
+  const urlObj = new URL('/', origin);
+  urlObj.searchParams.set('view', 'research-labs');
+  urlObj.searchParams.set('lab', normLab);
+  if (caseId) {
+    urlObj.searchParams.set('case', String(caseId));
+  }
+  return urlObj.toString();
+}
+
+export function buildCurrentPageShareUrl({ includeStaffSeed = false } = {}) {
+  if (typeof window === 'undefined') return SITE_ORIGIN;
+  const current = new URL(window.location.href);
+  const isLocal = current.hostname === 'localhost' || current.hostname === '127.0.0.1';
+  const baseOrigin = includeStaffSeed
+    ? isLocal
+      ? SITE_ORIGIN
+      : current.origin
+    : isLocal
+      ? current.origin
+      : SITE_ORIGIN;
+  const shareUrl = new URL(current.pathname + current.search + current.hash, baseOrigin);
+  if (includeStaffSeed) {
+    ['preview', 'staff', 'passkey', '_v'].forEach((p) => shareUrl.searchParams.delete(p));
+    if (typeof window.getStaffPupilSeedToken === 'function') {
+      shareUrl.searchParams.set('s', window.getStaffPupilSeedToken());
+    }
+  } else {
+    ['s', 'access', 'staff', 'teacher', 'passkey', 'preview', 'portal', '_v'].forEach((p) =>
+      shareUrl.searchParams.delete(p),
+    );
+  }
+  return shareUrl.toString();
+}
+
 export function showShareToast(message) {
   if (typeof document === 'undefined') return;
+  const supportsPopover =
+    typeof HTMLElement !== 'undefined' && 'showPopover' in HTMLElement.prototype;
   let toast = document.getElementById('hh-share-toast');
   if (!toast) {
     toast = document.createElement('div');
     toast.id = 'hh-share-toast';
     toast.setAttribute('role', 'status');
     toast.setAttribute('aria-live', 'polite');
+    if (supportsPopover) {
+      toast.setAttribute('popover', 'manual');
+    }
     toast.style.cssText =
-      'position:fixed;bottom:22px;right:22px;z-index:99999;background:#0f172a;color:#f8fafc;border:1.5px solid #10b981;border-radius:10px;padding:11px 16px;font-family:Inter,system-ui,sans-serif;font-size:0.86rem;font-weight:700;box-shadow:0 12px 28px rgba(15,23,42,0.38);display:flex;align-items:center;gap:9px;max-width:min(420px,calc(100vw - 32px));transform:translateY(14px);opacity:0;transition:opacity 0.2s ease,transform 0.2s ease;pointer-events:none;';
-    document.body.appendChild(toast);
+      'position:fixed;inset:auto 22px 22px auto;margin:0;z-index:99999;background:#0f172a;color:#f8fafc;border:1.5px solid #10b981;border-radius:10px;padding:11px 16px;font-family:Inter,system-ui,sans-serif;font-size:0.86rem;font-weight:700;box-shadow:0 12px 28px rgba(15,23,42,0.38);display:flex;align-items:center;gap:9px;max-width:min(420px,calc(100vw - 32px));transform:translateY(14px);opacity:0;transition:opacity 0.2s ease,transform 0.2s ease;pointer-events:none;';
   }
+
+  if (supportsPopover) {
+    if (!toast.parentElement || toast.parentElement !== document.body) {
+      document.body.appendChild(toast);
+    }
+  } else {
+    const openDialog = document.querySelector('dialog[open]');
+    const targetParent = openDialog || document.body;
+    if (toast.parentElement !== targetParent) {
+      targetParent.appendChild(toast);
+    }
+  }
+
   toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#34d399;font-size:1rem;flex-shrink:0;"></i><span>${message}</span>`;
+
+  if (supportsPopover) {
+    try {
+      toast.hidePopover();
+    } catch (_) {}
+    try {
+      toast.showPopover();
+    } catch (_) {}
+  }
+
+  clearTimeout(window.__hhShareToastHidePopoverTimer);
   requestAnimationFrame(() => {
     toast.style.opacity = '1';
     toast.style.transform = 'translateY(0)';
@@ -98,6 +173,13 @@ export function showShareToast(message) {
   window.__hhShareToastTimer = setTimeout(() => {
     toast.style.opacity = '0';
     toast.style.transform = 'translateY(14px)';
+    if (supportsPopover) {
+      window.__hhShareToastHidePopoverTimer = setTimeout(() => {
+        try {
+          toast.hidePopover();
+        } catch (_) {}
+      }, 220);
+    }
   }, 2800);
 }
 
@@ -105,9 +187,14 @@ function flashShareButtonFeedback(btnEl, copiedLabel = 'Copied!') {
   if (!btnEl || btnEl.dataset.flashActive === '1') return;
   btnEl.dataset.flashActive = '1';
   const prevHtml = btnEl.innerHTML;
-  btnEl.innerHTML = `<i class="fa-solid fa-check" style="color:#10b981;"></i> <span>${copiedLabel}</span>`;
+  const isIconOnly = btnEl.dataset.iconOnly === '1' || !btnEl.querySelector('span');
+  btnEl.classList.add('is-copied');
+  btnEl.innerHTML = isIconOnly
+    ? `<i class="fa-solid fa-check" style="color:#10b981;"></i>`
+    : `<i class="fa-solid fa-check" style="color:#10b981;"></i> <span>${copiedLabel}</span>`;
   setTimeout(() => {
     btnEl.innerHTML = prevHtml;
+    btnEl.classList.remove('is-copied');
     delete btnEl.dataset.flashActive;
   }, 1900);
 }
@@ -141,7 +228,7 @@ async function copyTextSafe(text) {
   return copyExecFallback(text);
 }
 
-async function triggerShareOrCopy({ title, text, url, btnEl, toastMsg, copiedBtnLabel }) {
+export async function triggerShareOrCopy({ title, text, url, btnEl, toastMsg, copiedBtnLabel }) {
   const isCoarsePointer =
     typeof window !== 'undefined' &&
     window.matchMedia &&
@@ -163,6 +250,45 @@ async function triggerShareOrCopy({ title, text, url, btnEl, toastMsg, copiedBtn
   return url;
 }
 
+export function shareResearchLabCase({
+  lab = 'evidence-audit',
+  caseId = '',
+  title = '',
+  btnEl = null,
+} = {}) {
+  const normLab = normalizeResearchLabSlug(lab);
+  const labTitle = normLab === 'historians-cut' ? "The Historian's Cut" : 'Evidence Audit';
+  const url = buildResearchLabShareUrl(normLab, caseId);
+  const shareTitle = title
+    ? `${title} — ${labTitle} | The History Revision Hub`
+    : `${labTitle} | The History Revision Hub`;
+  return triggerShareOrCopy({
+    title: shareTitle,
+    text: '',
+    url,
+    btnEl,
+    copiedBtnLabel: 'Copied!',
+    toastMsg:
+      'Direct link to this Research Lab task copied — ready for Google Classroom, Teams, or WhatsApp!',
+  });
+}
+
+export function shareCurrentPage(btnEl = null, { includeStaffSeed = false } = {}) {
+  const url = buildCurrentPageShareUrl({ includeStaffSeed });
+  const title =
+    (typeof document !== 'undefined' && document.title) || 'The History Revision Hub';
+  return triggerShareOrCopy({
+    title,
+    text: '',
+    url,
+    btnEl,
+    copiedBtnLabel: 'Copied!',
+    toastMsg: includeStaffSeed
+      ? 'Direct link copied (includes class pass) — ready for Google Classroom, Teams, or WhatsApp!'
+      : 'Direct link copied — ready for Google Classroom, Teams, or WhatsApp!',
+  });
+}
+
 export function shareHubLesson(btnEl, explicitUnitId = null, explicitLessonIndex = null) {
   const ctx = getActiveLessonContext(explicitUnitId, explicitLessonIndex);
   const url = buildPublicShareUrl({ unitId: ctx.unitId, lessonIndex: ctx.lessonIndex });
@@ -172,7 +298,7 @@ export function shareHubLesson(btnEl, explicitUnitId = null, explicitLessonIndex
     url,
     btnEl,
     copiedBtnLabel: 'Link Copied!',
-    toastMsg: 'Clean lesson link copied — ready to share in WhatsApp, Teams, Classroom or Reddit!',
+    toastMsg: 'Clean lesson link copied — ready for Google Classroom, Teams, or WhatsApp!',
   });
 }
 
@@ -289,6 +415,10 @@ export function initShareUtilsGlobals() {
     window.shareHubExamQuestion = shareHubExamQuestion;
     window.shareHubChallengeScore = shareHubChallengeScore;
     window.runPendingQuestionDeepLink = runPendingQuestionDeepLink;
+    window.shareResearchLabCase = shareResearchLabCase;
+    window.shareCurrentPage = shareCurrentPage;
+    window.buildResearchLabShareUrl = buildResearchLabShareUrl;
+    window.showShareToast = showShareToast;
   }
 }
 
@@ -341,4 +471,8 @@ if (typeof window !== 'undefined') {
   window.shareHubExamQuestion = shareHubExamQuestion;
   window.shareHubChallengeScore = shareHubChallengeScore;
   window.runPendingQuestionDeepLink = runPendingQuestionDeepLink;
+  window.shareResearchLabCase = shareResearchLabCase;
+  window.shareCurrentPage = shareCurrentPage;
+  window.buildResearchLabShareUrl = buildResearchLabShareUrl;
+  window.showShareToast = showShareToast;
 }

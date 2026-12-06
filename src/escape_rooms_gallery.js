@@ -17,6 +17,7 @@ import {
 import { getAssetUrl } from './engine/assets.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
+import { triggerShareOrCopy } from './engine/share_utils.js';
 
 function escHtml(str) {
   return String(str ?? '')
@@ -27,30 +28,6 @@ function escHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
-function showShareToast(message) {
-  if (typeof document === 'undefined') return;
-  let toast = document.getElementById('er-share-toast');
-  if (!toast) {
-    toast = document.createElement('div');
-    toast.id = 'er-share-toast';
-    toast.className = 'er-share-toast';
-    toast.setAttribute('role', 'status');
-    toast.setAttribute('aria-live', 'polite');
-    document.body.appendChild(toast);
-  }
-  toast.innerHTML = message;
-  toast.classList.add('is-visible');
-  clearTimeout(toast._hideTimer);
-  toast._hideTimer = setTimeout(() => {
-    toast.classList.remove('is-visible');
-  }, 3000);
-}
-
-/**
- * Generates a clean, topic-ready share URL for any Escape Room / Mission and copies it to clipboard.
- * Uses /escape-rooms/<slug>/ so sharing works cleanly in Google Classroom, Teams, WhatsApp & X
- * with full archival front-cover OpenGraph previews.
- */
 export function buildEscapeRoomShareUrl(item, unitIdOverride = '') {
   if (!item) return `${window.location.origin}/escape-rooms/`;
   const origin =
@@ -70,48 +47,17 @@ export function buildEscapeRoomShareUrl(item, unitIdOverride = '') {
 
 export async function copyEscapeRoomShareLink(item, unitIdOverride = '', triggerBtn = null) {
   const url = buildEscapeRoomShareUrl(item, unitIdOverride);
-  let copied = false;
-
-  try {
-    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-      await navigator.clipboard.writeText(url);
-      copied = true;
-    }
-  } catch (_) {}
-
-  if (!copied) {
-    try {
-      const ta = document.createElement('textarea');
-      ta.value = url;
-      ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed';
-      ta.style.top = '-9999px';
-      document.body.appendChild(ta);
-      ta.select();
-      copied = document.execCommand('copy');
-      ta.remove();
-    } catch (_) {}
-  }
-
-  if (triggerBtn) {
-    const prevHtml = triggerBtn.dataset.prevHtml || triggerBtn.innerHTML;
-    triggerBtn.dataset.prevHtml = prevHtml;
-    triggerBtn.classList.add('is-copied');
-    triggerBtn.innerHTML = `<i class="fa-solid fa-check"></i> <span>Copied!</span>`;
-    clearTimeout(triggerBtn._resetTimer);
-    triggerBtn._resetTimer = setTimeout(() => {
-      triggerBtn.classList.remove('is-copied');
-      triggerBtn.innerHTML = prevHtml;
-    }, 2000);
-  }
-
-  showShareToast(
-    copied
-      ? `🔗 <strong>Share link copied!</strong> Ready to paste into Google Classroom, Teams or homework: <span class="er-toast-url">${escHtml(url)}</span>`
-      : `🔗 Share link: <span class="er-toast-url">${escHtml(url)}</span>`,
-  );
-
-  return url;
+  const title = item?.title
+    ? `${item.title} — Escape Room | The History Revision Hub`
+    : 'Escape Room | The History Revision Hub';
+  return triggerShareOrCopy({
+    title,
+    text: '',
+    url,
+    btnEl: triggerBtn,
+    copiedBtnLabel: 'Copied!',
+    toastMsg: 'Escape Room link copied — ready for Google Classroom, Teams, or WhatsApp!',
+  });
 }
 
 export function renderEscapeRoomsGallery(options = {}) {

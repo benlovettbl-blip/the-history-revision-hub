@@ -442,6 +442,43 @@
   gap: 5px;
 }
 
+.hh-rlab-card-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.hh-rlab-share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.hh-rlab-share-btn:hover,
+.hh-rlab-share-btn:focus-visible {
+  background: #f1f5f9;
+  border-color: #7c3aed;
+  color: #4c1d95;
+  outline: 2px solid #c4b5fd;
+  outline-offset: 1px;
+}
+
+.hh-rlab-share-btn.is-copied {
+  background: #ecfdf5;
+  border-color: #10b981;
+  color: #059669;
+}
+
 .hh-rlab-launch-btn {
   display: inline-flex;
   align-items: center;

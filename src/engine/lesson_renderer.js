@@ -967,6 +967,9 @@ export function renderLesson(lesson) {
           <button type="button" class="hh-bar-btn hh-bar-da-btn" popovertarget="display-access-popover" title="Display, Font &amp; Typing Mode" aria-label="Display and Access">
             <span style="font-weight: 900; letter-spacing: -0.02em;">Aa</span>
           </button>
+          <button type="button" class="hh-bar-btn hh-bar-share-btn" data-icon-only="1" onclick="window.shareHubLesson && window.shareHubLesson(this, '${unitId}', ${currentIndex})" title="Share or copy direct link to this lesson" aria-label="Share direct link to this lesson">
+            <i class="fa-solid fa-share-nodes" style="color: #059669;"></i>
+          </button>
           <button type="button" class="hh-bar-btn" popovertarget="hh-lesson-resources-popover" title="PDFs, Companions &amp; Share">
             <i class="fa-solid fa-folder-open" style="color: #0284c7;"></i> <span class="hh-bar-lbl-desktop">Resources</span><span class="hh-bar-lbl-mobile">Files</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
           </button>

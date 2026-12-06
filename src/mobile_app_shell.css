@@ -337,7 +337,6 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-teacher-guidance-launcher,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .teacher-only-guidance-drawer,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-cover-modal,
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-copy-class-link,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-fullwidth-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-ks2-worksheet-launcher,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-ks2-workbook-launcher,
@@ -364,6 +363,13 @@
     padding: 0 !important;
     justify-content: center !important;
     position: relative;
+  }
+  #btn-copy-class-link {
+    min-width: 34px !important;
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    justify-content: center !important;
   }
   #btn-display-access .hh-da-desktop-icon,
   #btn-display-access .hh-da-desktop-lbl,

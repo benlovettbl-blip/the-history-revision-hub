@@ -817,6 +817,13 @@ export function initNavigationUI() {
             : popReading && typeof popReading.readingIndex === 'number'
               ? { readingIndex: popReading.readingIndex }
               : {};
+      if (targetView === 'research-labs') {
+        targetOpts.lab = currentUrlParams.get('lab') || targetOpts.lab || '';
+        targetOpts.caseId = currentUrlParams.get('case') || targetOpts.caseId || '';
+        if (targetOpts.caseId) {
+          targetOpts.fromUrlBoot = true;
+        }
+      }
 
       // 3. Enforce hierarchical step-back: Lesson -> Unit Overview -> Home Dashboard
       if (
@@ -1360,7 +1367,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'research-lab' ||
     rawView === 'evidence-audit' ||
     rawView === 'evidence_audit' ||
-    rawView === 'catch-the-ai'
+    rawView === 'catch-the-ai' ||
+    rawView === 'historians-cut' ||
+    rawView === 'historians_cut'
   ) {
     viewName = 'research-labs';
     param = null;
@@ -1895,6 +1904,28 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         url.searchParams.delete('game');
         url.searchParams.delete('arcadeLesson');
       }
+      if (viewName === 'research-labs') {
+        if (options?.lab) {
+          const normLab =
+            String(options.lab).toLowerCase() === 'hcut' ||
+            String(options.lab).toLowerCase() === 'historians-cut' ||
+            String(options.lab).toLowerCase() === 'historians_cut'
+              ? 'historians-cut'
+              : 'evidence-audit';
+          url.searchParams.set('lab', normLab);
+        } else {
+          url.searchParams.delete('lab');
+        }
+        const optCase = String(options?.caseId || options?.case || '').trim();
+        if (optCase) {
+          url.searchParams.set('case', optCase);
+        } else {
+          url.searchParams.delete('case');
+        }
+      } else {
+        url.searchParams.delete('lab');
+        url.searchParams.delete('case');
+      }
       url.searchParams.delete('lesson');
     }
     const safeHistoryOpts = {};
@@ -1903,6 +1934,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       if (options.rawLesson !== undefined) safeHistoryOpts.rawLesson = options.rawLesson;
       if (options.game !== undefined) safeHistoryOpts.game = options.game;
       if (options.lessonScope !== undefined) safeHistoryOpts.lessonScope = options.lessonScope;
+      if (options.lab) safeHistoryOpts.lab = options.lab;
+      if (options.caseId || options.case) safeHistoryOpts.caseId = options.caseId || options.case;
     }
 
     try {

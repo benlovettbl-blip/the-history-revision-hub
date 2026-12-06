@@ -836,17 +836,18 @@
               <span class="btn-text">Join Code</span>
             </button>
 
-            <!-- Staff-Only 1-Click Class Link Copier (auto-attaches silent pupil pass) -->
+            <!-- 1-Click Share Link Button (Desktop Staff preserves class pass; mobile/public shares clean link) -->
             <button
               type="button"
               id="btn-copy-class-link"
-              class="header-tool-btn staff-hidden"
+              class="header-tool-btn"
               onclick="window.copyStaffClassLink && window.copyStaffClassLink(this)"
-              title="Staff Only: Copy pupil homework/Classroom link for this exact page (auto-includes silent pupil pass)"
-              style="display: none; border-color: rgba(16, 185, 129, 0.45); color: #059669;"
+              title="Share or copy direct link to this page"
+              aria-label="Share or copy direct link to this page"
+              style="display: inline-flex; border-color: rgba(16, 185, 129, 0.45); color: #059669;"
             >
-              <i class="fa-solid fa-link"></i>
-              <span class="btn-text" id="copy-class-link-label">Class Link</span>
+              <i class="fa-solid fa-share-nodes"></i>
+              <span class="btn-text" id="copy-class-link-label">Share</span>
             </button>
 
             <!-- Staff Mode toggle retired: open by default on desktop (>= 933px) -->

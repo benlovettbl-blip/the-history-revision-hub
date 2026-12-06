@@ -40,7 +40,7 @@ import {
   isSchoolsPathname,
   getLessonSeoSlugList,
 } from './data/seo_routes.js';
-import { initShareUtilsGlobals } from './engine/share_utils.js';
+import { initShareUtilsGlobals, shareCurrentPage } from './engine/share_utils.js';
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
 import { yieldToMain } from './engine/yield_helper.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
@@ -344,8 +344,11 @@ export function syncStaffUiState() {
   if (headerBtn) headerBtn.style.display = active ? 'inline-flex' : 'none';
   const copyClassBtn = document.getElementById('btn-copy-class-link');
   if (copyClassBtn) {
-    copyClassBtn.style.display = active ? 'inline-flex' : 'none';
-    copyClassBtn.classList.toggle('staff-hidden', !active);
+    copyClassBtn.style.display = 'inline-flex';
+    copyClassBtn.classList.remove('staff-hidden');
+    copyClassBtn.title = active
+      ? 'Copy or share direct link to this page (includes class pass)'
+      : 'Share or copy direct link to this page';
   }
   const sidebarBtn = document.getElementById('nav-cover-generator');
   if (sidebarBtn) sidebarBtn.style.display = active ? 'flex' : 'none';
@@ -509,32 +512,7 @@ function installStaffHistoryUrlAutoSeeder() {
 if (typeof window !== 'undefined') {
   window.getStaffPupilSeedToken = getStaffPupilSeedToken;
   window.copyStaffClassLink = function (btnEl) {
-    try {
-      const u = new URL(window.location.href);
-      const isLocal = u.hostname === 'localhost' || u.hostname === '127.0.0.1';
-      const baseOrigin = isLocal ? 'https://historyrevisionhub.co.uk' : u.origin;
-      const shareUrl = new URL(u.pathname + u.search + u.hash, baseOrigin);
-      shareUrl.searchParams.delete('preview');
-      shareUrl.searchParams.delete('staff');
-      shareUrl.searchParams.delete('passkey');
-      shareUrl.searchParams.set('s', getStaffPupilSeedToken());
-      const finalLink = shareUrl.toString();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(finalLink).then(() => {
-          const lbl = (btnEl && btnEl.querySelector('#copy-class-link-label')) || document.getElementById('copy-class-link-label');
-          if (lbl) {
-            const prev = lbl.textContent;
-            lbl.textContent = 'Copied!';
-            setTimeout(() => {
-              lbl.textContent = prev;
-            }, 1800);
-          }
-        });
-      }
-      return finalLink;
-    } catch (e) {
-      return '';
-    }
+    return shareCurrentPage(btnEl, { includeStaffSeed: isStaffModeActive() });
   };
 }
 
@@ -774,7 +752,9 @@ const bootHistoryHubApp = async () => {
       normView === 'research-lab' ||
       normView === 'evidence-audit' ||
       normView === 'evidence_audit' ||
-      normView === 'catch-the-ai'
+      normView === 'catch-the-ai' ||
+      normView === 'historians-cut' ||
+      normView === 'historians_cut'
     ) {
       normView = 'research-labs';
       normUnit = null;
@@ -1046,6 +1026,18 @@ const bootHistoryHubApp = async () => {
     await switchView('arcade', unit, true, {
       ...(initialArcadeGame ? { game: initialArcadeGame } : {}),
       lessonScope: urlParams.get('arcadeLesson') || 'all',
+    });
+  } else if (view === 'research-labs') {
+    const rawLab =
+      urlParams.get('lab') ||
+      (initialRawView === 'historians-cut' || initialRawView === 'historians_cut'
+        ? 'historians-cut'
+        : '');
+    const rawCase = (urlParams.get('case') || '').trim();
+    await switchView('research-labs', null, true, {
+      lab: rawLab,
+      caseId: rawCase,
+      fromUrlBoot: Boolean(rawCase),
     });
   } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
     await switchView(view, unit, true, { initialTab: 'review' });
