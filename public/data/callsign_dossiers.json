@@ -126,7 +126,7 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/ki_walsingham.jpg",
+    "portrait": "/images/callsigns/the-tudor-spymaster.jpg",
     "fullAudioPath": "/audio/callsigns/the-tudor-spymaster_full.mp3"
   },
   "Alexander Fleming": {
@@ -1273,7 +1273,7 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": "/images/ks3_fbe/fbe_l4_b2_crispus_attucks_boston_massacre_1770.jpg",
+    "portrait": "/images/migrants_britain/cinema/mb_l06_printing_press_1568.png",
     "fullAudioPath": "/audio/callsigns/the-boston-printer_full.mp3"
   },
   "The Parliamentary Clerk": {
@@ -1429,7 +1429,7 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": "/images/ks3_fbe/fbe_l3_b3_blue_mountains_windward_maroons_jamaica.jpg",
+    "portrait": "/images/callsigns/the-blue-mountain-scout.jpg",
     "fullAudioPath": "/audio/callsigns/the-blue-mountain-scout_full.mp3"
   },
   "The Petition Organiser": {
@@ -1639,8 +1639,9 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg",
-    "fullAudioPath": "/audio/callsigns/the-royal-castellan_full.mp3"
+    "portrait": "/images/callsigns/the-royal-castellan.jpg",
+    "fullAudioPath": "/audio/callsigns/the-royal-castellan_full.mp3",
+    "portraitPosition": "38% 35%"
   },
   "The Witan Elder": {
     "slug": "the-witan-elder",
@@ -1925,8 +1926,9 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
-    "fullAudioPath": "/audio/callsigns/the-tower-mason_full.mp3"
+    "portrait": "/images/crime_punishment/cinema/kt1_tower_of_london_royal_ms_1500.jpg",
+    "fullAudioPath": "/audio/callsigns/the-tower-mason_full.mp3",
+    "portraitPosition": "center 22%"
   },
   "The Abbey Illuminator": {
     "slug": "the-abbey-illuminator",
@@ -2003,8 +2005,9 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/anglo_saxon_norman/l03_b4_stamford_bridge_derwent.jpg",
-    "fullAudioPath": "/audio/callsigns/the-stamford-scout_full.mp3"
+    "portrait": "/images/callsigns/the-stamford-scout.jpg",
+    "fullAudioPath": "/audio/callsigns/the-stamford-scout_full.mp3",
+    "portraitPosition": "center center"
   },
   "The Feudal Baron": {
     "slug": "the-feudal-baron",
@@ -2107,7 +2110,7 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg",
+    "portrait": "/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg",
     "fullAudioPath": "/audio/callsigns/the-pevensey-pilot_full.mp3"
   },
   "The Westminster Monk": {
@@ -2211,7 +2214,7 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/anglo_saxon_norman/l05_b4_shrewsbury_castle_march.jpg",
+    "portrait": "/images/callsigns/the-border-warden.jpg",
     "fullAudioPath": "/audio/callsigns/the-border-warden_full.mp3"
   },
   "The Longboat Navigator": {
@@ -2576,7 +2579,7 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/l04_p3_old_oregon_trail_map.jpg",
+    "portrait": "/images/american_west/cinema/cinema_l02_oregon_trail_wagons.png",
     "fullAudioPath": "/audio/callsigns/the-oregon-trail-scout_full.mp3"
   },
   "The Transcontinental Surveyor": {
@@ -2993,7 +2996,8 @@
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
     "portrait": "/images/callsigns/mairi-chisholm.jpg",
-    "fullAudioPath": "/audio/callsigns/mairi-chisholm_full.mp3"
+    "fullAudioPath": "/audio/callsigns/mairi-chisholm_full.mp3",
+    "portraitPosition": "center 25%"
   },
   "Khudadad Khan": {
     "slug": "khudadad-khan",
@@ -3148,8 +3152,9 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": "/images/edexcel_medicine/kt5/med_kt5_l51_banner_menin_road_ypres_1917.jpg",
-    "fullAudioPath": "/audio/callsigns/the-ypres-tunneller_full.mp3"
+    "portrait": "/images/callsigns/the-ypres-tunneller.jpg",
+    "fullAudioPath": "/audio/callsigns/the-ypres-tunneller_full.mp3",
+    "portraitPosition": "center 30%"
   },
   "The Passchendaele Runner": {
     "slug": "the-passchendaele-runner",
@@ -3330,9 +3335,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
-    "fullAudioPath": "/audio/callsigns/the-land-army-ploughwoman_full.mp3",
-    "portraitPosition": "center 35%"
+    "portrait": "/images/callsigns/the-land-army-ploughwoman.jpg",
+    "fullAudioPath": "/audio/callsigns/the-land-army-ploughwoman_full.mp3"
   },
   "The Sopwith Camel Pilot": {
     "slug": "the-sopwith-camel-pilot",
@@ -4060,7 +4064,6 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/callsigns/lady-grace-mildmay.jpg",
     "fullAudioPath": "/audio/callsigns/lady-grace-mildmay_full.mp3"
   },
   "Thomas Sydenham": {
@@ -4581,7 +4584,6 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": "/images/callsigns/willem-kolff.jpg",
     "fullAudioPath": "/audio/callsigns/willem-kolff_full.mp3"
   },
   "Christiaan Barnard": {
@@ -5025,8 +5027,9 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": "/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg",
-    "fullAudioPath": "/audio/callsigns/the-venerable-bede_full.mp3"
+    "portrait": "/images/callsigns/the-venerable-bede.jpg",
+    "fullAudioPath": "/audio/callsigns/the-venerable-bede_full.mp3",
+    "portraitPosition": "center 25%"
   },
   "Alcuin of York": {
     "slug": "alcuin-of-york",
@@ -5782,8 +5785,9 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": "/images/anglo_saxon_norman/l01_b4_wareham_burh_ramparts.jpg",
-    "fullAudioPath": "/audio/callsigns/the-wessex-burh-captain_full.mp3"
+    "portrait": "/images/callsigns/the-wessex-burh-captain.jpg",
+    "fullAudioPath": "/audio/callsigns/the-wessex-burh-captain_full.mp3",
+    "portraitPosition": "32% 35%"
   },
   "The Motte-and-Bailey Builder": {
     "slug": "the-motte-and-bailey-builder",
@@ -5808,7 +5812,7 @@
     "audioVoice": "male_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": "/images/anglo_saxon_norman/l05_src_d_old_sarum_motte_bailey.jpg",
+    "portrait": "/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg",
     "fullAudioPath": "/audio/callsigns/the-motte-and-bailey-builder_full.mp3"
   },
   "The Runnymede Witness": {
@@ -5990,7 +5994,7 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/callsigns/the-cistercian-chronicler.jpg",
+    "portrait": "/images/aqa_norman_england/l12_medieval_scriptorium_monk.jpg",
     "fullAudioPath": "/audio/callsigns/the-cistercian-chronicler_full.mp3"
   },
   "The Guildhall Alderman": {
@@ -6068,7 +6072,7 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg",
+    "portrait": "/images/medieval_england/source_d_becket_pilgrim_badge.jpg",
     "fullAudioPath": "/audio/callsigns/the-canterbury-pilgrim_full.mp3"
   },
   "Queen Elizabeth I": {
@@ -6823,7 +6827,6 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": "/images/callsigns/brilliana-harley.jpg",
     "fullAudioPath": "/audio/callsigns/brilliana-harley_full.mp3"
   },
   "Aphra Behn": {
@@ -7135,8 +7138,9 @@
     "audioVoice": "female_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
-    "fullAudioPath": "/audio/callsigns/the-hampton-court-steward_full.mp3"
+    "portrait": "/images/callsigns/the-hampton-court-steward.jpg",
+    "fullAudioPath": "/audio/callsigns/the-hampton-court-steward_full.mp3",
+    "portraitPosition": "22% 52%"
   },
   "The Globe Stage Manager": {
     "slug": "the-globe-stage-manager",
@@ -7292,7 +7296,8 @@
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
     "portrait": "/images/callsigns/the-putney-debater.jpg",
-    "fullAudioPath": "/audio/callsigns/the-putney-debater_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-putney-debater_full.mp3",
+    "portraitPosition": "center 30%"
   },
   "The Greenwich Astronomer": {
     "slug": "the-greenwich-astronomer",
@@ -8259,8 +8264,9 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": "/images/aqa_health_people/l15_b1_charles_booth_poverty_map.jpg",
-    "fullAudioPath": "/audio/callsigns/charles-booth_full.mp3"
+    "portrait": "/images/callsigns/charles-booth.jpg",
+    "fullAudioPath": "/audio/callsigns/charles-booth_full.mp3",
+    "portraitPosition": "center 28%"
   },
   "William Beveridge": {
     "slug": "william-beveridge",
@@ -8753,7 +8759,7 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": "/images/migrants_britain/q09_huguenot_silver_paul_de_lamerie.jpg",
+    "portrait": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
     "fullAudioPath": "/audio/callsigns/the-huguenot-master-silk-weaver_full.mp3"
   },
   "The Flemish Clothier": {
@@ -9196,9 +9202,9 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+    "portrait": "/images/callsigns/elizabeth-eckford.jpg",
     "fullAudioPath": "/audio/callsigns/elizabeth-eckford_full.mp3",
-    "portraitPosition": "80% 15%"
+    "portraitPosition": "center 32%"
   },
   "Minnijean Brown": {
     "slug": "minnijean-brown",
@@ -10293,7 +10299,6 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": "/images/callsigns/sundiata-keita.jpg",
     "fullAudioPath": "/audio/callsigns/sundiata-keita_full.mp3"
   },
   "Ibn Battuta": {
@@ -11231,7 +11236,8 @@
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
     "portrait": "/images/callsigns/cleisthenes-of-athens.jpg",
-    "fullAudioPath": "/audio/callsigns/cleisthenes-of-athens_full.mp3"
+    "fullAudioPath": "/audio/callsigns/cleisthenes-of-athens_full.mp3",
+    "portraitPosition": "center 82%"
   },
   "Pericles of Athens": {
     "slug": "pericles-of-athens",
@@ -11337,7 +11343,8 @@
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
     "portrait": "/images/callsigns/gorgo-of-sparta.jpg",
-    "fullAudioPath": "/audio/callsigns/gorgo-of-sparta_full.mp3"
+    "fullAudioPath": "/audio/callsigns/gorgo-of-sparta_full.mp3",
+    "portraitPosition": "center 28%"
   },
   "Socrates of Athens": {
     "slug": "socrates-of-athens",
@@ -11598,7 +11605,8 @@
     "unitId": "ocr_foundations_of_rome",
     "unitLabel": "The Foundations of Rome (753–440 BC)",
     "portrait": "/images/callsigns/scipio-africanus.jpg",
-    "fullAudioPath": "/audio/callsigns/scipio-africanus_full.mp3"
+    "fullAudioPath": "/audio/callsigns/scipio-africanus_full.mp3",
+    "portraitPosition": "center 25%"
   },
   "Cornelia Africana": {
     "slug": "cornelia-africana",
@@ -11883,7 +11891,6 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": "/images/callsigns/fatima-al-fihri.jpg",
     "fullAudioPath": "/audio/callsigns/fatima-al-fihri_full.mp3"
   },
   "Mariam al-Asturlabi": {
@@ -12040,8 +12047,9 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_maya_civilisation",
     "unitLabel": "The Ancient Maya (c. 2000 BC–AD 1500)",
-    "portrait": "/units/ks2_maya_civilisation/assets/maya_enthroned_ruler_painted_relief.jpg",
-    "fullAudioPath": "/audio/callsigns/lady-six-sky_full.mp3"
+    "portrait": "/images/callsigns/lady-six-sky.jpg",
+    "fullAudioPath": "/audio/callsigns/lady-six-sky_full.mp3",
+    "portraitPosition": "center 25%"
   },
   "The Vindolanda Scribe": {
     "slug": "the-vindolanda-scribe",
@@ -12092,7 +12100,7 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": "/images/callsigns/the-hadrians-wall-centurion.jpg",
+    "portrait": "/units/ks2_crime_and_punishment/assets/roman_centurion_tombstone_britain.jpg",
     "fullAudioPath": "/audio/callsigns/the-hadrians-wall-centurion_full.mp3"
   },
   "The Athenian Trireme Trierarch": {
@@ -12197,7 +12205,8 @@
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
     "portrait": "/images/callsigns/the-apollo-flight-director.jpg",
-    "fullAudioPath": "/audio/callsigns/the-apollo-flight-director_full.mp3"
+    "fullAudioPath": "/audio/callsigns/the-apollo-flight-director_full.mp3",
+    "portraitPosition": "62% 28%"
   },
   "The Geneva Summit Envoy": {
     "slug": "the-geneva-summit-envoy",

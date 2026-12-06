@@ -71130,13 +71130,13 @@
         },
         {
           "id": "callsign_bill-tutte",
-          "title": "Bill Tutte — Colossus Computer, Bletchley Park - geograph.org.uk - 1590857",
-          "creator": "Ian Petticrew",
-          "date": "2009-10-31",
+          "title": "Bill Tutte — Colossus",
+          "creator": "Unknown author Unknown author",
+          "date": "1943",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Colossus Computer, Bletchley Park - geograph.org.uk - 1590857.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:Colossus_Computer,_Bletchley_Park_-_geograph.org.uk_-_1590857.jpg",
-          "rights_tier": "CC BY-SA 2.0",
+          "catalogue_id": "File:Colossus.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Colossus.jpg",
+          "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/bill-tutte.jpg"
         },
@@ -71151,18 +71151,6 @@
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/booker-t-washington.jpg"
-        },
-        {
-          "id": "callsign_brilliana-harley",
-          "title": "Brilliana Harley — Brampton Bryan castle (geograph 3897894)",
-          "creator": "Peter Evans",
-          "date": "2014-03-22",
-          "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Brampton Bryan castle (geograph 3897894).jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:Brampton_Bryan_castle_(geograph_3897894).jpg",
-          "rights_tier": "CC BY-SA 2.0",
-          "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/brilliana-harley.jpg"
         },
         {
           "id": "callsign_buzz-aldrin",
@@ -71211,6 +71199,18 @@
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/cesar-chavez.jpg"
+        },
+        {
+          "id": "callsign_charles-booth",
+          "title": "Charles Booth — Portrait of Charles Booth, Social Reformer Wellcome M0013547",
+          "creator": "Historical Archive",
+          "date": "Archival",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Portrait of Charles Booth, Social Reformer Wellcome M0013547.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Booth,_Social_Reformer_Wellcome_M0013547.jpg",
+          "rights_tier": "CC BY 4.0",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/charles-booth.jpg"
         },
         {
           "id": "callsign_chief-joseph",
@@ -71382,12 +71382,12 @@
         },
         {
           "id": "callsign_diego-the-circumnavigator",
-          "title": "Diego the Circumnavigator — Nao Victoria",
-          "creator": "Historical Archive",
-          "date": "Taken on 6 June 2005",
+          "title": "Diego the Circumnavigator — Drake’s ship with billowing sails, 1588",
+          "creator": "Anonymous Unknown author",
+          "date": "1588",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Nao Victoria.jpg",
-          "url": "https://commons.wikimedia.org/",
+          "catalogue_id": "File:Drake’s ship with billowing sails, 1588.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Drake%E2%80%99s_ship_with_billowing_sails,_1588.png",
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/diego-the-circumnavigator.jpg"
@@ -71501,6 +71501,18 @@
           "local_file": "/images/callsigns/eleanor-roosevelt.jpg"
         },
         {
+          "id": "callsign_elizabeth-eckford",
+          "title": "Elizabeth Eckford — New York City Mayor Robert Wagner greeting the teenagers who integrated Central High School, Little Rock, Arkansas (cropped)",
+          "creator": "Walter Albertin",
+          "date": "1958",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:New York City Mayor Robert Wagner greeting the teenagers who integrated Central High School, Little Rock, Arkansas (cropped).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_York_City_Mayor_Robert_Wagner_greeting_the_teenagers_who_integrated_Central_High_School,_Little_Rock,_Arkansas_(cropped).jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/elizabeth-eckford.jpg"
+        },
+        {
           "id": "callsign_ella-baker",
           "title": "Ella Baker — Ella J. Baker 1953 Edit (HQ)",
           "creator": "Historical Archive",
@@ -71585,18 +71597,6 @@
           "local_file": "/images/callsigns/fannie-lou-hamer.jpg"
         },
         {
-          "id": "callsign_fatima-al-fihri",
-          "title": "Fatima al-Fihri — The minaret of Al-Qarawiyyin Mosque in Fez",
-          "creator": "RACHID BAYA",
-          "date": "22 October 2025 (according to Exif data)",
-          "archive": "Wikimedia Commons",
-          "catalogue_id": "File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:The_minaret_of_Al-Qarawiyyin_Mosque_in_Fez.jpg",
-          "rights_tier": "CC BY-SA 4.0",
-          "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/fatima-al-fihri.jpg"
-        },
-        {
           "id": "callsign_feargus-o-connor",
           "title": "Feargus O Connor — Feargus Edward O'Connor-crop",
           "creator": "Historical Archive",
@@ -71670,13 +71670,13 @@
         },
         {
           "id": "callsign_gorgo-of-sparta",
-          "title": "Gorgo of Sparta — Bronze warrior Laconian from Sparta 6th century BCE British Museum",
-          "creator": "Mary Harrsch",
-          "date": "6th century BCE",
+          "title": "Gorgo of Sparta — Bronze figure of a running girl, Greek, about 520-500 BC, Found at Prizren, Kosovo, Winning at the ancient Games, British Museum (7667206370)",
+          "creator": "Carole Raddato from FRANKFURT, Germany",
+          "date": "2012-07-05 13:35",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Bronze warrior Laconian from Sparta 6th century BCE British Museum.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:Bronze_warrior_Laconian_from_Sparta_6th_century_BCE_British_Museum.jpg",
-          "rights_tier": "CC BY-SA 4.0",
+          "catalogue_id": "File:Bronze figure of a running girl, Greek, about 520-500 BC, Found at Prizren, Kosovo, Winning at the ancient Games, British Museum (7667206370).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Bronze_figure_of_a_running_girl,_Greek,_about_520-500_BC,_Found_at_Prizren,_Kosovo,_Winning_at_the_ancient_Games,_British_Museum_(7667206370).jpg",
+          "rights_tier": "CC BY-SA 2.0",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/gorgo-of-sparta.jpg"
         },
@@ -72065,18 +72065,6 @@
           "local_file": "/images/callsigns/king-aethelstan.jpg"
         },
         {
-          "id": "callsign_lady-grace-mildmay",
-          "title": "Lady Grace Mildmay — Portrait of Mary Vere, Lady Townshend (c.1611-1669); from 1638, Countess of Westmorland",
-          "creator": "Historical Archive",
-          "date": "17 th century date QS:P571,+1650-00-00T00:00:00Z/7",
-          "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Portrait of Mary Vere, Lady Townshend (c.1611-1669); from 1638, Countess of Westmorland.jpg",
-          "url": "https://commons.wikimedia.org/",
-          "rights_tier": "Public Domain",
-          "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/lady-grace-mildmay.jpg"
-        },
-        {
           "id": "callsign_lady-margaret-beaufort",
           "title": "Lady Margaret Beaufort — Margaret Beaufort Wewyck Portrait",
           "creator": "Historical Archive",
@@ -72087,6 +72075,18 @@
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/lady-margaret-beaufort.jpg"
+        },
+        {
+          "id": "callsign_lady-six-sky",
+          "title": "Lady Six Sky — MA D367 Maya stela 24, Naranjo, Guatemala",
+          "creator": "Unknown author Unknown author",
+          "date": "1914-06-12",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:MA D367 Maya stela 24, Naranjo, Guatemala.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:MA_D367_Maya_stela_24,_Naranjo,_Guatemala.jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/lady-six-sky.jpg"
         },
         {
           "id": "callsign_learie-constantine",
@@ -72138,12 +72138,12 @@
         },
         {
           "id": "callsign_mairi-chisholm",
-          "title": "Mairi Chisholm — Knocker iwn",
-          "creator": "Historical Archive",
-          "date": "1915",
+          "title": "Mairi Chisholm — Mairi Chisholm on 4hp Douglas motorcycle, Q 105931",
+          "creator": "Unknown author Unknown author",
+          "date": "1916",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Knocker iwn.jpg",
-          "url": "https://commons.wikimedia.org/",
+          "catalogue_id": "File:Mairi Chisholm on 4hp Douglas motorcycle, Q 105931.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Mairi_Chisholm_on_4hp_Douglas_motorcycle,_Q_105931.jpg",
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/mairi-chisholm.jpg"
@@ -72606,13 +72606,13 @@
         },
         {
           "id": "callsign_scipio-africanus",
-          "title": "Scipio Africanus — Bust of Sulla (loan from Ny Carlsberg Glyptotek) - Glyptothek - Munich - Germany 2017",
-          "creator": "Historical Archive",
-          "date": "2017-07-22 11:18:32",
+          "title": "Scipio Africanus — Escipión africano",
+          "creator": "Miguel Hermoso Cuesta",
+          "date": "2013-06-16 15:41:29",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Bust of Sulla (loan from Ny Carlsberg Glyptotek) - Glyptothek - Munich - Germany 2017.jpg",
-          "url": "https://commons.wikimedia.org/",
-          "rights_tier": "Public Domain",
+          "catalogue_id": "File:Escipión africano.JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:Escipi%C3%B3n_africano.JPG",
+          "rights_tier": "CC BY-SA 3.0",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/scipio-africanus.jpg"
         },
@@ -72737,18 +72737,6 @@
           "local_file": "/images/callsigns/stephen-langton.jpg"
         },
         {
-          "id": "callsign_sundiata-keita",
-          "title": "Sundiata Keita — MaliDjennéMosquée",
-          "creator": "BluesyPete",
-          "date": "2007-11-26 13:24:38",
-          "archive": "Wikimedia Commons",
-          "catalogue_id": "File:MaliDjennéMosquée.JPG",
-          "url": "https://commons.wikimedia.org/wiki/File:MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
-          "rights_tier": "CC BY-SA 3.0",
-          "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/sundiata-keita.jpg"
-        },
-        {
           "id": "callsign_susan-la-flesche-picotte",
           "title": "Susan La Flesche Picotte — Doctor.susan.la.flesche.picotte",
           "creator": "Historical Archive",
@@ -72798,12 +72786,12 @@
         },
         {
           "id": "callsign_the-apollo-flight-director",
-          "title": "The Apollo Flight Director — NASA Apollo 17 Lunar Roving Vehicle",
-          "creator": "Historical Archive",
-          "date": "12 December 1972",
+          "title": "The Apollo Flight Director — Bill Tindall (left) and Gene Kranz in Mission Control during Apollo 11",
+          "creator": "NASA",
+          "date": "circa 1969 date QS:P,+1969-00-00T00:00:00Z/9,P1480",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
-          "url": "https://commons.wikimedia.org/",
+          "catalogue_id": "File:Bill Tindall (left) and Gene Kranz in Mission Control during Apollo 11.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Bill_Tindall_(left)_and_Gene_Kranz_in_Mission_Control_during_Apollo_11.png",
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-apollo-flight-director.jpg"
@@ -72819,6 +72807,30 @@
           "rights_tier": "Public domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-atlantic-convoy-escort.jpg"
+        },
+        {
+          "id": "callsign_the-blue-mountain-scout",
+          "title": "The Blue Mountain Scout — Trelawney Town, the Chief Residence of the Maroons",
+          "creator": "Unknown author Unknown author",
+          "date": "1801",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Trelawney Town, the Chief Residence of the Maroons.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Trelawney_Town,_the_Chief_Residence_of_the_Maroons.jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-blue-mountain-scout.jpg"
+        },
+        {
+          "id": "callsign_the-border-warden",
+          "title": "The Border Warden — Shrewsbury Castle 01943",
+          "creator": "Thomas Pennant",
+          "date": "2015-12-16 16:43:12",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Shrewsbury Castle 01943.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Shrewsbury_Castle_01943.jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-border-warden.jpg"
         },
         {
           "id": "callsign_the-bryant-and-may-striker",
@@ -72855,18 +72867,6 @@
           "rights_tier": "Public domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-cinque-ports-pilot.jpg"
-        },
-        {
-          "id": "callsign_the-cistercian-chronicler",
-          "title": "The Cistercian Chronicler — Fountains Abbey view crop1 2005-08-27",
-          "creator": "Klaus with K",
-          "date": "2005-08-27",
-          "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Fountains Abbey view crop1 2005-08-27.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:Fountains_Abbey_view_crop1_2005-08-27.jpg",
-          "rights_tier": "CC BY-SA 3.0",
-          "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/the-cistercian-chronicler.jpg"
         },
         {
           "id": "callsign_the-clean-air-campaigner",
@@ -72942,27 +72942,27 @@
         },
         {
           "id": "callsign_the-greenwich-astronomer",
-          "title": "The Greenwich Astronomer — Flamsteed House, Royal Observatory, Greenwich, London, 20260719 0921 4494",
-          "creator": "Jakub Hałun",
-          "date": "2026-07-19 09:21:47",
+          "title": "The Greenwich Astronomer — The Royal Observatory, Greenwich Hill. Engraving. Wellcome V0013356",
+          "creator": "Historical Archive",
+          "date": "Archival",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Flamsteed House, Royal Observatory, Greenwich, London, 20260719 0921 4494.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:Flamsteed_House,_Royal_Observatory,_Greenwich,_London,_20260719_0921_4494.jpg",
+          "catalogue_id": "File:The Royal Observatory, Greenwich Hill. Engraving. Wellcome V0013356.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Royal_Observatory,_Greenwich_Hill._Engraving._Wellcome_V0013356.jpg",
           "rights_tier": "CC BY 4.0",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-greenwich-astronomer.jpg"
         },
         {
-          "id": "callsign_the-hadrians-wall-centurion",
-          "title": "The Hadrians Wall Centurion — Housesteads Roman Fort 2014 16",
-          "creator": "Photograph by Mike Peel ( www.mikepeel.net ).",
-          "date": "2014-05-18",
+          "id": "callsign_the-hampton-court-steward",
+          "title": "The Hampton Court Steward — The history of Hampton Court Palace in Tudor times (1885) (14776599824)",
+          "creator": "Law, Ernest, 1854-1930",
+          "date": "1885",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Housesteads Roman Fort 2014 16.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:Housesteads_Roman_Fort_2014_16.jpg",
-          "rights_tier": "CC BY-SA 4.0",
+          "catalogue_id": "File:The history of Hampton Court Palace in Tudor times (1885) (14776599824).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:The_history_of_Hampton_Court_Palace_in_Tudor_times_(1885)_(14776599824).jpg",
+          "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/the-hadrians-wall-centurion.jpg"
+          "local_file": "/images/callsigns/the-hampton-court-steward.jpg"
         },
         {
           "id": "callsign_the-house-of-wisdom",
@@ -72987,6 +72987,18 @@
           "rights_tier": "Public domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-jutland-signaller.jpg"
+        },
+        {
+          "id": "callsign_the-land-army-ploughwoman",
+          "title": "The Land Army Ploughwoman — The Women's Land Army in Britain, 1915-1918 Q30656",
+          "creator": "Horace Nicholls",
+          "date": "(First World War)",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:The Women's Land Army in Britain, 1915-1918 Q30656.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Women%27s_Land_Army_in_Britain,_1915-1918_Q30656.jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-land-army-ploughwoman.jpg"
         },
         {
           "id": "callsign_the-lindisfarne-illuminator",
@@ -73110,13 +73122,13 @@
         },
         {
           "id": "callsign_the-putney-debater",
-          "title": "The Putney Debater — St Mary's church, Putney - quotation - geograph.org.uk - 3858593",
-          "creator": "Stephen Craven",
-          "date": "2014-02-21",
+          "title": "The Putney Debater — Levellers' Manifest",
+          "creator": "John Lilburne, William Walwyn, Thomas Prince, Richard Overton",
+          "date": "1649",
           "archive": "Wikimedia Commons",
-          "catalogue_id": "File:St Mary's church, Putney - quotation - geograph.org.uk - 3858593.jpg",
-          "url": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_church,_Putney_-_quotation_-_geograph.org.uk_-_3858593.jpg",
-          "rights_tier": "CC BY-SA 2.0",
+          "catalogue_id": "File:Levellers' Manifest.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Levellers%27_Manifest.jpg",
+          "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-putney-debater.jpg"
         },
@@ -73157,6 +73169,18 @@
           "local_file": "/images/callsigns/the-rosetta-hieroglyphist.jpg"
         },
         {
+          "id": "callsign_the-royal-castellan",
+          "title": "The Royal Castellan — Henry Hulsbergh - Dover Castle - B1977.14.13006 - Yale Center for British Art",
+          "creator": "Henry Hulsbergh",
+          "date": "Archival",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Henry Hulsbergh - Dover Castle - B1977.14.13006 - Yale Center for British Art.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Henry_Hulsbergh_-_Dover_Castle_-_B1977.14.13006_-_Yale_Center_for_British_Art.jpg",
+          "rights_tier": "CC0 (Public Domain Dedication)",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-royal-castellan.jpg"
+        },
+        {
           "id": "callsign_the-royal-marshal",
           "title": "The Royal Marshal — French - Box Lid with a Tournament - Walters 71274",
           "creator": "Anonymous ( France ) Unknown author",
@@ -73191,6 +73215,18 @@
           "rights_tier": "Public domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-silk-road-envoy.jpg"
+        },
+        {
+          "id": "callsign_the-stamford-scout",
+          "title": "The Stamford Scout — Bayeux Tapestry Scene 49 (cropped)2",
+          "creator": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne photographique 2017 de la Fabriqu",
+          "date": "2017",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Bayeux Tapestry Scene 49 (cropped)2.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_Scene_49_(cropped)2.png",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-stamford-scout.jpg"
         },
         {
           "id": "callsign_the-suffragette-printer",
@@ -73241,6 +73277,18 @@
           "local_file": "/images/callsigns/the-treaty-negotiator.jpg"
         },
         {
+          "id": "callsign_the-tudor-spymaster",
+          "title": "The Tudor Spymaster — Great Seal of Elizabeth I",
+          "creator": "The National Archives UK",
+          "date": "2009-06-04 11:14",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Great Seal of Elizabeth I.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Great_Seal_of_Elizabeth_I.jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-tudor-spymaster.jpg"
+        },
+        {
           "id": "callsign_the-velvet-revolution-chronicler",
           "title": "The Velvet Revolution Chronicler — 1989 November Prague Velvet Revolution Wenceslas Square night time protest",
           "creator": "RobbieIanMorrison",
@@ -73251,6 +73299,18 @@
           "rights_tier": "CC BY 4.0",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-velvet-revolution-chronicler.jpg"
+        },
+        {
+          "id": "callsign_the-venerable-bede",
+          "title": "The Venerable Bede — BL Yates Thompson MS 26 f.2r (cropped centre)",
+          "creator": "Unknown author Unknown author",
+          "date": "4th quarter of the 12th century",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:BL Yates Thompson MS 26 f.2r (cropped centre).png",
+          "url": "https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.2r_(cropped_centre).png",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-venerable-bede.jpg"
         },
         {
           "id": "callsign_the-vimy-ridge-mapper",
@@ -73277,6 +73337,18 @@
           "local_file": "/images/callsigns/the-vindolanda-scribe.jpg"
         },
         {
+          "id": "callsign_the-wessex-burh-captain",
+          "title": "The Wessex Burh Captain — Harley ms 603 f0057v (cropped)",
+          "creator": "Anonymous Unknown author",
+          "date": "1020-1040 AD",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:Harley ms 603 f0057v (cropped).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Harley_ms_603_f0057v_(cropped).jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-wessex-burh-captain.jpg"
+        },
+        {
           "id": "callsign_the-western-front-sapper",
           "title": "The Western Front Sapper — The New Zealand Engineers Tunnelling Company canteen in Dainville, World War I (21067878933)",
           "creator": "National Library NZ on The Commons",
@@ -73287,6 +73359,18 @@
           "rights_tier": "No restrictions",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/the-western-front-sapper.jpg"
+        },
+        {
+          "id": "callsign_the-ypres-tunneller",
+          "title": "The Ypres Tunneller — The Battle of the Somme, July-november 1916 Q115",
+          "creator": "Royal Engineers No 1 Printing Company",
+          "date": "July 1916",
+          "archive": "Wikimedia Commons",
+          "catalogue_id": "File:The Battle of the Somme, July-november 1916 Q115.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme,_July-november_1916_Q115.jpg",
+          "rights_tier": "Public Domain",
+          "commercial_use_permitted": true,
+          "local_file": "/images/callsigns/the-ypres-tunneller.jpg"
         },
         {
           "id": "callsign_themistocles-of-athens",
@@ -73445,18 +73529,6 @@
           "local_file": "/images/callsigns/wilfred-owen.jpg"
         },
         {
-          "id": "callsign_willem-kolff",
-          "title": "Willem Kolff — Willem Bastiaan Tholen - Dubbelportret Ludwig August Eberhardt Suermondt (1834-1925) en Hendrika Adriana Kolff (1835-1927) - 80242 - Museum Rotterdam",
-          "creator": "Historical Archive",
-          "date": "1910",
-          "archive": "Wikimedia Commons",
-          "catalogue_id": "File:Willem Bastiaan Tholen - Dubbelportret Ludwig August Eberhardt Suermondt (1834-1925) en Hendrika Adriana Kolff (1835-1927) - 80242 - Museum Rotterdam.jpg",
-          "url": "https://commons.wikimedia.org/",
-          "rights_tier": "Public Domain",
-          "commercial_use_permitted": true,
-          "local_file": "/images/callsigns/willem-kolff.jpg"
-        },
-        {
           "id": "callsign_william-caxton",
           "title": "William Caxton — Caxton-Margaret-of-York-Histoires de Troie",
           "creator": "Historical Archive",
@@ -73541,7 +73613,7 @@
           "local_file": "/images/callsigns/zheng-he.jpg"
         }
       ],
-      "total_sources": 217
+      "total_sources": 223
     },
     "aqa_cold_war": {
       "unit_id": "aqa_cold_war",

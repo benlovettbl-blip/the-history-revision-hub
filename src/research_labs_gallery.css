@@ -76,6 +76,121 @@
   color: #ffffff;
 }
 
+/* Lab Switcher Tabs (Evidence Audit vs The Historian's Cut) */
+.hh-rlab-lab-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.hh-rlab-lab-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.hh-rlab-lab-tab:hover {
+  border-color: #6366f1;
+  color: #1e1b4b;
+}
+
+.hh-rlab-lab-tab.is-active {
+  background: #1e1b4b;
+  border-color: #1e1b4b;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(30, 27, 75, 0.18);
+}
+
+.hh-rlab-lab-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+  color: inherit;
+}
+
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hh-rlab-lab-badge.is-pilot {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-pilot {
+  background: #fbbf24;
+  color: #1e1b4b;
+}
+
+.hh-rlab-hcut-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 15px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  color: #3b0764;
+  font-size: 0.85rem;
+  line-height: 1.48;
+}
+
+.hh-rlab-hcut-intro i {
+  margin-top: 3px;
+  color: #6d28d9;
+}
+
+.hh-rlab-hcut-vs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 6px 0 10px;
+}
+
+.hh-rlab-vs-side {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 0.77rem;
+  line-height: 1.35;
+}
+
+.hh-rlab-vs-side.is-a {
+  border-left: 3px solid #4338ca;
+}
+
+.hh-rlab-vs-side.is-b {
+  border-left: 3px solid #b45309;
+}
+
+.hh-rlab-vs-tag {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.hh-rlab-vs-side strong {
+  color: #0f172a;
+}
+
 /* Filter Controls */
 .hh-rlab-controls {
   display: flex;

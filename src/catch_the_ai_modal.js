@@ -151,23 +151,23 @@ function getCitePromptForVerdict(verdict) {
   switch (verdict) {
     case 'accurate':
       return {
-        heading: 'Step 2 · Confirm it:',
-        hint: 'Which source(s) prove this claim is accurate? (Pick 1–2)',
+        heading: "Step 2 · Prove it's supported:",
+        hint: 'Which source(s) back this claim up? (Pick 1–2)',
       };
     case 'fact_slip':
       return {
-        heading: 'Step 2 · Disprove it:',
-        hint: 'Which source(s) show the AI got this fact or date wrong? (Pick 1–2)',
+        heading: "Step 2 · Prove it's contradicted:",
+        hint: 'Which source(s) directly clash with this claim? (Pick 1–2)',
       };
     case 'too_sweeping':
       return {
-        heading: 'Step 2 · Challenge it:',
-        hint: 'Which source(s) show the other side or exception? (Pick 1–2)',
+        heading: "Step 2 · Prove it's overstated:",
+        hint: 'Which source(s) show the exception or the other side? (Pick 1–2)',
       };
     case 'missing_voice':
       return {
-        heading: 'Step 2 · Spot the gap:',
-        hint: 'Which source(s) show only one side or reveal who was left out? (Pick 1–2)',
+        heading: 'Step 2 · Spot the archival gap:',
+        hint: 'Which source(s) show only one elite or official perspective? (Pick 1–2)',
       };
     default:
       return null;
@@ -234,6 +234,8 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
   const tagKeys = ['fact_slip', 'too_sweeping', 'missing_voice'];
 
   let verdictScore = 0;
+  let exactLabelScore = 0;
+  let adjacentFlawCount = 0;
   let citationMatches = 0;
   let totalCitationsPossible = 0;
 
@@ -242,6 +244,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       const chosenVerdict = state.verdicts[s.id] || '';
       const chosenCites = state.citations[s.id] || [];
       const expectedVerdict = s.isFlawed ? s.expectedTag : 'accurate';
+      const acceptedTags = Array.isArray(s.acceptedTags) ? s.acceptedTags : [expectedVerdict];
       const validUids = Array.isArray(s.validSourceUids) ? s.validSourceUids : [];
       if (validUids.length > 0) totalCitationsPossible++;
 
@@ -249,9 +252,15 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       let feedbackHtml = '';
 
       if (state.checked) {
-        const exactMatch = chosenVerdict === expectedVerdict;
+        const exactMatch = acceptedTags.includes(chosenVerdict);
         const spottedFlawWrongTag = s.isFlawed && chosenVerdict && chosenVerdict !== 'accurate' && !exactMatch;
-        if (exactMatch) verdictScore++;
+        if (exactMatch) {
+          verdictScore++;
+          exactLabelScore++;
+        } else if (spottedFlawWrongTag) {
+          verdictScore++;
+          adjacentFlawCount++;
+        }
 
         const hasValidCite = chosenCites.some((u) => validUids.includes(u));
         const hasExtraWrongCite = chosenCites.some((u) => !validUids.includes(u));
@@ -263,9 +272,9 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
         const statusLabel = exactMatch
           ? '✓ Verdict Spot-On'
           : spottedFlawWrongTag
-            ? `~ Flaw Spotted — Best Tag: ${errorTags[expectedVerdict]?.short || expectedVerdict}`
+            ? `✓ Flaw Caught — Sharpest Label: ${errorTags[expectedVerdict]?.short || expectedVerdict}`
             : expectedVerdict === 'accurate'
-              ? '✗ Actually Accurate'
+              ? '✗ Actually Supported by the Archive'
               : `✗ Missed — ${errorTags[expectedVerdict]?.label || expectedVerdict}`;
         const statusCls = exactMatch ? 'ok' : spottedFlawWrongTag ? 'partial' : 'miss';
 
@@ -315,11 +324,12 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       }
 
       const verdictBtns = [
-        { key: 'accurate', label: 'Accurate', icon: 'fa-circle-check' },
+        { key: 'accurate', label: 'Supported', icon: 'fa-circle-check', title: 'Backed up cleanly by the primary sources.' },
         ...tagKeys.map((k) => ({
           key: k,
           label: errorTags[k]?.short || k,
           icon: errorTags[k]?.icon || 'fa-triangle-exclamation',
+          title: errorTags[k]?.desc || '',
         })),
       ]
         .map(
@@ -329,6 +339,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
               data-cai-verdict="${escHtml(opt.key)}"
               data-verdict="${escHtml(opt.key)}"
               data-sentence-id="${escHtml(s.id)}"
+              title="${escHtml(opt.title)}"
               aria-pressed="${chosenVerdict === opt.key ? 'true' : 'false'}"
               ${state.checked ? 'disabled' : ''}>
               <i class="fa-solid ${escHtml(opt.icon)}" aria-hidden="true"></i> ${escHtml(opt.label)}
@@ -397,7 +408,9 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
     summaryHtml = `
       <section class="hh-cai-summary-box" aria-label="Audit Results">
         <p class="hh-cai-summary-score">
-          Audit Complete: ${verdictScore} / ${sentences.length} claims correctly classified${
+          Audit Complete: ${verdictScore} / ${sentences.length} claims accurately judged${
+            adjacentFlawCount > 0 ? ` (${exactLabelScore} exact · ${adjacentFlawCount} flaw caught with adjacent label)` : ''
+          }${
             totalCitationsPossible > 0 ? ` · ${citationMatches} / ${totalCitationsPossible} evidence citations matched` : ''
           }
         </p>
@@ -546,9 +559,23 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
             <i class="fa-solid fa-file-lines" aria-hidden="true"></i> AI-Generated Summary (4 Sentences)
           </h2>
         </div>
-        <p class="hh-cai-intro-note">
-          <strong>How to audit:</strong> <strong>1.</strong> Check each claim against the Evidence Dossier on the right and pick a verdict. <strong>2.</strong> Select 1–2 sources that confirm, disprove, or challenge the AI's claim.
-        </p>
+        <div class="hh-cai-intro-note">
+          <p style="margin:0;">
+            <strong>How to audit:</strong> <strong>1.</strong> Check each claim against the Evidence Dossier and pick a verdict. <strong>2.</strong> Select 1–2 sources that back up your decision.
+          </p>
+          <details class="hh-cai-guide-details">
+            <summary>What do the 4 verdicts mean?</summary>
+            <ul class="hh-cai-guide-list">
+              <li><strong>Supported:</strong> Backed up cleanly by the primary sources.</li>
+              <li><strong>Contradicted:</strong> Directly clashes with a fact, date, person, or event in the sources.</li>
+              <li><strong>Overstated:</strong> Contains a grain of truth, but goes too far (<em>all / only / never</em>) or ignores exceptions.</li>
+              <li><strong>Beyond the Archive:</strong> Claims elite or official records tell the whole story and leaves out missing voices.</li>
+            </ul>
+            <p class="hh-cai-guide-tip">
+              <em>Borderline?</em> Some overstated claims are also partly contradicted — catching the flaw still earns credit, and we’ll show the sharpest historian label.
+            </p>
+          </details>
+        </div>
         <div class="hh-cai-sentence-list">
           ${sentencesHtml}
         </div>

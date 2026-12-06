@@ -1,9 +1,9 @@
 /**
  * Dedicated "Research Labs" Global Hub Gallery
  *
- * Flagship disciplinary investigation studio showcasing "Catch the AI" primary-source
- * claim audits across KS3 and GCSE units, with Key Stage / unit / search filters,
- * live localStorage completion tracking, and extensible architecture for future labs.
+ * Flagship disciplinary investigation studio showcasing:
+ *  - Lab 1: Evidence Audit (AI fact-checking against primary sources)
+ *  - Lab 2: The Historian's Cut (Why historians disagree using the same archive)
  */
 
 import './research_labs_gallery.css';
@@ -11,8 +11,10 @@ import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 
-const STORAGE_PREFIX = 'hh_cai_completed_v1_';
+const CAI_STORAGE_PREFIX = 'hh_cai_completed_v1_';
+const HCUT_STORAGE_PREFIX = 'hh_hcut_completed_v1_';
 let casesCachePromise = null;
+let hcutCachePromise = null;
 
 function escHtml(str) {
   return String(str ?? '')
@@ -23,10 +25,10 @@ function escHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
-function getCompletionRecord(caseId) {
+function getCompletionRecord(caseId, prefix = CAI_STORAGE_PREFIX) {
   try {
     if (typeof localStorage === 'undefined') return null;
-    const raw = localStorage.getItem(`${STORAGE_PREFIX}${caseId}`);
+    const raw = localStorage.getItem(`${prefix}${caseId}`);
     if (!raw) return null;
     const parsed = JSON.parse(raw);
     if (parsed && typeof parsed.score === 'number' && typeof parsed.total === 'number') {
@@ -38,12 +40,32 @@ function getCompletionRecord(caseId) {
 
 async function fetchCasesDb() {
   if (!casesCachePromise) {
-    casesCachePromise = fetch('/data/catch_the_ai_cases.json').then((res) => {
-      if (!res.ok) throw new Error(`HTTP ${res.status} loading Research Labs database`);
-      return res.json();
-    });
+    casesCachePromise = fetch('/data/catch_the_ai_cases.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} loading Evidence Audit database`);
+        return res.json();
+      })
+      .catch((err) => {
+        casesCachePromise = null;
+        throw err;
+      });
   }
   return casesCachePromise;
+}
+
+async function fetchHistoriansCutDb() {
+  if (!hcutCachePromise) {
+    hcutCachePromise = fetch('/data/historians_cut_cases.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} loading Historian's Cut database`);
+        return res.json();
+      })
+      .catch((err) => {
+        hcutCachePromise = null;
+        throw err;
+      });
+  }
+  return hcutCachePromise;
 }
 
 export async function renderResearchLabsGallery(options = {}) {
@@ -67,11 +89,13 @@ export async function renderResearchLabsGallery(options = {}) {
     </section>
   `;
 
-  let db;
-  try {
-    db = await fetchCasesDb();
-  } catch (err) {
-    console.error('[ResearchLabs] Failed to load cases:', err);
+  const [caiResult, hcutResult] = await Promise.allSettled([
+    fetchCasesDb(),
+    fetchHistoriansCutDb(),
+  ]);
+
+  if (caiResult.status === 'rejected' && hcutResult.status === 'rejected') {
+    console.error('[ResearchLabs] Failed to load cases:', caiResult.reason, hcutResult.reason);
     container.innerHTML = `
       <section class="hh-rlab-page">
         <div class="hh-rlab-empty">
@@ -87,12 +111,22 @@ export async function renderResearchLabsGallery(options = {}) {
     return;
   }
 
+  const db = caiResult.status === 'fulfilled' ? caiResult.value : { cases: [] };
+  const hcutDb = hcutResult.status === 'fulfilled' ? hcutResult.value : { cases: [] };
+
   const allCases = (Array.isArray(db?.cases) ? db.cases : []).filter((c) => {
     if (!c || !c.id) return false;
     return isUnitAllowedForSchool(c.unitId);
   });
 
+  const allHcutCases = (Array.isArray(hcutDb?.cases) ? hcutDb.cases : []).filter((c) => {
+    if (!c || !c.id) return false;
+    return isUnitAllowedForSchool(c.unitId);
+  });
+
+  const initialLab = String(options.lab || '').toLowerCase() === 'historians-cut' ? 'hcut' : 'audit';
   const filterState = {
+    activeLab: initialLab,
     stage: String(options.stage || 'all').toUpperCase() === 'KS3'
       ? 'KS3'
       : String(options.stage || 'all').toUpperCase() === 'GCSE'
@@ -103,12 +137,16 @@ export async function renderResearchLabsGallery(options = {}) {
   };
 
   const renderView = () => {
-    const completedCount = allCases.filter((c) => Boolean(getCompletionRecord(c.id))).length;
-    const ks3Count = allCases.filter((c) => String(c.keyStage || '').toUpperCase() === 'KS3').length;
-    const gcseCount = allCases.filter((c) => String(c.keyStage || '').toUpperCase() === 'GCSE').length;
+    const isHcutTab = filterState.activeLab === 'hcut';
+    const auditCompletedCount = allCases.filter((c) => Boolean(getCompletionRecord(c.id, CAI_STORAGE_PREFIX))).length;
+    const hcutCompletedCount = allHcutCases.filter((c) => Boolean(getCompletionRecord(c.id, HCUT_STORAGE_PREFIX))).length;
+
+    const activePool = isHcutTab ? allHcutCases : allCases;
+    const ks3Count = activePool.filter((c) => String(c.keyStage || '').toUpperCase() === 'KS3').length;
+    const gcseCount = activePool.filter((c) => String(c.keyStage || '').toUpperCase() === 'GCSE').length;
 
     // Build unique units list respecting stage filter
-    const stagePool = allCases.filter((c) => {
+    const stagePool = activePool.filter((c) => {
       if (filterState.stage === 'ALL') return true;
       return String(c.keyStage || '').toUpperCase() === filterState.stage;
     });
@@ -133,81 +171,181 @@ export async function renderResearchLabsGallery(options = {}) {
     const filtered = stagePool.filter((c) => {
       if (filterState.unitId !== 'ALL' && c.unitId !== filterState.unitId) return false;
       if (!q) return true;
-      const hay = `${c.title || ''} ${c.unitLabel || ''} ${c.lessonLabel || ''} ${c.examLink || ''}`.toLowerCase();
+      const hay = `${c.title || ''} ${c.unitLabel || ''} ${c.lessonLabel || ''} ${c.examLink || ''} ${c.viewA?.heading || ''} ${c.viewB?.heading || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
-    const cardsHtml = filtered.length
-      ? filtered
-          .map((c) => {
-            const rec = getCompletionRecord(c.id);
-            const isSolemn = Boolean(c.isSolemn);
-            const stageTag = String(c.keyStage || 'KS3').toUpperCase();
-            const claimCount = Array.isArray(c.sentences) ? c.sentences.length : 4;
-            const sourceCount = Array.isArray(c.sourceUids) ? c.sourceUids.length : 5;
-            return `
-              <article class="hh-rlab-card ${isSolemn ? 'is-solemn' : ''} ${rec ? 'is-completed' : ''}">
-                <div class="hh-rlab-card-top">
-                  <div class="hh-rlab-card-badges">
-                    <span class="hh-rlab-stage-pill ${stageTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(stageTag)}</span>
-                    <span class="hh-rlab-unit-pill">${escHtml(c.unitLabel || c.unitId)}</span>
+    const cardsHtml = isHcutTab
+      ? filtered.length
+        ? filtered
+            .map((c) => {
+              const rec = getCompletionRecord(c.id, HCUT_STORAGE_PREFIX);
+              const isSolemn = Boolean(c.isSolemn);
+              const stageTag = String(c.keyStage || 'KS3').toUpperCase();
+              const sourceCount = Array.isArray(c.sourceUids) ? c.sourceUids.length : 5;
+              return `
+                <article class="hh-rlab-card hh-rlab-hcut-card ${isSolemn ? 'is-solemn' : ''} ${rec ? 'is-completed' : ''}">
+                  <div class="hh-rlab-card-top">
+                    <div class="hh-rlab-card-badges">
+                      <span class="hh-rlab-stage-pill ${stageTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(stageTag)}</span>
+                      <span class="hh-rlab-unit-pill">${escHtml(c.unitLabel || c.unitId)}</span>
+                    </div>
+                    ${
+                      rec
+                        ? `<span class="hh-rlab-done-pill" title="Best recorded archive sort score">
+                             <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                             ${rec.score}/${rec.total} Sorted
+                           </span>`
+                        : ''
+                    }
                   </div>
+
+                  <h3 class="hh-rlab-card-title">${escHtml(c.title)}</h3>
+
                   ${
-                    rec
-                      ? `<span class="hh-rlab-done-pill" title="Best recorded audit score">
-                           <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                           ${rec.score}/${rec.total} Audited
-                         </span>`
+                    c.lessonLabel
+                      ? `<p class="hh-rlab-card-lesson">
+                           <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                           ${escHtml(c.lessonLabel)}
+                         </p>`
                       : ''
                   }
-                </div>
 
-                <h3 class="hh-rlab-card-title">${escHtml(c.title)}</h3>
+                  <div class="hh-rlab-hcut-vs">
+                    <div class="hh-rlab-vs-side is-a">
+                      <span class="hh-rlab-vs-tag">View A</span>
+                      <strong>${escHtml(c.viewA?.heading || '')}</strong>
+                    </div>
+                    <div class="hh-rlab-vs-side is-b">
+                      <span class="hh-rlab-vs-tag">View B</span>
+                      <strong>${escHtml(c.viewB?.heading || '')}</strong>
+                    </div>
+                  </div>
 
-                ${
-                  c.lessonLabel
-                    ? `<p class="hh-rlab-card-lesson">
-                         <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-                         ${escHtml(c.lessonLabel)}
-                       </p>`
-                    : ''
-                }
+                  ${c.examLink ? `<p class="hh-rlab-card-link">${escHtml(c.examLink)}</p>` : ''}
 
-                ${
-                  c.examLink
-                    ? `<p class="hh-rlab-card-link">${escHtml(c.examLink)}</p>`
-                    : ''
-                }
+                  <div class="hh-rlab-card-footer">
+                    <span class="hh-rlab-card-meta">
+                      <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+                      2 Views · ${sourceCount} Sources
+                    </span>
+                    <button
+                      type="button"
+                      class="hh-rlab-launch-btn"
+                      data-rlab-launch-hcut="${escHtml(c.id)}"
+                      data-rlab-unit="${escHtml(c.unitId)}"
+                    >
+                      ${rec ? 'Re-open Cut' : "Launch Historian's Cut"}
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </article>
+              `;
+            })
+            .join('')
+        : `
+          <div class="hh-rlab-empty">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <h3>No Historian's Cut cases match your filter</h3>
+            <p>Try clearing your search or switching Key Stage.</p>
+            <button type="button" class="hh-rlab-btn-secondary" data-rlab-clear-filters>
+              Reset Filters
+            </button>
+          </div>
+        `
+      : filtered.length
+        ? filtered
+            .map((c) => {
+              const rec = getCompletionRecord(c.id, CAI_STORAGE_PREFIX);
+              const isSolemn = Boolean(c.isSolemn);
+              const stageTag = String(c.keyStage || 'KS3').toUpperCase();
+              const claimCount = Array.isArray(c.sentences) ? c.sentences.length : 4;
+              const sourceCount = Array.isArray(c.sourceUids) ? c.sourceUids.length : 5;
+              return `
+                <article class="hh-rlab-card ${isSolemn ? 'is-solemn' : ''} ${rec ? 'is-completed' : ''}">
+                  <div class="hh-rlab-card-top">
+                    <div class="hh-rlab-card-badges">
+                      <span class="hh-rlab-stage-pill ${stageTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(stageTag)}</span>
+                      <span class="hh-rlab-unit-pill">${escHtml(c.unitLabel || c.unitId)}</span>
+                    </div>
+                    ${
+                      rec
+                        ? `<span class="hh-rlab-done-pill" title="Best recorded audit score">
+                             <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                             ${rec.score}/${rec.total} Audited
+                           </span>`
+                        : ''
+                    }
+                  </div>
 
-                <div class="hh-rlab-card-footer">
-                  <span class="hh-rlab-card-meta">
-                    <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-                    ${claimCount} Claims · ${sourceCount} Sources
-                  </span>
-                  <button
-                    type="button"
-                    class="hh-rlab-launch-btn"
-                    data-rlab-launch="${escHtml(c.id)}"
-                    data-rlab-unit="${escHtml(c.unitId)}"
-                  >
-                    ${rec ? 'Audit Again' : 'Launch Lab'}
-                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                  </button>
-                </div>
-              </article>
-            `;
-          })
-          .join('')
-      : `
-        <div class="hh-rlab-empty">
-          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-          <h3>No Research Lab cases match your filter</h3>
-          <p>Try clearing your search or switching Key Stage.</p>
-          <button type="button" class="hh-rlab-btn-secondary" data-rlab-clear-filters>
-            Reset Filters
-          </button>
+                  <h3 class="hh-rlab-card-title">${escHtml(c.title)}</h3>
+
+                  ${
+                    c.lessonLabel
+                      ? `<p class="hh-rlab-card-lesson">
+                           <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                           ${escHtml(c.lessonLabel)}
+                         </p>`
+                      : ''
+                  }
+
+                  ${
+                    c.examLink
+                      ? `<p class="hh-rlab-card-link">${escHtml(c.examLink)}</p>`
+                      : ''
+                  }
+
+                  <div class="hh-rlab-card-footer">
+                    <span class="hh-rlab-card-meta">
+                      <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                      ${claimCount} Claims · ${sourceCount} Sources
+                    </span>
+                    <button
+                      type="button"
+                      class="hh-rlab-launch-btn"
+                      data-rlab-launch="${escHtml(c.id)}"
+                      data-rlab-unit="${escHtml(c.unitId)}"
+                    >
+                      ${rec ? 'Audit Again' : 'Launch Lab'}
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </article>
+              `;
+            })
+            .join('')
+        : `
+          <div class="hh-rlab-empty">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <h3>No Research Lab cases match your filter</h3>
+            <p>Try clearing your search or switching Key Stage.</p>
+            <button type="button" class="hh-rlab-btn-secondary" data-rlab-clear-filters>
+              Reset Filters
+            </button>
+          </div>
+        `;
+
+    const heroTitle = isHcutTab ? "The Historian's Cut" : 'Evidence Audit';
+    const heroSubtitle = isHcutTab
+      ? `Reverse-engineer why two historians using the <strong>exact same archive</strong> still write different accounts. Sort what each historian puts front and centre, pinpoint the root of their disagreement, and test your verdict against counter-evidence.`
+      : `Put AI-generated history on trial against primary sources. Cross-check every claim against real archival evidence — decide whether each claim is <strong>Supported</strong>, <strong>Contradicted</strong>, <strong>Overstated</strong>, or <strong>Beyond the Archive</strong>, and cite the exact sources that prove your verdict.`;
+    const heroProgress = isHcutTab
+      ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
+      : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
+
+    const hcutIntroBanner = isHcutTab
+      ? `
+        <div class="hh-rlab-hcut-intro">
+          <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+          <div>
+            <strong>How The Historian's Cut works (3 steps):</strong>
+            1. Assign each primary source to View A, View B, or Both &nbsp;·&nbsp;
+            2. Spot why the two historians disagree (without falling for the "just biased" trap) &nbsp;·&nbsp;
+            3. Pick your verdict and choose the strongest counter-evidence.
+          </div>
         </div>
-      `;
+      `
+      : '';
 
     container.innerHTML = `
       <section class="hh-rlab-page" aria-labelledby="hh-rlab-hero-title">
@@ -220,24 +358,49 @@ export async function renderResearchLabsGallery(options = {}) {
               </span>
               <span class="hh-rlab-progress-badge">
                 <i class="fa-solid fa-award" aria-hidden="true"></i>
-                ${completedCount} / ${allCases.length} Audits Completed
+                ${heroProgress}
               </span>
             </div>
             <h1 id="hh-rlab-hero-title" class="hh-rlab-hero-title">
-              Evidence Audit
+              ${heroTitle}
             </h1>
             <p class="hh-rlab-hero-sub">
-              Put AI-generated history on trial against primary sources. Cross-check every claim against real archival evidence,
-              catch <strong>Fact Slips</strong>, <strong>Too Sweeping</strong> generalisations, and
-              <strong>Missing Voices</strong>, and cite the exact sources that prove your verdict.
+              ${heroSubtitle}
             </p>
           </div>
         </header>
 
+        <div class="hh-rlab-lab-tabs" role="tablist" aria-label="Choose a Research Lab">
+          <button
+            type="button"
+            role="tab"
+            class="hh-rlab-lab-tab ${!isHcutTab ? 'is-active' : ''}"
+            aria-selected="${!isHcutTab}"
+            data-rlab-tab="audit"
+          >
+            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+            <span>Evidence Audit</span>
+            <span class="hh-rlab-lab-badge">${allCases.length}</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="hh-rlab-lab-tab ${isHcutTab ? 'is-active' : ''}"
+            aria-selected="${isHcutTab}"
+            data-rlab-tab="hcut"
+          >
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+            <span>The Historian's Cut</span>
+            <span class="hh-rlab-lab-badge is-pilot">Pilot · ${allHcutCases.length}</span>
+          </button>
+        </div>
+
+        ${hcutIntroBanner}
+
         <div class="hh-rlab-controls" role="region" aria-label="Filter Research Labs">
           <div class="hh-rlab-stage-tabs" role="group" aria-label="Filter by Key Stage">
             <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'ALL' ? 'is-active' : ''}" data-rlab-stage="ALL">
-              All Labs <span class="hh-rlab-count">${allCases.length}</span>
+              All Labs <span class="hh-rlab-count">${activePool.length}</span>
             </button>
             <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'KS3' ? 'is-active' : ''}" data-rlab-stage="KS3">
               KS3 <span class="hh-rlab-count">${ks3Count}</span>
@@ -279,6 +442,19 @@ export async function renderResearchLabsGallery(options = {}) {
     `;
 
     // Bind events
+    container.querySelectorAll('[data-rlab-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextLab = btn.dataset.rlabTab === 'hcut' ? 'hcut' : 'audit';
+        if (nextLab !== filterState.activeLab) {
+          filterState.activeLab = nextLab;
+          filterState.unitId = 'ALL';
+          filterState.stage = 'ALL';
+          filterState.query = '';
+          renderView();
+        }
+      });
+    });
+
     container.querySelectorAll('[data-rlab-stage]').forEach((btn) => {
       btn.addEventListener('click', () => {
         filterState.stage = btn.dataset.rlabStage || 'ALL';
@@ -327,6 +503,25 @@ export async function renderResearchLabsGallery(options = {}) {
         const { openCatchTheAiCase } = await import('./catch_the_ai_modal.js');
         await openCatchTheAiCase(caseId, { unitId });
         const dlg = document.getElementById('hh-catch-the-ai-dialog');
+        if (dlg) {
+          dlg.addEventListener(
+            'close',
+            () => {
+              renderView();
+            },
+            { once: true },
+          );
+        }
+      });
+    });
+
+    container.querySelectorAll('[data-rlab-launch-hcut]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const caseId = btn.dataset.rlabLaunchHcut;
+        const unitId = btn.dataset.rlabUnit || '';
+        const { openHistoriansCutCase } = await import('./historians_cut_modal.js');
+        await openHistoriansCutCase(caseId, { unitId });
+        const dlg = document.getElementById('hh-historians-cut-dialog');
         if (dlg) {
           dlg.addEventListener(
             'close',

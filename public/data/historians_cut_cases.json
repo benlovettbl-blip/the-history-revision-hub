@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "labTitle": "The Historian's Cut",
+    "disagreementReasons": {
+      "different_question": {
+        "label": "Different question asked",
+        "desc": "One historian asks how systems worked over time; the other asks how ordinary people experienced events."
+      },
+      "evidence_priority": {
+        "label": "Different evidence prioritised",
+        "desc": "Each historian puts different types of surviving sources front and centre and leaves others in the drawer."
+      },
+      "elite_vs_ordinary": {
+        "label": "Top-down vs bottom-up lens",
+        "desc": "One focuses on kings, ministers, and elites; the other focuses on mass experience or those on the receiving end."
+      },
+      "timescale_focus": {
+        "label": "Short-term trigger vs long-term pressure",
+        "desc": "One spotlights a sudden political turning point; the other stresses deeper social or economic trends."
+      },
+      "just_biased_trap": {
+        "label": "One historian is just biased or making it up",
+        "desc": "Careful — real historians rarely invent facts; they reach different conclusions by weighting real evidence differently.",
+        "isTrap": true
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "hcut_medieval_william_control",
+      "unitId": "medieval_england",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Medieval England",
+      "lessonIndex": 1,
+      "lessonLabel": "Enquiry 2: Castles, Terror & The Domesday Book (1066–1086)",
+      "title": "Did William Control England Through Law & Order, or Through Terror?",
+      "examLink": "KS3 Interpretations: How Historians Use the Same Archive",
+      "isSolemn": false,
+      "sourceUids": [
+        "medieval_england::1::D",
+        "medieval_england::1::A",
+        "medieval_england::1::B",
+        "medieval_england::1::C",
+        "medieval_england::1::E"
+      ],
+      "viewA": {
+        "label": "Interpretation A · The Traditional View",
+        "heading": "Law, Castles & Royal Administration",
+        "summary": "William secured England chiefly through disciplined organisation and legal authority. By keeping Anglo-Saxon legal customs where useful, building strategic castles to hold key routes, and commissioning the Domesday Book, he built the most efficient royal government in medieval Europe.",
+        "focusTag": "Top-down governance & institutions"
+      },
+      "viewB": {
+        "label": "Interpretation B · The Modern View",
+        "heading": "Terror, Dispossession & Scorched Earth",
+        "summary": "William's grip on England rested primarily on calculated violence, land seizure, and fear. From the deliberate starvation of the Harrying of the North to the systematic transfer of English estates into Norman hands, conquest was enforced through brutal repression rather than consent.",
+        "focusTag": "Human cost & English dispossession"
+      },
+      "sourceAssignments": {
+        "medieval_england::1::D": {
+          "expectedSlot": "view_a",
+          "acceptedSlots": ["view_a", "both"],
+          "note": "Interpretation A puts Great Domesday front and centre as proof of extraordinary royal administration and organised taxation. (Interpretation B would add that this survey also locked in the transfer of English land to Norman lords.)"
+        },
+        "medieval_england::1::A": {
+          "expectedSlot": "both",
+          "acceptedSlots": ["both", "view_a", "view_b"],
+          "note": "A classic contested source! View A highlights Anglo-Saxon jury testimony and legal rules still working in 1086; View B points out the harsh outcome — an Englishwoman's independent land was still handed to Norman baron Robert Malet."
+        },
+        "medieval_england::1::B": {
+          "expectedSlot": "both",
+          "acceptedSlots": ["both", "view_a", "view_b"],
+          "note": "Both historians use Berkhamsted Castle differently: View A treats motte-and-bailey earthworks as strategic defence keeping order along key roads, whereas View B sees them as imposing symbols of military occupation."
+        },
+        "medieval_england::1::C": {
+          "expectedSlot": "view_b",
+          "acceptedSlots": ["view_b"],
+          "note": "Interpretation B spotlights the Peterborough Chronicle because it preserves an English voice directly condemning how William 'caused castles to be built and poor men to be sorely oppressed'."
+        },
+        "medieval_england::1::E": {
+          "expectedSlot": "view_b",
+          "acceptedSlots": ["view_b"],
+          "note": "Orderic Vitalis's devastating account of the Harrying of the North is cornerstone evidence for Interpretation B — and the exact kind of source a purely administrative history leaves in the drawer."
+        }
+      },
+      "expectedReasons": ["evidence_priority", "elite_vs_ordinary"],
+      "disagreementExplanation": "Neither historian is inventing facts. Interpretation A prioritises official royal records like Great Domesday and asks how Norman government worked from the top down; Interpretation B prioritises chronicles of suffering like Peterborough and Orderic Vitalis and asks what conquest felt like for the conquered English.",
+      "counterEvidenceByStance": {
+        "view_a": {
+          "validUids": ["medieval_england::1::C", "medieval_england::1::E"],
+          "prompt": "If you lean toward Law & Administration (View A), which source most challenges your verdict?"
+        },
+        "balanced": {
+          "validUids": ["medieval_england::1::A", "medieval_england::1::B", "medieval_england::1::C", "medieval_england::1::E", "medieval_england::1::D"],
+          "prompt": "If you hold a Balanced Synthesis, which single source best shows BOTH sides — or the sharpest limit of one side?"
+        },
+        "view_b": {
+          "validUids": ["medieval_england::1::D", "medieval_england::1::A"],
+          "prompt": "If you lean toward Terror & Dispossession (View B), which source most complicates your verdict?"
+        }
+      },
+      "modelSynthesis": "Both interpretations capture a real half of William's rule, because violence and administration worked hand in hand. In the short term, terror tactics like the Harrying of the North (Orderic Vitalis) and oppressive castle-building (Peterborough Chronicle) crushed English rebellion; in the longer term, Great Domesday and local legal juries (as in Asa of Yorkshire's plea) turned military conquest into a permanent, taxable Norman state. Judging William solely as an efficient administrator ignores the human devastation that made his authority possible."
+    },
+    {
+      "id": "hcut_weimar_hitler_chancellor_1933",
+      "unitId": "weimar_nazi_germany",
+      "keyStage": "GCSE",
+      "unitLabel": "GCSE Weimar & Nazi Germany",
+      "lessonIndex": 7,
+      "lessonLabel": "KT 2.3–2.4: Growth of Nazi Support & Hitler's Appointment (1929–1933)",
+      "title": "Why Was Hitler Appointed Chancellor in January 1933?",
+      "examLink": "Edexcel Paper 3 (AO4): Explaining & Evaluating Competing Interpretations",
+      "isSolemn": true,
+      "sourceUids": [
+        "weimar_nazi_germany::6::A",
+        "weimar_nazi_germany::6::D",
+        "weimar_nazi_germany::6::E",
+        "weimar_nazi_germany::7::A",
+        "weimar_nazi_germany::7::C"
+      ],
+      "viewA": {
+        "label": "Interpretation 1 · Mass Support & Depression",
+        "heading": "Economic Crisis & Popular Nazi Appeal",
+        "summary": "Hitler became Chancellor primarily because the Great Depression shattered faith in Weimar democracy and drove millions of desperate Germans toward the Nazis. Powerful propaganda, promises of national renewal, and mass middle-class fear of collapse made the NSDAP a political force that could no longer be ignored.",
+        "focusTag": "Bottom-up crisis & voter appeal (1929–1932)"
+      },
+      "viewB": {
+        "label": "Interpretation 2 · Backstairs Intrigue",
+        "heading": "Elite Miscalculation in Berlin",
+        "summary": "Popular votes alone never gave Hitler the Chancellorship — in fact, Nazi support was already declining by November 1932. Hitler took office because conservative elites like Franz von Papen and President Hindenburg fatally miscalculated, believing they could 'box Hitler in' inside a conservative-dominated cabinet.",
+        "focusTag": "Top-down political deals (Nov 1932–Jan 1933)"
+      },
+      "sourceAssignments": {
+        "weimar_nazi_germany::6::A": {
+          "expectedSlot": "view_a",
+          "acceptedSlots": ["view_a"],
+          "note": "Interpretation 1 spotlights the 1930 Berlin Police Report to show how mass unemployment and evictions created the desperation that fuelled extremist votes."
+        },
+        "weimar_nazi_germany::6::D": {
+          "expectedSlot": "view_a",
+          "acceptedSlots": ["view_a"],
+          "note": "The 1932 'Our Last Hope: Hitler' poster sits front and centre in Interpretation 1 as direct evidence of how Nazi propaganda targeted unemployed and disillusioned voters."
+        },
+        "weimar_nazi_germany::6::E": {
+          "expectedSlot": "view_a",
+          "acceptedSlots": ["view_a"],
+          "note": "Melita Maschmann's memoir gives Interpretation 1 crucial bottom-up evidence of why middle-class Berlin families turned away from Weimar democracy in 1931–1932."
+        },
+        "weimar_nazi_germany::7::A": {
+          "expectedSlot": "view_b",
+          "acceptedSlots": ["view_b", "both"],
+          "note": "Interpretation 2 puts the November 1932 election return front and centre because NSDAP seats fell from 230 to 196 (33.1%), proving Hitler had no majority. (Interpretation 1 notes they still remained the single largest party in the Reichstag.)"
+        },
+        "weimar_nazi_germany::7::C": {
+          "expectedSlot": "view_b",
+          "acceptedSlots": ["view_b"],
+          "note": "Franz von Papen's boast that Hitler was 'completely boxed in' is the smoking gun for Interpretation 2 — showing that conservative arrogance, not a Nazi majority, opened the Chancellery door."
+        }
+      },
+      "expectedReasons": ["timescale_focus", "elite_vs_ordinary", "evidence_priority"],
+      "disagreementExplanation": "Both interpretations are grounded in genuine evidence, but they zoom in on different levels and timescales. Interpretation 1 examines the wider social and economic collapse of 1929–1932 using police reports, propaganda, and memoirs; Interpretation 2 zooms in on high-level cabinet politics between November 1932 and January 1933 using election returns and Papen's private boasts.",
+      "counterEvidenceByStance": {
+        "view_a": {
+          "validUids": ["weimar_nazi_germany::7::A", "weimar_nazi_germany::7::C"],
+          "prompt": "If you agree more with Interpretation 1 (Depression & Mass Support), which source most challenges your argument?"
+        },
+        "balanced": {
+          "validUids": ["weimar_nazi_germany::7::A", "weimar_nazi_germany::7::C", "weimar_nazi_germany::6::A"],
+          "prompt": "If you hold a Balanced Synthesis, which source best proves that mass support alone was not enough — or that intrigue needed mass pressure?"
+        },
+        "view_b": {
+          "validUids": ["weimar_nazi_germany::6::A", "weimar_nazi_germany::6::D", "weimar_nazi_germany::6::E"],
+          "prompt": "If you agree more with Interpretation 2 (Backstairs Intrigue), which source shows what elite scheming alone cannot explain?"
+        }
+      },
+      "modelSynthesis": "Interpretation 2 provides the stronger explanation for the exact timing of Hitler's appointment in January 1933, because the November 1932 election return shows Nazi votes falling to 33.1% and Papen's boast proves conservative elites chose to hand Hitler office believing they could control him. However, Interpretation 1 remains essential background: without the Depression's mass unemployment (Berlin Police Report) and effective propaganda drawing in middle-class voters (Maschmann memoir), Hitler would never have led the largest party in the Reichstag or been worth bargaining with in the first place."
+    }
+  ]
+}
