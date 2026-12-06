@@ -5186,15 +5186,18 @@
       "title": "Family, Education, Character and Roman Clientage (69–51 BC) (69–51 BC)",
       "topic": "OCR J198/02 Section C • Macedonian heritage • Upbringing & character (charm, humour, courage) • Client states, foreigners & Egypt in the 60s and 50s BC",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_pharos_coin.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c01_pharos_alexandria_erlach.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
-        "Stage 1 (69 BC): Ptolemaic Family and Origins — Ptolemaic Family and Macedonian Heritage",
-        "Stage 2 (69–51 BC): Royal Education and Character — 9 Tongues",
-        "Stage 3 (Source Portrait): Client States and Nile Grain — Nile Grain",
-        "Outcome (60s–50s BC): Rome in Egypt (59–55 BC) — Roman Clientage and Egypt’s Grain Wealth"
+        "Stage 1 (69–51 BC): Macedonian Heritage — Ptolemy I Dynasty (305 BC)",
+        "Stage 2 (Childhood): Mouseion & Nine Tongues — Plutarch Antony 27",
+        "Stage 3 (Sources): Charm, Humour & Courage — Voice Over Glamour",
+        "Stage 4 (60s BC): Client State & Nile Grain — Wheat & Senatorial Fear",
+        "Stage 5 (59–58 BC): Auletes’ Bribes & Exile — 6,000-Talent Senate Deal",
+        "⚡ Outcome (55 BC): Gabinius Restores Throne — 10,000 Talents & Garrison"
       ]
     },
     {
@@ -5204,15 +5207,18 @@
       "title": "Accession, Civil War with Ptolemy XIII and Sibling Rivalry (51–48 BC) (51–48 BC)",
       "topic": "OCR J198/02 Section C • Death of Ptolemy XII & first years as queen • Civil war with Ptolemy XIII • Relationship with her brothers and Arsinoe",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c02_philae_temple_roberts.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Spring 51 BC): Death of Ptolemy XII and Solo Rule — Auletes’ Will and First Years as Queen",
-        "Stage 2 (50 BC): Gabinian Mutiny and Low Nile — Bibulus’ Sons and the 50 BC Famine",
-        "Stage 3 (49–48 BC): Civil War with Ptolemy XIII — Regents’ Coup and Civil War at Pelusium",
-        "Outcome (51–41 BC): Relationship with Her Brothers — Pompey’s Murder and Caesar in Alexandria"
+        "Stage 1 (Spring 51 BC): Auletes’ Will & Solo Rule — Thea Philopator",
+        "Stage 2 (50 BC): Gabinians & 50 BC Famine — Bibulus’ Murdered Sons",
+        "Stage 3 (49–48 BC): Regents’ Coup & Civil War — Pelusium Stand-Off",
+        "Stage 4 (Sept 48 BC): Murder of Pompey — “Dead Men Do Not Bite”",
+        "Stage 5 (Oct 48 BC): Caesar Seizes the Palace — 17.5m Drachma Debt",
+        "⚡ Outcome (51–41 BC): Brothers & Arsinoe IV — Co-Rule Trap"
       ]
     },
     {
@@ -5222,15 +5228,18 @@
       "title": "Meeting Caesar, Alexandrian War and Caesarion (48–47 BC) (48–47 BC)",
       "topic": "OCR J198/02 Section C • Initial meeting & decision to support her • Personal and political relationship & impact on both Rome and Egypt • Birth of Caesarion",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c03_gerome_cleopatra_caesar.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Oct 48 BC): Meeting Caesar and His Support — Apollodorus and the Linen Bed-Sack",
-        "Stage 2 (48–47 BC): Alexandrian War and Nile Battle — Caesar’s Decision and Outbreak of War",
-        "Stage 3 (Spring 47 BC): Personal and Political Impact — Harbour Fire and Battle of the Nile",
-        "Outcome (Summer 47 BC): Birth of Caesarion (Ptolemy XV) — Co-Rule, Three Legions and Nile Barge"
+        "Stage 1 (Oct 48 BC): Linen Bed-Sack Entry — Plutarch Caesar 49",
+        "Stage 2 (Nov 48 BC): Caesar’s Support & Revolt — 20,000 Besiege 4,000",
+        "Stage 3 (48–47 BC): Harbour Fire & War — Pothinus Executed",
+        "Stage 4 (Spring 47 BC): Victory on the Nile — Ptolemy XIII Drowned",
+        "Stage 5 (Spring 47 BC): Co-Rule & Nile Barge — 3 Legions Left",
+        "⚡ Outcome (Summer 47 BC): Birth of Caesarion — Ptolemy XV Caesarion"
       ]
     },
     {
@@ -5240,15 +5249,18 @@
       "title": "Graeco-Egyptian Persona, Isis Promotion and Archaeology (47–30 BC)",
       "topic": "OCR J198/02 Section C • Graeco-Egyptian public persona & archaeological sources • Promotion of Isis as patron goddess & rationale",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_isis_horus_met.jpg",
+      "thumbUrl": "/images/ocr_ancient/cleo_dendera_turin_cc0.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Cultural Dualism): Graeco-Egyptian Public Persona — Dual Image",
-        "Stage 2 (50/49–39 BC): Stern Hellenistic Coinage Realism — Ascalon Coin",
-        "Stage 3 (47–30 BC): Promoting Isis as Patron Goddess — New Isis",
-        "Outcome (c. 47–44 BC): Cyprus Coin and Dendera Temple — Cyprus and Dendera"
+        "Stage 1 (47–30 BC): Dual Public Persona — Greek & Egyptian Styles",
+        "Stage 2 (c. 50–39 BC): Ascalon Coin Realism — Hooked Nose & Melon Waves",
+        "Stage 3 (From 47 BC): Promoting New Isis — Nea Isis & Aphrodite",
+        "Stage 4 (c. 47–44 BC): Cyprus Bronze Obverse — Mother & Infant Son",
+        "Stage 5 (c. 47–44 BC): Cyprus Reverse Legend — “Of Queen Cleopatra”",
+        "⚡ Outcome (c. 44–35 BC): Dendera Temple Reliefs — Zero Time Gap Evidence"
       ]
     },
     {
@@ -5258,15 +5270,18 @@
       "title": "Domestic Rule, Subjects and Territorial Expansion (47–44 BC)",
       "topic": "OCR J198/02 Section C • Cleopatra’s relationship with her subjects • Expansion of Egyptian territory under Cleopatra",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_edfu_temple.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c04_edfu_portico_roberts.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
-        "Stage 1 (51–30 BC): Cleopatra and Egyptian Subjects — Zero Revolts",
-        "Stage 2 (44–41 BC): Famine Granaries and Co-Rule — Stabilising Greek Alexandria",
-        "Stage 3 (47 & 37 BC): Expansion of Egyptian Territory — Famine Relief and Elevating Caesarion",
-        "Outcome (47–34 BC): Ship-Timber, Balsam and Wealth — Timber and Gold"
+        "Stage 1 (51–30 BC): Zero Native Rebellions — Egyptian Speech & Priests",
+        "Stage 2 (47–44 BC): Stabilising Alexandria — Co-Rule & Mouseion",
+        "Stage 3 (43–41 BC): Famine Granaries & Heir — Wheat Relief Decrees",
+        "Stage 4 (48–47 BC): Recovery of Cyprus — Restored by Caesar",
+        "Stage 5 (37 BC): Antioch Levant Grants — Plutarch Antony 36",
+        "⚡ Outcome (37–31 BC): Timber & Balsam Wealth — 200 Warships & 200t/yr"
       ]
     },
     {
@@ -5276,15 +5291,18 @@
       "title": "Cleopatra’s Visit to Rome and Reception (46–44 BC) (46–44 BC)",
       "topic": "OCR J198/02 Section C • Cleopatra’s visit to Rome and her reception • Suetonius 52, Cassius Dio 43.27 & Cicero Ad Atticum 15.15",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_venus_genetrix.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c06_gerome_death_of_caesar.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (46 BC): Visit to Rome and Senate Treaty — Arrival in Rome and Arsinoe’s Chains",
-        "Stage 2 (46–45 BC): Roman Villa and Venus Statue — Horti Caesaris",
-        "Stage 3 (June 44 BC): Frosty Reception in Cicero — Cicero’s Letter: 'I Detest the Queen'",
-        "Outcome (15 Mar 44 BC): Ides of March and Flight — Dictator for Life and Ides of March"
+        "Stage 1 (46 BC): Triumph & Senate Treaty — Friend & Ally Enrolled",
+        "Stage 2 (46–44 BC): Horti & Venus Genetrix — Gilded Statue Scandal",
+        "Stage 3 (June 44 BC): Cicero: “I Detest the Queen” — Contemporary Letter 15.15",
+        "Stage 4 (Early 44 BC): Dictator for Life — 60 Conspirators Strike",
+        "Stage 5 (March 44 BC): Caesar’s Will & Eid Mar — Octavian Adopted Heir",
+        "⚡ Outcome (April 44 BC): Flight & Mixed Verdict — Ally Treaty Intact"
       ]
     },
     {
@@ -5294,15 +5312,18 @@
       "title": "Mark Antony’s Position and Meeting at Tarsus (44–41 BC) (44–41 BC)",
       "topic": "OCR J198/02 Section C • Mark Antony’s position in Roman politics after Caesar’s death • Cleopatra’s meeting with Mark Antony at Tarsus",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c07_alma_tadema_antony_cleopatra.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (44–42 BC): Antony’s Position After 44 BC — Triumvirate, Philippi and Eastern Command",
-        "Stage 2 (Spring 41 BC): Dionysus at Ephesus and Summons — Ephesus Dionysus and Dellius’ Summons",
-        "Stage 3 (Summer 41 BC): Meeting Mark Antony at Tarsus — Aphrodite Barge on the River Cydnus",
-        "Outcome (41–40 BC): Arsinoe’s Death and Winter Court — Arsinoe’s Execution and Parthian Pact"
+        "Stage 1 (44–42 BC): Triumvirate & Philippi — Eastern Command",
+        "Stage 2 (41 BC): Ephesus & Dellius’ Summons — Dionysus & Tightrope",
+        "Stage 3 (Summer 41 BC): Aphrodite on the Cydnus — Purple Sails & Silver Oars",
+        "Stage 4 (41 BC): Aboard Her Golden Barge — Reversed Host Roles",
+        "Stage 5 (41 BC): Cold Tarsus Bargain — Arsinoe IV Executed",
+        "⚡ Outcome (41–40 BC): Winter & 40 BC Shocks — Inimitable Livers"
       ]
     },
     {
@@ -5312,15 +5333,18 @@
       "title": "Alliance, Eastern Territories and Octavia (40–35 BC) (40–35 BC)",
       "topic": "OCR J198/02 Section C • Development of political and personal relationship between Cleopatra and Mark Antony & significance for both Egypt and Rome",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c08_athens_olympieion_1839.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
-        "Stage 1 (40–37 BC): Brundisium Marriage to Octavia — Brundisium and Marriage to Octavia",
-        "Stage 2 (37 BC): Tarentum and Antioch Reunion — Tarentum and Reunion at Antioch",
-        "Stage 3 (36–35 BC): Parthian Defeat and Leucocome — Parthian Disaster and Leucocome",
-        "Outcome (Spring 35 BC): Impact on Both Egypt and Rome — Dual Impact"
+        "Stage 1 (40 BC): Brundisium & Octavia — 3+ Years Away",
+        "Stage 2 (37 BC): Tarentum & Antioch Pact — 120 Ships vs 0 Troops",
+        "Stage 3 (36 BC): Parthian Snow Disaster — 20,000–30,000 Lost",
+        "Stage 4 (Spring 35 BC): Athens Trap for Octavia — Plutarch Antony 53",
+        "Stage 5 (35–34 BC): Egypt’s Revival vs Rome — Velleius 2.82 Attack",
+        "⚡ Outcome (35 BC): Moral Rift Deepens — Lifeline Turned Trap"
       ]
     },
     {
@@ -5330,15 +5354,18 @@
       "title": "Donations of Alexandria and Breakdown (34–32 BC) (34–32 BC)",
       "topic": "OCR J198/02 Section C • Role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship, including the Donations of Alexandria",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c09_tiepolo_meeting_antony_cleo.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Autumn 34 BC): Armenian Parade and Donations — Armenian Conquest and Alexandrian Parade",
-        "Stage 2 (32 BC Coin): Regina Regum Silver Denarius — The Donations of Alexandria",
-        "Stage 3 (Summer 32 BC): Plancus Defects and Seized Will — Joint Denarius and Divorce of Octavia",
-        "Outcome (Late 32 BC): Role Played by Cleopatra — Plancus’ Defection and Antony’s Will"
+        "Stage 1 (Autumn 34 BC): Armenian Triumph Abroad — Artavasdes in Chains",
+        "Stage 2 (34 BC): Donations of Alexandria — “King of Kings” Threat",
+        "Stage 3 (33–32 BC): 32 BC Silver Denarius — Regina Regum Coin",
+        "Stage 4 (Summer 32 BC): Camp Bribes & Defectors — Plancus & Titius Flee",
+        "Stage 5 (Summer 32 BC): Seized Vestal Will — Alexandria Burial Clause",
+        "⚡ Outcome (Late 32 BC): Cleopatra Framed for War — Catalyst Not Lone Cause"
       ]
     },
     {
@@ -5348,15 +5375,18 @@
       "title": "Causes of War and Preparations for Actium (32–31 BC) (32–31 BC)",
       "topic": "OCR J198/02 Section C • Causes of the war between Octavian and Antony/Cleopatra • Preparations for the battle",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c10_greece_actium_modis.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Late 32 BC): Causes of War on Cleopatra — Oath of Italy and War on Cleopatra",
-        "Stage 2 (Winter 32–31 BC): Preparations for the Battle — 500 vs 250",
-        "Stage 3 (Spring 31 BC): Agrippa Storms Methone and Ports — Divided Command and Sea Strategy",
-        "Outcome (Summer 31 BC): Malaria, Defections and Breakout — Agrippa Captures Methone and Corinth"
+        "Stage 1 (Late 32 BC): Oath & War Declaration — Oath of Italy",
+        "Stage 2 (32–31 BC): 500 Hulls vs 250 Liburnians — Press-Ganged Oarsmen",
+        "Stage 3 (Winter 32–31 BC): Divided Sea Strategy — 19 Legions Sidelined",
+        "Stage 4 (Spring 31 BC): Agrippa Storms Methone — Grain Convoys Cut",
+        "Stage 5 (Summer 31 BC): Malaria & Defections — Amyntas & Dellius Flee",
+        "⚡ Outcome (Aug 31 BC): Canidius’ Rejected Plea — Breakout Selected"
       ]
     },
     {
@@ -5366,15 +5396,18 @@
       "title": "Battle of Actium — Roles, Outcome and Views (31 BC) (2 September 31 BC)",
       "topic": "OCR J198/02 Section C • Key events & roles of Octavian, Agrippa, Mark Antony & Cleopatra • Outcome & reasons in sources • Different views in sources",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c11_castro_battle_of_actium.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
-        "Stage 1 (2 Sept 31 BC): Roles of Octavian, Agrippa, Antony — Burning Hulls and Loading Sails",
-        "Stage 2 (Morning, 2 Sept 31 BC): Centre Gap and Breakout vs Panic — Purple Sails",
-        "Stage 3 (Afternoon, 2 Sept 31 BC): Actium Outcome and Key Reasons — 300 Ships",
-        "Outcome (Sept 31 BC): Different Views of the Battle — 3 Views"
+        "Stage 1 (1 Sept 31 BC): Burning Spare Hulls — Loaded Ocean Sails",
+        "Stage 2 (2 Sept 31 BC): Four Leaders Off Actium — Liburnians Swarm Giants",
+        "Stage 3 (Mid-Afternoon): Agrippa’s Flank & Sails — 60 Ships Break South",
+        "Stage 4 (Sept 31 BC): Outcome & Land Surrender — 5,000 Dead · 300 Ships",
+        "Stage 5 (Competing Views): Plutarch vs Velleius — Breakout vs Panic",
+        "⚡ Outcome (29–19 BC): Virgil’s Shield of Aeneas — Aeneid 8.675–731"
       ]
     },
     {
@@ -5384,15 +5417,18 @@
       "title": "Fall of Alexandria, Suicides and Octavian (31–30 BC) (31–30 BC)",
       "topic": "OCR J198/02 Section C • Impact on Cleopatra’s and Antony’s careers • Mark Antony’s suicide • Method of Cleopatra’s suicide & reasons • Significance of the suicides for Octavian",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
+      "thumbUrl": "/images/ocr_cleopatra/cinema/c12_luna_death_of_cleopatra.jpg",
       "interactiveUrl": "/units/ocr_cleopatra/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
-        "Stage 1 (31–30 BC): Impact on Cleopatra and Antony — Broken Careers and Companions in Death",
-        "Stage 2 (1 Aug 30 BC): Fleet Defection and Antony’s End — Fleet Defection and Antony’s Suicide",
-        "Stage 3 (Aug 30 BC): Method of Cleopatra’s Suicide — Proculeius, Dolabella and Cleopatra’s Suicide",
-        "Outcome (Aug 30–28 BC): Significance of the Suicides — AEGYPTO CAPTA"
+        "Stage 1 (31–30 BC): Allies Defect & Mausoleum — Companions in Death",
+        "Stage 2 (1 Aug 30 BC): Fleet Mutiny & Antony Dies — Hoisted Up on Ropes",
+        "Stage 3 (Aug 30 BC): Proculeius & Dolabella — 3 Days to Triumph",
+        "Stage 4 (Aug 30 BC): Asp or Hairpin Poison — Plutarch 85–86",
+        "Stage 5 (30–28 BC): Caesarion & Annexation — AEGYPTO CAPTA",
+        "⚡ Outcome (30–27 BC): Octavian & Horace 1.37 — “No Humble Woman”"
       ]
     }
   ],

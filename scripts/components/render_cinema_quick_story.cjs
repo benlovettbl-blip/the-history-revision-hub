@@ -1039,8 +1039,8 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
         const baseH = targetImg.offsetHeight || 360;
         const vpW = targetViewport.clientWidth || window.innerWidth;
         const vpH = targetViewport.clientHeight || 400;
-        const maxDx = Math.max(0, (baseW * scale - vpW * 0.9) / 2);
-        const maxDy = Math.max(0, (baseH * scale - vpH * 0.9) / 2);
+        const maxDx = Math.max(0, (baseW * scale - vpW) / 2);
+        const maxDy = Math.max(0, (baseH * scale - vpH) / 2);
         return {
           dx: Math.max(-maxDx, Math.min(maxDx, dx)),
           dy: Math.max(-maxDy, Math.min(maxDy, dy)),
