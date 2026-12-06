@@ -12,6 +12,7 @@
  */
 
 import { getLessonMockQuestions } from './mock_exam_bank_data.js';
+import { getLessonTierCapCallout } from './examiner_cap_rules.js';
 
 // Timer tracking state keyed by question id
 if (typeof window !== 'undefined') {
@@ -1101,5 +1102,23 @@ export function renderInlineTaskTimerBarHTML(qUid, targetMins = 5) {
         </button>
       </div>
     </div>
+  `;
+}
+
+function escapeCapHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+export function renderLevel2ExaminerCapCalloutHTML(opts = {}) {
+  const capText = getLessonTierCapCallout(opts);
+  if (!capText) return '';
+  return `
+    <p class="examiner-cap-callout" style="margin: 10px 0 0 0; padding: 7px 11px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 0 5px 5px 0; font-size: 0.83rem; line-height: 1.45; color: #9f1239;">
+      <i class="fa-solid fa-triangle-exclamation" style="margin-right: 5px; color: #e11d48;"></i><strong>Examiner Cap:</strong> ${escapeCapHtml(capText)}
+    </p>
   `;
 }
