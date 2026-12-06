@@ -4,13 +4,14 @@
  *
  * Dynamically imported ONLY when a pupil opens or prints a stretch sheet,
  * keeping cold-boot `main` and `lesson-core` bundle chunks lean.
- * Uses native `<dialog>` top-layer modal semantics with light-dismiss fallback,
- * `?extension=<slug>` URL synchronization, exact scroll restoration, and an
- * isolated monochrome A4 print iframe.
+ * Supports 9 distinct, non-repeating disciplinary formats with 1-page
+ * monochrome A4 print parity, native `<dialog>` top-layer modal semantics,
+ * `?extension=<slug>` URL synchronization, exact scroll restoration, and
+ * strict KS2 safeguarding allow-list enforcement.
  */
 
 import { getAssetUrl } from './engine/assets.js';
-import { isExtensionBlockedContext } from './extension_registry.js';
+import { isExtensionBlockedContext, isKs2ExtensionEntry } from './extension_registry.js';
 
 const sheetCache = new Map();
 let activeRestoreContext = null;
@@ -53,12 +54,71 @@ function writeLocalVerdictDraft(slug, value) {
   } catch (_) {}
 }
 
+function readLocalChecklistState(slug) {
+  try {
+    if (typeof localStorage === 'undefined') return {};
+    const raw = localStorage.getItem(`hh_ext_checks_${slug}`);
+    return raw ? JSON.parse(raw) : {};
+  } catch (_) {
+    return {};
+  }
+}
+
+function writeLocalChecklistState(slug, stateObj) {
+  try {
+    if (typeof localStorage === 'undefined') return;
+    localStorage.setItem(`hh_ext_checks_${slug}`, JSON.stringify(stateObj || {}));
+  } catch (_) {}
+}
+
+function resolveFormat(data) {
+  return String(data?.format || 'historiography_debate').trim();
+}
+
+function resolveKeyStageFooterLabel(data) {
+  if (data?.keyStageLabel) return String(data.keyStageLabel);
+  const ks = String(data?.keyStage || '').trim().toUpperCase();
+  if (ks === 'KS2') return 'Key Stage 2 History Detective';
+  if (ks === 'GCSE' || ks === 'KS4') return 'GCSE Extension Reading';
+  return 'Key Stage 3 Extension Reading';
+}
+
+function resolveKickerLabel(data) {
+  if (data?.kickerLabel) return String(data.kickerLabel);
+  const ks = String(data?.keyStage || '').trim().toUpperCase();
+  if (ks === 'KS2' || resolveFormat(data) === 'ks2_detective') {
+    return 'History Detective Sheet';
+  }
+  if (ks === 'GCSE' || ks === 'KS4') {
+    return 'GCSE Go Deeper Sheet';
+  }
+  return 'Go Deeper Extension Sheet';
+}
+
+function renderSectionHead(num, eyebrow, title, idAttr = '') {
+  return `
+    <div class="hh-ext-section-head">
+      <span class="hh-ext-section-num">${escHtml(num)}</span>
+      <div>
+        ${eyebrow ? `<span class="hh-ext-section-eyebrow">${escHtml(eyebrow)}</span>` : ''}
+        <h2${idAttr ? ` id="${escHtml(idAttr)}"` : ''} class="hh-ext-section-title">${escHtml(title)}</h2>
+      </div>
+    </div>
+  `;
+}
+
 export async function loadExtensionSheetData(slug) {
   const cleanSlug = String(slug || '')
     .trim()
     .replace(/[^a-zA-Z0-9_-]/g, '');
   if (!cleanSlug) throw new Error('Missing extension sheet identifier.');
-  if (sheetCache.has(cleanSlug)) return sheetCache.get(cleanSlug);
+  if (sheetCache.has(cleanSlug)) {
+    const cached = sheetCache.get(cleanSlug);
+    if (isExtensionBlockedContext(cached?.unitId, cached)) {
+      throw new Error('This extension sheet is outside the active Key Stage 2 boundary.');
+    }
+    return cached;
+  }
 
   const url = getAssetUrl(`/data/extensions/${cleanSlug}.json`);
   const res = await fetch(url);
@@ -66,7 +126,7 @@ export async function loadExtensionSheetData(slug) {
     throw new Error(`Extension sheet "${cleanSlug}" could not be loaded (${res.status}).`);
   }
   const data = await res.json();
-  if (isExtensionBlockedContext(data?.unitId)) {
+  if (isExtensionBlockedContext(data?.unitId, data)) {
     throw new Error('This extension sheet is outside the active Key Stage 2 boundary.');
   }
   sheetCache.set(cleanSlug, data);
@@ -168,17 +228,15 @@ if (typeof window !== 'undefined') {
   window.__hhCloseExtensionSheet = closeExtensionDialog;
 }
 
+/* =========================================================================
+   DIGITAL DIALOG SECTION RENDERERS (ALL 9 FORMATS)
+   ========================================================================= */
+
 function renderDebateSectionsHTML(sections = []) {
   if (!Array.isArray(sections) || sections.length === 0) return '';
   return `
     <section class="hh-ext-section" aria-labelledby="hh-ext-debate-heading">
-      <div class="hh-ext-section-head">
-        <span class="hh-ext-section-num">02</span>
-        <div>
-          <span class="hh-ext-section-eyebrow">The Historical Debate</span>
-          <h2 id="hh-ext-debate-heading" class="hh-ext-section-title">Two Views — and Why Historians Still Argue</h2>
-        </div>
-      </div>
+      ${renderSectionHead('02', 'The Historical Debate', 'Two Views — and Why Historians Still Argue', 'hh-ext-debate-heading')}
       <div class="hh-ext-debate-grid">
         ${sections
           .map((sec, idx) => {
@@ -209,17 +267,11 @@ function renderDebateSectionsHTML(sections = []) {
   `;
 }
 
-function renderPrimaryCluesHTML(clues = []) {
+function renderPrimaryCluesHTML(clues = [], num = '03', eyebrow = 'Archival Detective Work', title = 'Three Verified Primary Clues') {
   if (!Array.isArray(clues) || clues.length === 0) return '';
   return `
     <section class="hh-ext-section" aria-labelledby="hh-ext-clues-heading">
-      <div class="hh-ext-section-head">
-        <span class="hh-ext-section-num">03</span>
-        <div>
-          <span class="hh-ext-section-eyebrow">Archival Detective Work</span>
-          <h2 id="hh-ext-clues-heading" class="hh-ext-section-title">Three Verified Primary Clues</h2>
-        </div>
-      </div>
+      ${renderSectionHead(num, eyebrow, title, 'hh-ext-clues-heading')}
       <div class="hh-ext-clues-stack">
         ${clues
           .map((clue, idx) => {
@@ -252,27 +304,539 @@ function renderPrimaryCluesHTML(clues = []) {
   `;
 }
 
-function renderVerdictSectionHTML(verdict, slug) {
+function renderArchivalLedgerHTML(data) {
+  const ledger = data.ledgerExtract;
+  const profiles = Array.isArray(data.parallelProfiles) ? data.parallelProfiles : [];
+  let html = '';
+
+  if (ledger && Array.isArray(ledger.columns) && Array.isArray(ledger.rows)) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-ledger-heading">
+        ${renderSectionHead('02', ledger.eyebrow || 'Primary Register Extract', ledger.heading || 'Inside the Original Archival Ledger', 'hh-ext-ledger-heading')}
+        <div class="hh-ext-ledger-wrap">
+          <div class="hh-ext-ledger-headbar">
+            <strong>${escHtml(ledger.documentTitle || '')}</strong>
+            ${ledger.archiveRef ? `<span>${escHtml(ledger.archiveRef)}</span>` : ''}
+          </div>
+          <div class="hh-ext-table-scroll">
+            <table class="hh-ext-ledger-table">
+              <thead>
+                <tr>${ledger.columns.map((c) => `<th scope="col">${escHtml(c)}</th>`).join('')}</tr>
+              </thead>
+              <tbody>
+                ${ledger.rows
+                  .map(
+                    (row) =>
+                      `<tr>${row.map((cell) => `<td>${escHtml(cell)}</td>`).join('')}</tr>`,
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+          ${ledger.caption ? `<p class="hh-ext-ledger-caption">${escHtml(ledger.caption)}</p>` : ''}
+        </div>
+      </section>
+    `;
+  }
+
+  if (profiles.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-profiles-heading">
+        ${renderSectionHead('03', 'Forgotten Voices Restored', data.profilesHeading || 'Two Parallel Journeys Beyond the Ledger', 'hh-ext-profiles-heading')}
+        <div class="hh-ext-two-col">
+          ${profiles
+            .map(
+              (p, i) => `
+              <article class="hh-ext-profile-card ${i === 1 ? 'is-alt' : ''}">
+                <div class="hh-ext-profile-top">
+                  ${p.badge ? `<span class="hh-ext-role-pill">${escHtml(p.badge)}</span>` : ''}
+                  <h3>${escHtml(p.name || '')}</h3>
+                  ${p.origin ? `<div class="hh-ext-profile-sub">${escHtml(p.origin)}</div>` : ''}
+                </div>
+                <div class="hh-ext-debate-prose">
+                  ${(p.paragraphs || []).map((para) => `<p>${escHtml(para)}</p>`).join('')}
+                </div>
+                ${p.aftermathTag ? `<div class="hh-ext-profile-foot"><strong>After 1783:</strong> ${escHtml(p.aftermathTag)}</div>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderObjectBiographyHTML(data) {
+  const profile = data.objectProfile;
+  const callouts = Array.isArray(data.anatomyCallouts) ? data.anatomyCallouts : [];
+  const clash = Array.isArray(data.knowledgeClash) ? data.knowledgeClash : [];
+  let html = '';
+
+  if (profile || callouts.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-obj-heading">
+        ${renderSectionHead('02', 'Anatomy of an Artefact', data.anatomyHeading || 'Four Ways to Read This Historical Object', 'hh-ext-obj-heading')}
+        ${
+          profile
+            ? `<div class="hh-ext-obj-strip">
+                ${profile.museumRef ? `<span><strong>Archive:</strong> ${escHtml(profile.museumRef)}</span>` : ''}
+                ${profile.date ? `<span><strong>Date:</strong> ${escHtml(profile.date)}</span>` : ''}
+                ${profile.medium ? `<span><strong>Medium:</strong> ${escHtml(profile.medium)}</span>` : ''}
+                ${profile.provenanceTrail ? `<span><strong>Journey:</strong> ${escHtml(profile.provenanceTrail)}</span>` : ''}
+              </div>`
+            : ''
+        }
+        <div class="hh-ext-quad-grid">
+          ${callouts
+            .map(
+              (c, idx) => `
+              <article class="hh-ext-quad-card">
+                <div class="hh-ext-quad-head">
+                  <span class="hh-ext-quad-code">${escHtml(c.code || `Feature ${idx + 1}`)}</span>
+                  <h3>${escHtml(c.label || '')}</h3>
+                </div>
+                <p>${escHtml(c.detail || '')}</p>
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (clash.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-clash-heading">
+        ${renderSectionHead('03', 'Two Knowledge Systems on One Sheet', data.clashHeading || 'How Two Navigators Read the Same Ocean Differently', 'hh-ext-clash-heading')}
+        <div class="hh-ext-two-col">
+          ${clash
+            .map(
+              (side, idx) => `
+              <article class="hh-ext-debate-card ${idx === 1 ? 'is-challenge' : 'is-traditional'}">
+                <div class="hh-ext-debate-card-top">
+                  ${side.roleLabel ? `<span class="hh-ext-role-pill">${escHtml(side.roleLabel)}</span>` : ''}
+                  <h3>${escHtml(side.heading || '')}</h3>
+                </div>
+                <div class="hh-ext-debate-prose">
+                  ${(side.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('')}
+                </div>
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderGlobalLocalBridgeHTML(data) {
+  const nodes = Array.isArray(data.supplyChainNodes) ? data.supplyChainNodes : [];
+  const scale = data.scaleComparison;
+  const local = data.localTrace;
+  let html = '';
+
+  if (nodes.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-pipeline-heading">
+        ${renderSectionHead('02', 'Global-to-Local Pipeline', data.pipelineHeading || 'From World Forests to Hampshire Steam Power', 'hh-ext-pipeline-heading')}
+        <div class="hh-ext-pipeline-grid">
+          ${nodes
+            .map(
+              (n, i) => `
+              <article class="hh-ext-pipeline-node">
+                <div class="hh-ext-pipeline-step">${escHtml(n.step || `Stage ${i + 1}`)} &bull; ${escHtml(n.location || '')}</div>
+                <h3>${escHtml(n.title || '')}</h3>
+                <p>${escHtml(n.detail || '')}</p>
+                ${n.globalLink ? `<div class="hh-ext-pipeline-link"><strong>Global link:</strong> ${escHtml(n.globalLink)}</div>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (scale || local) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-scale-heading">
+        ${renderSectionHead('03', 'Industrial Scale & Local Evidence', scale?.heading || '100 Years Before Henry Ford', 'hh-ext-scale-heading')}
+        <div class="hh-ext-two-col">
+          ${
+            scale
+              ? `<article class="hh-ext-scale-card">
+                  <div class="hh-ext-scale-pair">
+                    <div class="hh-ext-scale-col">
+                      <span class="hh-ext-scale-label">${escHtml(scale.beforeLabel || 'Before')}</span>
+                      <div class="hh-ext-scale-num">${escHtml(scale.beforeStat || '')}</div>
+                      <p>${escHtml(scale.beforeNote || '')}</p>
+                    </div>
+                    <div class="hh-ext-scale-col is-after">
+                      <span class="hh-ext-scale-label">${escHtml(scale.afterLabel || 'After')}</span>
+                      <div class="hh-ext-scale-num">${escHtml(scale.afterStat || '')}</div>
+                      <p>${escHtml(scale.afterNote || '')}</p>
+                    </div>
+                  </div>
+                  ${scale.takeaway ? `<p class="hh-ext-scale-takeaway">${escHtml(scale.takeaway)}</p>` : ''}
+                </article>`
+              : ''
+          }
+          ${
+            local
+              ? `<article class="hh-ext-local-card">
+                  <span class="hh-ext-role-pill">Surviving Landmark</span>
+                  <h3>${escHtml(local.siteName || '')}</h3>
+                  ${local.location ? `<div class="hh-ext-profile-sub">${escHtml(local.location)}</div>` : ''}
+                  <p>${escHtml(local.whatSurvives || '')}</p>
+                  ${local.archiveNote ? `<div class="hh-ext-clue-rights">${escHtml(local.archiveNote)}</div>` : ''}
+                </article>`
+              : ''
+          }
+        </div>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderForensicCasefileHTML(data) {
+  const exhibits = Array.isArray(data.evidenceExhibits) ? data.evidenceExhibits : [];
+  const debrief = data.forensicDebrief;
+  let html = '';
+
+  if (exhibits.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-forensic-heading">
+        ${renderSectionHead('02', 'Scotland Yard Evidence Desk', data.exhibitsHeading || 'Testing Three Contested 1888 Exhibits', 'hh-ext-forensic-heading')}
+        <div class="hh-ext-three-col">
+          ${exhibits
+            .map(
+              (ex, i) => `
+              <article class="hh-ext-exhibit-card">
+                <div class="hh-ext-exhibit-top">
+                  <span class="hh-ext-clue-badge">${escHtml(ex.code || `Exhibit ${i + 1}`)}</span>
+                  ${ex.date ? `<span class="hh-ext-clue-date">${escHtml(ex.date)}</span>` : ''}
+                </div>
+                <h3>${escHtml(ex.title || '')}</h3>
+                ${ex.quoteOrExtract ? `<blockquote class="hh-ext-clue-quote">${escHtml(ex.quoteOrExtract)}</blockquote>` : ''}
+                <div class="hh-ext-exhibit-rows">
+                  ${ex.custodyCheck ? `<p><strong>Chain of custody:</strong> ${escHtml(ex.custodyCheck)}</p>` : ''}
+                  ${ex.forensicClue ? `<p><strong>Forensic test:</strong> ${escHtml(ex.forensicClue)}</p>` : ''}
+                </div>
+                ${ex.verdictTag ? `<div class="hh-ext-exhibit-verdict">${escHtml(ex.verdictTag)}</div>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (debrief) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-debrief-heading">
+        ${renderSectionHead('03', debrief.eyebrow || 'Archival Verdict', debrief.heading || 'Why 1888 Detectives Hit a Brick Wall', 'hh-ext-debrief-heading')}
+        <article class="hh-ext-debate-card is-synthesis">
+          <div class="hh-ext-debate-prose">
+            ${(debrief.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('')}
+          </div>
+        </article>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderScholarshipStretchHTML(data) {
+  const ladder = Array.isArray(data.spectrumLadder) ? data.spectrumLadder : [];
+  const scholars = Array.isArray(data.historianPerspectives) ? data.historianPerspectives : [];
+  let html = '';
+
+  if (ladder.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-ladder-heading">
+        ${renderSectionHead('02', 'University Analytical Framework', data.ladderHeading || 'The Four-Tier Spectrum of Dissent Under Dictatorship', 'hh-ext-ladder-heading')}
+        <div class="hh-ext-ladder-grid">
+          ${ladder
+            .map(
+              (tier, idx) => `
+              <article class="hh-ext-ladder-step tier-${idx + 1}">
+                <div class="hh-ext-ladder-top">
+                  <span class="hh-ext-ladder-num">Tier ${escHtml(tier.tierNum || idx + 1)}</span>
+                  ${tier.germanTerm ? `<span class="hh-ext-ladder-term">${escHtml(tier.germanTerm)}</span>` : ''}
+                </div>
+                <h3>${escHtml(tier.label || '')}</h3>
+                <p class="hh-ext-ladder-def">${escHtml(tier.definition || '')}</p>
+                ${tier.examples ? `<div class="hh-ext-ladder-ex"><strong>Examples:</strong> ${escHtml(tier.examples)}</div>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (scholars.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-scholars-heading">
+        ${renderSectionHead('03', 'Grade 8/9 Historiography', data.scholarsHeading || 'How Leading Historians Disagree', 'hh-ext-scholars-heading')}
+        <div class="hh-ext-two-col">
+          ${scholars
+            .map(
+              (sc, i) => `
+              <article class="hh-ext-debate-card ${i === 1 ? 'is-challenge' : 'is-traditional'}">
+                <div class="hh-ext-debate-card-top">
+                  ${sc.stanceLabel ? `<span class="hh-ext-role-pill">${escHtml(sc.stanceLabel)}</span>` : ''}
+                  <h3>${escHtml(sc.scholar || '')}</h3>
+                  ${sc.workAndYear ? `<div class="hh-ext-profile-sub">${escHtml(sc.workAndYear)}</div>` : ''}
+                </div>
+                <div class="hh-ext-debate-prose">
+                  <p>${escHtml(sc.argument || '')}</p>
+                </div>
+                ${sc.critiqueNote ? `<p class="hh-ext-clue-analysis" style="margin-top:8px;"><strong>Paper 3 Q3(d) edge:</strong> ${escHtml(sc.critiqueNote)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderDiplomaticCrossroadsHTML(data) {
+  const matrix = Array.isArray(data.commitmentMatrix) ? data.commitmentMatrix : [];
+  const ctx = data.crossroadsContext;
+  let html = '';
+
+  if (matrix.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-matrix-heading">
+        ${renderSectionHead('02', 'Side-by-Side Clause Audit', data.matrixHeading || 'Three Wartime Commitments on One Strip of Land', 'hh-ext-matrix-heading')}
+        <div class="hh-ext-three-col">
+          ${matrix
+            .map(
+              (m) => `
+              <article class="hh-ext-exhibit-card">
+                <div class="hh-ext-exhibit-top">
+                  <span class="hh-ext-clue-badge">${escHtml(m.date || '')}</span>
+                  ${m.recipient ? `<span class="hh-ext-clue-origin">${escHtml(m.recipient)}</span>` : ''}
+                </div>
+                <h3>${escHtml(m.document || '')}</h3>
+                ${m.exactQuote ? `<blockquote class="hh-ext-clue-quote">${escHtml(m.exactQuote)}</blockquote>` : ''}
+                <div class="hh-ext-exhibit-rows">
+                  ${m.promiseSummary ? `<p><strong>What it appeared to promise:</strong> ${escHtml(m.promiseSummary)}</p>` : ''}
+                  ${m.catchOrAmbiguity ? `<p><strong>The diplomatic catch:</strong> ${escHtml(m.catchOrAmbiguity)}</p>` : ''}
+                </div>
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (ctx) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-cross-heading">
+        ${renderSectionHead('03', ctx.eyebrow || 'Whitehall’s 1922 Trap', ctx.heading || 'Wartime Improvisation or Contradictory Imperialism?', 'hh-ext-cross-heading')}
+        <article class="hh-ext-debate-card is-synthesis">
+          <div class="hh-ext-debate-prose">
+            ${(ctx.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('')}
+          </div>
+        </article>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderCipherDecodeHTML(data) {
+  const puzzle = data.cipherPuzzle;
+  const options = Array.isArray(data.cabinetOptions) ? data.cabinetOptions : [];
+  let html = '';
+
+  if (puzzle) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-cipher-heading">
+        ${renderSectionHead('02', 'Walsingham’s Codebreaking Desk', puzzle.heading || 'Crack the 1586 Beer-Barrel Cipher', 'hh-ext-cipher-heading')}
+        <div class="hh-ext-cipher-box">
+          ${puzzle.contextNote ? `<p class="hh-ext-cipher-intro">${escHtml(puzzle.contextNote)}</p>` : ''}
+          <div class="hh-ext-cipher-key">
+            ${(puzzle.keyChips || [])
+              .map(
+                (k) =>
+                  `<span class="hh-ext-cipher-chip"><span class="hh-ext-cipher-sym">${escHtml(k.symbol)}</span> = <strong>${escHtml(k.letter)}</strong></span>`,
+              )
+              .join('')}
+          </div>
+          <div class="hh-ext-cipher-code">
+            <span class="hh-ext-cipher-label">Intercepted Cipher Snippet:</span>
+            <code>${escHtml(puzzle.encodedSnippet || '')}</code>
+          </div>
+          <div class="hh-ext-cipher-reveal-row">
+            <button type="button" class="hh-ext-stem-chip" data-ext-cipher-toggle="1" aria-expanded="false">
+              <i class="fa-solid fa-key" aria-hidden="true"></i> Reveal Decoded Phrase
+            </button>
+            <div class="hh-ext-cipher-answer" hidden>
+              <strong>Decoded:</strong> &ldquo;${escHtml(puzzle.decodedPlaintext || '')}&rdquo;
+              ${puzzle.phelippesNote ? `<div class="hh-ext-cipher-note">${escHtml(puzzle.phelippesNote)}</div>` : ''}
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  if (options.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-cabinet-heading">
+        ${renderSectionHead('03', 'Privy Council Crossroads (1586–1587)', data.cabinetHeading || 'Four Impossible Choices on Elizabeth I’s Desk', 'hh-ext-cabinet-heading')}
+        <div class="hh-ext-quad-grid">
+          ${options
+            .map(
+              (opt, idx) => `
+              <article class="hh-ext-quad-card">
+                <div class="hh-ext-quad-head">
+                  <span class="hh-ext-quad-code">Option ${idx + 1}</span>
+                  <h3>${escHtml(opt.optionLabel || '')}</h3>
+                </div>
+                <p><strong>Upside:</strong> ${escHtml(opt.upside || '')}</p>
+                <p style="margin-top:5px;"><strong>Fatal risk:</strong> ${escHtml(opt.fatalRisk || '')}</p>
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderKs2DetectiveHTML(data, slug) {
+  const cards = Array.isArray(data.clueCards) ? data.clueCards : [];
+  const checklist = data.tickChecklist;
+  const savedChecks = readLocalChecklistState(slug);
+  let html = '';
+
+  if (cards.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-ks2-clues-heading">
+        ${renderSectionHead('02', 'Treasure Clues From Mound 1', data.cluesHeading || 'Four Real Objects Found Inside the Ghost Ship', 'hh-ext-ks2-clues-heading')}
+        <div class="hh-ext-quad-grid">
+          ${cards
+            .map(
+              (c, i) => `
+              <article class="hh-ext-quad-card is-ks2-clue">
+                <div class="hh-ext-quad-head">
+                  <span class="hh-ext-quad-code">${escHtml(c.clueNum || `Clue ${i + 1}`)}</span>
+                  ${c.originTag ? `<span class="hh-ext-clue-origin">${escHtml(c.originTag)}</span>` : ''}
+                  <h3>${escHtml(c.title || '')}</h3>
+                </div>
+                <p>${escHtml(c.whatWasFound || '')}</p>
+                ${c.detectiveHint ? `<p class="hh-ext-ks2-hint"><strong>Detective clue:</strong> ${escHtml(c.detectiveHint)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (checklist && Array.isArray(checklist.items) && checklist.items.length > 0) {
+    html += `
+      <section class="hh-ext-section" aria-labelledby="hh-ext-ks2-check-heading">
+        ${renderSectionHead('03', 'Crack the Mystery', checklist.heading || 'Tick the Clues That Point to King Raedwald', 'hh-ext-ks2-check-heading')}
+        <div class="hh-ext-checklist-box">
+          ${checklist.items
+            .map((item, idx) => {
+              const checked = savedChecks[idx] ? 'checked' : '';
+              return `
+                <label class="hh-ext-check-row">
+                  <input type="checkbox" data-ext-check-idx="${idx}" ${checked} />
+                  <span>${escHtml(item)}</span>
+                </label>
+              `;
+            })
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  return html;
+}
+
+function renderFormatBodyDialogHTML(data, slug) {
+  const fmt = resolveFormat(data);
+  switch (fmt) {
+    case 'archival_ledger':
+      return renderArchivalLedgerHTML(data);
+    case 'object_biography':
+      return renderObjectBiographyHTML(data);
+    case 'global_local_bridge':
+      return renderGlobalLocalBridgeHTML(data);
+    case 'forensic_casefile':
+      return renderForensicCasefileHTML(data);
+    case 'scholarship_stretch':
+      return renderScholarshipStretchHTML(data);
+    case 'diplomatic_crossroads':
+      return renderDiplomaticCrossroadsHTML(data);
+    case 'cipher_decode':
+      return renderCipherDecodeHTML(data);
+    case 'ks2_detective':
+      return renderKs2DetectiveHTML(data, slug);
+    case 'historiography_debate':
+    default:
+      return `${renderDebateSectionsHTML(data.debateSections)}${renderPrimaryCluesHTML(data.primaryClues)}`;
+  }
+}
+
+function renderVerdictSectionHTML(verdict, slug, data) {
   if (!verdict || !verdict.question) return '';
+  const isKs2 = isKs2ExtensionEntry(data) || resolveFormat(data) === 'ks2_detective';
   const stems = Array.isArray(verdict.starterStems) ? verdict.starterStems : [];
   const savedDraft = readLocalVerdictDraft(slug);
   const inputId = `hh-ext-verdict-notes-${escHtml(slug)}`;
   const hintId = `hh-ext-verdict-hint-${escHtml(slug)}`;
+  const weakClaim = verdict.weakClaimToUpgrade || '';
 
   return `
-    <section class="hh-ext-section hh-ext-verdict-card" aria-labelledby="hh-ext-verdict-heading">
-      <div class="hh-ext-section-head">
-        <span class="hh-ext-section-num">04</span>
-        <div>
-          <span class="hh-ext-section-eyebrow">Think Like a Historian</span>
-          <h2 id="hh-ext-verdict-heading" class="hh-ext-section-title">${escHtml(verdict.heading || "Your Historian's Verdict")}</h2>
-        </div>
-      </div>
+    <section class="hh-ext-section hh-ext-verdict-card${isKs2 ? ' is-ks2-verdict' : ''}" aria-labelledby="hh-ext-verdict-heading">
+      ${renderSectionHead(
+        '04',
+        verdict.eyebrow || (isKs2 ? 'Your Detective Conclusion' : 'Think Like a Historian'),
+        verdict.heading || (isKs2 ? 'What Is Your Verdict?' : "Your Historian's Verdict"),
+        'hh-ext-verdict-heading',
+      )}
+      ${
+        weakClaim
+          ? `<div class="hh-ext-weak-claim"><strong>Weak binary claim to upgrade:</strong> &ldquo;${escHtml(weakClaim)}&rdquo;</div>`
+          : ''
+      }
       <p class="hh-ext-verdict-question">${escHtml(verdict.question)}</p>
       ${
         stems.length > 0
           ? `<div class="hh-ext-stems-wrap">
-              <div class="hh-ext-stems-label">Optional starter stems (tap one to try it out):</div>
+              <div class="hh-ext-stems-label">${isKs2 ? 'Helpful sentence starters (tap one to try it):' : 'Optional starter stems (tap one to try it out):'}</div>
               <div class="hh-ext-stems-list">
                 ${stems
                   .map(
@@ -285,31 +849,25 @@ function renderVerdictSectionHTML(verdict, slug) {
           : ''
       }
       <div class="hh-ext-verdict-pad">
-        <label for="${inputId}" class="hh-ext-verdict-label">Your short reflection (optional)</label>
+        <label for="${inputId}" class="hh-ext-verdict-label">${isKs2 ? 'Write 1–2 sentences (optional)' : 'Your short reflection (optional)'}</label>
         <p id="${hintId}" class="hh-ext-verdict-hint">Saved only on this device so you can keep your thoughts straight — not submitted or marked.</p>
         <textarea
           id="${inputId}"
           class="hh-ext-verdict-textarea"
           rows="3"
           aria-describedby="${hintId}"
-          placeholder="Jot 2–3 sentences explaining where you stand on the evidence..."
+          placeholder="${isKs2 ? 'Write your detective answer here...' : 'Jot 2–3 sentences explaining where you stand on the evidence...'}"
         >${escHtml(savedDraft)}</textarea>
       </div>
     </section>
   `;
 }
 
-function renderCuriositySectionHTML(items = []) {
+function renderCuriositySectionHTML(items = [], isKs2 = false) {
   if (!Array.isArray(items) || items.length === 0) return '';
   return `
     <section class="hh-ext-section hh-ext-curiosity-section" aria-labelledby="hh-ext-curiosity-heading">
-      <div class="hh-ext-section-head">
-        <span class="hh-ext-section-num">05</span>
-        <div>
-          <span class="hh-ext-section-eyebrow">Keep Investigating</span>
-          <h2 id="hh-ext-curiosity-heading" class="hh-ext-section-title">Further Curiosity</h2>
-        </div>
-      </div>
+      ${renderSectionHead('05', isKs2 ? 'Explore More' : 'Keep Investigating', isKs2 ? 'Real Museums & Treasures to Spot' : 'Further Curiosity', 'hh-ext-curiosity-heading')}
       <ul class="hh-ext-curiosity-list">
         ${items
           .map((item) => {
@@ -341,8 +899,13 @@ function renderCuriositySectionHTML(items = []) {
 export function renderExtensionSheetDialogHTML(data) {
   const slug = escHtml(data.slug || '');
   const mins = Number(data.readingMinutes) || 5;
+  const isKs2 = isKs2ExtensionEntry(data) || resolveFormat(data) === 'ks2_detective';
+  const ksFooter = resolveKeyStageFooterLabel(data);
+  const kicker = resolveKickerLabel(data);
+  const hookLabel = data.hookLabel || (isKs2 ? '01 • The Detective Mystery' : '01 • The Mystery Hook');
+
   return `
-    <div class="hh-ext-dialog-shell">
+    <div class="hh-ext-dialog-shell${isKs2 ? ' is-ks2-shell' : ''}">
       <header class="hh-ext-topbar">
         <div class="hh-ext-topbar-meta">
           <span class="hh-ext-brand-tag">The History Revision Hub</span>
@@ -363,28 +926,27 @@ export function renderExtensionSheetDialogHTML(data) {
 
       <article class="hh-ext-article">
         <div class="hh-ext-hero">
-          <div class="hh-ext-kicker-pill"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Go Deeper Extension Sheet</div>
+          <div class="hh-ext-kicker-pill"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> ${escHtml(kicker)}</div>
           <h1 id="hh-ext-dialog-title" class="hh-ext-main-title">${escHtml(data.title || '')}</h1>
           ${data.subtitle ? `<p class="hh-ext-main-subtitle">${escHtml(data.subtitle)}</p>` : ''}
         </div>
 
         ${
           data.mysteryHook
-            ? `<section class="hh-ext-hook-card" aria-label="The Mystery Hook">
-                <div class="hh-ext-hook-label">01 &bull; The Mystery Hook</div>
+            ? `<section class="hh-ext-hook-card" aria-label="Opening Hook">
+                <div class="hh-ext-hook-label">${escHtml(hookLabel)}</div>
                 <p class="hh-ext-hook-text">${escHtml(data.mysteryHook)}</p>
               </section>`
             : ''
         }
 
-        ${renderDebateSectionsHTML(data.debateSections)}
-        ${renderPrimaryCluesHTML(data.primaryClues)}
-        ${renderVerdictSectionHTML(data.verdictPrompt, slug)}
-        ${renderCuriositySectionHTML(data.furtherCuriosity)}
+        ${renderFormatBodyDialogHTML(data, data.slug || '')}
+        ${renderVerdictSectionHTML(data.verdictPrompt, data.slug || '', data)}
+        ${renderCuriositySectionHTML(data.furtherCuriosity, isKs2)}
 
         <footer class="hh-ext-bottom-bar">
           <div class="hh-ext-bottom-note">
-            The History Revision Hub &bull; Key Stage 3 Extension Reading${data.provenanceNote ? ` &bull; ${escHtml(data.provenanceNote)}` : ''}
+            The History Revision Hub &bull; ${escHtml(ksFooter)}${data.provenanceNote ? ` &bull; ${escHtml(data.provenanceNote)}` : ''}
           </div>
           <div class="hh-ext-bottom-actions">
             <button type="button" class="hh-ext-btn-print" data-ext-print="${slug}">
@@ -402,31 +964,436 @@ export function renderExtensionSheetDialogHTML(data) {
   `;
 }
 
-export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
+/* =========================================================================
+   MONOCHROME 1-PAGE A4 PRINT RENDERERS (ALL 9 FORMATS)
+   ========================================================================= */
+
+function renderPrintSectionBox(sec) {
+  const paras = Array.isArray(sec.paragraphs)
+    ? sec.paragraphs.map((p) => `<p>${escHtml(p)}</p>`).join('')
+    : sec.text
+      ? `<p>${escHtml(sec.text)}</p>`
+      : '';
+  return `
+    <div class="p-box">
+      <div class="p-box-head">
+        ${sec.roleLabel ? `<span class="p-tag">${escHtml(sec.roleLabel)}</span>` : ''}
+        <h3>${escHtml(sec.heading || '')}</h3>
+      </div>
+      ${paras}
+    </div>
+  `;
+}
+
+function renderFormatBodyPrintHTML(data) {
+  const fmt = resolveFormat(data);
+
+  if (fmt === 'archival_ledger') {
+    const ledger = data.ledgerExtract;
+    const profiles = Array.isArray(data.parallelProfiles) ? data.parallelProfiles.slice(0, 2) : [];
+    return `
+      ${
+        ledger
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(ledger.heading || 'Primary Register Extract')} — ${escHtml(ledger.archiveRef || '')}</h2>
+              <table class="p-table">
+                <thead><tr>${(ledger.columns || []).map((c) => `<th>${escHtml(c)}</th>`).join('')}</tr></thead>
+                <tbody>
+                  ${(ledger.rows || [])
+                    .map((r) => `<tr>${r.map((cell) => `<td>${escHtml(cell)}</td>`).join('')}</tr>`)
+                    .join('')}
+                </tbody>
+              </table>
+              ${ledger.caption ? `<p class="p-caption">${escHtml(ledger.caption)}</p>` : ''}
+            </section>`
+          : ''
+      }
+      ${
+        profiles.length > 0
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(data.profilesHeading || 'Two Parallel Journeys Beyond the Ledger')}</h2>
+              <div class="grid-2">
+                ${profiles
+                  .map(
+                    (p) => `
+                    <article class="p-box">
+                      <div class="p-box-head">
+                        ${p.badge ? `<span class="p-tag">${escHtml(p.badge)}</span>` : ''}
+                        <h3>${escHtml(p.name || '')}</h3>
+                        ${p.origin ? `<div class="p-sub">${escHtml(p.origin)}</div>` : ''}
+                      </div>
+                      ${(p.paragraphs || []).map((para) => `<p>${escHtml(para)}</p>`).join('')}
+                      ${p.aftermathTag ? `<p class="p-foot-note"><strong>After 1783:</strong> ${escHtml(p.aftermathTag)}</p>` : ''}
+                    </article>
+                  `,
+                  )
+                  .join('')}
+              </div>
+            </section>`
+          : ''
+      }
+    `;
+  }
+
+  if (fmt === 'object_biography') {
+    const profile = data.objectProfile;
+    const callouts = Array.isArray(data.anatomyCallouts) ? data.anatomyCallouts.slice(0, 4) : [];
+    const clash = Array.isArray(data.knowledgeClash) ? data.knowledgeClash.slice(0, 2) : [];
+    return `
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.anatomyHeading || 'Anatomy of the Artefact')}</h2>
+        ${
+          profile
+            ? `<div class="p-meta-strip">
+                <span><strong>Archive:</strong> ${escHtml(profile.museumRef || '')}</span>
+                <span><strong>Date:</strong> ${escHtml(profile.date || '')}</span>
+                <span><strong>Medium:</strong> ${escHtml(profile.medium || '')}</span>
+              </div>`
+            : ''
+        }
+        <div class="grid-2">
+          ${callouts
+            .map(
+              (c, i) => `
+              <article class="p-box">
+                <div class="p-box-head">
+                  <span class="p-tag">${escHtml(c.code || `Feature ${i + 1}`)}</span>
+                  <h3>${escHtml(c.label || '')}</h3>
+                </div>
+                <p>${escHtml(c.detail || '')}</p>
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+      ${
+        clash.length > 0
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(data.clashHeading || 'Two Knowledge Systems on One Sheet')}</h2>
+              <div class="grid-2">${clash.map(renderPrintSectionBox).join('')}</div>
+            </section>`
+          : ''
+      }
+    `;
+  }
+
+  if (fmt === 'global_local_bridge') {
+    const nodes = Array.isArray(data.supplyChainNodes) ? data.supplyChainNodes.slice(0, 3) : [];
+    const scale = data.scaleComparison;
+    const local = data.localTrace;
+    return `
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.pipelineHeading || 'Global-to-Local Supply Chain')}</h2>
+        <div class="grid-3">
+          ${nodes
+            .map(
+              (n, i) => `
+              <article class="p-box">
+                <div class="p-box-head">
+                  <span class="p-tag">${escHtml(n.step || `Stage ${i + 1}`)} &bull; ${escHtml(n.location || '')}</span>
+                  <h3>${escHtml(n.title || '')}</h3>
+                </div>
+                <p>${escHtml(n.detail || '')}</p>
+                ${n.globalLink ? `<p class="p-foot-note"><strong>Link:</strong> ${escHtml(n.globalLink)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(scale?.heading || 'Industrial Scale & Local Evidence')}</h2>
+        <div class="grid-2">
+          ${
+            scale
+              ? `<article class="p-box">
+                  <div class="p-scale-pair">
+                    <div>
+                      <span class="p-tag">${escHtml(scale.beforeLabel || 'Before')}</span>
+                      <div class="p-scale-stat">${escHtml(scale.beforeStat || '')}</div>
+                      <p>${escHtml(scale.beforeNote || '')}</p>
+                    </div>
+                    <div>
+                      <span class="p-tag">${escHtml(scale.afterLabel || 'After')}</span>
+                      <div class="p-scale-stat">${escHtml(scale.afterStat || '')}</div>
+                      <p>${escHtml(scale.afterNote || '')}</p>
+                    </div>
+                  </div>
+                  ${scale.takeaway ? `<p class="p-foot-note">${escHtml(scale.takeaway)}</p>` : ''}
+                </article>`
+              : ''
+          }
+          ${
+            local
+              ? `<article class="p-box">
+                  <div class="p-box-head">
+                    <span class="p-tag">Surviving Landmark</span>
+                    <h3>${escHtml(local.siteName || '')}</h3>
+                    ${local.location ? `<div class="p-sub">${escHtml(local.location)}</div>` : ''}
+                  </div>
+                  <p>${escHtml(local.whatSurvives || '')}</p>
+                  ${local.archiveNote ? `<p class="p-caption">${escHtml(local.archiveNote)}</p>` : ''}
+                </article>`
+              : ''
+          }
+        </div>
+      </section>
+    `;
+  }
+
+  if (fmt === 'forensic_casefile') {
+    const exhibits = Array.isArray(data.evidenceExhibits) ? data.evidenceExhibits.slice(0, 3) : [];
+    const debrief = data.forensicDebrief;
+    return `
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.exhibitsHeading || 'Scotland Yard Evidence Desk — Three Exhibits')}</h2>
+        <div class="grid-3">
+          ${exhibits
+            .map(
+              (ex, i) => `
+              <article class="p-box p-flex-col">
+                <div class="p-box-head">
+                  <span class="p-tag">${escHtml(ex.code || `Exhibit ${i + 1}`)}${ex.date ? ` • ${escHtml(ex.date)}` : ''}</span>
+                  <h3>${escHtml(ex.title || '')}</h3>
+                </div>
+                ${ex.quoteOrExtract ? `<p class="p-quote">${escHtml(ex.quoteOrExtract)}</p>` : ''}
+                ${ex.custodyCheck ? `<p><strong>Custody:</strong> ${escHtml(ex.custodyCheck)}</p>` : ''}
+                ${ex.forensicClue ? `<p><strong>Test:</strong> ${escHtml(ex.forensicClue)}</p>` : ''}
+                ${ex.verdictTag ? `<div class="p-verdict-pill">${escHtml(ex.verdictTag)}</div>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+      ${
+        debrief
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(debrief.heading || 'Forensic Summary')}</h2>
+              <article class="p-box">${(debrief.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('')}</article>
+            </section>`
+          : ''
+      }
+    `;
+  }
+
+  if (fmt === 'scholarship_stretch') {
+    const ladder = Array.isArray(data.spectrumLadder) ? data.spectrumLadder.slice(0, 4) : [];
+    const scholars = Array.isArray(data.historianPerspectives) ? data.historianPerspectives.slice(0, 2) : [];
+    return `
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.ladderHeading || 'Four-Tier Spectrum of Dissent')}</h2>
+        <div class="grid-4">
+          ${ladder
+            .map(
+              (t, i) => `
+              <article class="p-box">
+                <div class="p-box-head">
+                  <span class="p-tag">Tier ${escHtml(t.tierNum || i + 1)}${t.germanTerm ? ` • ${escHtml(t.germanTerm)}` : ''}</span>
+                  <h3>${escHtml(t.label || '')}</h3>
+                </div>
+                <p>${escHtml(t.definition || '')}</p>
+                ${t.examples ? `<p class="p-foot-note"><strong>Eg:</strong> ${escHtml(t.examples)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.scholarsHeading || 'Leading Historians in Debate')}</h2>
+        <div class="grid-2">
+          ${scholars
+            .map(
+              (sc) => `
+              <article class="p-box">
+                <div class="p-box-head">
+                  ${sc.stanceLabel ? `<span class="p-tag">${escHtml(sc.stanceLabel)}</span>` : ''}
+                  <h3>${escHtml(sc.scholar || '')}${sc.workAndYear ? ` (${escHtml(sc.workAndYear)})` : ''}</h3>
+                </div>
+                <p>${escHtml(sc.argument || '')}</p>
+                ${sc.critiqueNote ? `<p class="p-foot-note"><strong>Grade 9 edge:</strong> ${escHtml(sc.critiqueNote)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (fmt === 'diplomatic_crossroads') {
+    const matrix = Array.isArray(data.commitmentMatrix) ? data.commitmentMatrix.slice(0, 3) : [];
+    const ctx = data.crossroadsContext;
+    return `
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.matrixHeading || 'Three Wartime Commitments Compared')}</h2>
+        <div class="grid-3">
+          ${matrix
+            .map(
+              (m) => `
+              <article class="p-box p-flex-col">
+                <div class="p-box-head">
+                  <span class="p-tag">${escHtml(m.date || '')} &bull; ${escHtml(m.recipient || '')}</span>
+                  <h3>${escHtml(m.document || '')}</h3>
+                </div>
+                ${m.exactQuote ? `<p class="p-quote">${escHtml(m.exactQuote)}</p>` : ''}
+                ${m.promiseSummary ? `<p><strong>Promise:</strong> ${escHtml(m.promiseSummary)}</p>` : ''}
+                ${m.catchOrAmbiguity ? `<p class="p-foot-note"><strong>Catch:</strong> ${escHtml(m.catchOrAmbiguity)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+      ${
+        ctx
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(ctx.heading || 'Whitehall’s 1922 Crossroads')}</h2>
+              <article class="p-box">${(ctx.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('')}</article>
+            </section>`
+          : ''
+      }
+    `;
+  }
+
+  if (fmt === 'cipher_decode') {
+    const puzzle = data.cipherPuzzle;
+    const options = Array.isArray(data.cabinetOptions) ? data.cabinetOptions.slice(0, 4) : [];
+    return `
+      ${
+        puzzle
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(puzzle.heading || 'Crack the 1586 Cipher')}</h2>
+              <div class="p-cipher-box">
+                ${puzzle.contextNote ? `<p>${escHtml(puzzle.contextNote)}</p>` : ''}
+                <div class="p-cipher-key">${(puzzle.keyChips || []).map((k) => `<span><strong>${escHtml(k.symbol)}</strong>=${escHtml(k.letter)}</span>`).join(' ')}</div>
+                <div class="p-cipher-code"><strong>Cipher:</strong> <code>${escHtml(puzzle.encodedSnippet || '')}</code></div>
+                <div class="p-cipher-decode-line"><strong>Your decode:</strong> <span class="p-inline-rule"></span></div>
+                <div class="p-cipher-foot">
+                  ${puzzle.phelippesNote ? `<p class="p-caption" style="margin:0 !important;">${escHtml(puzzle.phelippesNote)}</p>` : ''}
+                  ${puzzle.decodedPlaintext ? `<span class="p-upside-down">Key: ${escHtml(puzzle.decodedPlaintext)}</span>` : ''}
+                </div>
+              </div>
+            </section>`
+          : ''
+      }
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.cabinetHeading || 'Privy Council Crossroads — Four Options')}</h2>
+        <div class="grid-2">
+          ${options
+            .map(
+              (opt, idx) => `
+              <article class="p-box">
+                <div class="p-box-head">
+                  <span class="p-tag">Option ${idx + 1}</span>
+                  <h3>${escHtml(opt.optionLabel || '')}</h3>
+                </div>
+                <p><strong>Upside:</strong> ${escHtml(opt.upside || '')}</p>
+                <p><strong>Risk:</strong> ${escHtml(opt.fatalRisk || '')}</p>
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  if (fmt === 'ks2_detective') {
+    const cards = Array.isArray(data.clueCards) ? data.clueCards.slice(0, 4) : [];
+    const checklist = data.tickChecklist;
+    return `
+      <section class="p-sec">
+        <h2 class="sec-title">${escHtml(data.cluesHeading || 'Four Real Treasures Found in Mound 1')}</h2>
+        <div class="grid-2">
+          ${cards
+            .map(
+              (c, i) => `
+              <article class="p-box p-ks2-box">
+                <div class="p-box-head">
+                  <span class="p-tag">${escHtml(c.clueNum || `Clue ${i + 1}`)}${c.originTag ? ` • ${escHtml(c.originTag)}` : ''}</span>
+                  <h3>${escHtml(c.title || '')}</h3>
+                </div>
+                <p>${escHtml(c.whatWasFound || '')}</p>
+                ${c.detectiveHint ? `<p class="p-foot-note"><strong>Clue:</strong> ${escHtml(c.detectiveHint)}</p>` : ''}
+              </article>
+            `,
+            )
+            .join('')}
+        </div>
+      </section>
+      ${
+        checklist && Array.isArray(checklist.items)
+          ? `<section class="p-sec">
+              <h2 class="sec-title">${escHtml(checklist.heading || 'Detective Tick-List')}</h2>
+              <div class="p-checklist-grid">
+                ${checklist.items.map((item) => `<div class="p-check-item"><span class="p-checkbox">&#9744;</span> <span>${escHtml(item)}</span></div>`).join('')}
+              </div>
+            </section>`
+          : ''
+      }
+    `;
+  }
+
+  // Default: historiography_debate (Henry Cort & future debate sheets)
   const sections = Array.isArray(data.debateSections) ? data.debateSections : [];
   const topPair = sections.slice(0, 2);
   const synthesis = sections[2] || null;
   const clues = Array.isArray(data.primaryClues) ? data.primaryClues.slice(0, 3) : [];
+  return `
+    <section class="p-sec">
+      <h2 class="sec-title">Two Sides of the Debate</h2>
+      ${topPair.length > 0 ? `<div class="grid-2">${topPair.map(renderPrintSectionBox).join('')}</div>` : ''}
+      ${synthesis ? `<div style="margin-top:1.5mm;">${renderPrintSectionBox(synthesis)}</div>` : ''}
+    </section>
+    <section class="p-sec">
+      <h2 class="sec-title">Three Verified Primary Clues</h2>
+      <div class="grid-3">
+        ${clues
+          .map(
+            (c, i) => `
+            <article class="p-box p-flex-col">
+              <div class="p-box-head">
+                <span class="p-tag">${escHtml(c.label || `Clue ${i + 1}`)}${c.date ? ` • ${escHtml(c.date)}` : ''}</span>
+                <h3>${escHtml(c.title || '')}</h3>
+              </div>
+              <p class="p-quote">${escHtml(c.quoteOrSummary || '')}</p>
+              ${c.whyItMatters ? `<p class="p-foot-note"><strong>Check:</strong> ${escHtml(c.whyItMatters)}</p>` : ''}
+              ${c.sourceAttribution ? `<div class="p-caption">${escHtml(c.sourceAttribution)}</div>` : ''}
+            </article>
+          `,
+          )
+          .join('')}
+      </div>
+    </section>
+  `;
+}
+
+export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
   const stems = Array.isArray(data.verdictPrompt?.starterStems) ? data.verdictPrompt.starterStems : [];
   const curiosity = Array.isArray(data.furtherCuriosity) ? data.furtherCuriosity : [];
   const cleanNote = String(savedNote || '').trim();
+  const fmt = resolveFormat(data);
+  const isDenseDebate = fmt === 'historiography_debate';
+  const isKs2 = isKs2ExtensionEntry(data) || fmt === 'ks2_detective';
+  const ksFooter = resolveKeyStageFooterLabel(data);
+  const kicker = resolveKickerLabel(data);
+  const weakClaim = data.verdictPrompt?.weakClaimToUpgrade || '';
+  const ruledLineCount = Number(data.verdictPrompt?.printLines) || (isKs2 ? 3 : 4);
 
-  const renderSectionHtml = (sec) => {
-    const paras = Array.isArray(sec.paragraphs)
-      ? sec.paragraphs.map((p) => `<p>${escHtml(p)}</p>`).join('')
-      : sec.text
-        ? `<p>${escHtml(sec.text)}</p>`
-        : '';
-    return `
-      <div class="p-debate-box">
-        <div class="p-debate-head">
-          ${sec.roleLabel ? `<span class="p-role-tag">${escHtml(sec.roleLabel)}</span>` : ''}
-          <h3>${escHtml(sec.heading || '')}</h3>
-        </div>
-        ${paras}
-      </div>
-    `;
-  };
+  const baseFontPt = isDenseDebate ? '8.15pt' : isKs2 ? '9.4pt' : '8.8pt';
+  const baseLineHeight = isDenseDebate ? '1.28' : isKs2 ? '1.42' : '1.36';
+  const h1FontPt = isDenseDebate ? '13pt' : isKs2 ? '15pt' : '14.2pt';
+  const subtitlePt = isDenseDebate ? '7.9pt' : isKs2 ? '9pt' : '8.5pt';
+  const hookFontPt = isDenseDebate ? '7.9pt' : isKs2 ? '9.1pt' : '8.5pt';
+  const secMarginMm = isDenseDebate ? '1.8mm' : '3.2mm';
+  const boxPad = isDenseDebate ? '1.4mm 1.9mm' : isKs2 ? '2.6mm 3mm' : '2.2mm 2.6mm';
+  const boxH3Pt = isDenseDebate ? '8.2pt' : isKs2 ? '9.6pt' : '9pt';
+  const boxBodyPt = isDenseDebate ? '7.5pt' : isKs2 ? '9pt' : '8.4pt';
+  const boxBodyLh = isDenseDebate ? '1.25' : isKs2 ? '1.38' : '1.34';
+  const ruledHeightMm = isDenseDebate ? '5.8mm' : isKs2 ? '8.2mm' : '7.4mm';
 
   return `<!doctype html>
 <html lang="en">
@@ -436,7 +1403,7 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
   <style>
     @page {
       size: A4 portrait;
-      margin: 8mm 10.5mm;
+      margin: ${isDenseDebate ? '8mm 10mm' : '9mm 11mm'};
     }
     * {
       box-sizing: border-box;
@@ -447,14 +1414,14 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
       background: #ffffff;
       color: #000000;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 8.3pt;
-      line-height: 1.3;
+      font-size: ${baseFontPt};
+      line-height: ${baseLineHeight};
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
     .sheet {
       width: 100%;
-      max-width: 189mm;
+      max-width: ${isDenseDebate ? '190mm' : '188mm'};
       margin: 0 auto;
       break-inside: avoid;
       page-break-inside: avoid;
@@ -466,183 +1433,319 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
       justify-content: space-between;
       align-items: center;
       border-bottom: 1.4pt solid #000000;
-      padding-bottom: 1.3mm;
-      margin-bottom: 1.8mm;
+      padding-bottom: ${isDenseDebate ? '1.2mm' : '1.6mm'};
+      margin-bottom: ${isDenseDebate ? '1.6mm' : '2.6mm'};
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6.9pt;
+      font-size: ${isDenseDebate ? '6.9pt' : '7.3pt'};
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
     .masthead-badge {
       border: 0.8pt solid #000000;
-      padding: 0.5mm 1.8mm;
+      padding: 0.5mm 2mm;
       border-radius: 1.2mm;
     }
     .title-block h1 {
-      margin: 0 0 0.7mm 0;
-      font-size: 13.2pt;
-      line-height: 1.13;
+      margin: 0 0 ${isDenseDebate ? '0.6mm' : '1.1mm'} 0;
+      font-size: ${h1FontPt};
+      line-height: 1.15;
       font-weight: 700;
     }
     .subtitle {
-      margin: 0 0 1.6mm 0;
+      margin: 0 0 ${isDenseDebate ? '1.5mm' : '2.4mm'} 0;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 8pt;
+      font-size: ${subtitlePt};
       color: #222222;
     }
     .hook-box {
       border: 0.9pt solid #000000;
-      border-left: 2.8pt solid #000000;
+      border-left: 3pt solid #000000;
       background: #f5f5f5;
-      padding: 1.5mm 2.3mm;
-      margin-bottom: 1.9mm;
+      padding: ${isDenseDebate ? '1.4mm 2.2mm' : '2.2mm 2.8mm'};
+      margin-bottom: ${secMarginMm};
     }
     .hook-label {
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6.6pt;
+      font-size: ${isDenseDebate ? '6.6pt' : '7pt'};
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      margin-bottom: 0.4mm;
+      margin-bottom: 0.5mm;
     }
     .hook-box p {
       margin: 0;
-      font-size: 8pt;
-      line-height: 1.28;
+      font-size: ${hookFontPt};
+      line-height: ${isDenseDebate ? '1.28' : '1.36'};
+    }
+    .p-sec {
+      margin-bottom: ${secMarginMm};
     }
     .sec-title {
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 7.4pt;
+      font-size: ${isDenseDebate ? '7.3pt' : '7.9pt'};
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      border-bottom: 0.75pt solid #000000;
-      padding-bottom: 0.5mm;
-      margin: 0 0 1.4mm 0;
+      letter-spacing: 0.055em;
+      border-bottom: 0.8pt solid #000000;
+      padding-bottom: 0.6mm;
+      margin: 0 0 ${isDenseDebate ? '1.3mm' : '2mm'} 0;
     }
-    .debate-grid {
+    .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 2.2mm;
-      margin-bottom: 1.7mm;
+      gap: ${isDenseDebate ? '2mm' : '2.8mm'};
     }
-    .p-debate-box {
-      border: 0.7pt solid #444444;
-      padding: 1.5mm 2mm;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-    .p-debate-head {
-      margin-bottom: 0.7mm;
-    }
-    .p-role-tag {
-      display: inline-block;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 6pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      border: 0.6pt solid #000000;
-      padding: 0.2mm 1.3mm;
-      margin-bottom: 0.45mm;
-    }
-    .p-debate-head h3 {
-      margin: 0;
-      font-size: 8.5pt;
-      line-height: 1.16;
-    }
-    .p-debate-box p {
-      margin: 0 0 0.9mm 0;
-      font-size: 7.65pt;
-      line-height: 1.27;
-    }
-    .p-debate-box p:last-child {
-      margin-bottom: 0;
-    }
-    .synthesis-wrap {
-      margin-bottom: 1.9mm;
-    }
-    .clues-grid {
+    .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 2mm;
-      margin-bottom: 1.9mm;
+      gap: ${isDenseDebate ? '1.8mm' : '2.4mm'};
     }
-    .clue-box {
-      border: 0.7pt solid #000000;
-      padding: 1.4mm 1.8mm;
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: ${isDenseDebate ? '1.6mm' : '2.1mm'};
+    }
+    .p-box {
+      border: 0.75pt solid #333333;
+      padding: ${boxPad};
       break-inside: avoid;
       page-break-inside: avoid;
+    }
+    .p-ks2-box {
+      padding: 2.6mm 3mm;
+    }
+    .p-flex-col {
       display: flex;
       flex-direction: column;
     }
-    .clue-tag {
+    .p-box-head {
+      margin-bottom: ${isDenseDebate ? '0.6mm' : '1mm'};
+    }
+    .p-tag {
+      display: inline-block;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6.1pt;
+      font-size: ${isDenseDebate ? '5.9pt' : '6.4pt'};
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.45mm;
+      letter-spacing: 0.045em;
+      border: 0.6pt solid #000000;
+      padding: 0.25mm 1.4mm;
+      margin-bottom: 0.5mm;
     }
-    .clue-box h4 {
-      margin: 0 0 0.65mm 0;
-      font-size: 7.7pt;
-      line-height: 1.15;
+    .p-box-head h3 {
+      margin: 0;
+      font-size: ${boxH3Pt};
+      line-height: 1.18;
     }
-    .clue-quote {
-      margin: 0 0 0.75mm 0;
-      padding-left: 1.4mm;
-      border-left: 1.3pt solid #000000;
-      font-style: italic;
-      font-size: 7.2pt;
-      line-height: 1.24;
-    }
-    .clue-note {
-      margin: auto 0 0 0;
+    .p-sub {
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6.8pt;
-      line-height: 1.22;
+      font-size: ${isDenseDebate ? '6.5pt' : '7.1pt'};
+      color: #333333;
+      margin-top: 0.35mm;
+    }
+    .p-box p {
+      margin: 0 0 ${isDenseDebate ? '0.75mm' : '1.1mm'} 0;
+      font-size: ${boxBodyPt};
+      line-height: ${boxBodyLh};
+    }
+    .p-box p:last-child {
+      margin-bottom: 0;
+    }
+    .p-quote {
+      margin: 0 0 ${isDenseDebate ? '0.7mm' : '1.1mm'} 0 !important;
+      padding-left: 1.6mm;
+      border-left: 1.4pt solid #000000;
+      font-style: italic;
+      font-size: ${isDenseDebate ? '7.1pt' : '7.8pt'} !important;
+      line-height: 1.28 !important;
+    }
+    .p-foot-note {
+      margin-top: auto !important;
+      padding-top: 0.8mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: ${isDenseDebate ? '6.8pt' : isKs2 ? '8.1pt' : '7.4pt'} !important;
+      line-height: 1.26 !important;
       color: #111111;
     }
-    .clue-attr {
-      margin-top: 0.65mm;
+    .p-caption {
+      margin: 0.9mm 0 0 0 !important;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6pt;
+      font-size: ${isDenseDebate ? '6.2pt' : '6.8pt'} !important;
       color: #333333;
+    }
+    .p-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: ${isDenseDebate ? '6.9pt' : '7.7pt'};
+      line-height: 1.3;
+    }
+    .p-table th, .p-table td {
+      border: 0.65pt solid #000000;
+      padding: ${isDenseDebate ? '1mm 1.4mm' : '1.5mm 2mm'};
+      text-align: left;
+      vertical-align: top;
+    }
+    .p-table th {
+      background: #eeeeee;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: ${isDenseDebate ? '6.2pt' : '6.8pt'};
+      letter-spacing: 0.04em;
+    }
+    .p-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7.4pt;
+      background: #f5f5f5;
+      border: 0.65pt solid #333333;
+      padding: 1.3mm 2.2mm;
+      margin-bottom: 2mm;
+    }
+    .p-scale-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5mm;
+      margin-bottom: 1.2mm;
+    }
+    .p-scale-stat {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12pt;
+      font-weight: 800;
+      margin: 0.6mm 0;
+    }
+    .p-verdict-pill {
+      margin-top: auto;
+      padding-top: 1mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      border-top: 0.6pt dashed #555555;
+    }
+    .p-cipher-box {
+      border: 0.85pt solid #000000;
+      padding: 2.2mm 2.8mm;
+      background: #fafafa;
+    }
+    .p-cipher-box p {
+      margin: 0 0 1.2mm 0;
+      font-size: 8.2pt;
+    }
+    .p-cipher-key {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8mm 2.8mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7.7pt;
+      margin-bottom: 1.6mm;
+    }
+    .p-cipher-key span {
+      border: 0.6pt solid #444444;
+      padding: 0.45mm 1.5mm;
+      background: #ffffff;
+    }
+    .p-cipher-code {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.4pt;
+      margin-bottom: 1.6mm;
+    }
+    .p-cipher-code code {
+      font-family: "Courier New", monospace;
+      font-size: 9.6pt;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+    }
+    .p-cipher-decode-line {
+      display: flex;
+      align-items: baseline;
+      gap: 2mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8pt;
+      margin-bottom: 1.2mm;
+    }
+    .p-inline-rule {
+      flex: 1;
+      border-bottom: 0.75pt solid #000000;
+      height: 5mm;
+    }
+    .p-cipher-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 3mm;
+    }
+    .p-upside-down {
+      display: inline-block;
+      transform: rotate(180deg);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 6.2pt;
+      color: #444444;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .p-checklist-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.8mm 3.5mm;
+      border: 0.75pt solid #333333;
+      padding: 2.2mm 2.6mm;
+    }
+    .p-check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.6mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      line-height: 1.34;
+    }
+    .p-checkbox {
+      font-size: 10.5pt;
+      line-height: 1;
     }
     .verdict-box {
       border: 0.9pt solid #000000;
-      padding: 1.5mm 2.3mm 1.8mm 2.3mm;
-      margin-bottom: 1.5mm;
+      padding: ${isDenseDebate ? '1.4mm 2.2mm 1.7mm 2.2mm' : '2.2mm 2.8mm 2.4mm 2.8mm'};
+      margin-bottom: ${isDenseDebate ? '1.4mm' : '2.4mm'};
       break-inside: avoid;
       page-break-inside: avoid;
     }
+    .weak-claim {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7.7pt;
+      background: #f5f5f5;
+      border-left: 2.2pt solid #000000;
+      padding: 1mm 1.8mm;
+      margin-bottom: 1.1mm;
+    }
     .verdict-q {
-      margin: 0 0 0.7mm 0;
-      font-size: 7.9pt;
+      margin: 0 0 ${isDenseDebate ? '0.65mm' : '1.1mm'} 0;
+      font-size: ${isDenseDebate ? '7.8pt' : isKs2 ? '9pt' : '8.4pt'};
       font-weight: 700;
     }
     .verdict-stems {
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6.8pt;
+      font-size: ${isDenseDebate ? '6.7pt' : isKs2 ? '7.8pt' : '7.3pt'};
       color: #222222;
-      margin: 0 0 1mm 0;
+      margin: 0 0 ${isDenseDebate ? '0.9mm' : '1.3mm'} 0;
     }
     .ruled-lines {
       display: flex;
       flex-direction: column;
     }
     .ruled-line {
-      height: 5.9mm;
-      border-bottom: 0.6pt solid #444444;
+      height: ${ruledHeightMm};
+      border-bottom: 0.65pt solid #444444;
       width: 100%;
     }
     .typed-note {
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 7.9pt;
-      line-height: 1.36;
-      padding: 1mm 0;
+      font-size: 8.2pt;
+      line-height: 1.38;
+      padding: 1.2mm 0;
       border-top: 0.5pt dashed #666666;
       border-bottom: 0.5pt dashed #666666;
       white-space: pre-wrap;
@@ -652,12 +1755,12 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
       justify-content: space-between;
       align-items: baseline;
       gap: 3mm;
-      border-top: 0.75pt solid #000000;
-      padding-top: 1mm;
+      border-top: 0.8pt solid #000000;
+      padding-top: ${isDenseDebate ? '0.9mm' : '1.4mm'};
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 6.3pt;
-      line-height: 1.25;
+      font-size: ${isDenseDebate ? '6.2pt' : '6.7pt'};
+      line-height: 1.28;
       color: #222222;
     }
   </style>
@@ -665,7 +1768,7 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
 <body>
   <main class="sheet">
     <header class="masthead">
-      <span>The History Revision Hub &bull; Go Deeper Extension Sheet</span>
+      <span>The History Revision Hub &bull; ${escHtml(kicker)}</span>
       <span class="masthead-badge">${escHtml(data.badge || 'Stretch Reading')} &bull; ${Number(data.readingMinutes) || 5}-Min Read</span>
     </header>
 
@@ -677,39 +1780,17 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
     ${
       data.mysteryHook
         ? `<section class="hook-box">
-            <div class="hook-label">The Mystery Hook</div>
+            <div class="hook-label">${escHtml(isKs2 ? 'The Detective Mystery' : 'The Mystery Hook')}</div>
             <p>${escHtml(data.mysteryHook)}</p>
           </section>`
         : ''
     }
 
-    <section>
-      <h2 class="sec-title">Two Sides of the Debate</h2>
-      ${topPair.length > 0 ? `<div class="debate-grid">${topPair.map(renderSectionHtml).join('')}</div>` : ''}
-      ${synthesis ? `<div class="synthesis-wrap">${renderSectionHtml(synthesis)}</div>` : ''}
-    </section>
-
-    <section>
-      <h2 class="sec-title">Three Verified Primary Clues</h2>
-      <div class="clues-grid">
-        ${clues
-          .map(
-            (c, i) => `
-          <article class="clue-box">
-            <div class="clue-tag">${escHtml(c.label || `Clue ${i + 1}`)}${c.date ? ` &bull; ${escHtml(c.date)}` : ''}</div>
-            <h4>${escHtml(c.title || '')}</h4>
-            <p class="clue-quote">${escHtml(c.quoteOrSummary || '')}</p>
-            ${c.whyItMatters ? `<p class="clue-note"><strong>Check:</strong> ${escHtml(c.whyItMatters)}</p>` : ''}
-            ${c.sourceAttribution ? `<div class="clue-attr">${escHtml(c.sourceAttribution)}</div>` : ''}
-          </article>
-        `,
-          )
-          .join('')}
-      </div>
-    </section>
+    ${renderFormatBodyPrintHTML(data)}
 
     <section class="verdict-box">
-      <h2 class="sec-title" style="border-bottom: none; margin-bottom: 1mm;">Your Historian&rsquo;s Verdict (Optional 3&ndash;4 Line Reflection)</h2>
+      <h2 class="sec-title" style="border-bottom: none; margin-bottom: 0.8mm;">${escHtml(data.verdictPrompt?.heading || (isKs2 ? 'Your Detective Conclusion (Optional)' : 'Your Historian’s Verdict (Optional 3–4 Line Reflection)'))}</h2>
+      ${weakClaim ? `<div class="weak-claim"><strong>Claim to upgrade:</strong> &ldquo;${escHtml(weakClaim)}&rdquo;</div>` : ''}
       <p class="verdict-q">${escHtml(data.verdictPrompt?.question || '')}</p>
       ${
         stems.length > 0
@@ -719,17 +1800,12 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
       ${
         cleanNote
           ? `<div class="typed-note">${escHtml(cleanNote)}</div>`
-          : `<div class="ruled-lines" aria-hidden="true">
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-            </div>`
+          : `<div class="ruled-lines" aria-hidden="true">${'<div class="ruled-line"></div>'.repeat(ruledLineCount)}</div>`
       }
     </section>
 
     <footer class="footer-line">
-      <span><strong>The History Revision Hub</strong> &bull; Key Stage 3 Extension Reading</span>
+      <span><strong>The History Revision Hub</strong> &bull; ${escHtml(ksFooter)}</span>
       <span>${
         curiosity.length > 0
           ? `Further Curiosity: ${curiosity.map((c) => escHtml(c.archiveOrMuseum ? `${c.title} — ${c.archiveOrMuseum}` : c.title)).join(' | ')}`
@@ -744,7 +1820,7 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
 export async function printExtensionSheetBySlug(slug, options = {}) {
   if (typeof document === 'undefined') return;
   const data = await loadExtensionSheetData(slug);
-  if (isExtensionBlockedContext(options.unitId || data.unitId)) return;
+  if (isExtensionBlockedContext(options.unitId || data.unitId, data)) return;
 
   const note = readLocalVerdictDraft(data.slug || slug);
   const printHtml = buildExtensionPrintDocumentHTML(data, note);
@@ -786,7 +1862,6 @@ export async function printExtensionSheetBySlug(slug, options = {}) {
 
 export async function openExtensionSheetModal(slug, options = {}) {
   if (typeof document === 'undefined') return;
-  if (isExtensionBlockedContext(options.unitId)) return;
 
   const dialog = ensureExtensionDialog();
   const savedScrollY = window.scrollY || document.documentElement.scrollTop || 0;
@@ -814,7 +1889,7 @@ export async function openExtensionSheetModal(slug, options = {}) {
       </div>
       <div class="hh-ext-loading-body">
         <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-        <span>Opening stretch reading sheet...</span>
+        <span>Opening extension reading sheet...</span>
       </div>
     </div>
   `;
@@ -865,6 +1940,36 @@ export async function openExtensionSheetModal(slug, options = {}) {
         printExtensionSheetBySlug(data.slug, { unitId: data.unitId });
       });
     });
+
+    const cipherBtn = dialog.querySelector('[data-ext-cipher-toggle]');
+    if (cipherBtn) {
+      const answerEl = dialog.querySelector('.hh-ext-cipher-answer');
+      cipherBtn.addEventListener('click', () => {
+        if (!answerEl) return;
+        const willShow = answerEl.hasAttribute('hidden');
+        if (willShow) {
+          answerEl.removeAttribute('hidden');
+          cipherBtn.setAttribute('aria-expanded', 'true');
+          cipherBtn.innerHTML = '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Hide Decoded Phrase';
+        } else {
+          answerEl.setAttribute('hidden', '');
+          cipherBtn.setAttribute('aria-expanded', 'false');
+          cipherBtn.innerHTML = '<i class="fa-solid fa-key" aria-hidden="true"></i> Reveal Decoded Phrase';
+        }
+      });
+    }
+
+    const checkInputs = dialog.querySelectorAll('[data-ext-check-idx]');
+    if (checkInputs.length > 0) {
+      const state = readLocalChecklistState(data.slug);
+      checkInputs.forEach((inp) => {
+        inp.addEventListener('change', () => {
+          const idx = inp.getAttribute('data-ext-check-idx');
+          state[idx] = Boolean(inp.checked);
+          writeLocalChecklistState(data.slug, state);
+        });
+      });
+    }
 
     const textarea = dialog.querySelector('.hh-ext-verdict-textarea');
     if (textarea) {

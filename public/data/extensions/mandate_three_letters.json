@@ -1,0 +1,72 @@
+{
+  "slug": "mandate_three_letters",
+  "unitId": "cme_new",
+  "lessonIndex": 0,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • Edexcel Paper 2",
+  "format": "diplomatic_crossroads",
+  "badge": "Ethical & Diplomatic Crossroads • 1915–1917",
+  "readingMinutes": 6,
+  "title": "Three Wartime Letters, One Strip of Land (1915–1917)",
+  "subtitle": "Putting McMahon–Hussein, Sykes–Picot, and the Balfour Declaration side by side to test why Whitehall trapped itself in Palestine.",
+  "mysteryHook": "Between October 1915 and November 1917, British diplomats fighting for survival against Germany and the Ottoman Empire made three sweeping promises about the same corner of the Middle East. Each document used careful legal wording designed to win an urgent wartime ally—leaving Britain facing an impossible Mandate after 1918.",
+  "matrixHeading": "Side-by-Side Clause Audit — Three Wartime Commitments",
+  "commitmentMatrix": [
+    {
+      "date": "24 Oct 1915",
+      "recipient": "Sharif Hussein of Mecca",
+      "document": "McMahon–Hussein Correspondence",
+      "exactQuote": "“Great Britain is prepared to recognise and support the independence of the Arabs in all the regions within the limits demanded by the Sherif of Mecca.”",
+      "promiseSummary": "In return for launching the 1916 Arab Revolt against Ottoman rule, Arab leaders believed Britain promised an independent Arab state including Palestine.",
+      "catchOrAmbiguity": "Sir Henry McMahon excluded lands “lying to the west of the districts of Damascus, Homs, Hama and Aleppo”—phrasing Britain later claimed excluded Palestine, while Arab leaders argued Palestine lay south, not west."
+    },
+    {
+      "date": "16 May 1916",
+      "recipient": "Britain & France (Secret)",
+      "document": "The Sykes–Picot Agreement",
+      "exactQuote": "“In the brown area [Palestine] there shall be established an international administration, the form of which is to be decided upon after consultation with Russia...”",
+      "promiseSummary": "British envoy Sir Mark Sykes and French diplomat François Georges-Picot secretly carved Ottoman Arab provinces into British and French zones of direct rule and influence.",
+      "catchOrAmbiguity": "Exposed by Russia’s Bolsheviks in November 1917, the secret deal shattered Arab trust—proving imperial European borders were being drawn behind Sharif Hussein’s back."
+    },
+    {
+      "date": "2 Nov 1917",
+      "recipient": "Lord Walter Rothschild",
+      "document": "The Balfour Declaration",
+      "exactQuote": "“His Majesty’s Government view with favour the establishment in Palestine of a national home for the Jewish people... nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities.”",
+      "promiseSummary": "Foreign Secretary Arthur Balfour backed a Jewish ‘national home’ in Palestine to rally wartime support in the USA and Russia and secure a friendly buffer near the Suez Canal.",
+      "catchOrAmbiguity": "It spoke of a ‘national home’ (not explicitly a state) and guaranteed Arab ‘civil and religious’ rights—conspicuously omitting Arab political rights despite Arabs forming ~90% of the population."
+    }
+  ],
+  "crossroadsContext": {
+    "eyebrow": "Whitehall’s 1922 Trap",
+    "heading": "Wartime Panic or Calculated Imperialism?",
+    "paragraphs": [
+      "Historians still debate how British ministers ended up with three colliding pledges. Some argue Whitehall departments simply failed to coordinate during the darkest months of the First World War—the Arab Bureau in Cairo wrote to Mecca while the Foreign Office in London negotiated with Paris and Zionist leaders.",
+      "Others contend Britain deliberately left phrases vague (‘national home’, ‘districts of Damascus’) so London could retain strategic control over Palestine, Haifa’s oil port, and the Suez Canal approaches once Ottoman rule collapsed. Either way, when the League of Nations granted Britain the Mandate in 1922, satisfying one promise meant breaking another."
+    ]
+  },
+  "verdictPrompt": {
+    "heading": "Your Diplomatic Judgement (Optional)",
+    "question": "Looking at the exact wording of all three documents, was Britain’s post-war crisis in Palestine caused more by desperate wartime improvisation or by deliberate imperial ambiguity?",
+    "starterStems": [
+      "Comparing the exact clauses of 1915–1917 suggests the deeper problem was...",
+      "The wording of the Balfour Declaration created an unavoidable clash because...",
+      "Even if Whitehall acted out of wartime desperation in 1915–17, the secret Sykes–Picot deal shows..."
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Original Balfour Declaration Letter (2 November 1917)",
+      "archiveOrMuseum": "British Library (Add MS 41178)",
+      "note": "Read Arthur Balfour’s 67-word typed letter to Lord Rothschild alongside its earlier Cabinet drafts.",
+      "url": ""
+    },
+    {
+      "title": "The Sykes–Picot Map (May 1916)",
+      "archiveOrMuseum": "The National Archives, Kew (FO 371/2777)",
+      "note": "Inspect the original colour-shaded map initialled by Sir Mark Sykes and François Georges-Picot.",
+      "url": "https://www.nationalarchives.gov.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in UK Foreign Office records (1915–1917): FO 371/2777 and British Library Add MS 41178"
+}

@@ -626,7 +626,7 @@ export function generateKeyIndividualCardHTML(person) {
   }
 
   const cardUnitId = person?.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '';
-  const cardExts = !isKs2 ? getExtensionsForPersonSync(cardUnitId, person?.name) : [];
+  const cardExts = getExtensionsForPersonSync(cardUnitId, person?.name);
   if (cardExts.length > 0) {
     backHtml += `<div class="hh-ext-card-slot no-print">${cardExts.map((ext) => renderInlineExtensionPillHTML(ext, 'card')).join('')}</div>`;
   }

@@ -41,6 +41,7 @@ import {
   getCanonicalGcsePaperCode,
   getRecommendedExamMins,
   renderInlineTaskTimerBarHTML,
+  renderLevel2ExaminerCapCalloutHTML,
 } from './lesson_exam_practice_panel.js';
 import { getLessonMockQuestions } from './mock_exam_bank_data.js';
 import { buildComprehensiveVocabDict, highlightGlossaryInProse } from './disciplinary_glossary.js';
@@ -10587,6 +10588,15 @@ export function renderLesson(lesson) {
                 `
                     : ''
                 }
+                ${renderLevel2ExaminerCapCalloutHTML({
+                  unitId,
+                  q,
+                  tierKey: key,
+                  tierObj: t,
+                  tierIndex: idx,
+                  totalTiers: tierKeys.length,
+                  isTop,
+                })}
               </div>
             `;
             })

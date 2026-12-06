@@ -843,6 +843,12 @@ export function initDossierPopover() {
           : '';
       const shortRole = String(entity.role || '').split(/[—;,]/)[0].trim();
 
+      const ks2DossierExts = getExtensionsForPersonSync(entity.unitId, entity.displayName);
+      const ks2DossierExtHtml =
+        ks2DossierExts.length > 0
+          ? ks2DossierExts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('')
+          : '';
+
       popover.innerHTML = `
         <div class="dossier-pop-header" style="border-bottom-color: ${accentBg};">
           ${thumbHtml}
@@ -865,12 +871,20 @@ export function initDossierPopover() {
           ${shortFamous ? `<div style="background:#fffbeb;border-left:3px solid #f59e0b;padding:7px 10px;border-radius:0 6px 6px 0;font-size:0.82rem;line-height:1.4;color:#78350f;"><strong>⭐ Famous for:</strong> ${fmtDossierRichText(shortFamous)}</div>` : ''}
         </div>
         <div class="dossier-pop-footer">
+          ${ks2DossierExtHtml}
           <button type="button" class="dossier-pop-jump-btn" style="color: ${accentBg}; border-color: ${isOrg ? '#99f6e4' : '#bfdbfe'}; background: ${isOrg ? '#f0fdfa' : '#eff6ff'};" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
             <i class="fa-solid fa-users"></i>
             <span>Meet Everyone in This Topic &rarr;</span>
           </button>
         </div>
       `;
+      if (ks2DossierExtHtml) {
+        popover.querySelectorAll('[data-action="open-extension-sheet"]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            hideDossierPopover();
+          });
+        });
+      }
       popover.classList.add('visible');
       positionPopover(chipEl);
       return;

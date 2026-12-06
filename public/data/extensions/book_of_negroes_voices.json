@@ -1,0 +1,88 @@
+{
+  "slug": "book_of_negroes_voices",
+  "unitId": "first_british_empire",
+  "lessonIndex": 4,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Extension Reading",
+  "format": "archival_ledger",
+  "badge": "Forgotten Voice Micro-History • 1783",
+  "readingMinutes": 5,
+  "title": "Deborah Squash & Boston King: Names Inside the 1783 Book of Negroes",
+  "subtitle": "How a British naval embarkation ledger preserved the names of 3,000 formerly enslaved people who claimed freedom in 1783.",
+  "mysteryHook": "In May 1783, George Washington met British commander Sir Guy Carleton on the Hudson River and demanded the return of enslaved people who had fled Patriot plantations. Carleton refused to break wartime promises of freedom. Instead, British and American clerks sat at New York Harbour recording 3,000 Black Loyalists—including people who had escaped Washington’s own estate at Mount Vernon—inside a leather-bound ledger called the Book of Negroes.",
+  "ledgerExtract": {
+    "eyebrow": "Primary Register Extract",
+    "heading": "Inside the Inspection Ledger (New York Harbour, 1783)",
+    "documentTitle": "Inspection Roll of Negroes (The Book of Negroes)",
+    "archiveRef": "The National Archives (TNA PRO 30/55/100) & Nova Scotia Archives",
+    "columns": ["Passenger & Age", "Clerk’s Description", "Vessel & Destination", "Claimant / Freedom Note"],
+    "rows": [
+      [
+        "Deborah Squash (20)",
+        "\"Stout wench\" — sailed with husband Harvey Squash (16)",
+        "Polly — bound for Port Roseway (Nova Scotia)",
+        "\"Formerly the property of Genl. Washington, left him about 4 years ago\""
+      ],
+      [
+        "Boston King (23)",
+        "\"Stout fellow\" — sailed with wife Violet King (35)",
+        "L’Abondance — bound for Port Roseway (Nova Scotia)",
+        "\"Formerly the property of Richard Waring, Charles Town; left him 4 years ago\""
+      ],
+      [
+        "Harry Washington (43)",
+        "\"Fine fellow\" — veteran of the Black Pioneers",
+        "L’Abondance — bound for Port Roseway (Nova Scotia)",
+        "\"Formerly the property of Genl. Washington; left him 7 years ago\""
+      ]
+    ],
+    "caption": "Joint British-American boards inspected passengers before sailing so owners could later claim financial compensation—accidentally creating the richest surviving archive of Black Revolutionary freedom seekers."
+  },
+  "profilesHeading": "Two Parallel Journeys Beyond the Ledger",
+  "parallelProfiles": [
+    {
+      "badge": "Mount Vernon to Nova Scotia",
+      "name": "Deborah Squash",
+      "origin": "Escaped George Washington’s Virginia Estate (c. 1779–1781)",
+      "paragraphs": [
+        "Deborah Squash was about sixteen when she fled Mount Vernon during the Revolutionary War, likely boarding the British warship HMS Savage on the Potomac River in April 1781 alongside sixteen other people enslaved by Washington.",
+        "In British-held New York she married Harvey Squash. When the 1783 peace treaty threatened re-enslavement, she stood before inspectors holding a General Birch freedom certificate and boarded the ship Polly for Nova Scotia."
+      ],
+      "aftermathTag": "Settled near Shelburne and Birchtown in Nova Scotia—one of the largest free Black settlements outside Africa."
+    },
+    {
+      "badge": "South Carolina to Sierra Leone",
+      "name": "Boston King",
+      "origin": "Carpenter & Methodist Preacher (c. 1760–1802)",
+      "paragraphs": [
+        "Trained as a skilled carpenter in South Carolina, Boston King risked recapture by slipping behind British lines near Charleston in 1780. Surviving smallpox and naval capture, he reached New York and married Violet.",
+        "After officials in Nova Scotia broke promises of equal farmland, King joined 1,196 Black Loyalists who sailed across the Atlantic in 1792 to found Freetown in Sierra Leone. In 1798 he published his own memoir in London."
+      ],
+      "aftermathTag": "Became a teacher and preacher in Freetown, leaving one of the earliest Black British-Atlantic autobiographies."
+    }
+  ],
+  "verdictPrompt": {
+    "heading": "What the Clerk Recorded — and What the Ledger Hid",
+    "question": "British clerks wrote the Book of Negroes to settle property disputes between empires. Why is that same ledger so valuable to historians studying Black agency today—and what voices can it never tell us alone?",
+    "starterStems": [
+      "The 1783 ledger proves enslaved people seized their own freedom because...",
+      "Although clerks used cold property labels, cross-checking with Boston King’s memoir reveals...",
+      "A ledger cannot capture every feeling or motive because..."
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The Book of Negroes (1783) Digitised Ledger",
+      "archiveOrMuseum": "Nova Scotia Archives (Halifax)",
+      "note": "Browse the surviving 1783 embarkation roll listing nearly 3,000 Black Loyalists who sailed from New York.",
+      "url": "https://archives.novascotia.ca/africanns/book-of-negroes/"
+    },
+    {
+      "title": "Memoirs of the Life of Boston King (1798)",
+      "archiveOrMuseum": "The Methodist Magazine (London)",
+      "note": "King’s first-hand account of escaping slavery, surviving the 1783 New York panic, and sailing to Sierra Leone.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in TNA PRO 30/55/100 (Carleton Papers, 1783) and Boston King’s 1798 memoir"
+}

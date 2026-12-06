@@ -1,9 +1,11 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "extensions": [
     {
       "unitId": "industrialisation_and_empire",
       "lessonIndex": 0,
+      "keyStage": "KS3",
+      "format": "historiography_debate",
       "slug": "henry_cort_iron_debate",
       "title": "Henry Cort & the Jamaica Ironworks Debate",
       "pillTitle": "Henry Cort & the Jamaica Debate",
@@ -18,6 +20,189 @@
       ],
       "personNames": [
         "Henry Cort"
+      ]
+    },
+    {
+      "unitId": "first_british_empire",
+      "lessonIndex": 4,
+      "keyStage": "KS3",
+      "format": "archival_ledger",
+      "slug": "book_of_negroes_voices",
+      "title": "Deborah Squash & Boston King: Names Inside the 1783 Book of Negroes",
+      "pillTitle": "Inside the 1783 Book of Negroes",
+      "subtitle": "How a British naval embarkation ledger preserved the names of 3,000 formerly enslaved people who claimed freedom in 1783.",
+      "readingMinutes": 5,
+      "badge": "Forgotten Voice Micro-History • 1783",
+      "triggerKeywords": [
+        "Book of Negroes",
+        "Deborah Squash",
+        "Boston King",
+        "Sir Guy Carleton"
+      ],
+      "personNames": [
+        "Boston King, Deborah Squash & The Black Loyalists",
+        "Boston King",
+        "Deborah Squash"
+      ]
+    },
+    {
+      "unitId": "australia",
+      "lessonIndex": 0,
+      "keyStage": "KS3",
+      "format": "object_biography",
+      "slug": "tupaia_pacific_chart",
+      "title": "Tupaia’s 1769 Chart: Reading 2,000 Miles of Pacific Without a Compass",
+      "pillTitle": "Tupaia’s 1769 Pacific Chart",
+      "subtitle": "How a single ink map drawn aboard HMS Endeavour reveals the clash between European grid cartography and Polynesian wayfinding.",
+      "readingMinutes": 5,
+      "badge": "Cartographic Object Biography • 1769",
+      "triggerKeywords": [
+        "Tupaia",
+        "Polynesian",
+        "130 islands"
+      ],
+      "personNames": [
+        "Tupaia",
+        "Captain James Cook"
+      ]
+    },
+    {
+      "unitId": "second_british_empire",
+      "lessonIndex": 0,
+      "keyStage": "KS3",
+      "format": "global_local_bridge",
+      "slug": "portsmouth_block_mills",
+      "title": "The Portsmouth Block Mills (1803): How Hampshire Built the World’s First Assembly Line",
+      "pillTitle": "Portsmouth Block Mills (1803)",
+      "subtitle": "More than a century before Henry Ford’s Model T, 45 steam-driven machines in Portsmouth Royal Dockyard mass-produced the rigging of Nelson’s fleet.",
+      "readingMinutes": 5,
+      "badge": "Global / Local Bridge • 1803–1808",
+      "triggerKeywords": [
+        "Portsmouth Royal Dockyard",
+        "Marc Brunel",
+        "steam block mills"
+      ],
+      "personNames": [
+        "Admiral Lord Nelson"
+      ]
+    },
+    {
+      "unitId": "crime_punishment",
+      "lessonIndex": 19,
+      "keyStage": "GCSE",
+      "format": "forensic_casefile",
+      "slug": "whitechapel_1888_cold_case",
+      "title": "Cold Case 1888: Testing the Whitechapel Letters & the Goulston Street Clue",
+      "pillTitle": "Cold Case 1888: Whitechapel Files",
+      "subtitle": "How Scotland Yard files separate Victorian press hoaxes from genuine 1888 crime-scene evidence.",
+      "readingMinutes": 6,
+      "badge": "Forensic Cold Case • MEPO 3/140–142",
+      "triggerKeywords": [
+        "Goulston Street",
+        "Dear Boss",
+        "From Hell",
+        "Sir Charles Warren",
+        "MEPO 3"
+      ],
+      "personNames": [
+        "Sir Charles Warren & Inspector Frederick Abberline",
+        "Whitechapel Vigilance Committee",
+        "H Division (Met Police) & Scotland Yard CID"
+      ]
+    },
+    {
+      "unitId": "weimar_nazi_germany",
+      "lessonIndex": 11,
+      "keyStage": "GCSE",
+      "format": "scholarship_stretch",
+      "slug": "weimar_dissent_scholarship",
+      "title": "Grumbling, Jazz or Treason? Mapping Dissent Under Terror (1933–1939)",
+      "pillTitle": "Mapping Nazi Dissent (Grade 8/9)",
+      "subtitle": "How university historians Detlev Peukert, Ian Kershaw, and Mary Fulbrook replace simple ‘obedience vs rebellion’ labels with a four-tier spectrum.",
+      "readingMinutes": 6,
+      "badge": "Grade 8/9 Scholarship • Paper 3 Q3(d)",
+      "triggerKeywords": [
+        "Passive Resistance",
+        "Edelweiss Pirates",
+        "Swing Youth",
+        "Sopade",
+        "Martin Niemöller"
+      ],
+      "personNames": [
+        "Martin Niemöller",
+        "Dietrich Bonhoeffer",
+        "Prof. Ian Kershaw",
+        "Prof. Mary Fulbrook",
+        "Prof. Richard J. Evans"
+      ]
+    },
+    {
+      "unitId": "cme_new",
+      "lessonIndex": 0,
+      "keyStage": "GCSE",
+      "format": "diplomatic_crossroads",
+      "slug": "mandate_three_letters",
+      "title": "Three Wartime Letters, One Strip of Land (1915–1917)",
+      "pillTitle": "Three Wartime Letters (1915–17)",
+      "subtitle": "Putting McMahon–Hussein, Sykes–Picot, and the Balfour Declaration side by side to test why Whitehall trapped itself in Palestine.",
+      "readingMinutes": 6,
+      "badge": "Ethical & Diplomatic Crossroads • 1915–1917",
+      "triggerKeywords": [
+        "McMahon-Hussein",
+        "Sykes-Picot",
+        "Balfour Declaration",
+        "Mandate"
+      ],
+      "personNames": [
+        "Arthur Balfour",
+        "Theodor Herzl",
+        "King Abdullah I of Jordan"
+      ]
+    },
+    {
+      "unitId": "aqa_elizabethan_england",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "format": "cipher_decode",
+      "slug": "babington_cipher_dilemma",
+      "title": "The Beer-Barrel Cipher & Elizabeth’s 19-Year Dilemma (1568–1587)",
+      "pillTitle": "Crack the 1586 Babington Cipher",
+      "subtitle": "Crack a snippet of Mary, Queen of Scots’s 1586 Babington code—then weigh the four impossible choices on Elizabeth I’s desk.",
+      "readingMinutes": 6,
+      "badge": "Cipher Lab & Cabinet Dilemma • 1586–1587",
+      "triggerKeywords": [
+        "Babington",
+        "Thomas Phelippes",
+        "Gilbert Gifford",
+        "Fotheringhay"
+      ],
+      "personNames": [
+        "Mary, Queen of Scots (Mary Stuart)",
+        "Sir Francis Walsingham",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley"
+      ]
+    },
+    {
+      "unitId": "ks2_anglo_saxons_vikings",
+      "lessonIndex": 1,
+      "keyStage": "KS2",
+      "format": "ks2_detective",
+      "slug": "ks2_sutton_hoo_detective",
+      "title": "History Detective: Whose Ghost Ship Lay Beneath Sutton Hoo Mound 1?",
+      "pillTitle": "Sutton Hoo Ghost Ship Mystery",
+      "subtitle": "No body and no nameplate survived inside the 27-metre Suffolk ship—so how did archaeologists work out who was buried there?",
+      "readingMinutes": 4,
+      "badge": "History Detective • AD 625",
+      "triggerKeywords": [
+        "Sutton Hoo",
+        "Mound 1",
+        "King Raedwald",
+        "Basil Brown",
+        "Edith Pretty"
+      ],
+      "personNames": [
+        "King Raedwald of East Anglia & Edith Pretty"
       ]
     }
   ]

@@ -1179,9 +1179,10 @@ const bootHistoryHubApp = async () => {
     });
   }
 
-  // Direct "Go Deeper" Extension Sheet Overlay (?extension=<slug>)
+  // Direct "Go Deeper" / KS2 "History Detective" Extension Sheet Overlay (?extension=<slug>)
+  // Strict KS2 allow-list is enforced inside loadExtensionSheetData() against the loaded sheet's keyStage + unitId.
   const extensionParam = (urlParams.get('extension') || '').trim();
-  if (extensionParam && !isKs2ActiveContext(unit)) {
+  if (extensionParam) {
     import('./extension_sheet_modal.js')
       .then(({ openExtensionSheetModal }) => {
         setTimeout(() => {

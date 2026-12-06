@@ -24,10 +24,30 @@ function escHtml(val) {
     .replace(/'/g, '&#39;');
 }
 
-export function isExtensionBlockedContext(explicitUnitId = '') {
-  if (isKs2ActiveContext(explicitUnitId)) return true;
-  if (explicitUnitId && isKs2UnitId(explicitUnitId)) return true;
-  return false;
+export function isKs2ExtensionEntry(entryOrData) {
+  if (!entryOrData) return false;
+  const uid = String(entryOrData.unitId || '').trim();
+  const ks = String(entryOrData.keyStage || '').trim().toUpperCase();
+  return ks === 'KS2' && isKs2UnitId(uid);
+}
+
+/**
+ * Strict KS2 Safeguarding Fence:
+ * - Outside KS2 context: allow all valid extension sheets.
+ * - Inside KS2 context (ks2_* unit, ?portal=ks2, or KS2-only pinned view):
+ *   permit ONLY sheets explicitly tagged `keyStage === "KS2"` and bound to a `ks2_*` unitId.
+ *   All KS3/GCSE extension sheets remain strictly unreachable.
+ */
+export function isExtensionBlockedContext(explicitUnitId = '', entryOrData = null) {
+  const inKs2 = isKs2ActiveContext(explicitUnitId);
+  if (!inKs2) return false;
+  if (entryOrData) {
+    return !isKs2ExtensionEntry(entryOrData);
+  }
+  if (explicitUnitId && isKs2UnitId(explicitUnitId)) {
+    return false;
+  }
+  return true;
 }
 
 export function isExtensionIndexLoaded() {
@@ -54,6 +74,8 @@ function registerManifestEntries(raw) {
       lessonIndex,
       unitId: String(item.unitId).trim(),
       slug: String(item.slug).trim(),
+      keyStage: String(item.keyStage || (isKs2UnitId(item.unitId) ? 'KS2' : 'KS3')).trim(),
+      format: String(item.format || 'historiography_debate').trim(),
       readingMinutes: Number(item.readingMinutes) || 5,
       triggerKeywords: Array.isArray(item.triggerKeywords) ? item.triggerKeywords : [],
       personNames: Array.isArray(item.personNames) ? item.personNames : [],
@@ -68,9 +90,6 @@ function registerManifestEntries(raw) {
 
 export function preloadExtensionIndex() {
   if (typeof window === 'undefined' || typeof fetch !== 'function') {
-    return Promise.resolve(false);
-  }
-  if (isExtensionBlockedContext()) {
     return Promise.resolve(false);
   }
   if (indexLoaded) return Promise.resolve(true);
@@ -99,7 +118,8 @@ export function getExtensionsForLessonSync(unitId, lessonIndex) {
   if (!indexLoaded || !unitId || isExtensionBlockedContext(unitId)) return [];
   const idx = Number(lessonIndex);
   if (!Number.isInteger(idx) || idx < 0) return [];
-  return byUnitLesson.get(`${String(unitId).trim()}:${idx}`) || [];
+  const raw = byUnitLesson.get(`${String(unitId).trim()}:${idx}`) || [];
+  return raw.filter((entry) => !isExtensionBlockedContext(unitId, entry));
 }
 
 export function getExtensionsForPersonSync(unitId, personName) {
@@ -110,6 +130,7 @@ export function getExtensionsForPersonSync(unitId, personName) {
   const hits = [];
   for (const entry of bySlug.values()) {
     if (entry.unitId !== uid) continue;
+    if (isExtensionBlockedContext(uid, entry)) continue;
     const personMatch = entry.personNames.some((p) => {
       const lp = String(p || '').trim().toLowerCase();
       return lp && (lp === needle || needle.includes(lp) || lp.includes(needle));
@@ -123,7 +144,7 @@ export function getExtensionManifestBySlug(slug) {
   if (!slug || !indexLoaded) return null;
   const entry = bySlug.get(String(slug).trim()) || null;
   if (!entry) return null;
-  if (isExtensionBlockedContext(entry.unitId)) return null;
+  if (isExtensionBlockedContext(entry.unitId, entry)) return null;
   return entry;
 }
 
@@ -146,19 +167,24 @@ export function matchExtensionForBlock(extensions, block) {
 }
 
 export function renderStretchBarHTML(ext) {
-  if (!ext || isExtensionBlockedContext(ext.unitId)) return '';
+  if (!ext || isExtensionBlockedContext(ext.unitId, ext)) return '';
+  const isKs2Sheet = isKs2ExtensionEntry(ext);
   const slug = escHtml(ext.slug);
   const unitId = escHtml(ext.unitId);
   const lessonIndex = escHtml(ext.lessonIndex);
   const mins = Number(ext.readingMinutes) || 5;
   const badgeHtml = ext.badge ? `<span class="hh-ext-badge">${escHtml(ext.badge)}</span>` : '';
+  const kickerText = isKs2Sheet ? 'History Detective Challenge' : 'Finished early? Go Deeper';
+  const openBtnLabel = isKs2Sheet
+    ? `Open Detective Sheet (${mins}-min read)`
+    : `Open Stretch Sheet (${mins}-min read)`;
 
   return `
-    <aside class="hh-ext-stretch-bar no-print" aria-label="Go Deeper Extension Sheet" data-extension-slug="${slug}">
+    <aside class="hh-ext-stretch-bar${isKs2Sheet ? ' is-ks2-detective' : ''} no-print" aria-label="${isKs2Sheet ? 'History Detective Extension Sheet' : 'Go Deeper Extension Sheet'}" data-extension-slug="${slug}">
       <div class="hh-ext-stretch-copy">
         <div class="hh-ext-stretch-kicker-row">
           <span class="hh-ext-kicker">
-            <i class="fa-solid fa-compass" aria-hidden="true"></i> Finished early? Go Deeper
+            <i class="fa-solid ${isKs2Sheet ? 'fa-magnifying-glass' : 'fa-compass'}" aria-hidden="true"></i> ${kickerText}
           </span>
           ${badgeHtml}
         </div>
@@ -175,7 +201,7 @@ export function renderStretchBarHTML(ext) {
           data-lesson-index="${lessonIndex}"
         >
           <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-          <span>Open Stretch Sheet (${mins}-min read)</span>
+          <span>${openBtnLabel}</span>
         </button>
         <button
           type="button"
@@ -194,12 +220,14 @@ export function renderStretchBarHTML(ext) {
 }
 
 export function renderInlineExtensionPillHTML(ext, variant = 'block') {
-  if (!ext || isExtensionBlockedContext(ext.unitId)) return '';
+  if (!ext || isExtensionBlockedContext(ext.unitId, ext)) return '';
+  const isKs2Sheet = isKs2ExtensionEntry(ext);
   const slug = escHtml(ext.slug);
   const unitId = escHtml(ext.unitId);
   const lessonIndex = escHtml(ext.lessonIndex);
   const mins = Number(ext.readingMinutes) || 5;
   const label = escHtml(ext.pillTitle || ext.title);
+  const prefix = isKs2Sheet ? 'History Detective:' : 'Go Deeper:';
   const extraClass =
     variant === 'dossier'
       ? ' hh-ext-inline-pill--dossier'
@@ -210,7 +238,7 @@ export function renderInlineExtensionPillHTML(ext, variant = 'block') {
   return `
     <button
       type="button"
-      class="hh-ext-inline-pill${extraClass} no-print"
+      class="hh-ext-inline-pill${extraClass}${isKs2Sheet ? ' is-ks2-detective' : ''} no-print"
       data-action="open-extension-sheet"
       data-extension-slug="${slug}"
       data-unit-id="${unitId}"
@@ -218,7 +246,7 @@ export function renderInlineExtensionPillHTML(ext, variant = 'block') {
       onclick="event.stopPropagation();"
     >
       <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-      <span>Go Deeper: <strong>${label}</strong></span>
+      <span>${prefix} <strong>${label}</strong></span>
       <span class="hh-ext-pill-meta">${mins}-min read</span>
     </button>
   `;
@@ -304,13 +332,21 @@ export function hydrateKeyIndividualExtensions(container, unitId) {
 }
 
 export async function openExtensionSheet(slug, options = {}) {
-  if (!slug || isExtensionBlockedContext(options.unitId)) return;
+  if (!slug) return;
+  const manifestEntry = indexLoaded ? bySlug.get(String(slug).trim()) || null : null;
+  if (manifestEntry && isExtensionBlockedContext(options.unitId || manifestEntry.unitId, manifestEntry)) {
+    return;
+  }
   const mod = await import('./extension_sheet_modal.js');
   return mod.openExtensionSheetModal(slug, options);
 }
 
 export async function printExtensionSheet(slug, options = {}) {
-  if (!slug || isExtensionBlockedContext(options.unitId)) return;
+  if (!slug) return;
+  const manifestEntry = indexLoaded ? bySlug.get(String(slug).trim()) || null : null;
+  if (manifestEntry && isExtensionBlockedContext(options.unitId || manifestEntry.unitId, manifestEntry)) {
+    return;
+  }
   const mod = await import('./extension_sheet_modal.js');
   return mod.printExtensionSheetBySlug(slug, options);
 }

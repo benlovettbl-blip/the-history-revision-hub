@@ -1,0 +1,87 @@
+{
+  "slug": "weimar_dissent_scholarship",
+  "unitId": "weimar_nazi_germany",
+  "lessonIndex": 11,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Scholarship Stretch • Edexcel Paper 3",
+  "format": "scholarship_stretch",
+  "badge": "Grade 8/9 Scholarship • Paper 3 Q3(d)",
+  "readingMinutes": 6,
+  "title": "Grumbling, Jazz or Treason? Mapping Dissent Under Terror (1933–1939)",
+  "subtitle": "How university historians Detlev Peukert, Ian Kershaw, and Mary Fulbrook replace simple ‘obedience vs rebellion’ labels with a four-tier spectrum.",
+  "mysteryHook": "Between 1933 and 1939, millions of Germans cheered Hitler’s rallies—yet secret Gestapo and Sopade mood reports overflowed with complaints about wages, butter shortages, and bully boy Party bosses. Did grumbling in a pub count as resistance? To reach Grade 8/9 on Paper 3 interpretations, historians separate everyday non-conformity from organised political plots to overthrow the regime.",
+  "ladderHeading": "The Four-Tier Spectrum of Dissent (After Detlev Peukert & Martin Broszat)",
+  "spectrumLadder": [
+    {
+      "tierNum": "1",
+      "germanTerm": "Anpassung",
+      "label": "Everyday Conformity & Grumbling",
+      "definition": "Outwardly obeying Nazi laws while muttering privately about prices, food rationing, or local Party corruption.",
+      "examples": "Telling whispered anti-Nazi jokes indoors; dodging the ‘Heil Hitler’ salute when Block Wardens looked away."
+    },
+    {
+      "tierNum": "2",
+      "germanTerm": "Nonkonformität",
+      "label": "Cultural Non-Conformity",
+      "definition": "Defying Nazi lifestyle rules to protect personal freedom, music, or fashion—without aiming to topple Hitler’s state.",
+      "examples": "Middle-class Swing Youth dancing to banned American jazz in Hamburg clubs and welcoming Jewish friends."
+    },
+    {
+      "tierNum": "3",
+      "germanTerm": "Verweigerung / Resistenz",
+      "label": "Refusal & Institutional Pushback",
+      "definition": "Publicly blocking specific Nazi demands that crossed personal conscience or institutional independence.",
+      "examples": "Pastor Martin Niemöller’s Confessing Church; Edelweiss Pirates clashing with Hitler Youth patrols; Pope Pius XI’s 1937 encyclical."
+    },
+    {
+      "tierNum": "4",
+      "germanTerm": "Widerstand",
+      "label": "Active Political Resistance",
+      "definition": "Organised, illegal attempts to sabotage the dictatorship, spread underground truth, or overthrow Hitler altogether.",
+      "examples": "Exiled Sopade couriers smuggling miniature leaflets (Tarnschriften); Dietrich Bonhoeffer’s underground seminary and later plot ties."
+    }
+  ],
+  "scholarsHeading": "How Leading Historians Weigh Conformity vs Opposition",
+  "historianPerspectives": [
+    {
+      "scholar": "Prof. Ian Kershaw",
+      "workAndYear": "The ‘Hitler Myth’ (1987) & Popular Opinion and Political Dissent",
+      "stanceLabel": "Consent & Compartmentalised Dissent",
+      "argument": "Kershaw argues that most Germans separated Hitler from unpopular local Party officials (‘If only the Führer knew!’). Ordinary people grumbled about wages or church interference while still admiring Hitler’s foreign policy triumphs and full employment.",
+      "critiqueNote": "Explains why Gestapo reports show widespread grumbling yet almost no mass uprising before 1939."
+    },
+    {
+      "scholar": "Prof. Mary Fulbrook",
+      "workAndYear": "Dissonant Lives (2011) & A History of Germany 1918–2014",
+      "stanceLabel": "Everyday Complicity & Shifting Boundaries",
+      "argument": "Fulbrook warns against calling minor rule-breaking ‘heroic resistance’. Many Germans who complained about the regime still participated in everyday Nazi organisations, benefited from jobs, and stayed silent as Jewish neighbours were persecuted.",
+      "critiqueNote": "Sharpens Paper 3 Q3(d) evaluations by showing why partial dissent rarely threatened Nazi rule."
+    }
+  ],
+  "verdictPrompt": {
+    "eyebrow": "Grade 8/9 Nuance Upgrade",
+    "heading": "Rewrite a Weak Binary Essay Claim",
+    "weakClaimToUpgrade": "Most Germans either completely supported Hitler or bravely resisted the Nazis between 1933 and 1939.",
+    "question": "Rewrite that weak sentence into a sharp 2–3 sentence Grade 8/9 judgement using at least two tiers from the spectrum above.",
+    "starterStems": [
+      "Rather than a simple split between loyalists and rebels, most Germans between 1933 and 1939...",
+      "While cultural non-conformity like the Swing Youth irritated Himmler, it differed from active Widerstand because...",
+      "As Kershaw and Fulbrook show, everyday grumbling could coexist with..."
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "German Resistance Memorial Center (Gedenkstätte Deutscher Widerstand)",
+      "archiveOrMuseum": "Bendlerblock, Berlin",
+      "note": "Explore biographical profiles of left-wing couriers, youth dissenters, and church opponents under Nazi rule.",
+      "url": "https://www.gdw-berlin.de/en/"
+    },
+    {
+      "title": "Camouflaged Anti-Nazi Pamphlets (Tarnschriften)",
+      "archiveOrMuseum": "Wiener Holocaust Library, London",
+      "note": "See how underground printers disguised banned socialist reports inside harmless shampoo or poetry booklets.",
+      "url": "https://wienerholocaustlibrary.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in Detlev Peukert’s typology, Ian Kershaw (1987), Mary Fulbrook (2011), and Sopade/Gestapo reports (1933–39)"
+}

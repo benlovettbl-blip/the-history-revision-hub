@@ -1,0 +1,79 @@
+{
+  "slug": "babington_cipher_dilemma",
+  "unitId": "aqa_elizabethan_england",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • AQA Paper 2B",
+  "format": "cipher_decode",
+  "badge": "Cipher Lab & Cabinet Dilemma • 1586–1587",
+  "readingMinutes": 6,
+  "title": "The Beer-Barrel Cipher & Elizabeth’s 19-Year Dilemma (1568–1587)",
+  "subtitle": "Crack a snippet of Mary, Queen of Scots’s 1586 Babington code—then weigh the four impossible choices on Elizabeth I’s desk.",
+  "mysteryHook": "For eighteen years, Elizabeth I refused to execute her Catholic cousin Mary, Queen of Scots—even after Parliament begged her to sign the warrant. Then, in July 1586, double agent Gilbert Gifford carried a coded letter tucked inside a hollow beer-barrel bung from Chartley Hall straight to Sir Francis Walsingham’s master codebreaker, Thomas Phelippes. Once Phelippes cracked the symbols, he sketched a tiny gallows onto the decoded sheet.",
+  "cipherPuzzle": {
+    "heading": "Crack the 1586 Beer-Barrel Cipher",
+    "contextNote": "Mary used a complex nomenclator combining letter symbols, code words, and dummy ‘null’ marks. Use this simplified 10-symbol key (modelled on Phelippes’s frequency table) to decode the fateful three-word phrase from Mary’s 17 July 1586 reply asking Anthony Babington about the assassins:",
+    "keyChips": [
+      { "symbol": "▲", "letter": "T" },
+      { "symbol": "◈", "letter": "H" },
+      { "symbol": "○", "letter": "E" },
+      { "symbol": "✦", "letter": "S" },
+      { "symbol": "❖", "letter": "I" },
+      { "symbol": "✕", "letter": "X" },
+      { "symbol": "⬡", "letter": "G" },
+      { "symbol": "▣", "letter": "N" },
+      { "symbol": "△", "letter": "L" },
+      { "symbol": "◇", "letter": "M" }
+    ],
+    "encodedSnippet": "▲◈○  ✦❖✕  ⬡○▣▲△○◇○▣",
+    "decodedPlaintext": "THE SIX GENTLEMEN",
+    "phelippesNote": "To trap every conspirator, Phelippes even forged a coded postscript asking Babington to send the names of ‘the six gentlemen’ before resealing the wax and sending Mary’s letter onward!"
+  },
+  "cabinetHeading": "Privy Council Crossroads (Autumn 1586) — Four Impossible Options",
+  "cabinetOptions": [
+    {
+      "optionLabel": "Keep Mary Under Tighter Lock & Key",
+      "upside": "Avoids spilling the blood of an anointed monarch and keeps Catholic France and Spain from claiming religious martyrdom.",
+      "fatalRisk": "Nineteen years of Midlands imprisonment had already produced the Ridolfi (1571), Throckmorton (1583), and Babington (1586) plots."
+    },
+    {
+      "optionLabel": "Banish Mary to France or Scotland",
+      "upside": "Removes a dangerous Catholic rival from English soil without holding an unprecedented treason trial.",
+      "fatalRisk": "In France or Spain, Mary would immediately become the figurehead for a Catholic invasion fleet—or destabilise Protestant James VI in Scotland."
+    },
+    {
+      "optionLabel": "Convict Mary, Then Grant a Royal Pardon",
+      "upside": "Publicly exposes Mary’s treason under the 1585 Act for the Queen’s Safety while displaying Elizabeth’s mercy to European courts.",
+      "fatalRisk": "Burghley and Walsingham warned that pardoning a proven plotter left Elizabeth one assassin’s bullet away from a Catholic coup."
+    },
+    {
+      "optionLabel": "Sign the Death Warrant at Fotheringhay",
+      "upside": "Ends the domestic Catholic succession threat permanently—especially once Mary willed her claim to foreign Philip II instead of James VI.",
+      "fatalRisk": "Shatters the sacred taboo against executing an anointed queen, outrages Catholic Europe, and accelerates Philip II’s 1588 Armada."
+    }
+  ],
+  "verdictPrompt": {
+    "heading": "Your Privy Council Advice (Optional)",
+    "question": "Even after Phelippes cracked the Babington cipher in July 1586, Elizabeth stalled until February 1587—and then jailed clerk William Davison for dispatching the warrant. Why was signing Mary’s execution the hardest decision of Elizabeth’s reign?",
+    "starterStems": [
+      "Cracking the Babington cipher changed Elizabeth’s dilemma because...",
+      "Elizabeth delayed for months after Fotheringhay because executing an anointed queen risked...",
+      "Ultimately, Burghley and Walsingham pushed ahead because..."
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Mary, Queen of Scots’s Decoded Babington Cipher & Gallows Sketch (1586)",
+      "archiveOrMuseum": "The National Archives, Kew (SP 53/18)",
+      "note": "View the surviving Elizabethan State Papers containing Thomas Phelippes’s cipher alphabet and decoded letter.",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/elizabeth-monarchy/"
+    },
+    {
+      "title": "Mary’s Lost Coded Letters Rediscovered (2023)",
+      "archiveOrMuseum": "Bibliothèque nationale de France & DECRYPT Project",
+      "note": "In 2023, modern codebreakers cracked 57 previously misfiled coded letters written by Mary in captivity.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Elizabethan State Papers (TNA SP 53/18, July 1586) and Fotheringhay trial records (Oct 1586)"
+}
