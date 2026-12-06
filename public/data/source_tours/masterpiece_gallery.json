@@ -7161,6 +7161,986 @@
           "subtitle": "Step back and hold both gatherings together: prayer beneath a dome under repair in Jerusalem, and candlelight beneath a peace banner in Tel Aviv. Why were extremists on both sides able to derail Oslo so quickly after 1993?"
         }
       ]
+    },
+    "parallel_cw_1948_berlin_blockade": {
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · SUPERPOWER RELATIONS & THE COLD WAR (1941–1991)",
+      "voice": "Two-Voice Studio Dialogue",
+      "tone": "solemn",
+      "ctaLabel": "Listen (2:23)",
+      "matchSourceIds": [
+        "parallel_cw_1948_berlin_blockade"
+      ],
+      "matchImageSubstrings": [],
+      "title": "1948–1949: Tempelhof Airlift & Soviet-Sector Currency Queues",
+      "eyebrow": "Parallel Witness · Cold War (1948–1949)",
+      "image": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
+      "imageA": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
+      "imageB": "/images/gcse_cold_war/kt1/cw_parallel_east_berlin_currency_1948.jpg",
+      "labelA": "Lens 1 · Tempelhof, West Berlin, 1948 — Airlift Lifeline",
+      "labelB": "Lens 2 · Soviet Sector, East Berlin, June 1948 — Currency Controls",
+      "creditA": "US Air Force C-54 Skymaster landing over West Berlin children at Tempelhof (1948) · USAF / NARA 342-B-542289 (Public Domain)",
+      "creditB": "Otto Donath, crowds queuing outside Berliner Stadtkontor during the Soviet-sector currency reform (June 1948) · Bundesarchiv Bild 183-M0425-332 (CC BY-SA 3.0 de)",
+      "audio": "/audio/source_tours/parallel_cw_1948_berlin_blockade_v7.mp3",
+      "credit": "Left: Tempelhof, 1948 (USAF / NARA, Public Domain) · Right: Soviet Sector, June 1948 (Otto Donath / Bundesarchiv, CC BY-SA 3.0 de)",
+      "durationSec": 142.6,
+      "archivalPrompt": "1948–1949. Look silently at both Berlin photographs side by side before pressing Listen — notice where West Berlin children are looking on the left, and who is guarding the East Berlin pavement queue on the right.",
+      "visualDare": null,
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "How do these two photographs show the different ways superpower rivalry disrupted the daily routines and survival strategies of ordinary Berliners in 1948?",
+          "tip": "Compare the airborne supply corridor in the West with the police-supervised financial control on the Soviet-sector street."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q2)",
+          "contextFacts": [
+            "In June 1948, Britain, France, and the USA united Bizonia and French zones into Trizonia and introduced the new Deutschmark; Stalin retaliated on 23 June with the Soviet-sector Ostmark and cut all road, rail, and canal links to West Berlin on 24 June 1948.",
+            "Over 318 days (June 1948 to May 1949), Allied aircraft flew 277,569 sorties under Operation Vittles, delivering 2.3 million tonnes of coal, food, and medicine into Tempelhof, Gatow, and Tegel.",
+            "Stalin lifted the blockade on 12 May 1949 without conquering West Berlin, accelerating the creation of NATO (April 1949) and the permanent division into the FRG and GDR."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 paragraph explaining why the 1948 Berlin Crisis permanently hardened the division of Germany using at least TWO historical facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest visual evidence of Western aerial logistics at Tempelhof (left), and Pin 2 on the clearest detail of state-supervised currency control in East Berlin (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 50,
+          "y": 32,
+          "cue": "C-54 Skymaster approach",
+          "prompt": "Why did a C-54 transport plane need to fly this low every few minutes over West Berlin neighbourhoods?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 42,
+          "y": 74,
+          "cue": "Children on bombed rubble",
+          "prompt": "What does standing on wartime rubble tell us about living conditions in Berlin three years after 1945?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 55,
+          "y": 28,
+          "cue": "Berliner Stadtkontor sign",
+          "prompt": "Why did the Western Deutschmark and the Soviet-sector coupon exchange trigger the Berlin Blockade in June 1948?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 22,
+          "y": 73,
+          "cue": "Uniformed police and queue",
+          "prompt": "What does the dense street queue watched by armed officers show about daily life under Soviet-sector currency controls?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. 1948–1949",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "targetFrame": "both",
+          "startSec": 0,
+          "durSec": 10.79,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Berlin, June 1948 to May 1949 — one ruined capital caught between two competing lifelines."
+        },
+        {
+          "id": "b1",
+          "label": "1. Rubble Hillside",
+          "speaker": "Lens 1 · Tempelhof",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 10.79,
+          "durSec": 17.86,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 42,
+          "originY": 74,
+          "subtitle": "Begin on the left near Tempelhof airfield in the American sector. Dozens of West Berlin children stand shoulder-to-shoulder atop a pale mound of wartime rubble, still wearing shorts and hand-me-down coats three years after the Second World War."
+        },
+        {
+          "id": "b2",
+          "label": "2. C-54 Skymaster",
+          "speaker": "Lens 1 · Tempelhof",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 28.65,
+          "durSec": 21.04,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Look right above their heads: a four-engine United States Air Force C-54 Skymaster drops its landing gear, roaring across damaged rooftops. Stalin had cut every road, rail, and canal route into West Berlin on the twenty-fourth of June 1948."
+        },
+        {
+          "id": "b3",
+          "label": "3. Operation Vittles",
+          "speaker": "Lens 1 · Tempelhof",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 49.69,
+          "durSec": 18.74,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 56,
+          "subtitle": "To avoid firing the first shot of a third world war, Truman and Attlee mounted Operation Vittles. For eleven months, Allied planes landed round the clock, hauling over two million tonnes of coal, flour, and medicine to two million trapped West Berliners."
+        },
+        {
+          "id": "b4",
+          "label": "4. Berliner Stadtkontor",
+          "speaker": "Lens 2 · Soviet Sector",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 68.43,
+          "durSec": 17.91,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 55,
+          "originY": 28,
+          "subtitle": "Now cross into the Soviet sector on the right, photographed by Otto Donath in June 1948. Above the tall ground-floor windows, scarred stone lettering reads Commerzbank, now overwritten by a wooden signboard: Berliner Stadtkontor."
+        },
+        {
+          "id": "b5",
+          "label": "5. The Currency Queue",
+          "speaker": "Lens 2 · Soviet Sector",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 86.34,
+          "durSec": 17.07,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 68,
+          "originY": 65,
+          "subtitle": "Across the entire pavement, hundreds of East Berliners press together in an anxious queue. When the Western Allies launched the new Deutschmark across Trizonia, Soviet authorities panicked and imposed their own coupon-stamped currency in the East."
+        },
+        {
+          "id": "b6",
+          "label": "6. Police Supervision",
+          "speaker": "Lens 2 · Soviet Sector",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 103.41,
+          "durSec": 14.79,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 22,
+          "originY": 73,
+          "subtitle": "Look into the left foreground: two uniformed officers — one with a rifle slung across his back — stand watch over the queue. Overnight, two rival currencies split Berlin’s economy in half before a single brick wall was ever built."
+        },
+        {
+          "id": "b7",
+          "label": "7. Two Berlins Emerge",
+          "speaker": "Both Lenses",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 118.2,
+          "durSec": 24.38,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back and hold both streets together: Western cargo planes roaring overhead, and Soviet-sector citizens queuing under armed guard for stamped banknotes. How did this first battle over Berlin turn a wartime alliance into two rival German states by 1949?"
+        }
+      ]
+    },
+    "parallel_cw_1956_hungarian_uprising": {
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · SUPERPOWER RELATIONS & THE COLD WAR (1941–1991)",
+      "voice": "Two-Voice Studio Dialogue",
+      "tone": "solemn",
+      "ctaLabel": "Listen (2:24)",
+      "matchSourceIds": [
+        "parallel_cw_1956_hungarian_uprising"
+      ],
+      "matchImageSubstrings": [],
+      "title": "1956: Hungarian Insurgent & Soviet Armour at Corvin köz",
+      "eyebrow": "Parallel Witness · Cold War (1956)",
+      "image": "/images/gcse_cold_war/kt1/cw_parallel_budapest_insurgent_1956.jpg",
+      "imageA": "/images/gcse_cold_war/kt1/cw_parallel_budapest_insurgent_1956.jpg",
+      "imageB": "/images/gcse_cold_war/kt1/cw_parallel_budapest_corvin_aftermath_1956.jpg",
+      "labelA": "Lens 1 · Budapest Street, Autumn 1956 — Civilian Resistance",
+      "labelB": "Lens 2 · József körút & Corvin köz, November 1956 — Mechanised Clash",
+      "creditA": "Klausz Ádám, armed Hungarian insurgent beside a Soviet IS-3 heavy tank in Budapest (1956) · Fortepan 146962 (CC BY-SA 3.0)",
+      "creditB": "Nagy Gyula, disabled Soviet ISU-152 assault guns and T-34/85 tank at Corvin köz (November 1956) · Fortepan 24854 (CC BY-SA 3.0)",
+      "audio": "/audio/source_tours/parallel_cw_1956_hungarian_uprising_v7.mp3",
+      "credit": "Left: Budapest, 1956 (Klausz Ádám / Fortepan 146962, CC BY-SA 3.0) · Right: Corvin köz, Nov 1956 (Nagy Gyula / Fortepan 24854, CC BY-SA 3.0)",
+      "durationSec": 144.4,
+      "archivalPrompt": "October–November 1956. Look silently at both Budapest photographs side by side — notice the scale of the individual fighter beside the IS-3 tank on the left, and the devastation along the Corvin köz boulevard on the right.",
+      "visualDare": null,
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Looking closely at the weapons, clothing, and urban destruction across both photographs, what conclusions can you draw about the balance of power between Hungarian rebels and the Soviet army?",
+          "tip": "Note both the bravery and makeshift equipment of civilian fighters and the overwhelming industrial firepower of Operation Whirlwind."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "Inspired by Khrushchev’s 1956 Secret Speech, Prime Minister Imre Nagy promised free elections and announced Hungary’s withdrawal from the Warsaw Pact on 1 November 1956.",
+            "On 4 November 1956, Soviet forces launched Operation Whirlwind with over 1,000 tanks; roughly 2,500 Hungarians and 700 Soviet troops were killed, and around 200,000 Hungarians fled west as refugees.",
+            "Distracted by the Suez Crisis and unwilling to risk nuclear war inside the Soviet sphere, the USA and NATO offered no military aid; Nagy was executed in 1958 under János Kádár."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining TWO outcomes of the 1956 Hungarian Uprising using at least TWO historical facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest contrast between citizen fighter and heavy Soviet armour (left), and Pin 2 on the clearest evidence of urban artillery combat at Corvin köz (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 49,
+          "y": 52,
+          "cue": "Armed civilian insurgent",
+          "prompt": "What do the fighter’s beret, dark overcoat, and single rifle reveal about who joined the uprising in Budapest?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 22,
+          "y": 45,
+          "cue": "Soviet IS-3 heavy tank",
+          "prompt": "How did the scale of Soviet armour compare with the light weapons and petrol bombs used by Hungarian fighters?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 34,
+          "y": 45,
+          "cue": "ISU-152 assault gun 196",
+          "prompt": "Why did fierce street fighting around Corvin köz still leave Soviet heavy assault guns wrecked even as Operation Whirlwind crushed the revolt?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 86,
+          "y": 24,
+          "cue": "Shell-scarred apartments",
+          "prompt": "What cost did ordinary Budapest residents pay when Soviet tanks fired into multi-storey apartment blocks?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Autumn 1956",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "targetFrame": "both",
+          "startSec": 0,
+          "durSec": 11.4,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Budapest, autumn 1956 — a people’s uprising against Moscow’s grip, photographed in the streets where it was fought and crushed."
+        },
+        {
+          "id": "b1",
+          "label": "1. Citizen in a Beret",
+          "speaker": "Lens 1 · Budapest Street",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 11.4,
+          "durSec": 16.25,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 49,
+          "originY": 52,
+          "subtitle": "Start on the left in rare colour film shot by Klausz Ádám. No uniform, no helmet: an ordinary Hungarian fighter in a dark beret, wool overcoat, and boots clutches a single bolt-action rifle at his waist."
+        },
+        {
+          "id": "b2",
+          "label": "2. Beside the IS-3",
+          "speaker": "Lens 1 · Budapest Street",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 27.65,
+          "durSec": 18.57,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 22,
+          "originY": 45,
+          "subtitle": "Right beside his shoulder looms the sloped steel hull and heavy cannon barrel of a Soviet IS-3 heavy tank. Across Budapest, workers, teenagers, and defecting soldiers fought tanks like this with rifles and makeshift petrol bombs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dohánybolt Ruins",
+          "speaker": "Lens 1 · Budapest Street",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 46.22,
+          "durSec": 16.75,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 80,
+          "originY": 38,
+          "subtitle": "Behind the shattered tobacconist kiosk — Dohánybolt — entire apartment walls lie collapsed in brick rubble. When Prime Minister Imre Nagy announced Hungary would leave the Warsaw Pact, Khrushchev refused to let a satellite state break away."
+        },
+        {
+          "id": "b4",
+          "label": "4. Assault Gun 196",
+          "speaker": "Lens 2 · Corvin köz",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 62.97,
+          "durSec": 20.66,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 45,
+          "subtitle": "Now cross to the right, photographed in November 1956 by Nagy Gyula at Corvin köz, Budapest’s fiercest rebel stronghold. Blocking the tram tracks sits Soviet ISU-152 assault gun number 196, its tracks snapped and mantlet wrapped in canvas."
+        },
+        {
+          "id": "b5",
+          "label": "5. Knocked-Out Column",
+          "speaker": "Lens 2 · Corvin köz",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 83.63,
+          "durSec": 19.35,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 75,
+          "originY": 50,
+          "subtitle": "Behind it stretches a second wrecked assault gun and an abandoned T-34/85 tank. In Operation Whirlwind on the fourth of November, Moscow poured over a thousand armoured vehicles into Hungary, overwhelming fierce street resistance within days."
+        },
+        {
+          "id": "b6",
+          "label": "6. Shell-Scarred Homes",
+          "speaker": "Lens 2 · Corvin köz",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 102.98,
+          "durSec": 16.37,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 86,
+          "originY": 24,
+          "subtitle": "Look up at the multi-storey apartment facades: every window frame is blown dark and pitted by shellfire. Roughly two thousand five hundred Hungarians died, two hundred thousand fled west, and NATO watched from afar while distracted by Suez."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Iron Limit",
+          "speaker": "Both Lenses",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 119.35,
+          "durSec": 25.02,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back and hold both images together: one civilian fighter beside a giant Soviet hull, and a shattered boulevard strewn with wrecked armour. What did the crushing of Budapest prove to every Eastern European nation — and to the West — about the real rules of the Cold War?"
+        }
+      ]
+    },
+    "parallel_cw_1961_berlin_wall": {
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · SUPERPOWER RELATIONS & THE COLD WAR (1941–1991)",
+      "voice": "Two-Voice Studio Dialogue",
+      "tone": "solemn",
+      "ctaLabel": "Listen (2:17)",
+      "matchSourceIds": [
+        "parallel_cw_1961_berlin_wall"
+      ],
+      "matchImageSubstrings": [],
+      "title": "August 1961: Armed Border Line & Stopped West Berliners at Brandenburg Gate",
+      "eyebrow": "Parallel Witness · Cold War (1961)",
+      "image": "/images/gcse_cold_war/kt2/cw_parallel_kampfgruppen_wall_1961.jpg",
+      "imageA": "/images/gcse_cold_war/kt2/cw_parallel_kampfgruppen_wall_1961.jpg",
+      "imageB": "/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg",
+      "labelA": "Lens 1 · East Side, August 1961 — Armed Border Closure",
+      "labelB": "Lens 2 · West Side, 14 August 1961 — Halted at the Gate",
+      "creditA": "Peter Heinz Junge, armed East German Kampfgruppen militia with water-cannon trucks near Brandenburg Gate (August 1961) · Bundesarchiv Bild 183-85458-0002 (CC BY-SA 3.0 de)",
+      "creditB": "CIA archival photograph from West Berlin looking east toward Brandenburg Gate (14 August 1961) · CIA / NARA (Public Domain)",
+      "audio": "/audio/source_tours/parallel_cw_1961_berlin_wall_v7.mp3",
+      "credit": "Left: East Berlin, Aug 1961 (Peter Heinz Junge / Bundesarchiv, CC BY-SA 3.0 de) · Right: West Berlin, 14 Aug 1961 (CIA / NARA, Public Domain)",
+      "durationSec": 137.3,
+      "archivalPrompt": "August 1961. Look silently at both sides of the Brandenburg Gate — notice the armed factory militia facing west on the left, and the dense crowd and halted cars facing east on the right.",
+      "visualDare": null,
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Based strictly on the postures, vehicles, and crowd behaviour in both photographs, how did the sudden closure of the border immediately change daily life on each side of the Brandenburg Gate?",
+          "tip": "Compare the militarised line guarding against escape on the left with the helpless civilian spectators stopped at the crossing sign on the right."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q2)",
+          "contextFacts": [
+            "Between 1949 and 1961, roughly 2.7 million East Germans — many skilled doctors, engineers, and teachers — fled to the West through Berlin’s open sector border (the \"brain drain\").",
+            "After Khrushchev and Kennedy clashed at the June 1961 Vienna Summit, East German leader Walter Ulbricht sealed the Berlin border overnight on 13 August 1961 with barbed wire and armed patrols, soon replaced by a concrete wall.",
+            "President Kennedy did not use force to tear down the Wall, famously stating \"a wall is a hell of a lot better than a war\", and later visited West Berlin in June 1963 (\"Ich bin ein Berliner\")."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 paragraph explaining why the 1961 Berlin Wall eased immediate nuclear tension while deepening human division, using at least TWO facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest proof of East German state force sealing the sector line (left), and Pin 2 on the clearest sign of civilian shock and halted movement in West Berlin (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 56,
+          "y": 60,
+          "cue": "Armed Kampfgruppen line",
+          "prompt": "Why did the GDR deploy armed factory militia alongside border police on the morning the border closed?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 64,
+          "y": 43,
+          "cue": "Armoured water-cannon trucks",
+          "prompt": "Who were these IFA G5 water-cannon trucks positioned to deter if crowds surged toward the Gate?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 22,
+          "y": 80,
+          "cue": "West Berlin civilian crowd",
+          "prompt": "Why could thousands of West Berliners only stand and watch as the boundary closed on 14 August 1961?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 68,
+          "y": 71,
+          "cue": "Sector warning sign and trucks",
+          "prompt": "What does the \"Achtung\" warning board and row of East German military trucks ahead reveal about freedom of travel overnight?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. August 1961",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "targetFrame": "both",
+          "startSec": 0,
+          "durSec": 11.17,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Berlin, August 1961 — the same famous monument, photographed from opposite sides of a city suddenly sealed in half."
+        },
+        {
+          "id": "b1",
+          "label": "1. Armed Militia Line",
+          "speaker": "Lens 1 · East Side",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 11.17,
+          "durSec": 17.3,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 60,
+          "subtitle": "Begin on the East Berlin side in August 1961. A rigid line of East German Kampfgruppen — armed factory militia — stands shoulder-to-shoulder across the tram tracks, clutching submachine guns with heavy round drum magazines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Water-Cannon Trucks",
+          "speaker": "Lens 1 · East Side",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 28.47,
+          "durSec": 19.93,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 64,
+          "originY": 43,
+          "subtitle": "Behind them sit two armoured IFA water-cannon trucks, ready to disperse any protest crowd. Roughly two point seven million East Germans had escaped through Berlin’s open border since 1949, bleeding the East of doctors, teachers, and engineers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Columns Behind",
+          "speaker": "Lens 1 · East Side",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 48.4,
+          "durSec": 15.8,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 90,
+          "originY": 46,
+          "subtitle": "To the far right rise the classical pillars of the Brandenburg Gate and the GDR flag. After Khrushchev’s ultimatum to Kennedy at Vienna failed, East German leader Walter Ulbricht locked his own citizens inside."
+        },
+        {
+          "id": "b4",
+          "label": "4. Halted at the Gate",
+          "speaker": "Lens 2 · West Side",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 64.2,
+          "durSec": 17.42,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 22,
+          "originY": 80,
+          "subtitle": "Now step onto the Western side, photographed for a declassified CIA intelligence file on the fourteenth of August 1961. A dense crowd of West Berliners packs the left-hand pavement, staring helplessly toward the Gate."
+        },
+        {
+          "id": "b5",
+          "label": "5. Achtung Border Sign",
+          "speaker": "Lens 2 · West Side",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 81.62,
+          "durSec": 17.7,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 68,
+          "originY": 71,
+          "subtitle": "Look into the roadway ahead of the Beetles and motorbikes: past the white Achtung sign — warning travellers they are leaving West Berlin — East German army lorries sit parked across the arches, cutting off every route east."
+        },
+        {
+          "id": "b6",
+          "label": "6. No Allied Intervention",
+          "speaker": "Lens 2 · West Side",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 99.32,
+          "durSec": 14.72,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 38,
+          "subtitle": "Between the pillars, East and West stood nose to nose — yet Western troops stayed back. President Kennedy privately accepted the barrier rather than risk nuclear war, leaving families divided for twenty-eight years."
+        },
+        {
+          "id": "b7",
+          "label": "7. Two Sides of One Gate",
+          "speaker": "Both Lenses",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 114.04,
+          "durSec": 23.25,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back and compare both views of the Brandenburg Gate: armed militia sealing the east, and stunned crowds stopped on the west. Why did the Berlin Wall trap ordinary families in misery while paradoxically reducing the immediate risk of war between the superpowers?"
+        }
+      ]
+    },
+    "parallel_cw_1962_cuban_missile_crisis": {
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · SUPERPOWER RELATIONS & THE COLD WAR (1941–1991)",
+      "voice": "Two-Voice Studio Dialogue",
+      "tone": "solemn",
+      "ctaLabel": "Listen (2:25)",
+      "matchSourceIds": [
+        "parallel_cw_1962_cuban_missile_crisis"
+      ],
+      "matchImageSubstrings": [],
+      "title": "October–November 1962: Street Protests in London & Naval Quarantine at Sea",
+      "eyebrow": "Parallel Witness · Cold War (1962)",
+      "image": "/images/gcse_cold_war/kt2/cw_parallel_hyde_park_protest_1962.jpg",
+      "imageA": "/images/gcse_cold_war/kt2/cw_parallel_hyde_park_protest_1962.jpg",
+      "imageB": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+      "labelA": "Lens 1 · Hyde Park, London, October 1962 — Public Fear & Protest",
+      "labelB": "Lens 2 · Atlantic / Caribbean Sea, November 1962 — Naval Quarantine",
+      "creditA": "Don O’Brien, demonstrators holding \"Hands Off Cuba\" placards in Hyde Park, London (October 1962) · Wikimedia Commons (CC BY 2.0)",
+      "creditB": "US Navy P-3A Orion (VP-44) and destroyer USS Barry shadowing Soviet cargo ship Metallurg Anosov (9 November 1962) · US Navy 150497 / NARA (Public Domain)",
+      "audio": "/audio/source_tours/parallel_cw_1962_cuban_missile_crisis_v7.mp3",
+      "credit": "Left: Hyde Park, Oct 1962 (Don O’Brien, CC BY 2.0) · Right: At Sea, Nov 1962 (US Navy / NARA, Public Domain)",
+      "durationSec": 145,
+      "archivalPrompt": "October–November 1962. Look silently at both colour and black-and-white photographs side by side — notice the hand-painted placards in a London park on the left, and the low-flying patrol plane over a Soviet cargo ship on the right.",
+      "visualDare": null,
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "How do these two photographs prove that the Cuban Missile Crisis was both a high-tech military standoff at sea and a moment of genuine alarm among ordinary citizens across NATO countries?",
+          "tip": "Compare the anti-intervention placards carried by civilians in Britain with the close-quarters maritime surveillance between US and Soviet forces."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "After US U-2 spy planes spotted Soviet SS-4 and SS-5 nuclear missile sites in Cuba on 14 October 1962, Kennedy imposed a 500-mile naval quarantine on 22 October rather than launching immediate air strikes.",
+            "On 28 October 1962, Khrushchev agreed to dismantle and ship the missiles back to the USSR in return for a public US pledge not to invade Cuba and a secret US promise to remove Jupiter missiles from Turkey.",
+            "Terrified by how close the Thirteen Days came to nuclear war, Washington and Moscow installed the direct Hotline (1963) and signed the Limited Test Ban Treaty (1963)."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining why the Cuban Missile Crisis transformed superpower communication after November 1962 using at least TWO facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest placard showing civilian reaction to superpower brinkmanship (left), and Pin 2 on the closest point of contact between US military hardware and the Soviet freighter (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 54,
+          "y": 24,
+          "cue": "Hand-painted anti-US placard",
+          "prompt": "Why did protesters even in NATO-allied Britain fear that American naval action off Cuba could spark nuclear war?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 38,
+          "y": 46,
+          "cue": "\"Hands Off Cuba\" signs",
+          "prompt": "What arguments divided ordinary citizens about whether the USA or the USSR bore more blame during the Thirteen Days?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 64,
+          "y": 22,
+          "cue": "US Navy P-3A Orion",
+          "prompt": "How did close aerial and naval shadowing enforce Kennedy’s quarantine without immediately firing a shot?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 47,
+          "y": 34,
+          "cue": "Soviet ship Metallurg Anosov",
+          "prompt": "What dismantled Soviet equipment is visible tarped along the deck of this freighter in November 1962?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. October–November 1962",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "targetFrame": "both",
+          "startSec": 0,
+          "durSec": 11.71,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "October to November 1962 — the thirteen days that pushed humanity to the nuclear brink, seen from a London park and the open Atlantic."
+        },
+        {
+          "id": "b1",
+          "label": "1. Stay Out Placard",
+          "speaker": "Lens 1 · Hyde Park",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 11.71,
+          "durSec": 16.7,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 54,
+          "originY": 24,
+          "subtitle": "Begin on the left in Hyde Park, London, photographed in colour during the tense October standoff. High above the autumn trees, a hand-painted placard with a red pointing hand commands: Yankee imperialists stay out — out!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Hands Off Cuba",
+          "speaker": "Lens 1 · Hyde Park",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 28.41,
+          "durSec": 19.04,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 38,
+          "originY": 46,
+          "subtitle": "Below it, young demonstrators in woollen scarves and trench coats hoist matching signs reading Hands Off Cuba. Even in Britain — America’s closest Cold War ally — ordinary citizens feared Kennedy’s blockade could ignite a third world war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Public Brinkmanship",
+          "speaker": "Lens 1 · Hyde Park",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 47.45,
+          "durSec": 17.87,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Beside the protesters stands a television cameraman filming the crowd. Across both sides of the Atlantic, families followed the crisis minute by minute on radio and television after U-2 spy planes uncovered Soviet nuclear missiles in Cuba."
+        },
+        {
+          "id": "b4",
+          "label": "4. US Navy P-3A Orion",
+          "speaker": "Lens 2 · Open Sea",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 65.32,
+          "durSec": 18.66,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 64,
+          "originY": 22,
+          "subtitle": "Now cross to the right on the ninth of November 1962. A four-engine United States Navy P-3A Orion patrol bomber banks metres above the ocean, flying so low its tail number 150497 fills the upper sky."
+        },
+        {
+          "id": "b5",
+          "label": "5. Metallurg Anosov",
+          "speaker": "Lens 2 · Open Sea",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 83.98,
+          "durSec": 19.15,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 47,
+          "originY": 34,
+          "subtitle": "Directly beneath the aircraft’s belly ploughs the white-hulled Soviet cargo ship Metallurg Anosov. Strapped under canvas tarpaulins along its deck are dismantled missile transporters returning home after Khrushchev backed down on the twenty-eighth of October."
+        },
+        {
+          "id": "b6",
+          "label": "6. Shadowed by USS Barry",
+          "speaker": "Lens 2 · Open Sea",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 103.13,
+          "durSec": 17.19,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 55,
+          "originY": 85,
+          "subtitle": "And across the foreground cuts the American destroyer USS Barry, foaming through the dark swell to verify every deckload. In return, Washington quietly promised never to invade Cuba and secretly agreed to pull American Jupiter missiles out of Turkey."
+        },
+        {
+          "id": "b7",
+          "label": "7. Back from the Brink",
+          "speaker": "Both Lenses",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 120.32,
+          "durSec": 24.69,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back and hold both frames together: anxious protesters on London grass, and naval power policing a missile withdrawal at sea. Why did surviving those thirteen days force Kennedy and Khrushchev to build the Hotline and sign the Limited Test Ban Treaty in 1963?"
+        }
+      ]
+    },
+    "parallel_cw_1989_fall_of_wall": {
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · SUPERPOWER RELATIONS & THE COLD WAR (1941–1991)",
+      "voice": "Two-Voice Studio Dialogue",
+      "tone": "solemn",
+      "ctaLabel": "Listen (2:25)",
+      "matchSourceIds": [
+        "parallel_cw_1989_fall_of_wall"
+      ],
+      "matchImageSubstrings": [],
+      "title": "November 1989: Crossing Bornholmer Straße & Night at Checkpoint Charlie",
+      "eyebrow": "Parallel Witness · Cold War (1989)",
+      "image": "/images/gcse_cold_war/kt3/cw_parallel_bornholmer_crossing_1989.jpg",
+      "imageA": "/images/gcse_cold_war/kt3/cw_parallel_bornholmer_crossing_1989.jpg",
+      "imageB": "/images/gcse_cold_war/kt3/cw_parallel_checkpoint_charlie_1989.jpg",
+      "labelA": "Lens 1 · Bornholmer Straße, Nov 1989 — East Berliners Pouring West",
+      "labelB": "Lens 2 · Checkpoint Charlie, 10 Nov 1989 — Crossing the Sector Line",
+      "creditA": "Hans Peter Lochmann, East Berliners crossing Bornholmer Straße with Trabant cars and \"Test the West!\" banner (18 November 1989) · Bundesarchiv Bild 183-1989-1118-028 (CC BY-SA 3.0 de)",
+      "creditB": "Klaus Oberst, Berliners walking freely past the Allied guardhouse at Checkpoint Charlie at night (10 November 1989) · Bundesarchiv Bild 183-1989-1110-018 (CC BY-SA 3.0 de)",
+      "audio": "/audio/source_tours/parallel_cw_1989_fall_of_wall_v7.mp3",
+      "credit": "Left: Bornholmer Straße, 18 Nov 1989 (Hans Peter Lochmann / Bundesarchiv) · Right: Checkpoint Charlie, 10 Nov 1989 (Klaus Oberst / Bundesarchiv) · CC BY-SA 3.0 de",
+      "durationSec": 144.6,
+      "archivalPrompt": "November 1989. Look silently at both Berlin crossing photographs side by side — notice the \"Test the West!\" banner above the Trabant on the left, and the four-language border warning sign at Checkpoint Charlie on the right.",
+      "visualDare": null,
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Why is it essential for historians to examine both crossing points — Bornholmer Straße by day and Checkpoint Charlie at night — to understand how ordinary people ended the division of Berlin?",
+          "tip": "Notice how Cold War signs and checkpoints built for military standoff instantly became harmless street scenery once Soviet backing disappeared."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q2)",
+          "contextFacts": [
+            "Gorbachev’s \"Sinatra Doctrine\" (1989) replaced the Brezhnev Doctrine, refusing to send Soviet tanks to rescue communist regimes in Poland, Hungary, or East Germany.",
+            "After mass Monday demonstrations in Leipzig and a muddled press conference by Günter Schabowski on 9 November 1989, East German guards opened Bornholmer Straße and then every Berlin checkpoint.",
+            "The fall of the Wall led directly to German reunification (October 1990), the dissolution of the Warsaw Pact (July 1991), and the collapse of the USSR (December 1991)."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 analytical narrative paragraph explaining how and why the Berlin Wall fell peacefully in November 1989 using at least TWO facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest symbol of East Germans testing newfound freedom (left), and Pin 2 on the clearest Cold War border sign rendered powerless on the night of 10 November (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 62,
+          "y": 27,
+          "cue": "\"Test the West!\" banner",
+          "prompt": "What does this cheeky hand-painted banner tell us about the mood of East Berliners pouring across Bornholmer Straße?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 56,
+          "y": 73,
+          "cue": "East German Trabant car",
+          "prompt": "Why did tiny two-stroke Trabant cars become an enduring symbol of November 1989 across West Berlin?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 14,
+          "y": 36,
+          "cue": "Four-language sector sign",
+          "prompt": "Which four languages appear on the famous white Checkpoint Charlie board, and why did those four powers occupy Berlin after 1945?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 84,
+          "y": 28,
+          "cue": "Allied guardhouse & open gate",
+          "prompt": "Compare this relaxed midnight scene with the tense 1961 tank standoff at the exact same Checkpoint Charlie crossing."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. November 1989",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "targetFrame": "both",
+          "startSec": 0,
+          "durSec": 11.64,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Berlin, November 1989 — twenty-eight years after the Wall went up, ordinary citizens turn Cold War checkpoints into open streets."
+        },
+        {
+          "id": "b1",
+          "label": "1. Test the West Banner",
+          "speaker": "Lens 1 · Bornholmer Straße",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 11.64,
+          "durSec": 16.54,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 62,
+          "originY": 27,
+          "subtitle": "Start on the left at Bornholmer Straße — the very first checkpoint to open on the ninth of November — photographed days later by Hans Peter Lochmann. Above the cheering crowd, someone holds aloft a cheeky white banner: Test the West!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Trabant Through the Crowd",
+          "speaker": "Lens 1 · Bornholmer Straße",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 28.18,
+          "durSec": 17.39,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 56,
+          "originY": 73,
+          "subtitle": "Below it nudges a tiny pale East German Trabant car, surrounded shoulder-to-shoulder by grinning Berliners in denim jackets and parkas. No border police block the lane; no searchlights sweep the tarmac."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bridge Full of Pedestrians",
+          "speaker": "Lens 1 · Bornholmer Straße",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 45.57,
+          "durSec": 18.34,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 16,
+          "subtitle": "Even the steel footbridge overhead carries an unbroken river of pedestrians. Once Gorbachev’s Sinatra Doctrine made clear Soviet tanks would not intervene as they had in 1956 and 1968, peaceful mass demonstrations forced the border open."
+        },
+        {
+          "id": "b4",
+          "label": "4. American Sector Sign",
+          "speaker": "Lens 2 · Checkpoint Charlie",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 63.91,
+          "durSec": 20.9,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 14,
+          "originY": 36,
+          "subtitle": "Now cross to the right on the night of the tenth of November 1989 at Checkpoint Charlie, photographed by Klaus Oberst. Lit up in the glare stands the iconic white four-language board: You are entering the American Sector — printed in English, Russian, French, and German."
+        },
+        {
+          "id": "b5",
+          "label": "5. Allied Guardhouse",
+          "speaker": "Lens 2 · Checkpoint Charlie",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 84.81,
+          "durSec": 19.07,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 84,
+          "originY": 28,
+          "subtitle": "Opposite it glows the Allied Checkpoint Charlie cabin bearing the American, British, and French flags, with its metal wire gate swung wide open. In October 1961, US and Soviet tanks had aimed live shells across this exact strip of asphalt."
+        },
+        {
+          "id": "b6",
+          "label": "6. Stepping Over the Line",
+          "speaker": "Lens 2 · Checkpoint Charlie",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 103.89,
+          "durSec": 16.06,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 34,
+          "originY": 65,
+          "subtitle": "Yet look at the young man in denim walking casually past the post, hands relaxed, trainers hitting the painted sector stripe. Within a year Germany was reunited, and by December 1991 the Soviet Union itself had dissolved."
+        },
+        {
+          "id": "b7",
+          "label": "7. Full Circle from 1948",
+          "speaker": "Both Lenses",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 119.95,
+          "durSec": 24.64,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back and hold both crossings side by side: Trabants rolling into daylight at Bornholmer Straße, and pedestrians strolling past Checkpoint Charlie by night. How did Gorbachev’s New Thinking and ordinary East German protesters together bring down a forty-year Cold War?"
+        }
+      ]
     }
   }
 }

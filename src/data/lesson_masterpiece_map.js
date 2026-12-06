@@ -248,6 +248,38 @@ export const LESSON_MASTERPIECE_MAP = {
       duration: '2:25',
     },
   },
+  gcse_cold_war: {
+    lesson_3: {
+      id: 'parallel_cw_1948_berlin_blockade',
+      kind: 'parallel_witness',
+      shortTitle: '1948–49: Airlift & Currency',
+      duration: '2:23',
+    },
+    lesson_4: {
+      id: 'parallel_cw_1956_hungarian_uprising',
+      kind: 'parallel_witness',
+      shortTitle: '1956: Budapest & Armour',
+      duration: '2:24',
+    },
+    lesson_5: {
+      id: 'parallel_cw_1961_berlin_wall',
+      kind: 'parallel_witness',
+      shortTitle: '1961: Sealing the Gate',
+      duration: '2:17',
+    },
+    lesson_6: {
+      id: 'parallel_cw_1962_cuban_missile_crisis',
+      kind: 'parallel_witness',
+      shortTitle: '1962: Protest & Quarantine',
+      duration: '2:25',
+    },
+    lesson_12: {
+      id: 'parallel_cw_1989_fall_of_wall',
+      kind: 'parallel_witness',
+      shortTitle: '1989: Open Crossings',
+      duration: '2:25',
+    },
+  },
 };
 
 export function getMasterpieceForLesson(unitId, lessonId) {

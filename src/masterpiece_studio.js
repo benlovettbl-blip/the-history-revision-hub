@@ -53,6 +53,11 @@ const MASTERPIECE_TOUR_IDS = {
   parallel_cme_1967_wall_and_bridge: 'parallel_cme_1967_wall_and_bridge',
   parallel_cme_1982_border_children: 'parallel_cme_1982_border_children',
   parallel_cme_1994_oslo_prayer_candles: 'parallel_cme_1994_oslo_prayer_candles',
+  parallel_cw_1948_berlin_blockade: 'parallel_cw_1948_berlin_blockade',
+  parallel_cw_1956_hungarian_uprising: 'parallel_cw_1956_hungarian_uprising',
+  parallel_cw_1961_berlin_wall: 'parallel_cw_1961_berlin_wall',
+  parallel_cw_1962_cuban_missile_crisis: 'parallel_cw_1962_cuban_missile_crisis',
+  parallel_cw_1989_fall_of_wall: 'parallel_cw_1989_fall_of_wall',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -189,6 +194,31 @@ const GALLERY_CURATION_META = {
     stage: 'GCSE',
     kind: 'parallel_witness',
     hook: 'Prayer in Jerusalem and candlelight in Tel Aviv as extremists struck at the Oslo peace process.',
+  },
+  parallel_cw_1948_berlin_blockade: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Airlift planes over Tempelhof rubble while East Berliners queued under guard for stamped banknotes.',
+  },
+  parallel_cw_1956_hungarian_uprising: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'One Hungarian fighter beside a Soviet tank, and the shattered boulevard where Moscow crushed the revolt.',
+  },
+  parallel_cw_1961_berlin_wall: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Armed East German militia sealing Brandenburg Gate while West Berliners halted at the Achtung sign.',
+  },
+  parallel_cw_1962_cuban_missile_crisis: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Public protest in Hyde Park alongside a US Navy bomber and destroyer shadowing a Soviet missile ship.',
+  },
+  parallel_cw_1989_fall_of_wall: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Trabants pouring across Bornholmer Straße and midnight pedestrians strolling past Checkpoint Charlie.',
   },
 };
 

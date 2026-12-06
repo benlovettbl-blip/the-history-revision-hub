@@ -2364,4 +2364,344 @@ export const MASTERPIECES_DATA = [
         'Both images capture fragile rebuilding struck by extremists: Palestinians praying beneath a dome under restoration hours after Baruch Goldstein’s Hebron massacre, and Israelis mourning Rabin beneath the peace-rally banner ‘Yes to Peace, No to Violence’.',
     },
   },
+  {
+    id: 'parallel_cw_1948_berlin_blockade',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Superpower Relations & the Cold War',
+    title: '1948–1949: Tempelhof Airlift & Soviet-Sector Currency Queues',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: '1948–1949',
+    medium: 'Paired Archival Photographs',
+    location: 'USAF / NARA (Public Domain) & Bundesarchiv (CC BY-SA 3.0 de)',
+    dimensions: 'Archival Diptych',
+    image: '/images/cold_war/berlin_airlift_c54_tempelhof.jpg',
+    imageB: '/images/gcse_cold_war/kt1/cw_parallel_east_berlin_currency_1948.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Superpower Relations & the Cold War · Dual Perspectives',
+    curatorHook:
+      'One ruined city in 1948: American supply planes roaring over Tempelhof rubble while East Berliners queued under police watch for Soviet-stamped banknotes.',
+    thematicLinks: [
+      'Bizonia, Trizonia & The June 1948 Currency Reforms',
+      'Operation Vittles & The Berlin Airlift (1948–49)',
+      'Formation of NATO, FRG & GDR (1949)',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both Berlin streets side by side: notice where the West Berlin children are standing and looking on the left, and who stands beside the East Berlin pavement queue on the right.',
+        teacherHint:
+          'Draw attention to the C-54 landing gear above the rubble heap on the left and the Berliner Stadtkontor sign and uniformed police officers on the right.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, explain how the June 1948 currency split and Soviet blockade reshaped ordinary daily life on both sides of Berlin before any wall existed.',
+        teacherHint:
+          'Connect the Deutschmark vs Ostmark currency clash to Stalin cutting road, rail, and canal routes and Truman ordering Operation Vittles.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain two lasting consequences of the 1948–49 Berlin Crisis for Germany and superpower military alliances.',
+        teacherHint:
+          'Link Western airlift survival to NATO (April 1949), the creation of the FRG and GDR (1949), and later Soviet formation of the Warsaw Pact (1955).',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Spot the two signs of control: look at the aircraft fuselage on the left and the storefront signs on the right. How do they explain June 1948?',
+      reveal:
+        'At Tempelhof, the USAF Troop Carrier C-54 shows massive Western air logistics overcoming Stalin’s blockade; in East Berlin, the Berliner Stadtkontor sign beneath scarred Commerzbank lettering shows Soviet authorities enforcing their own currency reform under armed watch.',
+    },
+  },
+  {
+    id: 'parallel_cw_1956_hungarian_uprising',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Superpower Relations & the Cold War',
+    title: '1956: Hungarian Insurgent & Soviet Armour at Corvin köz',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: 'October–November 1956',
+    medium: 'Paired Archival Photographs',
+    location: 'Fortepan Community Archive (CC BY-SA 3.0)',
+    dimensions: 'Archival Diptych',
+    image: '/images/gcse_cold_war/kt1/cw_parallel_budapest_insurgent_1956.jpg',
+    imageB: '/images/gcse_cold_war/kt1/cw_parallel_budapest_corvin_aftermath_1956.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Superpower Relations & the Cold War · Dual Perspectives',
+    curatorHook:
+      'One armed citizen in a beret beside a Soviet heavy tank, paired with the shattered Budapest boulevard where Operation Whirlwind crushed the revolt.',
+    thematicLinks: [
+      'Khrushchev’s Secret Speech & Imre Nagy’s Reforms (1956)',
+      'Operation Whirlwind: Soviet Invasion of Hungary (4 Nov 1956)',
+      'Western Inaction, Suez & Satellite Limits',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both Budapest photographs: notice the fighter’s civilian clothing and single rifle beside the giant tank on the left, and the wrecked vehicles along the boulevard on the right.',
+        teacherHint:
+          'Point out the Dohánybolt kiosk and rubble behind the fighter on the left and ISU-152 assault gun 196 and shell-scarred flats on the right.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, what do these two images reveal about both the fierce determination of Hungarian rebels and why Moscow still crushed the uprising?',
+        teacherHint:
+          'Balance street courage around Corvin köz with Soviet refusal to allow Warsaw Pact withdrawal and the absence of US/NATO intervention during Suez.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain two major consequences of the 1956 Hungarian Uprising for Eastern Europe and Khrushchev’s authority.',
+        teacherHint:
+          'Connect ~2,500 Hungarian deaths, 200,000 refugees, Kádár’s repression, Nagy’s execution (1958), and proof that the West would not roll back communism inside the Soviet sphere.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look at the white number 196 on the assault gun and the shattered apartment windows above: what does Corvin köz prove about November 1956?',
+      reveal:
+        'Corvin köz saw intense urban resistance capable of disabling heavy Soviet ISU-152 assault guns, yet Operation Whirlwind unleashed overwhelming firepower across residential streets while NATO stayed out.',
+    },
+  },
+  {
+    id: 'parallel_cw_1961_berlin_wall',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Superpower Relations & the Cold War',
+    title: 'August 1961: Armed Border Line & Stopped West Berliners at Brandenburg Gate',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: 'August 1961',
+    medium: 'Paired Archival Photographs',
+    location: 'Bundesarchiv (CC BY-SA 3.0 de) & CIA / NARA (Public Domain)',
+    dimensions: 'Archival Diptych',
+    image: '/images/gcse_cold_war/kt2/cw_parallel_kampfgruppen_wall_1961.jpg',
+    imageB: '/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Superpower Relations & the Cold War · Dual Perspectives',
+    curatorHook:
+      'Same landmark, opposite sides in August 1961: armed East German militia sealing the border while stunned West Berliners halted before the Achtung sign.',
+    thematicLinks: [
+      'East German Refugee Crisis & Brain Drain (1949–61)',
+      'Vienna Summit (June 1961) & Construction of the Berlin Wall (13 Aug 1961)',
+      'Checkpoint Charlie Standoff & Kennedy’s 1963 Speech',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both Brandenburg Gate views: notice the weapons and armoured trucks facing west on the left, and the halted cars and crowd facing east on the right.',
+        teacherHint:
+          'Highlight the drum-magazine submachine guns and water-cannon trucks on the left, and the "Achtung" warning board and blocked traffic on the right.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, why did Walter Ulbricht and Nikita Khrushchev seal Berlin on 13 August 1961 — and why did President Kennedy choose not to tear the barrier down by force?',
+        teacherHint:
+          'Link the 2.7 million refugee brain drain and Vienna ultimatum to Kennedy’s relief that a physical wall avoided nuclear escalation over West Berlin.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain the importance of the construction of the Berlin Wall (1961) for superpower relations and ordinary Berliners.',
+        teacherHint:
+          'Balance stabilisation of the Berlin crisis (leading after Checkpoint Charlie to Kennedy’s 1963 speech) against 28 years of family separation and deaths at the Wall.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look behind the militia on the left and past the "Achtung" sign on the right: what shared silhouette proves both cameras stood yards apart?',
+      reveal:
+        'The columns of the Brandenburg Gate appear on both sides of the divide — guarded on the east by armed Kampfgruppen and water-cannon trucks, and blocked from the west as lorries sealed every arch.',
+    },
+  },
+  {
+    id: 'parallel_cw_1962_cuban_missile_crisis',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Superpower Relations & the Cold War',
+    title: 'October–November 1962: Street Protests in London & Naval Quarantine at Sea',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: 'October–November 1962',
+    medium: 'Paired Archival Photographs',
+    location: 'Wikimedia Commons (CC BY 2.0) & US Navy / NARA (Public Domain)',
+    dimensions: 'Archival Diptych',
+    image: '/images/gcse_cold_war/kt2/cw_parallel_hyde_park_protest_1962.jpg',
+    imageB: '/images/cold_war/cuba_uss_barry_anosov_1962.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Superpower Relations & the Cold War · Dual Perspectives',
+    curatorHook:
+      'Public dread on London grass alongside a US Navy patrol bomber and destroyer shadowing a Soviet missile freighter across the open sea.',
+    thematicLinks: [
+      'U-2 Discovery & Kennedy’s Naval Quarantine (Oct 1962)',
+      'The Thirteen Days & Secret Turkey Missile Deal',
+      'The Moscow–Washington Hotline & Limited Test Ban Treaty (1963)',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both photographs side by side: read the hand-painted placards in Hyde Park on the left, and notice how close the American patrol plane and destroyer are to the Soviet ship on the right.',
+        teacherHint:
+          'Point out "Hands Off Cuba" in London (demonstrating global civilian fear even inside NATO) and the tarped missile transporters on Metallurg Anosov below the P-3A Orion.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, how did Kennedy’s naval quarantine allow the superpowers to step back from nuclear war without humiliating Khrushchev publicly?',
+        teacherHint:
+          'Connect the non-invasion pledge and secret Jupiter missile trade in Turkey with the visible, orderly withdrawal aboard Soviet vessels like Metallurg Anosov.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain two major consequences of the Cuban Missile Crisis (1962) for superpower relations between 1963 and 1968.',
+        teacherHint:
+          'Link the Thirteen Days brinkmanship to the 1963 Hotline, 1963 Limited Test Ban Treaty, 1968 Nuclear Non-Proliferation Treaty, and Khrushchev’s eventual fall in 1964.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look at the red pointing hand on the left placard and the tail number on the Navy plane on the right: what shared crisis links London and the Atlantic?',
+      reveal:
+        'In October 1962, ordinary citizens in allied Britain feared Kennedy’s blockade could trigger nuclear war; weeks later on 9 November, US Navy Orion 150497 and USS Barry confirmed Soviet missile equipment leaving Cuba peacefully.',
+    },
+  },
+  {
+    id: 'parallel_cw_1989_fall_of_wall',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Superpower Relations & the Cold War',
+    title: 'November 1989: Crossing Bornholmer Straße & Night at Checkpoint Charlie',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: '10–18 November 1989',
+    medium: 'Paired Archival Photographs',
+    location: 'Bundesarchiv (CC BY-SA 3.0 de)',
+    dimensions: 'Archival Diptych',
+    image: '/images/gcse_cold_war/kt3/cw_parallel_bornholmer_crossing_1989.jpg',
+    imageB: '/images/gcse_cold_war/kt3/cw_parallel_checkpoint_charlie_1989.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Superpower Relations & the Cold War · Dual Perspectives',
+    curatorHook:
+      'Trabants rolling beneath a "Test the West!" banner at Bornholmer Straße alongside midnight pedestrians walking past Checkpoint Charlie’s open gate.',
+    thematicLinks: [
+      'Gorbachev’s Sinatra Doctrine & Peaceful 1989 Revolutions',
+      'Fall of the Berlin Wall (9 November 1989)',
+      'German Reunification (1990) & Dissolution of the USSR (1991)',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both November 1989 crossings: notice the hand-painted banner above the Trabant on the left, and the open mesh gate beside the Allied cabin on the right.',
+        teacherHint:
+          'Point out the "Test the West!" banner and pedestrian bridge at Bornholmer Straße and the four-language "American Sector" board at Checkpoint Charlie.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, why did the Berlin border collapse peacefully in November 1989 when protests in 1953, 1956, and 1968 had all been met with Soviet tanks?',
+        teacherHint:
+          'Connect Gorbachev’s refusal to enforce the Brezhnev Doctrine (the Sinatra Doctrine) with mass grassroots pressure in Leipzig, East Berlin, and across Eastern Europe.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain why the fall of the Berlin Wall (November 1989) led rapidly to the end of the Warsaw Pact and the Soviet Union by 1991.',
+        teacherHint:
+          'Link German reunification (October 1990) and collapse of East German/Eastern European communist parties to the dissolution of the Warsaw Pact (July 1991) and USSR (December 1991).',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Compare Station 3 (1961) with the white sector sign and open gate on the right: what changed between August 1961 and November 1989?',
+      reveal:
+        'In 1961 armed militia and tanks sealed the city; by November 1989 the exact same Allied sector sign and Checkpoint Charlie cabin stood beside open gates as Berliners strolled freely across the boundary.',
+    },
+  },
 ];
