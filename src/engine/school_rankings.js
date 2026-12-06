@@ -300,6 +300,11 @@ export function upsertLocalSchoolMirror({
       yearGroup,
       seasonPts: nextBlitz + nextSiege + nextQuiz + nextStudy + nextReading, // Pure Academic Revision (excludes Chess XP)
       weeklyPts: (Number(prev.weeklyPts) || 0) + grantedPts,
+      bankedYearPts: Number(prev.bankedYearPts) || 0,
+      bankedCareerPts: Number(prev.bankedCareerPts) || 0,
+      halfTermWins: Number(prev.halfTermWins) || 0,
+      yearGroupWins: Number(prev.yearGroupWins) || 0,
+      lastActiveAt: grantedPts > 0 ? Date.now() : Number(prev.lastActiveAt) || 0,
       blitzPts: nextBlitz,
       siegePts: nextSiege,
       quizPts: nextQuiz,
@@ -324,6 +329,11 @@ export function upsertLocalSchoolMirror({
       yearGroup,
       seasonPts: grantedPts,
       weeklyPts: grantedPts,
+      bankedYearPts: 0,
+      bankedCareerPts: 0,
+      halfTermWins: 0,
+      yearGroupWins: 0,
+      lastActiveAt: grantedPts > 0 ? Date.now() : 0,
       blitzPts: source === 'blitz' ? grantedPts : 0,
       siegePts: source === 'siege' ? grantedPts : 0,
       quizPts: source === 'quiz' ? grantedPts : 0,
@@ -611,9 +621,9 @@ const PILLAR_META = {
     id: 'academic',
     label: 'Academic Overall',
     shortLabel: 'Academic',
-    unitLabel: 'Academic Pts',
+    unitLabel: 'Half-Term Pts',
     description:
-      'Combined Season points across Quizzing & Flashcards, Literary Companion Read-Alouds (+25/story), Lesson Exploring (+15/lesson), Arcade Games, Rapid Blitz & Siege Defense, plus Daily Login (+5). Counts toward the End-of-Term Prize.',
+      'Live Half-Term points across Quizzing & Flashcards, Literary Companion Read-Alouds (+25/story), Lesson Exploring (+10/lesson, max 5/day), Arcade Games, Rapid Blitz & Siege Defense, plus Daily Login (+5). Resets every half-term while your cumulative Year Total stays banked beneath your score.',
   },
   weekly: {
     id: 'weekly',
@@ -629,7 +639,7 @@ const PILLAR_META = {
     shortLabel: 'Quizzing',
     unitLabel: 'Quiz & Study Pts',
     description:
-      'Auto-banked points from Quizzes, Flashcards, Gap Fills & Do Now Recall (300 pts/day full XP + +10 XP Repetition Bonus per extra round), Literary Companion Read-Alouds (+25/story), Arcade games (120 pts/day) & Lesson Exploring (+15/lesson).',
+      'Auto-banked points from Quizzes, Flashcards, Gap Fills & Do Now Recall (300 pts/day full XP + +10 XP Repetition Bonus per extra round), Literary Companion Read-Alouds (+25/story), Arcade games (120 pts/day) & Lesson Exploring (+10/lesson, max 5/day).',
   },
   blitz: {
     id: 'blitz',
@@ -675,6 +685,7 @@ let rankingsState = {
   houseFilter: 'ALL', // 'ALL' | 'victory' | 'invincible' | 'warrior' | 'dreadnought'
   searchQuery: '',
   sortBy: 'points', // 'points' | 'weekly' | 'lessons' | 'combo' | 'wave'
+  activityFilter: 'ALL', // Staff-only: 'ALL' | 'active' | 'inactive'
   visibleLimit: 50,
   passportOpen: false,
   passportMode: 'new', // 'new' | 'login'
@@ -795,6 +806,51 @@ function getAcademicSeasonTotal(entry) {
   return sum > 0 ? sum : Math.max(0, (Number(entry.seasonPts) || 0) - (Number(entry.chessPts) || 0));
 }
 
+function getAcademicYearTotal(entry) {
+  if (!entry) return 0;
+  const cur = getAcademicSeasonTotal(entry);
+  const banked = Number(entry.bankedYearPts) || 0;
+  const explicit = Number(entry.yearPts) || 0;
+  return Math.max(explicit, banked + cur);
+}
+
+function getAcademicCareerTotal(entry) {
+  if (!entry) return 0;
+  const cur = getAcademicSeasonTotal(entry);
+  const banked = Math.max(Number(entry.bankedYearPts) || 0, Number(entry.bankedCareerPts) || 0);
+  const explicit = Number(entry.careerPts) || 0;
+  return Math.max(explicit, banked + cur, getAcademicYearTotal(entry));
+}
+
+function buildHalfTermTrophyBadgeHtml(entry) {
+  const wins = Number(entry?.halfTermWins) || 0;
+  const ygWins = Number(entry?.yearGroupWins) || 0;
+  if (wins > 0) {
+    const title =
+      ygWins > wins
+        ? `${wins}× Whole-School Half-Term Champion (${ygWins}× Year-Group Leader)`
+        : `${wins}× Whole-School Half-Term Champion`;
+    return `<span class="wsr-ht-trophy-pill" title="${escapeHtml(title)}">🏆 ×${wins}</span>`;
+  }
+  if (ygWins > 0) {
+    return `<span class="wsr-yg-star-pill" title="${ygWins}× Year-Group Half-Term Leader">★ ×${ygWins}</span>`;
+  }
+  return '';
+}
+
+function buildCumulativeScoreSublineHtml(entry, displayPts, pillar) {
+  if (pillar !== 'academic' && pillar !== 'weekly' && pillar !== 'quiz') return '';
+  const yearTotal = getAcademicYearTotal(entry);
+  const careerTotal = getAcademicCareerTotal(entry);
+  if (yearTotal <= displayPts && careerTotal <= displayPts) return '';
+  const primaryLabel = yearTotal > displayPts ? `${yearTotal.toLocaleString()} yr` : `${careerTotal.toLocaleString()} all-time`;
+  const tooltip =
+    careerTotal > yearTotal
+      ? `Cumulative this academic year: ${yearTotal.toLocaleString()} pts · All-time career: ${careerTotal.toLocaleString()} pts`
+      : `Cumulative this academic year: ${yearTotal.toLocaleString()} pts (kept across half-term resets)`;
+  return `<div class="wsr-cumul-sub" title="${escapeHtml(tooltip)}">${primaryLabel}</div>`;
+}
+
 function getQuizTotalPts(entry) {
   return (Number(entry.quizPts) || 0) + (Number(entry.studyPts) || 0) + (Number(entry.readingPts) || 0);
 }
@@ -855,7 +911,9 @@ function computeFilteredEntries(board, isKs2, staffOn = false) {
         ? board.entries
         : [];
 
-  const q = isFullStaffBoardVisible(staffOn) ? String(rankingsState.searchQuery || '').trim().toLowerCase() : '';
+  const fullStaff = isFullStaffBoardVisible(staffOn);
+  const q = fullStaff ? String(rankingsState.searchQuery || '').trim().toLowerCase() : '';
+  const actFilter = fullStaff ? rankingsState.activityFilter || 'ALL' : 'ALL';
 
   return sourceList
     .filter((e) => e && (!isKs2 || ks2AllowedSet.has(e.yearGroup)))
@@ -869,6 +927,8 @@ function computeFilteredEntries(board, isKs2, staffOn = false) {
     }))
     .filter((e) => {
       if (rankingsState.pillar === 'alumni') return true;
+      if (actFilter === 'active') return getAcademicSeasonTotal(e) > 0;
+      if (actFilter === 'inactive') return getAcademicSeasonTotal(e) === 0;
       if (rankingsState.pillar === 'academic') return e.displayPts > 0 || !e.chessPts;
       return e.displayPts > 0;
     })
@@ -876,7 +936,8 @@ function computeFilteredEntries(board, isKs2, staffOn = false) {
       (a, b) =>
         b.sortVal - a.sortVal ||
         b.displayPts - a.displayPts ||
-        getAcademicSeasonTotal(b) - getAcademicSeasonTotal(a),
+        getAcademicSeasonTotal(b) - getAcademicSeasonTotal(a) ||
+        getAcademicYearTotal(b) - getAcademicYearTotal(a),
     );
 }
 
@@ -982,17 +1043,20 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
     const myEntry = myIdx >= 0 ? allAcademic[myIdx] : anyEntry || null;
     const myHouse = SIEGE_HOUSES[myEntry?.house || passport.house] || SIEGE_HOUSES.victory;
     const mySeason = myEntry ? getAcademicSeasonTotal(myEntry) : 0;
+    const myYearTotal = myEntry ? getAcademicYearTotal(myEntry) : 0;
+    const myCareerTotal = myEntry ? getAcademicCareerTotal(myEntry) : 0;
     const myWeekly = myEntry ? Number(myEntry.weeklyPts) || 0 : 0;
     const myChess = myEntry ? Number(myEntry.chessPts) || 0 : 0;
     const isMyStealth = Boolean(myEntry ? myEntry.stealth : passport.stealth);
     const myEstHrs = formatEstimatedStudyHours(mySeason);
     const mySessions = myEntry ? getQuizzesCompletedCount(myEntry) : 0;
     const myStories = myEntry ? Number(myEntry.storiesCompleted) || 0 : 0;
+    const myTrophyBadge = myEntry ? buildHalfTermTrophyBadgeHtml(myEntry) : '';
 
     let chaseHint =
       myChess > 0
-        ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Browse a lesson, complete a Read-Aloud (+25 pts), or play a Quiz, Blitz, or Siege round to climb.`
-        : 'Read a Literary Companion story (+25 pts), explore a lesson (+15 pts), or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
+        ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Browse a lesson (+10 pts), complete a Read-Aloud (+25 pts), or play a Quiz, Blitz, or Siege round to climb.`
+        : 'Read a Literary Companion story (+25 pts), explore a lesson (+10 pts), or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
     if (myIdx === 0 && mySeason > 0) {
       chaseHint = 'You currently hold 1st place on the Whole-School Academic Ladder.';
     } else if (myIdx > 0 && mySeason > 0) {
@@ -1013,6 +1077,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
           <div class="wsr-my-standing-name">
             ${buildCallsignThumbHtml(passport.callsign, 'row')}
             <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
+            ${myTrophyBadge}
             ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
             <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">Bio</button>
             <span style="font-size:0.74rem;padding:2px 8px;border-radius:999px;background:rgba(56,189,248,0.2);color:#7dd3fc;">${escapeHtml(passport.yearGroup)}</span>
@@ -1030,8 +1095,16 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
           </div>
           <div class="wsr-my-metric">
             <strong>${mySeason.toLocaleString()}</strong>
-            <span>Season Pts</span>
+            <span>Half-Term Pts</span>
           </div>
+          ${
+            myYearTotal > mySeason || myCareerTotal > mySeason
+              ? `<div class="wsr-my-metric wsr-my-metric-subtle" title="${myCareerTotal > myYearTotal ? `Academic Year: ${myYearTotal.toLocaleString()} pts · All-Time Career: ${myCareerTotal.toLocaleString()} pts` : `Cumulative Academic Year total (preserved across half-term resets)`}">
+                  <strong>${myYearTotal.toLocaleString()}</strong>
+                  <span>Year Total</span>
+                </div>`
+              : ''
+          }
           <div class="wsr-my-metric">
             <strong>${myWeekly.toLocaleString()}</strong>
             <span>This Week</span>
@@ -1185,6 +1258,10 @@ function buildHouseCupHtml(board, isKs2) {
   }
 
   return `
+    <div class="wsr-house-header-note">
+      <span class="wsr-house-header-title"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> House Cup &middot; Cumulative Academic Year</span>
+      <span class="wsr-house-header-sub">Carries across every half-term (+25 / +15 / +10 bonus to each half-term podium)</span>
+    </div>
     <div class="wsr-house-grid" role="group" aria-label="House Cup Standings and Filters">
       ${houseOrder
         .map((hId, idx) => {
@@ -1224,6 +1301,60 @@ function buildHouseCupHtml(board, isKs2) {
           `;
         })
         .join('')}
+    </div>
+  `;
+}
+
+function buildYearGroupLeadersStripHtml(board, isKs2, staffOn) {
+  if (rankingsState.pillar !== 'academic' || rankingsState.yearFilter !== 'ALL') return '';
+  const entries = Array.isArray(board?.entries) ? board.entries : [];
+  const ks2Set = new Set(['Y3', 'Y4', 'Y5', 'Y6']);
+  const yearOrder = isKs2 ? ['Y6', 'Y5', 'Y4', 'Y3'] : ['Y11', 'Y10', 'Y9', 'Y8', 'Y7', 'Y6'];
+  const leadersByYear = new Map();
+
+  for (const e of entries) {
+    if (!e || !e.callsign || !e.yearGroup) continue;
+    if (isKs2 && !ks2Set.has(e.yearGroup)) continue;
+    const pts = getAcademicSeasonTotal(e);
+    if (pts <= 0) continue;
+    const prev = leadersByYear.get(e.yearGroup);
+    if (!prev || pts > prev.pts) {
+      leadersByYear.set(e.yearGroup, { entry: e, pts });
+    }
+  }
+
+  const ordered = yearOrder
+    .filter((yg) => leadersByYear.has(yg))
+    .map((yg) => ({ yg, ...leadersByYear.get(yg) }));
+
+  if (ordered.length < 2) return '';
+
+  return `
+    <div class="wsr-yg-leaders-strip" aria-label="Half-Term Year-Group Leaders">
+      <div class="wsr-yg-leaders-label">
+        <i class="fa-solid fa-crown" aria-hidden="true"></i>
+        <span>Half-Term Year-Group Leaders</span>
+      </div>
+      <div class="wsr-yg-leaders-list">
+        ${ordered
+          .map(({ yg, entry, pts }) => {
+            const masked = isEntryStealthMasked(entry, staffOn);
+            const label = masked ? '🕵️ Mystery Scholar' : escapeHtml(entry.callsign);
+            return `
+              <button
+                type="button"
+                class="wsr-yg-leader-chip"
+                onclick="window.wsrSetYear('${escapeHtml(yg)}');"
+                title="Filter to ${escapeHtml(yg)} — leading this half-term with ${pts.toLocaleString()} pts"
+              >
+                <span class="wsr-yg-leader-yr">${escapeHtml(yg)}</span>
+                <span class="wsr-yg-leader-name">${label}</span>
+                <span class="wsr-yg-leader-pts">${pts.toLocaleString()}</span>
+              </button>
+            `;
+          })
+          .join('')}
+      </div>
     </div>
   `;
 }
@@ -1379,6 +1510,7 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                   <div class="wsr-podium-identity-text">
                     <div class="wsr-podium-name">
                       <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">${displayHandle}</button>
+                      ${buildHalfTermTrophyBadgeHtml(e)}
                       ${buildCallsignQuickSpeakBtnHtml(rawName)}
                       <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">Bio</button>
                       ${staffStealthBadge}
@@ -1399,6 +1531,11 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                 <div class="wsr-podium-pts">
                   ${e.displayPts.toLocaleString()} <span>${escapeHtml(activeMeta.unitLabel)}</span>
                 </div>
+                ${
+                  getAcademicYearTotal(e) > e.displayPts && rankingsState.pillar === 'academic'
+                    ? `<div class="wsr-podium-cumul">Year total: ${getAcademicYearTotal(e).toLocaleString()} pts</div>`
+                    : ''
+                }
                 <div class="wsr-podium-meta">
                   ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
                 </div>
@@ -1589,6 +1726,17 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                     Number(e.multiDeviceFlagAt || 0) > Date.now() - 7 * 24 * 60 * 60 * 1000
                       ? '<span title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes" style="font-size:0.65rem;font-weight:800;color:#fde68a;background:rgba(245,158,11,0.22);border:1px solid rgba(251,191,36,0.55);border-radius:999px;padding:1px 6px;margin-left:5px;">2+ devices</span>'
                       : '';
+                  const staffLastActiveBadge =
+                    fullStaff && rankingsState.pillar !== 'alumni'
+                      ? Number(e.lastActiveAt || 0) > 0
+                        ? `<span class="wsr-staff-active-tag" title="Last earned XP ${formatRelativeUpdated(e.lastActiveAt)}">${formatRelativeUpdated(e.lastActiveAt)}</span>`
+                        : '<span class="wsr-staff-active-tag is-dormant" title="No XP recorded yet">No XP yet</span>'
+                      : '';
+                  const trophyBadge = !masked ? buildHalfTermTrophyBadgeHtml(e) : '';
+                  const cumulSubline =
+                    rankingsState.sortBy === 'points'
+                      ? buildCumulativeScoreSublineHtml(e, e.displayPts, rankingsState.pillar)
+                      : '';
                   const quickLoginBtn =
                     !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
                       ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
@@ -1623,7 +1771,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                         <div class="wsr-row-identity">
                           ${e.callsign ? buildCallsignThumbHtml(rawHandle, 'row') : ''}
                           <div class="wsr-row-identity-main">
-                            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${speakBtn}${bioBtn}${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${staffStealthBadge}${multiDeviceBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
+                            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${bioBtn}${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
                           </div>
                         </div>
                       `;
@@ -1642,7 +1790,8 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                         ${buildBreakdownHtml(e, rankingsState.pillar)}
                       </td>
                       <td data-label="${escapeHtml(ptsHeader)}" class="col-num" style="font-weight:900;color:#ffffff;font-size:0.92rem;font-variant-numeric:tabular-nums;">
-                        ${metricDisplay}
+                        <div>${metricDisplay}</div>
+                        ${cumulSubline}
                       </td>
                       ${
                         fullStaff && rankingsState.pillar !== 'alumni'
@@ -1736,6 +1885,8 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
         ${buildHouseCupHtml(board, isKs2)}
       </div>
 
+      ${buildYearGroupLeadersStripHtml(board, isKs2, staffOn)}
+
       <div class="wsr-controls-wrap">
         <div class="wsr-controls-row">
           <div class="wsr-pill-group" role="group" aria-label="Filter by Year Group">
@@ -1759,7 +1910,17 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
           <div class="wsr-search-sort-group">
             ${
               fullStaff
-                ? `<input
+                ? `<select
+                    id="wsr-staff-activity-filter"
+                    class="wsr-sort-select"
+                    aria-label="Staff half-term activity filter"
+                    onchange="window.wsrSetActivityFilter(this.value);"
+                  >
+                    <option value="ALL" ${rankingsState.activityFilter === 'ALL' ? 'selected' : ''}>Activity: All Scholars</option>
+                    <option value="active" ${rankingsState.activityFilter === 'active' ? 'selected' : ''}>Active This Half-Term (&gt;0)</option>
+                    <option value="inactive" ${rankingsState.activityFilter === 'inactive' ? 'selected' : ''}>0 pts This Half-Term</option>
+                  </select>
+                  <input
                     type="search"
                     id="wsr-board-search"
                     class="wsr-search-input"
@@ -1800,11 +1961,17 @@ function buildStaffStripHtml(board, staffOn) {
 
   if (staffOn) {
     const previewingPupil = Boolean(rankingsState.staffPreviewPupilView);
+    const allEntries = Array.isArray(board?.entries) ? board.entries.filter((e) => e && e.callsign) : [];
+    const activeHalfTermCount = allEntries.filter((e) => getAcademicSeasonTotal(e) > 0).length;
+    const activePct = allEntries.length > 0 ? Math.round((activeHalfTermCount / allEntries.length) * 100) : 0;
     return `
       <div class="wsr-staff-bar" ${previewingPupil ? 'style="border-color:rgba(251,191,36,0.6);background:rgba(245,158,11,0.14);"' : ''}>
         <div>
           <strong style="color:${previewingPupil ? '#fde68a' : '#ddd6fe'};">Staff Controls:</strong>
-          <span style="color:#cbd5e1;margin-left:4px;">
+          <span class="wsr-staff-uptake-pill" title="Scholars who have earned at least 1 Academic point since the last Half-Term Reset">
+            Active this half-term: <strong>${activeHalfTermCount} / ${allEntries.length}</strong> (${activePct}%)
+          </span>
+          <span style="color:#cbd5e1;margin-left:6px;">
             ${
               previewingPupil
                 ? '<strong>Previewing Pupil Top-10 View</strong> (Stealth scholars appear as Mystery Scholar).'
@@ -1827,7 +1994,7 @@ function buildStaffStripHtml(board, staffOn) {
             Refresh Podium Audio
           </button>
           <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffNewTermReset();">
-            Reset Scores for New Term
+            Start New Half-Term Reset
           </button>
         </div>
       </div>
@@ -1865,19 +2032,25 @@ function computeSchoolMilestoneProgress(totalPts) {
 }
 
 function buildMilestoneBannerHtml(eligibleEntries) {
-  const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicSeasonTotal(e), 0);
+  const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicYearTotal(e), 0);
   const { target, lastUnlocked, pct } = computeSchoolMilestoneProgress(totalAcademicPts);
   const estHours = formatEstimatedStudyHours(totalAcademicPts);
   const estLessons = totalAcademicPts > 0 ? Math.max(1, Math.round((totalAcademicPts / 250) * (60 / 50))) : 0;
-  const totalSessions = eligibleEntries.reduce((acc, e) => acc + getQuizzesCompletedCount(e), 0);
-  const totalStories = eligibleEntries.reduce((acc, e) => acc + (Number(e.storiesCompleted) || 0), 0);
-  const activeScholars = eligibleEntries.filter((e) => getAcademicSeasonTotal(e) > 0).length;
+  const totalSessions = eligibleEntries.reduce(
+    (acc, e) => acc + (Number(e.bankedYearQuizzes) || 0) + getQuizzesCompletedCount(e),
+    0,
+  );
+  const totalStories = eligibleEntries.reduce(
+    (acc, e) => acc + (Number(e.bankedYearStories) || 0) + (Number(e.storiesCompleted) || 0),
+    0,
+  );
+  const activeScholars = eligibleEntries.filter((e) => getAcademicYearTotal(e) > 0).length;
 
   return `
-    <section class="wsr-milestone-card" aria-label="Whole-School Revision Milestone">
+    <section class="wsr-milestone-card" aria-label="Whole-School Academic Year Revision Milestone">
       <div class="wsr-milestone-top">
         <div class="wsr-milestone-heading">
-          <span>🎯 Whole-School Revision Target</span>
+          <span>🎯 Whole-School Revision Target (Academic Year)</span>
           ${
             lastUnlocked > 0
               ? `<span class="wsr-milestone-unlocked">🎉 ${lastUnlocked.toLocaleString()}+ Unlocked</span>`
@@ -1885,7 +2058,7 @@ function buildMilestoneBannerHtml(eligibleEntries) {
           }
         </div>
         <div class="wsr-milestone-counter">
-          <strong>${totalAcademicPts.toLocaleString()}</strong> / ${target.toLocaleString()} Academic Pts (${pct}%)
+          <strong>${totalAcademicPts.toLocaleString()}</strong> / ${target.toLocaleString()} Year Pts (${pct}%)
         </div>
       </div>
       <div class="wsr-milestone-bar-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Whole-school revision milestone progress">
@@ -1937,12 +2110,12 @@ function renderSchoolRankingsPageDOM() {
       <header class="wsr-hero">
         <div class="wsr-hero-left">
           <div class="wsr-hero-overline">
-            <span class="wsr-race-pill">End-of-Term Chocolate Bar Race</span>
+            <span class="wsr-race-pill">Half-Term Chocolate Bar Race</span>
             <span>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Years 3–6' : 'Years 6–11'}</span>
           </div>
           <h1>School Rankings &amp; House Cup</h1>
           <p class="wsr-hero-sub">
-            Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong>. Click any Callsign to discover who they were in history.
+            Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> — while your cumulative <strong>Year Total</strong> stays safely banked beneath your score. Click any Callsign to discover who they were in history.
           </p>
         </div>
 
@@ -1994,15 +2167,15 @@ function renderSchoolRankingsPageDOM() {
         <div class="wsr-guide-grid">
           <div class="wsr-guide-item">
             <strong>Academic Overall vs Chess Club</strong>
-            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong>, <strong>Literary Companion Read-Alouds (+25 pts)</strong>, <strong>Lesson Exploring (+15 pts)</strong>, <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab.
+            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong>, <strong>Literary Companion Read-Alouds (+25 pts)</strong>, <strong>Lesson Exploring (+10 pts, max 5/day)</strong>, <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab.
           </div>
           <div class="wsr-guide-item">
             <strong>Privacy-First Top 10 &amp; Stealth Mode</strong>
             Only the Top 10 appear on the public table so revision stays positive and pressure-free. Scholars below #10 see their own rank privately, and anyone can turn on <strong>🕵️ Stealth Mode</strong> to appear as <strong>Mystery Scholar</strong>.
           </div>
           <div class="wsr-guide-item">
-            <strong>Weekly Sprint &amp; 15 Aug Rollover</strong>
-            <strong>This Week</strong> resets every Monday for a fresh sprint. Every 15 August, Year 11 champions graduate into the Hall of Fame and Years 3–10 automatically move up a year group.
+            <strong>Half-Term Resets, Cumulative Totals &amp; House Cup</strong>
+            Live scores reset to <strong>0 every half-term</strong> for a level playing field, while your previous points stay banked discreetly as your <strong>Year Total</strong>. The <strong>House Cup</strong> stays cumulative all year (+25 / +15 / +10 bonus to each half-term podium), <strong>This Week</strong> resets every Monday, and every 15 August Year 11 champions graduate into the Hall of Fame.
           </div>
         </div>
       </details>
@@ -2065,7 +2238,7 @@ function renderWholeSchoolModalDOM() {
       <div class="wsr-header">
         <div class="wsr-title-wrap">
           <h2>School Rankings &amp; House Cup</h2>
-          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
+          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenFullPageFromModal();">
@@ -3130,6 +3303,12 @@ if (typeof window !== 'undefined') {
     rerenderResultsOnly();
   };
 
+  window.wsrSetActivityFilter = function (mode) {
+    rankingsState.activityFilter = ['ALL', 'active', 'inactive'].includes(mode) ? mode : 'ALL';
+    rankingsState.visibleLimit = 50;
+    rerenderResultsOnly();
+  };
+
   window.wsrOpenCoursePicker = function () {
     if (document.getElementById('wsr-modal-backdrop') && typeof window.closeSchoolRankingsModal === 'function') {
       window.closeSchoolRankingsModal();
@@ -3146,6 +3325,7 @@ if (typeof window !== 'undefined') {
     rankingsState.houseFilter = 'ALL';
     rankingsState.searchQuery = '';
     rankingsState.sortBy = 'points';
+    rankingsState.activityFilter = 'ALL';
     rankingsState.visibleLimit = 50;
     rerenderActiveRankingsSurface();
   };
@@ -3250,14 +3430,17 @@ if (typeof window !== 'undefined') {
   window.wsrStaffNewTermReset = async function () {
     if (
       !confirm(
-        'Start a fresh Term Race? This resets Season & House Cup points to 0 for the new Chocolate Bar race while keeping every pupil Callsign, Year Group, and 4-digit PIN intact.',
+        'Start a fresh Half-Term Race?\n\n• Live half-term scores reset to 0 for a level playing field.\n• Every Callsign keeps its cumulative Year & Career points banked discreetly underneath.\n• Overall 1st & Year-Group leaders earn their Half-Term Trophy badges.\n• House Cup stays CUMULATIVE (+25 / +15 / +10 bonus awarded to the half-term podium).\n• All Callsigns, Year Groups & 4-digit PINs stay intact.',
       )
     ) {
       return;
     }
-    const res = await runStaffModerationAction('school_new_term');
+    const res = await runStaffModerationAction('school_new_half_term');
     rankingsState.statusMsg = res.ok
-      ? { ok: true, text: '🍫 New Term started! Points reset to 0; all Callsigns & 4-digit PINs preserved.' }
+      ? {
+          ok: true,
+          text: '🍫 New Half-Term started! Live scores reset to 0, previous totals banked into Year Totals, podium House Cup bonuses awarded, and all PINs preserved.',
+        }
       : { ok: false, text: `⚠️ ${res.error}` };
     if (res.board) rankingsState.board = res.board;
     rerenderActiveRankingsSurface();

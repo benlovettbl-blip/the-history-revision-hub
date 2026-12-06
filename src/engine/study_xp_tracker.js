@@ -6,8 +6,8 @@
  *   • Pure Retrieval (Quizzes, Flashcards, Gap Fill, Term Match, Solo Do Now, Exam Practice):
  *     Full XP up to 300 pts/day, then +10 XP Repetition Mastery Bonus up to 600 pts/day (`action=quiz_submit`).
  *   • Arcade Mini-Games & Escape Rooms: Separate 120 pts/day cap so pure quizzing always leads.
- * - Awards +5 Daily Login Check-In points once per day (`__daily_login__`) plus +15 Active Browsing
- *   points per unique lesson/gallery/timeline/mindmap explored (`action=study_submit`, up to 8 pages/day).
+ * - Awards +5 Daily Login Check-In points once per day (`__daily_login__`) plus +10 Active Browsing
+ *   points per unique lesson/gallery/timeline/mindmap explored (`action=study_submit`, up to 5 pages/day).
  * - Queues points earned BEFORE claiming a Callsign (plus one-time local XP catch-up) and flushes
  *   them automatically as soon as the pupil claims or logs into their Callsign.
  */
@@ -36,10 +36,10 @@ const DAILY_QUIZ_FULL_CAP = 300;
 const DAILY_QUIZ_SAFETY_MAX = 600;
 const DAILY_ARCADE_CAP = 120;
 const REQUIRED_BROWSE_SECONDS = 12;
-const MAX_DAILY_BROWSE_PAGES = 8;
+const MAX_DAILY_BROWSE_PAGES = 5;
 const MAX_DAILY_READING_STORIES = 4;
 const DAILY_LOGIN_PTS = 5;
-const BROWSE_PTS_PER_PAGE = 15;
+const BROWSE_PTS_PER_PAGE = 10;
 const READING_PTS_PER_STORY = 25;
 
 function isArcadeRetrievalMode(mode = '') {
@@ -252,7 +252,7 @@ async function postStudyItemToCloud(passport, lessonKey, unitId = '') {
     writeDailyStudyLog(log);
     const nextBrowsed = isDailyLogin ? browsedCount : browsedCount + 1;
     const localGrantedPts = isDailyLogin ? DAILY_LOGIN_PTS : BROWSE_PTS_PER_PAGE;
-    const grantedHousePts = !isDailyLogin && nextBrowsed > 0 && nextBrowsed % 4 === 0 ? 1 : 0;
+    const grantedHousePts = !isDailyLogin && nextBrowsed === MAX_DAILY_BROWSE_PAGES ? 1 : 0;
     upsertLocalSchoolMirror({
       callsign: passport.callsign,
       yearGroup: passport.yearGroup,

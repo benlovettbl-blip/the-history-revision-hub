@@ -1012,12 +1012,25 @@ Return ONLY the spoken script text with no quotes or markdown.`;
 
     const graduatedY11 = prevEntries
       .filter((e) => e && e.yearGroup === 'Y11')
-      .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
+      .map((e) => {
+        const curAcademic =
+          (Number(e.blitzPts) || 0) +
+          (Number(e.siegePts) || 0) +
+          (Number(e.quizPts) || 0) +
+          (Number(e.studyPts) || 0) +
+          (Number(e.readingPts) || 0);
+        const curPts = curAcademic > 0 ? curAcademic : Math.max(0, (Number(e.seasonPts) || 0) - (Number(e.chessPts) || 0));
+        const finalYearPts = (Number(e.bankedYearPts) || 0) + curPts;
+        return { ...e, _finalYearPts: finalYearPts };
+      })
+      .sort((a, b) => b._finalYearPts - a._finalYearPts)
       .slice(0, 10)
       .map((e) => ({
         callsign: e.callsign || 'Historical Scholar',
         house: e.house || 'victory',
-        seasonPts: Number(e.seasonPts) || 0,
+        seasonPts: e._finalYearPts,
+        careerPts: (Number(e.bankedCareerPts) || 0) + Math.max(0, (Number(e.seasonPts) || 0)),
+        halfTermWins: Number(e.halfTermWins) || 0,
         stealth: Boolean(e.stealth),
         graduatedYear: board.academicYear || targetAcademicYear,
       }));
@@ -1029,12 +1042,25 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (nextYg === 'GRADUATED') continue; // Frees all outgoing Y11 Callsigns!
       const nextSlot = computePassportSlotKey(item.callsign, nextYg);
       const { initials: _dropInit, ...cleanItem } = item;
+      const prevAcademic =
+        (Number(item.blitzPts) || 0) +
+        (Number(item.siegePts) || 0) +
+        (Number(item.quizPts) || 0) +
+        (Number(item.studyPts) || 0) +
+        (Number(item.readingPts) || 0);
+      const foldedPts = prevAcademic > 0 ? prevAcademic : Math.max(0, (Number(item.seasonPts) || 0) - (Number(item.chessPts) || 0));
       promotedEntries.push({
         ...cleanItem,
         yearGroup: nextYg,
         slotKey: nextSlot,
         seasonPts: 0,
         weeklyPts: 0,
+        bankedYearPts: 0,
+        bankedYearQuizzes: 0,
+        bankedYearStories: 0,
+        bankedCareerPts: (Number(item.bankedCareerPts) || 0) + foldedPts,
+        halfTermWins: Number(item.halfTermWins) || 0,
+        yearGroupWins: Number(item.yearGroupWins) || 0,
         blitzPts: 0,
         siegePts: 0,
         quizPts: 0,
@@ -1513,10 +1539,33 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       .filter((e) => e && e.callsign)
       .map((e) => {
         const { pinHash, initials, ...rest } = e || {};
+        const curAcademic =
+          (Number(rest.blitzPts) || 0) +
+          (Number(rest.siegePts) || 0) +
+          (Number(rest.quizPts) || 0) +
+          (Number(rest.studyPts) || 0) +
+          (Number(rest.readingPts) || 0);
+        const curPts =
+          curAcademic > 0
+            ? curAcademic
+            : Math.max(0, (Number(rest.seasonPts) || 0) - (Number(rest.chessPts) || 0));
+        const bankedYearPts = Number(rest.bankedYearPts) || 0;
+        const bankedCareerPts = Math.max(bankedYearPts, Number(rest.bankedCareerPts) || 0);
+        const bankedYearQuizzes = Number(rest.bankedYearQuizzes) || 0;
+        const bankedYearStories = Number(rest.bankedYearStories) || 0;
         return {
           ...rest,
           readingPts: Number(rest.readingPts) || 0,
           storiesCompleted: Number(rest.storiesCompleted) || 0,
+          bankedYearPts,
+          bankedCareerPts,
+          bankedYearQuizzes,
+          bankedYearStories,
+          yearPts: bankedYearPts + curPts,
+          careerPts: bankedCareerPts + curPts,
+          halfTermWins: Number(rest.halfTermWins) || 0,
+          yearGroupWins: Number(rest.yearGroupWins) || 0,
+          lastActiveAt: Number(rest.lastActiveAt || (curPts > 0 ? rest.updatedAt : 0)) || 0,
           stealth: Boolean(rest.stealth),
           pinLocked: Boolean(pinHash),
         };
@@ -1689,6 +1738,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         runs: (Number(prev.runs) || 0) + (source === 'passport' || source === 'study' ? 0 : 1),
         unitId: unitId || prev.unitId || '',
         multiDeviceFlagAt: Math.max(Number(prev.multiDeviceFlagAt) || 0, Number(multiDeviceFlagAt) || 0),
+        lastActiveAt: grantedPts > 0 ? Date.now() : Number(prev.lastActiveAt) || 0,
         updatedAt: Date.now(),
       };
     } else {
@@ -1701,6 +1751,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         yearGroup,
         seasonPts: grantedPts,
         weeklyPts: grantedPts,
+        bankedYearPts: 0,
+        bankedCareerPts: 0,
+        halfTermWins: 0,
+        yearGroupWins: 0,
+        lastActiveAt: grantedPts > 0 ? Date.now() : 0,
         blitzPts: source === 'blitz' ? grantedPts : 0,
         siegePts: source === 'siege' ? grantedPts : 0,
         quizPts: source === 'quiz' ? grantedPts : 0,
@@ -4238,7 +4293,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
 
       const isDailyLogin = lessonKey === '__daily_login__';
       const browsedCount = seenLessons.filter((k) => k !== '__daily_login__').length;
-      if (!isDailyLogin && browsedCount >= 8) {
+      if (!isDailyLogin && browsedCount >= 5) {
         return new Response(
           JSON.stringify({ ok: true, dailyCapped: true, grantedPts: 0 }),
           { status: 200, headers: secHeaders },
@@ -4249,9 +4304,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       rawLedger[daySlotKey] = { lessons: seenLessons };
       if (legacySlotKey !== daySlotKey) delete rawLedger[legacySlotKey];
 
-      const grantedPts = isDailyLogin ? 5 : 15;
+      const grantedPts = isDailyLogin ? 5 : 10;
       const nextBrowsedCount = isDailyLogin ? browsedCount : browsedCount + 1;
-      const grantedHousePts = !isDailyLogin && nextBrowsedCount > 0 && nextBrowsedCount % 4 === 0 ? 1 : 0;
+      const grantedHousePts = !isDailyLogin && nextBrowsedCount === 5 ? 1 : 0;
 
       const syncRes = await upsertUnifiedSchoolEntry({
         callsign,
@@ -5206,25 +5261,102 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       );
     }
 
-    if (effectiveAction === 'school_new_term') {
-      // Resets Season/Weekly/House points for the next Chocolate Bar race while keeping all Callsigns & 4-digit PINs intact!
+    if (effectiveAction === 'school_new_term' || effectiveAction === 'school_new_half_term') {
+      // Half-Term Reset:
+      // 1. Banks every scholar's current half-term Academic points into `bankedYearPts` & `bankedCareerPts`.
+      // 2. Stamps Overall 1st-place `halfTermWins` + Year-Group 1st-place `yearGroupWins`.
+      // 3. Awards Half-Term Podium Bonus (+25 / +15 / +10) to the CUMULATIVE House Cup (never resets House Cup mid-year!).
+      // 4. Resets live half-term scores to 0 while keeping all Callsigns, Year Groups, 4-digit PINs & lastActiveAt intact.
       const board = await readAndNormalizeSchoolBoard();
-      const nextEntries = (board.entries || []).map((e) => ({
-        ...e,
-        seasonPts: 0,
-        weeklyPts: 0,
-        blitzPts: 0,
-        siegePts: 0,
-        quizPts: 0,
-        quizzesCompleted: 0,
-        studyPts: 0,
-        lessonsRead: 0,
-        readingPts: 0,
-        storiesCompleted: 0,
-        chessPts: 0,
-        stealth: Boolean(e.stealth),
-        updatedAt: Date.now(),
-      }));
+      const rawEntries = Array.isArray(board.entries) ? board.entries : [];
+
+      const getAcademicPts = (e) => {
+        const sum =
+          (Number(e?.blitzPts) || 0) +
+          (Number(e?.siegePts) || 0) +
+          (Number(e?.quizPts) || 0) +
+          (Number(e?.studyPts) || 0) +
+          (Number(e?.readingPts) || 0);
+        return sum > 0 ? sum : Math.max(0, (Number(e?.seasonPts) || 0) - (Number(e?.chessPts) || 0));
+      };
+
+      const rankedAcademic = rawEntries
+        .filter((e) => e && e.callsign && getAcademicPts(e) > 0)
+        .sort((a, b) => getAcademicPts(b) - getAcademicPts(a));
+
+      const overallWinnerId = rankedAcademic[0]?.id || '';
+      const ygWinnerIds = new Set();
+      const seenYgs = new Set();
+      for (const e of rankedAcademic) {
+        const yg = String(e.yearGroup || '').toUpperCase();
+        if (yg && !seenYgs.has(yg)) {
+          seenYgs.add(yg);
+          if (e.id) ygWinnerIds.add(e.id);
+        }
+      }
+
+      const nextHouseTotals = {
+        victory: Number(board.houseTotals?.victory) || 0,
+        warrior: Number(board.houseTotals?.warrior) || 0,
+        dreadnought: Number(board.houseTotals?.dreadnought) || 0,
+        invincible: Number(board.houseTotals?.invincible) || 0,
+      };
+      const podiumBonuses = [25, 15, 10];
+      rankedAcademic.slice(0, 3).forEach((winner, idx) => {
+        const h = String(winner.house || '').toLowerCase();
+        if (ALLOWED_HOUSES.has(h)) {
+          nextHouseTotals[h] = (nextHouseTotals[h] || 0) + podiumBonuses[idx];
+        }
+      });
+
+      const prevHistory = Array.isArray(board.halfTermHistory) ? board.halfTermHistory : [];
+      const snapshot = rankedAcademic.length > 0
+        ? [
+            {
+              endedAt: Date.now(),
+              academicYear: board.academicYear || '',
+              topThree: rankedAcademic.slice(0, 3).map((e) => ({
+                callsign: e.callsign,
+                yearGroup: e.yearGroup || '',
+                house: e.house || 'victory',
+                pts: getAcademicPts(e),
+                stealth: Boolean(e.stealth),
+              })),
+            },
+          ]
+        : [];
+
+      const nextEntries = rawEntries.map((e) => {
+        const folded = getAcademicPts(e);
+        const prevBankedYear = Number(e.bankedYearPts) || 0;
+        const prevBankedCareer = Math.max(prevBankedYear, Number(e.bankedCareerPts) || 0);
+        const curQuizzes = Number(e.quizzesCompleted) || 0;
+        const curStories = Number(e.storiesCompleted) || 0;
+        return {
+          ...e,
+          bankedYearPts: prevBankedYear + folded,
+          bankedCareerPts: prevBankedCareer + folded,
+          bankedYearQuizzes: (Number(e.bankedYearQuizzes) || 0) + curQuizzes,
+          bankedYearStories: (Number(e.bankedYearStories) || 0) + curStories,
+          halfTermWins: (Number(e.halfTermWins) || 0) + (e.id && e.id === overallWinnerId ? 1 : 0),
+          yearGroupWins: (Number(e.yearGroupWins) || 0) + (e.id && ygWinnerIds.has(e.id) ? 1 : 0),
+          lastActiveAt: Number(e.lastActiveAt || (folded > 0 ? e.updatedAt : 0)) || 0,
+          seasonPts: 0,
+          weeklyPts: 0,
+          blitzPts: 0,
+          siegePts: 0,
+          quizPts: 0,
+          quizzesCompleted: 0,
+          studyPts: 0,
+          lessonsRead: 0,
+          readingPts: 0,
+          storiesCompleted: 0,
+          chessPts: 0,
+          stealth: Boolean(e.stealth),
+          updatedAt: Date.now(),
+        };
+      });
+
       const nextBoard = {
         ...board,
         entries: nextEntries,
@@ -5232,7 +5364,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         quizDailyLedger: {},
         readingStoryLedger: {},
         readingDailyLedger: {},
-        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        houseTotals: nextHouseTotals,
+        halfTermResetCount: (Number(board.halfTermResetCount) || 0) + 1,
+        lastHalfTermResetAt: Date.now(),
+        halfTermHistory: [...snapshot, ...prevHistory].slice(0, 12),
+        podiumAudio: null,
         updatedAt: Date.now(),
       };
       await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
@@ -5240,6 +5376,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         JSON.stringify({
           ok: true,
           academicYear: nextBoard.academicYear,
+          halfTermResetCount: nextBoard.halfTermResetCount,
+          lastHalfTermResetAt: nextBoard.lastHalfTermResetAt,
           entries: sanitizeSchoolEntriesForPublic(nextEntries),
           houseTotals: nextBoard.houseTotals,
         }),
