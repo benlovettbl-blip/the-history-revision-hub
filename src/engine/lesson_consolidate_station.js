@@ -3,7 +3,7 @@
  *
  * Streamlined replacement for the legacy 6-tab Check & Consolidate Hub:
  * 1. ⚡ Quick 5 Check — Fast 5-question sampled retrieval wired directly to Spaced Repetition Weak Spots.
- * 2. 🕹️ Lesson Arcade Launchers — 1-click jump into Keyword Stack (Tetris), Redacted!, or all 7 Arcade games for this lesson.
+ * 2. 🕹️ Lesson Arcade Launchers — 1-click jump into Timeline Blitz, 60s Boss Sprint, or the Games Hub for this lesson.
  * 3. 🔥 Teacher Plenary Projector — Full-screen smartboard theatre mode (Hot Seat Taboo, 60s Standoff, Four Corners) surfaced cleanly in Teacher Mode.
  */
 
@@ -326,16 +326,16 @@ export function renderConsolidateStationHTML(lesson) {
               : ''
           }
 
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'tetris')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #10b981; background: rgba(16, 185, 129, 0.15); color: #6ee7b7; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <span>🧱</span> Keyword Stack
+          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'timeline')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #0284c7; background: rgba(2, 132, 199, 0.16); color: #7dd3fc; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+            <span>⏳</span> Timeline Blitz
           </button>
 
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'redacted')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #f59e0b; background: rgba(245, 158, 11, 0.15); color: #fde047; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <span>🕵️</span> Redacted!
+          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'sprint')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #3b82f6; background: rgba(59, 130, 246, 0.16); color: #93c5fd; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+            <span>⚡</span> 60s Boss Sprint
           </button>
 
           <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'lobby')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <i class="fa-solid fa-dice-d6" style="color:#c084fc;"></i> All 7 Games
+            <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
           </button>
 
           ${
@@ -622,8 +622,8 @@ function renderStationClozeDrawer(state, bodyEl) {
               ? `<button type="button" onclick="window.switchConsolidateTab('${state.lessonId}', 'quiz', event)" style="background:#2563eb;color:#ffffff;border:none;padding:9px 18px;border-radius:8px;font-weight:800;font-size:0.86rem;cursor:pointer;"><i class="fa-solid fa-bolt" style="color:#fde047;"></i> Try Quick ${state.questions.length} Check</button>`
               : ''
           }
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', ${state.lessonIndex}, 'tetris')" style="background:#0f172a;color:#6ee7b7;border:1.5px solid #10b981;padding:9px 18px;border-radius:8px;font-weight:800;font-size:0.86rem;cursor:pointer;">
-            🧱 Play Keyword Stack
+          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', ${state.lessonIndex}, 'timeline')" style="background:#0f172a;color:#7dd3fc;border:1.5px solid #0284c7;padding:9px 18px;border-radius:8px;font-weight:800;font-size:0.86rem;cursor:pointer;">
+            ⏳ Play Timeline Blitz
           </button>
         </div>
       `
@@ -693,8 +693,8 @@ function renderQuickQuizDrawer(lessonId) {
           <button type="button" onclick="window.restartStationQuiz('${state.lessonId}')" style="background: #2563eb; color: #ffffff; border: none; padding: 9px 18px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; cursor: pointer;">
             <i class="fa-solid fa-shuffle"></i> Deal Fresh 5 Questions
           </button>
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', ${state.lessonIndex}, 'tetris')" style="background: #0f172a; color: #6ee7b7; border: 1.5px solid #10b981; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer;">
-            🧱 Play Keyword Stack
+          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', ${state.lessonIndex}, 'sprint')" style="background: #0f172a; color: #93c5fd; border: 1.5px solid #3b82f6; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer;">
+            ⚡ Play 60s Boss Sprint
           </button>
         </div>
       </div>

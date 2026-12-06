@@ -29,13 +29,12 @@ const RESERVED_HOST_PREFIXES = new Set([
 
 const VALID_ARCADE_GAME_IDS = new Set([
   'siege',
-  'tetris',
   'timeline',
   'connections',
-  'redacted',
   'sprint',
   'detective',
-  'myth',
+  'red_pen',
+  'domino_chain',
 ]);
 
 const RECORD_KEY_PREFIX = 'school_cfg:v1:';

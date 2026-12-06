@@ -579,34 +579,20 @@ async function runE2E() {
     );
 
     // =========================================================================
-    // SUITE 3: ALL 11 TOUCH ARCADE GAMES + 3 CURRICULUM TOUCH TASKS (14 TOTAL)
+    // SUITE 3: TOUCH ARCADE CORE GAMES + ESCAPE ROOMS + CURRICULUM TOUCH TASKS
     // =========================================================================
-    console.log('\n=== SUITE 3: Touch Arcade (All 11 Games) + 3 Curriculum Touch Tasks ===');
+    console.log('\n=== SUITE 3: Touch Arcade + Escape Rooms + Curriculum Touch Tasks ===');
 
     const arcadeSpecs = [
-      {
-        game: 'tetris',
-        unit: 'edexcel_medicine',
-        label: 'Keyword Stack',
-        interact: async () => {
-          document.querySelector('#akt-start-btn')?.click();
-          await new Promise((r) => setTimeout(r, 120));
-          const overlayHidden = getComputedStyle(document.querySelector('#akt-overlay')).display === 'none';
-          document.querySelector('#akt-btn-right')?.click();
-          document.querySelector('#akt-btn-slam')?.click();
-          await new Promise((r) => setTimeout(r, 80));
-          return overlayHidden && Boolean(document.querySelector('#akt-canvas'));
-        },
-      },
       {
         game: 'timeline',
         unit: 'cme_new',
         label: 'Timeline Blitz',
         interact: async () => {
-          const beforeCount = document.querySelectorAll('.tlb-anchor-card').length;
-          document.querySelector('.tlb-slot-btn[data-slot="0"]')?.click();
-          await new Promise((r) => setTimeout(r, 150));
-          const afterCount = document.querySelectorAll('.tlb-anchor-card').length;
+          const beforeCount = document.querySelectorAll('.tlb2-node-card').length;
+          document.querySelector('.tlb2-slot[data-slot="0"]')?.click();
+          await new Promise((r) => setTimeout(r, 180));
+          const afterCount = document.querySelectorAll('.tlb2-node-card').length;
           return beforeCount >= 1 && afterCount >= 2;
         },
       },
@@ -626,21 +612,6 @@ async function runE2E() {
           document.querySelector('#cw-submit-btn')?.click();
           await new Promise((r) => setTimeout(r, 60));
           return submitReady;
-        },
-      },
-      {
-        game: 'redacted',
-        unit: 'edexcel_medicine',
-        label: 'Redacted! SPaG',
-        shotName: 'e2e_06_arcade_redacted.png',
-        interact: async () => {
-          document.querySelector('#red-letter-btn')?.click();
-          await new Promise((r) => setTimeout(r, 60));
-          const unusedKey = document.querySelector('.red-key:not(:disabled)');
-          unusedKey?.click();
-          await new Promise((r) => setTimeout(r, 60));
-          const revealedBoxes = document.querySelectorAll('.red-char-box.revealed').length;
-          return revealedBoxes >= 1;
         },
       },
       {
@@ -674,18 +645,36 @@ async function runE2E() {
         },
       },
       {
-        game: 'myth',
-        unit: 'eee',
-        label: 'Fact or Fallacy',
+        game: 'red_pen',
+        unit: 'weimar_nazi_germany',
+        label: "Examiner's Red Pen",
         interact: async () => {
-          const dockBefore = document.querySelector('.fof-action-dock')?.getBoundingClientRect().bottom || 0;
-          document.querySelector('#fof-btn-fact')?.click();
-          await new Promise((r) => setTimeout(r, 80));
-          const dockAfter = document.querySelector('.fof-action-dock')?.getBoundingClientRect().bottom || 0;
-          const hasNext = Boolean(document.querySelector('#fof-next-btn'));
-          document.querySelector('#fof-next-btn')?.click();
-          await new Promise((r) => setTimeout(r, 60));
-          return hasNext && Math.abs(dockAfter - dockBefore) <= 4;
+          const errBtn = document.querySelector('.rp-token[data-is-error="true"]');
+          if (!errBtn) return false;
+          errBtn.click();
+          await new Promise((r) => setTimeout(r, 90));
+          const hasFixChoices = document.querySelectorAll('.rp-fix-btn').length === 4;
+          document.querySelector('.rp-fix-btn')?.click();
+          await new Promise((r) => setTimeout(r, 90));
+          return hasFixChoices && Boolean(document.querySelector('.rp-paper'));
+        },
+      },
+      {
+        game: 'domino_chain',
+        unit: 'gcse_cold_war',
+        label: 'Domino Chain',
+        interact: async () => {
+          const trayBtns = Array.from(document.querySelectorAll('.dc-tray-card'));
+          if (trayBtns.length < 3) return false;
+          for (let i = 0; i < trayBtns.length; i++) {
+            document.querySelector('.dc-tray-card')?.click();
+            await new Promise((r) => setTimeout(r, 40));
+          }
+          const triggerBtn = document.querySelector('#dc-trigger-btn');
+          if (!triggerBtn || triggerBtn.disabled) return false;
+          triggerBtn.click();
+          await new Promise((r) => setTimeout(r, 120));
+          return Boolean(document.querySelector('.dc-feedback-slot .tlb-banner'));
         },
       },
       {

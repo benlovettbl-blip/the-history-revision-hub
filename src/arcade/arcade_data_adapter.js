@@ -1,7 +1,7 @@
 /**
- * Universal Revision Arcade — Curriculum Data Adapter (v2 — Play-Tested & Zero-Truncation)
- * Dynamically extracts clean, unambiguous, zero-truncation pools for all 7 Arcade Games
- * across all 18 KS2, KS3, and GCSE units.
+ * Universal Revision Arcade — Curriculum Data Adapter (Core 5 Engine)
+ * Dynamically extracts clean, unambiguous, zero-truncation pools for the Core 5 Arcade Games
+ * across all KS2, KS3, Edexcel, AQA & OCR units (including BC/BCE & Early AD chronologies).
  */
 
 import { generateQuestionId } from '../storage.js';
@@ -80,23 +80,15 @@ export function extractCoreKeyword(rawTerm, stripLeadingArticle = true) {
   return t;
 }
 
-/**
- * For Redacted! SPaG dossiers, if a term is a tiny 2-3 letter acronym with a full name in parens
- * like "DAP (German Workers' Party)" or "DNA (Deoxyribonucleic Acid)", prefer a real spellable word
- * or skip tiny acronyms.
- */
-function extractSpellableTerm(rawTerm) {
-  if (!rawTerm) return '';
-  const clean = stripCleanText(rawTerm);
-  let candidate = clean.replace(/\s*\([^)]*\)/g, '').trim();
-  candidate = candidate.replace(/^["']+|["']+$/g, '').replace(/^(?:The|A|An)\s+/i, '').trim();
-
-  // Reject if contains digits or weird symbols (only letters, spaces, hyphens allowed in spelling boxes)
-  if (/[^a-zA-Z\s\-]/.test(candidate)) return '';
-  const words = candidate.split(/\s+/).filter(Boolean);
-  const lettersOnly = candidate.replace(/[^a-zA-Z]/g, '');
-  if (lettersOnly.length < 5 || candidate.length > 20 || words.length > 3) return '';
-  return candidate;
+export function formatHistoricalYearDisplay(baseYear) {
+  const num = Math.round(Number(baseYear) || 0);
+  if (num < 0) {
+    return `${Math.abs(num).toLocaleString('en-GB')} BC`;
+  }
+  if (num > 0 && num < 400) {
+    return `${num} AD`;
+  }
+  return String(num);
 }
 
 export function parseHistoricalDate(rawDate) {
@@ -104,11 +96,47 @@ export function parseHistoricalDate(rawDate) {
   const text = stripCleanText(rawDate);
   if (!text) return null;
 
-  const yearMatch = text.match(/\b(1\d{3}|20\d{2}|[5-9]\d{2})\b/);
-  if (!yearMatch) return null;
+  // Reject ordinal-only century strings ("8th Century BC", "19th Century") with no exact year
+  if (/^\s*(?:early|mid|late|trad\.?|c\.?)?\s*\d{1,2}(?:st|nd|rd|th)\s+century(?:\s+(?:BC|B\.C\.|BCE|B\.C\.E\.|AD|A\.D\.|CE|C\.E\.))?\s*$/i.test(text)) {
+    return null;
+  }
 
-  const baseYear = parseInt(yearMatch[1], 10);
-  if (isNaN(baseYear) || baseYear < 400 || baseYear > 2035) return null;
+  let baseYear = null;
+  const isBC = /\b(?:BC|B\.C\.|BCE|B\.C\.E\.)\b/i.test(text);
+  const isExplicitAD = /\b(?:AD|A\.D\.|CE|C\.E\.)\b/i.test(text);
+
+  if (isBC) {
+    const rangeMatch = text.match(
+      /(\d{1,3}(?:,\d{3})+|\d{1,4})\s*[–\-—]\s*(?:\d{1,3}(?:,\d{3})+|\d{1,4})\s*(?:BC|B\.C\.|BCE|B\.C\.E\.)\b/i,
+    );
+    const singleMatch = text.match(/(\d{1,3}(?:,\d{3})+|\d{1,4})\s*(?:BC|B\.C\.|BCE|B\.C\.E\.)\b/i);
+    const rawNum = rangeMatch?.[1] || singleMatch?.[1];
+    if (!rawNum) return null;
+    const yearAbs = parseInt(rawNum.replace(/,/g, ''), 10);
+    if (isNaN(yearAbs) || yearAbs < 1 || yearAbs > 2000000) return null;
+    baseYear = -yearAbs;
+  } else if (isExplicitAD) {
+    const preMatch = text.match(/\b(?:AD|A\.D\.|CE|C\.E\.)\s*(\d{1,4})\b/i);
+    const postMatch = text.match(/(\d{1,4})\s*(?:AD|A\.D\.|CE|C\.E\.)\b/i);
+    const rawNum = preMatch?.[1] || postMatch?.[1];
+    if (!rawNum) return null;
+    baseYear = parseInt(rawNum, 10);
+    if (isNaN(baseYear) || baseYear < 1 || baseYear > 2035) return null;
+  } else {
+    // Prioritize 4-digit years (1000–2035) first so "Salvarsan 606 (1906–1909)" parses 1906, not 606!
+    const fourDigitMatch = text.match(/(?:\bc\.?\s*|\b)(1\d{3}|20\d{2})\b/i);
+    const threeDigitC = text.match(/\bc\.?\s*([4-9]\d{2})\b/i);
+    const threeDigitBare = text.match(/\b([4-9]\d{2})\b/);
+    const chosen =
+      fourDigitMatch?.[1] ||
+      threeDigitC?.[1] ||
+      (/^\s*(?:c\.?\s*)?[4-9]\d{2}(?:\s*[–\-—]\s*\d{2,4})?\s*$|\([4-9]\d{2}\)|\b(?:in|by|from|around|circa)\s+[4-9]\d{2}\b/i.test(text)
+        ? threeDigitBare?.[1]
+        : null);
+    if (!chosen) return null;
+    baseYear = parseInt(chosen, 10);
+    if (isNaN(baseYear) || baseYear < 400 || baseYear > 2035) return null;
+  }
 
   let offset = 0;
   const monthMatch = text
@@ -127,34 +155,66 @@ export function parseHistoricalDate(rawDate) {
   return {
     numeric: Number((baseYear + offset).toFixed(5)),
     baseYear,
-    display: text.length > 22 ? String(baseYear) : text,
+    isBC: baseYear < 0,
+    display: formatHistoricalYearDisplay(baseYear),
   };
 }
 
 export function maskDatesInText(text) {
   if (!text) return '';
+  const numTok = '(?:\\d{1,3}(?:,\\d{3})+|\\d{1,4})';
+  const monthTok =
+    '(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\\.?';
+  const eraBc = '(?:BC|B\\.C\\.|BCE|B\\.C\\.E\\.)';
+  const eraAd = '(?:AD|A\\.D\\.|CE|C\\.E\\.)';
+
   let out = stripCleanText(text)
-    // Remove parenthetical dates like (1348), (June 1967), (c.1250–1500)
+    // Remove parenthetical BC/AD/standard dates & ranges like (1348), (c. 460 BC), (c.1250–1500), (43 AD)
     .replace(
-      /\(\s*(?:c\.?\s*)?(?:(?:\d{1,2}\s+)?(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s*)?(?:1\d{3}|20\d{2}|[5-9]\d{2})(?:\s*[–\-—]\s*(?:1\d{3}|20\d{2}|\d{2,3}))?\s*\)/gi,
+      new RegExp(
+        `\\(\\s*(?:Trad\\.?\\s*)?(?:c\\.?\\s*)?(?:${eraAd}\\s+)?(?:(?:\\d{1,2}\\s+)?${monthTok}\\s+)?${numTok}(?:\\s*[–\\-—]\\s*${numTok})?(?:\\s*(?:${eraBc}|${eraAd}))?\\s*\\)`,
+        'gi',
+      ),
       '',
     )
-    // Remove leading/inline prepositional full dates like "On 15 June 1215, " or "In September 1939 "
+    // Remove prepositional full month + year (including BC/AD) like "On 15 June 1215," or "In October 539 BC,"
     .replace(
-      /\b(?:On|In|During|By|From|After|Before)\s+(?:c\.?\s*)?(?:\d{1,2}\s+)?(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(?:1\d{3}|20\d{2})\s*,?\s*/gi,
+      new RegExp(
+        `\\b(?:On|In|During|By|From|After|Before|Since|Trad\\.?)\\s+(?:c\\.?\\s*)?(?:\\d{1,2}\\s+)?${monthTok}\\s+${numTok}(?:\\s*(?:${eraBc}|${eraAd}))?\\s*,?\\s*`,
+        'gi',
+      ),
       '',
     )
-    // Remove standalone month + year like "15 June 1215" or "September 1939"
+    // Remove standalone month + year like "29 Oct 539 BC", "21 April 753 BC", "September 1939"
     .replace(
-      /\b(?:\d{1,2}\s+)?(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(?:1\d{3}|20\d{2})\b/gi,
+      new RegExp(
+        `\\b(?:\\d{1,2}\\s+)?${monthTok}\\s+${numTok}(?:\\s*(?:${eraBc}|${eraAd}))?\\b`,
+        'gi',
+      ),
       '',
     )
-    // Remove year ranges like 1914–1918
-    .replace(/\b(?:c\.?\s*)?(?:1\d{3}|20\d{2})\s*[–\-—]\s*(?:1\d{3}|20\d{2}|\d{2})\b/g, '')
-    // Remove leading/inline prepositional years like "In 1066, " or "in 1348"
-    .replace(/\b(?:In|By|During|After|Before|Since|From)\s+(?:c\.?\s*)?(?:1\d{3}|20\d{2})\s*,?\s*/gi, '')
-    // Remove any remaining standalone 4-digit years (1000–2029) so zero date spoilers leak
-    .replace(/\b(?:c\.?\s*)?(?:1\d{3}|20[0-2]\d)\b/g, '')
+    // Remove BC/BCE ranges and single BC/BCE dates (including c. 850,000–10,000 BC, c460 BC)
+    .replace(
+      new RegExp(
+        `(?:\\b(?:In|By|During|After|Before|Since|From|Trad\\.?)\\s+)?(?:\\bc\\.?\\s*)?${numTok}(?:\\s*[–\\-—]\\s*${numTok})?\\s*${eraBc}\\b\\s*,?`,
+        'gi',
+      ),
+      '',
+    )
+    // Remove explicit AD/CE dates ("AD 43", "in 43 AD", "43–84 AD")
+    .replace(
+      new RegExp(
+        `(?:\\b(?:In|By|During|After|Before|Since|From)\\s+)?(?:\\b${eraAd}\\s*${numTok}(?:\\s*[–\\-—]\\s*${numTok})?|${numTok}(?:\\s*[–\\-—]\\s*${numTok})?\\s*${eraAd})\\b\\s*,?`,
+        'gi',
+      ),
+      '',
+    )
+    // Remove year ranges like 1914–1918 or c.1250–1500
+    .replace(/(?:\bc\.?\s*|\b)(?:1\d{3}|20\d{2})\s*[–\-—]\s*(?:1\d{3}|20\d{2}|\d{2})\b/gi, '')
+    // Remove leading/inline prepositional years like "In 1066, " or "in c1250"
+    .replace(/\b(?:In|By|During|After|Before|Since|From)\s+(?:c\.?\s*)?(?:1\d{3}|20\d{2}|[4-9]\d{2})\s*,?\s*/gi, '')
+    // Remove any remaining standalone 4-digit years (1000–2029) or c1250 style tokens
+    .replace(/(?:\bc\.?\s*|\b)(?:1\d{3}|20[0-2]\d)\b/gi, '')
     .replace(/\s{2,}/g, ' ')
     .replace(/\s+([,.;:!?])/g, '$1')
     .replace(/^[,;:\-–—\s]+/, '')
@@ -423,50 +483,7 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
   );
 
   // =========================================================
-  // GAME 1 POOL: KEYWORD STACK ("HISTORY TETRIS" — ZERO TRUNCATION)
-  // Uses pure core keywords (<= 22 chars, max 3 words) so blocks NEVER truncate!
-  // =========================================================
-  const validBlockKeywords = unitWideVocab
-    .map((v) => v.coreTerm)
-    .filter((k, i, arr) => {
-      const words = k.split(/\s+/);
-      return (
-        k.length >= 2 &&
-        k.length <= 22 &&
-        words.length <= 3 &&
-        words.every((w) => w.length <= 15) &&
-        arr.findIndex((x) => x.toLowerCase() === k.toLowerCase()) === i
-      );
-    });
-
-  const tetrisVocabSource = uniqueVocab.length >= 5 ? uniqueVocab : unitWideVocab.map((v) => ({
-    ...v,
-    id: generateQuestionId(unitId, v.lessonTitle, `vocab_${v.term}`),
-  }));
-
-  const tetrisPool = [];
-  tetrisVocabSource.forEach((v) => {
-    const words = v.coreTerm.split(/\s+/);
-    if (v.coreTerm.length >= 2 && v.coreTerm.length <= 22 && words.length <= 3 && words.every((w) => w.length <= 15)) {
-      const distractors = shuffleList(
-        validBlockKeywords.filter((t) => t.toLowerCase() !== v.coreTerm.toLowerCase()),
-      ).slice(0, 3);
-      if (distractors.length >= 2) {
-        tetrisPool.push({
-          id: v.id,
-          q: maskTermInClue(v.definition, v.term, v.coreTerm),
-          a: v.term,
-          correctBlock: v.coreTerm.toUpperCase(),
-          distractorBlocks: distractors.map((d) => d.toUpperCase()),
-          explanation: `${v.term}: ${v.definition}`,
-          source: v.lessonTitle,
-        });
-      }
-    }
-  });
-
-  // =========================================================
-  // GAME 2 POOL: TIMELINE BLITZ (1 DISTINCT EVENT PER YEAR — NO QUESTIONS)
+  // TIMELINE BLITZ POOL (1 DISTINCT EVENT PER YEAR, BC/BCE & AD AWARE)
   // =========================================================
   const rawMilestones = [];
   const timelineLessonSource = isSingleLesson
@@ -489,12 +506,14 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
       if (parsed && title && !isQuestionOrVagueHeading(title)) {
         rawMilestones.push({
           id: generateQuestionId(unitId, lTitle, `tl_${parsed.baseYear}_${title}`),
-          numeric: parsed.baseYear,
+          numeric: parsed.numeric,
           baseYear: parsed.baseYear,
-          dateDisplay: String(parsed.baseYear),
+          isBC: parsed.isBC,
+          dateDisplay: parsed.display,
           title,
           detail,
           lessonTitle: safeTopic,
+          lessonIdx: idx,
           priority: isUnitBonus ? 2 : 1,
         });
       }
@@ -508,12 +527,14 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
       if (parsed && title && !isQuestionOrVagueHeading(title)) {
         rawMilestones.push({
           id: generateQuestionId(unitId, lTitle, `dom_${parsed.baseYear}_${title}`),
-          numeric: parsed.baseYear,
+          numeric: parsed.numeric,
           baseYear: parsed.baseYear,
-          dateDisplay: String(parsed.baseYear),
+          isBC: parsed.isBC,
+          dateDisplay: parsed.display,
           title,
           detail,
           lessonTitle: safeTopic,
+          lessonIdx: idx,
           priority: isUnitBonus ? 2 : 1,
         });
       }
@@ -529,12 +550,14 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
       if (parsed && title && !isQuestionOrVagueHeading(title)) {
         rawMilestones.push({
           id: generateQuestionId(unitId, lTitle, `wb_${parsed.baseYear}_${title}`),
-          numeric: parsed.baseYear,
+          numeric: parsed.numeric,
           baseYear: parsed.baseYear,
-          dateDisplay: String(parsed.baseYear),
+          isBC: parsed.isBC,
+          dateDisplay: parsed.display,
           title,
           detail,
           lessonTitle: safeTopic,
+          lessonIdx: idx,
           priority: isUnitBonus ? 2 : 1,
         });
       }
@@ -542,26 +565,29 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
 
     (lesson.narrative_blocks || []).forEach((nb) => {
       const rawHead = nb.title || nb.heading || nb.theme || '';
+      const cleanOpening = stripCleanText(nb.text || nb.content || '').slice(0, 220).replace(/\s+\S*$/, '');
       const parsed =
         parseHistoricalDate(rawHead) ||
-        parseHistoricalDate((nb.text || nb.content || '').slice(0, 140));
+        parseHistoricalDate(cleanOpening);
       const title = maskDatesInText(rawHead);
       if (parsed && title && title.length >= 5 && !isQuestionOrVagueHeading(title)) {
         rawMilestones.push({
           id: generateQuestionId(unitId, lTitle, `nb_${parsed.baseYear}_${title}`),
-          numeric: parsed.baseYear,
+          numeric: parsed.numeric,
           baseYear: parsed.baseYear,
-          dateDisplay: String(parsed.baseYear),
+          isBC: parsed.isBC,
+          dateDisplay: parsed.display,
           title,
           detail: '',
           lessonTitle: safeTopic,
+          lessonIdx: idx,
           priority: isUnitBonus ? 3 : 2,
         });
       }
     });
   });
 
-  // Deduplicate strictly by calendar year (`baseYear`) so players NEVER face unfair "Sept 1 1939 vs Autumn 1939" clashes!
+  // Deduplicate strictly by calendar year (`baseYear`) so players NEVER face unfair clashes!
   const seenYears = new Set();
   const timelinePool = [];
   rawMilestones
@@ -573,42 +599,12 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     });
 
   // =========================================================
-  // GAME 3 POOL: CONNECTIONS WALL (PURE VOCAB ACROSS 4 SPACED ENQUIRIES)
+  // CONNECTIONS WALL POOL (PURE VOCAB ACROSS 4 SPACED ENQUIRIES)
   // =========================================================
   const connectionsBoards = buildCleanConnectionsBoards(allLessons);
 
   // =========================================================
-  // GAME 4 POOL: REDACTED! (CLEAN A–Z KEYWORDS ONLY, NO YEARS OR PARENS)
-  // =========================================================
-  const redactedSource =
-    uniqueVocab.length >= 4
-      ? uniqueVocab
-      : unitWideVocab.map((v) => ({
-          ...v,
-          id: generateQuestionId(unitId, v.lessonTitle, `vocab_${v.term}`),
-        }));
-
-  const redactedPool = redactedSource
-    .map((v) => {
-      const spellable = extractSpellableTerm(v.term);
-      if (!spellable) return null;
-      return {
-        id: v.id,
-        term: spellable.toUpperCase(),
-        displayTerm: v.term,
-        cluePrimary: maskTermInClue(v.definition, v.term, spellable),
-        clueTopic: `Enquiry Topic: ${v.lessonTitle}`,
-        clueStructure: v.syllables
-          ? `Syllable Guide: ${v.syllables}`
-          : `Starts with "${spellable[0].toUpperCase()}" • Ends with "${spellable[spellable.length - 1].toUpperCase()}"`,
-        fullDefinition: v.definition,
-        source: v.lessonTitle,
-      };
-    })
-    .filter(Boolean);
-
-  // =========================================================
-  // GAME 5 POOL: 60s BOSS SPRINT & SIEGE DEFENSE (SNAPPY <= 95 CHAR OPTIONS + 3 DIFFICULTY TIERS)
+  // 60s BOSS SPRINT & SIEGE DEFENSE POOL (SNAPPY <= 95 CHAR OPTIONS + 3 TIERS)
   // =========================================================
   const classifyQuestionTier = (qObj, isExamClinic = false) => {
     if (isExamClinic) return 3;
@@ -794,12 +790,12 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     });
   }
 
-  // =========================================================
-  // GAME 6 POOL: ARCHIVE DETECTIVE (ZERO MID-WORD TRUNCATION)
-  // =========================================================
-  const detectivePool = buildArchiveDetectivePool(allLessons, selectedLessons, unitId);
-
   const resolvedUnitTitle = stripCleanText(unitData?.title || 'History Revision');
+  const lessonsList = allLessons.map((l, idx) => ({
+    index: idx,
+    id: l.id || `lesson_${idx + 1}`,
+    title: cleanLessonTitle(l.title, idx),
+  }));
   const lessonByIdx = new Map(allLessons.map((l, idx) => [idx, l]));
   const enrichItemWithBlockAnchor = (item) => {
     const out = {
@@ -822,28 +818,69 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     sprintPool[i] = enrichItemWithBlockAnchor(sprintPool[i]);
   }
 
+  for (let i = 0; i < timelinePool.length; i++) {
+    const m = timelinePool[i];
+    timelinePool[i] = enrichItemWithBlockAnchor({
+      ...m,
+      q: `When did "${m.title}" occur?`,
+      a: m.dateDisplay,
+      source: m.lessonTitle,
+      explanation: m.detail
+        ? `${m.dateDisplay}: ${m.title} — ${m.detail}`
+        : `${m.dateDisplay}: ${m.title}`,
+    });
+  }
+
   // =========================================================
-  // GAME 7 POOL: FACT OR FALLACY (ZERO [████] MASKS, CRISP STRUCTURE)
+  // ARCHIVE DETECTIVE POOL (SOURCE MICROSCOPE + BONUS CHECK)
   // =========================================================
-  const mythPool = buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId, resolvedUnitTitle, lessonByIdx);
+  const detectivePool = buildArchiveDetectivePool(
+    allLessons,
+    selectedLessons,
+    unitId,
+    sprintPool,
+    lessonsList,
+  ).map(enrichItemWithBlockAnchor);
+
+  // =========================================================
+  // EXAMINER'S RED PEN POOL (SABOTAGED CLOZE SCRIPTS + SAME-CATEGORY FIXES)
+  // =========================================================
+  const redPenPool = buildRedPenPool(
+    selectedLessons,
+    allLessons,
+    unitWideVocab,
+    unitId,
+    resolvedUnitTitle,
+    lessonByIdx,
+    isSingleLesson,
+    isExaminedPoolLesson,
+  );
+
+  // =========================================================
+  // DOMINO CHAIN POOL (3–5 STAGE CAUSAL SPINES + BROKEN-LINK FOILS)
+  // =========================================================
+  const dominoPool = buildDominoPool(
+    selectedLessons,
+    allLessons,
+    unitId,
+    resolvedUnitTitle,
+    lessonByIdx,
+    isSingleLesson,
+    isExaminedPoolLesson,
+  );
 
   return {
     unitId,
     unitTitle: resolvedUnitTitle,
     scopeLesson,
     isSingleLesson,
-    lessonsList: allLessons.map((l, idx) => ({
-      index: idx,
-      id: l.id || `lesson_${idx + 1}`,
-      title: cleanLessonTitle(l.title, idx),
-    })),
-    tetrisPool,
+    lessonsList,
     timelinePool,
     connectionsBoards,
-    redactedPool,
     sprintPool,
     detectivePool,
-    mythPool,
+    redPenPool,
+    dominoPool,
   };
 }
 
@@ -973,7 +1010,7 @@ function formatCompletePlateLabel(rawTitle, fallbackCaption = '') {
     if (left.length >= 18) s = left;
   }
 
-  if (s.length > 120 && s.includes(': ') && s.indexOf(': ') >= 18 && s.indexOf(': ') <= 90) {
+  if (s.length > 90 && s.includes(': ') && s.indexOf(': ') >= 10 && s.indexOf(': ') <= 85) {
     s = s.split(': ')[0].trim();
   }
 
@@ -1005,9 +1042,24 @@ function extractShortCaptionSubject(caption) {
   return formatCompletePlateLabel(first, '');
 }
 
-function buildArchiveDetectivePool(allLessons, selectedLessons, unitId) {
+function formatSourceBadgeLabel(rawBadge) {
+  const clean = stripCleanText(rawBadge || '').toUpperCase();
+  if (!clean || clean === 'VISUAL' || clean === 'IMAGE' || clean === 'PHOTO') {
+    return 'PRIMARY ARCHIVE';
+  }
+  return clean.length > 26 ? `${clean.slice(0, 24).trim()}…` : clean;
+}
+
+function buildArchiveDetectivePool(
+  allLessons,
+  selectedLessons,
+  unitId,
+  sprintPool = [],
+  lessonsList = [],
+) {
   const extractPlatesFromLessons = (lessonEntries) => {
-    const plates = [];
+    const nonMapPlates = [];
+    const mapFallbackPlates = [];
     const seenUrls = new Set();
 
     lessonEntries.forEach(({ lesson, idx }) => {
@@ -1026,12 +1078,18 @@ function buildArchiveDetectivePool(allLessons, selectedLessons, unitId) {
         if (!label || label.length < 6) return;
 
         seenUrls.add(resolved);
-        plates.push({
+        nonMapPlates.push({
           id: generateQuestionId(unitId, lTitle, `srcplate_${resolved}`),
           imageUrl: resolved,
           label,
           caption: caption || `${label} (${lTitle})`,
+          provenance: stripCleanText(s.source_context || s.provenance || caption || ''),
+          enquiryQuestion: stripCleanText(s.question || s.enquiry_question || ''),
+          modelAnswer: stripCleanText(s.model_answer || s.answer || ''),
+          sourceBadge: formatSourceBadgeLabel(s.badge || s.type),
+          isPrimarySource: true,
           lessonTitle: lTitle,
+          lessonIdx: idx,
         });
       });
 
@@ -1047,17 +1105,30 @@ function buildArchiveDetectivePool(allLessons, selectedLessons, unitId) {
         if (!label || label.length < 8) return;
 
         seenUrls.add(resolved);
-        plates.push({
+        const plateObj = {
           id: generateQuestionId(unitId, lTitle, `plate_${resolved}`),
           imageUrl: resolved,
           label,
           caption,
+          provenance: caption,
+          enquiryQuestion: '',
+          modelAnswer: '',
+          sourceBadge: 'DOCUMENTARY PLATE',
+          isPrimarySource: false,
           lessonTitle: lTitle,
-        });
+          lessonIdx: idx,
+        };
+
+        if (/^Reference Map/i.test(caption) || /^Map:/i.test(label)) {
+          mapFallbackPlates.push(plateObj);
+        } else {
+          nonMapPlates.push(plateObj);
+        }
       });
     });
 
-    return plates;
+    if (nonMapPlates.length >= 6) return nonMapPlates;
+    return [...nonMapPlates, ...mapFallbackPlates];
   };
 
   const allUnitPlates = extractPlatesFromLessons(
@@ -1069,6 +1140,82 @@ function buildArchiveDetectivePool(allLessons, selectedLessons, unitId) {
   const allLabels = allUnitPlates
     .map((p) => p.label)
     .filter((lbl, i, arr) => arr.findIndex((x) => x.toLowerCase() === lbl.toLowerCase()) === i);
+
+  const usedBonusIds = new Set();
+
+  const pickBonusCheck = (plate) => {
+    const lessonCandidates = sprintPool.filter(
+      (q) =>
+        q &&
+        q.lessonIdx === plate.lessonIdx &&
+        Array.isArray(q.options) &&
+        q.options.length >= 3 &&
+        q.q &&
+        q.a,
+    );
+
+    if (lessonCandidates.length > 0) {
+      const plateWords = new Set(
+        `${plate.label} ${plate.caption} ${plate.enquiryQuestion || ''}`
+          .toLowerCase()
+          .split(/[^a-z0-9]+/)
+          .filter((w) => w.length >= 5),
+      );
+
+      let best = null;
+      let bestScore = -1;
+
+      for (const cand of lessonCandidates) {
+        const candWords = `${cand.q} ${cand.a} ${cand.explanation || ''}`
+          .toLowerCase()
+          .split(/[^a-z0-9]+/)
+          .filter((w) => w.length >= 5);
+        let overlap = 0;
+        for (const w of candWords) {
+          if (plateWords.has(w)) overlap += 1;
+        }
+        const unusedBoost = usedBonusIds.has(cand.id) ? 0 : 100;
+        const authenticBoost = cand.isAuthenticQuiz ? 10 : 0;
+        const totalScore = unusedBoost + authenticBoost + overlap * 4;
+        if (totalScore > bestScore) {
+          bestScore = totalScore;
+          best = cand;
+        }
+      }
+
+      if (best) {
+        usedBonusIds.add(best.id);
+        return {
+          id: best.id,
+          q: best.q,
+          a: best.a,
+          options: shuffleList(best.options.slice(0, 4)),
+          explanation: best.explanation || '',
+          source: best.source || plate.lessonTitle,
+        };
+      }
+    }
+
+    if (lessonsList.length >= 4 && plate.lessonTitle) {
+      const otherTitles = shuffleList(
+        lessonsList
+          .map((l) => l.title)
+          .filter((t) => t && t.toLowerCase() !== plate.lessonTitle.toLowerCase()),
+      ).slice(0, 3);
+      if (otherTitles.length === 3) {
+        return {
+          id: `${plate.id}_bonus_ctx`,
+          q: `Which enquiry in this unit does "${plate.label}" directly support?`,
+          a: plate.lessonTitle,
+          options: shuffleList([plate.lessonTitle, ...otherTitles]),
+          explanation: plate.caption,
+          source: plate.lessonTitle,
+        };
+      }
+    }
+
+    return null;
+  };
 
   return activePlates
     .map((plate) => {
@@ -1083,109 +1230,482 @@ function buildArchiveDetectivePool(allLessons, selectedLessons, unitId) {
         options: shuffleList([plate.label, ...distractors]),
         explanation: plate.caption,
         source: plate.lessonTitle,
+        bonusCheck: pickBonusCheck(plate),
       };
     })
     .filter(Boolean);
 }
 
-function buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId, unitTitle = '', lessonByIdx = null) {
-  const cards = [];
-  const vocabSource = uniqueVocab.length >= 4 ? uniqueVocab : unitWideVocab;
-
-  const withAnchor = (card, lessonIdx, qForMatch) => {
-    const out = { ...card, unitId, unitTitle, lessonIdx };
-    if (lessonByIdx && typeof lessonIdx === 'number' && lessonByIdx.has(lessonIdx)) {
-      const matched = matchQuestionToNarrativeBlock(lessonByIdx.get(lessonIdx), qForMatch || card);
-      out.blockIdx = matched.blockIdx;
-      out.blockTitle = matched.blockTitle;
-    }
-    return out;
-  };
-
-  // 1. Vocab Definition Check Cards (Zero [████] redaction artifacts!)
-  vocabSource.forEach((v, idx) => {
-    cards.push(
-      withAnchor(
-        {
-          id: generateQuestionId(unitId, v.lessonTitle, `myth_true_${v.term}`),
-          kind: 'vocab',
-          topic: v.lessonTitle,
-          promptLabel: 'DOES THIS DEFINITION MATCH THE TERM?',
-          headline: v.term,
-          claimText: v.definition,
-          isFact: true,
-          q: `True or False — "${v.term}": ${v.definition}`,
-          a: 'FACT (True)',
-          options: ['FACT (True)', 'FALLACY (Myth)'],
-          explanation: `Verified Specification Fact — ${v.term}: ${v.definition}`,
-          source: v.lessonTitle,
-        },
-        v.lessonIdx,
-        { q: v.term, a: v.coreTerm, explanation: v.definition },
-      ),
-    );
-
-    // Pick a foil whose definition does NOT mention its own term name (so it doesn't give itself away!)
-    const others = unitWideVocab.filter(
-      (o) =>
-        o.coreTerm.toLowerCase() !== v.coreTerm.toLowerCase() &&
-        !o.definition.toLowerCase().includes(o.coreTerm.toLowerCase()),
-    );
-    if (others.length > 0) {
-      const foil = others[(idx * 3 + 1) % others.length];
-      cards.push(
-        withAnchor(
-          {
-            id: generateQuestionId(unitId, v.lessonTitle, `myth_false_${v.term}_${foil.term}`),
-            kind: 'vocab',
-            topic: v.lessonTitle,
-            promptLabel: 'DOES THIS DEFINITION MATCH THE TERM?',
-            headline: v.term,
-            claimText: foil.definition,
-            isFact: false,
-            q: `True or False — "${v.term}": ${foil.definition}`,
-            a: 'FALLACY (Myth)',
-            options: ['FACT (True)', 'FALLACY (Myth)'],
-            explanation: `Myth Busted! That definition actually describes "${foil.term}". "${v.term}" means: ${v.definition}`,
-            source: v.lessonTitle,
-          },
-          v.lessonIdx,
-          { q: v.term, a: v.coreTerm, explanation: v.definition },
-        ),
-      );
-    }
+function collectUnitYears(allLessons, isExaminedPoolLesson) {
+  const years = new Set();
+  (allLessons || []).forEach((lesson, idx) => {
+    if (isExaminedPoolLesson && !isExaminedPoolLesson(idx)) return;
+    (lesson.timeline_anchor || []).forEach((ta) => {
+      const p = parseHistoricalDate(ta.year || ta.date);
+      if (p && p.baseYear >= 400 && p.baseYear <= 2030) years.add(String(p.baseYear));
+    });
+    (lesson.causal_domino_spine?.stages || []).forEach((st) => {
+      const p = parseHistoricalDate(st.date);
+      if (p && p.baseYear >= 400 && p.baseYear <= 2030) years.add(String(p.baseYear));
+    });
+    const cloze = stripCleanText(lesson.vocab_cloze_text || '');
+    const yrMatches = cloze.match(/\b(1\d{3}|20[0-2]\d)\b/g) || [];
+    yrMatches.forEach((y) => years.add(y));
   });
+  return [...years].sort((a, b) => Number(a) - Number(b));
+}
 
-  // 2. Quiz Claim Check Cards (Clean Question + Proposed Answer Box)
-  sprintPool
-    .filter((q) => q.isAuthenticQuiz !== false)
-    .slice(0, 24)
-    .forEach((q, idx) => {
-      const makeTrue = idx % 2 === 0;
-      const proposed = makeTrue ? q.a : q.distractors?.[0];
-      if (!proposed) return;
-      cards.push({
-        id: generateQuestionId(unitId, q.source, `myth_q_${makeTrue}_${q.q}`),
-        kind: 'quiz',
-        topic: q.source,
-        promptLabel: 'IS THIS PROPOSED EXAM ANSWER ACCURATE?',
-        headline: q.q,
-        claimText: `Proposed Answer: "${proposed}"`,
-        isFact: makeTrue,
-        q: `${q.q} — Proposed Answer: "${proposed}"`,
-        a: makeTrue ? 'FACT (True)' : 'FALLACY (Myth)',
-        options: ['FACT (True)', 'FALLACY (Myth)'],
-        explanation: makeTrue
-          ? q.explanation || `Confirmed: "${q.a}" is historically accurate.`
-          : `Myth Busted! "${proposed}" is incorrect. The true answer is "${q.a}". ${q.explanation || ''}`.trim(),
-        source: q.source,
-        unitId: q.unitId || unitId,
-        unitTitle: q.unitTitle || unitTitle,
-        lessonIdx: q.lessonIdx,
-        blockIdx: q.blockIdx,
-        blockTitle: q.blockTitle,
+function findMatchingVocabEntry(rawSlotText, unitWideVocab, lessonIdx) {
+  const target = stripCleanText(rawSlotText || '').toLowerCase();
+  const targetNoParen = target.replace(/\s*\([^)]*\)/g, '').trim();
+  const targetCore = extractCoreKeyword(rawSlotText, true).toLowerCase();
+
+  let fallback = null;
+  for (const uv of unitWideVocab) {
+    const uvTerm = uv.term.toLowerCase();
+    const uvNoParen = uvTerm.replace(/\s*\([^)]*\)/g, '').trim();
+    const uvCore = uv.coreTerm.toLowerCase();
+    const isMatch =
+      uvTerm === target ||
+      uvNoParen === targetNoParen ||
+      uvCore === targetCore ||
+      uvCore === target;
+    if (isMatch) {
+      if (uv.lessonIdx === lessonIdx) return uv;
+      if (!fallback) fallback = uv;
+    }
+  }
+  return fallback;
+}
+
+function buildRedPenPool(
+  selectedLessons,
+  allLessons,
+  unitWideVocab,
+  unitId,
+  resolvedUnitTitle,
+  lessonByIdx,
+  isSingleLesson,
+  isExaminedPoolLesson,
+) {
+  const isKs2 = String(unitId || '').toLowerCase().startsWith('ks2_');
+  const unitYears = collectUnitYears(allLessons, isExaminedPoolLesson);
+
+  const buildFromLessonList = (lessonEntries) => {
+    const scripts = [];
+
+    lessonEntries.forEach(({ lesson, idx }) => {
+      const rawCloze = stripCleanText(lesson.vocab_cloze_text || '');
+      if (!rawCloze || rawCloze.length < 30) return;
+
+      const lTitle = cleanLessonTitle(lesson.title, idx);
+      const segments = [];
+      const bracketRe = /\[([^\]]+)\]/g;
+      let lastPos = 0;
+      let match;
+
+      while ((match = bracketRe.exec(rawCloze)) !== null) {
+        if (match.index > lastPos) {
+          segments.push({ kind: 'text', text: rawCloze.slice(lastPos, match.index) });
+        }
+        const inner = stripCleanText(match[1]);
+        if (inner) {
+          segments.push({ kind: 'slot', trueTerm: inner, slotKind: 'vocab' });
+        }
+        lastPos = match.index + match[0].length;
+      }
+      if (lastPos < rawCloze.length) {
+        segments.push({ kind: 'text', text: rawCloze.slice(lastPos) });
+      }
+
+      let slotCount = segments.filter((s) => s.kind === 'slot').length;
+      if (slotCount < 3) {
+        const expanded = [];
+        for (const seg of segments) {
+          if (seg.kind !== 'text' || slotCount >= 5) {
+            expanded.push(seg);
+            continue;
+          }
+          const yearRe = /\b(1\d{3}|20[0-2]\d)\b/g;
+          let yLast = 0;
+          let ym;
+          while ((ym = yearRe.exec(seg.text)) !== null) {
+            if (slotCount >= 5) break;
+            if (ym.index > yLast) {
+              expanded.push({ kind: 'text', text: seg.text.slice(yLast, ym.index) });
+            }
+            expanded.push({ kind: 'slot', trueTerm: ym[1], slotKind: 'date' });
+            slotCount += 1;
+            yLast = ym.index + ym[0].length;
+          }
+          if (yLast < seg.text.length) {
+            expanded.push({ kind: 'text', text: seg.text.slice(yLast) });
+          }
+        }
+        segments.length = 0;
+        segments.push(...expanded);
+      }
+
+      // Deduplicate & cap at 6 active interactive slots per script
+      const seenSlotTerms = new Set();
+      const activeSlotIndices = [];
+      const normalizedSegments = [];
+
+      segments.forEach((seg) => {
+        if (seg.kind !== 'slot') {
+          normalizedSegments.push(seg);
+          return;
+        }
+        const key = seg.trueTerm.toLowerCase();
+        if (seenSlotTerms.has(key) || activeSlotIndices.length >= 6) {
+          normalizedSegments.push({ kind: 'text', text: seg.trueTerm });
+          return;
+        }
+        seenSlotTerms.add(key);
+        const segIdx = normalizedSegments.length;
+        normalizedSegments.push(seg);
+        activeSlotIndices.push(segIdx);
+      });
+
+      if (activeSlotIndices.length < 2) return;
+
+      const plainScriptLower = normalizedSegments
+        .map((s) => (s.kind === 'slot' ? s.trueTerm : s.text))
+        .join('')
+        .toLowerCase();
+
+      const targetErrors =
+        isKs2 || activeSlotIndices.length <= 3
+          ? Math.min(2, activeSlotIndices.length)
+          : Math.min(3, Math.max(2, activeSlotIndices.length - 1));
+
+      // Precompute candidate sabotage + fix options for each slot so we only plant credible errors
+      const slotMetaBySegIdx = new Map();
+      const usedSabotageLower = new Set();
+
+      activeSlotIndices.forEach((segIdx) => {
+        const seg = normalizedSegments[segIdx];
+        const trueTerm = seg.trueTerm;
+        const trueLower = trueTerm.toLowerCase();
+
+        if (seg.slotKind === 'date' || /^\d{4}$/.test(trueTerm)) {
+          const trueY = Number(trueTerm);
+          const nearUnitYears = shuffleList(
+            unitYears.filter(
+              (y) =>
+                y !== trueTerm &&
+                !plainScriptLower.includes(y) &&
+                !usedSabotageLower.has(y),
+            ),
+          ).sort((a, b) => Math.abs(Number(a) - trueY) - Math.abs(Number(b) - trueY));
+
+          const syntheticOffsets = [-12, 9, -7, 14, -18, 21]
+            .map((d) => String(trueY + d))
+            .filter(
+              (y) =>
+                Number(y) >= 400 &&
+                Number(y) <= 2025 &&
+                y !== trueTerm &&
+                !plainScriptLower.includes(y),
+            );
+
+          const sabotageCandidates = [...nearUnitYears, ...syntheticOffsets];
+          const sabotagedText = sabotageCandidates[0] || String(trueY + 10);
+          const foilPool = [...nearUnitYears, ...syntheticOffsets].filter(
+            (y, i, arr) =>
+              y !== trueTerm &&
+              y !== sabotagedText &&
+              arr.indexOf(y) === i,
+          );
+          while (foilPool.length < 3) {
+            const extra = String(trueY + (foilPool.length + 1) * 6);
+            if (extra !== trueTerm && extra !== sabotagedText && !foilPool.includes(extra)) {
+              foilPool.push(extra);
+            }
+          }
+
+          slotMetaBySegIdx.set(segIdx, {
+            slotKind: 'date',
+            category: 'date',
+            definition: `Exact chronological year for this event in ${lTitle}.`,
+            sabotagedText,
+            fixOptions: shuffleList([trueTerm, ...foilPool.slice(0, 3)]),
+          });
+          return;
+        }
+
+        const matchedVocab = findMatchingVocabEntry(trueTerm, unitWideVocab, idx);
+        const category = matchedVocab?.category || classifyVocabCategory(trueTerm, '');
+        const definition = matchedVocab?.definition || '';
+
+        const buildCandidateList = (sameCatOnly) =>
+          shuffleList(
+            unitWideVocab
+              .filter((uv) => !sameCatOnly || uv.category === category)
+              .map((uv) => extractCoreKeyword(uv.term, false))
+              .filter((cand) => {
+                const low = cand.toLowerCase();
+                return (
+                  cand.length >= 2 &&
+                  cand.length <= 36 &&
+                  low !== trueLower &&
+                  !plainScriptLower.includes(low) &&
+                  !usedSabotageLower.has(low)
+                );
+              }),
+          ).filter((c, i, arr) => arr.findIndex((x) => x.toLowerCase() === c.toLowerCase()) === i);
+
+        const sameCat = buildCandidateList(true);
+        const anyCat = buildCandidateList(false);
+        const combinedSabotage = [
+          ...sameCat,
+          ...anyCat.filter((c) => !sameCat.some((s) => s.toLowerCase() === c.toLowerCase())),
+        ];
+
+        const sabotagedText = combinedSabotage[0] || '';
+        const foilCandidates = [
+          ...sameCat,
+          ...anyCat.filter((c) => !sameCat.some((s) => s.toLowerCase() === c.toLowerCase())),
+        ].filter(
+          (c) =>
+            c.toLowerCase() !== trueLower &&
+            c.toLowerCase() !== sabotagedText.toLowerCase(),
+        );
+
+        slotMetaBySegIdx.set(segIdx, {
+          slotKind: 'vocab',
+          category,
+          definition,
+          sabotagedText,
+          fixOptions:
+            sabotagedText && foilCandidates.length >= 3
+              ? shuffleList([trueTerm, ...foilCandidates.slice(0, 3)])
+              : [],
+        });
+      });
+
+      // Choose error slots (prefer slots with full 4-option same-category pools)
+      const eligibleErrorIndices = shuffleList(
+        activeSlotIndices.filter((segIdx) => {
+          const meta = slotMetaBySegIdx.get(segIdx);
+          return meta && meta.sabotagedText && meta.fixOptions.length >= 4;
+        }),
+      );
+
+      const chosenErrorSet = new Set();
+      for (const segIdx of eligibleErrorIndices) {
+        if (chosenErrorSet.size >= targetErrors) break;
+        const meta = slotMetaBySegIdx.get(segIdx);
+        const sabLow = meta.sabotagedText.toLowerCase();
+        if (usedSabotageLower.has(sabLow)) continue;
+        usedSabotageLower.add(sabLow);
+        chosenErrorSet.add(segIdx);
+      }
+
+      if (chosenErrorSet.size === 0) return;
+
+      const verifiedText = normalizedSegments
+        .map((s) => (s.kind === 'slot' ? s.trueTerm : s.text))
+        .join('');
+
+      const matchedBlock = lessonByIdx.has(idx)
+        ? matchQuestionToNarrativeBlock(lessonByIdx.get(idx), {
+            q: verifiedText,
+            a: normalizedSegments[eligibleErrorIndices[0]]?.trueTerm || '',
+            explanation: verifiedText,
+          })
+        : { blockIdx: 0, blockTitle: '', fallbackExplanation: verifiedText };
+
+      let slotSerial = 0;
+      const tokens = normalizedSegments.map((seg, segIdx) => {
+        if (seg.kind !== 'slot') return seg;
+        const meta = slotMetaBySegIdx.get(segIdx);
+        const isError = chosenErrorSet.has(segIdx);
+        const slotId = `slot_${idx}_${slotSerial++}`;
+        const trueTerm = seg.trueTerm;
+        const sabotagedText = isError ? meta.sabotagedText : '';
+        const definition =
+          meta.definition ||
+          matchedBlock.fallbackExplanation ||
+          `Verified specification term: ${trueTerm}.`;
+
+        return {
+          kind: 'slot',
+          slotId,
+          trueTerm,
+          displayText: isError ? sabotagedText : trueTerm,
+          sabotagedText,
+          isError,
+          slotKind: meta.slotKind,
+          category: meta.category,
+          definition,
+          fixOptions: isError ? meta.fixOptions : [],
+          q: isError
+            ? `Examiner's Red Pen (${lTitle}): Replace "${sabotagedText}" with the accurate term.`
+            : '',
+          a: trueTerm,
+          explanation: isError
+            ? `"${sabotagedText}" is wrong here. The accurate answer is "${trueTerm}" — ${definition}`
+            : `"${trueTerm}" is historically accurate.`,
+          source: lTitle,
+          unitId,
+          unitTitle: resolvedUnitTitle,
+          lessonIdx: idx,
+          blockIdx: matchedBlock.blockIdx,
+          blockTitle: matchedBlock.blockTitle,
+        };
+      });
+
+      scripts.push({
+        id: generateQuestionId(unitId, lTitle, `redpen_${idx}`),
+        unitId,
+        unitTitle: resolvedUnitTitle,
+        lessonIdx: idx,
+        lessonTitle: lTitle,
+        blockIdx: matchedBlock.blockIdx,
+        blockTitle: matchedBlock.blockTitle,
+        tokens,
+        errorCount: chosenErrorSet.size,
+        totalSlots: activeSlotIndices.length,
+        verifiedText,
+        source: lTitle,
       });
     });
 
-  return shuffleList(cards);
+    return scripts;
+  };
+
+  let pool = buildFromLessonList(selectedLessons);
+  if (pool.length === 0 && !isSingleLesson) {
+    const fallbackEntries = allLessons
+      .map((lesson, idx) => ({ lesson, idx }))
+      .filter(({ idx }) => !isExaminedPoolLesson || isExaminedPoolLesson(idx));
+    pool = buildFromLessonList(fallbackEntries);
+  }
+  return pool;
+}
+
+function buildDominoPool(
+  selectedLessons,
+  allLessons,
+  unitId,
+  resolvedUnitTitle,
+  lessonByIdx,
+  isSingleLesson,
+  isExaminedPoolLesson,
+) {
+  const extractLessonChain = (lesson, idx) => {
+    const rawStages = lesson.causal_domino_spine?.stages || [];
+    if (rawStages.length < 3) return null;
+
+    const lTitle = cleanLessonTitle(lesson.title, idx);
+    const stages = [];
+    const seenTitles = new Set();
+
+    rawStages.slice(0, 5).forEach((st, sIdx) => {
+      const title = maskDatesInText(stripCleanText(st.title || st.heading || ''))
+        .replace(/^Stage\s*\d+\s*[:\-–—]\s*/i, '')
+        .trim();
+      if (!title || title.length < 4) return;
+      const tLow = title.toLowerCase();
+      if (seenTitles.has(tLow)) return;
+      seenTitles.add(tLow);
+
+      const rawSummary =
+        st.trigger ||
+        st.desc ||
+        lesson.workbook_stages?.[sIdx]?.summary ||
+        '';
+      let summary = extractCompleteSentence(rawSummary);
+      if (!summary || summary.length < 10) {
+        summary = `${title}.`;
+      } else if (summary.length > 155) {
+        summary = `${summary.slice(0, 152).replace(/\s+\S*$/, '')}…`;
+      }
+
+      const connective =
+        stripCleanText(st.connective || '') ||
+        'Which directly triggered the next turning point.';
+
+      stages.push({
+        id: generateQuestionId(unitId, lTitle, `dom_stage_${sIdx}_${title}`),
+        stepIndex: stages.length,
+        title,
+        summary,
+        connective,
+        dateDisplay: stripCleanText(st.date || ''),
+        actor: stripCleanText(st.actor || ''),
+        lessonIdx: idx,
+        lessonTitle: lTitle,
+      });
+    });
+
+    if (stages.length < 3) return null;
+
+    const matchedBlock = lessonByIdx.has(idx)
+      ? matchQuestionToNarrativeBlock(lessonByIdx.get(idx), {
+          q: `${lTitle} ${stages[0].title}`,
+          a: stages[0].title,
+          explanation: stages.map((s) => s.title).join(' -> '),
+        })
+      : { blockIdx: 0, blockTitle: '', fallbackExplanation: '' };
+
+    return {
+      id: generateQuestionId(unitId, lTitle, `domino_chain_${idx}`),
+      unitId,
+      unitTitle: resolvedUnitTitle,
+      lessonIdx: idx,
+      lessonTitle: lTitle,
+      chainTitle: lTitle,
+      blockIdx: matchedBlock.blockIdx,
+      blockTitle: matchedBlock.blockTitle,
+      stages,
+      source: lTitle,
+      q: `Causal Chain (${lTitle}): Order the turning points from first cause to final consequence.`,
+      a: stages.map((s) => s.title).join(' → '),
+      explanation: stages
+        .map((s, i) => `${i + 1}. ${s.title}${s.dateDisplay ? ` (${s.dateDisplay})` : ''}`)
+        .join(' → '),
+    };
+  };
+
+  let activeChains = selectedLessons
+    .map(({ lesson, idx }) => extractLessonChain(lesson, idx))
+    .filter(Boolean);
+
+  if (activeChains.length === 0 && !isSingleLesson) {
+    activeChains = allLessons
+      .map((lesson, idx) =>
+        !isExaminedPoolLesson || isExaminedPoolLesson(idx)
+          ? extractLessonChain(lesson, idx)
+          : null,
+      )
+      .filter(Boolean);
+  }
+
+  // Build unit-wide stage bank for Broken Link Blitz cross-lesson distractors
+  const allUnitStages = [];
+  allLessons.forEach((lesson, idx) => {
+    if (isExaminedPoolLesson && !isExaminedPoolLesson(idx)) return;
+    const ch = extractLessonChain(lesson, idx);
+    if (ch) {
+      ch.stages.forEach((st) => allUnitStages.push(st));
+    }
+  });
+
+  return activeChains.map((chain) => {
+    const chainTitleSet = new Set(chain.stages.map((s) => s.title.toLowerCase()));
+    const distractors = shuffleList(
+      allUnitStages.filter(
+        (st) => st.lessonIdx !== chain.lessonIdx && !chainTitleSet.has(st.title.toLowerCase()),
+      ),
+    ).filter(
+      (st, i, arr) => arr.findIndex((x) => x.title.toLowerCase() === st.title.toLowerCase()) === i,
+    );
+
+    return {
+      ...chain,
+      brokenLinkFoils: distractors.slice(0, 6),
+    };
+  });
 }

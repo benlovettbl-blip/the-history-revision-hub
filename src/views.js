@@ -1845,7 +1845,7 @@ export function renderInteractiveQuiz() {
           <i class="fa-solid fa-gamepad" style="color: #38bdf8; font-size: 1.3rem;"></i>
           <div>
             <strong style="color: #ffffff; font-size: 0.92rem; display: block;">Revision Games Hub</strong>
-            <span style="color: #cbd5e1; font-size: 0.8rem;">Play Siege Defense, 60s Boss Sprint, Fact or Fallacy, Timeline Blitz, Keyword Stack, Connections Wall, Redacted! &amp; Archive Detective.</span>
+            <span style="color: #cbd5e1; font-size: 0.8rem;">Play Siege Defense, Examiner's Red Pen, Domino Chain, Timeline Blitz, Connections Wall, 60s Boss Sprint &amp; Archive Detective.</span>
           </div>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">

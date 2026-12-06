@@ -1,5 +1,5 @@
 /**
- * Universal Revision Arcade Hub (7 Core Curriculum Games + 3 Illustrated Visual Showcases)
+ * Universal Revision Arcade Hub (7 Curriculum Games + Illustrated Escape Rooms)
  * Works across 100% of KS2, KS3, and GCSE units using dynamically extracted curriculum pools
  * plus custom interactive SVG/Canvas roleplay simulations.
  */
@@ -15,13 +15,12 @@ import {
   getArcadePersonalBest,
   getUnitArcadeTotalScore,
 } from './arcade/arcade_audio.js';
-import { mountKeywordTetris } from './arcade/games/keyword_tetris.js';
 import { mountTimelineBlitz } from './arcade/games/timeline_blitz.js';
 import { mountConnectionsWall } from './arcade/games/connections_wall.js';
-import { mountRedactedDossier } from './arcade/games/redacted_dossier.js';
 import { mountBossSprint } from './arcade/games/boss_sprint.js';
 import { mountArchiveDetective } from './arcade/games/archive_detective.js';
-import { mountFactOrFallacy } from './arcade/games/fact_or_fallacy.js';
+import { mountRedPen } from './arcade/games/red_pen.js';
+import { mountDominoChain } from './arcade/games/domino_chain.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
   isUnitAllowedForSchool,
@@ -219,27 +218,15 @@ const ARCADE_GAMES_CATALOG = [
     ),
   },
   {
-    id: 'tetris',
-    emoji: '🧱',
-    icon: 'fa-cubes',
-    title: 'Keyword Stack',
-    subtitle: 'Vocabulary Lock & Drop',
-    skillLabel: 'Key Vocabulary',
-    accent: '#10b981',
-    desc: 'Steer falling keywords into the Lock Zone, shred distractors, and clear rubble with Gold Bombs.',
-    countFn: (p) => `${p.tetrisPool.length} Blocks`,
-    mount: mountKeywordTetris,
-  },
-  {
     id: 'timeline',
     emoji: '⏳',
     icon: 'fa-clock-rotate-left',
     title: 'Timeline Blitz',
-    subtitle: 'Before / Between / After',
+    subtitle: 'Horizontal Chronology Track',
     skillLabel: 'Chronology',
     accent: '#0284c7',
-    desc: 'Slot undated turning points into your growing chronological chain before the fuse runs out.',
-    countFn: (p) => `${p.timelinePool.length} Years`,
+    desc: 'Drag or slot undated turning points onto a live horizontal timeline before the fuse runs out.',
+    countFn: (p) => `${p.timelinePool.length} Milestones`,
     mount: mountTimelineBlitz,
   },
   {
@@ -253,18 +240,6 @@ const ARCADE_GAMES_CATALOG = [
     desc: 'Group 16 clues into 4 hidden historical categories across spaced unit enquiries.',
     countFn: (p) => `${p.connectionsBoards.length} Walls`,
     mount: mountConnectionsWall,
-  },
-  {
-    id: 'redacted',
-    emoji: '🕵️',
-    icon: 'fa-user-secret',
-    title: 'Redacted!',
-    subtitle: 'Classified SPaG Cracker',
-    skillLabel: 'Key Term Spelling',
-    accent: '#d97706',
-    desc: 'Declassify censored key terms letter-by-letter to lock in accurate exam spelling.',
-    countFn: (p) => `${p.redactedPool.length} Dossiers`,
-    mount: mountRedactedDossier,
   },
   {
     id: 'sprint',
@@ -283,24 +258,36 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '🔍',
     icon: 'fa-magnifying-glass',
     title: 'Archive Detective',
-    subtitle: 'Zoom & Identify',
+    subtitle: 'Source Microscope & Inference',
     skillLabel: 'Visual Sources',
     accent: '#ca8a04',
-    desc: 'Start zoomed 4× into an archival plate or cartoon and identify it before zooming out.',
+    desc: 'Pan a 4× microscope across archival plates, decode visual clues, and tackle bonus historian checks.',
     countFn: (p) => `${p.detectivePool.length} Plates`,
     mount: mountArchiveDetective,
   },
   {
-    id: 'myth',
-    emoji: '⚖️',
-    icon: 'fa-scale-balanced',
-    title: 'Fact or Fallacy',
-    subtitle: 'Historical Mythbuster',
-    skillLabel: 'Fact vs. Myth',
-    accent: '#dc2626',
-    desc: 'Rapid Fact or Fallacy judgement cards built from real misconceptions and specification traps.',
-    countFn: (p) => `${p.mythPool.length} Claims`,
-    mount: mountFactOrFallacy,
+    id: 'red_pen',
+    emoji: '🖊️',
+    icon: 'fa-pen-nib',
+    title: "Examiner's Red Pen",
+    subtitle: 'Spot & Fix Exam Errors',
+    skillLabel: 'Misconceptions & SPaG',
+    accent: '#e11d48',
+    desc: 'Read real historical paragraphs, slash planted factual and date errors with a red pen, and pick or type the fix.',
+    countFn: (p) => `${p.redPenPool.length} Scripts`,
+    mount: mountRedPen,
+  },
+  {
+    id: 'domino_chain',
+    emoji: '⛓️',
+    icon: 'fa-diagram-project',
+    title: 'Domino Chain',
+    subtitle: 'Cause & Consequence Builder',
+    skillLabel: 'Causation (AO2)',
+    accent: '#ea580c',
+    desc: 'Rebuild shuffled cause-and-consequence chains or repair broken links to trigger a full domino topple.',
+    countFn: (p) => `${p.dominoPool.length} Chains`,
+    mount: mountDominoChain,
   },
 ];
 
@@ -317,14 +304,12 @@ function getArcadeGameMeta(g, isKs2 = false) {
       countFn: (p) => `${p.sprintPool.length} Questions`,
     };
   }
-  if (g.id === 'redacted') {
+  if (g.id === 'timeline') {
     return {
       ...g,
-      title: 'Secret Word Detective',
-      subtitle: 'Crack the Mystery Word',
-      skillLabel: 'Mystery Words',
-      desc: 'Vowels and the first letter are already shown! Guess the missing letters to crack the history word.',
-      countFn: (p) => `${p.redactedPool.length} Words`,
+      subtitle: 'Before / Between / After',
+      skillLabel: 'Story Order',
+      desc: 'Drag or tap to place mystery history events in order on your growing timeline!',
     };
   }
   if (g.id === 'sprint') {
@@ -337,16 +322,6 @@ function getArcadeGameMeta(g, isKs2 = false) {
       countFn: (p) => `${p.sprintPool.length} Questions`,
     };
   }
-  if (g.id === 'myth') {
-    return {
-      ...g,
-      title: 'True or Trick?',
-      subtitle: 'Spot the Sneaky Trick',
-      skillLabel: 'True or Trick',
-      desc: 'Swipe or tap TRUE or TRICK on real history facts and sneaky distractors!',
-      countFn: (p) => `${p.mythPool.length} Cards`,
-    };
-  }
   if (g.id === 'connections') {
     return {
       ...g,
@@ -355,18 +330,31 @@ function getArcadeGameMeta(g, isKs2 = false) {
       desc: 'Spot the 4 hidden groups of 4 connected history clues across this topic.',
     };
   }
-  if (g.id === 'tetris') {
-    return {
-      ...g,
-      skillLabel: 'Key Words',
-      desc: 'Steer matching history keywords into the glowing Lock Zone and clear distractors!',
-    };
-  }
   if (g.id === 'detective') {
     return {
       ...g,
       skillLabel: 'Picture Clue',
       desc: 'Starts zoomed 4× into a real historical picture. Spot what it shows before zooming out!',
+    };
+  }
+  if (g.id === 'red_pen') {
+    return {
+      ...g,
+      title: 'Fix the Story!',
+      subtitle: 'Spot & Fix the Mistakes',
+      skillLabel: 'Spot & Fix',
+      desc: 'Find the silly history mistakes hidden in each story and fix them with the right words!',
+      countFn: (p) => `${p.redPenPool.length} Stories`,
+    };
+  }
+  if (g.id === 'domino_chain') {
+    return {
+      ...g,
+      title: 'Story Dominoes',
+      subtitle: 'Cause & Effect Chain',
+      skillLabel: 'Cause & Effect',
+      desc: 'Snap the story dominoes into the right cause-and-effect order to watch them topple!',
+      countFn: (p) => `${p.dominoPool.length} Chains`,
     };
   }
   return g;
@@ -378,7 +366,21 @@ let observedArcadeShellEl = null;
 let observedArcadeStageEl = null;
 let arcadeDisconnectObserver = null;
 let arcadeRouteListenersBound = false;
+let arcadeFullscreenListener = null;
 let isInternalArcadeMutating = false;
+
+function exitBrowserFullscreenIfActive() {
+  if (typeof document !== 'undefined' && document.fullscreenElement && document.exitFullscreen) {
+    document.exitFullscreen().catch(() => {});
+  }
+}
+
+function cleanupArcadeZoneListeners() {
+  if (typeof document !== 'undefined' && arcadeFullscreenListener) {
+    document.removeEventListener('fullscreenchange', arcadeFullscreenListener);
+    arcadeFullscreenListener = null;
+  }
+}
 
 function cleanupActiveGame() {
   if (typeof activeGameCleanup === 'function') {
@@ -405,6 +407,8 @@ export function cleanupArcadeZone() {
   }
   observedArcadeShellEl = null;
   observedArcadeStageEl = null;
+  cleanupArcadeZoneListeners();
+  exitBrowserFullscreenIfActive();
   cleanupActiveGame();
   if (arcadeDisconnectObserver) {
     arcadeDisconnectObserver.disconnect();
@@ -610,6 +614,7 @@ export async function renderArcadeView(options = {}) {
 
   function renderShell() {
     isInternalArcadeMutating = true;
+    cleanupArcadeZoneListeners();
     cleanupActiveGame();
 
     const isPlayingGame = currentGameId !== 'lobby';
@@ -618,6 +623,7 @@ export async function renderArcadeView(options = {}) {
       if (typeof window !== 'undefined') {
         window.__hhExitArcadeGameToLobby = () => {
           currentGameId = 'lobby';
+          exitBrowserFullscreenIfActive();
           arcadeAudio.move();
           syncArcadeUrl();
           renderShell();
@@ -625,6 +631,7 @@ export async function renderArcadeView(options = {}) {
       }
     } else {
       document.body?.classList.remove('hh-arcade-playing');
+      exitBrowserFullscreenIfActive();
       if (typeof window !== 'undefined') {
         window.__hhExitArcadeGameToLobby = null;
       }
@@ -671,10 +678,25 @@ export async function renderArcadeView(options = {}) {
       ),
     ].join('');
 
-    const isGraphicNovelMode = currentGameId === 'cme_courtyard';
     const activeEscapeMeta = getEscapeRoomById(currentGameId);
     const activeDisplayMeta = activeGameDef ? getArcadeGameMeta(activeGameDef, isKs2Context) : null;
     const shortGameTitle = activeDisplayMeta ? activeDisplayMeta.title.split(':')[0] : 'Games Hub';
+    const canFullscreen =
+      typeof document !== 'undefined' && Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+    const isFullscreenNow =
+      typeof document !== 'undefined' && Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+
+    const gameSwitcherOptionsHtml = [
+      ...(featuredShowcase
+        ? [
+            `<option value="${escHtml(featuredShowcase.id)}" ${currentGameId === featuredShowcase.id ? 'selected' : ''}>🗝️ ${escHtml(featuredShowcase.shortTitle || featuredShowcase.title.split(':')[0])}</option>`,
+          ]
+        : []),
+      ...ARCADE_GAMES_CATALOG.filter((rawG) => isArcadeGameAllowedForSchool(rawG.id)).map((rawG) => {
+        const g = getArcadeGameMeta(rawG, isKs2Context);
+        return `<option value="${escHtml(g.id)}" ${currentGameId === g.id ? 'selected' : ''}>${g.emoji} ${escHtml(g.title)}</option>`;
+      }),
+    ].join('');
     const masteredPct =
       telemetry.totalQuestions > 0
         ? Math.min(100, Math.round((telemetry.masteredCount / telemetry.totalQuestions) * 100))
@@ -768,53 +790,70 @@ export async function renderArcadeView(options = {}) {
       </header>
     `;
 
-    const activeTopbarHtml = `
-      <div class="arcade-topbar is-playing" style="${isGraphicNovelMode ? 'padding:8px 14px;margin-bottom:8px;' : ''}">
-        <div class="arcade-brand">
-          <div class="arcade-brand-icon" style="${isGraphicNovelMode ? 'width:34px;height:34px;font-size:1rem;' : ''}">
-            <i class="fa-solid ${activeEscapeMeta ? 'fa-key' : activeDisplayMeta?.icon || 'fa-gamepad'}" aria-hidden="true"></i>
-          </div>
-          <div>
-            <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${escHtml(activeEscapeMeta ? activeEscapeMeta.shortTitle : shortGameTitle)}</h1>
+    const activeTheatreBarHtml = `
+      <header class="arcade-theatre-bar" role="toolbar" aria-label="Game Theatre Controls">
+        <div class="arcade-theatre-left">
+          <button type="button" class="arcade-tb-btn" id="arcade-lobby-btn" title="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            <span>${activeEscapeMeta ? 'Missions' : 'Hub'}</span>
+          </button>
+          <div class="arcade-tb-identity">
+            <span class="arcade-tb-icon" aria-hidden="true">
+              <i class="fa-solid ${activeEscapeMeta ? 'fa-key' : activeDisplayMeta?.icon || 'fa-gamepad'}"></i>
+            </span>
+            <h1>${escHtml(activeEscapeMeta ? activeEscapeMeta.shortTitle : shortGameTitle)}</h1>
+            <span class="arcade-tb-unit-pill" title="${escHtml(pools.unitTitle)}">${escHtml(pools.unitTitle)}</span>
             ${
-              activeEscapeMeta
-                ? `<p style="font-size:0.74rem;">The History Revision Hub &bull; ${escHtml(activeEscapeMeta.boardTags.join(' • '))}</p>`
-                : `<p>${escHtml(pools.unitTitle)} &bull; ${isKs2Context ? 'Topic' : 'Unit'} Points: <strong>${totalUnitPts.toLocaleString()}</strong></p>`
+              !activeEscapeMeta && totalUnitPts > 0
+                ? `<span class="arcade-tb-pts-pill"><i class="fa-solid fa-star" aria-hidden="true"></i> ${totalUnitPts.toLocaleString()} pts</span>`
+                : ''
             }
           </div>
         </div>
 
-        <div class="arcade-controls-cluster">
+        <div class="arcade-theatre-right">
           ${
             activeEscapeMeta
               ? `
-            <button type="button" class="arcade-pill-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this mission with pupils or colleagues">
+            <button type="button" class="arcade-tb-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this mission with pupils or colleagues">
               <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
               <span>Share Link</span>
             </button>
-            <button type="button" class="arcade-pill-btn" id="arcade-all-missions-btn">
+            <button type="button" class="arcade-tb-btn" id="arcade-all-missions-btn">
               <i class="fa-solid fa-key" aria-hidden="true"></i>
-              <span>All Escape Rooms</span>
+              <span>All Missions</span>
             </button>
           `
               : `
-            <select id="arcade-scope-select" class="arcade-scope-select" aria-label="Select Lesson Scope">
+            <select id="arcade-game-select" class="arcade-tb-select is-game" aria-label="Switch Game">
+              ${gameSwitcherOptionsHtml}
+            </select>
+            <select id="arcade-scope-select" class="arcade-tb-select is-scope" aria-label="Select Lesson Scope">
               ${scopeOptionsHtml}
             </select>
-
-            <button type="button" class="arcade-pill-btn" id="arcade-sound-btn" aria-pressed="${arcadeAudio.enabled ? 'true' : 'false'}">
+            <button type="button" class="arcade-tb-btn" id="arcade-sound-btn" aria-pressed="${arcadeAudio.enabled ? 'true' : 'false'}" title="Toggle Sound Effects">
               <i class="fa-solid ${arcadeAudio.enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" aria-hidden="true"></i>
-              <span>${arcadeAudio.enabled ? 'SFX On' : 'Muted'}</span>
+              <span>${arcadeAudio.enabled ? 'SFX' : 'Muted'}</span>
             </button>
           `
           }
 
-          <button type="button" class="arcade-pill-btn" id="arcade-return-btn">
-            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-            <span>${escHtml(returnLabel)}</span>
+          ${
+            canFullscreen
+              ? `
+            <button type="button" class="arcade-tb-btn is-icon" id="arcade-fullscreen-btn" aria-pressed="${isFullscreenNow ? 'true' : 'false'}" title="Toggle Whiteboard Fullscreen">
+              <i class="fa-solid ${isFullscreenNow ? 'fa-compress' : 'fa-expand'}" aria-hidden="true"></i>
+            </button>
+          `
+              : ''
+          }
+
+          <button type="button" class="arcade-tb-btn is-exit" id="arcade-return-btn" title="Return to ${escHtml(returnLabel)}">
+            <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+            <span>Exit</span>
           </button>
         </div>
-      </div>
+      </header>
     `;
 
     container.innerHTML = `
@@ -822,7 +861,7 @@ export async function renderArcadeView(options = {}) {
         ${
           isPlayingGame && activeGameDef
             ? `
-          <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop keeps compact Topbar + Switcher) -->
+          <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop uses 48px Theatre Bar) -->
           <div class="arcade-mobile-gamebar" role="toolbar" aria-label="Active Game Controls">
             <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
               <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
@@ -853,37 +892,7 @@ export async function renderArcadeView(options = {}) {
             : ''
         }
 
-        ${isPlayingGame ? activeTopbarHtml : lobbyMastheadHtml}
-
-        ${
-          isPlayingGame && !activeEscapeMeta
-            ? `
-        <!-- Compact 1-Click Game Switcher Strip (Active Gameplay Only) -->
-        <nav class="arcade-switcher-strip" aria-label="Switch Arcade Game">
-          <button type="button" class="arcade-tab-chip ${currentGameId === 'lobby' ? 'active' : ''}" data-game="lobby">
-            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> All Games
-          </button>
-          ${
-            featuredShowcase
-              ? `
-            <button type="button" class="arcade-tab-chip ${currentGameId === featuredShowcase.id ? 'active' : ''}" data-game="${escHtml(featuredShowcase.id)}">
-              <i class="fa-solid fa-key" aria-hidden="true"></i> ${escHtml(featuredShowcase.shortTitle || featuredShowcase.title.split(':')[0])}
-            </button>
-          `
-              : ''
-          }
-          ${ARCADE_GAMES_CATALOG.filter((rawG) => isArcadeGameAllowedForSchool(rawG.id)).map((rawG) => {
-            const g = getArcadeGameMeta(rawG, isKs2Context);
-            return `
-              <button type="button" class="arcade-tab-chip ${currentGameId === g.id ? 'active' : ''}" data-game="${escHtml(g.id)}">
-                <i class="fa-solid ${g.icon}" aria-hidden="true"></i> ${escHtml(g.title)}
-              </button>
-            `;
-          }).join('')}
-        </nav>
-        `
-            : ''
-        }
+        ${isPlayingGame ? activeTheatreBarHtml : lobbyMastheadHtml}
 
         <!-- Dynamic Viewport -->
         <div id="arcade-main-viewport"></div>
@@ -915,17 +924,54 @@ export async function renderArcadeView(options = {}) {
       });
     });
 
-    container.querySelector('#arcade-mobile-lobby-btn')?.addEventListener('click', () => {
+    const returnToLobbyOrMissions = () => {
       if (activeEscapeMeta && typeof window.switchView === 'function') {
         cleanupArcadeZone();
         window.switchView('escape-rooms');
         return;
       }
       currentGameId = 'lobby';
+      exitBrowserFullscreenIfActive();
+      arcadeAudio.move();
+      syncArcadeUrl();
+      renderShell();
+    };
+
+    container.querySelector('#arcade-lobby-btn')?.addEventListener('click', returnToLobbyOrMissions);
+    container.querySelector('#arcade-mobile-lobby-btn')?.addEventListener('click', returnToLobbyOrMissions);
+
+    container.querySelector('#arcade-game-select')?.addEventListener('change', (e) => {
+      const nextGame = e.target.value;
+      if (!nextGame || nextGame === currentGameId) return;
+      currentGameId = nextGame;
       arcadeAudio.move();
       syncArcadeUrl();
       renderShell();
     });
+
+    const syncFullscreenBtn = () => {
+      const fsBtn = container.querySelector('#arcade-fullscreen-btn');
+      if (!fsBtn) return;
+      const active = Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+      fsBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      fsBtn.innerHTML = `<i class="fa-solid ${active ? 'fa-compress' : 'fa-expand'}" aria-hidden="true"></i>`;
+    };
+
+    container.querySelector('#arcade-fullscreen-btn')?.addEventListener('click', () => {
+      const isFs = Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+      if (isFs) {
+        exitBrowserFullscreenIfActive();
+      } else {
+        const root = document.documentElement;
+        if (root.requestFullscreen) root.requestFullscreen().catch(() => {});
+        else if (root.webkitRequestFullscreen) root.webkitRequestFullscreen();
+      }
+    });
+
+    if (typeof document !== 'undefined' && isPlayingGame) {
+      arcadeFullscreenListener = syncFullscreenBtn;
+      document.addEventListener('fullscreenchange', arcadeFullscreenListener);
+    }
 
     container.querySelector('#arcade-share-mission-btn')?.addEventListener('click', (e) => {
       if (activeEscapeMeta) copyEscapeRoomShareLink(activeEscapeMeta, unitId, e.currentTarget);
@@ -944,7 +990,7 @@ export async function renderArcadeView(options = {}) {
         deskBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
         deskBtn.innerHTML = `
           <i class="fa-solid ${enabled ? 'fa-volume-high' : 'fa-volume-xmark'}" aria-hidden="true"></i>
-          <span>${enabled ? 'SFX On' : 'Muted'}</span>
+          <span>${isPlayingGame ? (enabled ? 'SFX' : 'Muted') : enabled ? 'SFX On' : 'Muted'}</span>
         `;
       }
       const mobBtn = container.querySelector('#arcade-mobile-sound-btn');
@@ -975,14 +1021,6 @@ export async function renderArcadeView(options = {}) {
       } else if (typeof window.switchView === 'function') {
         window.switchView('lessons', unitId);
       }
-    });
-
-    container.querySelectorAll('.arcade-tab-chip').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        currentGameId = chip.dataset.game;
-        syncArcadeUrl();
-        renderShell();
-      });
     });
 
     const shellEl = container.querySelector('.arcade-shell');

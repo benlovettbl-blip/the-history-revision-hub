@@ -2,8 +2,8 @@
 .sd-shell {
   position: relative;
   width: 100%;
-  max-width: 1060px;
-  margin: 0 auto;
+  max-width: min(1680px, max(760px, calc((100dvh - 184px) * 16 / 9)));
+  margin: auto;
   background: #080e1c;
   border: 1.5px solid rgba(56, 189, 248, 0.28);
   border-radius: 16px;
@@ -874,6 +874,13 @@
 
 .sd-focus-note strong {
   color: #7dd3fc;
+}
+
+@media (max-width: 932.98px) {
+  .sd-shell {
+    max-width: 100%;
+    margin: 0 auto;
+  }
 }
 
 @media (max-width: 768px) {

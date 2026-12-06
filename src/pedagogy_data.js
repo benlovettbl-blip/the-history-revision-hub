@@ -80,7 +80,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
       'Ambient Priority-Ranked Vocabulary Popovers: In-text disciplinary terms feature an unobtrusive dotted underline (once per root term per lesson) that reveals age-calibrated definitions and spoken audio on hover or tap without cluttering pure narrative textbooks with margin sidebars.',
       'Inline Key Individual & Organisation Dossier Pills: First mentions of historical actors automatically render interactive [🪪 Person] and [🏛️ Organisation] pills opening an in-place biographical and exam-significance popover.',
       'End-of-Lesson Tap-Tile Summary Cloze: Every lesson across all units concludes with an interactive summary cloze (+2 dynamic adjacent-lesson decoy tiles) in the Consolidate Station to verify contextual retention.',
-      'Dedicated Unit Flashcard & Lexical Banks: Curated 5–8 high-yield terms per lesson power interactive flashcards, Keyword Stack arcade drills, and unassigned Key Terms banks on Workbook Recto pages.',
+      'Dedicated Unit Flashcard & Lexical Banks: Curated 5–8 high-yield terms per lesson power interactive flashcards, Games Hub retrieval drills, and unassigned Key Terms banks on Workbook Recto pages.',
     ],
     protocolHeading: 'Classroom Protocol for History Teachers',
     teacherProtocols: [

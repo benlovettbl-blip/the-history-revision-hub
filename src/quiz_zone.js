@@ -276,8 +276,8 @@ export function renderQuizZone(container, unitData) {
                     }
                     <div style="border: 2px solid #06b6d4; border-radius: 12px; padding: 25px; text-align: center; cursor: pointer; transition: 0.2s; background: rgba(6, 182, 212, 0.05);" onmouseover="this.style.borderColor='#0891b2'; this.style.background='rgba(6, 182, 212, 0.1)';" onmouseout="this.style.borderColor='#06b6d4'; this.style.background='rgba(6, 182, 212, 0.05)';" id="btn-mode-falling-blocks">
                         <i class="fa-solid fa-gamepad" style="font-size: 3rem; color: #06b6d4; margin-bottom: 15px;"></i>
-                        <h3 style="margin:0 0 10px 0; color: #0891b2; font-size: 1.5rem;">7-Game Revision Arcade</h3>
-                        <p style="color: #64748b; margin:0;">Keyword Stack (History Tetris), Timeline Blitz, Connections Wall, Redacted &amp; more.</p>
+                        <h3 style="margin:0 0 10px 0; color: #0891b2; font-size: 1.5rem;">7-Game Revision Games Hub</h3>
+                        <p style="color: #64748b; margin:0;">Siege Defense, Examiner's Red Pen, Domino Chain, Timeline Blitz, Connections Wall, 60s Boss Sprint &amp; Archive Detective.</p>
                     </div>
                 </div>
             </div>

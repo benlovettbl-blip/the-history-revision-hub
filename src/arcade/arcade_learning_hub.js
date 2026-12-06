@@ -389,7 +389,7 @@ function localShuffle(arr) {
 
 /**
  * Seeds weak spots (previously missed questions from storage.js) at the END of the array
- * because Siege Defense, Boss Sprint, and Fact or Fallacy draw via `.pop()`.
+ * because Siege Defense, 60s Boss Sprint, and Timeline Blitz draw via `.pop()`.
  */
 export function prioritizeDeckWithWeakSpots(pool, unitId, maxPriority = 8) {
   const list = Array.isArray(pool) ? pool : [];
