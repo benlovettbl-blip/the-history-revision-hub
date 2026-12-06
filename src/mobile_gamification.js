@@ -612,6 +612,31 @@ function ensureGamificationStyles() {
   document.head.appendChild(style);
 }
 
+function shouldSuppressXpToast(source = '') {
+  if (typeof document === 'undefined' || !document.body) return true;
+  if (document.fullscreenElement) return true;
+  if (document.querySelector('.donow-presentation-mode')) return true;
+
+  const srcNorm = String(source || '').toLowerCase();
+  // Never interrupt reading/lesson browsing or background daily check-ins with floating XP pop-ups
+  if (['browsing', 'active_reading', 'daily_login', 'read', 'lesson'].includes(srcNorm)) {
+    return true;
+  }
+
+  // In Staff Mode (desktop/classroom board), suppress floating XP toasts unless a pupil Callsign+PIN is explicitly signed in
+  if (document.body.classList.contains('staff-mode-active')) {
+    try {
+      const passport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+      const hasSignedInPupil = Boolean(passport?.callsign && /^\d{4}$/.test(String(passport?.claimPin || '')));
+      if (!hasSignedInPupil) return true;
+    } catch (_) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
 function showXpFloatingToast({ amount, streak, rankUpTitle = '' }) {
   if (typeof document === 'undefined' || !document.body) return;
   ensureGamificationStyles();
@@ -678,6 +703,7 @@ export function awardXp({
   unitId = '',
   lessonId = '',
   skipCloudSync = false,
+  silent = false,
 } = {}) {
   const current = loadAndReconcileState();
   const prevRank = computeRankInfo(current.xp).rank;
@@ -750,11 +776,13 @@ export function awardXp({
   const { rank, nextRankXp, progressPct } = computeRankInfo(current.xp);
   const rankUpTitle = rank !== prevRank ? rank : '';
 
-  showXpFloatingToast({
-    amount: cleanAmount,
-    streak: current.streak,
-    rankUpTitle,
-  });
+  if (!silent && !shouldSuppressXpToast(srcNorm)) {
+    showXpFloatingToast({
+      amount: cleanAmount,
+      streak: current.streak,
+      rankUpTitle,
+    });
+  }
 
   return {
     xp: current.xp,

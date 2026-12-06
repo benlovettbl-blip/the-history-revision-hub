@@ -467,6 +467,20 @@ async function postReadingStoryToCloud(passport, storyKey, unitId = '') {
   }
 }
 
+function shouldSuppressRankingsToast() {
+  if (typeof document === 'undefined' || !document.body) return true;
+  if (document.fullscreenElement) return true;
+  if (document.querySelector('.donow-presentation-mode')) return true;
+
+  // On desktop/classroom smartboards (Staff Mode), never pop up XP or Callsign prompts unless a pupil Callsign+PIN is signed in
+  if (document.body.classList.contains('staff-mode-active')) {
+    const passport = loadUnifiedPupilPassport();
+    const hasSignedInPupil = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
+    if (!hasSignedInPupil) return true;
+  }
+  return false;
+}
+
 function showRankingsSyncToast({
   icon = '🏆',
   headline = '',
@@ -474,6 +488,7 @@ function showRankingsSyncToast({
   durationMs = 4200,
 }) {
   if (typeof document === 'undefined' || !headline) return;
+  if (shouldSuppressRankingsToast()) return;
   const existing = document.getElementById('hh-study-xp-toast');
   if (existing) existing.remove();
 
@@ -852,13 +867,9 @@ export async function runDailyLoginCheckIn() {
         amount: res.grantedPts,
         source: 'daily_login',
         skipCloudSync: true,
+        silent: true,
       });
     } catch (_) {}
-    showRankingsSyncToast({
-      icon: '👋',
-      headline: `Welcome back, ${passport.callsign}! (+${res.grantedPts} Login Pts)`,
-      subline: 'Daily check-in banked to School Rankings — browse lessons or play to climb!',
-    });
   }
 }
 
@@ -1025,99 +1036,7 @@ export function initStudyXpTracker() {
     flushPendingStudyXpToCloud().catch(() => {});
   });
 
-  // 3. Light Active Browsing Tracker (+5 pts after 12s visible + scroll/tap on up to 8 unique pages/day)
-  let currentPageKey = '';
-  let currentUnitId = '';
-  let dwellSeconds = 0;
-  let engagedOnPage = false;
-  let startScrollY = 0;
-
-  const markEngagement = () => {
-    engagedOnPage = true;
-  };
-
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (Math.abs((window.scrollY || 0) - startScrollY) >= 120) {
-        engagedOnPage = true;
-      }
-    },
-    { passive: true },
-  );
-
-  document.addEventListener('click', markEngagement, { passive: true });
-  document.addEventListener('keydown', markEngagement, { passive: true });
-
-  setInterval(async () => {
-    if (document.visibilityState !== 'visible') return;
-    const active = detectCurrentBrowseContext();
-    if (!active) {
-      currentPageKey = '';
-      dwellSeconds = 0;
-      engagedOnPage = false;
-      return;
-    }
-
-    if (active.pageKey !== currentPageKey) {
-      currentPageKey = active.pageKey;
-      currentUnitId = active.unitId;
-      dwellSeconds = 0;
-      engagedOnPage = false;
-      startScrollY = window.scrollY || 0;
-      return;
-    }
-
-    const log = readDailyStudyLog();
-    const browsedCount = log.lessons.filter((k) => k !== '__daily_login__').length;
-    if (log.lessons.includes(currentPageKey) || browsedCount >= MAX_DAILY_BROWSE_PAGES) {
-      return;
-    }
-
-    dwellSeconds += 1;
-    if (dwellSeconds >= REQUIRED_BROWSE_SECONDS && engagedOnPage) {
-      try {
-        awardXp({
-          amount: BROWSE_PTS_PER_PAGE,
-          source: 'browsing',
-          unitId: currentUnitId,
-          skipCloudSync: true,
-        });
-      } catch (_) {}
-
-      const passport = loadUnifiedPupilPassport();
-      const hasPassport = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
-
-      if (hasPassport) {
-        const prevStanding = snapshotAcademicStanding(passport.callsign);
-        const res = await postStudyItemToCloud(passport, currentPageKey, currentUnitId);
-        if (res.ok && res.grantedPts > 0) {
-          const overtakeNote = await computeRivalOvertakeNote(prevStanding, passport.callsign);
-          showRankingsSyncToast({
-            icon: '📖',
-            headline: `+${res.grantedPts} Explore Pts${res.grantedHousePts > 0 ? ` & +${res.grantedHousePts} House Pt` : ''}!`,
-            subline: overtakeNote || `Banked to School Rankings (${res.lessonsToday}/${MAX_DAILY_BROWSE_PAGES} pages explored today)`,
-            durationMs: overtakeNote ? 5400 : 3400,
-          });
-        } else if (!res.ok && res.networkError) {
-          const fresh = readDailyStudyLog();
-          if (!fresh.lessons.includes(currentPageKey)) fresh.lessons.push(currentPageKey);
-          fresh.pendingCloud.push({ lessonKey: currentPageKey, unitId: currentUnitId });
-          writeDailyStudyLog(fresh);
-        }
-      } else {
-        log.lessons.push(currentPageKey);
-        if (log.pendingCloud.length < MAX_DAILY_BROWSE_PAGES) {
-          log.pendingCloud.push({ lessonKey: currentPageKey, unitId: currentUnitId });
-        }
-        writeDailyStudyLog(log);
-        showRankingsSyncToast({
-          icon: '📖',
-          headline: `+${BROWSE_PTS_PER_PAGE} Explore Pts Ready!`,
-          subline: `<button type="button" onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'));" style="border:none;background:none;color:#fbbf24;font-weight:800;padding:0;cursor:pointer;text-decoration:underline;">Claim your Callsign</button> to bank your browsing &amp; game points!`,
-          durationMs: 3600,
-        });
-      }
-    }
-  }, 1000);
+  // Passive lesson-browsing XP timer & floating Callsign pop-ups intentionally disabled
+  // so live lessons and deep reading stay 100% distraction-free. XP is awarded strictly
+  // on active retrieval (Quizzes, Flashcards, Rapid Blitz, Arcade, Escape Rooms, Literary Companions).
 }
