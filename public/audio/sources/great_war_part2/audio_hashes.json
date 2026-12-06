@@ -16,11 +16,11 @@
       "updatedAt": "2026-11-19T22:41:11.905Z"
     },
     "lesson_2_trenches_haig_sB": {
-      "hash": "11b9f26b1a165ff8de8ee27370724df1a74978f8083263cadddfa72bd9a78cbd",
-      "bytes": 195212,
-      "voiceKey": "ww1_british_officer",
-      "badge": "RAMC Medical Report (1916)",
-      "updatedAt": "2026-11-19T22:41:12.369Z"
+      "hash": "146b79392a4cc5fe2bc2829cf84cd3a0c54a5523b5902a9f91f9388c8f7151a9",
+      "bytes": 138476,
+      "voiceKey": "ww1_british_woman",
+      "badge": "Ellen N. La Motte (1916)",
+      "updatedAt": "2026-12-06T11:24:23.592Z"
     },
     "lesson_2_trenches_haig_sC": {
       "hash": "416e362ea8463807413e1f782dee0ba1e0da26a0887ceed2602d9794b0d5c476",
@@ -30,18 +30,18 @@
       "updatedAt": "2026-11-19T22:41:12.707Z"
     },
     "lesson_1_enlistment_sC": {
-      "hash": "502bef71a3866e5c60eaf8fc5e65e3cb9c00efe634c3c784dd678f7462d02484",
-      "bytes": 92012,
-      "voiceKey": "male_historian",
-      "badge": "War Office Pals Directive (1914)",
-      "updatedAt": "2026-11-19T22:41:15.190Z"
+      "hash": "9b3b64441151fadd8a430767d9e72b1d5e5bec0062a40c59343c9dcd466d58b5",
+      "bytes": 115340,
+      "voiceKey": "ww1_british_woman",
+      "badge": "Sylvia Pankhurst (Aug 1914)",
+      "updatedAt": "2026-12-06T11:24:22.068Z"
     },
     "lesson_3_empire_troops_sE": {
-      "hash": "175fda33e4184da9760892464d7ad2c6d5263e2173bd3fadefd04807d0a8ac9f",
-      "bytes": 152492,
+      "hash": "97e77f8712662eaf6999f01d93b6b2f70998fdc5ce1a629db81dd2957babe1b3",
+      "bytes": 117740,
       "voiceKey": "male_historian",
-      "badge": "Taranto Inquiry Report (Dec 1918)",
-      "updatedAt": "2026-11-19T22:41:15.592Z"
+      "badge": "Rev. Isaac Dyobha · SS Mendi (1917)",
+      "updatedAt": "2026-12-06T11:26:39.507Z"
     },
     "lesson_4_home_front_dora_sA": {
       "hash": "43bd0a16dfd5afb243c5dde7f806562082940a9c270e915aa8a9c3353a3e9a9e",
@@ -51,11 +51,11 @@
       "updatedAt": "2026-11-19T23:19:55.772Z"
     },
     "lesson_5_versailles_sB": {
-      "hash": "15ac80b01220d8e43f6e6082e70541c7770394fe164de44cf0e0887f725b22b3",
-      "bytes": 166028,
-      "voiceKey": "male_historian",
-      "badge": "Armistice Terms (11 Nov 1918)",
-      "updatedAt": "2026-11-19T23:20:01.531Z"
+      "hash": "b291a09bf91ea0fa68e87cda9771f3ecd7e63031506b08b9c38863484edab0b1",
+      "bytes": 74348,
+      "voiceKey": "ww1_british_woman",
+      "badge": "Evelyn Blücher Diary (Nov 1918)",
+      "updatedAt": "2026-12-06T11:24:25.336Z"
     },
     "lesson_5_versailles_sD": {
       "hash": "eaf3b044ee91858572f36320286f45812a85fa4952cbb3fc6789b5cd1acaa0b5",
@@ -112,6 +112,20 @@
       "voiceKey": "ww1_british_tommy",
       "badge": "Norman Gaudie · Richmond Cell (1916)",
       "updatedAt": "2026-11-19T22:44:44.629Z"
+    },
+    "lesson_3_empire_troops_sA": {
+      "hash": "8d9dfa1752486f6609ae278df0acf4db5ff98f37ba82f9d4c53103a95a3ce55a",
+      "bytes": 68012,
+      "voiceKey": "male_historian",
+      "badge": "Punjabi Sepoy Letter (Jan 1915)",
+      "updatedAt": "2026-12-06T11:26:39.115Z"
+    },
+    "lesson_5_versailles_sC": {
+      "hash": "90f2fd4179781f01f51352e0ece5a09a8aaec2c249f2ce84f38828b7f2f7cc80",
+      "bytes": 127436,
+      "voiceKey": "male_historian",
+      "badge": "Nguyen Ai Quoc Petition (1919)",
+      "updatedAt": "2026-12-06T11:26:39.931Z"
     }
   }
 }

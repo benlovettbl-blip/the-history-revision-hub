@@ -455,7 +455,7 @@
         "source_context": {
           "Source A": "When Germany invaded neutral Belgium on 4 August 1914 to bypass French fortifications, the British government declared war to uphold the 1839 Treaty of London. Posters displaying the original signatures and red wax seals were plastered across town halls to frame enlistment as a moral crusade. **Class Discussion:** Why did the British government believe that displaying the legal signatures of an 1839 treaty would convince ordinary young men to risk their lives in battle?",
           "Source B": "Appointed Secretary of State for War on 5 August 1914, Kitchener broke with military convention by forecasting a war lasting at least three years, requiring an army of millions rather than Britain’s existing 120,000-strong expeditionary force. **Class Discussion:** Why did Kitchener believe Britain needed an unprecedented volunteer army of millions while most politicians predicted the conflict would be 'over by Christmas'?",
-          "Source C": "To tap into deep-rooted civic and occupational loyalties, the War Office allowed towns to form 'Pals Battalions', where friends, clerks, and factory hands could enlist side-by-side. **Class Discussion:** How did the 'Pals Battalions' policy transform military service into a test of collective civic honour, and what made this policy catastrophic when casualties occurred?",
+          "Source C": "Published in the first week of the conflict, Pankhurst’s editorial shatters the myth of unanimous British war fever and reveals fierce class and feminist opposition on the Home Front. **Class Discussion:** Why did the suffrage movement split so bitterly in August 1914 between Sylvia Pankhurst and her mother Emmeline?",
           "Source D": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators. **Class Discussion:** Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?",
           "Source E": "Private Savage’s testimony reveals the complex intersection of economic poverty, teenage craving for adventure, and intense social intimidation that compelled hundreds of thousands of Edwardian working-class youths to volunteer. **Class Discussion:** Which factor was more influential in driving young working-class men to enlist: the positive attraction of steady food and adventure, or the negative fear of social humiliation?"
         },
@@ -1101,21 +1101,21 @@
         {
           "letter": "C",
           "type": "written",
-          "title": "Source C (Military Directive): War Office Circular on Local Battalions ('Pals Battalions') (September 1914)",
-          "text": "Sanction is hereby given to the raising of locally recruited infantry battalions, provided that the municipal authorities or local committees undertake the preliminary recruitment, equipment, and housing... Recruits joining together from the same firm, warehouse, or athletic association shall, so far as possible, be permitted to serve in the same platoon and company.",
-          "caption": "War Office Directive authorising the raising of town and civic battalions, Whitehall, September 1914.",
-          "citation": "The National Archives (TNA), Kew, WO 32/4831.",
-          "context": "To tap into deep-rooted civic and occupational loyalties, the War Office allowed towns to form 'Pals Battalions', where friends, clerks, and factory hands could enlist side-by-side.",
-          "question_badge": "Reliability & Provenance",
-          "question": "How did the War Office's 'Pals' directive exploit community networks to maximise recruitment?",
-          "model_answer": "The directive weaponised social cohesion and peer pressure by guaranteeing that men from the same sporting clubs, workplaces, and neighbourhoods would serve together, making refusal to enlist a public betrayal of friends.",
-          "source_context": "To tap into deep-rooted civic and occupational loyalties, the War Office allowed towns to form 'Pals Battalions', where friends, clerks, and factory hands could enlist side-by-side.",
+          "title": "Source C (Anti-War Suffragette Press): Sylvia Pankhurst in The Woman’s Dreadnought (August 1914)",
+          "text": "“All the women of the world need votes. They need a powerful voice in moulding the policy of nations. Today all the women’s organisations of the World call for peace, but the men-made Governments of Europe rush heedless on to war. [...] Every war of modern times has been fought with the purely materialistic object of forwarding the schemes and protecting the interests of powerful and wealthy financiers.”",
+          "caption": "Editorial by socialist and suffragette campaigner Sylvia Pankhurst in the East London newspaper The Woman’s Dreadnought, August 1914.",
+          "citation": "Sylvia Pankhurst, The Woman’s Dreadnought, Vol. 1 (1 & 8 August 1914); Warwick University Archives / Marxists Internet Archive (UK CDPA 1988 s.30(1ZA), 69 words).",
+          "context": "While Emmeline and Christabel Pankhurst halted suffrage campaigning to support recruitment, Sylvia Pankhurst broke with her family to oppose the war in East London. Writing in August 1914, she argued that \"men-made Governments\" ignored women’s demands for peace.",
+          "question_badge": "Cross-Referencing",
+          "question": "Why did Sylvia Pankhurst believe that giving women the vote could have prevented the outbreak of war in 1914, and how does her view contrast with Jessie Pope’s poem (Source D)?",
+          "model_answer": "Pankhurst argued that all-male governments rushed into war to protect wealthy financiers while women denied the vote called for peace. Unlike Jessie Pope, who shamed young men into enlisting as if war were a sport, Pankhurst condemned the rush to war as reckless and unjust.",
+          "source_context": "Published in the first week of the conflict, Pankhurst’s editorial shatters the myth of unanimous British war fever and reveals fierce class and feminist opposition on the Home Front.",
           "teacher_notes": {
-            "source_context": "To tap into deep-rooted civic and occupational loyalties, the War Office allowed towns to form 'Pals Battalions', where friends, clerks, and factory hands could enlist side-by-side. **Class Discussion:** How did the 'Pals Battalions' policy transform military service into a test of collective civic honour, and what made this policy catastrophic when casualties occurred?",
-            "hinge_question": "How did the 'Pals Battalions' policy transform military service into a test of collective civic honour, and what made this policy catastrophic when casualties occurred?"
+            "source_context": "Published in the first week of the conflict, Pankhurst’s editorial shatters the myth of unanimous British war fever and reveals fierce class and feminist opposition on the Home Front. **Class Discussion:** Why did the suffrage movement split so bitterly in August 1914 between Sylvia Pankhurst and her mother Emmeline?",
+            "hinge_question": "Why did the suffrage movement split so bitterly in August 1914 between Sylvia Pankhurst and her mother Emmeline?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sC.mp3",
-          "studio_voice_label": "War Office Pals Directive (1914)"
+          "studio_voice_label": "Sylvia Pankhurst (Aug 1914)"
         },
         {
           "letter": "D",
@@ -1799,7 +1799,7 @@
         ],
         "source_context": {
           "Source A": "Trench networks were sophisticated military fortifications engineered to neutralise artillery and frontal assault. Fire steps allowed defenders to fire over parapets, zig-zag traverses contained shell explosions, and barbed wire belts funnelled attackers into interlocking machine-gun fire lanes. **Class Discussion:** Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?",
-          "Source B": "Trench warfare created unprecedented physical and psychological casualties. Constant immersion in freezing water produced trench foot (often requiring amputation), while continuous artillery bombardment pulverised human nervous systems, creating the condition known as 'shell shock'. **Class Discussion:** Why were British military authorities initially reluctant to accept 'shell shock' as a genuine medical wound rather than cowardice or lack of moral fibre?",
+          "Source B": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony. **Class Discussion:** How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?",
           "Source C": "Haig placed absolute faith in the power of a seven-day artillery bombardment of 1.5 million shells to destroy German defences before his infantry moved forward on 1 July 1916. **Class Discussion:** Why did British high command assume artillery could destroy deep underground bunker systems, and what happened when this assumption proved fatally wrong?",
           "Source D": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute. **Class Discussion:** How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?",
           "Source E": "The historical evaluation of Haig and British command has shifted dramatically across decades, from 1960s condemnation ('Lions Led by Donkeys') to modern analysis examining communication limits and combined-arms adaptation. **Class Discussion:** Is it fair for modern historians to judge Haig's decisions using hindsight, given the communication and technological limitations of 1916?"
@@ -2658,21 +2658,21 @@
         {
           "letter": "B",
           "type": "written",
-          "title": "Source B (Medical Field Report): Royal Army Medical Corps (RAMC) Inspection of Trench Foot & Shell Shock (1916)",
-          "text": "Case 14: Private J. Henderson. Feet cold, blackened, and entirely insensate due to continuous standing in freezing waterlogged sludge for 96 hours without relief. Gangrenous infection established; bilateral amputation below the knee required... Case 22: Corporal T. Davies. Admitted in violent tremors, speechless, cowering under blankets at any sharp sound. Categorised as NYDN (Not Yet Diagnosed, Nervous). Inability to obey orders is organic nervous breakdown resulting from prolonged heavy shellfire, not wilful cowardice.",
-          "caption": "Extract from a Field Ambulance and Casualty Clearing Station register, Royal Army Medical Corps, Somme sector, autumn 1916.",
-          "citation": "Wellcome Collection, London / RAMC Historical Archives (RAMC 466/2).",
-          "context": "Trench warfare created unprecedented physical and psychological casualties. Constant immersion in freezing water produced trench foot (often requiring amputation), while continuous artillery bombardment pulverised human nervous systems, creating the condition known as 'shell shock'.",
-          "question_badge": "Historical Utility",
-          "question": "What does this medical report reveal about the physical and psychological toll of trench conditions on ordinary soldiers?",
-          "model_answer": "The report demonstrates that soldiers faced debilitating physical decay like gangrene and amputation simply from waterlogged trenches, alongside severe psychological destruction ('shell shock') caused by ceaseless artillery shelling.",
-          "source_context": "Trench warfare created unprecedented physical and psychological casualties. Constant immersion in freezing water produced trench foot (often requiring amputation), while continuous artillery bombardment pulverised human nervous systems, creating the condition known as 'shell shock'.",
+          "title": "Source B (Frontline Nurse Account): Ellen N. La Motte, The Backwash of War (September 1916)",
+          "text": "“Undoubtedly, up and down the long reaching kilometers of ‘Front’ there was action, and ‘moments of intense fright’ which produced fine deeds of valor, courage and nobility. But where there is little or no action there is a stagnant place, and in that stagnant place is much ugliness. [...] Many little lives foam up in this backwash... weak, hideous or repellent.”",
+          "caption": "Extract from The Backwash of War (1916) by American frontline nurse Ellen N. La Motte, based on her service in a French field hospital in Belgium.",
+          "citation": "Ellen N. La Motte, The Backwash of War (New York: G.P. Putnam’s Sons, 1916); Project Gutenberg EBook #57138 (UK CDPA 1988 s.30(1ZA), 61 words).",
+          "context": "Trained nurse Ellen N. La Motte worked in a French military hospital near the Belgian front in 1915–1916, treating severely wounded soldiers just miles behind the trenches. Her unflinching book stripped away patriotic slogans and was quickly banned in Britain and France.",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did the British and French governments censor Ellen La Motte’s nursing memoir during the First World War?",
+          "model_answer": "La Motte refused to romanticise trench warfare as noble heroism, instead exposing the ugly physical and mental wreckage arriving at frontline hospitals. Governments feared her raw honesty would damage public morale and discourage army recruitment.",
+          "source_context": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony.",
           "teacher_notes": {
-            "source_context": "Trench warfare created unprecedented physical and psychological casualties. Constant immersion in freezing water produced trench foot (often requiring amputation), while continuous artillery bombardment pulverised human nervous systems, creating the condition known as 'shell shock'. **Class Discussion:** Why were British military authorities initially reluctant to accept 'shell shock' as a genuine medical wound rather than cowardice or lack of moral fibre?",
-            "hinge_question": "Why were British military authorities initially reluctant to accept 'shell shock' as a genuine medical wound rather than cowardice or lack of moral fibre?"
+            "source_context": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony. **Class Discussion:** How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?",
+            "hinge_question": "How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sB.mp3",
-          "studio_voice_label": "RAMC Medical Report (1916)"
+          "studio_voice_label": "Ellen N. La Motte (1916)"
         },
         {
           "letter": "C",
@@ -3377,11 +3377,11 @@
           }
         ],
         "source_context": {
-          "Source A": "The British war effort relied on the mobilisation of over 3 million troops from across the British Empire, including 1.5 million from the Indian subcontinent, and hundreds of thousands from Canada, Australia, New Zealand, the Caribbean, and Africa. **Class Discussion:** Why did the British government use allegorical imagery of an 'Old Lion' and 'Young Lions' rather than portraying the authentic ethnic diversity of imperial subjects who actually fought?",
+          "Source A": "British censors filed thousands of translated letters from Indian sepoys in France, preserving some of the rarest first-person South Asian testimonies of the Western Front. **Class Discussion:** What must historians keep in mind when reading Indian soldiers’ letters that were translated and filtered by British military censors?",
           "Source B": "On 31 October 1914 at Hollebeke, Belgium, Khudadad Khan’s machine-gun team was overrun during the First Battle of Ypres. Though wounded and with all comrades killed, he kept his gun firing, delaying the German advance until reinforcements arrived. King George V personally pinned the Victoria Cross to his chest. **Class Discussion:** Why was King George V eager to award the highest military honour to an Indian sepoy in 1914, and how did this contradict Britain's colonial racial hierarchy?",
           "Source C": "The 1914 Manual of Military Law strictly barred any person not of 'pure European descent' from holding an officer's commission. Walter Tull’s exceptional courage and leadership led his commanding officers to break the law and commission him. He was killed in action leading his men at the Second Battle of the Somme in March 1918. **Class Discussion:** How did Walter Tull's promotion to officer rank challenge the British Army’s explicit racial rules, and why did the War Office refuse to officially award him the Military Cross recommended by his superiors?",
           "Source D": "Over 140,000 Chinese men were recruited under strict military contracts to maintain the British and French armies' supply chains. They dug trenches, handled heavy toxic explosives, and cleared unexploded ordnance under fire, yet their critical contribution was virtually erased from European commemorative monuments. **Class Discussion:** Why were the 140,000 men of the Chinese Labour Corps completely omitted from Allied victory parades and official national memorials after 1918?",
-          "Source E": "Over 16,000 Caribbean men volunteered for the BWIR. Following the Armistice, while white troops were demobilised, BWIR soldiers were held in degrading conditions at Taranto, Italy, and forced to do heavy manual chores. The resulting strike led directly to the formation of the Caribbean League and early independence movements. **Class Discussion:** Why did the British military establishment treat volunteer soldiers from the Caribbean as manual labourers rather than combatants?"
+          "Source E": "Preserved through survivor oral testimony, the sinking of the SS Mendi remains one of the most poignant memorials to the 616 Black South African men who lost their lives on their way to support the Western Front. **Class Discussion:** Why was the story of the SS Mendi largely forgotten in British textbooks for decades despite the loss of over 600 lives?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -4171,21 +4171,22 @@
       "sources": [
         {
           "letter": "A",
-          "type": "visual",
-          "title": "Source A (Imperial Recruitment Appeal): Parliamentary Recruiting Committee Poster No. 58, 'The Empire Needs Men!' (1915)",
-          "image": "/images/gw_empire_needs_men.jpg",
-          "src": "/images/gw_empire_needs_men.jpg",
-          "caption": "Arthur Wardle, Parliamentary Recruiting Committee Poster No. 58 (March 1915), 'The Empire Needs Men! The Old Lion Defies His Foes', calling on the Dominions and colonies to support Great Britain.",
-          "citation": "Imperial War Museum, London (IWM Art.IWM PST 5110).",
-          "context": "The British war effort relied on the mobilisation of over 3 million troops from across the British Empire, including 1.5 million from the Indian subcontinent, and hundreds of thousands from Canada, Australia, New Zealand, the Caribbean, and Africa.",
-          "question_badge": "Author’s Purpose",
-          "question": "What message was Arthur Wardle communicating about imperial duty and British military power in Source A?",
-          "model_answer": "Wardle portrayed Britain as an enduring lion defended by its loyal young lions, projecting an image of imperial unity and strength to convince dominion and colonial populations to enlist.",
-          "source_context": "The British war effort relied on the mobilisation of over 3 million troops from across the British Empire, including 1.5 million from the Indian subcontinent, and hundreds of thousands from Canada, Australia, New Zealand, the Caribbean, and Africa.",
+          "type": "written",
+          "title": "Source A (Indian Sepoy Letter): Censored Letter from a Wounded Punjabi Rajput Soldier (29 January 1915)",
+          "caption": "Translated extract intercepted by the British Indian Mail Censor in France from a wounded Punjabi Rajput sepoy recovering in a British military hospital, 29 January 1915.",
+          "citation": "Reports of the Censor of Indian Mails in France, British Library India Office Records (IOR/L/MIL/5/825–827); Europeana (Public Domain, Crown Copyright expired).",
+          "context": "Over 1.3 million Indian soldiers and labourers served in the British Indian Army during the Great War, including tens of thousands sent to freezing Flanders trenches in autumn 1914. British censors read and translated their letters home to monitor morale.",
+          "question_badge": "Source Inference",
+          "question": "Why did this wounded Punjabi soldier compare the Western Front to the ancient Indian epic, the Mahabharata?",
+          "model_answer": "Normal words could not describe the scale of industrial artillery slaughter he witnessed in France, so he drew on the catastrophic, apocalyptic battle of the Mahabharata to help his family understand the horror. It shows colonial troops using their own cultural traditions to process modern warfare.",
+          "source_context": "British censors filed thousands of translated letters from Indian sepoys in France, preserving some of the rarest first-person South Asian testimonies of the Western Front.",
           "teacher_notes": {
-            "source_context": "The British war effort relied on the mobilisation of over 3 million troops from across the British Empire, including 1.5 million from the Indian subcontinent, and hundreds of thousands from Canada, Australia, New Zealand, the Caribbean, and Africa. **Class Discussion:** Why did the British government use allegorical imagery of an 'Old Lion' and 'Young Lions' rather than portraying the authentic ethnic diversity of imperial subjects who actually fought?",
-            "hinge_question": "Why did the British government use allegorical imagery of an 'Old Lion' and 'Young Lions' rather than portraying the authentic ethnic diversity of imperial subjects who actually fought?"
-          }
+            "source_context": "British censors filed thousands of translated letters from Indian sepoys in France, preserving some of the rarest first-person South Asian testimonies of the Western Front. **Class Discussion:** What must historians keep in mind when reading Indian soldiers’ letters that were translated and filtered by British military censors?",
+            "hinge_question": "What must historians keep in mind when reading Indian soldiers’ letters that were translated and filtered by British military censors?"
+          },
+          "text": "“Do not think that this is war. This is not war. It is the ending of the world. This is just such a war as was related in the Mahabharata about our forefathers.”",
+          "studio_audio": "/audio/sources/great_war_part2/lesson_3_empire_troops_sA.mp3",
+          "studio_voice_label": "Punjabi Sepoy Letter (Jan 1915)"
         },
         {
           "letter": "B",
@@ -4246,21 +4247,21 @@
         {
           "letter": "E",
           "type": "written",
-          "title": "Source E (Official Inquiry): War Office Report into the Taranto Mutiny, British West Indies Regiment (December 1918)",
-          "text": "The mutinous conduct of the 8th and 9th Battalions BWIR at Taranto camp was provoked by severe grievances: men were ordered to clean latrines for white South African soldiers, denied the pay rise granted to British troops, and subjected to insulting abuse by base officers... While discipline was restored and ringleaders sentenced to imprisonment, the men expressed intense indignation that after volunteering to fight for the King, they were treated as third-class coolies.",
-          "caption": "Confidential War Office Court of Inquiry Report into the BWIR mutiny at Taranto transit camp, Italy, December 1918.",
-          "citation": "The National Archives (TNA), Kew, WO 32/5482.",
-          "context": "Over 16,000 Caribbean men volunteered for the BWIR. Following the Armistice, while white troops were demobilised, BWIR soldiers were held in degrading conditions at Taranto, Italy, and forced to do heavy manual chores. The resulting strike led directly to the formation of the Caribbean League and early independence movements.",
-          "question_badge": "Reliability & Provenance",
-          "question": "What were the underlying causes of the December 1918 Taranto Mutiny among West Indian soldiers?",
-          "model_answer": "The mutiny was sparked by bitter resentment over institutional racism: West Indian soldiers were denied equal pay increases, subjected to racial abuse, and forced into degrading menial tasks like cleaning latrines for white troops.",
-          "source_context": "Over 16,000 Caribbean men volunteered for the BWIR. Following the Armistice, while white troops were demobilised, BWIR soldiers were held in degrading conditions at Taranto, Italy, and forced to do heavy manual chores. The resulting strike led directly to the formation of the Caribbean League and early independence movements.",
+          "title": "Source E (Oral Testimony): Final Address of Reverend Isaac Wauchope Dyobha on SS Mendi (21 February 1917)",
+          "text": "“Be quiet and calm, my countrymen. What is happening now is what you came to do... you are going to die, but that is what you came to do. Brothers, we are drilling the death drill. I, a Xhosa, say you are my brothers... Swazis, Pondos, Basotho... so let us die like brothers. We are the sons of Africa.”",
+          "caption": "Final address attributed by survivors to Xhosa minister and interpreter Reverend Isaac Wauchope Dyobha aboard the sinking troopship SS Mendi in the English Channel, 21 February 1917.",
+          "citation": "South African History Online (SAHA); early transcription in J.S.M. Simpson, South African Fights (1941) (Public Domain, speaker died 1917).",
+          "context": "In February 1917, the troopship SS Mendi, carrying 823 members of the South African Native Labour Corps to France, was accidentally rammed in thick fog off the Isle of Wight and sank in 25 minutes. Over 600 Black South African labourers drowned in the freezing water.",
+          "question_badge": "Perspective & Voice",
+          "question": "What does Reverend Dyobha’s speech reveal about solidarity and identity among African troops serving in the British Empire in 1917?",
+          "model_answer": "By calling Xhosa, Swazi, Pondo, and Basotho men \"brothers\" and \"sons of Africa\", Dyobha urged them to set aside tribal divisions and face death with shared dignity. His words show pride and collective courage even though colonial authorities barred Black South Africans from carrying weapons.",
+          "source_context": "Preserved through survivor oral testimony, the sinking of the SS Mendi remains one of the most poignant memorials to the 616 Black South African men who lost their lives on their way to support the Western Front.",
           "teacher_notes": {
-            "source_context": "Over 16,000 Caribbean men volunteered for the BWIR. Following the Armistice, while white troops were demobilised, BWIR soldiers were held in degrading conditions at Taranto, Italy, and forced to do heavy manual chores. The resulting strike led directly to the formation of the Caribbean League and early independence movements. **Class Discussion:** Why did the British military establishment treat volunteer soldiers from the Caribbean as manual labourers rather than combatants?",
-            "hinge_question": "Why did the British military establishment treat volunteer soldiers from the Caribbean as manual labourers rather than combatants?"
+            "source_context": "Preserved through survivor oral testimony, the sinking of the SS Mendi remains one of the most poignant memorials to the 616 Black South African men who lost their lives on their way to support the Western Front. **Class Discussion:** Why was the story of the SS Mendi largely forgotten in British textbooks for decades despite the loss of over 600 lives?",
+            "hinge_question": "Why was the story of the SS Mendi largely forgotten in British textbooks for decades despite the loss of over 600 lives?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_3_empire_troops_sE.mp3",
-          "studio_voice_label": "Taranto Inquiry Report (Dec 1918)"
+          "studio_voice_label": "Rev. Isaac Dyobha · SS Mendi (1917)"
         }
       ],
       "visual_story_sheet": {
@@ -6360,8 +6361,8 @@
         ],
         "source_context": {
           "Source A": "On 8 August 1918 at the Battle of Amiens, British, Canadian, and Australian forces launched a combined-arms offensive with 500 tanks, advancing eight miles in a single day. Ludendorff realised the German Army could no longer win and urged the Kaiser to seek peace. **Class Discussion:** Why did the sudden collapse of the German frontline on 8 August 1918 shatter the German High Command's belief that they could still negotiate from a position of strength?",
-          "Source B": "Signed at 5:00 am on 11 November 1918 to take effect at the 11th hour of the 11th day, the Armistice stripped Germany of its heavy armaments and naval fleet, ensuring it could not resume the war while the peace treaty was drafted. **Class Discussion:** Why did Allied leaders insist that Germany surrender all heavy weapons and submarines in the Armistice before peace negotiations even began?",
-          "Source C": "The Big Four met in Paris from January to June 1919 to reshape the world map following the collapse of four empires. Their clashing priorities—French revenge, British trade protection, and American idealism—produced a deeply flawed compromise. **Class Discussion:** Looking at the body language and differing national priorities of these four leaders, why was it virtually impossible for them to agree on a peaceful post-war settlement that satisfied everyone?",
+          "Source B": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
+          "Source C": "Preserved in the US National Archives, this 1919 petition shows how the broken promises of Versailles helped spark twentieth-century anti-colonial independence movements across Asia and Africa. **Class Discussion:** How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?",
           "Source D": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion. **Class Discussion:** Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?",
           "Source E": "Will Dyson produced what is universally regarded as the most uncannily accurate political prophecy in modern history. He recognised that by crushing Germany without destroying its demographic power, the treaty ensured a second catastrophic war exactly twenty years later, when the babies of 1919 reached fighting age ('1940 Class'). **Class Discussion:** Why was a British socialist cartoonist able to predict World War II in May 1919 with such astonishing chronological precision ('1940 Class'), while the world’s most powerful statesmen were blind to it?"
         },
@@ -7098,40 +7099,40 @@
         {
           "letter": "B",
           "type": "written",
-          "title": "Source B (Armistice Convention): The Military Conditions of the 11 November 1918 Armistice",
-          "text": "Terms of the Armistice (11 November 1918): 'Cessation of hostilities by land and in the air six hours after signing... Immediate evacuation of invaded countries: Belgium, France, Alsace-Lorraine, Luxembourg... Surrender by the German Army of 5,000 guns, 25,000 machine guns, 3,000 minenwerfer, and 1,700 aeroplanes... Immediate repatriation without reciprocity of all Allied prisoners of war.'",
-          "caption": "Extract from the official military conditions of the Armistice with Germany, signed in Marshal Foch's railway carriage at Compiègne on 11 November 1918 (The National Archives, FO 371/3448).",
-          "citation": "The National Archives, Kew (FO 371/3448).",
-          "context": "Signed at 5:00 am on 11 November 1918 to take effect at the 11th hour of the 11th day, the Armistice stripped Germany of its heavy armaments and naval fleet, ensuring it could not resume the war while the peace treaty was drafted.",
-          "question_badge": "Author’s Purpose",
-          "question": "What do the severe conditions of the 11 November Armistice reveal about Allied intentions towards Germany?",
-          "model_answer": "The conditions reveal that the Allies intended to disarm Germany completely and render it militarily powerless, preventing any possibility of Germany resuming fighting if it rejected the final peace terms.",
-          "source_context": "Signed at 5:00 am on 11 November 1918 to take effect at the 11th hour of the 11th day, the Armistice stripped Germany of its heavy armaments and naval fleet, ensuring it could not resume the war while the peace treaty was drafted.",
+          "title": "Source B (Civilian Diary): Evelyn Blücher, An English Wife in Berlin (12 November 1918)",
+          "text": "“The few people I have already spoken to were depressed and horrified at the terms of the armistice, especially that the blockade is not to be raised, which means for so many people a gradual death from exhaustion.”",
+          "caption": "Diary entry written in Berlin by English-born aristocrat Evelyn Blücher on 12 November 1918, the day after the Armistice took effect.",
+          "citation": "Evelyn Blücher, An English Wife in Berlin (New York: E.P. Dutton & Co., 1920), p. 292; Project Gutenberg EBook #62259 (UK CDPA 1988 s.30(1ZA), 38 words).",
+          "context": "Although fighting stopped at 11 a.m. on 11 November 1918, the Allied naval blockade of Germany remained in force until Germany signed the Treaty of Versailles in June 1919. Evelyn Blücher, an Englishwoman married to a German nobleman, recorded civilian reaction in Berlin.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How does Evelyn Blücher’s diary entry change our understanding of the \"peace\" created by the November 1918 Armistice?",
+          "model_answer": "It reveals that the Armistice did not end suffering for ordinary German civilians, because the continuing naval blockade prolonged severe food shortages and starvation. As an Englishwoman living inside Berlin, Blücher had direct access to civilian reactions rarely recorded in official Allied victory reports.",
+          "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger.",
           "teacher_notes": {
-            "source_context": "Signed at 5:00 am on 11 November 1918 to take effect at the 11th hour of the 11th day, the Armistice stripped Germany of its heavy armaments and naval fleet, ensuring it could not resume the war while the peace treaty was drafted. **Class Discussion:** Why did Allied leaders insist that Germany surrender all heavy weapons and submarines in the Armistice before peace negotiations even began?",
-            "hinge_question": "Why did Allied leaders insist that Germany surrender all heavy weapons and submarines in the Armistice before peace negotiations even began?"
+            "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
+            "hinge_question": "Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sB.mp3",
-          "studio_voice_label": "Armistice Terms (11 Nov 1918)"
+          "studio_voice_label": "Evelyn Blücher Diary (Nov 1918)"
         },
         {
           "letter": "C",
-          "type": "visual",
-          "title": "Source C (Archival Photograph): The 'Big Four' at the Paris Peace Conference (27 May 1919)",
-          "image": "/images/great_war_part2/gw2_l5_s2_big_four_paris_1919.jpg",
-          "src": "/images/great_war_part2/gw2_l5_s2_big_four_paris_1919.jpg",
-          "caption": "Official U.S. Army Signal Corps photograph of the \"Council of Four\" outside President Wilson’s residence at 11 Place des États-Unis, Paris (27 May 1919, Capt. Edward N. Jackson, NARA 111-SC-45625): David Lloyd George (Britain), Vittorio Emanuele Orlando (Italy), Georges Clemenceau (France), and Woodrow Wilson (USA).",
-          "citation": "U.S. National Archives and Records Administration (U.S. Signal Corps 111-SC-45625).",
-          "context": "The Big Four met in Paris from January to June 1919 to reshape the world map following the collapse of four empires. Their clashing priorities—French revenge, British trade protection, and American idealism—produced a deeply flawed compromise.",
-          "question_badge": "Source Inference",
-          "question": "What does this photograph reveal about the central concentration of power at the Paris Peace Conference?",
-          "model_answer": "The photograph shows that the fate of post-war Europe and the boundaries of nations were decided in private consultations by a tiny clique of four victorious Allied leaders, completely excluding the defeated nations.",
-          "source_context": "The Big Four met in Paris from January to June 1919 to reshape the world map following the collapse of four empires. Their clashing priorities—French revenge, British trade protection, and American idealism—produced a deeply flawed compromise.",
+          "type": "written",
+          "title": "Source C (Anti-Colonial Petition): Nguyen Ai Quoc (Ho Chi Minh), Claims of the Annamite People (18 June 1919)",
+          "caption": "Eight-point petition submitted to US Secretary of State Robert Lansing and Allied leaders at the Paris Peace Conference by Nguyen Ai Quoc (later known as Ho Chi Minh), 18 June 1919.",
+          "citation": "US National Archives (NARA), Record Group 256, Records of the American Commission to Negotiate Peace; DocsTeach (Public Domain, US Federal Archive).",
+          "context": "Tens of thousands of Vietnamese soldiers and labourers had served France during the First World War. Inspired by President Woodrow Wilson’s promise of \"self-determination\", a young Vietnamese activist in Paris submitted this respectful petition asking for basic legal rights and representation—but the Big Four never replied.",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did Vietnamese activists expect the 1919 Paris Peace Conference to grant them greater freedom, and what does the Big Four’s silence reveal?",
+          "model_answer": "They took Woodrow Wilson’s promise of \"national self-determination\" seriously and appealed respectfully to Allied leaders for equal civil rights. The Big Four’s refusal to even answer shows that Allied peacemakers intended self-determination only for white European nations, not colonised peoples.",
+          "source_context": "Preserved in the US National Archives, this 1919 petition shows how the broken promises of Versailles helped spark twentieth-century anti-colonial independence movements across Asia and Africa.",
           "teacher_notes": {
-            "source_context": "The Big Four met in Paris from January to June 1919 to reshape the world map following the collapse of four empires. Their clashing priorities—French revenge, British trade protection, and American idealism—produced a deeply flawed compromise. **Class Discussion:** Looking at the body language and differing national priorities of these four leaders, why was it virtually impossible for them to agree on a peaceful post-war settlement that satisfied everyone?",
-            "hinge_question": "Looking at the body language and differing national priorities of these four leaders, why was it virtually impossible for them to agree on a peaceful post-war settlement that satisfied everyone?"
+            "source_context": "Preserved in the US National Archives, this 1919 petition shows how the broken promises of Versailles helped spark twentieth-century anti-colonial independence movements across Asia and Africa. **Class Discussion:** How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?",
+            "hinge_question": "How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?"
           },
-          "image_alt": "U.S. Signal Corps photograph of the Council of Four standing outside President Wilson’s Paris residence on 27 May 1919: British Prime Minister David Lloyd George conversing with Italian Premier Vittorio Orlando on the left, French Premier Georges Clemenceau facing forward, and US President Woodrow Wilson on the right"
+          "text": "“While waiting for the principle of national self-determination to pass from ideal to reality through the effective recognition of the sacred right of all peoples to decide their own destiny, the inhabitants of the ancient Empire of Annam, at the present time French Indochina, present to the noble Governments of the entente in general and in particular to the honorable French Government the following humble claims...”",
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sC.mp3",
+          "studio_voice_label": "Nguyen Ai Quoc Petition (1919)"
         },
         {
           "letter": "D",
@@ -7485,7 +7486,7 @@
       ],
       "audio_file": "/audio/reading/great_war_part2/r0.mp3",
       "studio_audio": "/audio/reading/great_war_part2/r0.mp3",
-      "studio_voice_label": "Lt. Wilfred Owen · Trench Verse",
+      "studio_voice_label": "Lt. Wilfred Owen · War Poetry",
       "plain_english": "In 1914 and 1915, home-front writers like Jessie Pope encouraged teenagers to enlist as if modern warfare were an exciting game. Haunted by watching a soldier poisoned by chlorine gas thrown into an army wagon in France, frontline officer Wilfred Owen wrote this fierce reply in October 1917.\n\nBent double like exhausted beggars carrying heavy packs, knock-kneed and coughing, Owen’s soldiers drag themselves through thick mud away from the front line. Men walk half-asleep; many have lost their boots and limp on with bleeding feet—so numb with exhaustion they barely hear gas shells landing softly behind them.\n\nSuddenly someone shouts “Gas! GAS! Quick, boys!” Everyone scrambles frantically to pull on clumsy gas masks. One soldier is too late—stumbling, screaming, and thrashing as if burning alive. Through the foggy glass eyepieces of his own mask, Owen watches him choke in the thick green cloud as if drowning underwater.\n\nIn every nightmare afterwards, Owen sees that dying soldier plunging towards him, choking and drowning.\n\nOwen addresses pro-war writers directly: if you had ever walked behind that wagon and watched his eyes rolling and blood frothing from his gas-burned lungs, you would never repeat the “old Lie” to eager children—the Latin slogan <em>Dulce et decorum est pro patria mori</em> (“It is sweet and noble to die for your country”).\n\nKilled in action just one week before the November 1918 Armistice, Owen left behind a lasting warning against turning industrial slaughter into a heroic myth."
     },
     {
@@ -7589,7 +7590,7 @@
       ],
       "audio_file": "/audio/reading/great_war_part2/r1.mp3",
       "studio_audio": "/audio/reading/great_war_part2/r1.mp3",
-      "studio_voice_label": "Studio Male Historian · Historical Story"
+      "studio_voice_label": "Studio Historian · Somme to Amiens"
     },
     {
       "lesson_index": 2,

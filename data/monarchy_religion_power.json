@@ -531,43 +531,45 @@
           "source": {
             "id": "monarchy_religion_power_l1_src_b",
             "letter": "B",
-            "type": "visual",
-            "src": "/images/family_of_henry_viii_c1545.jpg",
-            "image": "/images/family_of_henry_viii_c1545.jpg",
-            "title": "Source B (Dynastic Propaganda): The Family of Henry VIII: An Allegory of the Tudor Succession (c. 1545)",
-            "caption": "Allegorical dynastic painting (Royal Collection Trust) showing Henry VIII flanked by Jane Seymour and Prince Edward, with Mary and Philip (war) on the left and Elizabeth with Peace and Plenty on the right.",
-            "author": "English Court School Painter",
-            "date": "c. 1545",
-            "question_badge": "DYNASTIC SURVIVAL & TUDOR SUCCESSION",
-            "question": "What does Source B reveal about why King Henry VIII was obsessed with securing a male heir?",
-            "model_answer": "The painting places young Prince Edward at the absolute centre alongside Henry and the deceased Jane Seymour. This demonstrates Henry's conviction that only a male Tudor heir could guarantee dynastic legitimacy and prevent England from descending into renewed civil war.",
-            "context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome.",
+            "type": "written",
+            "title": "Source B (Prison Examination): The Latter Examination of Anne Askew (1547)",
+            "caption": "Account written by Protestant gentlewoman Anne Askew describing being illegally tortured on the rack in the Tower of London by King Henry VIII’s senior ministers in June 1546 (\"incontinently\" = immediately).",
+            "author": "Anne Askew (edited by John Bale)",
+            "date": "1547 (describing June 1546)",
+            "question_badge": "Perspective & Voice",
+            "question": "How does Anne Askew’s account challenge the idea that the English Reformation was only shaped by kings and male politicians?",
+            "model_answer": "Askew stood firm in her own Protestant beliefs and endured illegal torture by Henry VIII’s top ministers without betraying other women at court. Her survival in print proves women risked their lives to shape religious debate during the Break with Rome.",
+            "context": "Anne Askew was a Lincolnshire Protestant woman arrested for heresy under Henry VIII’s conservative Six Articles. Lord Chancellor Thomas Wriothesley and Richard Rich racked her themselves trying to implicate Queen Catherine Parr’s circle; she refused to name anyone and was burned at Smithfield in July 1546.",
             "teacher_notes": {
-              "hinge_question": "Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?",
-              "source_context": "Henry's obsession with a male heir led to his marriage annulment and break from the Catholic Church. **Hinge Question:** Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?"
+              "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome. **Class Discussion:** Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?",
+              "hinge_question": "Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?"
             },
-            "source_context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome."
+            "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome.",
+            "content": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
+            "text": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
+            "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l1_src_b",
               "letter": "B",
-              "type": "visual",
-              "src": "/images/family_of_henry_viii_c1545.jpg",
-              "image": "/images/family_of_henry_viii_c1545.jpg",
-              "title": "Source B (Dynastic Propaganda): The Family of Henry VIII: An Allegory of the Tudor Succession (c. 1545)",
-              "caption": "Allegorical dynastic painting (Royal Collection Trust) showing Henry VIII flanked by Jane Seymour and Prince Edward, with Mary and Philip (war) on the left and Elizabeth with Peace and Plenty on the right.",
-              "author": "English Court School Painter",
-              "date": "c. 1545",
-              "question_badge": "DYNASTIC SURVIVAL & TUDOR SUCCESSION",
-              "question": "What does Source B reveal about why King Henry VIII was obsessed with securing a male heir?",
-              "model_answer": "The painting places young Prince Edward at the absolute centre alongside Henry and the deceased Jane Seymour. This demonstrates Henry's conviction that only a male Tudor heir could guarantee dynastic legitimacy and prevent England from descending into renewed civil war.",
-              "context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome.",
+              "type": "written",
+              "title": "Source B (Prison Examination): The Latter Examination of Anne Askew (1547)",
+              "caption": "Account written by Protestant gentlewoman Anne Askew describing being illegally tortured on the rack in the Tower of London by King Henry VIII’s senior ministers in June 1546 (\"incontinently\" = immediately).",
+              "author": "Anne Askew (edited by John Bale)",
+              "date": "1547 (describing June 1546)",
+              "question_badge": "Perspective & Voice",
+              "question": "How does Anne Askew’s account challenge the idea that the English Reformation was only shaped by kings and male politicians?",
+              "model_answer": "Askew stood firm in her own Protestant beliefs and endured illegal torture by Henry VIII’s top ministers without betraying other women at court. Her survival in print proves women risked their lives to shape religious debate during the Break with Rome.",
+              "context": "Anne Askew was a Lincolnshire Protestant woman arrested for heresy under Henry VIII’s conservative Six Articles. Lord Chancellor Thomas Wriothesley and Richard Rich racked her themselves trying to implicate Queen Catherine Parr’s circle; she refused to name anyone and was burned at Smithfield in July 1546.",
               "teacher_notes": {
-                "hinge_question": "Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?",
-                "source_context": "Henry's obsession with a male heir led to his marriage annulment and break from the Catholic Church. **Hinge Question:** Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?"
+                "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome. **Class Discussion:** Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?",
+                "hinge_question": "Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?"
               },
-              "source_context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome."
+              "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome.",
+              "content": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
+              "text": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
+              "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry VIII faced an urgent royal <strong>succession</strong> crisis. His Spanish wife, Queen Catherine of Aragon, was past forty and had only one surviving child, Princess Mary. Henry feared England would slide back into civil war without a male heir to inherit the Tudor throne.</p><p class=\"prose-p\">Meanwhile, the king had fallen deeply in love with an English court lady named Anne Boleyn. Reading the Bible book of Leviticus, Henry claimed his marriage to his dead brother’s widow, Catherine, was cursed by God. He asked the Pope for an official <strong>annulment</strong> to marry again.</p>",
@@ -735,45 +737,45 @@
           "source": {
             "id": "monarchy_religion_power_l1_src_c",
             "letter": "C",
-            "type": "visual",
-            "src": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-            "image": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-            "title": "Source C (Monarchical Supremacy): Portrait of King Henry VIII (Hans Holbein the Younger, c. 1537)",
-            "caption": "Monumental full-length royal portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall Palace mural (Walker Art Gallery, Liverpool WAG 1350), projecting supreme monarchical majesty, broad-shouldered authority, and defiance of Rome.",
-            "author": "Hans Holbein the Younger",
-            "date": "c. 1537",
-            "question_badge": "SOVEREIGN MAJESTY & IMPERIAL KINGSHIP",
-            "question": "How does Holbein use posture and imperial symbolism to convey Henry VIII's supreme royal authority over both Church and State?",
-            "model_answer": "Holbein paints Henry frontally with legs braced apart, opulent jewel-encrusted robes, and hands grasping a dagger and gloves. This imposing stance projects unyielding power, communicating that Henry acknowledged no earthly or papal superior over the English kingdom.",
-            "context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
+            "type": "written",
+            "title": "Source C (Rebel Oath): The Pilgrimage of Grace Oath (October 1536)",
+            "caption": "Oath sworn by tens of thousands of ordinary northern English men and women during the Pilgrimage of Grace (1536) protesting the Dissolution of the Monasteries and Thomas Cromwell’s policies.",
+            "author": "Pilgrimage of Grace Rebels (Northern England)",
+            "date": "October 1536",
+            "question_badge": "Author’s Purpose",
+            "question": "Why did the Pilgrimage of Grace rebels swear loyalty to \"the King’s person\" even while marching in armed rebellion against Henry VIII’s religious changes?",
+            "model_answer": "By blaming \"evil councillors\" like Thomas Cromwell rather than attacking King Henry VIII directly, the rebels tried to avoid being labelled traitors and hoped to persuade the King to restore the monasteries. It shows how deeply ordinary northern people resented the Dissolution.",
+            "context": "In October 1536, over 30,000 northern commons and gentry rose up against Henry VIII’s closure of the monasteries, which had provided charity, shelter, and local prayer. Note that \"villein blood\" was a barbed attack on low-born royal advisers like Thomas Cromwell.",
             "teacher_notes": {
-              "hinge_question": "How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?",
-              "source_context": "Holbein's iconic portrait projected Henry's supreme sovereignty over Church and State. **Hinge Question:** How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?"
+              "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides. **Class Discussion:** How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?",
+              "hinge_question": "How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?"
             },
-            "source_context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
-            "image_alt": "Full-length Tudor oil portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall mural (Walker Art Gallery, Liverpool WAG 1350), standing feet apart in a jewel-slashed doublet, fur-trimmed crimson gown, and feathered bonnet."
+            "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides.",
+            "content": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
+            "text": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
+            "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l1_src_c",
               "letter": "C",
-              "type": "visual",
-              "src": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-              "image": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-              "title": "Source C (Monarchical Supremacy): Portrait of King Henry VIII (Hans Holbein the Younger, c. 1537)",
-              "caption": "Monumental full-length royal portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall Palace mural (Walker Art Gallery, Liverpool WAG 1350), projecting supreme monarchical majesty, broad-shouldered authority, and defiance of Rome.",
-              "author": "Hans Holbein the Younger",
-              "date": "c. 1537",
-              "question_badge": "SOVEREIGN MAJESTY & IMPERIAL KINGSHIP",
-              "question": "How does Holbein use posture and imperial symbolism to convey Henry VIII's supreme royal authority over both Church and State?",
-              "model_answer": "Holbein paints Henry frontally with legs braced apart, opulent jewel-encrusted robes, and hands grasping a dagger and gloves. This imposing stance projects unyielding power, communicating that Henry acknowledged no earthly or papal superior over the English kingdom.",
-              "context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
+              "type": "written",
+              "title": "Source C (Rebel Oath): The Pilgrimage of Grace Oath (October 1536)",
+              "caption": "Oath sworn by tens of thousands of ordinary northern English men and women during the Pilgrimage of Grace (1536) protesting the Dissolution of the Monasteries and Thomas Cromwell’s policies.",
+              "author": "Pilgrimage of Grace Rebels (Northern England)",
+              "date": "October 1536",
+              "question_badge": "Author’s Purpose",
+              "question": "Why did the Pilgrimage of Grace rebels swear loyalty to \"the King’s person\" even while marching in armed rebellion against Henry VIII’s religious changes?",
+              "model_answer": "By blaming \"evil councillors\" like Thomas Cromwell rather than attacking King Henry VIII directly, the rebels tried to avoid being labelled traitors and hoped to persuade the King to restore the monasteries. It shows how deeply ordinary northern people resented the Dissolution.",
+              "context": "In October 1536, over 30,000 northern commons and gentry rose up against Henry VIII’s closure of the monasteries, which had provided charity, shelter, and local prayer. Note that \"villein blood\" was a barbed attack on low-born royal advisers like Thomas Cromwell.",
               "teacher_notes": {
-                "hinge_question": "How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?",
-                "source_context": "Holbein's iconic portrait projected Henry's supreme sovereignty over Church and State. **Hinge Question:** How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?"
+                "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides. **Class Discussion:** How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?",
+                "hinge_question": "How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?"
               },
-              "source_context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
-              "image_alt": "Full-length Tudor oil portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall mural (Walker Art Gallery, Liverpool WAG 1350), standing feet apart in a jewel-slashed doublet, fur-trimmed crimson gown, and feathered bonnet."
+              "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides.",
+              "content": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
+              "text": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
+              "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held Pope Clement VII prisoner inside the Roman fortress of Castel Sant’Angelo.</p><p class=\"prose-p\">Emperor Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement cancelled the case. Furious at Wolsey’s failure, Henry stripped the cardinal of his titles and ordered his arrest.</p>"
@@ -934,43 +936,44 @@
         {
           "id": "monarchy_religion_power_l1_src_b",
           "letter": "B",
-          "type": "visual",
-          "src": "/images/family_of_henry_viii_c1545.jpg",
-          "image": "/images/family_of_henry_viii_c1545.jpg",
-          "title": "Source B (Dynastic Propaganda): The Family of Henry VIII: An Allegory of the Tudor Succession (c. 1545)",
-          "caption": "Allegorical dynastic painting (Royal Collection Trust) showing Henry VIII flanked by Jane Seymour and Prince Edward, with Mary and Philip (war) on the left and Elizabeth with Peace and Plenty on the right.",
-          "author": "English Court School Painter",
-          "date": "c. 1545",
-          "question_badge": "DYNASTIC SURVIVAL & TUDOR SUCCESSION",
-          "question": "What does Source B reveal about why King Henry VIII was obsessed with securing a male heir?",
-          "model_answer": "The painting places young Prince Edward at the absolute centre alongside Henry and the deceased Jane Seymour. This demonstrates Henry's conviction that only a male Tudor heir could guarantee dynastic legitimacy and prevent England from descending into renewed civil war.",
-          "context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome.",
+          "type": "written",
+          "title": "Source B (Prison Examination): The Latter Examination of Anne Askew (1547)",
+          "caption": "Account written by Protestant gentlewoman Anne Askew describing being illegally tortured on the rack in the Tower of London by King Henry VIII’s senior ministers in June 1546 (\"incontinently\" = immediately).",
+          "author": "Anne Askew (edited by John Bale)",
+          "date": "1547 (describing June 1546)",
+          "question_badge": "Perspective & Voice",
+          "question": "How does Anne Askew’s account challenge the idea that the English Reformation was only shaped by kings and male politicians?",
+          "model_answer": "Askew stood firm in her own Protestant beliefs and endured illegal torture by Henry VIII’s top ministers without betraying other women at court. Her survival in print proves women risked their lives to shape religious debate during the Break with Rome.",
+          "context": "Anne Askew was a Lincolnshire Protestant woman arrested for heresy under Henry VIII’s conservative Six Articles. Lord Chancellor Thomas Wriothesley and Richard Rich racked her themselves trying to implicate Queen Catherine Parr’s circle; she refused to name anyone and was burned at Smithfield in July 1546.",
           "teacher_notes": {
-            "hinge_question": "Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?",
-            "source_context": "Henry's obsession with a male heir led to his marriage annulment and break from the Catholic Church. **Hinge Question:** Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?"
+            "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome. **Class Discussion:** Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?",
+            "hinge_question": "Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?"
           },
-          "source_context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome."
+          "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome.",
+          "content": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
+          "text": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
+          "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546)."
         },
         {
           "id": "monarchy_religion_power_l1_src_c",
           "letter": "C",
-          "type": "visual",
-          "src": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-          "image": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-          "title": "Source C (Monarchical Supremacy): Portrait of King Henry VIII (Hans Holbein the Younger, c. 1537)",
-          "caption": "Monumental full-length royal portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall Palace mural (Walker Art Gallery, Liverpool WAG 1350), projecting supreme monarchical majesty, broad-shouldered authority, and defiance of Rome.",
-          "author": "Hans Holbein the Younger",
-          "date": "c. 1537",
-          "question_badge": "SOVEREIGN MAJESTY & IMPERIAL KINGSHIP",
-          "question": "How does Holbein use posture and imperial symbolism to convey Henry VIII's supreme royal authority over both Church and State?",
-          "model_answer": "Holbein paints Henry frontally with legs braced apart, opulent jewel-encrusted robes, and hands grasping a dagger and gloves. This imposing stance projects unyielding power, communicating that Henry acknowledged no earthly or papal superior over the English kingdom.",
-          "context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
+          "type": "written",
+          "title": "Source C (Rebel Oath): The Pilgrimage of Grace Oath (October 1536)",
+          "caption": "Oath sworn by tens of thousands of ordinary northern English men and women during the Pilgrimage of Grace (1536) protesting the Dissolution of the Monasteries and Thomas Cromwell’s policies.",
+          "author": "Pilgrimage of Grace Rebels (Northern England)",
+          "date": "October 1536",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did the Pilgrimage of Grace rebels swear loyalty to \"the King’s person\" even while marching in armed rebellion against Henry VIII’s religious changes?",
+          "model_answer": "By blaming \"evil councillors\" like Thomas Cromwell rather than attacking King Henry VIII directly, the rebels tried to avoid being labelled traitors and hoped to persuade the King to restore the monasteries. It shows how deeply ordinary northern people resented the Dissolution.",
+          "context": "In October 1536, over 30,000 northern commons and gentry rose up against Henry VIII’s closure of the monasteries, which had provided charity, shelter, and local prayer. Note that \"villein blood\" was a barbed attack on low-born royal advisers like Thomas Cromwell.",
           "teacher_notes": {
-            "hinge_question": "How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?",
-            "source_context": "Holbein's iconic portrait projected Henry's supreme sovereignty over Church and State. **Hinge Question:** How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?"
+            "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides. **Class Discussion:** How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?",
+            "hinge_question": "How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?"
           },
-          "source_context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
-          "image_alt": "Full-length Tudor oil portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall mural (Walker Art Gallery, Liverpool WAG 1350), standing feet apart in a jewel-slashed doublet, fur-trimmed crimson gown, and feathered bonnet."
+          "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides.",
+          "content": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
+          "text": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
+          "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain)."
         },
         {
           "id": "monarchy_religion_power_l1_src_d",
@@ -1018,8 +1021,8 @@
         "primer": "This enquiry investigates the multi-causal catalysts behind Henry VIII’s Break with Rome. Students must evaluate how religious ideology (Lutheran anti-papalism), dynastic anxiety (lack of a male heir with Catherine of Aragon), international geopolitics (the Sack of Rome by Charles V), and legislative statecraft (Thomas Cromwell’s use of Parliament) converged to create the Royal Supremacy.",
         "source_context": {
           "Source A": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe. **Hinge Question:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
-          "Source B": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome. **Hinge Question:** Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?",
-          "Source C": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church. **Hinge Question:** How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?",
+          "Source B": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome. **Class Discussion:** Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?",
+          "Source C": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides. **Class Discussion:** How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?",
           "Source D": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight. **Hinge Question:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
           "Source E": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists. **Hinge Question:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
         },
@@ -2392,43 +2395,45 @@
           "source": {
             "id": "monarchy_religion_power_l2_src_a",
             "letter": "A",
-            "type": "visual",
-            "src": "/images/elizabeth_procession_1601.jpg",
-            "image": "/images/elizabeth_procession_1601.jpg",
-            "title": "Source A (Civic Ceremonial): Queen Elizabeth I Carried in Royal Procession (Robert Peake the Elder, c. 1601)",
-            "caption": "Oil painting (Sherborne Castle) showing Queen Elizabeth I borne on an open litter by her courtiers through the streets, surrounded by loyal subjects and Knights of the Garter.",
-            "author": "Robert Peake the Elder",
-            "date": "c. 1601",
-            "question_badge": "CIVIC CEREMONIAL & ROYAL POPULARITY",
-            "question": "How did Elizabeth I use public royal processions to heal religious divisions and command national allegiance?",
-            "model_answer": "Elizabeth presented herself in public on an elevated litter, directly accessible to ordinary people while projecting courtly splendour. By styling herself as the mother of the Protestant nation, she fostered intense personal loyalty that transcended factional religious hostility.",
-            "context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
+            "type": "written",
+            "title": "Source A (Recusant Account): The Execution of Margaret Clitherow in York (1586)",
+            "caption": "Contemporary account by York priest John Mush describing the execution of York butcher’s wife Margaret Clitherow, pressed to death in March 1586 for sheltering Catholic priests.",
+            "author": "John Mush (Contemporary Account of Margaret Clitherow)",
+            "date": "1586",
+            "question_badge": "Source Inference",
+            "question": "What does Margaret Clitherow’s execution in 1586 reveal about the harsh limits of Elizabeth I’s \"Middle Way\"?",
+            "model_answer": "It shows that once Elizabeth’s government treated Catholic priests as treasonous threats, ordinary citizens who sheltered them faced brutal state violence rather than gentle compromise. Her refusal to plead also reveals extraordinary courage by an ordinary woman protecting her family.",
+            "context": "Margaret Clitherow, a married butcher’s wife in York, hid Catholic priests in her home in defiance of Elizabeth I’s laws. Arrested in 1586, she refused to plead guilty or not guilty so her children and servants would not be forced to testify against her—triggering the harsh penalty of pressing to death.",
             "teacher_notes": {
-              "hinge_question": "Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
-              "source_context": "Elizabeth used royal progresses and accessible ceremonies to win public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?"
+              "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records. **Class Discussion:** Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?",
+              "hinge_question": "Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?"
             },
-            "source_context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
+            "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records.",
+            "content": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
+            "text": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
+            "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l2_src_a",
               "letter": "A",
-              "type": "visual",
-              "src": "/images/elizabeth_procession_1601.jpg",
-              "image": "/images/elizabeth_procession_1601.jpg",
-              "title": "Source A (Civic Ceremonial): Queen Elizabeth I Carried in Royal Procession (Robert Peake the Elder, c. 1601)",
-              "caption": "Oil painting (Sherborne Castle) showing Queen Elizabeth I borne on an open litter by her courtiers through the streets, surrounded by loyal subjects and Knights of the Garter.",
-              "author": "Robert Peake the Elder",
-              "date": "c. 1601",
-              "question_badge": "CIVIC CEREMONIAL & ROYAL POPULARITY",
-              "question": "How did Elizabeth I use public royal processions to heal religious divisions and command national allegiance?",
-              "model_answer": "Elizabeth presented herself in public on an elevated litter, directly accessible to ordinary people while projecting courtly splendour. By styling herself as the mother of the Protestant nation, she fostered intense personal loyalty that transcended factional religious hostility.",
-              "context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
+              "type": "written",
+              "title": "Source A (Recusant Account): The Execution of Margaret Clitherow in York (1586)",
+              "caption": "Contemporary account by York priest John Mush describing the execution of York butcher’s wife Margaret Clitherow, pressed to death in March 1586 for sheltering Catholic priests.",
+              "author": "John Mush (Contemporary Account of Margaret Clitherow)",
+              "date": "1586",
+              "question_badge": "Source Inference",
+              "question": "What does Margaret Clitherow’s execution in 1586 reveal about the harsh limits of Elizabeth I’s \"Middle Way\"?",
+              "model_answer": "It shows that once Elizabeth’s government treated Catholic priests as treasonous threats, ordinary citizens who sheltered them faced brutal state violence rather than gentle compromise. Her refusal to plead also reveals extraordinary courage by an ordinary woman protecting her family.",
+              "context": "Margaret Clitherow, a married butcher’s wife in York, hid Catholic priests in her home in defiance of Elizabeth I’s laws. Arrested in 1586, she refused to plead guilty or not guilty so her children and servants would not be forced to testify against her—triggering the harsh penalty of pressing to death.",
               "teacher_notes": {
-                "hinge_question": "Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
-                "source_context": "Elizabeth used royal progresses and accessible ceremonies to win public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?"
+                "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records. **Class Discussion:** Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?",
+                "hinge_question": "Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?"
               },
-              "source_context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
+              "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records.",
+              "content": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
+              "text": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
+              "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor inherited a bitterly divided kingdom. Her Catholic half-sister, Queen Mary I, had restored papal rule and burned almost three hundred Protestants at the stake as heretics. Each Protestant <strong>martyr</strong> died bravely, leaving deep religious anger across England.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now returned from European exile. They demanded that Elizabeth purge all Catholic ritual, Latin prayers, and bishops from English churches. Meanwhile, devout Catholics looked toward Elizabeth’s Catholic cousin, Mary, Queen of Scots, who fled Scotland in 1568.</p>"
@@ -2753,22 +2758,23 @@
         {
           "id": "monarchy_religion_power_l2_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/elizabeth_procession_1601.jpg",
-          "image": "/images/elizabeth_procession_1601.jpg",
-          "title": "Source A (Civic Ceremonial): Queen Elizabeth I Carried in Royal Procession (Robert Peake the Elder, c. 1601)",
-          "caption": "Oil painting (Sherborne Castle) showing Queen Elizabeth I borne on an open litter by her courtiers through the streets, surrounded by loyal subjects and Knights of the Garter.",
-          "author": "Robert Peake the Elder",
-          "date": "c. 1601",
-          "question_badge": "CIVIC CEREMONIAL & ROYAL POPULARITY",
-          "question": "How did Elizabeth I use public royal processions to heal religious divisions and command national allegiance?",
-          "model_answer": "Elizabeth presented herself in public on an elevated litter, directly accessible to ordinary people while projecting courtly splendour. By styling herself as the mother of the Protestant nation, she fostered intense personal loyalty that transcended factional religious hostility.",
-          "context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
+          "type": "written",
+          "title": "Source A (Recusant Account): The Execution of Margaret Clitherow in York (1586)",
+          "caption": "Contemporary account by York priest John Mush describing the execution of York butcher’s wife Margaret Clitherow, pressed to death in March 1586 for sheltering Catholic priests.",
+          "author": "John Mush (Contemporary Account of Margaret Clitherow)",
+          "date": "1586",
+          "question_badge": "Source Inference",
+          "question": "What does Margaret Clitherow’s execution in 1586 reveal about the harsh limits of Elizabeth I’s \"Middle Way\"?",
+          "model_answer": "It shows that once Elizabeth’s government treated Catholic priests as treasonous threats, ordinary citizens who sheltered them faced brutal state violence rather than gentle compromise. Her refusal to plead also reveals extraordinary courage by an ordinary woman protecting her family.",
+          "context": "Margaret Clitherow, a married butcher’s wife in York, hid Catholic priests in her home in defiance of Elizabeth I’s laws. Arrested in 1586, she refused to plead guilty or not guilty so her children and servants would not be forced to testify against her—triggering the harsh penalty of pressing to death.",
           "teacher_notes": {
-            "hinge_question": "Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
-            "source_context": "Elizabeth used royal progresses and accessible ceremonies to win public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?"
+            "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records. **Class Discussion:** Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?",
+            "hinge_question": "Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?"
           },
-          "source_context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
+          "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records.",
+          "content": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
+          "text": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
+          "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain)."
         },
         {
           "id": "monarchy_religion_power_l2_src_b",
@@ -2863,7 +2869,7 @@
       "teacher_notes": {
         "primer": "This enquiry analyses Elizabeth I’s pragmatic statecraft in surviving the \"Tudor Rollercoaster.\" Students must understand the mechanics of the 1559 Religious Settlement (the Via Media), how legislative compromise defused immediate civil rebellion, and how external Catholic hostility (the 1570 Papal Bull, Mary Queen of Scots, and Spanish espionage) forged a fiercely unified Protestant national identity.",
         "source_context": {
-          "Source A": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
+          "Source A": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records. **Class Discussion:** Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?",
           "Source B": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media). **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
           "Source C": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
           "Source D": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
@@ -4595,43 +4601,45 @@
           "source": {
             "id": "monarchy_religion_power_l3_src_e",
             "letter": "E",
-            "type": "visual",
-            "src": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
-            "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
-            "title": "Source E (Providential Propaganda): Naval Reward Medal of Queen Elizabeth I: 'God Blew and They Were Scattered' (1588)",
-            "caption": "Silver victory medal (British Museum) struck to reward English naval officers, bearing the Latin inscription 'Flavit Jehovah et dissipati sunt' (God blew and they were scattered).",
-            "author": "Royal Mint under Queen Elizabeth I",
-            "date": "Autumn 1588",
-            "question_badge": "PROVIDENTIAL PROPAGANDA & DIVINE FAVOUR",
-            "question": "How does the victory medal in Source E use weather and providential theology to cement the English Protestant national myth?",
-            "model_answer": "The medal attributes the Armada's destruction directly to God's Protestant wind, which blew the battered Spanish ships into the North Sea and around the dangerous rocky coasts of Scotland and Ireland. It promoted the belief that England was God's chosen Protestant nation protected by divine intervention.",
-            "context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores.",
+            "type": "written",
+            "title": "Source E (Naval Dispatch): Lord Howard of Effingham on Starving English Sailors (10 August 1588)",
+            "caption": "Urgent letter from England’s Lord High Admiral Charles Howard to Lord Burghley just days after defeating the Spanish Armada, reporting unpaid English sailors dying of typhus and hunger in Margate.",
+            "author": "Lord Howard of Effingham (Lord High Admiral)",
+            "date": "10 August 1588",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Lord Howard’s letter challenge the glorious image of the 1588 Armada victory promoted by royal portraits and medals?",
+            "model_answer": "While royal propaganda celebrated a spotless triumph blessed by God, Howard reveals that thousands of brave ordinary sailors were left unpaid, homeless, and dying of disease in barns and streets at Margate. It exposes the grim human cost behind Elizabethan glory.",
+            "context": "Days after the famous victory at Gravelines, Queen Elizabeth’s government refused to pay off the ordinary sailors promptly in order to save money. Trapped on foul ships or turned ashore without wages, thousands of victorious English seamen died of typhus and dysentery.",
             "teacher_notes": {
-              "hinge_question": "Did England win because of naval superior gunnery or because of North Atlantic gale force winds?",
-              "source_context": "Struck in 1588, this medal proclaimed that God intervened to scatter the Spanish Armada. **Hinge Question:** Did England win because of naval superior gunnery or because of North Atlantic gale force winds?"
+              "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet. **Class Discussion:** Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?",
+              "hinge_question": "Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?"
             },
-            "source_context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores."
+            "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet.",
+            "content": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+            "text": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+            "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l3_src_e",
               "letter": "E",
-              "type": "visual",
-              "src": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
-              "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
-              "title": "Source E (Providential Propaganda): Naval Reward Medal of Queen Elizabeth I: 'God Blew and They Were Scattered' (1588)",
-              "caption": "Silver victory medal (British Museum) struck to reward English naval officers, bearing the Latin inscription 'Flavit Jehovah et dissipati sunt' (God blew and they were scattered).",
-              "author": "Royal Mint under Queen Elizabeth I",
-              "date": "Autumn 1588",
-              "question_badge": "PROVIDENTIAL PROPAGANDA & DIVINE FAVOUR",
-              "question": "How does the victory medal in Source E use weather and providential theology to cement the English Protestant national myth?",
-              "model_answer": "The medal attributes the Armada's destruction directly to God's Protestant wind, which blew the battered Spanish ships into the North Sea and around the dangerous rocky coasts of Scotland and Ireland. It promoted the belief that England was God's chosen Protestant nation protected by divine intervention.",
-              "context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores.",
+              "type": "written",
+              "title": "Source E (Naval Dispatch): Lord Howard of Effingham on Starving English Sailors (10 August 1588)",
+              "caption": "Urgent letter from England’s Lord High Admiral Charles Howard to Lord Burghley just days after defeating the Spanish Armada, reporting unpaid English sailors dying of typhus and hunger in Margate.",
+              "author": "Lord Howard of Effingham (Lord High Admiral)",
+              "date": "10 August 1588",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Lord Howard’s letter challenge the glorious image of the 1588 Armada victory promoted by royal portraits and medals?",
+              "model_answer": "While royal propaganda celebrated a spotless triumph blessed by God, Howard reveals that thousands of brave ordinary sailors were left unpaid, homeless, and dying of disease in barns and streets at Margate. It exposes the grim human cost behind Elizabethan glory.",
+              "context": "Days after the famous victory at Gravelines, Queen Elizabeth’s government refused to pay off the ordinary sailors promptly in order to save money. Trapped on foul ships or turned ashore without wages, thousands of victorious English seamen died of typhus and dysentery.",
               "teacher_notes": {
-                "hinge_question": "Did England win because of naval superior gunnery or because of North Atlantic gale force winds?",
-                "source_context": "Struck in 1588, this medal proclaimed that God intervened to scatter the Spanish Armada. **Hinge Question:** Did England win because of naval superior gunnery or because of North Atlantic gale force winds?"
+                "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet. **Class Discussion:** Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?",
+                "hinge_question": "Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?"
               },
-              "source_context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores."
+              "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet.",
+              "content": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+              "text": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+              "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> On 8 August 1588, English warships attacked the scattered Spaniards at the Battle of Gravelines, blasting wooden <strong>galleon</strong> hulls at close range. Strong winds blew the seasick Duke of Medina Sidonia northward into the North Sea. With the Channel blocked, Spanish captains had to circumnavigate Scotland and Ireland to reach home.</p><p class=\"prose-p\">Fierce Atlantic storms smashed dozens of leaking ships against rocky Irish and Scottish cliffs. Only sixty-seven damaged vessels limped back to Spain. Joyful Elizabeth struck a medal reading \"God blew and they were scattered\", celebrating Protestant England’s survival.</p>",
@@ -4728,22 +4736,23 @@
         {
           "id": "monarchy_religion_power_l3_src_e",
           "letter": "E",
-          "type": "visual",
-          "src": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
-          "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
-          "title": "Source E (Providential Propaganda): Naval Reward Medal of Queen Elizabeth I: 'God Blew and They Were Scattered' (1588)",
-          "caption": "Silver victory medal (British Museum) struck to reward English naval officers, bearing the Latin inscription 'Flavit Jehovah et dissipati sunt' (God blew and they were scattered).",
-          "author": "Royal Mint under Queen Elizabeth I",
-          "date": "Autumn 1588",
-          "question_badge": "PROVIDENTIAL PROPAGANDA & DIVINE FAVOUR",
-          "question": "How does the victory medal in Source E use weather and providential theology to cement the English Protestant national myth?",
-          "model_answer": "The medal attributes the Armada's destruction directly to God's Protestant wind, which blew the battered Spanish ships into the North Sea and around the dangerous rocky coasts of Scotland and Ireland. It promoted the belief that England was God's chosen Protestant nation protected by divine intervention.",
-          "context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores.",
+          "type": "written",
+          "title": "Source E (Naval Dispatch): Lord Howard of Effingham on Starving English Sailors (10 August 1588)",
+          "caption": "Urgent letter from England’s Lord High Admiral Charles Howard to Lord Burghley just days after defeating the Spanish Armada, reporting unpaid English sailors dying of typhus and hunger in Margate.",
+          "author": "Lord Howard of Effingham (Lord High Admiral)",
+          "date": "10 August 1588",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Lord Howard’s letter challenge the glorious image of the 1588 Armada victory promoted by royal portraits and medals?",
+          "model_answer": "While royal propaganda celebrated a spotless triumph blessed by God, Howard reveals that thousands of brave ordinary sailors were left unpaid, homeless, and dying of disease in barns and streets at Margate. It exposes the grim human cost behind Elizabethan glory.",
+          "context": "Days after the famous victory at Gravelines, Queen Elizabeth’s government refused to pay off the ordinary sailors promptly in order to save money. Trapped on foul ships or turned ashore without wages, thousands of victorious English seamen died of typhus and dysentery.",
           "teacher_notes": {
-            "hinge_question": "Did England win because of naval superior gunnery or because of North Atlantic gale force winds?",
-            "source_context": "Struck in 1588, this medal proclaimed that God intervened to scatter the Spanish Armada. **Hinge Question:** Did England win because of naval superior gunnery or because of North Atlantic gale force winds?"
+            "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet. **Class Discussion:** Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?",
+            "hinge_question": "Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?"
           },
-          "source_context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores."
+          "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet.",
+          "content": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+          "text": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+          "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain)."
         }
       ],
       "teacher_notes": {
@@ -4753,7 +4762,7 @@
           "Source B": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588. **Hinge Question:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
           "Source C": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery. **Hinge Question:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
           "Source D": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters. **Hinge Question:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
-          "Source E": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores. **Hinge Question:** Did England win because of naval superior gunnery or because of North Atlantic gale force winds?"
+          "Source E": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet. **Class Discussion:** Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?"
         },
         "objectives": [
           {
@@ -6163,45 +6172,45 @@
           "source": {
             "id": "monarchy_religion_power_l4_src_a",
             "letter": "A",
-            "type": "visual",
-            "src": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
-            "image": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
-            "title": "Source A (Divine Monarchy): King Charles I in Three Positions (Sir Anthony van Dyck, 1635–1636)",
-            "caption": "Triple oil portrait Charles I in Three Positions painted by Sir Anthony van Dyck (1635–1636, Royal Collection Trust RCIN 404420) as a sculptor's model for Gian Lorenzo Bernini in Rome, capturing Charles I's serene conviction in his sacred Divine Right majesty.",
-            "author": "Sir Anthony van Dyck",
-            "date": "1635–1636",
-            "question_badge": "DIVINE RIGHT OF KINGS & PERSONAL RULE",
-            "question": "How does Van Dyck's triple portrait encapsulate Charles I's unbending belief in his divine prerogative?",
-            "model_answer": "Van Dyck paints Charles with refined melancholic poise, wearing rich silk and the blue sash of the Garter. The three serene profiles convey an unapproachable monarch who believed he was accountable to God alone, viewing parliamentary criticism as insolent treason.",
-            "context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
+            "type": "written",
+            "title": "Source A (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+            "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
+            "author": "Colonel Thomas Rainsborough (Putney Debates)",
+            "date": "29 October 1647",
+            "question_badge": "Source Inference",
+            "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
+            "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
+            "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
             "teacher_notes": {
-              "hinge_question": "Can an absolutist king rule indefinitely without parliamentary taxation?",
-              "source_context": "Van Dyck's portrait captured Charles I's divine right ideology during his 11-year Personal Rule. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?"
+              "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
+              "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
             },
-            "source_context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
-            "image_alt": "1635–1636 oil painting Charles I in Three Positions by Sir Anthony van Dyck (Royal Collection RCIN 404420), depicting King Charles I in left profile, full-face, and right three-quarter view wearing silk doublets, lace collars, and the blue Garter ribbon."
+            "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
+            "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+            "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+            "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l4_src_a",
               "letter": "A",
-              "type": "visual",
-              "src": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
-              "image": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
-              "title": "Source A (Divine Monarchy): King Charles I in Three Positions (Sir Anthony van Dyck, 1635–1636)",
-              "caption": "Triple oil portrait Charles I in Three Positions painted by Sir Anthony van Dyck (1635–1636, Royal Collection Trust RCIN 404420) as a sculptor's model for Gian Lorenzo Bernini in Rome, capturing Charles I's serene conviction in his sacred Divine Right majesty.",
-              "author": "Sir Anthony van Dyck",
-              "date": "1635–1636",
-              "question_badge": "DIVINE RIGHT OF KINGS & PERSONAL RULE",
-              "question": "How does Van Dyck's triple portrait encapsulate Charles I's unbending belief in his divine prerogative?",
-              "model_answer": "Van Dyck paints Charles with refined melancholic poise, wearing rich silk and the blue sash of the Garter. The three serene profiles convey an unapproachable monarch who believed he was accountable to God alone, viewing parliamentary criticism as insolent treason.",
-              "context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
+              "type": "written",
+              "title": "Source A (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+              "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
+              "author": "Colonel Thomas Rainsborough (Putney Debates)",
+              "date": "29 October 1647",
+              "question_badge": "Source Inference",
+              "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
+              "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
+              "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
               "teacher_notes": {
-                "hinge_question": "Can an absolutist king rule indefinitely without parliamentary taxation?",
-                "source_context": "Van Dyck's portrait captured Charles I's divine right ideology during his 11-year Personal Rule. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?"
+                "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
+                "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
               },
-              "source_context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
-              "image_alt": "1635–1636 oil painting Charles I in Three Positions by Sir Anthony van Dyck (Royal Collection RCIN 404420), depicting King Charles I in left profile, full-face, and right three-quarter view wearing silk doublets, lace collars, and the blue Garter ribbon."
+              "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
+              "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+              "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+              "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowned in 1625, Stuart monarch King Charles I believed firmly in the <strong>Divine Right of Kings</strong>. He insisted that kings were appointed directly by God and could not be questioned by Parliament. In 1629, after MPs challenged his taxes, Charles dismissed Parliament and began eleven years of <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise money without MPs, Charles forced inland towns to pay <strong>Ship Money</strong>, an ancient coastal naval tax. In 1637, wealthy MP John Hampden refused to pay this inland demand. His narrow court defeat stirred angry tax protests across England.</p>",
@@ -6273,43 +6282,45 @@
           "source": {
             "id": "monarchy_religion_power_l4_src_c",
             "letter": "C",
-            "type": "visual",
-            "src": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-            "image": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-            "title": "Source C (New Model Army Tactics): The Battle of Naseby (Edward Radclyffe, 14 June 1645)",
-            "caption": "Tactical battlefield panorama (National Army Museum) showing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army crushing the Royalist army in Northamptonshire.",
-            "author": "Edward Radclyffe / Contemporary Engraver",
-            "date": "14 June 1645",
-            "question_badge": "MILITARY REVOLUTION & THE NEW MODEL ARMY",
-            "question": "What does the Battle of Naseby in Source C reveal about why Parliament won the English Civil War?",
-            "model_answer": "Naseby demonstrated the decisive superiority of the New Model Army. Unlike regional militia, Fairfax and Cromwell commanded a disciplined, religiously committed professional force whose cavalry did not loot when victorious, but regrouped to crush the Royalist infantry in the flank.",
-            "context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops.",
+            "type": "written",
+            "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+            "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
+            "author": "Leveller Women Petitioners of London",
+            "date": "May 1649",
+            "question_badge": "Perspective & Voice",
+            "question": "How did Leveller women use the upheaval of 1649 to claim equal political rights with men?",
+            "model_answer": "They argued that because women were created equal in the eyes of God and lived under the same English laws, Parliament had no right to dismiss their petitions or deny them the liberties won in the Petition of Right. It is one of the earliest printed demands for women’s civic equality in British history.",
+            "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
             "teacher_notes": {
-              "hinge_question": "Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?",
-              "source_context": "On 14 June 1645, Cromwell and Fairfax destroyed the Royalist army at Naseby. **Hinge Question:** Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?"
+              "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+              "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
             },
-            "source_context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops."
+            "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+            "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+            "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+            "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l4_src_c",
               "letter": "C",
-              "type": "visual",
-              "src": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-              "image": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-              "title": "Source C (New Model Army Tactics): The Battle of Naseby (Edward Radclyffe, 14 June 1645)",
-              "caption": "Tactical battlefield panorama (National Army Museum) showing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army crushing the Royalist army in Northamptonshire.",
-              "author": "Edward Radclyffe / Contemporary Engraver",
-              "date": "14 June 1645",
-              "question_badge": "MILITARY REVOLUTION & THE NEW MODEL ARMY",
-              "question": "What does the Battle of Naseby in Source C reveal about why Parliament won the English Civil War?",
-              "model_answer": "Naseby demonstrated the decisive superiority of the New Model Army. Unlike regional militia, Fairfax and Cromwell commanded a disciplined, religiously committed professional force whose cavalry did not loot when victorious, but regrouped to crush the Royalist infantry in the flank.",
-              "context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops.",
+              "type": "written",
+              "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+              "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
+              "author": "Leveller Women Petitioners of London",
+              "date": "May 1649",
+              "question_badge": "Perspective & Voice",
+              "question": "How did Leveller women use the upheaval of 1649 to claim equal political rights with men?",
+              "model_answer": "They argued that because women were created equal in the eyes of God and lived under the same English laws, Parliament had no right to dismiss their petitions or deny them the liberties won in the Petition of Right. It is one of the earliest printed demands for women’s civic equality in British history.",
+              "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
               "teacher_notes": {
-                "hinge_question": "Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?",
-                "source_context": "On 14 June 1645, Cromwell and Fairfax destroyed the Royalist army at Naseby. **Hinge Question:** Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?"
+                "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+                "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
               },
-              "source_context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops."
+              "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+              "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+              "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+              "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the <strong>New Model Army</strong>, led by Sir Thomas Fairfax and Cromwell. Its full-time soldiers and officers were promoted purely on merit rather than noble birth.</p><p class=\"prose-p\">That strict discipline proved decisive at the Battle of Naseby in June 1645. Cromwell’s cavalry wheeled round and smashed the king’s main Royalist army. Capturing Charles’s cannons and secret letters destroyed his remaining hopes of battlefield victory.</p>",
@@ -6424,23 +6435,23 @@
         {
           "id": "monarchy_religion_power_l4_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
-          "image": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
-          "title": "Source A (Divine Monarchy): King Charles I in Three Positions (Sir Anthony van Dyck, 1635–1636)",
-          "caption": "Triple oil portrait Charles I in Three Positions painted by Sir Anthony van Dyck (1635–1636, Royal Collection Trust RCIN 404420) as a sculptor's model for Gian Lorenzo Bernini in Rome, capturing Charles I's serene conviction in his sacred Divine Right majesty.",
-          "author": "Sir Anthony van Dyck",
-          "date": "1635–1636",
-          "question_badge": "DIVINE RIGHT OF KINGS & PERSONAL RULE",
-          "question": "How does Van Dyck's triple portrait encapsulate Charles I's unbending belief in his divine prerogative?",
-          "model_answer": "Van Dyck paints Charles with refined melancholic poise, wearing rich silk and the blue sash of the Garter. The three serene profiles convey an unapproachable monarch who believed he was accountable to God alone, viewing parliamentary criticism as insolent treason.",
-          "context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
+          "type": "written",
+          "title": "Source A (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+          "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
+          "author": "Colonel Thomas Rainsborough (Putney Debates)",
+          "date": "29 October 1647",
+          "question_badge": "Source Inference",
+          "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
+          "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
+          "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
           "teacher_notes": {
-            "hinge_question": "Can an absolutist king rule indefinitely without parliamentary taxation?",
-            "source_context": "Van Dyck's portrait captured Charles I's divine right ideology during his 11-year Personal Rule. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?"
+            "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
+            "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
           },
-          "source_context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
-          "image_alt": "1635–1636 oil painting Charles I in Three Positions by Sir Anthony van Dyck (Royal Collection RCIN 404420), depicting King Charles I in left profile, full-face, and right three-quarter view wearing silk doublets, lace collars, and the blue Garter ribbon."
+          "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
+          "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+          "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+          "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain)."
         },
         {
           "id": "monarchy_religion_power_l4_src_b",
@@ -6468,22 +6479,23 @@
         {
           "id": "monarchy_religion_power_l4_src_c",
           "letter": "C",
-          "type": "visual",
-          "src": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-          "image": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-          "title": "Source C (New Model Army Tactics): The Battle of Naseby (Edward Radclyffe, 14 June 1645)",
-          "caption": "Tactical battlefield panorama (National Army Museum) showing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army crushing the Royalist army in Northamptonshire.",
-          "author": "Edward Radclyffe / Contemporary Engraver",
-          "date": "14 June 1645",
-          "question_badge": "MILITARY REVOLUTION & THE NEW MODEL ARMY",
-          "question": "What does the Battle of Naseby in Source C reveal about why Parliament won the English Civil War?",
-          "model_answer": "Naseby demonstrated the decisive superiority of the New Model Army. Unlike regional militia, Fairfax and Cromwell commanded a disciplined, religiously committed professional force whose cavalry did not loot when victorious, but regrouped to crush the Royalist infantry in the flank.",
-          "context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops.",
+          "type": "written",
+          "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+          "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
+          "author": "Leveller Women Petitioners of London",
+          "date": "May 1649",
+          "question_badge": "Perspective & Voice",
+          "question": "How did Leveller women use the upheaval of 1649 to claim equal political rights with men?",
+          "model_answer": "They argued that because women were created equal in the eyes of God and lived under the same English laws, Parliament had no right to dismiss their petitions or deny them the liberties won in the Petition of Right. It is one of the earliest printed demands for women’s civic equality in British history.",
+          "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
           "teacher_notes": {
-            "hinge_question": "Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?",
-            "source_context": "On 14 June 1645, Cromwell and Fairfax destroyed the Royalist army at Naseby. **Hinge Question:** Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?"
+            "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+            "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
           },
-          "source_context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops."
+          "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+          "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+          "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+          "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
         },
         {
           "id": "monarchy_religion_power_l4_src_d",
@@ -6529,9 +6541,9 @@
       "teacher_notes": {
         "primer": "This enquiry examines the constitutional breakdown that culminated in the trial and public execution of Charles I. Students must trace the collision between the Stuart doctrine of the Divine Right of Kings and Parliament’s control over taxation. Emphasise that the regicide in 1649 was not inevitable, but resulted from Charles’s obstinate duplicity, the radicalisation of the New Model Army, and the failure of negotiated compromises.",
         "source_context": {
-          "Source A": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?",
+          "Source A": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
           "Source B": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
-          "Source C": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops. **Hinge Question:** Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?",
+          "Source C": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
           "Source D": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
           "Source E": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
         },
@@ -7947,45 +7959,45 @@
           "source": {
             "id": "monarchy_religion_power_l5_src_b",
             "letter": "B",
-            "type": "visual",
-            "src": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-            "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-            "title": "Source B (Imperial Protestant Identity): The Armada Portrait of Queen Elizabeth I (George Gower, 1588)",
-            "caption": "Monumental Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey / Royal Museums Greenwich ZBA7769), showing Elizabeth resting her hand upon the terrestrial globe beneath an imperial crown while English fireships scatter the wrecked Spanish Armada behind her.",
-            "author": "George Gower",
-            "date": "c. 1588",
-            "question_badge": "SYNOPTIC THEME: NATIONAL PROTESTANT IDENTITY",
-            "question": "How does the Armada Portrait symbolise the transformation of England into an independent, global Protestant maritime power?",
-            "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic supremacy and stood destined for global empire.",
-            "context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
+            "type": "written",
+            "title": "Source B (Constitutional Critique): Mary Astell, Some Reflections upon Marriage (1700 / 1706)",
+            "caption": "Pioneering English writer Mary Astell challenging the 1689 Bill of Rights settlement and John Locke’s ideas of liberty by asking why absolute power was banned for kings yet kept for husbands.",
+            "author": "Mary Astell (English Feminist Philosopher)",
+            "date": "1700 / 1706 Preface",
+            "question_badge": "Author’s Purpose",
+            "question": "How did Mary Astell use the new constitutional arguments of 1689 to expose the unfair treatment of women?",
+            "model_answer": "Astell turned Parliament’s own hatred of \"arbitrary will\" back on male lawmakers, asking why absolute rule was condemned as slavery when a king ruled subjects yet praised as natural when husbands ruled wives. Her critique proves the 1689 settlement left half the population without political freedom.",
+            "context": "After the 1688 Glorious Revolution and 1689 Bill of Rights, English politicians celebrated limiting the King’s \"arbitrary will\" over male citizens. Yet married women still lost control of their property and legal independence to their husbands—a contradiction Mary Astell exposed in razor-sharp prose.",
             "teacher_notes": {
-              "hinge_question": "How did anti-Catholicism become the glue of English national identity under the Tudors?",
-              "source_context": "The 1588 Armada Portrait celebrated England's emergence as an imperial Protestant maritime power. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?"
+              "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\" **Class Discussion:** If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?",
+              "hinge_question": "If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?"
             },
-            "source_context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
-            "image_alt": "c. 1588 Woburn Abbey Armada Portrait of Queen Elizabeth I in pearl-studded black and gold gown with her right hand resting on the Americas upon a terrestrial globe, flanked by the imperial crown and twin seascapes of English fireships and wrecked Spanish Armada galleons."
+            "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\"",
+            "content": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
+            "text": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
+            "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain)."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l5_src_b",
               "letter": "B",
-              "type": "visual",
-              "src": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-              "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-              "title": "Source B (Imperial Protestant Identity): The Armada Portrait of Queen Elizabeth I (George Gower, 1588)",
-              "caption": "Monumental Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey / Royal Museums Greenwich ZBA7769), showing Elizabeth resting her hand upon the terrestrial globe beneath an imperial crown while English fireships scatter the wrecked Spanish Armada behind her.",
-              "author": "George Gower",
-              "date": "c. 1588",
-              "question_badge": "SYNOPTIC THEME: NATIONAL PROTESTANT IDENTITY",
-              "question": "How does the Armada Portrait symbolise the transformation of England into an independent, global Protestant maritime power?",
-              "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic supremacy and stood destined for global empire.",
-              "context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
+              "type": "written",
+              "title": "Source B (Constitutional Critique): Mary Astell, Some Reflections upon Marriage (1700 / 1706)",
+              "caption": "Pioneering English writer Mary Astell challenging the 1689 Bill of Rights settlement and John Locke’s ideas of liberty by asking why absolute power was banned for kings yet kept for husbands.",
+              "author": "Mary Astell (English Feminist Philosopher)",
+              "date": "1700 / 1706 Preface",
+              "question_badge": "Author’s Purpose",
+              "question": "How did Mary Astell use the new constitutional arguments of 1689 to expose the unfair treatment of women?",
+              "model_answer": "Astell turned Parliament’s own hatred of \"arbitrary will\" back on male lawmakers, asking why absolute rule was condemned as slavery when a king ruled subjects yet praised as natural when husbands ruled wives. Her critique proves the 1689 settlement left half the population without political freedom.",
+              "context": "After the 1688 Glorious Revolution and 1689 Bill of Rights, English politicians celebrated limiting the King’s \"arbitrary will\" over male citizens. Yet married women still lost control of their property and legal independence to their husbands—a contradiction Mary Astell exposed in razor-sharp prose.",
               "teacher_notes": {
-                "hinge_question": "How did anti-Catholicism become the glue of English national identity under the Tudors?",
-                "source_context": "The 1588 Armada Portrait celebrated England's emergence as an imperial Protestant maritime power. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?"
+                "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\" **Class Discussion:** If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?",
+                "hinge_question": "If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?"
               },
-              "source_context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
-              "image_alt": "c. 1588 Woburn Abbey Armada Portrait of Queen Elizabeth I in pearl-studded black and gold gown with her right hand resting on the Americas upon a terrestrial globe, flanked by the imperial crown and twin seascapes of English fireships and wrecked Spanish Armada galleons."
+              "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\"",
+              "content": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
+              "text": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
+              "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under Elizabeth I, shared lawmaking through the <strong>King-in-Parliament</strong>—monarch, Lords, and Commons acting together—grew stronger still. Her 1559 Elizabethan Religious Settlement created a moderate Protestant national church without harsh religious inquisitions. Elizabeth asked her subjects for outward <strong>conformity</strong> rather than fanatical zeal.</p><p class=\"prose-p\">Modest Sunday fines penalised stubborn Catholic recusants while keeping domestic peace across the parishes. Defeating the 1588 Armada convinced generations of English citizens that God protected their island. Together, Protestantism and parliamentary partnership formed the proud core of English identity.</p>",
@@ -8316,23 +8328,23 @@
         {
           "id": "monarchy_religion_power_l5_src_b",
           "letter": "B",
-          "type": "visual",
-          "src": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-          "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-          "title": "Source B (Imperial Protestant Identity): The Armada Portrait of Queen Elizabeth I (George Gower, 1588)",
-          "caption": "Monumental Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey / Royal Museums Greenwich ZBA7769), showing Elizabeth resting her hand upon the terrestrial globe beneath an imperial crown while English fireships scatter the wrecked Spanish Armada behind her.",
-          "author": "George Gower",
-          "date": "c. 1588",
-          "question_badge": "SYNOPTIC THEME: NATIONAL PROTESTANT IDENTITY",
-          "question": "How does the Armada Portrait symbolise the transformation of England into an independent, global Protestant maritime power?",
-          "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic supremacy and stood destined for global empire.",
-          "context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
+          "type": "written",
+          "title": "Source B (Constitutional Critique): Mary Astell, Some Reflections upon Marriage (1700 / 1706)",
+          "caption": "Pioneering English writer Mary Astell challenging the 1689 Bill of Rights settlement and John Locke’s ideas of liberty by asking why absolute power was banned for kings yet kept for husbands.",
+          "author": "Mary Astell (English Feminist Philosopher)",
+          "date": "1700 / 1706 Preface",
+          "question_badge": "Author’s Purpose",
+          "question": "How did Mary Astell use the new constitutional arguments of 1689 to expose the unfair treatment of women?",
+          "model_answer": "Astell turned Parliament’s own hatred of \"arbitrary will\" back on male lawmakers, asking why absolute rule was condemned as slavery when a king ruled subjects yet praised as natural when husbands ruled wives. Her critique proves the 1689 settlement left half the population without political freedom.",
+          "context": "After the 1688 Glorious Revolution and 1689 Bill of Rights, English politicians celebrated limiting the King’s \"arbitrary will\" over male citizens. Yet married women still lost control of their property and legal independence to their husbands—a contradiction Mary Astell exposed in razor-sharp prose.",
           "teacher_notes": {
-            "hinge_question": "How did anti-Catholicism become the glue of English national identity under the Tudors?",
-            "source_context": "The 1588 Armada Portrait celebrated England's emergence as an imperial Protestant maritime power. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?"
+            "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\" **Class Discussion:** If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?",
+            "hinge_question": "If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?"
           },
-          "source_context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
-          "image_alt": "c. 1588 Woburn Abbey Armada Portrait of Queen Elizabeth I in pearl-studded black and gold gown with her right hand resting on the Americas upon a terrestrial globe, flanked by the imperial crown and twin seascapes of English fireships and wrecked Spanish Armada galleons."
+          "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\"",
+          "content": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
+          "text": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
+          "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain)."
         },
         {
           "id": "monarchy_religion_power_l5_src_c",
@@ -8402,7 +8414,7 @@
         "primer": "This synoptic capstone enquiry brings together the entire 170-year arc from 1517 to 1689. Students must evaluate the changing balance of power across three distinct institutions: the Crown (monarchy), the Church (papal authority vs national church), and Parliament (from tax-granting assembly to supreme law-maker). Push pupils to weigh which turning point was most transformative: Henry VIII’s Break with Rome (1534), the Regicide of Charles I (1649), or the Bill of Rights (1689).",
         "source_context": {
           "Source A": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
-          "Source B": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?",
+          "Source B": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\" **Class Discussion:** If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?",
           "Source C": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
           "Source D": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
           "Source E": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy. **Hinge Question:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"

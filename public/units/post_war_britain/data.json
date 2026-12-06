@@ -590,44 +590,44 @@
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Satirical Print): Arthur Wallis Mills, \"The Suffragette That Knew Jiu-Jitsu\" (Punch, 1910)",
-              "src": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-              "image": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-              "caption": "Satirical cartoon from Punch magazine (July 1910) showing a female suffragette using martial arts techniques against an intimidated London police constable.",
-              "citation": "Punch Magazine Archive, 6 July 1910.",
-              "question_badge": "Source Evaluation",
-              "model_answer": "The cartoonist mocks both the suffragettes as aggressive and unfeminine fighters, while simultaneously ridiculing the helpless police officer, reflecting middle-class amusement and unease at female militancy.",
-              "source_context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest.",
+              "title": "Source D (Court Statement): Princess Sophia Duleep Singh on Women’s Tax Resistance (30 December 1913)",
+              "caption": "Statement by British-Indian suffragette Princess Sophia Duleep Singh—daughter of the last Maharaja of the Sikh Empire—in court after refusing to pay taxes without the right to vote (December 1913).",
+              "citation": "The Times (London), 30 December 1913; transcribed via Spartacus Educational (Public Domain, pre-1928 report; speaker died 1948).",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "She pointed out the hypocrisy of a state that denied women legal citizenship and the right to vote while still demanding their money in taxes. By refusing to pay until women were enfranchised, she turned the government’s own laws into a peaceful protest tool.",
+              "source_context": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League.",
               "teacher_notes": {
-                "source_context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest. **Hinge Question:** Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?",
-                "hinge_question": "Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?"
+                "source_context": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League. **Class Discussion:** Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?",
+                "hinge_question": "Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?"
               },
               "id": "pwb_l1_src_d",
-              "type": "visual",
-              "context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest.",
-              "image_alt": "Arthur Wallis Mills 1910 Punch cartoon titled THE SUFFRAGETTE THAT KNEW JIU-JITSU showing one slender suffragette standing calmly beside a VOTES FOR WOMEN placard while cowering policemen huddle back and two officers hang over park railings",
-              "question": "What attitude towards the suffragette movement does the cartoonist in Punch express?"
+              "type": "written",
+              "context": "Princess Sophia Duleep Singh, goddaughter of Queen Victoria and daughter of exiled Punjabi ruler Maharaja Duleep Singh, was a prominent member of both the WSPU and the Women’s Tax Resistance League. Bailiffs repeatedly auctioned her belongings when she refused to pay taxes under the slogan \"No Vote, No Tax\".",
+              "question": "Why did Princess Sophia Duleep Singh argue that it was unjust for the British government to force her to pay taxes?",
+              "text": "“When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_1_sD.mp3",
+              "studio_voice_label": "Princess Sophia Duleep Singh on…"
             }
           ],
           "source": {
             "letter": "D",
-            "title": "Source D (Satirical Print): Arthur Wallis Mills, \"The Suffragette That Knew Jiu-Jitsu\" (Punch, 1910)",
-            "src": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-            "image": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-            "caption": "Satirical cartoon from Punch magazine (July 1910) showing a female suffragette using martial arts techniques against an intimidated London police constable.",
-            "citation": "Punch Magazine Archive, 6 July 1910.",
-            "question_badge": "Source Evaluation",
-            "model_answer": "The cartoonist mocks both the suffragettes as aggressive and unfeminine fighters, while simultaneously ridiculing the helpless police officer, reflecting middle-class amusement and unease at female militancy.",
-            "source_context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest.",
+            "title": "Source D (Court Statement): Princess Sophia Duleep Singh on Women’s Tax Resistance (30 December 1913)",
+            "caption": "Statement by British-Indian suffragette Princess Sophia Duleep Singh—daughter of the last Maharaja of the Sikh Empire—in court after refusing to pay taxes without the right to vote (December 1913).",
+            "citation": "The Times (London), 30 December 1913; transcribed via Spartacus Educational (Public Domain, pre-1928 report; speaker died 1948).",
+            "question_badge": "Author’s Purpose",
+            "model_answer": "She pointed out the hypocrisy of a state that denied women legal citizenship and the right to vote while still demanding their money in taxes. By refusing to pay until women were enfranchised, she turned the government’s own laws into a peaceful protest tool.",
+            "source_context": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League.",
             "teacher_notes": {
-              "source_context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest. **Hinge Question:** Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?",
-              "hinge_question": "Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?"
+              "source_context": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League. **Class Discussion:** Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?",
+              "hinge_question": "Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?"
             },
             "id": "pwb_l1_src_d",
-            "type": "visual",
-            "context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest.",
-            "image_alt": "Arthur Wallis Mills 1910 Punch cartoon titled THE SUFFRAGETTE THAT KNEW JIU-JITSU showing one slender suffragette standing calmly beside a VOTES FOR WOMEN placard while cowering policemen huddle back and two officers hang over park railings",
-            "question": "What attitude towards the suffragette movement does the cartoonist in Punch express?"
+            "type": "written",
+            "context": "Princess Sophia Duleep Singh, goddaughter of Queen Victoria and daughter of exiled Punjabi ruler Maharaja Duleep Singh, was a prominent member of both the WSPU and the Women’s Tax Resistance League. Bailiffs repeatedly auctioned her belongings when she refused to pay taxes under the slogan \"No Vote, No Tax\".",
+            "question": "Why did Princess Sophia Duleep Singh argue that it was unjust for the British government to force her to pay taxes?",
+            "text": "“When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_1_sD.mp3",
+            "studio_voice_label": "Princess Sophia Duleep Singh on…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Behind closed shutters in a London gym, martial arts instructor Edith Garrud taught Suffragettes how to throw heavy policemen over their shoulders. As Cat and Mouse arrests increased, the WSPU formed a thirty-woman unit called The Bodyguard. Trained in Japanese jiu-jitsu self-defence, members shielded Emmeline Pankhurst from police raids.</p><p class=\"prose-p\">Hiding wooden clubs beneath long Edwardian skirts, bodyguards repeatedly helped fugitive speakers escape packed halls. Militant protest reached a tragic peak in June 1913 at the Epsom Derby racecourse. Suffragette Emily Wilding Davison stepped onto the turf in front of King George V’s racehorse and died four days later.</p>",
           "image": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
@@ -754,23 +754,23 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Satirical Print): Arthur Wallis Mills, \"The Suffragette That Knew Jiu-Jitsu\" (Punch, 1910)",
-          "src": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-          "image": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-          "caption": "Satirical cartoon from Punch magazine (July 1910) showing a female suffragette using martial arts techniques against an intimidated London police constable.",
-          "citation": "Punch Magazine Archive, 6 July 1910.",
-          "question_badge": "Source Evaluation",
-          "model_answer": "The cartoonist mocks both the suffragettes as aggressive and unfeminine fighters, while simultaneously ridiculing the helpless police officer, reflecting middle-class amusement and unease at female militancy.",
-          "source_context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest.",
+          "title": "Source D (Court Statement): Princess Sophia Duleep Singh on Women’s Tax Resistance (30 December 1913)",
+          "caption": "Statement by British-Indian suffragette Princess Sophia Duleep Singh—daughter of the last Maharaja of the Sikh Empire—in court after refusing to pay taxes without the right to vote (December 1913).",
+          "citation": "The Times (London), 30 December 1913; transcribed via Spartacus Educational (Public Domain, pre-1928 report; speaker died 1948).",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "She pointed out the hypocrisy of a state that denied women legal citizenship and the right to vote while still demanding their money in taxes. By refusing to pay until women were enfranchised, she turned the government’s own laws into a peaceful protest tool.",
+          "source_context": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League.",
           "teacher_notes": {
-            "source_context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest. **Hinge Question:** Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?",
-            "hinge_question": "Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?"
+            "source_context": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League. **Class Discussion:** Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?",
+            "hinge_question": "Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?"
           },
           "id": "pwb_l1_src_d",
-          "type": "visual",
-          "context": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest.",
-          "image_alt": "Arthur Wallis Mills 1910 Punch cartoon titled THE SUFFRAGETTE THAT KNEW JIU-JITSU showing one slender suffragette standing calmly beside a VOTES FOR WOMEN placard while cowering policemen huddle back and two officers hang over park railings",
-          "question": "What attitude towards the suffragette movement does the cartoonist in Punch express?"
+          "type": "written",
+          "context": "Princess Sophia Duleep Singh, goddaughter of Queen Victoria and daughter of exiled Punjabi ruler Maharaja Duleep Singh, was a prominent member of both the WSPU and the Women’s Tax Resistance League. Bailiffs repeatedly auctioned her belongings when she refused to pay taxes under the slogan \"No Vote, No Tax\".",
+          "question": "Why did Princess Sophia Duleep Singh argue that it was unjust for the British government to force her to pay taxes?",
+          "text": "“When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_1_sD.mp3",
+          "studio_voice_label": "Princess Sophia Duleep Singh on…"
         },
         {
           "letter": "E",
@@ -839,7 +839,7 @@
           "Source A": "Reflections written by NUWSS leader Millicent Fawcett following the passage of the Representation of the People Act in February 1918. **Hinge Question:** Why did Fawcett emphasise women's wartime industrial sacrifice rather than pre-war campaigning when explaining their victory in 1918?",
           "Source B": "Photograph of WSPU leader Emmeline Pankhurst being carried off by police officers outside Buckingham Palace while attempting to deliver a petition on 21 May 1914. **Hinge Question:** Does this photographic evidence demonstrate Suffragette heroism or provide evidence of lawless disorder that alienated moderate public opinion?",
           "Source C": "Physical silver medal awarded by Emmeline Pankhurst to Helen MacRae following force-feeding at Holloway Prison in March 1912. **Hinge Question:** How does this medal prove that the Suffragettes viewed themselves not as criminals, but as political soldiers waging a war for democratic rights?",
-          "Source D": "Contemporary cartoon published in Punch in 1910 reflecting reports that Suffragettes were receiving self-defence training in jiu-jitsu from Edith Garrud to resist police arrest. **Hinge Question:** Does this cartoon suggest that militant Suffragettes were viewed by the British establishment as a dangerous threat or a ridiculous spectacle?",
+          "Source D": "Including Princess Sophia Duleep Singh highlights both the diversity of Britain’s suffrage campaign and the creative financial civil disobedience of the Women’s Tax Resistance League. **Class Discussion:** Why was \"No Vote, No Tax\" an effective protest tactic alongside—or instead of—violent militancy?",
           "Source E": "Passed in February 1918, this landmark legislation extended the parliamentary franchise to 8.4 million women over the age of thirty who met property qualifications, while granting universal suffrage to all men aged twenty-one and older. **Hinge Question:** Why did Parliament choose to enfranchise only older, property-owning women in 1918 rather than granting equal voting rights to all adult women?"
         },
         "delivery_plan": {
@@ -2213,22 +2213,21 @@
               "letter": "A",
               "id": "pwb_l2_src_a",
               "type": "written",
-              "title": "Source A (Government Appeal): Ministry of Health Circular on Operation Pied Piper & Shared Wartime Sacrifice (1940)",
-              "context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children.",
-              "text": "“The evacuation scheme has brought together sections of the community that had never previously known one another. Householders in rural districts have seen for themselves the devastating effects of urban poverty, bad housing, and preventable disease upon our children. This experience has deepened the nationwide conviction that when victory is won, there can be no return to the neglected social conditions of the 1930s. The community as a whole must take collective responsibility for the health and welfare of every citizen.”",
-              "caption": "Source A: Ministry of Health memorandum on the social impact of wartime evacuation and the public demand for postwar healthcare reform (1940).",
-              "question_badge": "Social Impact of War",
-              "question": "Why did the experience of wartime evacuation convince British people that postwar social reform was essential?",
-              "model_answer": "Evacuation exposed rural families to the severe poverty and poor health of city children, convincing the public that the government had to guarantee healthcare and welfare for all citizens after the war.",
-              "source_context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children.",
+              "title": "Source A (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
+              "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
+              "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
+              "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
+              "question_badge": "Perspective & Voice",
+              "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
+              "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
+              "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
               "teacher_notes": {
-                "source_context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children. **Hinge Question:** How did the shared suffering of total war create the political consensus needed to build a universal welfare state?",
-                "hinge_question": "How did the shared suffering of total war create the political consensus needed to build a universal welfare state?"
+                "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+                "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
               },
-              "src": "",
-              "image": "",
+              "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
               "studio_audio": "/audio/sources/post_war_britain/lesson_2_sA.mp3",
-              "studio_voice_label": "Ministry of Health Circular on O…"
+              "studio_voice_label": "Vernesta Camilla Cyril OBE"
             }
           ],
           "image": "/images/post_war_britain/pwb_l2_b0_evacuees_devon_1941_d3106.jpg",
@@ -2238,22 +2237,21 @@
             "letter": "A",
             "id": "pwb_l2_src_a",
             "type": "written",
-            "title": "Source A (Government Appeal): Ministry of Health Circular on Operation Pied Piper & Shared Wartime Sacrifice (1940)",
-            "context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children.",
-            "text": "“The evacuation scheme has brought together sections of the community that had never previously known one another. Householders in rural districts have seen for themselves the devastating effects of urban poverty, bad housing, and preventable disease upon our children. This experience has deepened the nationwide conviction that when victory is won, there can be no return to the neglected social conditions of the 1930s. The community as a whole must take collective responsibility for the health and welfare of every citizen.”",
-            "caption": "Source A: Ministry of Health memorandum on the social impact of wartime evacuation and the public demand for postwar healthcare reform (1940).",
-            "question_badge": "Social Impact of War",
-            "question": "Why did the experience of wartime evacuation convince British people that postwar social reform was essential?",
-            "model_answer": "Evacuation exposed rural families to the severe poverty and poor health of city children, convincing the public that the government had to guarantee healthcare and welfare for all citizens after the war.",
-            "source_context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children.",
+            "title": "Source A (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
+            "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
+            "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
+            "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
+            "question_badge": "Perspective & Voice",
+            "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
+            "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
+            "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
             "teacher_notes": {
-              "source_context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children. **Hinge Question:** How did the shared suffering of total war create the political consensus needed to build a universal welfare state?",
-              "hinge_question": "How did the shared suffering of total war create the political consensus needed to build a universal welfare state?"
+              "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+              "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
             },
-            "src": "",
-            "image": "",
+            "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
             "studio_audio": "/audio/sources/post_war_britain/lesson_2_sA.mp3",
-            "studio_voice_label": "Ministry of Health Circular on O…"
+            "studio_voice_label": "Vernesta Camilla Cyril OBE"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On busy railway platforms in September 1939, city schoolchildren wore cardboard name tags and carried gas-mask boxes during Operation Pied Piper. Moving 1.5 million mothers and children into country villages shocked wealthy rural host families. Many saw inner-city poverty, including rickets, lice, and malnutrition, up close for the first time.</p><p class=\"prose-p\">Back in bombed cities, nightly German air raids during the Blitz, ARP warden duties, and fair food rationing brought rich and poor neighbours together. Sharing air-raid shelters and ration queues created strong cross-class solidarity. Millions resolved that peacetime Britain must never slide back into pre-war poverty.</p>"
         },
@@ -2266,44 +2264,44 @@
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Official Document Cover): Title Page of the Landmark Beveridge Report (November 1942)",
-              "src": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
-              "image": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
-              "caption": "Title page of the landmark government Command Paper Cmd. 6404: 'Social Insurance and Allied Services: Report by Sir William Beveridge', published by HMSO in November 1942.",
-              "citation": "His Majesty's Stationery Office (HMSO), London, Cmd. 6404, November 1942.",
-              "question_badge": "Author's Purpose",
-              "model_answer": "The public responded with tremendous enthusiasm because the report offered an inspiring vision of a fairer postwar society that would eliminate pre-war poverty, providing hope during the darkest days of total war.",
-              "source_context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller.",
+              "title": "Source B (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
+              "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
+              "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
+              "question_badge": "Source Inference",
+              "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
+              "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
               "teacher_notes": {
-                "source_context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller. **Hinge Question:** Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?",
-                "hinge_question": "Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?"
+                "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
+                "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
               },
               "id": "pwb_l2_src_b",
-              "type": "visual",
-              "context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller.",
-              "image_alt": "Title page of HMSO Command Paper Cmd. 6404 titled SOCIAL INSURANCE AND ALLIED SERVICES: Report by SIR WILLIAM BEVERIDGE, Presented to Parliament November 1942 beneath the Royal Coat of Arms",
-              "question": "Why did the British public react with such extraordinary enthusiasm to the publication of the Beveridge Report in the middle of World War II?"
+              "type": "written",
+              "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
+              "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
+              "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_2_sB.mp3",
+              "studio_voice_label": "Sylvia Diggory"
             }
           ],
           "source": {
             "letter": "B",
-            "title": "Source B (Official Document Cover): Title Page of the Landmark Beveridge Report (November 1942)",
-            "src": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
-            "image": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
-            "caption": "Title page of the landmark government Command Paper Cmd. 6404: 'Social Insurance and Allied Services: Report by Sir William Beveridge', published by HMSO in November 1942.",
-            "citation": "His Majesty's Stationery Office (HMSO), London, Cmd. 6404, November 1942.",
-            "question_badge": "Author's Purpose",
-            "model_answer": "The public responded with tremendous enthusiasm because the report offered an inspiring vision of a fairer postwar society that would eliminate pre-war poverty, providing hope during the darkest days of total war.",
-            "source_context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller.",
+            "title": "Source B (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
+            "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
+            "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
+            "question_badge": "Source Inference",
+            "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
+            "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
             "teacher_notes": {
-              "source_context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller. **Hinge Question:** Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?",
-              "hinge_question": "Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?"
+              "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
+              "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
             },
             "id": "pwb_l2_src_b",
-            "type": "visual",
-            "context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller.",
-            "image_alt": "Title page of HMSO Command Paper Cmd. 6404 titled SOCIAL INSURANCE AND ALLIED SERVICES: Report by SIR WILLIAM BEVERIDGE, Presented to Parliament November 1942 beneath the Royal Coat of Arms",
-            "question": "Why did the British public react with such extraordinary enthusiasm to the publication of the Beveridge Report in the middle of World War II?"
+            "type": "written",
+            "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
+            "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
+            "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_2_sB.mp3",
+            "studio_voice_label": "Sylvia Diggory"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On a freezing morning in December 1942, Londoners queued outside the government bookshop on Kingsway to buy an official civil service paper. Economist Sir William Beveridge had published <em>Social Insurance and Allied Services</em>. Known as the Beveridge Report, it quickly sold over 630,000 copies to hopeful wartime families.</p><p class=\"prose-p\">Beveridge urged Britain to slay five giants blocking reconstruction: Want (poverty), Disease, Ignorance, Squalor (slum housing), and Idleness (unemployment). Funded by shared national insurance, his blueprint promised \"cradle to grave\" security for every citizen. Sickness, old age, or unemployment would no longer push families into destitution.</p>",
           "concept_widget": {
@@ -2606,42 +2604,41 @@
           "letter": "A",
           "id": "pwb_l2_src_a",
           "type": "written",
-          "title": "Source A (Government Appeal): Ministry of Health Circular on Operation Pied Piper & Shared Wartime Sacrifice (1940)",
-          "context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children.",
-          "text": "“The evacuation scheme has brought together sections of the community that had never previously known one another. Householders in rural districts have seen for themselves the devastating effects of urban poverty, bad housing, and preventable disease upon our children. This experience has deepened the nationwide conviction that when victory is won, there can be no return to the neglected social conditions of the 1930s. The community as a whole must take collective responsibility for the health and welfare of every citizen.”",
-          "caption": "Source A: Ministry of Health memorandum on the social impact of wartime evacuation and the public demand for postwar healthcare reform (1940).",
-          "question_badge": "Social Impact of War",
-          "question": "Why did the experience of wartime evacuation convince British people that postwar social reform was essential?",
-          "model_answer": "Evacuation exposed rural families to the severe poverty and poor health of city children, convincing the public that the government had to guarantee healthcare and welfare for all citizens after the war.",
-          "source_context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children.",
+          "title": "Source A (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
+          "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
+          "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
+          "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
+          "question_badge": "Perspective & Voice",
+          "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
+          "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
+          "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
           "teacher_notes": {
-            "source_context": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children. **Hinge Question:** How did the shared suffering of total war create the political consensus needed to build a universal welfare state?",
-            "hinge_question": "How did the shared suffering of total war create the political consensus needed to build a universal welfare state?"
+            "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+            "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
           },
-          "src": "",
-          "image": "",
+          "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
           "studio_audio": "/audio/sources/post_war_britain/lesson_2_sA.mp3",
-          "studio_voice_label": "Ministry of Health Circular on O…"
+          "studio_voice_label": "Vernesta Camilla Cyril OBE"
         },
         {
           "letter": "B",
-          "title": "Source B (Official Document Cover): Title Page of the Landmark Beveridge Report (November 1942)",
-          "src": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
-          "image": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
-          "caption": "Title page of the landmark government Command Paper Cmd. 6404: 'Social Insurance and Allied Services: Report by Sir William Beveridge', published by HMSO in November 1942.",
-          "citation": "His Majesty's Stationery Office (HMSO), London, Cmd. 6404, November 1942.",
-          "question_badge": "Author's Purpose",
-          "model_answer": "The public responded with tremendous enthusiasm because the report offered an inspiring vision of a fairer postwar society that would eliminate pre-war poverty, providing hope during the darkest days of total war.",
-          "source_context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller.",
+          "title": "Source B (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
+          "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
+          "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
+          "question_badge": "Source Inference",
+          "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
+          "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
           "teacher_notes": {
-            "source_context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller. **Hinge Question:** Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?",
-            "hinge_question": "Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?"
+            "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
+            "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
           },
           "id": "pwb_l2_src_b",
-          "type": "visual",
-          "context": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller.",
-          "image_alt": "Title page of HMSO Command Paper Cmd. 6404 titled SOCIAL INSURANCE AND ALLIED SERVICES: Report by SIR WILLIAM BEVERIDGE, Presented to Parliament November 1942 beneath the Royal Coat of Arms",
-          "question": "Why did the British public react with such extraordinary enthusiasm to the publication of the Beveridge Report in the middle of World War II?"
+          "type": "written",
+          "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
+          "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
+          "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_2_sB.mp3",
+          "studio_voice_label": "Sylvia Diggory"
         },
         {
           "letter": "C",
@@ -2751,8 +2748,8 @@
           }
         ],
         "source_context": {
-          "Source A": "During the Blitz, the evacuation of over 1.5 million city children to rural foster homes exposed wealthy rural families to the acute poverty and malnutrition of urban working-class children. **Hinge Question:** How did the shared suffering of total war create the political consensus needed to build a universal welfare state?",
-          "Source B": "The title page of the 1942 Beveridge Report, which sold over 630,000 copies and became an international bestseller. **Hinge Question:** Why was a bureaucratic white paper on social insurance able to capture the imagination of millions of wartime citizens?",
+          "Source A": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+          "Source B": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
           "Source C": "Official portrait of Clement Attlee taking office as Prime Minister in July 1945. **Hinge Question:** Why did British voters reject Churchill as a peacetime leader despite his victorious war leadership?",
           "Source D": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946. **Hinge Question:** Why did Bevan insist that healthcare must be free for everyone, including the wealthy, rather than means-tested only for the poor?",
           "Source E": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
@@ -6520,44 +6517,44 @@
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Parliamentary Portrait): Anthony Wedgwood Benn (Tony Benn), MP for Bristol South East",
-              "src": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-              "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-              "caption": "Anthony Wedgwood Benn (Tony Benn, 1925–2014), Labour MP for Bristol South East (1950–1960, 1963–1983), who publicly championed the 1963 Bristol Bus Boycott, condemned the Bristol Omnibus Company’s colour bar, and refused to ride its buses.",
-              "citation": "Parliamentary & Public Speaking Portrait of Tony Benn (Wikimedia Commons CC BY-SA 3.0).",
-              "question_badge": "Author's Purpose",
-              "model_answer": "Tony Benn intervened because he viewed the colour bar as a moral outrage and a violation of basic democratic rights, using his parliamentary authority to force national attention onto local racism.",
-              "source_context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned.",
+              "title": "Source D (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
+              "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
+              "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
+              "question_badge": "Perspective & Voice",
+              "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
+              "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
               "teacher_notes": {
-                "source_context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned. **Hinge Question:** How did the intervention of prominent political figures transform a local consumer boycott into a national issue?",
-                "hinge_question": "How did the intervention of prominent political figures transform a local consumer boycott into a national issue?"
+                "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+                "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
               },
               "id": "pwb_l4_src_d",
-              "type": "visual",
-              "context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned.",
-              "image_alt": "Portrait photograph of Labour parliamentarian Tony Benn (Anthony Wedgwood Benn), MP for Bristol South East during the 1963 Bristol Bus Boycott",
-              "question": "Why did local MP Tony Benn intervene in the dispute between the Bristol Omnibus Company and the Caribbean community?"
+              "type": "written",
+              "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
+              "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
+              "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_4_sD.mp3",
+              "studio_voice_label": "Roy Hackett Confronts the Bristo…"
             }
           ],
           "source": {
             "letter": "D",
-            "title": "Source D (Parliamentary Portrait): Anthony Wedgwood Benn (Tony Benn), MP for Bristol South East",
-            "src": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-            "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-            "caption": "Anthony Wedgwood Benn (Tony Benn, 1925–2014), Labour MP for Bristol South East (1950–1960, 1963–1983), who publicly championed the 1963 Bristol Bus Boycott, condemned the Bristol Omnibus Company’s colour bar, and refused to ride its buses.",
-            "citation": "Parliamentary & Public Speaking Portrait of Tony Benn (Wikimedia Commons CC BY-SA 3.0).",
-            "question_badge": "Author's Purpose",
-            "model_answer": "Tony Benn intervened because he viewed the colour bar as a moral outrage and a violation of basic democratic rights, using his parliamentary authority to force national attention onto local racism.",
-            "source_context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned.",
+            "title": "Source D (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
+            "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
+            "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
+            "question_badge": "Perspective & Voice",
+            "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
+            "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
             "teacher_notes": {
-              "source_context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned. **Hinge Question:** How did the intervention of prominent political figures transform a local consumer boycott into a national issue?",
-              "hinge_question": "How did the intervention of prominent political figures transform a local consumer boycott into a national issue?"
+              "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+              "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
             },
             "id": "pwb_l4_src_d",
-            "type": "visual",
-            "context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned.",
-            "image_alt": "Portrait photograph of Labour parliamentarian Tony Benn (Anthony Wedgwood Benn), MP for Bristol South East during the 1963 Bristol Bus Boycott",
-            "question": "Why did local MP Tony Benn intervene in the dispute between the Bristol Omnibus Company and the Caribbean community?"
+            "type": "written",
+            "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
+            "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
+            "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_4_sD.mp3",
+            "studio_voice_label": "Roy Hackett Confronts the Bristo…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> In early May 1963, hundreds of University of Bristol students marched through town with banners. They picketed the central bus station alongside West Indian church groups and Trinidadian cricketer Learie Constantine. Leading national politicians soon added strong support to the Bristol campaign.</p><p class=\"prose-p\">Bristol South East MP Tony Benn backed the boycott and refused to share segregated union platforms. Soon Labour Party leader Harold Wilson promised a London rally that Labour would pass laws against racial discrimination. Four months of united pressure left company bosses completely isolated.</p>",
           "image": "/images/post_war_britain/pwb_l4_b3_bristol_buses_wills_memorial.jpg",
@@ -6685,23 +6682,23 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Parliamentary Portrait): Anthony Wedgwood Benn (Tony Benn), MP for Bristol South East",
-          "src": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-          "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-          "caption": "Anthony Wedgwood Benn (Tony Benn, 1925–2014), Labour MP for Bristol South East (1950–1960, 1963–1983), who publicly championed the 1963 Bristol Bus Boycott, condemned the Bristol Omnibus Company’s colour bar, and refused to ride its buses.",
-          "citation": "Parliamentary & Public Speaking Portrait of Tony Benn (Wikimedia Commons CC BY-SA 3.0).",
-          "question_badge": "Author's Purpose",
-          "model_answer": "Tony Benn intervened because he viewed the colour bar as a moral outrage and a violation of basic democratic rights, using his parliamentary authority to force national attention onto local racism.",
-          "source_context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned.",
+          "title": "Source D (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
+          "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
+          "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
+          "question_badge": "Perspective & Voice",
+          "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
+          "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
           "teacher_notes": {
-            "source_context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned. **Hinge Question:** How did the intervention of prominent political figures transform a local consumer boycott into a national issue?",
-            "hinge_question": "How did the intervention of prominent political figures transform a local consumer boycott into a national issue?"
+            "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+            "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
           },
           "id": "pwb_l4_src_d",
-          "type": "visual",
-          "context": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned.",
-          "image_alt": "Portrait photograph of Labour parliamentarian Tony Benn (Anthony Wedgwood Benn), MP for Bristol South East during the 1963 Bristol Bus Boycott",
-          "question": "Why did local MP Tony Benn intervene in the dispute between the Bristol Omnibus Company and the Caribbean community?"
+          "type": "written",
+          "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
+          "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
+          "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_4_sD.mp3",
+          "studio_voice_label": "Roy Hackett Confronts the Bristo…"
         },
         {
           "letter": "E",
@@ -6770,7 +6767,7 @@
           "Source A": "Public press statement issued by the General Manager of the state-owned Bristol Omnibus Company on 3 May 1963. **Hinge Question:** Why did the bus management and trade union shop stewards attempt to blame each other for the colour bar?",
           "Source B": "On 1 May 1963, youth worker Paul Stephenson and the West Indian Development Council announced a total passenger boycott of Bristol buses after Guy Bailey was rejected for an interview solely because he was Black. **Hinge Question:** Why did the West Indian Development Council adopt non-violent boycott tactics inspired by Martin Luther King rather than relying on existing trade union mechanisms?",
           "Source C": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
-          "Source D": "Portrait of Tony Benn, Member of Parliament for Bristol South East. Benn publicly declared he would not ride a Bristol bus until the discriminatory hiring policy was abandoned. **Hinge Question:** How did the intervention of prominent political figures transform a local consumer boycott into a national issue?",
+          "Source D": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
           "Source E": "The statutory text of the Race Relations Act 1965, the first legislation in British history addressing racial discrimination. **Hinge Question:** Why did the British Parliament choose conciliation rather than criminal penalties when enforcing the 1965 Act?"
         },
         "delivery_plan": {
@@ -8205,44 +8202,42 @@
               "letter": "A",
               "id": "pwb_l5_src_a",
               "type": "written",
-              "title": "Source A (Official Dispatch): Prime Minister Winston Churchill on the First British Atomic Bomb Test (October 1952)",
-              "context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR.",
-              "text": "“We have conducted our first atomic explosion with complete success... When the bomb exploded inside the frigate HMS Plym, the vessel was instantly vaporised, leaving only a glowing crater fifty feet deep in the seabed. Britain has now acquired the means to defend herself and maintain her rightful place at the highest council of great powers. Yet the destructive violence of this weapon imposes upon all civilized nations an awful responsibility to avert the calamity of atomic war.”",
-              "caption": "Source A: Prime Minister Winston Churchill’s statement to Parliament announcing the successful test of Britain’s first atomic weapon in Operation Hurricane (October 1952).",
-              "question_badge": "Nuclear Geopolitics",
-              "question": "Why did Winston Churchill consider Britain’s first successful atomic bomb test to be an essential national achievement?",
-              "model_answer": "Churchill argued that possessing an independent atomic bomb was necessary for Britain to defend itself and retain its global status alongside the United States and the Soviet Union.",
-              "source_context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR.",
+              "title": "Source A (Pacific Witness Testimony): Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)",
+              "context": "During the 1950s, Britain tested atomic and hydrogen bombs in Australia and the Pacific islands of Malden and Kiritimati (then part of the Gilbert and Ellice Islands colony, today Kiribati). Local Pacific Islanders and many British servicemen watched the blasts outdoors with no protective gear.",
+              "text": "“We didn’t wear protective clothing— we went on deck wearing our normal clothes. We were watching the black smoke or cloud from the blast which was drifting towards us. When it came overhead, I felt something like a light shower falling on me... I felt wetness on my head, my face and skin.”",
+              "caption": "I-Kiribati eyewitness Sui Kiritome describing the aftermath of Britain’s three-megaton Operation Grapple Y hydrogen bomb detonation over Kiritimati (Christmas Island) on 28 April 1958.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why is Sui Kiritome’s memory of feeling a \"light shower\" after the 1958 H-bomb blast so shocking when compared to official British government descriptions of nuclear tests?",
+              "model_answer": "Government announcements celebrated Britain’s nuclear status as clean scientific deterrence, whereas Kiritome describes civilians standing unprotected beneath drifting radioactive fallout. Her testimony exposes the hidden human and environmental cost borne by colonised Pacific communities.",
+              "source_context": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint.",
               "teacher_notes": {
-                "source_context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR. **Hinge Question:** Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?",
-                "hinge_question": "Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?"
+                "source_context": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint. **Class Discussion:** Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?",
+                "hinge_question": "Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?"
               },
-              "src": "",
-              "image": "",
+              "citation": "Sui Kiritome, interviewed 3 May 1998 in Nic Maclellan, Grappling with the Bomb (ANU Press, 2017), Ch. 17 (UK CDPA 1988 s.30(1ZA), 53 words).",
               "studio_audio": "/audio/sources/post_war_britain/lesson_5_sA.mp3",
-              "studio_voice_label": "Prime Minister Winston Churchill…"
+              "studio_voice_label": "Sui Kiritome"
             }
           ],
           "source": {
             "letter": "A",
             "id": "pwb_l5_src_a",
             "type": "written",
-            "title": "Source A (Official Dispatch): Prime Minister Winston Churchill on the First British Atomic Bomb Test (October 1952)",
-            "context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR.",
-            "text": "“We have conducted our first atomic explosion with complete success... When the bomb exploded inside the frigate HMS Plym, the vessel was instantly vaporised, leaving only a glowing crater fifty feet deep in the seabed. Britain has now acquired the means to defend herself and maintain her rightful place at the highest council of great powers. Yet the destructive violence of this weapon imposes upon all civilized nations an awful responsibility to avert the calamity of atomic war.”",
-            "caption": "Source A: Prime Minister Winston Churchill’s statement to Parliament announcing the successful test of Britain’s first atomic weapon in Operation Hurricane (October 1952).",
-            "question_badge": "Nuclear Geopolitics",
-            "question": "Why did Winston Churchill consider Britain’s first successful atomic bomb test to be an essential national achievement?",
-            "model_answer": "Churchill argued that possessing an independent atomic bomb was necessary for Britain to defend itself and retain its global status alongside the United States and the Soviet Union.",
-            "source_context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR.",
+            "title": "Source A (Pacific Witness Testimony): Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)",
+            "context": "During the 1950s, Britain tested atomic and hydrogen bombs in Australia and the Pacific islands of Malden and Kiritimati (then part of the Gilbert and Ellice Islands colony, today Kiribati). Local Pacific Islanders and many British servicemen watched the blasts outdoors with no protective gear.",
+            "text": "“We didn’t wear protective clothing— we went on deck wearing our normal clothes. We were watching the black smoke or cloud from the blast which was drifting towards us. When it came overhead, I felt something like a light shower falling on me... I felt wetness on my head, my face and skin.”",
+            "caption": "I-Kiribati eyewitness Sui Kiritome describing the aftermath of Britain’s three-megaton Operation Grapple Y hydrogen bomb detonation over Kiritimati (Christmas Island) on 28 April 1958.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why is Sui Kiritome’s memory of feeling a \"light shower\" after the 1958 H-bomb blast so shocking when compared to official British government descriptions of nuclear tests?",
+            "model_answer": "Government announcements celebrated Britain’s nuclear status as clean scientific deterrence, whereas Kiritome describes civilians standing unprotected beneath drifting radioactive fallout. Her testimony exposes the hidden human and environmental cost borne by colonised Pacific communities.",
+            "source_context": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint.",
             "teacher_notes": {
-              "source_context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR. **Hinge Question:** Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?",
-              "hinge_question": "Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?"
+              "source_context": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint. **Class Discussion:** Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?",
+              "hinge_question": "Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?"
             },
-            "src": "",
-            "image": "",
+            "citation": "Sui Kiritome, interviewed 3 May 1998 in Nic Maclellan, Grappling with the Bomb (ANU Press, 2017), Ch. 17 (UK CDPA 1988 s.30(1ZA), 53 words).",
             "studio_audio": "/audio/sources/post_war_britain/lesson_5_sA.mp3",
-            "studio_voice_label": "Prime Minister Winston Churchill…"
+            "studio_voice_label": "Sui Kiritome"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1952, Britain detonated its first atomic bomb inside a warship anchored off the coast of Western Australia. Codenamed Operation Hurricane, that blast made Britain the world’s third nuclear power after America and the Soviet Union. In May 1957, Operation Grapple tested a far stronger megaton hydrogen bomb over Malden Island in the Pacific.</p><p class=\"prose-p\">Prime Ministers Clement Attlee and Winston Churchill both funded these costly weapons despite severe post-war shortages at home. Both leaders insisted an independent nuclear deterrent preserved Britain’s great-power prestige. They also feared Britain might face Soviet threats alone if America ever hesitated.</p>",
           "image": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
@@ -8261,44 +8256,44 @@
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Original Design Sketch): Gerald Holtom’s Original CND Semaphore Symbol Design (1958)",
-              "src": "/images/post_war_britain/cnd_symbol_design.png",
-              "image": "/images/post_war_britain/cnd_symbol_design.png",
-              "caption": "Artist Gerald Holtom's original 1958 geometric sketch combining the flag semaphore letters for 'N' (Nuclear) and 'D' (Disarmament) inside a circle, creating the global peace symbol.",
-              "citation": "CND Archives / Modern Records Centre, University of Warwick.",
-              "question_badge": "Historical Significance",
-              "model_answer": "Its simple, powerful geometric design was easily drawn on banners, badges, and walls, while capturing both human despair at nuclear destruction and hope for disarmament.",
-              "source_context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March.",
+              "title": "Source B (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
+              "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
+              "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
+              "question_badge": "Source Inference",
+              "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
+              "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
               "teacher_notes": {
-                "source_context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March. **Hinge Question:** Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?",
-                "hinge_question": "Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?"
+                "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
+                "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
               },
               "id": "pwb_l5_src_b",
-              "type": "visual",
-              "context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March.",
-              "image_alt": "Proportional geometric diagram of Gerald Holtom’s 1958 Campaign for Nuclear Disarmament peace symbol showing the 45-degree downward semaphore arms for N (Nuclear) and vertical line for D (Disarmament) inside a circle",
-              "question": "Why did Gerald Holtom's 1958 semaphore design achieve such enduring global fame as a universal symbol of anti-war protest?"
+              "type": "written",
+              "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
+              "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
+              "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_5_sB.mp3",
+              "studio_voice_label": "Ann Pettitt"
             }
           ],
           "source": {
             "letter": "B",
-            "title": "Source B (Original Design Sketch): Gerald Holtom’s Original CND Semaphore Symbol Design (1958)",
-            "src": "/images/post_war_britain/cnd_symbol_design.png",
-            "image": "/images/post_war_britain/cnd_symbol_design.png",
-            "caption": "Artist Gerald Holtom's original 1958 geometric sketch combining the flag semaphore letters for 'N' (Nuclear) and 'D' (Disarmament) inside a circle, creating the global peace symbol.",
-            "citation": "CND Archives / Modern Records Centre, University of Warwick.",
-            "question_badge": "Historical Significance",
-            "model_answer": "Its simple, powerful geometric design was easily drawn on banners, badges, and walls, while capturing both human despair at nuclear destruction and hope for disarmament.",
-            "source_context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March.",
+            "title": "Source B (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
+            "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
+            "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
+            "question_badge": "Source Inference",
+            "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
+            "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
             "teacher_notes": {
-              "source_context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March. **Hinge Question:** Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?",
-              "hinge_question": "Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?"
+              "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
+              "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
             },
             "id": "pwb_l5_src_b",
-            "type": "visual",
-            "context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March.",
-            "image_alt": "Proportional geometric diagram of Gerald Holtom’s 1958 Campaign for Nuclear Disarmament peace symbol showing the 45-degree downward semaphore arms for N (Nuclear) and vertical line for D (Disarmament) inside a circle",
-            "question": "Why did Gerald Holtom's 1958 semaphore design achieve such enduring global fame as a universal symbol of anti-war protest?"
+            "type": "written",
+            "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
+            "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
+            "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_5_sB.mp3",
+            "studio_voice_label": "Ann Pettitt"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Working at his London drawing board in early 1958, designer Gerald Holtom sketched a simple black-and-white circle for anti-nuclear protesters. Inside it, straight lines combined the naval semaphore flag letters for N (Nuclear) and D (Disarmament). Holtom left his design uncopyrighted so anyone in the world could paint it on a banner.</p><p class=\"prose-p\">That February in London, campaigners founded the Campaign for Nuclear Disarmament (CND) and adopted Holtom’s badge as their peace symbol. Led by philosopher Bertrand Russell and St Paul’s Cathedral priest Canon Collins, CND warned against radioactive fallout. They urged Britain to give up nuclear weapons through unilateral nuclear disarmament.</p>",
           "stage_hook_map": {
@@ -8714,42 +8709,41 @@
           "letter": "A",
           "id": "pwb_l5_src_a",
           "type": "written",
-          "title": "Source A (Official Dispatch): Prime Minister Winston Churchill on the First British Atomic Bomb Test (October 1952)",
-          "context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR.",
-          "text": "“We have conducted our first atomic explosion with complete success... When the bomb exploded inside the frigate HMS Plym, the vessel was instantly vaporised, leaving only a glowing crater fifty feet deep in the seabed. Britain has now acquired the means to defend herself and maintain her rightful place at the highest council of great powers. Yet the destructive violence of this weapon imposes upon all civilized nations an awful responsibility to avert the calamity of atomic war.”",
-          "caption": "Source A: Prime Minister Winston Churchill’s statement to Parliament announcing the successful test of Britain’s first atomic weapon in Operation Hurricane (October 1952).",
-          "question_badge": "Nuclear Geopolitics",
-          "question": "Why did Winston Churchill consider Britain’s first successful atomic bomb test to be an essential national achievement?",
-          "model_answer": "Churchill argued that possessing an independent atomic bomb was necessary for Britain to defend itself and retain its global status alongside the United States and the Soviet Union.",
-          "source_context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR.",
+          "title": "Source A (Pacific Witness Testimony): Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)",
+          "context": "During the 1950s, Britain tested atomic and hydrogen bombs in Australia and the Pacific islands of Malden and Kiritimati (then part of the Gilbert and Ellice Islands colony, today Kiribati). Local Pacific Islanders and many British servicemen watched the blasts outdoors with no protective gear.",
+          "text": "“We didn’t wear protective clothing— we went on deck wearing our normal clothes. We were watching the black smoke or cloud from the blast which was drifting towards us. When it came overhead, I felt something like a light shower falling on me... I felt wetness on my head, my face and skin.”",
+          "caption": "I-Kiribati eyewitness Sui Kiritome describing the aftermath of Britain’s three-megaton Operation Grapple Y hydrogen bomb detonation over Kiritimati (Christmas Island) on 28 April 1958.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why is Sui Kiritome’s memory of feeling a \"light shower\" after the 1958 H-bomb blast so shocking when compared to official British government descriptions of nuclear tests?",
+          "model_answer": "Government announcements celebrated Britain’s nuclear status as clean scientific deterrence, whereas Kiritome describes civilians standing unprotected beneath drifting radioactive fallout. Her testimony exposes the hidden human and environmental cost borne by colonised Pacific communities.",
+          "source_context": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint.",
           "teacher_notes": {
-            "source_context": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR. **Hinge Question:** Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?",
-            "hinge_question": "Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?"
+            "source_context": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint. **Class Discussion:** Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?",
+            "hinge_question": "Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?"
           },
-          "src": "",
-          "image": "",
+          "citation": "Sui Kiritome, interviewed 3 May 1998 in Nic Maclellan, Grappling with the Bomb (ANU Press, 2017), Ch. 17 (UK CDPA 1988 s.30(1ZA), 53 words).",
           "studio_audio": "/audio/sources/post_war_britain/lesson_5_sA.mp3",
-          "studio_voice_label": "Prime Minister Winston Churchill…"
+          "studio_voice_label": "Sui Kiritome"
         },
         {
           "letter": "B",
-          "title": "Source B (Original Design Sketch): Gerald Holtom’s Original CND Semaphore Symbol Design (1958)",
-          "src": "/images/post_war_britain/cnd_symbol_design.png",
-          "image": "/images/post_war_britain/cnd_symbol_design.png",
-          "caption": "Artist Gerald Holtom's original 1958 geometric sketch combining the flag semaphore letters for 'N' (Nuclear) and 'D' (Disarmament) inside a circle, creating the global peace symbol.",
-          "citation": "CND Archives / Modern Records Centre, University of Warwick.",
-          "question_badge": "Historical Significance",
-          "model_answer": "Its simple, powerful geometric design was easily drawn on banners, badges, and walls, while capturing both human despair at nuclear destruction and hope for disarmament.",
-          "source_context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March.",
+          "title": "Source B (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
+          "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
+          "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
+          "question_badge": "Source Inference",
+          "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
+          "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
           "teacher_notes": {
-            "source_context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March. **Hinge Question:** Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?",
-            "hinge_question": "Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?"
+            "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
+            "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
           },
           "id": "pwb_l5_src_b",
-          "type": "visual",
-          "context": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March.",
-          "image_alt": "Proportional geometric diagram of Gerald Holtom’s 1958 Campaign for Nuclear Disarmament peace symbol showing the 45-degree downward semaphore arms for N (Nuclear) and vertical line for D (Disarmament) inside a circle",
-          "question": "Why did Gerald Holtom's 1958 semaphore design achieve such enduring global fame as a universal symbol of anti-war protest?"
+          "type": "written",
+          "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
+          "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
+          "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_5_sB.mp3",
+          "studio_voice_label": "Ann Pettitt"
         },
         {
           "letter": "C",
@@ -8855,8 +8849,8 @@
           }
         ],
         "source_context": {
-          "Source A": "On 3 October 1952, Britain detonated its first atomic bomb (Operation Hurricane) inside the hull of the frigate HMS Plym off the coast of Western Australia, becoming the third nuclear power after the USA and USSR. **Hinge Question:** Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?",
-          "Source B": "The original design drawing of the CND symbol created by Gerald Holtom in February 1958 for the first Aldermaston March. **Hinge Question:** Why did Holtom describe his design as representing 'a human being in despair' with arms outstretched downwards?",
+          "Source A": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint. **Class Discussion:** Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?",
+          "Source B": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
           "Source C": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
           "Source D": "Official publication cover of the Home Office manual Protect and Survive. **Hinge Question:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
           "Source E": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet. **Hinge Question:** Why did anti-nuclear campaigners argue that civil defence made nuclear war more likely rather than less likely?"

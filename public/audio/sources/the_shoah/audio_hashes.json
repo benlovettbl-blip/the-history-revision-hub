@@ -23,11 +23,11 @@
       "updatedAt": "2026-11-20T17:02:08.665Z"
     },
     "lesson_6_sC": {
-      "hash": "8cba5c1a1fe0ea48",
-      "bytes": 163340,
-      "voiceKey": "female_historian",
-      "badge": "White Rose Leaflet (Feb 1943)",
-      "updatedAt": "2026-11-20T17:02:09.196Z"
+      "hash": "fc38bd26f23e35a8",
+      "bytes": 128972,
+      "voiceKey": "male_historian",
+      "badge": "Otto Rosenberg · Sinti Testimony",
+      "updatedAt": "2026-12-06T11:28:30.534Z"
     },
     "lesson_6_sE": {
       "hash": "4764b5655cafd1fc",
@@ -44,11 +44,11 @@
       "updatedAt": "2026-11-20T17:02:10.299Z"
     },
     "lesson_7_sB": {
-      "hash": "800edc4d4fc60798",
-      "bytes": 209132,
-      "voiceKey": "male_historian",
-      "badge": "Richard Dimbleby · BBC (April 1945)",
-      "updatedAt": "2026-11-20T17:02:17.443Z"
+      "hash": "cd8f14fdaa988085",
+      "bytes": 114476,
+      "voiceKey": "female_historian",
+      "badge": "Anita Lasker-Wallfisch (2018)",
+      "updatedAt": "2026-12-06T11:28:41.034Z"
     },
     "lesson_7_sC": {
       "hash": "a5e1c3117351b92b",
@@ -93,11 +93,11 @@
       "updatedAt": "2026-11-20T17:02:29.093Z"
     },
     "lesson_2_sE": {
-      "hash": "721ee62bf3e7c6b4",
-      "bytes": 111692,
-      "voiceKey": "male_historian",
-      "badge": "Évian Conference Record (1938)",
-      "updatedAt": "2026-11-20T17:02:29.501Z"
+      "hash": "56f3adf3ad245831",
+      "bytes": 91532,
+      "voiceKey": "female_historian",
+      "badge": "Lore Segal · Kindertransport (1938)",
+      "updatedAt": "2026-12-06T11:28:40.253Z"
     },
     "lesson_3_sA": {
       "hash": "036c1eb944078778",
@@ -128,11 +128,11 @@
       "updatedAt": "2026-11-20T17:02:31.682Z"
     },
     "lesson_4_sC": {
-      "hash": "d2e72474e9e0625e",
-      "bytes": 138188,
-      "voiceKey": "male_historian",
-      "badge": "Einsatzgruppe Operational Report",
-      "updatedAt": "2026-11-20T17:02:32.117Z"
+      "hash": "879e6f43bfd2cf93",
+      "bytes": 125324,
+      "voiceKey": "female_historian",
+      "badge": "Dina Pronicheva · Kyiv Trial (1946)",
+      "updatedAt": "2026-12-06T11:28:40.655Z"
     },
     "lesson_4_sE": {
       "hash": "14c4288401d97748",
@@ -182,6 +182,13 @@
       "voiceKey": "male_historian",
       "badge": "Elie Wiesel · Eyewitness Testimony",
       "updatedAt": "2026-11-20T17:02:36.017Z"
+    },
+    "lesson_1_sA": {
+      "hash": "1b77b4d3ca39a2c9",
+      "bytes": 163052,
+      "voiceKey": "female_historian",
+      "badge": "Pauline Wengeroff Memoir (1910)",
+      "updatedAt": "2026-12-06T11:28:39.902Z"
     }
   }
 }

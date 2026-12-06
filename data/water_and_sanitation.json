@@ -885,53 +885,45 @@
           "source": {
             "id": "water_l1_src_c",
             "letter": "C",
-            "type": "visual",
-            "src": "/images/roman_strigils.jpg",
-            "image": "/images/roman_strigils.jpg",
-            "title": "Source C: Roman Bronze Strigils and Oil Flask (Aryballos)",
-            "caption": "Pair of curved bronze scraping blades (strigiles) linked by a carrying ring to an oil aryballos flask, excavated from a Roman bathhouse site (British Museum 1856,1226.496).",
-            "author": "Roman Bronze Metalsmith",
-            "date": "1st–2nd Century AD",
-            "question_badge": "ROMAN TOILETRY & HYGIENE RITUAL",
-            "question": "What does this toiletry set show about how Romans cleaned their skin without soap?",
-            "model_answer": "Source C shows curved bronze blades and an oil bottle. It reveals that Romans rubbed olive oil into their skin and then scraped away accumulated sweat, grime, and dead skin cells rather than washing with chemical soap.",
-            "context": "The Romans had no detergents or chemical soap for skin washing. After exercising in the palaestra, bathers applied olive oil and had slaves or attendants scrape it away using curved bronze strigils.",
+            "type": "written",
+            "title": "Source C (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
+            "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
+            "author": "Docilianus, son of Brucerus (Romano-British Bather)",
+            "date": "c. 2nd–4th Century AD",
+            "question_badge": "Perspective & Voice",
+            "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
+            "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
+            "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
             "teacher_notes": {
-              "hinge_question": "How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
-              "source_context": "The Romans had no detergents or chemical soap for skin washing. **Hinge Question:** How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
-              "provenance_breakdown": {
-                "author": "Roman bronze metal artisan.",
-                "audience": "Roman citizens attending public or private thermae.",
-                "motive": "Providing personal hygiene tools for scraping oil and dirt from the body."
-              }
+              "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
+              "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
             },
-            "source_context": "The Romans had no detergents or chemical soap for skin washing."
+            "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
+            "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+            "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+            "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words)."
           },
           "sources": [
             {
               "id": "water_l1_src_c",
               "letter": "C",
-              "type": "visual",
-              "src": "/images/roman_strigils.jpg",
-              "image": "/images/roman_strigils.jpg",
-              "title": "Source C: Roman Bronze Strigils and Oil Flask (Aryballos)",
-              "caption": "Pair of curved bronze scraping blades (strigiles) linked by a carrying ring to an oil aryballos flask, excavated from a Roman bathhouse site (British Museum 1856,1226.496).",
-              "author": "Roman Bronze Metalsmith",
-              "date": "1st–2nd Century AD",
-              "question_badge": "ROMAN TOILETRY & HYGIENE RITUAL",
-              "question": "What does this toiletry set show about how Romans cleaned their skin without soap?",
-              "model_answer": "Source C shows curved bronze blades and an oil bottle. It reveals that Romans rubbed olive oil into their skin and then scraped away accumulated sweat, grime, and dead skin cells rather than washing with chemical soap.",
-              "context": "The Romans had no detergents or chemical soap for skin washing. After exercising in the palaestra, bathers applied olive oil and had slaves or attendants scrape it away using curved bronze strigils.",
+              "type": "written",
+              "title": "Source C (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
+              "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
+              "author": "Docilianus, son of Brucerus (Romano-British Bather)",
+              "date": "c. 2nd–4th Century AD",
+              "question_badge": "Perspective & Voice",
+              "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
+              "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
+              "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
               "teacher_notes": {
-                "hinge_question": "How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
-                "source_context": "The Romans had no detergents or chemical soap for skin washing. **Hinge Question:** How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
-                "provenance_breakdown": {
-                  "author": "Roman bronze metal artisan.",
-                  "audience": "Roman citizens attending public or private thermae.",
-                  "motive": "Providing personal hygiene tools for scraping oil and dirt from the body."
-                }
+                "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
+                "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
               },
-              "source_context": "The Romans had no detergents or chemical soap for skin washing."
+              "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
+              "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+              "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+              "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> At Roman towns such as Aquae Sulis in Bath, citizens paid a tiny copper coin to enter public bathhouses called thermae. Beneath raised mosaic floors, an underground hypocaust furnace burned wood to heat the rooms. Hot air flowed through hollow brick pillars to warm the pools.</p><p class=\"prose-p\">Instead of using soap, bathers applied olive oil and scraped with a bronze strigil to clean sweat and grime from their skin. Afterwards, visitors jumped into the icy frigidarium plunge pool, making daily washing a lively town habit.</p>",
@@ -1240,7 +1232,7 @@
         "source_context": {
           "Source A": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
           "Source B": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
-          "Source C": "The Romans had no detergents or chemical soap for skin washing. **Hinge Question:** How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
+          "Source C": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
           "Source D": "Seneca lived in rented lodgings directly above public baths in Rome. **Hinge Question:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
           "Source E": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?"
         },
@@ -1941,27 +1933,23 @@
         {
           "id": "water_l1_src_c",
           "letter": "C",
-          "type": "visual",
-          "src": "/images/roman_strigils.jpg",
-          "image": "/images/roman_strigils.jpg",
-          "title": "Source C: Roman Bronze Strigils and Oil Flask (Aryballos)",
-          "caption": "Pair of curved bronze scraping blades (strigiles) linked by a carrying ring to an oil aryballos flask, excavated from a Roman bathhouse site (British Museum 1856,1226.496).",
-          "author": "Roman Bronze Metalsmith",
-          "date": "1st–2nd Century AD",
-          "question_badge": "ROMAN TOILETRY & HYGIENE RITUAL",
-          "question": "What does this toiletry set show about how Romans cleaned their skin without soap?",
-          "model_answer": "Source C shows curved bronze blades and an oil bottle. It reveals that Romans rubbed olive oil into their skin and then scraped away accumulated sweat, grime, and dead skin cells rather than washing with chemical soap.",
-          "context": "The Romans had no detergents or chemical soap for skin washing. After exercising in the palaestra, bathers applied olive oil and had slaves or attendants scrape it away using curved bronze strigils.",
+          "type": "written",
+          "title": "Source C (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
+          "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
+          "author": "Docilianus, son of Brucerus (Romano-British Bather)",
+          "date": "c. 2nd–4th Century AD",
+          "question_badge": "Perspective & Voice",
+          "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
+          "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
+          "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
           "teacher_notes": {
-            "hinge_question": "How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
-            "source_context": "The Romans had no detergents or chemical soap for skin washing. **Hinge Question:** How does this toiletry set reflect the social divide between wealthy citizens with slaves to scrape them and poorer citizens?",
-            "provenance_breakdown": {
-              "author": "Roman bronze metal artisan.",
-              "audience": "Roman citizens attending public or private thermae.",
-              "motive": "Providing personal hygiene tools for scraping oil and dirt from the body."
-            }
+            "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
+            "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
           },
-          "source_context": "The Romans had no detergents or chemical soap for skin washing."
+          "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
+          "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+          "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+          "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words)."
         },
         {
           "id": "water_l1_src_d",
@@ -2796,55 +2784,45 @@
           "source": {
             "id": "water_l2_src_c",
             "letter": "C",
-            "type": "visual",
-            "src": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
-            "image": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
-            "title": "Source C: Monastic Water Management and Fish Ponds at Titchfield Abbey (Hampshire)",
-            "caption": "Source C: Stone monastic precinct of Titchfield Abbey in the Meon Valley, Hampshire (founded 1232, English Heritage), where Premonstratensian White Canons engineered spring-fed conduits, flushing reredorter drains, and stocked fishponds.",
-            "author": "Premonstratensian Monastic Builders",
-            "date": "c. 1232–1537",
-            "question_badge": "MONASTIC RURAL HYDRAULICS",
-            "question": "What does Source C reveal about how Premonstratensian canons managed river water?",
-            "model_answer": "Source C reveals stone-lined water channels diverted from the River Meon into a series of managed fish ponds and flushing rills. This shows that religious houses possessed the capital wealth and literacy to redirect natural rivers for fresh water and food supplies.",
-            "context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels to supply drinking water, power a grain mill, flush the communal reredorter latrines, and maintain freshwater fish stocks for fasting days.",
+            "type": "written",
+            "title": "Source C (Court Record): London Assize of Nuisance — Alice Wade’s Wooden Privy Pipe (1314)",
+            "caption": "Case brought before London’s Assize of Nuisance in August 1314 against householder Alice Wade for piping her upstairs toilet (\"privy in her solar\") directly into a public rainwater gutter.",
+            "author": "London Assize of Nuisance Court Clerks",
+            "date": "16 August 1314",
+            "question_badge": "Source Inference",
+            "question": "How does the court case against Alice Wade challenge the stereotype that medieval townspeople did not care about hygiene?",
+            "model_answer": "The neighbours and city officials took Alice Wade to court specifically because her homemade wooden toilet pipe blocked the street gutter and caused an unbearable stench. This proves medieval townspeople actively used local courts to protect shared drains and clean streets.",
+            "context": "Medieval Londoners did not simply ignore filth; citizens regularly took neighbours—including female property holders like Alice Wade—to the Assize of Nuisance court over leaking cesspits, blocked drains, and foul smells.",
             "teacher_notes": {
-              "hinge_question": "What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
-              "source_context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels. **Hinge Question:** What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
-              "provenance_breakdown": {
-                "author": "Archaeological survey team recording medieval monastic waterworks.",
-                "audience": "Heritage conservationists and historical researchers.",
-                "motive": "Documenting the sophisticated stone conduits used by medieval religious orders."
-              }
+              "source_context": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation. **Class Discussion:** Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?",
+              "hinge_question": "Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?"
             },
-            "source_context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels.",
-            "image_alt": "Stone turreted monastic gatehouse and abbey precinct ruins of Premonstratensian Titchfield Abbey beside the River Meon valley in Hampshire"
+            "source_context": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation.",
+            "content": "“The mayor and commonalty... complain that whereas of old... a gutter... was provided to receive the rainwater and other water draining from the houses... Alice Wade has made a wooden pipe connecting the seat of the privy in her solar with the gutter, which is frequently stopped up by the filth therefrom, and the neighbours... are greatly inconvenienced by the stench.”",
+            "text": "“The mayor and commonalty... complain that whereas of old... a gutter... was provided to receive the rainwater and other water draining from the houses... Alice Wade has made a wooden pipe connecting the seat of the privy in her solar with the gutter, which is frequently stopped up by the filth therefrom, and the neighbours... are greatly inconvenienced by the stench.”",
+            "citation": "London Assize of Nuisance, 1301–1431: A Calendar, ed. Helena M. Chew & William Kellaway (London Record Society, 1973), British History Online (UK CDPA 1988 s.30(1ZA), 61 words)."
           },
           "sources": [
             {
               "id": "water_l2_src_c",
               "letter": "C",
-              "type": "visual",
-              "src": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
-              "image": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
-              "title": "Source C: Monastic Water Management and Fish Ponds at Titchfield Abbey (Hampshire)",
-              "caption": "Source C: Stone monastic precinct of Titchfield Abbey in the Meon Valley, Hampshire (founded 1232, English Heritage), where Premonstratensian White Canons engineered spring-fed conduits, flushing reredorter drains, and stocked fishponds.",
-              "author": "Premonstratensian Monastic Builders",
-              "date": "c. 1232–1537",
-              "question_badge": "MONASTIC RURAL HYDRAULICS",
-              "question": "What does Source C reveal about how Premonstratensian canons managed river water?",
-              "model_answer": "Source C reveals stone-lined water channels diverted from the River Meon into a series of managed fish ponds and flushing rills. This shows that religious houses possessed the capital wealth and literacy to redirect natural rivers for fresh water and food supplies.",
-              "context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels to supply drinking water, power a grain mill, flush the communal reredorter latrines, and maintain freshwater fish stocks for fasting days.",
+              "type": "written",
+              "title": "Source C (Court Record): London Assize of Nuisance — Alice Wade’s Wooden Privy Pipe (1314)",
+              "caption": "Case brought before London’s Assize of Nuisance in August 1314 against householder Alice Wade for piping her upstairs toilet (\"privy in her solar\") directly into a public rainwater gutter.",
+              "author": "London Assize of Nuisance Court Clerks",
+              "date": "16 August 1314",
+              "question_badge": "Source Inference",
+              "question": "How does the court case against Alice Wade challenge the stereotype that medieval townspeople did not care about hygiene?",
+              "model_answer": "The neighbours and city officials took Alice Wade to court specifically because her homemade wooden toilet pipe blocked the street gutter and caused an unbearable stench. This proves medieval townspeople actively used local courts to protect shared drains and clean streets.",
+              "context": "Medieval Londoners did not simply ignore filth; citizens regularly took neighbours—including female property holders like Alice Wade—to the Assize of Nuisance court over leaking cesspits, blocked drains, and foul smells.",
               "teacher_notes": {
-                "hinge_question": "What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
-                "source_context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels. **Hinge Question:** What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
-                "provenance_breakdown": {
-                  "author": "Archaeological survey team recording medieval monastic waterworks.",
-                  "audience": "Heritage conservationists and historical researchers.",
-                  "motive": "Documenting the sophisticated stone conduits used by medieval religious orders."
-                }
+                "source_context": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation. **Class Discussion:** Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?",
+                "hinge_question": "Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?"
               },
-              "source_context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels.",
-              "image_alt": "Stone turreted monastic gatehouse and abbey precinct ruins of Premonstratensian Titchfield Abbey beside the River Meon valley in Hampshire"
+              "source_context": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation.",
+              "content": "“The mayor and commonalty... complain that whereas of old... a gutter... was provided to receive the rainwater and other water draining from the houses... Alice Wade has made a wooden pipe connecting the seat of the privy in her solar with the gutter, which is frequently stopped up by the filth therefrom, and the neighbours... are greatly inconvenienced by the stench.”",
+              "text": "“The mayor and commonalty... complain that whereas of old... a gutter... was provided to receive the rainwater and other water draining from the houses... Alice Wade has made a wooden pipe connecting the seat of the privy in her solar with the gutter, which is frequently stopped up by the filth therefrom, and the neighbours... are greatly inconvenienced by the stench.”",
+              "citation": "London Assize of Nuisance, 1301–1431: A Calendar, ed. Helena M. Chew & William Kellaway (London Record Society, 1973), British History Online (UK CDPA 1988 s.30(1ZA), 61 words)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It passed through five successive settling tanks to trap grit before reaching the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets over diverted streams so running water flushed the latrines clean. In Hampshire, Titchfield Abbey engineered clean fishponds and stone river channels, showing medieval builders could achieve high hygiene when Church wealth paid the cost.</p>",
@@ -3150,7 +3128,7 @@
         "source_context": {
           "Source A": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Hinge Question:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
           "Source B": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Hinge Question:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
-          "Source C": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels. **Hinge Question:** What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
+          "Source C": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation. **Class Discussion:** Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?",
           "Source D": "Medieval medical theory believed the body contained four humours. **Hinge Question:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
           "Source E": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Hinge Question:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?"
         },
@@ -3851,28 +3829,23 @@
         {
           "id": "water_l2_src_c",
           "letter": "C",
-          "type": "visual",
-          "src": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
-          "image": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
-          "title": "Source C: Monastic Water Management and Fish Ponds at Titchfield Abbey (Hampshire)",
-          "caption": "Source C: Stone monastic precinct of Titchfield Abbey in the Meon Valley, Hampshire (founded 1232, English Heritage), where Premonstratensian White Canons engineered spring-fed conduits, flushing reredorter drains, and stocked fishponds.",
-          "author": "Premonstratensian Monastic Builders",
-          "date": "c. 1232–1537",
-          "question_badge": "MONASTIC RURAL HYDRAULICS",
-          "question": "What does Source C reveal about how Premonstratensian canons managed river water?",
-          "model_answer": "Source C reveals stone-lined water channels diverted from the River Meon into a series of managed fish ponds and flushing rills. This shows that religious houses possessed the capital wealth and literacy to redirect natural rivers for fresh water and food supplies.",
-          "context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels to supply drinking water, power a grain mill, flush the communal reredorter latrines, and maintain freshwater fish stocks for fasting days.",
+          "type": "written",
+          "title": "Source C (Court Record): London Assize of Nuisance — Alice Wade’s Wooden Privy Pipe (1314)",
+          "caption": "Case brought before London’s Assize of Nuisance in August 1314 against householder Alice Wade for piping her upstairs toilet (\"privy in her solar\") directly into a public rainwater gutter.",
+          "author": "London Assize of Nuisance Court Clerks",
+          "date": "16 August 1314",
+          "question_badge": "Source Inference",
+          "question": "How does the court case against Alice Wade challenge the stereotype that medieval townspeople did not care about hygiene?",
+          "model_answer": "The neighbours and city officials took Alice Wade to court specifically because her homemade wooden toilet pipe blocked the street gutter and caused an unbearable stench. This proves medieval townspeople actively used local courts to protect shared drains and clean streets.",
+          "context": "Medieval Londoners did not simply ignore filth; citizens regularly took neighbours—including female property holders like Alice Wade—to the Assize of Nuisance court over leaking cesspits, blocked drains, and foul smells.",
           "teacher_notes": {
-            "hinge_question": "What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
-            "source_context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels. **Hinge Question:** What happened to these monastic water channels when Henry VIII dissolved the monasteries in 1537?",
-            "provenance_breakdown": {
-              "author": "Archaeological survey team recording medieval monastic waterworks.",
-              "audience": "Heritage conservationists and historical researchers.",
-              "motive": "Documenting the sophisticated stone conduits used by medieval religious orders."
-            }
+            "source_context": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation. **Class Discussion:** Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?",
+            "hinge_question": "Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?"
           },
-          "source_context": "Founded in 1232, Titchfield Abbey diverted the River Meon into engineered channels.",
-          "image_alt": "Stone turreted monastic gatehouse and abbey precinct ruins of Premonstratensian Titchfield Abbey beside the River Meon valley in Hampshire"
+          "source_context": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation.",
+          "content": "“The mayor and commonalty... complain that whereas of old... a gutter... was provided to receive the rainwater and other water draining from the houses... Alice Wade has made a wooden pipe connecting the seat of the privy in her solar with the gutter, which is frequently stopped up by the filth therefrom, and the neighbours... are greatly inconvenienced by the stench.”",
+          "text": "“The mayor and commonalty... complain that whereas of old... a gutter... was provided to receive the rainwater and other water draining from the houses... Alice Wade has made a wooden pipe connecting the seat of the privy in her solar with the gutter, which is frequently stopped up by the filth therefrom, and the neighbours... are greatly inconvenienced by the stench.”",
+          "citation": "London Assize of Nuisance, 1301–1431: A Calendar, ed. Helena M. Chew & William Kellaway (London Record Society, 1973), British History Online (UK CDPA 1988 s.30(1ZA), 61 words)."
         },
         {
           "id": "water_l2_src_d",
@@ -4570,54 +4543,44 @@
               "id": "water_l3_src_a",
               "letter": "A",
               "type": "written",
-              "title": "Source A: John Stow, 'A Survey of London' on Overcrowded Tenements & Street Filth (1598)",
-              "caption": "Antiquarian survey describing the overcrowding, cantilevered wooden houses, and choked sewage ditches of late Elizabethan London (British Library / STC 23341).",
-              "author": "John Stow, London Historian & Antiquary",
-              "date": "1598",
-              "content": "The town ditch without the wall was formerly kept sweet and clean, but is now of late encroached upon, and by daily casting in of dead beasts, offal, and the filth of tenements, so choked up that the air is become corrupt... In many narrow lanes, the upper stories of timber houses do overhang the streets so closely that light is excluded, and the open kennels run with thick foul grease and chamber-pot waste.",
-              "question_badge": "TUDOR URBAN OVERCROWDING",
-              "question": "What does John Stow's survey reveal about how rapid population growth overwhelmed Tudor London's streets?",
-              "model_answer": "Stow reveals that rapid migration led landlords to subdivide tenements and build overhanging timber houses that blocked sunlight. Furthermore, ancient ditches and street gutters were choked with dead animals and chamber-pot sewage, creating corrupt air and severe filth.",
-              "context": "Antiquary John Stow surveyed every ward of Elizabethan London, recording how rural enclosure and rapid migration were turning ancient parish streets into overcrowded, unsanitary slums.",
+              "title": "Source A (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
+              "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
+              "author": "Lord Mayor and Aldermen of the City of London",
+              "date": "1665",
+              "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source E)?",
+              "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
+              "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
               "teacher_notes": {
-                "hinge_question": "Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
-                "source_context": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal. **Hinge Question:** Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
-                "provenance_breakdown": {
-                  "author": "John Stow, London tailor, antiquary, and eyewitness observer.",
-                  "audience": "Citizens of London, city aldermen, and Elizabethan scholars.",
-                  "motive": "Documenting the historic geography of London while warning of rapid urban decay."
-                }
+                "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
+                "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
               },
-              "source_context": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal.",
-              "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sA.mp3",
-              "studio_voice_label": "John Stow (1598)"
+              "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
+              "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+              "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain)."
             }
           ],
           "source": {
             "id": "water_l3_src_a",
             "letter": "A",
             "type": "written",
-            "title": "Source A: John Stow, 'A Survey of London' on Overcrowded Tenements & Street Filth (1598)",
-            "caption": "Antiquarian survey describing the overcrowding, cantilevered wooden houses, and choked sewage ditches of late Elizabethan London (British Library / STC 23341).",
-            "author": "John Stow, London Historian & Antiquary",
-            "date": "1598",
-            "content": "The town ditch without the wall was formerly kept sweet and clean, but is now of late encroached upon, and by daily casting in of dead beasts, offal, and the filth of tenements, so choked up that the air is become corrupt... In many narrow lanes, the upper stories of timber houses do overhang the streets so closely that light is excluded, and the open kennels run with thick foul grease and chamber-pot waste.",
-            "question_badge": "TUDOR URBAN OVERCROWDING",
-            "question": "What does John Stow's survey reveal about how rapid population growth overwhelmed Tudor London's streets?",
-            "model_answer": "Stow reveals that rapid migration led landlords to subdivide tenements and build overhanging timber houses that blocked sunlight. Furthermore, ancient ditches and street gutters were choked with dead animals and chamber-pot sewage, creating corrupt air and severe filth.",
-            "context": "Antiquary John Stow surveyed every ward of Elizabethan London, recording how rural enclosure and rapid migration were turning ancient parish streets into overcrowded, unsanitary slums.",
+            "title": "Source A (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
+            "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
+            "author": "Lord Mayor and Aldermen of the City of London",
+            "date": "1665",
+            "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source E)?",
+            "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
+            "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
             "teacher_notes": {
-              "hinge_question": "Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
-              "source_context": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal. **Hinge Question:** Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
-              "provenance_breakdown": {
-                "author": "John Stow, London tailor, antiquary, and eyewitness observer.",
-                "audience": "Citizens of London, city aldermen, and Elizabethan scholars.",
-                "motive": "Documenting the historic geography of London while warning of rapid urban decay."
-              }
+              "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
+              "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
             },
-            "source_context": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal.",
-            "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sA.mp3",
-            "studio_voice_label": "John Stow (1598)"
+            "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
+            "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+            "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain)."
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1500 and 1700, England’s population doubled from 2.5 million to over 5 million. Rural migrants crowded into Tudor and Stuart London, swelling the metropolis to over 500,000 residents packed into overhanging timber tenements along narrow alleys.</p><p class=\"prose-p\">Poorer families lived in damp cellars choked with nightsoil and animal refuse. Rapid crowding overwhelmed Tudor waste systems, backyard cesspits, and leaky water pipes bored from hollowed-out elm tree trunks. Only the Great Fire of London in September 1666 cleared many of those wooden slums.</p>",
           "image": "/images/ks3_was/was_l3_b0_old_london_bridge_houses_1630.jpg",
@@ -4696,53 +4659,45 @@
             {
               "id": "water_l3_src_c",
               "letter": "C",
-              "type": "visual",
-              "src": "/images/new_river_head_hollar_1665.jpg",
-              "image": "/images/new_river_head_hollar_1665.jpg",
-              "title": "Source C: Contemporary Etching of the New River Head and Water House at Islington by Wenceslaus Hollar (1665)",
-              "caption": "Original copper etching depicting the Water House and reservoir basins at New River Head, Islington, engineered between 1609 and 1613 by Sir Hugh Myddelton to supply fresh water to London (British Museum / Yale Centre for British Art).",
-              "author": "Wenceslaus Hollar, Bohemian-English Printmaker",
-              "date": "1665",
-              "question_badge": "17TH-CENTURY HYDRAULIC INFRASTRUCTURE",
-              "question": "What does Source C show about how Sir Hugh Myddelton engineered a fresh water supply for London?",
-              "model_answer": "Source C shows the New River Head reservoir basin and two-storey Water House in Islington, where fresh water brought by a 38-mile canal was impounded and fed into wooden gravity pipes. This proves that large-scale civil engineering was used to supply fresh water to the growing capital.",
-              "context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Chadwell and Amwell to Islington, where wooden elm-trunk pipes carried water to paying subscribers.",
+              "type": "written",
+              "title": "Source C (Eyewitness Pamphlet): Thomas Dekker, The Wonderfull Yeare (1603)",
+              "caption": "London writer Thomas Dekker describing the panic, looting, and mass family burials during the devastating 1603 London plague outbreak.",
+              "author": "Thomas Dekker (London Pamphlet Writer)",
+              "date": "1603",
+              "question_badge": "Author’s Purpose",
+              "question": "How does Thomas Dekker’s description of \"dead Marches\" help us understand the human impact of plague beyond numbers on a Bill of Mortality?",
+              "model_answer": "Dekker captures the terror of whole families—husbands, wives, and children—being carried together to shared mass graves while everyday law and order broke down. His vivid eyewitness language shows how plague tore apart London’s poorest neighbourhoods.",
+              "context": "Before the Great Plague of 1665, London suffered repeated outbreaks including the deadly 1603 plague that killed over 30,000 people. Playwright and pamphlet writer Thomas Dekker stayed in the city and recorded the fear gripping ordinary families.",
               "teacher_notes": {
-                "hinge_question": "Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
-                "source_context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington. **Hinge Question:** Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
-                "provenance_breakdown": {
-                  "author": "Wenceslaus Hollar, master topographical etcher in Stuart London.",
-                  "audience": "Educated Stuart collectors, London aldermen, and historians.",
-                  "motive": "Accurately documenting London’s landmark civil engineering projects and landscapes."
-                }
+                "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables. **Class Discussion:** What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?",
+                "hinge_question": "What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?"
               },
-              "source_context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington."
+              "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables.",
+              "content": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
+              "text": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
+              "citation": "Thomas Dekker, The Wonderfull Yeare (London: Thomas Creede, 1603); Luminarium / EEBO-TCP (Public Domain)."
             }
           ],
           "source": {
             "id": "water_l3_src_c",
             "letter": "C",
-            "type": "visual",
-            "src": "/images/new_river_head_hollar_1665.jpg",
-            "image": "/images/new_river_head_hollar_1665.jpg",
-            "title": "Source C: Contemporary Etching of the New River Head and Water House at Islington by Wenceslaus Hollar (1665)",
-            "caption": "Original copper etching depicting the Water House and reservoir basins at New River Head, Islington, engineered between 1609 and 1613 by Sir Hugh Myddelton to supply fresh water to London (British Museum / Yale Centre for British Art).",
-            "author": "Wenceslaus Hollar, Bohemian-English Printmaker",
-            "date": "1665",
-            "question_badge": "17TH-CENTURY HYDRAULIC INFRASTRUCTURE",
-            "question": "What does Source C show about how Sir Hugh Myddelton engineered a fresh water supply for London?",
-            "model_answer": "Source C shows the New River Head reservoir basin and two-storey Water House in Islington, where fresh water brought by a 38-mile canal was impounded and fed into wooden gravity pipes. This proves that large-scale civil engineering was used to supply fresh water to the growing capital.",
-            "context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Chadwell and Amwell to Islington, where wooden elm-trunk pipes carried water to paying subscribers.",
+            "type": "written",
+            "title": "Source C (Eyewitness Pamphlet): Thomas Dekker, The Wonderfull Yeare (1603)",
+            "caption": "London writer Thomas Dekker describing the panic, looting, and mass family burials during the devastating 1603 London plague outbreak.",
+            "author": "Thomas Dekker (London Pamphlet Writer)",
+            "date": "1603",
+            "question_badge": "Author’s Purpose",
+            "question": "How does Thomas Dekker’s description of \"dead Marches\" help us understand the human impact of plague beyond numbers on a Bill of Mortality?",
+            "model_answer": "Dekker captures the terror of whole families—husbands, wives, and children—being carried together to shared mass graves while everyday law and order broke down. His vivid eyewitness language shows how plague tore apart London’s poorest neighbourhoods.",
+            "context": "Before the Great Plague of 1665, London suffered repeated outbreaks including the deadly 1603 plague that killed over 30,000 people. Playwright and pamphlet writer Thomas Dekker stayed in the city and recorded the fear gripping ordinary families.",
             "teacher_notes": {
-              "hinge_question": "Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
-              "source_context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington. **Hinge Question:** Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
-              "provenance_breakdown": {
-                "author": "Wenceslaus Hollar, master topographical etcher in Stuart London.",
-                "audience": "Educated Stuart collectors, London aldermen, and historians.",
-                "motive": "Accurately documenting London’s landmark civil engineering projects and landscapes."
-              }
+              "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables. **Class Discussion:** What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?",
+              "hinge_question": "What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?"
             },
-            "source_context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington."
+            "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables.",
+            "content": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
+            "text": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
+            "citation": "Thomas Dekker, The Wonderfull Yeare (London: Thomas Creede, 1603); Luminarium / EEBO-TCP (Public Domain)."
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Shallow London wells tasted foul by 1609, so King James I backed goldsmith and financier Sir Hugh Myddelton’s clean-water plan. Opened in 1613, the hand-dug New River wound 38 miles from fresh springs in Hertfordshire (Amwell and Chadwell) into Islington.</p><p class=\"prose-p\">Hollowed-out elm pipes carried clean spring water across London, yet only to wealthy homes paying yearly fees. Poorer families unable to afford private pipes still bought buckets from street carriers or drank dirty river water.</p>",
           "image": "/images/ks3_was/was_l3_b2_wooden_water_pipe_trunk.jpg",
@@ -4963,9 +4918,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal. **Hinge Question:** Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
+          "Source A": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
           "Source B": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-          "Source C": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington. **Hinge Question:** Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
+          "Source C": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables. **Class Discussion:** What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?",
           "Source D": "London townhouses had brick or timber cesspools beneath basements. **Hinge Question:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
           "Source E": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?"
         },
@@ -5606,27 +5561,22 @@
           "id": "water_l3_src_a",
           "letter": "A",
           "type": "written",
-          "title": "Source A: John Stow, 'A Survey of London' on Overcrowded Tenements & Street Filth (1598)",
-          "caption": "Antiquarian survey describing the overcrowding, cantilevered wooden houses, and choked sewage ditches of late Elizabethan London (British Library / STC 23341).",
-          "author": "John Stow, London Historian & Antiquary",
-          "date": "1598",
-          "content": "The town ditch without the wall was formerly kept sweet and clean, but is now of late encroached upon, and by daily casting in of dead beasts, offal, and the filth of tenements, so choked up that the air is become corrupt... In many narrow lanes, the upper stories of timber houses do overhang the streets so closely that light is excluded, and the open kennels run with thick foul grease and chamber-pot waste.",
-          "question_badge": "TUDOR URBAN OVERCROWDING",
-          "question": "What does John Stow's survey reveal about how rapid population growth overwhelmed Tudor London's streets?",
-          "model_answer": "Stow reveals that rapid migration led landlords to subdivide tenements and build overhanging timber houses that blocked sunlight. Furthermore, ancient ditches and street gutters were choked with dead animals and chamber-pot sewage, creating corrupt air and severe filth.",
-          "context": "Antiquary John Stow surveyed every ward of Elizabethan London, recording how rural enclosure and rapid migration were turning ancient parish streets into overcrowded, unsanitary slums.",
+          "title": "Source A (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
+          "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
+          "author": "Lord Mayor and Aldermen of the City of London",
+          "date": "1665",
+          "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source E)?",
+          "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
+          "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
           "teacher_notes": {
-            "hinge_question": "Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
-            "source_context": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal. **Hinge Question:** Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?",
-            "provenance_breakdown": {
-              "author": "John Stow, London tailor, antiquary, and eyewitness observer.",
-              "audience": "Citizens of London, city aldermen, and Elizabethan scholars.",
-              "motive": "Documenting the historic geography of London while warning of rapid urban decay."
-            }
+            "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
+            "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
           },
-          "source_context": "Antiquary John Stow surveyed every ward of Elizabethan London, documenting how rapid migration from the countryside had divided ancient family homes into overcrowded tenements without sewage disposal.",
-          "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sA.mp3",
-          "studio_voice_label": "John Stow (1598)"
+          "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
+          "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+          "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain)."
         },
         {
           "id": "water_l3_src_b",
@@ -5656,27 +5606,23 @@
         {
           "id": "water_l3_src_c",
           "letter": "C",
-          "type": "visual",
-          "src": "/images/new_river_head_hollar_1665.jpg",
-          "image": "/images/new_river_head_hollar_1665.jpg",
-          "title": "Source C: Contemporary Etching of the New River Head and Water House at Islington by Wenceslaus Hollar (1665)",
-          "caption": "Original copper etching depicting the Water House and reservoir basins at New River Head, Islington, engineered between 1609 and 1613 by Sir Hugh Myddelton to supply fresh water to London (British Museum / Yale Centre for British Art).",
-          "author": "Wenceslaus Hollar, Bohemian-English Printmaker",
-          "date": "1665",
-          "question_badge": "17TH-CENTURY HYDRAULIC INFRASTRUCTURE",
-          "question": "What does Source C show about how Sir Hugh Myddelton engineered a fresh water supply for London?",
-          "model_answer": "Source C shows the New River Head reservoir basin and two-storey Water House in Islington, where fresh water brought by a 38-mile canal was impounded and fed into wooden gravity pipes. This proves that large-scale civil engineering was used to supply fresh water to the growing capital.",
-          "context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Chadwell and Amwell to Islington, where wooden elm-trunk pipes carried water to paying subscribers.",
+          "type": "written",
+          "title": "Source C (Eyewitness Pamphlet): Thomas Dekker, The Wonderfull Yeare (1603)",
+          "caption": "London writer Thomas Dekker describing the panic, looting, and mass family burials during the devastating 1603 London plague outbreak.",
+          "author": "Thomas Dekker (London Pamphlet Writer)",
+          "date": "1603",
+          "question_badge": "Author’s Purpose",
+          "question": "How does Thomas Dekker’s description of \"dead Marches\" help us understand the human impact of plague beyond numbers on a Bill of Mortality?",
+          "model_answer": "Dekker captures the terror of whole families—husbands, wives, and children—being carried together to shared mass graves while everyday law and order broke down. His vivid eyewitness language shows how plague tore apart London’s poorest neighbourhoods.",
+          "context": "Before the Great Plague of 1665, London suffered repeated outbreaks including the deadly 1603 plague that killed over 30,000 people. Playwright and pamphlet writer Thomas Dekker stayed in the city and recorded the fear gripping ordinary families.",
           "teacher_notes": {
-            "hinge_question": "Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
-            "source_context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington. **Hinge Question:** Why did the New River Project primarily benefit wealthy Londoners while leaving poor slum areas vulnerable to water-borne disease?",
-            "provenance_breakdown": {
-              "author": "Wenceslaus Hollar, master topographical etcher in Stuart London.",
-              "audience": "Educated Stuart collectors, London aldermen, and historians.",
-              "motive": "Accurately documenting London’s landmark civil engineering projects and landscapes."
-            }
+            "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables. **Class Discussion:** What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?",
+            "hinge_question": "What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?"
           },
-          "source_context": "Completed in 1613 with financial backing from King James I, the New River brought spring water from Hertfordshire into Islington."
+          "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables.",
+          "content": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
+          "text": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
+          "citation": "Thomas Dekker, The Wonderfull Yeare (London: Thomas Creede, 1603); Luminarium / EEBO-TCP (Public Domain)."
         },
         {
           "id": "water_l3_src_d",
@@ -6452,19 +6398,23 @@
         {
           "id": "water_l4_src_d",
           "letter": "Source D",
-          "type": "visual",
-          "title": "Source D: 'Father Thames Introducing His Offspring to the Fair City of London' (Punch, July 1858)",
-          "caption": "Source D: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\" (Punch, 3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
-          "image": "/images/ks3_was/was_l4_s3_father_thames_punch_1858.jpg",
-          "source_context": "Published in Punch magazine at the peak of the Great Stink in July 1858. The cartoon personifies the River Thames as a decrepit, slime-covered old man presenting his deadly children—Diphtheria, Scrofula, and Cholera—to the female embodiment of the City of London.",
-          "model_answer": "Source D reveals deep public anger and disgust towards the toxic condition of the River Thames, portraying it as a lethal source of pestilence and preventable death. By depicting the river introducing diseases directly to London, Punch mocked the failure of government authorities to clean up the river until it threatened the entire metropolis.",
-          "context": "Published in Punch magazine at the peak of the Great Stink in July 1858. The cartoon personifies the River Thames as a decrepit, slime-covered old man presenting his deadly children—Diphtheria, Scrofula, and Cholera—to the female embodiment of the City of London.",
-          "src": "/images/ks3_was/was_l4_s3_father_thames_punch_1858.jpg",
-          "image_alt": "John Leech’s 3 July 1858 Punch cartoon titled FATHER THAMES INTRODUCING HIS OFFSPRING TO THE FAIR CITY OF LONDON showing filthy river-god Father Thames rising from sewage and dead animals to present Diphtheria, Scrofula, and Cholera to Britannia",
+          "type": "written",
+          "title": "Source D (Slum Investigation): Henry Mayhew on Jacob’s Island, Bermondsey (24 September 1849)",
+          "caption": "Investigative reporter Henry Mayhew visiting Jacob’s Island in Bermondsey during London’s 1849 cholera epidemic, where poor families drew drinking water directly from a tidal open sewer ditch.",
+          "source_context": "Replacing the cross-unit duplicate Punch \"Father Thames\" cartoon with Mayhew’s 1849 Bermondsey report gives pupils direct on-the-ground evidence of slum drinking water.",
+          "model_answer": "Residents had no choice but to drink thick, sewage-filled water that looked like \"strong green tea\" and \"watery mud\". Because cholera spreads through contaminated water, families living around open sewers were poisoned every time they drank.",
+          "context": "During the deadly 1849 cholera outbreak, journalist Henry Mayhew walked through Bermondsey’s Jacob’s Island—one of London’s poorest riverside slums—and interviewed residents who had no piped clean water and had to lower buckets into the open sewer ditch.",
           "teacher_notes": {
-            "hinge_question": "Why did the stench of the Thames in 1858 succeed in forcing Parliament to act when thirty years of cholera deaths in the slums had failed?"
+            "source_context": "Replacing the cross-unit duplicate Punch \"Father Thames\" cartoon with Mayhew’s 1849 Bermondsey report gives pupils direct on-the-ground evidence of slum drinking water. **Class Discussion:** Why did middle-class readers of The Morning Chronicle react so strongly to Mayhew comparing Bermondsey’s water to \"strong green tea\"?",
+            "hinge_question": "Why did middle-class readers of The Morning Chronicle react so strongly to Mayhew comparing Bermondsey’s water to \"strong green tea\"?"
           },
-          "question": "What can you infer from Source D about public attitudes toward the pollution of the River Thames in the summer of 1858?"
+          "question": "How does Henry Mayhew’s description of Bermondsey’s drinking water explain why cholera struck London’s poorest districts so severely?",
+          "author": "Henry Mayhew (Investigative Journalist)",
+          "date": "24 September 1849",
+          "content": "“Here stands, as it were, the very capital of cholera, the Jessore of London - JACOB’S ISLAND, a patch of ground insulated by the common sewer... As we passed along the reeking banks of the sewer, the sun shone upon a narrow slip of the water. In the bright light it appeared the colour of strong green tea, and positively looked as solid as black marble in the shadow - indeed it was more like watery mud than muddy water; and yet we were assured this was the only water the wretched inhabitants had to drink.”",
+          "text": "“Here stands, as it were, the very capital of cholera, the Jessore of London - JACOB’S ISLAND, a patch of ground insulated by the common sewer... As we passed along the reeking banks of the sewer, the sun shone upon a narrow slip of the water. In the bright light it appeared the colour of strong green tea, and positively looked as solid as black marble in the shadow - indeed it was more like watery mud than muddy water; and yet we were assured this was the only water the wretched inhabitants had to drink.”",
+          "citation": "Henry Mayhew, Letter to The Morning Chronicle (24 September 1849); Dictionary of Victorian London (Public Domain).",
+          "question_badge": "Cross-Referencing"
         },
         {
           "id": "water_l4_src_e",
@@ -6573,7 +6523,8 @@
           "Source Source B": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an unpaved slum court dominated by a coffin merchant, a child playing on a dungheap, and raw sewage seeping from broken privies. **Hinge Question:** Did mid-Victorian cartoonists like Leech believe cholera was spread by bad smells (miasma) or by contaminated water?",
           "Source Source C": "Written by barrister and Poor Law commissioner Edwin Chadwick in 1842 after surveying over 2,000 local doctors across England, Wales, and Scotland. Chadwick compiled death rates, wage levels, and drainage conditions to show that filth caused premature death and cost taxpayers millions in poor relief. **Hinge Question:** Why did Chadwick believe that spending public taxes on sewers would actually make Britain richer rather than poorer?",
           "Source Source D": "Published in Punch magazine at the peak of the Great Stink in July 1858. The cartoon personifies the River Thames as a decrepit, slime-covered old man presenting his deadly children—Diphtheria, Scrofula, and Cholera—to the female embodiment of the City of London. **Hinge Question:** Why did the stench of the Thames in 1858 succeed in forcing Parliament to act when thirty years of cholera deaths in the slums had failed?",
-          "Source Source E": "Published in The Illustrated London News during the peak construction of Bazalgette's 82-mile sewer system. Navvies excavated deep trenches through London streets, laying egg-shaped brick tunnels that used natural gravity gradients to carry waste away from the Thames. **Hinge Question:** Why was the egg-shaped cross-section of Bazalgette's brick sewers essential for preventing blockages during dry summer spells?"
+          "Source Source E": "Published in The Illustrated London News during the peak construction of Bazalgette's 82-mile sewer system. Navvies excavated deep trenches through London streets, laying egg-shaped brick tunnels that used natural gravity gradients to carry waste away from the Thames. **Hinge Question:** Why was the egg-shaped cross-section of Bazalgette's brick sewers essential for preventing blockages during dry summer spells?",
+          "Source D": "Replacing the cross-unit duplicate Punch \"Father Thames\" cartoon with Mayhew’s 1849 Bermondsey report gives pupils direct on-the-ground evidence of slum drinking water. **Class Discussion:** Why did middle-class readers of The Morning Chronicle react so strongly to Mayhew comparing Bermondsey’s water to \"strong green tea\"?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -8061,17 +8012,23 @@
         {
           "id": "water_l5_src_b",
           "letter": "Source B",
-          "type": "visual",
-          "title": "Source B: Dr John Snow's Published Case Study: The Lion Brewery Anomaly (1855)",
-          "caption": "Facsimile of page 42 from Dr John Snow's 1855 treatise detailing the total absence of cholera fatalities among workers at the Lion Brewery.",
-          "image": "/images/snow_treatise_page_42_brewery.jpg",
-          "source_context": "Published by Dr John Snow in On the Mode of Communication of Cholera (London: John Churchill, 1855). Snow documented how 70 workers in the Lion Brewery on Broad Street escaped cholera entirely because their employer supplied them with free beer, preventing them from drinking water from the contaminated pump.",
-          "model_answer": "Snow used the brewery anomaly to disprove miasma theory by showing that people breathing the exact same foul Soho air survived completely unscathed if they did not swallow pump water. Because the 70 draymen and maltsters drank only fermented beer and possessed a private well on site, their total immunity provided positive proof that cholera was ingested through contaminated drinking water.",
-          "context": "Published by Dr John Snow in On the Mode of Communication of Cholera (London: John Churchill, 1855). Snow documented how 70 workers in the Lion Brewery on Broad Street escaped cholera entirely because their employer supplied them with free beer, preventing them from drinking water from the contaminated pump.",
+          "type": "written",
+          "title": "Source B (Epidemiological Case Study): John Snow on Susannah Eley of Hampstead (1855)",
+          "caption": "Dr John Snow’s 1855 investigation into the death of 59-year-old widow Susannah Eley in Hampstead—miles away from Soho—who died after having Broad Street pump water carted to her home.",
+          "source_context": "Featuring Susannah Eley humanises Snow’s epidemiology and replaces a dense book facsimile with one of the most famous detective breakthroughs in medical history.",
+          "model_answer": "Because Susannah Eley lived far from Soho’s foul air yet had Broad Street water delivered to her house every day, her death could not be explained by local miasma. It proved that cholera travelled inside the contaminated pump water itself.",
+          "context": "Most Victorian doctors insisted cholera travelled through bad air (\"miasma\") over Soho. To prove cholera was carried in water instead, John Snow tracked down Susannah Eley, a widow living in clean, breezy Hampstead who had never visited Soho—yet died of cholera after drinking bottled Broad Street water.",
           "teacher_notes": {
-            "hinge_question": "How did the zero death rate at the Lion Brewery deal a fatal blow to the miasma theory of cholera transmission?"
+            "source_context": "Featuring Susannah Eley humanises Snow’s epidemiology and replaces a dense book facsimile with one of the most famous detective breakthroughs in medical history. **Class Discussion:** If Susannah Eley’s case proved Snow right in 1855, why did many Victorian doctors still refuse to accept his waterborne theory for years?",
+            "hinge_question": "If Susannah Eley’s case proved Snow right in 1855, why did many Victorian doctors still refuse to accept his waterborne theory for years?"
           },
-          "question": "How did Dr John Snow use the anomalous case of the Lion Brewery in Source B to test and confirm his waterborne hypothesis?"
+          "question": "Why was the tragic death of widow Susannah Eley miles away in Hampstead such decisive proof for Dr John Snow’s theory?",
+          "author": "Dr John Snow (Recording Susannah Eley’s Case)",
+          "date": "1855",
+          "content": "“In the ‘Weekly Return of Births and Deaths’ of September 9th, the following death is recorded as occurring in the Hampstead district: ‘At West-end, on 2nd September, the widow of a percussion-cap maker, aged 59 years, diarrhœa two hours, cholera epidemica sixteen hours.’ I was informed by this lady’s son that she had not been in the neighbourhood of Broad-street for many months. A cart went from Broad-street to West-end every day, and it was the custom to take out a large bottle of the water from the pump in Broad-street, as she preferred it.”",
+          "text": "“In the ‘Weekly Return of Births and Deaths’ of September 9th, the following death is recorded as occurring in the Hampstead district: ‘At West-end, on 2nd September, the widow of a percussion-cap maker, aged 59 years, diarrhœa two hours, cholera epidemica sixteen hours.’ I was informed by this lady’s son that she had not been in the neighbourhood of Broad-street for many months. A cart went from Broad-street to West-end every day, and it was the custom to take out a large bottle of the water from the pump in Broad-street, as she preferred it.”",
+          "citation": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (London: John Churchill, 1855), pp. 44–45; Oxford Academic / IJE (Public Domain).",
+          "question_badge": "Source Inference"
         },
         {
           "id": "water_l5_src_c",
@@ -8214,7 +8171,8 @@
           "Source Source B": "Published by Dr John Snow in On the Mode of Communication of Cholera (London: John Churchill, 1855). Snow documented how 70 workers in the Lion Brewery on Broad Street escaped cholera entirely because their employer supplied them with free beer, preventing them from drinking water from the contaminated pump. **Hinge Question:** How did the zero death rate at the Lion Brewery deal a fatal blow to the miasma theory of cholera transmission?",
           "Source Source C": "Written by Reverend Henry Whitehead in the Report of the St James Vestry Cholera Inquiry Committee (1855). Whitehead originally believed in miasma and set out to disprove Dr John Snow’s water theory, but his thorough house-to-house pastoral interviews uncovered the index case and the physical breach between the cesspool and the well. **Hinge Question:** Why was Reverend Whitehead’s collaboration vital in convincing a sceptical medical establishment of Snow’s waterborne discovery?",
           "Source Source D": "Published by French chemist Louis Pasteur in his 1861 treatise Mémoire sur les corpuscules organisés qui existent dans l'atmosphère. Pasteur demonstrated that nutrient broth remained sterile when curved flask necks trapped falling airborne dust particles, but fermented rapidly when the necks were broken. **Hinge Question:** Why did Robert Koch's 1884 identification of Vibrio cholerae depend fundamentally on Pasteur's earlier swan-neck flask discoveries?",
-          "Source Source E": "Passed by Benjamin Disraeli's Conservative administration in 1875 to consolidate and replace over one hundred fragmented sanitary statutes. Unlike the 1848 Act, this statute was completely compulsory and legally binding on every town and rural district in England and Wales. **Hinge Question:** Why did it take until 1875 for the British Parliament to make sanitary provision legally compulsory rather than merely optional?"
+          "Source Source E": "Passed by Benjamin Disraeli's Conservative administration in 1875 to consolidate and replace over one hundred fragmented sanitary statutes. Unlike the 1848 Act, this statute was completely compulsory and legally binding on every town and rural district in England and Wales. **Hinge Question:** Why did it take until 1875 for the British Parliament to make sanitary provision legally compulsory rather than merely optional?",
+          "Source B": "Featuring Susannah Eley humanises Snow’s epidemiology and replaces a dense book facsimile with one of the most famous detective breakthroughs in medical history. **Class Discussion:** If Susannah Eley’s case proved Snow right in 1855, why did many Victorian doctors still refuse to accept his waterborne theory for years?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -9728,28 +9686,23 @@
         {
           "id": "water_l6_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/ks3_was/was_l4_b2_edwin_chadwick_portrait.jpg",
-          "image": "/images/ks3_was/was_l4_b2_edwin_chadwick_portrait.jpg",
-          "title": "Source A: Portrait and Sanitary Campaign of Edwin Chadwick (1800–1890)",
-          "caption": "Source A: Portrait photograph of Sir Edwin Chadwick (1800–1890, Wellcome Collection M0010963), utilitarian reformer whose 1842 Sanitary Report forced the British state to confront the link between urban slum filth and mortality.",
-          "author": "Victorian Portrait Studio",
-          "date": "c. 1860",
-          "question_badge": "THE 19TH-CENTURY CRISIS & CHADWICK",
-          "question": "What role did Edwin Chadwick play in initiating the 19th-century public health campaign?",
-          "model_answer": "Source A represents Edwin Chadwick, whose 1842 report forced politicians to confront the terrible sanitary conditions of the working class. His energetic campaigning laid the foundation for government intervention and the first Public Health Acts.",
-          "context": "Chadwick was a dogmatic, determined social reformer. He believed that filthy living conditions caused pauperism, and that cleaning cities was the most efficient way to reduce welfare costs for taxpayers.",
+          "type": "written",
+          "title": "Source A (Social Reform Essay): Octavia Hill, Homes of the London Poor (1875)",
+          "caption": "Victorian housing pioneer Octavia Hill describing the squalid tenement conditions she confronted when buying and reforming London slum courts in the 1860s–1870s.",
+          "author": "Octavia Hill (Housing & Public Health Reformer)",
+          "date": "1875",
+          "question_badge": "Perspective & Voice",
+          "question": "Based on Octavia Hill’s account, why were underground sewers alone not enough to solve Victorian Britain’s public health crisis?",
+          "model_answer": "Even after major sewers were built, unemptied rubbish, rotting food, and filthy staircases still poisoned families packed into single-room kitchens. Hill shows that lasting public health required decent housing management and local action as well as big engineering.",
+          "context": "While male engineers like Joseph Bazalgette built London’s underground sewers, female reformer Octavia Hill (later a co-founder of the National Trust) tackled slum housing from the inside by repairing tenements, clearing waste, and creating safe, clean homes for working-class families.",
           "teacher_notes": {
-            "hinge_question": "Why is Chadwick considered the father of British public health despite his mistaken belief in miasma?",
-            "source_context": "Chadwick was a dogmatic social reformer who proved filthy living conditions caused pauperism. **Hinge Question:** Why is Chadwick considered the father of British public health despite his mistaken belief in miasma?",
-            "provenance_breakdown": {
-              "author": "Victorian studio portrait photographer.",
-              "audience": "Victorian society, parliamentary reformers, and posterity.",
-              "motive": "Documenting the influential architect of the English public health movement."
-            }
+            "source_context": "Replacing the duplicate Chadwick portrait in Lesson 6 with Octavia Hill removes intra-unit duplication and highlights female leadership in Victorian urban reform. **Class Discussion:** How does Octavia Hill’s hands-on work in London tenements compare with national laws like the 1875 Public Health Act?",
+            "hinge_question": "How does Octavia Hill’s hands-on work in London tenements compare with national laws like the 1875 Public Health Act?"
           },
-          "source_context": "Chadwick was a dogmatic social reformer who proved filthy living conditions caused pauperism.",
-          "image_alt": "Three-quarter-length Victorian portrait photograph of sanitary reformer Sir Edwin Chadwick in dark frock coat, white collar, and bow tie"
+          "source_context": "Replacing the duplicate Chadwick portrait in Lesson 6 with Octavia Hill removes intra-unit duplication and highlights female leadership in Victorian urban reform.",
+          "content": "“In many of the houses the dustbins were utterly unapproachable, and cabbage leaves, stale fish, and every sort of dirt were lying in the passages and on the stairs; in some the back kitchen had been used as a dustbin, but had not been emptied for years, and the dust filtered through into the front kitchens, which were the sole living and sleeping rooms of some families; in some, the kitchen stairs were many inches thick with dirt, which was so hardened that a shovel had to be used to get it off...”",
+          "text": "“In many of the houses the dustbins were utterly unapproachable, and cabbage leaves, stale fish, and every sort of dirt were lying in the passages and on the stairs; in some the back kitchen had been used as a dustbin, but had not been emptied for years, and the dust filtered through into the front kitchens, which were the sole living and sleeping rooms of some families; in some, the kitchen stairs were many inches thick with dirt, which was so hardened that a shovel had to be used to get it off...”",
+          "citation": "Octavia Hill, Homes of the London Poor (London/New York, 1875); University of Illinois Digital Library (Public Domain)."
         },
         {
           "id": "water_l6_src_b",
@@ -9779,28 +9732,23 @@
         {
           "id": "water_l6_src_c",
           "letter": "C",
-          "type": "visual",
-          "src": "/images/ks3_was/was_l4_s4_bazalgette_wick_lane_sewers_1859.jpg",
-          "image": "/images/ks3_was/was_l4_s4_bazalgette_wick_lane_sewers_1859.jpg",
-          "title": "Source C: Construction of the Low-Level Intercepting Sewer (1862)",
-          "caption": "Source C: Engraving from The Illustrated London News (1859, Wellcome Collection V0020257) showing bricklayers and navvies constructing the arched brick tunnels of Sir Joseph Bazalgette’s London main drainage network near Old Ford.",
-          "author": "The Illustrated London News Special Artist",
-          "date": "1862",
-          "question_badge": "REASON 2: CIVIL ENGINEERING & MAIN DRAINAGE",
-          "question": "Why was the construction of Bazalgette's intercepting sewers an engineering triumph?",
-          "model_answer": "Source C shows bricklayers constructing massive egg-shaped subterranean brick tunnels. This engineering masterpiece diverted hundreds of millions of gallons of sewage eastward away from London, permanently ending water-borne cholera epidemics in the capital.",
-          "context": "Bazalgette oversaw the laying of 318 million bricks, 82 miles of underground main intercepting sewers, and 1,100 miles of street sewers. The egg shape ensured self-scouring velocity even during dry spells.",
+          "type": "written",
+          "title": "Source C (Medical Autobiography): Mary Seacole on Cholera Contagion (1857)",
+          "caption": "Jamaican-Scottish nurse and doctress Mary Seacole recalling her cholera treatment in Panama (1850) and challenging European medical experts who still denied cholera was contagious.",
+          "author": "Mary Seacole (Jamaican-Scottish Medical Practitioner)",
+          "date": "1857",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Mary Seacole’s autobiography show that Caribbean and local communities sometimes spotted how diseases spread faster than European medical professors?",
+          "model_answer": "Seacole notes that while the European medical \"faculty\" still argued over miasma, Jamaican and Panamanian people already recognised cholera as contagious and traced its arrival to travelling steamship passengers. Her voice widens public health history beyond European laboratories.",
+          "context": "Born in Kingston, Jamaica, Mary Seacole learned herbal and practical medicine from her mother and treated cholera epidemics in Jamaica and Panama before nursing British soldiers in the Crimea. In this extract, \"mustard emetics\" were remedies to induce vomiting, and \"calomel\" was a mercury-based purge.",
           "teacher_notes": {
-            "hinge_question": "Why did Bazalgette insist on testing every single batch of Portland cement, and how did this decision save London from sewer collapses?",
-            "source_context": "Bazalgette oversaw the construction of 82 miles of underground intercepting sewers using 318 million bricks. **Hinge Question:** Why did Bazalgette insist on testing every single batch of Portland cement, and how did this decision save London from sewer collapses?",
-            "provenance_breakdown": {
-              "author": "Illustrated London News staff artist.",
-              "audience": "Victorian reading public fascinated by British industrial and civil engineering triumphs.",
-              "motive": "Celebrating the unprecedented subterranean engineering works transforming London."
-            }
+            "source_context": "Replacing the duplicate Bazalgette sewer plate in Lesson 6 with Mary Seacole eliminates duplication and brings a Black British/Jamaican female medical voice into the synoptic masterclass. **Class Discussion:** Why did elite European doctors in the 1850s often dismiss practical medical knowledge from women and colonised practitioners like Mary Seacole?",
+            "hinge_question": "Why did elite European doctors in the 1850s often dismiss practical medical knowledge from women and colonised practitioners like Mary Seacole?"
           },
-          "source_context": "Bazalgette oversaw the construction of 82 miles of underground intercepting sewers using 318 million bricks.",
-          "image_alt": "1859 Illustrated London News wood engraving titled MAIN DRAINAGE OF THE METROPOLIS — SECTIONAL VIEW OF THE TUNNELS FROM WICK LANE, NEAR OLD FORD, BOW showing bricklayers and navvies on timber scaffolding building twin arched brick intercepting sewer tunnels"
+          "source_context": "Replacing the duplicate Bazalgette sewer plate in Lesson 6 with Mary Seacole eliminates duplication and brings a Black British/Jamaican female medical voice into the synoptic masterclass.",
+          "content": "“I succeeded in saving my first cholera patient in Cruces... mustard emetics, warm fomentations, mustard plasters on the stomach and back, and calomel... The faculty have not yet come to the conclusion that the cholera is contagious, but my people have always considered it to be so, and the poor Cruces folks did not hesitate to say that this new and terrible plague had been a fellow-traveler with the Americans.”",
+          "text": "“I succeeded in saving my first cholera patient in Cruces... mustard emetics, warm fomentations, mustard plasters on the stomach and back, and calomel... The faculty have not yet come to the conclusion that the cholera is contagious, but my people have always considered it to be so, and the poor Cruces folks did not hesitate to say that this new and terrible plague had been a fellow-traveler with the Americans.”",
+          "citation": "Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands (London: James Blackwood, 1857); Project MUSE / Internet Archive (Public Domain)."
         },
         {
           "id": "water_l6_src_d",
@@ -9933,9 +9881,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Chadwick was a dogmatic social reformer who proved filthy living conditions caused pauperism. **Hinge Question:** Why is Chadwick considered the father of British public health despite his mistaken belief in miasma?",
+          "Source A": "Replacing the duplicate Chadwick portrait in Lesson 6 with Octavia Hill removes intra-unit duplication and highlights female leadership in Victorian urban reform. **Class Discussion:** How does Octavia Hill’s hands-on work in London tenements compare with national laws like the 1875 Public Health Act?",
           "Source B": "Dr Arthur Hill Hassall analysed water samples from Soho during the outbreak. **Hinge Question:** Why did Victorian officials initially dismiss microscopic particles in drinking water as 'harmless vegetable matter'?",
-          "Source C": "Bazalgette oversaw the construction of 82 miles of underground intercepting sewers using 318 million bricks. **Hinge Question:** Why did Bazalgette insist on testing every single batch of Portland cement, and how did this decision save London from sewer collapses?",
+          "Source C": "Replacing the duplicate Bazalgette sewer plate in Lesson 6 with Mary Seacole eliminates duplication and brings a Black British/Jamaican female medical voice into the synoptic masterclass. **Class Discussion:** Why did elite European doctors in the 1850s often dismiss practical medical knowledge from women and colonised practitioners like Mary Seacole?",
           "Source D": "Pasteur's flasks proved microbes do not generate spontaneously. **Hinge Question:** How did Germ Theory change the focus of public health from cleaning bad smells to destroying invisible microscopic organisms?",
           "Source E": "Passed by Disraeli's government, the 1875 Act was the turning point in British public health, completely replacing laissez-faire with enforceable state duties. **Hinge Question:** Looking across the entire 19th century, which factor was most decisive in transforming public health: science, engineering, or government laws?"
         },

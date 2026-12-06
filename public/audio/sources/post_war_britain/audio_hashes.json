@@ -30,18 +30,18 @@
       "updatedAt": "2026-11-23T23:07:53.360Z"
     },
     "lesson_5_sA": {
-      "hash": "0da5987c2aa75251",
-      "bytes": 142700,
-      "voiceKey": "male_historian",
-      "badge": "Prime Minister Winston Churchill…",
-      "updatedAt": "2026-11-23T23:07:53.796Z"
+      "hash": "b32597b775c68127",
+      "bytes": 90476,
+      "voiceKey": "female_historian",
+      "badge": "Sui Kiritome",
+      "updatedAt": "2026-12-06T11:30:41.690Z"
     },
     "lesson_2_sA": {
-      "hash": "024c279826c5afe8",
-      "bytes": 152300,
+      "hash": "1195de2181299d7f",
+      "bytes": 83084,
       "voiceKey": "female_historian",
-      "badge": "Ministry of Health Circular on O…",
-      "updatedAt": "2026-11-23T23:12:02.613Z"
+      "badge": "Vernesta Camilla Cyril OBE",
+      "updatedAt": "2026-12-06T11:30:41.296Z"
     },
     "lesson_3_sA": {
       "hash": "4d7315ad4f6df5d1",
@@ -91,6 +91,34 @@
       "voiceKey": "female_historian",
       "badge": "The Representation of the People…",
       "updatedAt": "2026-11-23T23:12:16.143Z"
+    },
+    "lesson_1_sD": {
+      "hash": "f7de8172251edfc7",
+      "bytes": 76844,
+      "voiceKey": "female_historian",
+      "badge": "Princess Sophia Duleep Singh on…",
+      "updatedAt": "2026-12-06T11:30:40.911Z"
+    },
+    "lesson_5_sB": {
+      "hash": "9dc9eb70cec0d56b",
+      "bytes": 68108,
+      "voiceKey": "female_historian",
+      "badge": "Ann Pettitt",
+      "updatedAt": "2026-12-06T11:30:42.042Z"
+    },
+    "lesson_2_sB": {
+      "hash": "bdc8c33783fe61ce",
+      "bytes": 85772,
+      "voiceKey": "male_historian",
+      "badge": "Sylvia Diggory",
+      "updatedAt": "2026-12-06T11:30:42.683Z"
+    },
+    "lesson_4_sD": {
+      "hash": "30b719ad21a9b686",
+      "bytes": 96140,
+      "voiceKey": "male_historian",
+      "badge": "Roy Hackett Confronts the Bristo…",
+      "updatedAt": "2026-12-06T11:30:43.036Z"
     }
   }
 }

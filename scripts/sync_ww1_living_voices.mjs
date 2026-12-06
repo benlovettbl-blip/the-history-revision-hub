@@ -146,6 +146,11 @@ const GUIDED_READING_CAST = {
  */
 const SOURCE_CAST = {
   // great_war (Part 1 — Causes of WWI)
+  'great_war:lesson_1:B': {
+    voiceKey: 'male_historian',
+    style: 'solemn, dignified parliamentary defiance reading the March 1871 protest of the deputies of Alsace and Lorraine',
+    badge: 'Alsace-Lorraine Protest (1871)',
+  },
   'great_war:lesson_1:C': {
     voiceKey: 'male_historian',
     style: 'formal, solemn diplomatic archive reading of the 1871 Treaty of Frankfurt',
@@ -161,6 +166,11 @@ const SOURCE_CAST = {
     style: 'assertive German Foreign Secretary addressing the Reichstag demanding a Place in the Sun',
     badge: 'Bernhard von Bülow (1897)',
   },
+  'great_war:lesson_2:C': {
+    voiceKey: 'male_historian',
+    style: 'urgent, dignified, resolute reading of Herero Chief Samuel Maharero calling for united African resistance in 1904',
+    badge: 'Samuel Maharero (1904)',
+  },
   'great_war:lesson_2:D': {
     voiceKey: 'ww1_german_voice',
     style: 'imperious, resolute German Kaiser dictating an urgent diplomatic telegram from Tangier',
@@ -172,9 +182,9 @@ const SOURCE_CAST = {
     badge: 'David Lloyd George (1911)',
   },
   'great_war:lesson_3:A': {
-    voiceKey: 'male_historian',
-    style: 'clear, formal British parliamentary reading of the 1889 Naval Defence Act',
-    badge: 'Naval Defence Act (1889)',
+    voiceKey: 'female_historian',
+    style: 'passionate, fearless German socialist defying militarism and imperial judges in 1913 and 1914',
+    badge: 'Rosa Luxemburg (Sept 1913)',
   },
   'great_war:lesson_3:B': {
     voiceKey: 'ww1_german_voice',
@@ -202,9 +212,9 @@ const SOURCE_CAST = {
     badge: 'Franco-Russian Pact (1894)',
   },
   'great_war:lesson_4:C': {
-    voiceKey: 'ww1_german_voice',
-    style: 'aged, solemn Habsburg Emperor proclaiming sovereignty over Bosnia and Herzegovina',
-    badge: 'Emperor Franz Joseph (1908)',
+    voiceKey: 'female_historian',
+    style: 'compassionate, sober British humanitarian witness reporting civilian displacement during the Balkan Wars',
+    badge: 'M. Edith Durham (1914)',
   },
   'great_war:lesson_5:B': {
     voiceKey: 'ww1_german_voice',
@@ -217,9 +227,9 @@ const SOURCE_CAST = {
     badge: 'Vienna Ultimatum (23 July 1914)',
   },
   'great_war:lesson_5:D': {
-    voiceKey: 'ww1_british_officer',
-    style: 'grave, solemn imperial decree ordering general Russian mobilisation in July 1914',
-    badge: 'Tsar Nicholas II Decree (30 July 1914)',
+    voiceKey: 'male_historian',
+    style: 'urgent, eloquent French socialist pleading for European working-class unity to stop war in July 1914',
+    badge: 'Jean Jaurès (25 July 1914)',
   },
   'great_war:lesson_6:A': {
     voiceKey: 'ww1_german_voice',
@@ -237,9 +247,9 @@ const SOURCE_CAST = {
     badge: 'Fischer Thesis · Fritz Fischer',
   },
   'great_war:lesson_6:D': {
-    voiceKey: 'ww1_british_officer',
-    style: 'intimate, weary British Prime Minister confiding in a private letter during the August 1914 crisis',
-    badge: 'PM H. H. Asquith (2 Aug 1914)',
+    voiceKey: 'female_historian',
+    style: 'principled, prophetic Austrian Nobel Peace Prize laureate warning against European militarism in 1906',
+    badge: 'Bertha von Suttner (1906)',
   },
 
   // great_war_part2 (Part 2 — Fighting & Flawed Peace)
@@ -249,9 +259,9 @@ const SOURCE_CAST = {
     badge: 'Lord Kitchener (Sept 1914)',
   },
   'great_war_part2:lesson_1_enlistment:C': {
-    voiceKey: 'male_historian',
-    style: 'crisp War Office administrative directive sanctioning locally raised Pals Battalions',
-    badge: 'War Office Pals Directive (1914)',
+    voiceKey: 'ww1_british_woman',
+    style: 'bold, incisive East London suffragette challenging men-made governments rushing into war in August 1914',
+    badge: 'Sylvia Pankhurst (Aug 1914)',
   },
   'great_war_part2:lesson_1_enlistment:D': {
     voiceKey: 'female_historian',
@@ -264,9 +274,9 @@ const SOURCE_CAST = {
     badge: 'Pte. Arthur Savage · Eyewitness',
   },
   'great_war_part2:lesson_2_trenches_haig:B': {
-    voiceKey: 'ww1_british_officer',
-    style: 'clinical, sombre Royal Army Medical Corps officer recording severe trench foot and shell shock',
-    badge: 'RAMC Medical Report (1916)',
+    voiceKey: 'ww1_british_woman',
+    style: 'quiet, unflinching frontline field-hospital nurse describing the grim reality of trench casualties in 1916',
+    badge: 'Ellen N. La Motte (1916)',
   },
   'great_war_part2:lesson_2_trenches_haig:C': {
     voiceKey: 'ww1_british_officer',
@@ -298,10 +308,15 @@ const SOURCE_CAST = {
       },
     ],
   },
+  'great_war_part2:lesson_3_empire_troops:A': {
+    voiceKey: 'male_historian',
+    style: 'solemn, deeply moved reading of a wounded Punjabi Rajput soldier comparing Flanders to the Mahabharata in January 1915',
+    badge: 'Punjabi Sepoy Letter (Jan 1915)',
+  },
   'great_war_part2:lesson_3_empire_troops:E': {
     voiceKey: 'male_historian',
-    style: 'sobering, serious official inquiry detailing racial discrimination against British West Indies soldiers at Taranto',
-    badge: 'Taranto Inquiry Report (Dec 1918)',
+    style: 'calm, resolute, deeply moving reading of Reverend Isaac Wauchope Dyobha rallying African brothers aboard the sinking SS Mendi',
+    badge: 'Rev. Isaac Dyobha · SS Mendi (1917)',
   },
   'great_war_part2:lesson_4_home_front_dora:A': {
     voiceKey: 'male_historian',
@@ -349,9 +364,14 @@ const SOURCE_CAST = {
     badge: 'Gen. Erich Ludendorff (Aug 1918)',
   },
   'great_war_part2:lesson_5_versailles:B': {
+    voiceKey: 'ww1_british_woman',
+    style: 'sombre, compassionate Englishwoman in Berlin recording civilian horror at the continuing Allied blockade in November 1918',
+    badge: 'Evelyn Blücher Diary (Nov 1918)',
+  },
+  'great_war_part2:lesson_5_versailles:C': {
     voiceKey: 'male_historian',
-    style: 'solemn, historic reading of the 11 November 1918 Armistice military terms',
-    badge: 'Armistice Terms (11 Nov 1918)',
+    style: 'dignified, formal diplomatic reading of Nguyen Ai Quoc appealing for Vietnamese self-determination at Paris in June 1919',
+    badge: 'Nguyen Ai Quoc Petition (1919)',
   },
   'great_war_part2:lesson_5_versailles:D': {
     voiceKey: 'male_historian',

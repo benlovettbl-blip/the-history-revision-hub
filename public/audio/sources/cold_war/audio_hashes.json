@@ -9,11 +9,11 @@
       "updatedAt": "2026-11-23T23:04:46.511Z"
     },
     "lesson_7_sE": {
-      "hash": "7d85571fd183bbde",
-      "bytes": 225740,
+      "hash": "5d449eb88ceff1f6",
+      "bytes": 95372,
       "voiceKey": "male_historian",
-      "badge": "The Global Cold War and the Prox…",
-      "updatedAt": "2026-11-23T23:04:47.066Z"
+      "badge": "Patrice Lumumba at Congo’s Indep…",
+      "updatedAt": "2026-12-06T11:34:19.509Z"
     },
     "lesson_2_sD": {
       "hash": "9f5ed8ee854b7920",
@@ -23,11 +23,11 @@
       "updatedAt": "2026-11-23T23:05:09.888Z"
     },
     "lesson_2_sE": {
-      "hash": "8ab055f32406f35d",
-      "bytes": 192332,
+      "hash": "7fac4580de361d6c",
+      "bytes": 95660,
       "voiceKey": "male_historian",
-      "badge": "Churchill",
-      "updatedAt": "2026-11-23T23:05:10.399Z"
+      "badge": "Dr Michihiko Hachiya",
+      "updatedAt": "2026-12-06T11:34:17.107Z"
     },
     "lesson_3_sA": {
       "hash": "638084bffbfe88e4",
@@ -44,11 +44,11 @@
       "updatedAt": "2026-11-23T23:05:11.934Z"
     },
     "lesson_3_sE": {
-      "hash": "35b2d5cad5241e55",
-      "bytes": 168908,
+      "hash": "fa3f18aa4eebac4c",
+      "bytes": 69836,
       "voiceKey": "male_historian",
-      "badge": "President Truman and Foreign Min…",
-      "updatedAt": "2026-11-23T23:05:12.450Z"
+      "badge": "Mayor Ernst Reuter to the People…",
+      "updatedAt": "2026-12-06T11:34:17.483Z"
     },
     "lesson_4_sC": {
       "hash": "82742d53bc3c5408",
@@ -65,11 +65,11 @@
       "updatedAt": "2026-11-23T23:05:14.419Z"
     },
     "lesson_5_sA": {
-      "hash": "66e8af0fd33ee250",
-      "bytes": 196268,
+      "hash": "b04bbab4e14fa3a2",
+      "bytes": 109676,
       "voiceKey": "male_historian",
-      "badge": "Declassified Cover of National S…",
-      "updatedAt": "2026-11-23T23:05:15.746Z"
+      "badge": "Oral History of Reverend Chang-S…",
+      "updatedAt": "2026-12-06T11:34:18.319Z"
     },
     "lesson_5_sB": {
       "hash": "c0df94eb46cec479",
@@ -121,11 +121,11 @@
       "updatedAt": "2026-11-23T23:05:25.530Z"
     },
     "lesson_2_sC": {
-      "hash": "23dbd3724ee97ab6",
-      "bytes": 190028,
+      "hash": "c5bd0dd01c73b09a",
+      "bytes": 53324,
       "voiceKey": "male_historian",
-      "badge": "President Truman",
-      "updatedAt": "2026-11-23T23:05:26.437Z"
+      "badge": "Polish Government-in-Exile State…",
+      "updatedAt": "2026-12-06T11:34:16.713Z"
     },
     "lesson_1_sB": {
       "hash": "a5b7b891a0aff664",
@@ -142,11 +142,11 @@
       "updatedAt": "2026-11-23T23:10:02.780Z"
     },
     "lesson_4_sB": {
-      "hash": "a5f26417a8b15472",
-      "bytes": 106892,
-      "voiceKey": "female_historian",
-      "badge": "USS Barry Inspecting the Soviet…",
-      "updatedAt": "2026-12-05T21:26:36.060Z"
+      "hash": "a8fc5bd86c6058cf",
+      "bytes": 93644,
+      "voiceKey": "male_historian",
+      "badge": "Fidel Castro to Nikita Khrushche…",
+      "updatedAt": "2026-12-06T11:34:17.916Z"
     },
     "lesson_6_sB": {
       "hash": "2eacf71f9a94f76b",
@@ -156,11 +156,18 @@
       "updatedAt": "2026-11-23T23:10:46.979Z"
     },
     "lesson_6_sC": {
-      "hash": "9b244e59c3d81e90",
-      "bytes": 196268,
-      "voiceKey": "female_historian",
-      "badge": "Soviet Shoppers Facing Chronic S…",
-      "updatedAt": "2026-11-23T23:10:47.583Z"
+      "hash": "3b779b185ce93044",
+      "bytes": 60236,
+      "voiceKey": "male_historian",
+      "badge": "Leipzig Monday Demonstration Sec…",
+      "updatedAt": "2026-12-06T11:34:18.647Z"
+    },
+    "lesson_7_sC": {
+      "hash": "90a044a1d206f6a5",
+      "bytes": 107756,
+      "voiceKey": "male_historian",
+      "badge": "Marshallese People’s Petition to…",
+      "updatedAt": "2026-12-06T11:34:19.059Z"
     }
   }
 }

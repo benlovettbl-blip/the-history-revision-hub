@@ -16,18 +16,18 @@
       "updatedAt": "2026-11-19T22:34:58.126Z"
     },
     "lesson_5_sD": {
-      "hash": "33aac78df6ccbf1845ef268bcd3eb55ddbdc61614ef1967473a3e99e674d9a0f",
-      "bytes": 132908,
-      "voiceKey": "ww1_british_officer",
-      "badge": "Tsar Nicholas II Decree (30 July 1914)",
-      "updatedAt": "2026-11-19T23:28:54.517Z"
+      "hash": "50f4a5ee4056af7046b3ad6947d144a0a3219e93776e0fcf0fabf08ba9eebcfd",
+      "bytes": 119564,
+      "voiceKey": "male_historian",
+      "badge": "Jean Jaurès (25 July 1914)",
+      "updatedAt": "2026-12-06T11:17:24.504Z"
     },
     "lesson_6_sD": {
-      "hash": "beccb6a15b2c3c896bb1792419a5dfce918b0b5571724ca55eb4fe89426048f5",
-      "bytes": 200588,
-      "voiceKey": "ww1_british_officer",
-      "badge": "PM H. H. Asquith (2 Aug 1914)",
-      "updatedAt": "2026-11-19T22:34:59.027Z"
+      "hash": "feb6d5296f924d1f23a7b23d284af7aa3f6121a332f59bea1ecf58a07fc5bdae",
+      "bytes": 132140,
+      "voiceKey": "female_historian",
+      "badge": "Bertha von Suttner (1906)",
+      "updatedAt": "2026-12-06T11:17:19.081Z"
     },
     "lesson_1_sC": {
       "hash": "75de310e1ce552889647cf38c388114f5b895a4d6cc9b9715899806e0aa86c1d",
@@ -37,11 +37,11 @@
       "updatedAt": "2026-11-19T22:35:10.311Z"
     },
     "lesson_3_sA": {
-      "hash": "1f0ad21abc5c9ef96d70019413072bbc49d806712465bc9e4b8dd353f9e87f47",
-      "bytes": 121580,
-      "voiceKey": "male_historian",
-      "badge": "Naval Defence Act (1889)",
-      "updatedAt": "2026-11-19T22:35:10.713Z"
+      "hash": "60b72f94062401c89ba8376cae47d508c4853eb5d166bc626b747337fd6bcc14",
+      "bytes": 97004,
+      "voiceKey": "female_historian",
+      "badge": "Rosa Luxemburg (Sept 1913)",
+      "updatedAt": "2026-12-06T11:17:17.511Z"
     },
     "lesson_3_sE": {
       "hash": "7813a457514302f7589ed14959907f0443110ba5385e623c2229bf70fe40d8a4",
@@ -107,11 +107,11 @@
       "updatedAt": "2026-11-19T22:37:08.479Z"
     },
     "lesson_4_sC": {
-      "hash": "45d6d6bbbcfc2cb01df6373040615889de0c610e7229d27100862aea11e4cbf1",
-      "bytes": 144620,
-      "voiceKey": "ww1_german_voice",
-      "badge": "Emperor Franz Joseph (1908)",
-      "updatedAt": "2026-11-19T22:37:08.910Z"
+      "hash": "75cd8e96409ca36cc1d9bfa11b83580a5a67c48cdb4ea1b7e43ea4ab816ca7d8",
+      "bytes": 76844,
+      "voiceKey": "female_historian",
+      "badge": "M. Edith Durham (1914)",
+      "updatedAt": "2026-12-06T11:17:17.927Z"
     },
     "lesson_5_sB": {
       "hash": "3c0574d84ce9430abbc542fb41ac476b45e939355f318cf4f1e4b0e8fb8f56dd",
@@ -147,6 +147,20 @@
       "voiceKey": "female_historian",
       "badge": "Living Archive · Primary Record",
       "updatedAt": "2026-11-23T23:12:14.692Z"
+    },
+    "lesson_1_sB": {
+      "hash": "06942ac1f74911311d520eb3d5753ca3824594009d131377e0801fa3c702cc2a",
+      "bytes": 132908,
+      "voiceKey": "male_historian",
+      "badge": "Alsace-Lorraine Protest (1871)",
+      "updatedAt": "2026-12-06T11:17:21.281Z"
+    },
+    "lesson_2_sC": {
+      "hash": "b035a5689f34afa304a476ef24ef2920cb5ade59b66f2818e8fd679d5d355f5c",
+      "bytes": 114476,
+      "voiceKey": "male_historian",
+      "badge": "Samuel Maharero (1904)",
+      "updatedAt": "2026-12-06T11:17:23.266Z"
     }
   }
 }

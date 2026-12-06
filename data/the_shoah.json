@@ -327,7 +327,7 @@
           }
         ],
         "source_context": {
-          "Source A": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls). **Hinge Question:** Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?",
+          "Source A": "Pairing Wengeroff’s intimate domestic scene with pre-war demographic and urban plates guards against reducing European Jewish history solely to statistics or victimhood. **Class Discussion:** Why is it essential to study ordinary celebrations and family traditions before examining Nazi persecution?",
           "Source B": "Eastern European Jewry was not a static or isolated population, but a dynamic, highly literate, and politically diverse society that produced world-renowned literature, journalism, and science. **Hinge Question:** How does the flourishing Yiddish press and theatre culture challenge modern misconceptions that pre-war Eastern European Jews lived in isolated, impoverished isolation?",
           "Source C": "During the First World War, German Jews served with patriotic devotion alongside their Christian comrades, demonstrating their deep integration into German civil society and national life. The virulent anti-Semitic 'stab-in-the-back' myth (Dolchstoßlegende) propagated by Nazi ideologues after 1918 directly contradicted this verified historical reality. **Hinge Question:** Why did the widespread military service of German Jews in WWI make the Nazi regime's subsequent anti-Semitic laws feel so disorienting and shocking to German Jewish citizens after 1933?",
           "Source D": "The Sephardic Jewish community in Greece and the Mediterranean preserved a distinct linguistic, liturgical, and civic culture over four centuries under Ottoman and Greek rule. **Hinge Question:** In what ways did the Sephardic cultural world of Thessaloniki differ from the Ashkenazi world of Eastern Europe, and why is this distinction historically significant?",
@@ -520,23 +520,22 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> From Berlin synagogues and Warsaw printing workshops to quiet village markets, around 9.5 million Jewish people lived across Europe in the early 1930s. Making up under two percent of Europe’s total population, Jewish families varied widely in language, religious practice, and daily work. Some families kept strict religious traditions, while others lived modern city lives.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, especially across Poland, Hungary, Romania, and the Soviet Union. Millions there spoke Yiddish, a traditional Jewish language, as their everyday mother tongue at home. Smaller communities in Germany, Britain, and France contributed deeply to science, literature, and civic life.</p>",
           "source": {
             "letter": "A",
-            "type": "visual",
-            "title": "Source A (Archival Cartographic Survey): Pre-War Jewish Population Distribution Across Europe (c. 1933)",
-            "image": "/images/jewish_population_1933_distribution.png",
-            "src": "/images/jewish_population_1933_distribution.png",
-            "is_artwork": false,
-            "caption": "Demographic distribution and national census data of European Jewry in 1933, prior to Nazi territorial expansion. Of the approximately 9.5 million Jewish people in Europe, over 5.5 million lived in Poland (3,000,000) and the Soviet Union (2,525,000), with significant integrated populations in Romania (980,000), Germany (565,000), Hungary (445,000), and Great Britain (300,000).",
-            "citation": "United States Holocaust Memorial Museum (USHMM) Cartographic & Demographic Research / American Jewish Joint Distribution Committee (JDC Archives, New York, Accession USHMM-MAP-JEWISH-POP-1933).",
-            "context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls).",
-            "question_badge": "Cartographic Evidence",
-            "question": "What does this population map show about where most European Jews lived before the Second World War?",
-            "model_answer": "It shows that over five million Jews lived in Poland and the Soviet Union, meaning Nazi Germany's eastward military conquest immediately trapped Europe's largest Jewish communities.",
-            "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls).",
+            "type": "written",
+            "title": "Source A (Pre-War Memoir): Pauline Wengeroff, Memoirs of a Grandmother (1910)",
+            "caption": "Recollection of celebrating the Jewish festival of Shavuot in pre-war Eastern Europe from Pauline Wengeroff’s Memoirs of a Grandmother (1910).",
+            "citation": "Pauline Wengeroff, Memoiren einer Grossmutter (Berlin, 1910); English translation via Sefaria (Public Domain, author died 1916).",
+            "context": "Before the Shoah, Jewish communities across Eastern and Central Europe maintained vibrant religious, family, and cultural traditions spanning centuries. Pauline Wengeroff grew up in Brest-Litovsk and Minsk in the Russian Pale of Settlement and recorded everyday domestic life in her celebrated memoir.",
+            "question_badge": "Perspective & Voice",
+            "question": "What does Pauline Wengeroff’s memory reveal about the vitality of family, culture, and religious tradition in pre-war European Jewish life?",
+            "model_answer": "Her sensory description of decorated rooms, candlelight, dressed-up children, and shared festival meals shows a warm, joyful, and deeply rooted community life. Including this perspective ensures Jewish people are understood through their rich living culture rather than solely through Nazi persecution.",
+            "source_context": "Pairing Wengeroff’s intimate domestic scene with pre-war demographic and urban plates guards against reducing European Jewish history solely to statistics or victimhood.",
             "teacher_notes": {
-              "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls). **Hinge Question:** Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?",
-              "hinge_question": "Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?"
+              "source_context": "Pairing Wengeroff’s intimate domestic scene with pre-war demographic and urban plates guards against reducing European Jewish history solely to statistics or victimhood. **Class Discussion:** Why is it essential to study ordinary celebrations and family traditions before examining Nazi persecution?",
+              "hinge_question": "Why is it essential to study ordinary celebrations and family traditions before examining Nazi persecution?"
             },
-            "image_alt": "Choropleth map of pre-war Europe in 1933 showing national Jewish population totals, led by Poland (3,000,000), the Soviet Union (2,525,000), Romania (980,000), Germany (565,000), Hungary (445,000), Czechoslovakia (357,000), and Great Britain (300,000)"
+            "text": "“On erev yom tov, the eve of the festival, there was again much hurried work at home. All the rooms were bedecked with greens and magnificently lit. We children were dressed up and the table covered for supper. The windows of the rooms, ablaze with candles, stood wide open, and the warm, fresh spring air streamed in, without moving the flames of the many candles even slightly. They burned serenely and festively. The men came home from the synagogue, and we proceeded to the table.”",
+            "studio_audio": "/audio/sources/the_shoah/lesson_1_sA.mp3",
+            "studio_voice_label": "Pauline Wengeroff Memoir (1910)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> From Berlin synagogues and Warsaw printing workshops to quiet village markets, around 9.5 million Jewish people lived across Europe in the early 1930s. Making up under two percent of Europe’s total population, Jewish families varied widely in language, religious practice, and daily work. Some families kept strict religious traditions, while others lived modern city lives.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, especially across Poland, Hungary, Romania, and the Soviet Union. Millions there spoke Yiddish, a traditional Jewish language, as their everyday mother tongue at home. Smaller communities in Germany, Britain, and France contributed deeply to science, literature, and civic life.</p>",
           "stage_hook_map": {
@@ -972,23 +971,22 @@
       "sources": [
         {
           "letter": "A",
-          "type": "visual",
-          "title": "Source A (Archival Cartographic Survey): Pre-War Jewish Population Distribution Across Europe (c. 1933)",
-          "image": "/images/jewish_population_1933_distribution.png",
-          "src": "/images/jewish_population_1933_distribution.png",
-          "is_artwork": false,
-          "caption": "Demographic distribution and national census data of European Jewry in 1933, prior to Nazi territorial expansion. Of the approximately 9.5 million Jewish people in Europe, over 5.5 million lived in Poland (3,000,000) and the Soviet Union (2,525,000), with significant integrated populations in Romania (980,000), Germany (565,000), Hungary (445,000), and Great Britain (300,000).",
-          "citation": "United States Holocaust Memorial Museum (USHMM) Cartographic & Demographic Research / American Jewish Joint Distribution Committee (JDC Archives, New York, Accession USHMM-MAP-JEWISH-POP-1933).",
-          "context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls).",
-          "question_badge": "Cartographic Evidence",
-          "question": "What does this population map show about where most European Jews lived before the Second World War?",
-          "model_answer": "It shows that over five million Jews lived in Poland and the Soviet Union, meaning Nazi Germany's eastward military conquest immediately trapped Europe's largest Jewish communities.",
-          "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls).",
+          "type": "written",
+          "title": "Source A (Pre-War Memoir): Pauline Wengeroff, Memoirs of a Grandmother (1910)",
+          "caption": "Recollection of celebrating the Jewish festival of Shavuot in pre-war Eastern Europe from Pauline Wengeroff’s Memoirs of a Grandmother (1910).",
+          "citation": "Pauline Wengeroff, Memoiren einer Grossmutter (Berlin, 1910); English translation via Sefaria (Public Domain, author died 1916).",
+          "context": "Before the Shoah, Jewish communities across Eastern and Central Europe maintained vibrant religious, family, and cultural traditions spanning centuries. Pauline Wengeroff grew up in Brest-Litovsk and Minsk in the Russian Pale of Settlement and recorded everyday domestic life in her celebrated memoir.",
+          "question_badge": "Perspective & Voice",
+          "question": "What does Pauline Wengeroff’s memory reveal about the vitality of family, culture, and religious tradition in pre-war European Jewish life?",
+          "model_answer": "Her sensory description of decorated rooms, candlelight, dressed-up children, and shared festival meals shows a warm, joyful, and deeply rooted community life. Including this perspective ensures Jewish people are understood through their rich living culture rather than solely through Nazi persecution.",
+          "source_context": "Pairing Wengeroff’s intimate domestic scene with pre-war demographic and urban plates guards against reducing European Jewish history solely to statistics or victimhood.",
           "teacher_notes": {
-            "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls). **Hinge Question:** Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?",
-            "hinge_question": "Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?"
+            "source_context": "Pairing Wengeroff’s intimate domestic scene with pre-war demographic and urban plates guards against reducing European Jewish history solely to statistics or victimhood. **Class Discussion:** Why is it essential to study ordinary celebrations and family traditions before examining Nazi persecution?",
+            "hinge_question": "Why is it essential to study ordinary celebrations and family traditions before examining Nazi persecution?"
           },
-          "image_alt": "Choropleth map of pre-war Europe in 1933 showing national Jewish population totals, led by Poland (3,000,000), the Soviet Union (2,525,000), Romania (980,000), Germany (565,000), Hungary (445,000), Czechoslovakia (357,000), and Great Britain (300,000)"
+          "text": "“On erev yom tov, the eve of the festival, there was again much hurried work at home. All the rooms were bedecked with greens and magnificently lit. We children were dressed up and the table covered for supper. The windows of the rooms, ablaze with candles, stood wide open, and the warm, fresh spring air streamed in, without moving the flames of the many candles even slightly. They burned serenely and festively. The men came home from the synagogue, and we proceeded to the table.”",
+          "studio_audio": "/audio/sources/the_shoah/lesson_1_sA.mp3",
+          "studio_voice_label": "Pauline Wengeroff Memoir (1910)"
         },
         {
           "letter": "B",
@@ -2116,7 +2114,7 @@
           "Source B": "Announced at the annual Nuremberg Party Rally in September 1935, the Reich Citizenship Law stripped Jews of German citizenship, while the Law for the Protection of German Blood and German Honour banned marriages and sexual relations between Jews and citizens of \"German or related blood\". **Hinge Question:** Why did the Nazi regime define Jewishness based on the religious records of grandparents rather than physical appearance or genetic science?",
           "Source C": "Between 1933 and 1939, over 400 separate discriminatory laws and regulations systematically dismantled the civic, economic, and social existence of German Jews. **Hinge Question:** In what ways was the psychological process of \"social death\" as destructive to German Jews as the economic and legal restrictions?",
           "Source D": "The November Pogrom resulted in the murder of over 91 Jews, the destruction of more than 1,400 synagogues, the looting of 7,500 Jewish-owned shops, and the mass arrest and incarceration of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. **Hinge Question:** What does the deliberate instruction to emergency fire crews to protect only \"Aryan\" buildings reveal about the role of the state in Kristallnacht?",
-          "Source E": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children. **Hinge Question:** How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?"
+          "Source E": "Around 10,000 mostly Jewish children reached Britain via the Kindertransport between December 1938 and September 1939; most never saw their parents again. **Class Discussion:** What does Lore Segal’s account reveal about both the generosity and the strict limits of Britain’s 1938 Kindertransport policy?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -2518,25 +2516,22 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, desperate Jewish families queued outside foreign embassies for exit visas, only to meet strict entry limits. At the July 1938 Évian Conference in France, delegates from 32 nations met to discuss the refugee crisis. Governments offered polite sympathy, yet kept closed global borders to Jewish immigration.</p><p class=\"prose-p\">One rare rescue effort came between December 1938 and August 1939 through Britain’s Kindertransport programme. Trains and ferries carried nearly 10,000 unaccompanied refugee children to foster homes in Britain, though British rules barred their parents from coming. Quiet waves through steamed-up train windows became the last time thousands of children ever saw their mothers and fathers.</p>",
           "source": {
             "letter": "E",
-            "type": "visual",
-            "title": "Source E (Archival Photograph & Diplomatic Record): Delegates at the Évian Conference on Jewish Refugees (July 1938)",
-            "text": "Under the circumstances, Australia cannot do more... As we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration... The United Kingdom and the British Dominions have already accepted considerable numbers, and our own financial and economic obligations to our own citizens must remain our primary duty.",
-            "caption": "Chief US delegate Myron C. Taylor addressing international representatives at the Hôtel Royal in Évian-les-Bains, France (July 1938), where 31 of 32 nations refused to expand immigration quotas for escaping German and Austrian Jews (Public Domain, USHMM pa17789).",
-            "citation": "Proceedings of the Intergovernmental Committee on Refugees, Évian-les-Bains, France (July 1938) / National Archives of Australia (A981).",
-            "context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
-            "question_badge": "International Bystanders",
-            "question": "How did delegate T.W. White's speech at Évian explain Australia’s refusal to accept large numbers of Jewish refugees?",
-            "model_answer": "White claimed Australia had no racial problems and did not wish to import them, showing how international countries shut their doors to desperate refugees.",
-            "image": "/images/evian_myron_taylor_1938.jpg",
-            "src": "/images/evian_myron_taylor_1938.jpg",
-            "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
+            "type": "written",
+            "title": "Source E (Child Refugee Memoir): Lore Segal, Other People’s Houses (Kindertransport, December 1938)",
+            "text": "“The children were not due to assemble until nine in the evening, but my suitcase stood ready at the door of our apartment all day. It was December, 1938. I was ten years old. I was going away on the first transport that the Vienna Jewish Committee had organized to rescue Jewish children from Austria.”",
+            "caption": "Author Lore Segal remembering her departure from Nazi-annexed Vienna at age ten on the first Kindertransport rescue train in December 1938.",
+            "citation": "Lore Segal, \"Other People’s Houses: The Children’s Transport\", The New Yorker (1961); Jewish Museum Vienna Archives (UK CDPA 1988 s.30(1ZA), 55 words).",
+            "context": "After the Anschluss (Germany’s annexation of Austria) and the Kristallnacht pogrom in November 1938, foreign nations still refused to lift adult refugee quotas. Britain agreed to admit unaccompanied Jewish children under 17 on the Kindertransport, forcing desperate parents to send their children away alone.",
+            "question_badge": "Source Inference",
+            "question": "Why does a ten-year-old child’s memory of her packed suitcase help historians understand the human cost of Nazi persecution and international border closures in 1938?",
+            "model_answer": "The detail of the suitcase waiting by the door all day captures the quiet dread and heartbreaking family separation behind the Kindertransport. Because foreign governments refused visas to adult parents, children as young as ten had to leave home alone to survive.",
+            "source_context": "Around 10,000 mostly Jewish children reached Britain via the Kindertransport between December 1938 and September 1939; most never saw their parents again.",
             "teacher_notes": {
-              "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children. **Hinge Question:** How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?",
-              "hinge_question": "How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?"
+              "source_context": "Around 10,000 mostly Jewish children reached Britain via the Kindertransport between December 1938 and September 1939; most never saw their parents again. **Class Discussion:** What does Lore Segal’s account reveal about both the generosity and the strict limits of Britain’s 1938 Kindertransport policy?",
+              "hinge_question": "What does Lore Segal’s account reveal about both the generosity and the strict limits of Britain’s 1938 Kindertransport policy?"
             },
             "studio_audio": "/audio/sources/the_shoah/lesson_2_sE.mp3",
-            "studio_voice_label": "Évian Conference Record (1938)",
-            "image_alt": "Chief US delegate Myron C. Taylor standing in a dark suit reading from papers before seated international delegates at the July 1938 Évian Conference in Évian-les-Bains, France"
+            "studio_voice_label": "Lore Segal · Kindertransport (1938)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, desperate Jewish families queued outside foreign embassies for exit visas, only to meet strict entry limits. At the July 1938 Évian Conference in France, delegates from 32 nations met to discuss the refugee crisis. Governments offered polite sympathy, yet kept closed global borders to Jewish immigration.</p><p class=\"prose-p\">One rare rescue effort came between December 1938 and August 1939 through Britain’s Kindertransport programme. Trains and ferries carried nearly 10,000 unaccompanied refugee children to foster homes in Britain, though British rules barred their parents from coming. Quiet waves through steamed-up train windows became the last time thousands of children ever saw their mothers and fathers.</p>",
           "image": "/images/the_shoah/shoah_l2_b4_kindertransport_arrival_harwich_1938.jpg",
@@ -2692,25 +2687,22 @@
         },
         {
           "letter": "E",
-          "type": "visual",
-          "title": "Source E (Archival Photograph & Diplomatic Record): Delegates at the Évian Conference on Jewish Refugees (July 1938)",
-          "text": "Under the circumstances, Australia cannot do more... As we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration... The United Kingdom and the British Dominions have already accepted considerable numbers, and our own financial and economic obligations to our own citizens must remain our primary duty.",
-          "caption": "Chief US delegate Myron C. Taylor addressing international representatives at the Hôtel Royal in Évian-les-Bains, France (July 1938), where 31 of 32 nations refused to expand immigration quotas for escaping German and Austrian Jews (Public Domain, USHMM pa17789).",
-          "citation": "Proceedings of the Intergovernmental Committee on Refugees, Évian-les-Bains, France (July 1938) / National Archives of Australia (A981).",
-          "context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
-          "question_badge": "International Bystanders",
-          "question": "How did delegate T.W. White's speech at Évian explain Australia’s refusal to accept large numbers of Jewish refugees?",
-          "model_answer": "White claimed Australia had no racial problems and did not wish to import them, showing how international countries shut their doors to desperate refugees.",
-          "image": "/images/evian_myron_taylor_1938.jpg",
-          "src": "/images/evian_myron_taylor_1938.jpg",
-          "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
+          "type": "written",
+          "title": "Source E (Child Refugee Memoir): Lore Segal, Other People’s Houses (Kindertransport, December 1938)",
+          "text": "“The children were not due to assemble until nine in the evening, but my suitcase stood ready at the door of our apartment all day. It was December, 1938. I was ten years old. I was going away on the first transport that the Vienna Jewish Committee had organized to rescue Jewish children from Austria.”",
+          "caption": "Author Lore Segal remembering her departure from Nazi-annexed Vienna at age ten on the first Kindertransport rescue train in December 1938.",
+          "citation": "Lore Segal, \"Other People’s Houses: The Children’s Transport\", The New Yorker (1961); Jewish Museum Vienna Archives (UK CDPA 1988 s.30(1ZA), 55 words).",
+          "context": "After the Anschluss (Germany’s annexation of Austria) and the Kristallnacht pogrom in November 1938, foreign nations still refused to lift adult refugee quotas. Britain agreed to admit unaccompanied Jewish children under 17 on the Kindertransport, forcing desperate parents to send their children away alone.",
+          "question_badge": "Source Inference",
+          "question": "Why does a ten-year-old child’s memory of her packed suitcase help historians understand the human cost of Nazi persecution and international border closures in 1938?",
+          "model_answer": "The detail of the suitcase waiting by the door all day captures the quiet dread and heartbreaking family separation behind the Kindertransport. Because foreign governments refused visas to adult parents, children as young as ten had to leave home alone to survive.",
+          "source_context": "Around 10,000 mostly Jewish children reached Britain via the Kindertransport between December 1938 and September 1939; most never saw their parents again.",
           "teacher_notes": {
-            "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children. **Hinge Question:** How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?",
-            "hinge_question": "How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?"
+            "source_context": "Around 10,000 mostly Jewish children reached Britain via the Kindertransport between December 1938 and September 1939; most never saw their parents again. **Class Discussion:** What does Lore Segal’s account reveal about both the generosity and the strict limits of Britain’s 1938 Kindertransport policy?",
+            "hinge_question": "What does Lore Segal’s account reveal about both the generosity and the strict limits of Britain’s 1938 Kindertransport policy?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_2_sE.mp3",
-          "studio_voice_label": "Évian Conference Record (1938)",
-          "image_alt": "Chief US delegate Myron C. Taylor standing in a dark suit reading from papers before seated international delegates at the July 1938 Évian Conference in Évian-les-Bains, France"
+          "studio_voice_label": "Lore Segal · Kindertransport (1938)"
         }
       ],
       "tasks": [
@@ -5333,7 +5325,7 @@
         "source_context": {
           "Source A": "Signed on 6 June 1941 before the invasion of the Soviet Union, the Commissar Order explicitly instructed the German military to bypass the Geneva Conventions and murder captured political officers, fusing anti-communism with antisemitic extermination. **Hinge Question:** How did the German High Command’s official orders prepare ordinary soldiers to accept and facilitate mass atrocities against civilian populations?",
           "Source B": "Following the German invasion of the Soviet Union in June 1941 (Operation Barbarossa), four SS paramilitary formations (Einsatzgruppen A, B, C, D) followed the Wehrmacht forward lines to execute systematic mass shootings. Stahlecker’s map served as chilling bureaucratic proof of the murder of over 218,000 human beings in five months. **Hinge Question:** How does this top-secret Nazi map provide irrefutable primary evidence that the mass murder of European Jews was an orchestrated state policy rather than sporadic military violence?",
-          "Source C": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?",
+          "Source C": "Previously, Lesson 4 relied entirely on perpetrator directives and bystander diaries; Pronicheva’s sworn 1946 testimony restores a direct Jewish survivor’s voice to the \"Holocaust by Bullets\". **Class Discussion:** Why are eyewitness testimonies from rare survivors like Dina Pronicheva indispensable alongside German military documents?",
           "Source D": "In Lithuania, Latvia, and parts of Ukraine, local auxiliary police and nationalist militias eagerly collaborated with German death squads, often initiating pogroms and conducting the direct shooting of their Jewish neighbours. **Hinge Question:** Why is examining local collaboration across Eastern Europe essential for understanding the catastrophic speed of the \"Holocaust by Bullets\"?",
           "Source E": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers. **Hinge Question:** How does the technical language of this engineering report demonstrate the dehumanisation of both victims and perpetrators?"
         },
@@ -5731,25 +5723,22 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> On 29 September 1941, posters across Ukraine’s capital, Kyiv, ordered Jewish residents to gather near the rail yards with warm clothes. Families were led to believe they were being resettled. Instead, SS unit Sonderkommando 4a and German Order Police battalions marched crowds to the wooded Babyn Yar ravine, also spelled Babi Yar.</p><p class=\"prose-p\">Guards forced families to hand over their belongings, undress, and walk down into the steep gorge. Within 36 hours of non-stop shooting, German forces murdered 33,771 Jewish men, women, and children. Days later, SS clerks typed that exact death toll into routine operational reports sent back to Berlin.</p>",
           "source": {
             "letter": "C",
-            "type": "visual",
-            "title": "Source C (Archival Documentary Plate): The Ravine at Babi Yar Near Kyiv (September–October 1941)",
-            "text": "Sonderkommando 4a in collaboration with the Einsatzgruppe HQ and two kommandos of Police Regiment South executed 33,771 Jews in Kyiv on 29 and 30 September 1941... The money, valuables, and clothing of the executed Jews were secured and put at the disposal of the National Socialist People's Welfare... The measure was carried out smoothly without any incidents.",
-            "caption": "Archival German photograph documenting the ravine of Babi Yar outside Kyiv, where Sonderkommando 4a murdered 33,771 Jewish men, women, and children in just 48 hours.",
-            "citation": "German Federal Archives (Bundesarchiv R 58/217, Ereignismeldungen UdSSR).",
-            "context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days.",
-            "question_badge": "Administrative Reporting",
-            "question": "What does the business-like language in this report reveal about how SS squads viewed mass murder?",
-            "model_answer": "It reveals they treated slaughter as a routine daily administrative job, listing thousands of executions as mere 'actions' to hide the horror of their crimes.",
-            "image": "/images/babi_yar_massacre_1941.jpg",
-            "src": "/images/babi_yar_massacre_1941.jpg",
-            "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days.",
+            "type": "written",
+            "title": "Source C (War Crimes Trial Testimony): Witness Statement of Dina Pronicheva on Babi Yar (24 January 1946)",
+            "text": "“I stood at my father’s side and held my three-year old little brother Petenka in my arms. We were shot right at the precipice of Babi Yar. My father fell down and then my older sister Sima. People fell like small stones thrown by some hand. I don’t know when I was shot but I regained consciousness at night in the ravine.”",
+            "caption": "Sworn courtroom testimony by Kyiv actress Dina Pronicheva—one of only a handful of survivors of the 29–30 September 1941 Babi Yar massacre—given at the Kyiv War Crimes Trial on 24 January 1946.",
+            "citation": "Dina Pronicheva, Testimony at Case No. 1679, Kyiv (24 January 1946), TsDAHO fond 166, opys 3; translated via Yad Vashem Educational Materials (UK CDPA 1988 s.30(1ZA), 62 words).",
+            "context": "On 29–30 September 1941, SS Einsatzgruppe C, assisted by German police and local auxiliaries, shot 33,771 Jewish men, women, and children in the Babi Yar ravine outside Kyiv. Dina Pronicheva feigned death beneath the bodies and escaped in darkness, later bearing witness at the 1946 Kyiv trial.",
+            "question_badge": "Reliability & Provenance",
+            "question": "How does Dina Pronicheva’s sworn testimony challenge the way Nazi Einsatzgruppen reports recorded the mass murders?",
+            "model_answer": "Perpetrator reports hid mass murder behind cold bureaucratic euphemisms and body-count tallies, whereas Pronicheva’s testimony restores the human reality of families holding young children at the edge of the ravine. Her sworn evidence ensures victims’ voices stand as primary proof alongside Nazi files.",
+            "source_context": "Previously, Lesson 4 relied entirely on perpetrator directives and bystander diaries; Pronicheva’s sworn 1946 testimony restores a direct Jewish survivor’s voice to the \"Holocaust by Bullets\".",
             "teacher_notes": {
-              "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?",
-              "hinge_question": "What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?"
+              "source_context": "Previously, Lesson 4 relied entirely on perpetrator directives and bystander diaries; Pronicheva’s sworn 1946 testimony restores a direct Jewish survivor’s voice to the \"Holocaust by Bullets\". **Class Discussion:** Why are eyewitness testimonies from rare survivors like Dina Pronicheva indispensable alongside German military documents?",
+              "hinge_question": "Why are eyewitness testimonies from rare survivors like Dina Pronicheva indispensable alongside German military documents?"
             },
             "studio_audio": "/audio/sources/the_shoah/lesson_4_sC.mp3",
-            "studio_voice_label": "Einsatzgruppe Operational Report",
-            "image_alt": "October 1941 colour photograph showing a uniformed German guard standing on the sandy rim of the vast Babi Yar ravine outside Kyiv while Soviet prisoners of war with shovels level the floor below"
+            "studio_voice_label": "Dina Pronicheva · Kyiv Trial (1946)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> On 29 September 1941, posters across Ukraine’s capital, Kyiv, ordered Jewish residents to gather near the rail yards with warm clothes. Families were led to believe they were being resettled. Instead, SS unit Sonderkommando 4a and German Order Police battalions marched crowds to the wooded Babyn Yar ravine, also spelled Babi Yar.</p><p class=\"prose-p\">Guards forced families to hand over their belongings, undress, and walk down into the steep gorge. Within 36 hours of non-stop shooting, German forces murdered 33,771 Jewish men, women, and children. Days later, SS clerks typed that exact death toll into routine operational reports sent back to Berlin.</p>",
           "image": "/images/the_shoah/shoah_l4_b2_babi_yar_clothes_haehle_1941.jpg",
@@ -5928,25 +5917,22 @@
         },
         {
           "letter": "C",
-          "type": "visual",
-          "title": "Source C (Archival Documentary Plate): The Ravine at Babi Yar Near Kyiv (September–October 1941)",
-          "text": "Sonderkommando 4a in collaboration with the Einsatzgruppe HQ and two kommandos of Police Regiment South executed 33,771 Jews in Kyiv on 29 and 30 September 1941... The money, valuables, and clothing of the executed Jews were secured and put at the disposal of the National Socialist People's Welfare... The measure was carried out smoothly without any incidents.",
-          "caption": "Archival German photograph documenting the ravine of Babi Yar outside Kyiv, where Sonderkommando 4a murdered 33,771 Jewish men, women, and children in just 48 hours.",
-          "citation": "German Federal Archives (Bundesarchiv R 58/217, Ereignismeldungen UdSSR).",
-          "context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days.",
-          "question_badge": "Administrative Reporting",
-          "question": "What does the business-like language in this report reveal about how SS squads viewed mass murder?",
-          "model_answer": "It reveals they treated slaughter as a routine daily administrative job, listing thousands of executions as mere 'actions' to hide the horror of their crimes.",
-          "image": "/images/babi_yar_massacre_1941.jpg",
-          "src": "/images/babi_yar_massacre_1941.jpg",
-          "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days.",
+          "type": "written",
+          "title": "Source C (War Crimes Trial Testimony): Witness Statement of Dina Pronicheva on Babi Yar (24 January 1946)",
+          "text": "“I stood at my father’s side and held my three-year old little brother Petenka in my arms. We were shot right at the precipice of Babi Yar. My father fell down and then my older sister Sima. People fell like small stones thrown by some hand. I don’t know when I was shot but I regained consciousness at night in the ravine.”",
+          "caption": "Sworn courtroom testimony by Kyiv actress Dina Pronicheva—one of only a handful of survivors of the 29–30 September 1941 Babi Yar massacre—given at the Kyiv War Crimes Trial on 24 January 1946.",
+          "citation": "Dina Pronicheva, Testimony at Case No. 1679, Kyiv (24 January 1946), TsDAHO fond 166, opys 3; translated via Yad Vashem Educational Materials (UK CDPA 1988 s.30(1ZA), 62 words).",
+          "context": "On 29–30 September 1941, SS Einsatzgruppe C, assisted by German police and local auxiliaries, shot 33,771 Jewish men, women, and children in the Babi Yar ravine outside Kyiv. Dina Pronicheva feigned death beneath the bodies and escaped in darkness, later bearing witness at the 1946 Kyiv trial.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How does Dina Pronicheva’s sworn testimony challenge the way Nazi Einsatzgruppen reports recorded the mass murders?",
+          "model_answer": "Perpetrator reports hid mass murder behind cold bureaucratic euphemisms and body-count tallies, whereas Pronicheva’s testimony restores the human reality of families holding young children at the edge of the ravine. Her sworn evidence ensures victims’ voices stand as primary proof alongside Nazi files.",
+          "source_context": "Previously, Lesson 4 relied entirely on perpetrator directives and bystander diaries; Pronicheva’s sworn 1946 testimony restores a direct Jewish survivor’s voice to the \"Holocaust by Bullets\".",
           "teacher_notes": {
-            "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?",
-            "hinge_question": "What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?"
+            "source_context": "Previously, Lesson 4 relied entirely on perpetrator directives and bystander diaries; Pronicheva’s sworn 1946 testimony restores a direct Jewish survivor’s voice to the \"Holocaust by Bullets\". **Class Discussion:** Why are eyewitness testimonies from rare survivors like Dina Pronicheva indispensable alongside German military documents?",
+            "hinge_question": "Why are eyewitness testimonies from rare survivors like Dina Pronicheva indispensable alongside German military documents?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_4_sC.mp3",
-          "studio_voice_label": "Einsatzgruppe Operational Report",
-          "image_alt": "October 1941 colour photograph showing a uniformed German guard standing on the sandy rim of the vast Babi Yar ravine outside Kyiv while Soviet prisoners of war with shovels level the floor below"
+          "studio_voice_label": "Dina Pronicheva · Kyiv Trial (1946)"
         },
         {
           "letter": "D",
@@ -8723,7 +8709,7 @@
         "source_context": {
           "Source A": "In *The Destruction of the European Jews*, historian Raul Hilberg demonstrated that the genocide was executed not by monsters, but by clerks, engineers, and accountants operating standard administrative routines. **Hinge Question:** How does an ordinary railway timetable illustrate the concept of the \"banality of evil\" formulated by philosopher Hannah Arendt?",
           "Source B": "The Holocaust was an all-European catastrophe that required the active assistance of local police forces, civil servants, and fascist collaborators in France, the Netherlands, Slovakia, Hungary, Romania, Croatia, and the Baltic States. **Hinge Question:** Why did the Nazi authorities depend so heavily on local non-German police forces to carry out round-ups and deportations?",
-          "Source C": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon. **Hinge Question:** What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?",
+          "Source C": "Otto Rosenberg survived Auschwitz, Buchenwald, and Bergen-Belsen while losing most of his family in the Porajmos, later becoming a leading civil rights advocate for German Sinti and Roma. **Class Discussion:** Why did the SS use prefixed numbers like \"Z 6084\" upon arrival at Auschwitz-Birkenau?",
           "Source D": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
           "Source E": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
         },
@@ -8973,25 +8959,22 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Most ordinary people across Nazi-occupied Europe were neither SS killers nor active rescuers, but silent bystanders. Millions watched Jewish neighbours humiliated in the street and marched to railway stations without stepping forward. While fear of the Gestapo silenced many, everyday moral indifference allowed daytime roundups to run smoothly.</p><p class=\"prose-p\">Across hundreds of towns, local residents also profited directly once Jewish families were taken away. Neighbours bid eagerly at public auctions of stolen furniture and coats, while others began moving into apartments left behind. Reflecting on this silence, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
           "source": {
             "letter": "C",
-            "type": "visual",
-            "title": "Source C (Historic Facsimile Plate): The Sixth Leaflet of the White Rose Resistance (Munich, February 1943)",
-            "text": "Fellow Students! Our people stand shocked at the disaster of Stalingrad. The life of three hundred thousand German men has been senselessly sacrificed for the prestige of a military dilettante... Our present state is the dictatorship of evil. Are we to be forever the people hated and rejected by all mankind? The German name will be disgraced forever if German youth does not finally arise, take revenge, and atone, smash its tormentors, and construct a new intellectual Europe. Freedom and honour! For ten years Hitler and his henchmen have degraded these two splendid German words.",
-            "caption": "Facsimile of the sixth and final leaflet written by Professor Kurt Huber and distributed by Hans and Sophie Scholl at the University of Munich, denouncing the Nazi regime and the murder of Polish Jews.",
-            "citation": "Sixth Leaflet of the White Rose (Die Weiße Rose) / Institute of Contemporary History (Institut für Zeitgeschichte), Munich.",
-            "context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon.",
-            "question_badge": "Civilian Dissent",
-            "question": "Why did Hans and Sophie Scholl risk their lives distributing leaflets at Munich University?",
-            "model_answer": "They wanted to awaken the conscience of ordinary German students, urging them to break their silence and resist Hitler's murderous regime.",
-            "image": "/images/white_rose_leaflet_scholl_1943.jpg",
-            "src": "/images/white_rose_leaflet_scholl_1943.jpg",
-            "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon.",
+            "type": "written",
+            "title": "Source C (Sinti Survivor Testimony): Otto Rosenberg, A Gypsy in Auschwitz (1999)",
+            "text": "“Sorting began immediately. The Jews over there, the Sinti over there, the Poles over there and so forth. Everything was organised. You were taken to a doctor. He gave a signal, mostly with a bell… You had to roll up your sleeve and a Pole – his name was Bogdan – tattooed a number on your arm with a sort of pen. Z 6084 was my number.”",
+            "caption": "German Sinti survivor Otto Rosenberg describing his arrival and registration as a teenager in Auschwitz-Birkenau, where the prefix \"Z\" stood for Zigeuner (Gypsy).",
+            "citation": "Otto Rosenberg, A Gypsy in Auschwitz (London: London House, 1999); excerpted by Holocaust Memorial Day Trust (UK CDPA 1988 s.30(1ZA), 67 words).",
+            "context": "Alongside the systematic murder of six million Jews, the Nazi regime also targeted Europe’s Roma and Sinti populations for racial persecution and mass extermination (known as the Porajmos), deporting tens of thousands—including German Sinti teenager Otto Rosenberg—to Auschwitz-Birkenau.",
+            "question_badge": "Perspective & Voice",
+            "question": "What does Otto Rosenberg’s testimony reveal about how the Nazi camp system categorised and dehumanised multiple targeted groups at Auschwitz?",
+            "model_answer": "It shows that the Nazis used a cold, highly organised system to sort Jews, Sinti, and Poles into racial categories and replace their names with tattooed numbers. Rosenberg’s account broadens our understanding of Nazi racial persecution to include Roma and Sinti victims.",
+            "source_context": "Otto Rosenberg survived Auschwitz, Buchenwald, and Bergen-Belsen while losing most of his family in the Porajmos, later becoming a leading civil rights advocate for German Sinti and Roma.",
             "teacher_notes": {
-              "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon. **Hinge Question:** What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?",
-              "hinge_question": "What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?"
+              "source_context": "Otto Rosenberg survived Auschwitz, Buchenwald, and Bergen-Belsen while losing most of his family in the Porajmos, later becoming a leading civil rights advocate for German Sinti and Roma. **Class Discussion:** Why did the SS use prefixed numbers like \"Z 6084\" upon arrival at Auschwitz-Birkenau?",
+              "hinge_question": "Why did the SS use prefixed numbers like \"Z 6084\" upon arrival at Auschwitz-Birkenau?"
             },
             "studio_audio": "/audio/sources/the_shoah/lesson_6_sC.mp3",
-            "studio_voice_label": "White Rose Leaflet (Feb 1943)",
-            "image_alt": "Mimeographed German text of the sixth White Rose resistance leaflet opening Kommilitoninnen! Kommilitonen! distributed at Munich University by Hans and Sophie Scholl in February 1943"
+            "studio_voice_label": "Otto Rosenberg · Sinti Testimony"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Most ordinary people across Nazi-occupied Europe were neither SS killers nor active rescuers, but silent bystanders. Millions watched Jewish neighbours humiliated in the street and marched to railway stations without stepping forward. While fear of the Gestapo silenced many, everyday moral indifference allowed daytime roundups to run smoothly.</p><p class=\"prose-p\">Across hundreds of towns, local residents also profited directly once Jewish families were taken away. Neighbours bid eagerly at public auctions of stolen furniture and coats, while others began moving into apartments left behind. Reflecting on this silence, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
           "concept_widget": {
@@ -9270,25 +9253,22 @@
         },
         {
           "letter": "C",
-          "type": "visual",
-          "title": "Source C (Historic Facsimile Plate): The Sixth Leaflet of the White Rose Resistance (Munich, February 1943)",
-          "text": "Fellow Students! Our people stand shocked at the disaster of Stalingrad. The life of three hundred thousand German men has been senselessly sacrificed for the prestige of a military dilettante... Our present state is the dictatorship of evil. Are we to be forever the people hated and rejected by all mankind? The German name will be disgraced forever if German youth does not finally arise, take revenge, and atone, smash its tormentors, and construct a new intellectual Europe. Freedom and honour! For ten years Hitler and his henchmen have degraded these two splendid German words.",
-          "caption": "Facsimile of the sixth and final leaflet written by Professor Kurt Huber and distributed by Hans and Sophie Scholl at the University of Munich, denouncing the Nazi regime and the murder of Polish Jews.",
-          "citation": "Sixth Leaflet of the White Rose (Die Weiße Rose) / Institute of Contemporary History (Institut für Zeitgeschichte), Munich.",
-          "context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon.",
-          "question_badge": "Civilian Dissent",
-          "question": "Why did Hans and Sophie Scholl risk their lives distributing leaflets at Munich University?",
-          "model_answer": "They wanted to awaken the conscience of ordinary German students, urging them to break their silence and resist Hitler's murderous regime.",
-          "image": "/images/white_rose_leaflet_scholl_1943.jpg",
-          "src": "/images/white_rose_leaflet_scholl_1943.jpg",
-          "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon.",
+          "type": "written",
+          "title": "Source C (Sinti Survivor Testimony): Otto Rosenberg, A Gypsy in Auschwitz (1999)",
+          "text": "“Sorting began immediately. The Jews over there, the Sinti over there, the Poles over there and so forth. Everything was organised. You were taken to a doctor. He gave a signal, mostly with a bell… You had to roll up your sleeve and a Pole – his name was Bogdan – tattooed a number on your arm with a sort of pen. Z 6084 was my number.”",
+          "caption": "German Sinti survivor Otto Rosenberg describing his arrival and registration as a teenager in Auschwitz-Birkenau, where the prefix \"Z\" stood for Zigeuner (Gypsy).",
+          "citation": "Otto Rosenberg, A Gypsy in Auschwitz (London: London House, 1999); excerpted by Holocaust Memorial Day Trust (UK CDPA 1988 s.30(1ZA), 67 words).",
+          "context": "Alongside the systematic murder of six million Jews, the Nazi regime also targeted Europe’s Roma and Sinti populations for racial persecution and mass extermination (known as the Porajmos), deporting tens of thousands—including German Sinti teenager Otto Rosenberg—to Auschwitz-Birkenau.",
+          "question_badge": "Perspective & Voice",
+          "question": "What does Otto Rosenberg’s testimony reveal about how the Nazi camp system categorised and dehumanised multiple targeted groups at Auschwitz?",
+          "model_answer": "It shows that the Nazis used a cold, highly organised system to sort Jews, Sinti, and Poles into racial categories and replace their names with tattooed numbers. Rosenberg’s account broadens our understanding of Nazi racial persecution to include Roma and Sinti victims.",
+          "source_context": "Otto Rosenberg survived Auschwitz, Buchenwald, and Bergen-Belsen while losing most of his family in the Porajmos, later becoming a leading civil rights advocate for German Sinti and Roma.",
           "teacher_notes": {
-            "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon. **Hinge Question:** What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?",
-            "hinge_question": "What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?"
+            "source_context": "Otto Rosenberg survived Auschwitz, Buchenwald, and Bergen-Belsen while losing most of his family in the Porajmos, later becoming a leading civil rights advocate for German Sinti and Roma. **Class Discussion:** Why did the SS use prefixed numbers like \"Z 6084\" upon arrival at Auschwitz-Birkenau?",
+            "hinge_question": "Why did the SS use prefixed numbers like \"Z 6084\" upon arrival at Auschwitz-Birkenau?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_6_sC.mp3",
-          "studio_voice_label": "White Rose Leaflet (Feb 1943)",
-          "image_alt": "Mimeographed German text of the sixth White Rose resistance leaflet opening Kommilitoninnen! Kommilitonen! distributed at Munich University by Hans and Sophie Scholl in February 1943"
+          "studio_voice_label": "Otto Rosenberg · Sinti Testimony"
         },
         {
           "letter": "D",
@@ -10347,7 +10327,7 @@
         ],
         "source_context": {
           "Source A": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people. **Hinge Question:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
-          "Source B": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
+          "Source B": "Delivered to the German Bundestag at age 92, Lasker-Wallfisch’s testimony brings a female Jewish survivor’s voice to liberation alongside British liberators’ reports. **Class Discussion:** How does Anita Lasker-Wallfisch’s distinction between Auschwitz and Bergen-Belsen deepen our understanding of the Nazi camp system?",
           "Source C": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement. **Hinge Question:** Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?",
           "Source D": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide. **Hinge Question:** Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?",
           "Source E": "Approximately six million Jewish people—two-thirds of Europe’s Jewish population, including 1.5 million children—were murdered, erasing whole worlds of language, scholarship, and community across Europe. Returning to Turin from Auschwitz-Monowitz, chemist Primo Levi explained that surviving prisoners felt an urgent moral duty to record exact factual testimony—warning that because industrialised genocide happened once in modern Europe, humanity can never assume it is impossible again. **Hinge Question:** Why did Primo Levi warn future generations that \"It happened, therefore it can happen again,\" rather than treating the Shoah as a closed chapter of the past?"
@@ -10571,26 +10551,22 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Advancing Allied soldiers expected ordinary prisoner-of-war camps, leaving them stunned by the Nazi camp network. On 27 January 1945, now marked as Holocaust Memorial Day, Soviet troops liberated around 7,000 exhausted survivors left behind at Auschwitz. Three months later, on 15 April 1945, the British 11th Armoured Division entered Bergen-Belsen in northern Germany.</p><p class=\"prose-p\">Inside Belsen, shocked troops found 60,000 starving prisoners ravaged by typhus alongside 13,000 unburied corpses. BBC radio reporter Richard Dimbleby broke down weeping as he broadcast scenes from \"a world of a nightmare\". Despite army doctors’ efforts, thousands of freed prisoners remained too weak to survive those first spring weeks.</p>",
           "source": {
             "letter": "B",
-            "type": "visual",
-            "title": "Source B (Historic Archival Photograph & Eyewitness Signal): British Army Medical Unit at Bergen-Belsen (15 April 1945)",
-            "image": "/images/bergen_belsen_liberation_british_1945.jpg",
-            "src": "/images/bergen_belsen_liberation_british_1945.jpg",
-            "is_artwork": false,
-            "caption": "Soldiers of the British Army 11th Armoured Division and Royal Army Medical Corps (RAMC) entering the Bergen-Belsen concentration camp alongside surviving inmates, April 1945. British forces discovered over 60,000 starving, typhus-stricken prisoners and thousands of unburied corpses, providing the British public with first-hand photographic proof of Nazi atrocities.",
-            "citation": "Imperial War Museum (IWM Collections, Accession No. BU 5481 / BU 6600, Photographs by Lt. Midgley / Sgt. Oakes) / Ministry of Information Second World War Official Collection.",
-            "context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
-            "question_badge": "Liberation Evidence",
-            "question": "Why were British Army photographs of Bergen-Belsen so crucial when the camp was liberated in April 1945?",
-            "model_answer": "The photographs gave undeniable visual proof of the horrific conditions and thousands of unburied dead, making it impossible for Nazi leaders to deny their crimes.",
-            "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
+            "type": "written",
+            "title": "Source B (Survivor Address): Anita Lasker-Wallfisch, Address to the German Bundestag (31 January 2018)",
+            "caption": "Holocaust survivor and cellist of the Women’s Orchestra at Auschwitz, Anita Lasker-Wallfisch, speaking to the German parliament in January 2018 about surviving to liberation at Bergen-Belsen.",
+            "citation": "Anita Lasker-Wallfisch, Speech to the German Bundestag (31 January 2018), German Bundestag Text Archive (UK CDPA 1988 s.30(1ZA), 46 words).",
+            "context": "Born in Breslau, Anita Lasker-Wallfisch survived Auschwitz-Birkenau by playing cello in the camp orchestra before being deported to overcrowded, disease-ridden Bergen-Belsen in late 1944. British troops liberated the camp on 15 April 1945.",
+            "question_badge": "Source Inference",
+            "question": "Why did Anita Lasker-Wallfisch describe her teenage survival in Bergen-Belsen before liberation simply as \"waiting for it all to end\"?",
+            "model_answer": "Starvation, disease, and constant exposure to death had stripped prisoners of hope and energy, making survival feel like numb endurance rather than dramatic triumph. Her reflection warns against treating liberation as a simple happy ending.",
+            "source_context": "Delivered to the German Bundestag at age 92, Lasker-Wallfisch’s testimony brings a female Jewish survivor’s voice to liberation alongside British liberators’ reports.",
             "teacher_notes": {
-              "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
-              "hinge_question": "Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?"
+              "source_context": "Delivered to the German Bundestag at age 92, Lasker-Wallfisch’s testimony brings a female Jewish survivor’s voice to liberation alongside British liberators’ reports. **Class Discussion:** How does Anita Lasker-Wallfisch’s distinction between Auschwitz and Bergen-Belsen deepen our understanding of the Nazi camp system?",
+              "hinge_question": "How does Anita Lasker-Wallfisch’s distinction between Auschwitz and Bergen-Belsen deepen our understanding of the Nazi camp system?"
             },
-            "text": "Richard Dimbleby (BBC War Correspondent, eyewitness radio dispatch from Bergen-Belsen, April 1945): \"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last quiver of a sigh from a living skeleton too weak to move. Babies had been born here, tiny wizened things that could not live. A mother, driven mad, screamed at a British sentry to give her milk for her child, and thrust the tiny mite into his arms, and ran off crying terribly. He opened the bundle and found the baby had been dead for days. This day at Belsen was the most horrible of my life.\"",
+            "text": "“In Auschwitz, people were murdered in the most sophisticated ways; in Belsen, people simply perished. We existed, surrounded by rotting corpses, and waited for it all to end. And then on 15 April 1945, the British arrived and we were liberated. I was 19 years old.”",
             "studio_audio": "/audio/sources/the_shoah/lesson_7_sB.mp3",
-            "studio_voice_label": "Richard Dimbleby · BBC (April 1945)",
-            "image_alt": "April 1945 Imperial War Museums photograph showing a liberated Jewish mother and her sleeping young child beside a plush toy rabbit in clean hospital beds with medical charts inside the British Army medical ward at Bergen-Belsen"
+            "studio_voice_label": "Anita Lasker-Wallfisch (2018)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Advancing Allied soldiers expected ordinary prisoner-of-war camps, leaving them stunned by the Nazi camp network. On 27 January 1945, now marked as Holocaust Memorial Day, Soviet troops liberated around 7,000 exhausted survivors left behind at Auschwitz. Three months later, on 15 April 1945, the British 11th Armoured Division entered Bergen-Belsen in northern Germany.</p><p class=\"prose-p\">Inside Belsen, shocked troops found 60,000 starving prisoners ravaged by typhus alongside 13,000 unburied corpses. BBC radio reporter Richard Dimbleby broke down weeping as he broadcast scenes from \"a world of a nightmare\". Despite army doctors’ efforts, thousands of freed prisoners remained too weak to survive those first spring weeks.</p>"
         },
@@ -10854,26 +10830,22 @@
         },
         {
           "letter": "B",
-          "type": "visual",
-          "title": "Source B (Historic Archival Photograph & Eyewitness Signal): British Army Medical Unit at Bergen-Belsen (15 April 1945)",
-          "image": "/images/bergen_belsen_liberation_british_1945.jpg",
-          "src": "/images/bergen_belsen_liberation_british_1945.jpg",
-          "is_artwork": false,
-          "caption": "Soldiers of the British Army 11th Armoured Division and Royal Army Medical Corps (RAMC) entering the Bergen-Belsen concentration camp alongside surviving inmates, April 1945. British forces discovered over 60,000 starving, typhus-stricken prisoners and thousands of unburied corpses, providing the British public with first-hand photographic proof of Nazi atrocities.",
-          "citation": "Imperial War Museum (IWM Collections, Accession No. BU 5481 / BU 6600, Photographs by Lt. Midgley / Sgt. Oakes) / Ministry of Information Second World War Official Collection.",
-          "context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
-          "question_badge": "Liberation Evidence",
-          "question": "Why were British Army photographs of Bergen-Belsen so crucial when the camp was liberated in April 1945?",
-          "model_answer": "The photographs gave undeniable visual proof of the horrific conditions and thousands of unburied dead, making it impossible for Nazi leaders to deny their crimes.",
-          "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
+          "type": "written",
+          "title": "Source B (Survivor Address): Anita Lasker-Wallfisch, Address to the German Bundestag (31 January 2018)",
+          "caption": "Holocaust survivor and cellist of the Women’s Orchestra at Auschwitz, Anita Lasker-Wallfisch, speaking to the German parliament in January 2018 about surviving to liberation at Bergen-Belsen.",
+          "citation": "Anita Lasker-Wallfisch, Speech to the German Bundestag (31 January 2018), German Bundestag Text Archive (UK CDPA 1988 s.30(1ZA), 46 words).",
+          "context": "Born in Breslau, Anita Lasker-Wallfisch survived Auschwitz-Birkenau by playing cello in the camp orchestra before being deported to overcrowded, disease-ridden Bergen-Belsen in late 1944. British troops liberated the camp on 15 April 1945.",
+          "question_badge": "Source Inference",
+          "question": "Why did Anita Lasker-Wallfisch describe her teenage survival in Bergen-Belsen before liberation simply as \"waiting for it all to end\"?",
+          "model_answer": "Starvation, disease, and constant exposure to death had stripped prisoners of hope and energy, making survival feel like numb endurance rather than dramatic triumph. Her reflection warns against treating liberation as a simple happy ending.",
+          "source_context": "Delivered to the German Bundestag at age 92, Lasker-Wallfisch’s testimony brings a female Jewish survivor’s voice to liberation alongside British liberators’ reports.",
           "teacher_notes": {
-            "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
-            "hinge_question": "Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?"
+            "source_context": "Delivered to the German Bundestag at age 92, Lasker-Wallfisch’s testimony brings a female Jewish survivor’s voice to liberation alongside British liberators’ reports. **Class Discussion:** How does Anita Lasker-Wallfisch’s distinction between Auschwitz and Bergen-Belsen deepen our understanding of the Nazi camp system?",
+            "hinge_question": "How does Anita Lasker-Wallfisch’s distinction between Auschwitz and Bergen-Belsen deepen our understanding of the Nazi camp system?"
           },
-          "text": "Richard Dimbleby (BBC War Correspondent, eyewitness radio dispatch from Bergen-Belsen, April 1945): \"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last quiver of a sigh from a living skeleton too weak to move. Babies had been born here, tiny wizened things that could not live. A mother, driven mad, screamed at a British sentry to give her milk for her child, and thrust the tiny mite into his arms, and ran off crying terribly. He opened the bundle and found the baby had been dead for days. This day at Belsen was the most horrible of my life.\"",
+          "text": "“In Auschwitz, people were murdered in the most sophisticated ways; in Belsen, people simply perished. We existed, surrounded by rotting corpses, and waited for it all to end. And then on 15 April 1945, the British arrived and we were liberated. I was 19 years old.”",
           "studio_audio": "/audio/sources/the_shoah/lesson_7_sB.mp3",
-          "studio_voice_label": "Richard Dimbleby · BBC (April 1945)",
-          "image_alt": "April 1945 Imperial War Museums photograph showing a liberated Jewish mother and her sleeping young child beside a plush toy rabbit in clean hospital beds with medical charts inside the British Army medical ward at Bergen-Belsen"
+          "studio_voice_label": "Anita Lasker-Wallfisch (2018)"
         },
         {
           "letter": "C",

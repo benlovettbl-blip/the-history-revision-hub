@@ -127,6 +127,11 @@ const SOURCE_CAST = {
   // YEAR 9: THE SHOAH (24 Verbatim Archival & Eyewitness Sources)
   // Calm, dignified, museum-grade documentary delivery (zero melodrama)
   // =========================================================================
+  'the_shoah:lesson_1:A': {
+    voiceKey: 'female_historian',
+    style: 'warm, serene, reflective recollection of pre-war Eastern European Jewish festival candlelight and family life',
+    badge: 'Pauline Wengeroff Memoir (1910)',
+  },
   'the_shoah:lesson_1:B': {
     voiceKey: 'female_historian',
     style: 'warm, vivid, dignified museum narrator describing thriving Yiddish literary and theatrical life in pre-war Warsaw',
@@ -148,9 +153,9 @@ const SOURCE_CAST = {
     badge: 'Prof. Victor Klemperer Diary',
   },
   'the_shoah:lesson_2:E': {
-    voiceKey: 'male_historian',
-    style: 'formal, clipped, bureaucratic diplomatic reading of the Australian delegate statement at Évian in July 1938',
-    badge: 'Évian Conference Record (1938)',
+    voiceKey: 'female_historian',
+    style: 'quiet, poignant, unsentimental recollection of a ten-year-old Vienna girl leaving home on the December 1938 Kindertransport',
+    badge: 'Lore Segal · Kindertransport (1938)',
   },
   'the_shoah:lesson_3:A': {
     voiceKey: 'male_historian',
@@ -178,9 +183,9 @@ const SOURCE_CAST = {
     badge: 'OKW Commissar Order (June 1941)',
   },
   'the_shoah:lesson_4:C': {
-    voiceKey: 'male_historian',
-    style: 'chillingly matter-of-fact, clinical archival reading of the October 1941 Babi Yar operational report',
-    badge: 'Einsatzgruppe Operational Report',
+    voiceKey: 'female_historian',
+    style: 'quiet, solemn, deeply dignified courtroom testimony of Babi Yar survivor Dina Pronicheva in January 1946',
+    badge: 'Dina Pronicheva · Kyiv Trial (1946)',
   },
   'the_shoah:lesson_4:D': {
     voiceKey: 'female_historian',
@@ -218,9 +223,9 @@ const SOURCE_CAST = {
     badge: 'Paris Police Record (July 1942)',
   },
   'the_shoah:lesson_6:C': {
-    voiceKey: 'female_historian',
-    style: 'clear, courageous, morally urgent reading of the Munich White Rose resistance Sixth Leaflet of February 1943',
-    badge: 'White Rose Leaflet (Feb 1943)',
+    voiceKey: 'male_historian',
+    style: 'restrained, sober, deeply respectful reading of Sinti survivor Otto Rosenberg recalling arrival and tattooing at Auschwitz',
+    badge: 'Otto Rosenberg · Sinti Testimony',
   },
   'the_shoah:lesson_6:D': {
     voiceKey: 'male_historian',
@@ -238,9 +243,9 @@ const SOURCE_CAST = {
     badge: 'Elie Wiesel · Eyewitness Testimony',
   },
   'the_shoah:lesson_7:B': {
-    voiceKey: 'male_historian',
-    style: 'shaken, grave, famously restrained April 1945 BBC war correspondent dispatch from Bergen-Belsen',
-    badge: 'Richard Dimbleby · BBC (April 1945)',
+    voiceKey: 'female_historian',
+    style: 'poised, quiet, deeply authoritative female survivor addressing the German Bundestag on liberation at Bergen-Belsen',
+    badge: 'Anita Lasker-Wallfisch (2018)',
   },
   'the_shoah:lesson_7:C': {
     voiceKey: 'male_historian',

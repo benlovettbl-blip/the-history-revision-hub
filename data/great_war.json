@@ -196,7 +196,7 @@
         ],
         "source_context": {
           "Source A": "The unification of Germany in 1871 shattered the traditional balance of power established at the Congress of Vienna in 1815. In place of a fragmented buffer zone of weak German principalities, a single industrial and military titan emerged at the heart of Europe. **Hinge Question:** Why did the sudden creation of a unified, industrialised Germany in Central Europe inherently threaten the strategic security of both France and Russia?",
-          "Source B": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche). **Hinge Question:** How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?",
+          "Source B": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship. **Class Discussion:** Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?",
           "Source C": "Under the Treaty of Frankfurt, Germany annexed the mineral-rich provinces of Alsace and eastern Lorraine without a plebiscite and forced France to pay a staggering 5 billion gold franc indemnity. This treaty created a permanent grievance in French political life. **Hinge Question:** Why did the seizure of Alsace-Lorraine guarantee that Franco-German relations could never be genuinely normalised under Bismarck?",
           "Source D": "Following 1871, the French Third Republic mobilised the state education system to keep the memory of the 'lost provinces' alive. Schoolboys were instructed in military drill, gymnastics, and patriotic history under the doctrine of revanche (revenge). **Hinge Question:** How did state-sponsored schoolroom indoctrination like that shown in Bettannier's painting ensure the hatred of Germany was passed down across generations?",
           "Source E": "Bismarck recognised that if France ever allied with Tsarist Russia, Germany would face the existential nightmare of a two-front war. To prevent this, he negotiated the ultra-secret Reinsurance Treaty of 1887, guaranteeing Russian neutrality. When Kaiser Wilhelm II dismissed Bismarck in 1890, he disastrously refused to renew this treaty. **Hinge Question:** Why did Kaiser Wilhelm II's abandonment of the Reinsurance Treaty in 1890 create the exact strategic catastrophe that Bismarck had spent twenty years preventing?"
@@ -433,44 +433,44 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Outside a weaver’s cottage near Sedan in September 1870, captured French Emperor Napoleon III sat slumped beside Otto von Bismarck. Provoked into the Franco-Prussian War in July 1870, France had suffered a crushing encirclement at the Battle of Sedan. Prussian armies trapped Napoleon III with 80,000 soldiers and toppled his imperial government.</p><p class=\"prose-p\">Shared victory persuaded the independent southern German kingdoms to unite behind powerful Prussia while besieged Paris starved. On 18 January 1871, German princes gathered beneath crystal chandeliers in the Hall of Mirrors at France’s royal Palace of Versailles. There they proclaimed Prussia’s King Wilhelm I the first Kaiser, or emperor, of Germany.</p>",
           "source": {
             "letter": "B",
-            "type": "visual",
-            "title": "Source B (Historical Painting): Anton von Werner, The Proclamation of the German Empire at Versailles (1871)",
-            "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-            "src": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-            "is_artwork": true,
-            "caption": "Anton von Werner's famous painting depicting Prussian King Wilhelm I being acclaimed German Emperor in the Hall of Mirrors at the Palace of Versailles, with Chancellor Bismarck standing centrally in white uniform.",
-            "citation": "Bismarck Museum, Friedrichsruh / Staatliche Museen zu Berlin (Inv. Werner-1885-Versailles).",
-            "context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche).",
-            "question_badge": "Author’s Purpose",
-            "question": "Why did Bismarck intentionally stage the imperial proclamation inside the Hall of Mirrors at Versailles?",
-            "model_answer": "Bismarck staged the proclamation in the Hall of Mirrors to inflict maximum psychological and symbolic humiliation on defeated France, visibly demonstrating that German military supremacy had superseded historic French dominance in Europe.",
-            "source_context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche).",
+            "type": "written",
+            "title": "Source B (Parliamentary Protest): Protest of the Deputies of Alsace and Lorraine (1 March 1871)",
+            "caption": "Formal protest read before the French National Assembly at Bordeaux by the elected representatives of Alsace and Lorraine on 1 March 1871 against annexation by the German Empire.",
+            "citation": "French National Assembly at Bordeaux (1 March 1871); reproduced in David Starr Jordan, Alsace-Lorraine: A Study in Conquest (1916), Wikisource (Public Domain).",
+            "context": "After France lost the Franco-Prussian War, the Treaty of Frankfurt handed Alsace and most of Lorraine to the newly unified German Empire without holding a vote among local people. Their elected deputies read this protest before walking out of the French Assembly.",
+            "question_badge": "Perspective & Voice",
+            "question": "How does this protest change our understanding of whether the people of Alsace-Lorraine wanted to join the new German Empire?",
+            "model_answer": "It shows that the people’s elected representatives fiercely rejected German rule as an illegal act of force taken without local consent. Far from welcoming unification, tens of thousands of Alsatians and Lorrainers later emigrated to France rather than live under German rule.",
+            "source_context": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship.",
             "teacher_notes": {
-              "source_context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche). **Hinge Question:** How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?",
-              "hinge_question": "How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?"
+              "source_context": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship. **Class Discussion:** Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?",
+              "hinge_question": "Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?"
             },
-            "id": "gw_l1_src_b"
+            "id": "gw_l1_src_b",
+            "text": "“Delivered, in scorn of all justice and by an odious abuse of force, to foreign domination, we have one last duty to perform. We declare once for all null and void an agreement which disposes of us without our consent. The vindication of our rights rests for ever open to all and to each one in the form and in the degree our conscience shall dictate.”",
+            "studio_audio": "/audio/sources/great_war/lesson_1_sB.mp3",
+            "studio_voice_label": "Alsace-Lorraine Protest (1871)"
           },
           "sources": [
             {
               "letter": "B",
-              "type": "visual",
-              "title": "Source B (Historical Painting): Anton von Werner, The Proclamation of the German Empire at Versailles (1871)",
-              "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-              "src": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-              "is_artwork": true,
-              "caption": "Anton von Werner's famous painting depicting Prussian King Wilhelm I being acclaimed German Emperor in the Hall of Mirrors at the Palace of Versailles, with Chancellor Bismarck standing centrally in white uniform.",
-              "citation": "Bismarck Museum, Friedrichsruh / Staatliche Museen zu Berlin (Inv. Werner-1885-Versailles).",
-              "context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche).",
-              "question_badge": "Author’s Purpose",
-              "question": "Why did Bismarck intentionally stage the imperial proclamation inside the Hall of Mirrors at Versailles?",
-              "model_answer": "Bismarck staged the proclamation in the Hall of Mirrors to inflict maximum psychological and symbolic humiliation on defeated France, visibly demonstrating that German military supremacy had superseded historic French dominance in Europe.",
-              "source_context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche).",
+              "type": "written",
+              "title": "Source B (Parliamentary Protest): Protest of the Deputies of Alsace and Lorraine (1 March 1871)",
+              "caption": "Formal protest read before the French National Assembly at Bordeaux by the elected representatives of Alsace and Lorraine on 1 March 1871 against annexation by the German Empire.",
+              "citation": "French National Assembly at Bordeaux (1 March 1871); reproduced in David Starr Jordan, Alsace-Lorraine: A Study in Conquest (1916), Wikisource (Public Domain).",
+              "context": "After France lost the Franco-Prussian War, the Treaty of Frankfurt handed Alsace and most of Lorraine to the newly unified German Empire without holding a vote among local people. Their elected deputies read this protest before walking out of the French Assembly.",
+              "question_badge": "Perspective & Voice",
+              "question": "How does this protest change our understanding of whether the people of Alsace-Lorraine wanted to join the new German Empire?",
+              "model_answer": "It shows that the people’s elected representatives fiercely rejected German rule as an illegal act of force taken without local consent. Far from welcoming unification, tens of thousands of Alsatians and Lorrainers later emigrated to France rather than live under German rule.",
+              "source_context": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship.",
               "teacher_notes": {
-                "source_context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche). **Hinge Question:** How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?",
-                "hinge_question": "How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?"
+                "source_context": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship. **Class Discussion:** Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?",
+                "hinge_question": "Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?"
               },
-              "id": "gw_l1_src_b"
+              "id": "gw_l1_src_b",
+              "text": "“Delivered, in scorn of all justice and by an odious abuse of force, to foreign domination, we have one last duty to perform. We declare once for all null and void an agreement which disposes of us without our consent. The vindication of our rights rests for ever open to all and to each one in the form and in the degree our conscience shall dictate.”",
+              "studio_audio": "/audio/sources/great_war/lesson_1_sB.mp3",
+              "studio_voice_label": "Alsace-Lorraine Protest (1871)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Outside a weaver’s cottage near Sedan in September 1870, captured French Emperor Napoleon III sat slumped beside Otto von Bismarck. Provoked into the Franco-Prussian War in July 1870, France had suffered a crushing encirclement at the Battle of Sedan. Prussian armies trapped Napoleon III with 80,000 soldiers and toppled his imperial government.</p><p class=\"prose-p\">Shared victory persuaded the independent southern German kingdoms to unite behind powerful Prussia while besieged Paris starved. On 18 January 1871, German princes gathered beneath crystal chandeliers in the Hall of Mirrors at France’s royal Palace of Versailles. There they proclaimed Prussia’s King Wilhelm I the first Kaiser, or emperor, of Germany.</p>",
@@ -1257,23 +1257,23 @@
         },
         {
           "letter": "B",
-          "type": "visual",
-          "title": "Source B (Historical Painting): Anton von Werner, The Proclamation of the German Empire at Versailles (1871)",
-          "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-          "src": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-          "is_artwork": true,
-          "caption": "Anton von Werner's famous painting depicting Prussian King Wilhelm I being acclaimed German Emperor in the Hall of Mirrors at the Palace of Versailles, with Chancellor Bismarck standing centrally in white uniform.",
-          "citation": "Bismarck Museum, Friedrichsruh / Staatliche Museen zu Berlin (Inv. Werner-1885-Versailles).",
-          "context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche).",
-          "question_badge": "Author’s Purpose",
-          "question": "Why did Bismarck intentionally stage the imperial proclamation inside the Hall of Mirrors at Versailles?",
-          "model_answer": "Bismarck staged the proclamation in the Hall of Mirrors to inflict maximum psychological and symbolic humiliation on defeated France, visibly demonstrating that German military supremacy had superseded historic French dominance in Europe.",
-          "source_context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche).",
+          "type": "written",
+          "title": "Source B (Parliamentary Protest): Protest of the Deputies of Alsace and Lorraine (1 March 1871)",
+          "caption": "Formal protest read before the French National Assembly at Bordeaux by the elected representatives of Alsace and Lorraine on 1 March 1871 against annexation by the German Empire.",
+          "citation": "French National Assembly at Bordeaux (1 March 1871); reproduced in David Starr Jordan, Alsace-Lorraine: A Study in Conquest (1916), Wikisource (Public Domain).",
+          "context": "After France lost the Franco-Prussian War, the Treaty of Frankfurt handed Alsace and most of Lorraine to the newly unified German Empire without holding a vote among local people. Their elected deputies read this protest before walking out of the French Assembly.",
+          "question_badge": "Perspective & Voice",
+          "question": "How does this protest change our understanding of whether the people of Alsace-Lorraine wanted to join the new German Empire?",
+          "model_answer": "It shows that the people’s elected representatives fiercely rejected German rule as an illegal act of force taken without local consent. Far from welcoming unification, tens of thousands of Alsatians and Lorrainers later emigrated to France rather than live under German rule.",
+          "source_context": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship.",
           "teacher_notes": {
-            "source_context": "Following the catastrophic French defeat at Sedan, Bismarck orchestrated the coronation of Kaiser Wilhelm I inside the Hall of Mirrors at Versailles—the historic palace of French royalty and power. This deliberate humiliation of France on its own soil ignited an enduring desire for national revenge (revanche). **Hinge Question:** How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?",
-            "hinge_question": "How did staging the German coronation inside the French Palace of Versailles transform a military defeat into an irreconcilable national feud?"
+            "source_context": "Read out on 1 March 1871 as German troops prepared to absorb Alsace-Lorraine, this protest exposes the human cost behind Bismarck’s celebratory Proclamation at Versailles. Over 50,000 residents chose permanent exile to France rather than accept Prussian citizenship. **Class Discussion:** Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?",
+            "hinge_question": "Why did the deputies declare the annexation \"null and void\" even though Germany held complete military control on the ground?"
           },
-          "id": "gw_l1_src_b"
+          "id": "gw_l1_src_b",
+          "text": "“Delivered, in scorn of all justice and by an odious abuse of force, to foreign domination, we have one last duty to perform. We declare once for all null and void an agreement which disposes of us without our consent. The vindication of our rights rests for ever open to all and to each one in the form and in the degree our conscience shall dictate.”",
+          "studio_audio": "/audio/sources/great_war/lesson_1_sB.mp3",
+          "studio_voice_label": "Alsace-Lorraine Protest (1871)"
         },
         {
           "letter": "C",
@@ -1863,7 +1863,7 @@
         "source_context": {
           "Source A": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
           "Source B": "In 1897, the German government abandoned Bismarck's cautious continental diplomacy in favour of Weltpolitik (world policy), demanding global colonies and prestige equivalent to Britain's. **Hinge Question:** How did the rhetoric of demanding a 'place in the sun' convince other European powers that Germany was no longer a satisfied power, but an aggressive challenger?",
-          "Source C": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies. **Hinge Question:** Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?",
+          "Source C": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
           "Source D": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
           "Source E": "During the Second Moroccan Crisis (1911), Chancellor David Lloyd George—previously regarded as a pacifist-leaning Radical—delivered a blistering public warning that Britain would fight rather than allow Germany to bully France or threaten maritime routes. **Hinge Question:** Why was Lloyd George's Mansion House speech a decisive psychological turning point in the road to the Great War?"
         },
@@ -2403,42 +2403,44 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> In March 1905, Kaiser Wilhelm II landed unannounced at the North African port of Tangier and rode through town on a white horse. Greeting representatives of Morocco’s ruler, the Sultan, Wilhelm sparked the First Moroccan Crisis. He declared Morocco a free, independent sovereign state to block growing French influence there.</p><p class=\"prose-p\">In truth, Wilhelm cared little about Moroccan freedom. Berlin wanted to test and break the 1904 Entente Cordiale, a friendly colonial agreement signed between Britain and France. With France’s ally Russia weakened by war in Asia, Wilhelm gambled that Britain would abandon Paris.</p>",
           "source": {
             "letter": "C",
-            "type": "visual",
-            "title": "Source C (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
-            "image": "/units/great_war/assets/map_lesson2_b.png",
-            "src": "/units/great_war/assets/map_lesson2_b.png",
-            "caption": "Walter Crane's iconic 1886 map for The Graphic, illustrating the vast global expanse of the British Empire (shaded in red), Britannia seated on the globe, and imperial statistics compiled by Captain J.C.R. Colomb.",
-            "citation": "The Graphic, London (24 July 1886) / Norman B. Leventhal Map Center, Boston Public Library (Call No. G3201.F7 1886 .C7).",
-            "context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies.",
-            "question_badge": "Cartographic Evidence",
-            "question": "What does this map reveal about why Imperial Germany felt 'in the shade' during the late nineteenth-century Scramble for Empire?",
-            "model_answer": "The map illustrates that the British Empire already encompassed a vast global network across every ocean—including Canada, India, Australia, and key African territories—demonstrating to German leaders that the most valuable colonial and maritime positions were already monopolised by Britain.",
-            "source_context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies.",
+            "type": "written",
+            "title": "Source C (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
+            "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
+            "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
+            "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
+            "question_badge": "Author’s Purpose",
+            "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
+            "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
+            "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
             "teacher_notes": {
-              "source_context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies. **Hinge Question:** Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?",
-              "hinge_question": "Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?"
+              "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
+              "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
             },
-            "id": "gw_l2_src_c"
+            "id": "gw_l2_src_c",
+            "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
+            "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
+            "studio_voice_label": "Samuel Maharero (1904)"
           },
           "sources": [
             {
               "letter": "C",
-              "type": "visual",
-              "title": "Source C (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
-              "image": "/units/great_war/assets/map_lesson2_b.png",
-              "src": "/units/great_war/assets/map_lesson2_b.png",
-              "caption": "Walter Crane's iconic 1886 map for The Graphic, illustrating the vast global expanse of the British Empire (shaded in red), Britannia seated on the globe, and imperial statistics compiled by Captain J.C.R. Colomb.",
-              "citation": "The Graphic, London (24 July 1886) / Norman B. Leventhal Map Center, Boston Public Library (Call No. G3201.F7 1886 .C7).",
-              "context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies.",
-              "question_badge": "Cartographic Evidence",
-              "question": "What does this map reveal about why Imperial Germany felt 'in the shade' during the late nineteenth-century Scramble for Empire?",
-              "model_answer": "The map illustrates that the British Empire already encompassed a vast global network across every ocean—including Canada, India, Australia, and key African territories—demonstrating to German leaders that the most valuable colonial and maritime positions were already monopolised by Britain.",
-              "source_context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies.",
+              "type": "written",
+              "title": "Source C (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
+              "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
+              "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
+              "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
+              "question_badge": "Author’s Purpose",
+              "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
+              "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
+              "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
               "teacher_notes": {
-                "source_context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies. **Hinge Question:** Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?",
-                "hinge_question": "Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?"
+                "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
+                "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
               },
-              "id": "gw_l2_src_c"
+              "id": "gw_l2_src_c",
+              "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
+              "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
+              "studio_voice_label": "Samuel Maharero (1904)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> In March 1905, Kaiser Wilhelm II landed unannounced at the North African port of Tangier and rode through town on a white horse. Greeting representatives of Morocco’s ruler, the Sultan, Wilhelm sparked the First Moroccan Crisis. He declared Morocco a free, independent sovereign state to block growing French influence there.</p><p class=\"prose-p\">In truth, Wilhelm cared little about Moroccan freedom. Berlin wanted to test and break the 1904 Entente Cordiale, a friendly colonial agreement signed between Britain and France. With France’s ally Russia weakened by war in Asia, Wilhelm gambled that Britain would abandon Paris.</p>",
@@ -2967,22 +2969,23 @@
         },
         {
           "letter": "C",
-          "type": "visual",
-          "title": "Source C (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
-          "image": "/units/great_war/assets/map_lesson2_b.png",
-          "src": "/units/great_war/assets/map_lesson2_b.png",
-          "caption": "Walter Crane's iconic 1886 map for The Graphic, illustrating the vast global expanse of the British Empire (shaded in red), Britannia seated on the globe, and imperial statistics compiled by Captain J.C.R. Colomb.",
-          "citation": "The Graphic, London (24 July 1886) / Norman B. Leventhal Map Center, Boston Public Library (Call No. G3201.F7 1886 .C7).",
-          "context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies.",
-          "question_badge": "Cartographic Evidence",
-          "question": "What does this map reveal about why Imperial Germany felt 'in the shade' during the late nineteenth-century Scramble for Empire?",
-          "model_answer": "The map illustrates that the British Empire already encompassed a vast global network across every ocean—including Canada, India, Australia, and key African territories—demonstrating to German leaders that the most valuable colonial and maritime positions were already monopolised by Britain.",
-          "source_context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies.",
+          "type": "written",
+          "title": "Source C (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
+          "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
+          "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
+          "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
+          "question_badge": "Author’s Purpose",
+          "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
+          "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
+          "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
           "teacher_notes": {
-            "source_context": "By the late 19th century, Great Britain governed an empire covering approximately a quarter of the globe and one-fifth of the world's population. When Kaiser Wilhelm II and Chancellor Bülow demanded Germany's 'place in the sun' in the late 1890s, they looked with intense envy at British global dominance illustrated in imperial maps like Crane's, feeling that Germany was confined to Central Europe while Britain monopolised global commerce and colonies. **Hinge Question:** Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?",
-            "hinge_question": "Why did the overwhelming visual reality of the British Empire across the globe make German leaders believe that peaceful commercial expansion was impossible without challenging British global dominance?"
+            "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
+            "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
           },
-          "id": "gw_l2_src_c"
+          "id": "gw_l2_src_c",
+          "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
+          "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
+          "studio_voice_label": "Samuel Maharero (1904)"
         },
         {
           "letter": "D",
@@ -3533,7 +3536,7 @@
           }
         ],
         "source_context": {
-          "Source A": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia). **Hinge Question:** Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?",
+          "Source A": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914. **Class Discussion:** What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?",
           "Source B": "Under Admiral Alfred von Tirpitz, Germany passed a series of Naval Laws aiming to build a battle fleet so powerful that Britain would not dare challenge it without risking its own naval supremacy. This 'Risk Theory' directly threatened Britain's national security. **Hinge Question:** Why did Germany's 'Risk Theory' backfire catastrophically by pushing Britain to abandon its policy of 'splendid isolation'?",
           "Source C": "Upon becoming First Sea Lord in 1904, Admiral Fisher reorganised the entire Royal Navy, recalling battleships from across the empire to concentrate overwhelming force in home waters against the German High Seas Fleet. **Hinge Question:** How did Fisher's decision to build Dreadnought paradoxically erase Britain's massive numerical advantage in older battleships?",
           "Source D": "By 1909, the dreadnought revolution had spread far beyond Britain and Germany into a global arms competition involving the United States and the Empire of Japan. American satirical illustrator L. M. Glackens depicted the Great Powers gathered around an uncapped poker table ('No Limit'), recklessly betting cruisers and dreadnoughts in a spiraling cycle of bluff and escalation where no player could afford to fold. **Hinge Question:** How does the poker metaphor in Glackens's cartoon explain why nations find it psychologically and strategically impossible to stop an arms race once it begins?",
@@ -3724,44 +3727,42 @@
             "letter": "A",
             "id": "gw_l3_src_a",
             "type": "written",
-            "title": "Source A (Statute Law): The Naval Defence Act 1889 (The Two-Power Standard, 52 & 53 Vict. c. 8)",
-            "context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia).",
-            "text": "“For the safety of the United Kingdom, the protection of commerce, and the security of the colonies, it is expedient to make provisions for building and equipping seventy ships of war... The standard of naval strength which this nation must invariably maintain is that the battle fleet of the Royal Navy should at least be equal to the combined strength of any two of the next strongest naval powers in the world.”",
-            "caption": "Source A: Extract from the preamble of the Naval Defence Act 1889 formalising the British Two-Power Standard.",
-            "question_badge": "Strategic Doctrine",
-            "question": "According to the 1889 Act, why was the Royal Navy required to match the strength of the next two largest navies combined?",
-            "model_answer": "The Act stated that maintaining a fleet equal to the next two largest navies was essential to protect Britain from invasion, secure its worldwide merchant trade routes, and protect its overseas empire.",
-            "source_context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia).",
+            "title": "Source A (Anti-Militarist Speech): Rosa Luxemburg at Fechenheim, Frankfurt (September 1913)",
+            "context": "While Britain and Germany raced to build ever larger Dreadnought battleships and expand their armies, socialist leaders argued that workers had no quarrel with ordinary people in rival countries. Imperial German courts sentenced Rosa Luxemburg to a year in prison in February 1914 for urging soldiers to refuse war orders.",
+            "text": "“If they expect us to murder our French or other foreign brothers, then let us tell them, ‘No, under no circumstances’ [...] Sir, I believe you would run away from judgment; a social democrat does not. He laughs at your judgments. I assure you that I would not flee even if I were threatened by the gallows. And now sentence me!”",
+            "caption": "Extract from German socialist leader Rosa Luxemburg’s anti-militarist address in Fechenheim (September 1913) and her defiant defence at her 1914 Frankfurt trial.",
+            "question_badge": "Source Inference",
+            "question": "Why was the German imperial government so alarmed by Rosa Luxemburg’s speech that it put her on trial?",
+            "model_answer": "Luxemburg directly urged ordinary German soldiers and workers to disobey orders and refuse to kill French workers, threatening the military obedience on which the Kaiser’s arms race depended. Her refusal to back down in court showed open defiance of imperial authority.",
+            "source_context": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914.",
             "teacher_notes": {
-              "source_context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia). **Hinge Question:** Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?",
-              "hinge_question": "Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?"
+              "source_context": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914. **Class Discussion:** What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?",
+              "hinge_question": "What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?"
             },
-            "src": "",
-            "image": "",
+            "citation": "Rosa Luxemburg, Militarism, War and the Working Class (1914 Trial Speech), Marxists Internet Archive (Public Domain, author died 1919).",
             "studio_audio": "/audio/sources/great_war/lesson_3_sA.mp3",
-            "studio_voice_label": "Naval Defence Act (1889)"
+            "studio_voice_label": "Rosa Luxemburg (Sept 1913)"
           },
           "sources": [
             {
               "letter": "A",
               "id": "gw_l3_src_a",
               "type": "written",
-              "title": "Source A (Statute Law): The Naval Defence Act 1889 (The Two-Power Standard, 52 & 53 Vict. c. 8)",
-              "context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia).",
-              "text": "“For the safety of the United Kingdom, the protection of commerce, and the security of the colonies, it is expedient to make provisions for building and equipping seventy ships of war... The standard of naval strength which this nation must invariably maintain is that the battle fleet of the Royal Navy should at least be equal to the combined strength of any two of the next strongest naval powers in the world.”",
-              "caption": "Source A: Extract from the preamble of the Naval Defence Act 1889 formalising the British Two-Power Standard.",
-              "question_badge": "Strategic Doctrine",
-              "question": "According to the 1889 Act, why was the Royal Navy required to match the strength of the next two largest navies combined?",
-              "model_answer": "The Act stated that maintaining a fleet equal to the next two largest navies was essential to protect Britain from invasion, secure its worldwide merchant trade routes, and protect its overseas empire.",
-              "source_context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia).",
+              "title": "Source A (Anti-Militarist Speech): Rosa Luxemburg at Fechenheim, Frankfurt (September 1913)",
+              "context": "While Britain and Germany raced to build ever larger Dreadnought battleships and expand their armies, socialist leaders argued that workers had no quarrel with ordinary people in rival countries. Imperial German courts sentenced Rosa Luxemburg to a year in prison in February 1914 for urging soldiers to refuse war orders.",
+              "text": "“If they expect us to murder our French or other foreign brothers, then let us tell them, ‘No, under no circumstances’ [...] Sir, I believe you would run away from judgment; a social democrat does not. He laughs at your judgments. I assure you that I would not flee even if I were threatened by the gallows. And now sentence me!”",
+              "caption": "Extract from German socialist leader Rosa Luxemburg’s anti-militarist address in Fechenheim (September 1913) and her defiant defence at her 1914 Frankfurt trial.",
+              "question_badge": "Source Inference",
+              "question": "Why was the German imperial government so alarmed by Rosa Luxemburg’s speech that it put her on trial?",
+              "model_answer": "Luxemburg directly urged ordinary German soldiers and workers to disobey orders and refuse to kill French workers, threatening the military obedience on which the Kaiser’s arms race depended. Her refusal to back down in court showed open defiance of imperial authority.",
+              "source_context": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914.",
               "teacher_notes": {
-                "source_context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia). **Hinge Question:** Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?",
-                "hinge_question": "Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?"
+                "source_context": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914. **Class Discussion:** What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?",
+                "hinge_question": "What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?"
               },
-              "src": "",
-              "image": "",
+              "citation": "Rosa Luxemburg, Militarism, War and the Working Class (1914 Trial Speech), Marxists Internet Archive (Public Domain, author died 1919).",
               "studio_audio": "/audio/sources/great_war/lesson_3_sA.mp3",
-              "studio_voice_label": "Naval Defence Act (1889)"
+              "studio_voice_label": "Rosa Luxemburg (Sept 1913)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Every loaf of bread on a Victorian London table depended on safe ocean shipping lanes. As an island nation importing over sixty percent of its essential food by ship, Britain relied entirely on its navy for survival and trade. If enemy warships ever blockaded British ports, millions faced rapid starvation.</p><p class=\"prose-p\">To protect those lifelines, Parliament passed the Naval Defence Act in 1889, writing the Two-Power Standard into law. Under this rule, the Royal Navy had to remain at least as large as the next two biggest fleets, France and Russia, combined. This naval shield guarded global trade routes without European alliances.</p>",
@@ -4494,22 +4495,21 @@
           "letter": "A",
           "id": "gw_l3_src_a",
           "type": "written",
-          "title": "Source A (Statute Law): The Naval Defence Act 1889 (The Two-Power Standard, 52 & 53 Vict. c. 8)",
-          "context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia).",
-          "text": "“For the safety of the United Kingdom, the protection of commerce, and the security of the colonies, it is expedient to make provisions for building and equipping seventy ships of war... The standard of naval strength which this nation must invariably maintain is that the battle fleet of the Royal Navy should at least be equal to the combined strength of any two of the next strongest naval powers in the world.”",
-          "caption": "Source A: Extract from the preamble of the Naval Defence Act 1889 formalising the British Two-Power Standard.",
-          "question_badge": "Strategic Doctrine",
-          "question": "According to the 1889 Act, why was the Royal Navy required to match the strength of the next two largest navies combined?",
-          "model_answer": "The Act stated that maintaining a fleet equal to the next two largest navies was essential to protect Britain from invasion, secure its worldwide merchant trade routes, and protect its overseas empire.",
-          "source_context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia).",
+          "title": "Source A (Anti-Militarist Speech): Rosa Luxemburg at Fechenheim, Frankfurt (September 1913)",
+          "context": "While Britain and Germany raced to build ever larger Dreadnought battleships and expand their armies, socialist leaders argued that workers had no quarrel with ordinary people in rival countries. Imperial German courts sentenced Rosa Luxemburg to a year in prison in February 1914 for urging soldiers to refuse war orders.",
+          "text": "“If they expect us to murder our French or other foreign brothers, then let us tell them, ‘No, under no circumstances’ [...] Sir, I believe you would run away from judgment; a social democrat does not. He laughs at your judgments. I assure you that I would not flee even if I were threatened by the gallows. And now sentence me!”",
+          "caption": "Extract from German socialist leader Rosa Luxemburg’s anti-militarist address in Fechenheim (September 1913) and her defiant defence at her 1914 Frankfurt trial.",
+          "question_badge": "Source Inference",
+          "question": "Why was the German imperial government so alarmed by Rosa Luxemburg’s speech that it put her on trial?",
+          "model_answer": "Luxemburg directly urged ordinary German soldiers and workers to disobey orders and refuse to kill French workers, threatening the military obedience on which the Kaiser’s arms race depended. Her refusal to back down in court showed open defiance of imperial authority.",
+          "source_context": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914.",
           "teacher_notes": {
-            "source_context": "Passed in 1889, the Naval Defence Act legally committed Great Britain to maintain a Royal Navy battle fleet equal to or greater than the combined naval strength of the next two largest navies in the world (France and Russia). **Hinge Question:** Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?",
-            "hinge_question": "Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?"
+            "source_context": "As naval and military budgets soared in 1913–14, European socialists warned that working-class families paid the price for Great Power rivalry. Luxemburg’s prosecution shows how fiercely the German state suppressed domestic anti-war dissent before August 1914. **Class Discussion:** What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?",
+            "hinge_question": "What does Luxemburg’s phrase \"murder our French or other foreign brothers\" reveal about how socialists viewed European nationalism?"
           },
-          "src": "",
-          "image": "",
+          "citation": "Rosa Luxemburg, Militarism, War and the Working Class (1914 Trial Speech), Marxists Internet Archive (Public Domain, author died 1919).",
           "studio_audio": "/audio/sources/great_war/lesson_3_sA.mp3",
-          "studio_voice_label": "Naval Defence Act (1889)"
+          "studio_voice_label": "Rosa Luxemburg (Sept 1913)"
         },
         {
           "letter": "B",
@@ -5127,7 +5127,7 @@
         "source_context": {
           "Source A": "The 1879 Dual Alliance bound Germany and Austria-Hungary in a mutual defence pact against Russia. While Bismarck intended the pact to restrain Austrian adventurism in the Balkans, by 1914 it functioned as a blank cheque that dragged Germany into Austria's local disputes. **Hinge Question:** Why did the Dual Alliance become dangerous to European peace once German chancellors stopped restraining Austrian foreign policy?",
           "Source B": "After Kaiser Wilhelm II severed ties with Russia in 1890, democratic France and autocratic Tsarist Russia signed a mutual defence pact. Article 2 was particularly lethal: it specified that mere mobilisation by the Triple Alliance would trigger immediate, automatic total mobilisation by France and Russia without further discussion. **Hinge Question:** Why did Article 2's clause making mobilisation automatic ensure that a diplomatic crisis could not be halted once troops began moving?",
-          "Source C": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again. **Hinge Question:** Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?",
+          "Source C": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\". **Class Discussion:** How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?",
           "Source D": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
           "Source E": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia. **Hinge Question:** Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?"
         },
@@ -5576,44 +5576,42 @@
             "letter": "C",
             "id": "gw_l4_src_c",
             "type": "written",
-            "title": "Source C (Imperial Proclamation): Emperor Franz Joseph, Proclamation on the Annexation of Bosnia and Herzegovina (5 October 1908)",
-            "context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again.",
-            "text": "“We, Franz Joseph, by the grace of God Emperor of Austria... have resolved to extend our sovereign rights over Bosnia and Herzegovina. The European powers must recognize that our military occupation has brought civilization and order to these territories. We hereby incorporate Bosnia and Herzegovina into our monarchy as an integral and perpetual territory of the Austro-Hungarian crown.”",
-            "caption": "Source C: Proclamation of Emperor Franz Joseph annexing Bosnia-Herzegovina, igniting the 1908 Bosnian Crisis.",
-            "question_badge": "Imperial Aggression",
-            "question": "How did Austria-Hungary’s unilateral annexation of Bosnia and Herzegovina undermine European stability?",
-            "model_answer": "Austria-Hungary seized territory without European consent, outraging Serbia and humiliating Russia, which hardened alliance commitments and convinced Russia it could never back down in the Balkans again.",
-            "source_context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again.",
+            "title": "Source C (Humanitarian Eyewitness): M. Edith Durham, The Struggle for Scutari (1914)",
+            "context": "While Great Power diplomats viewed the Balkans through secret alliances and strategic maps, the First and Second Balkan Wars (1912–1913) uprooted hundreds of thousands of civilians. British relief worker M. Edith Durham witnessed the devastation firsthand in Albania and Montenegro.",
+            "text": "“The present is unspeakably miserable. Whole districts have been purposely depopulated, for the aim of most Balkan States is... to evict members of an alien race. These, hunted out from their lands and robbed of all they possess, are appealing now urgently for help.”",
+            "caption": "Eyewitness observation by British relief worker and anthropologist Mary Edith Durham on civilian ethnic cleansing during the Balkan Wars (1912–1913).",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Durham’s eyewitness account deepen our understanding of why the Balkans were called the \"Powder Keg of Europe\" before 1914?",
+            "model_answer": "It shows that the Balkan crisis was not just a diplomatic chessboard of treaties, but an explosive humanitarian emergency driven by violent nationalism and forced expulsions. Desperate refugees and fierce ethnic hatreds meant any new spark could pull the Great Powers into war.",
+            "source_context": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\".",
             "teacher_notes": {
-              "source_context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again. **Hinge Question:** Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?",
-              "hinge_question": "Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?"
+              "source_context": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\". **Class Discussion:** How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?",
+              "hinge_question": "How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?"
             },
-            "src": "",
-            "image": "",
+            "citation": "M. Edith Durham, The Struggle for Scutari (Turk, Slav, and Albanian) (London: E. Arnold, 1914); European History Primary Sources, BYU (Public Domain).",
             "studio_audio": "/audio/sources/great_war/lesson_4_sC.mp3",
-            "studio_voice_label": "Emperor Franz Joseph (1908)"
+            "studio_voice_label": "M. Edith Durham (1914)"
           },
           "sources": [
             {
               "letter": "C",
               "id": "gw_l4_src_c",
               "type": "written",
-              "title": "Source C (Imperial Proclamation): Emperor Franz Joseph, Proclamation on the Annexation of Bosnia and Herzegovina (5 October 1908)",
-              "context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again.",
-              "text": "“We, Franz Joseph, by the grace of God Emperor of Austria... have resolved to extend our sovereign rights over Bosnia and Herzegovina. The European powers must recognize that our military occupation has brought civilization and order to these territories. We hereby incorporate Bosnia and Herzegovina into our monarchy as an integral and perpetual territory of the Austro-Hungarian crown.”",
-              "caption": "Source C: Proclamation of Emperor Franz Joseph annexing Bosnia-Herzegovina, igniting the 1908 Bosnian Crisis.",
-              "question_badge": "Imperial Aggression",
-              "question": "How did Austria-Hungary’s unilateral annexation of Bosnia and Herzegovina undermine European stability?",
-              "model_answer": "Austria-Hungary seized territory without European consent, outraging Serbia and humiliating Russia, which hardened alliance commitments and convinced Russia it could never back down in the Balkans again.",
-              "source_context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again.",
+              "title": "Source C (Humanitarian Eyewitness): M. Edith Durham, The Struggle for Scutari (1914)",
+              "context": "While Great Power diplomats viewed the Balkans through secret alliances and strategic maps, the First and Second Balkan Wars (1912–1913) uprooted hundreds of thousands of civilians. British relief worker M. Edith Durham witnessed the devastation firsthand in Albania and Montenegro.",
+              "text": "“The present is unspeakably miserable. Whole districts have been purposely depopulated, for the aim of most Balkan States is... to evict members of an alien race. These, hunted out from their lands and robbed of all they possess, are appealing now urgently for help.”",
+              "caption": "Eyewitness observation by British relief worker and anthropologist Mary Edith Durham on civilian ethnic cleansing during the Balkan Wars (1912–1913).",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Durham’s eyewitness account deepen our understanding of why the Balkans were called the \"Powder Keg of Europe\" before 1914?",
+              "model_answer": "It shows that the Balkan crisis was not just a diplomatic chessboard of treaties, but an explosive humanitarian emergency driven by violent nationalism and forced expulsions. Desperate refugees and fierce ethnic hatreds meant any new spark could pull the Great Powers into war.",
+              "source_context": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\".",
               "teacher_notes": {
-                "source_context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again. **Hinge Question:** Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?",
-                "hinge_question": "Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?"
+                "source_context": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\". **Class Discussion:** How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?",
+                "hinge_question": "How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?"
               },
-              "src": "",
-              "image": "",
+              "citation": "M. Edith Durham, The Struggle for Scutari (Turk, Slav, and Albanian) (London: E. Arnold, 1914); European History Primary Sources, BYU (Public Domain).",
               "studio_audio": "/audio/sources/great_war/lesson_4_sC.mp3",
-              "studio_voice_label": "Emperor Franz Joseph (1908)"
+              "studio_voice_label": "M. Edith Durham (1914)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> South-eastern Europe’s mountainous Balkan peninsula grew so unstable before 1914 that diplomats called it the \"powder keg of Europe\". For centuries, the Turkish Ottoman Empire had ruled the region, but Ottoman power was now crumbling fast. Young Balkan nations competed fiercely to seize territory left behind.</p><p class=\"prose-p\">Millions of Slavic peoples in the region backed Pan-Slavism, the belief that all Slavs shared one family. Independent Serbia hoped to unite them with backing from fellow Slavic Russia. Because Slavic nationalism threatened multi-ethnic Austria-Hungary’s survival, Austria and Russia clashed for control across the Balkans.</p>",
@@ -6174,22 +6172,21 @@
           "letter": "C",
           "id": "gw_l4_src_c",
           "type": "written",
-          "title": "Source C (Imperial Proclamation): Emperor Franz Joseph, Proclamation on the Annexation of Bosnia and Herzegovina (5 October 1908)",
-          "context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again.",
-          "text": "“We, Franz Joseph, by the grace of God Emperor of Austria... have resolved to extend our sovereign rights over Bosnia and Herzegovina. The European powers must recognize that our military occupation has brought civilization and order to these territories. We hereby incorporate Bosnia and Herzegovina into our monarchy as an integral and perpetual territory of the Austro-Hungarian crown.”",
-          "caption": "Source C: Proclamation of Emperor Franz Joseph annexing Bosnia-Herzegovina, igniting the 1908 Bosnian Crisis.",
-          "question_badge": "Imperial Aggression",
-          "question": "How did Austria-Hungary’s unilateral annexation of Bosnia and Herzegovina undermine European stability?",
-          "model_answer": "Austria-Hungary seized territory without European consent, outraging Serbia and humiliating Russia, which hardened alliance commitments and convinced Russia it could never back down in the Balkans again.",
-          "source_context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again.",
+          "title": "Source C (Humanitarian Eyewitness): M. Edith Durham, The Struggle for Scutari (1914)",
+          "context": "While Great Power diplomats viewed the Balkans through secret alliances and strategic maps, the First and Second Balkan Wars (1912–1913) uprooted hundreds of thousands of civilians. British relief worker M. Edith Durham witnessed the devastation firsthand in Albania and Montenegro.",
+          "text": "“The present is unspeakably miserable. Whole districts have been purposely depopulated, for the aim of most Balkan States is... to evict members of an alien race. These, hunted out from their lands and robbed of all they possess, are appealing now urgently for help.”",
+          "caption": "Eyewitness observation by British relief worker and anthropologist Mary Edith Durham on civilian ethnic cleansing during the Balkan Wars (1912–1913).",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Durham’s eyewitness account deepen our understanding of why the Balkans were called the \"Powder Keg of Europe\" before 1914?",
+          "model_answer": "It shows that the Balkan crisis was not just a diplomatic chessboard of treaties, but an explosive humanitarian emergency driven by violent nationalism and forced expulsions. Desperate refugees and fierce ethnic hatreds meant any new spark could pull the Great Powers into war.",
+          "source_context": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\".",
           "teacher_notes": {
-            "source_context": "In October 1908, Austria-Hungary unilaterally annexed Bosnia and Herzegovina, breaking the Treaty of Berlin and enraging Serbia and Russia. When Germany threatened war in support of Vienna, Russia was forced to back down in humiliation, vowing never to retreat again. **Hinge Question:** Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?",
-            "hinge_question": "Why did the 1908 Bosnian Crisis make a future European war almost inevitable when another Balkan crisis arose in 1914?"
+            "source_context": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\". **Class Discussion:** How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?",
+            "hinge_question": "How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?"
           },
-          "src": "",
-          "image": "",
+          "citation": "M. Edith Durham, The Struggle for Scutari (Turk, Slav, and Albanian) (London: E. Arnold, 1914); European History Primary Sources, BYU (Public Domain).",
           "studio_audio": "/audio/sources/great_war/lesson_4_sC.mp3",
-          "studio_voice_label": "Emperor Franz Joseph (1908)"
+          "studio_voice_label": "M. Edith Durham (1914)"
         },
         {
           "letter": "D",
@@ -6742,7 +6739,7 @@
           "Source A": "Following an earlier failed bomb attack by Nedeljko Čabrinović, Archduke Franz Ferdinand decided to alter his schedule to visit wounded officers in hospital. However, his chauffeurs were not informed; when lead driver Leopold Lojka turned into Franz Josef Street, Governor Potiorek ordered him to brake and reverse, stalling the car directly in front of Gavrilo Princip. **Hinge Question:** How did a series of administrative blunders and a wrong turn transform a bungled assassination plot into the catalyst for world war?",
           "Source B": "On 5–6 July 1914, Kaiser Wilhelm II and Chancellor Bethmann-Hollweg issued the 'Blank Cheque', promising unconditional military support if Austria-Hungary took military action against Serbia. German leaders believed Russia was unprepared for war and would back down, localising the conflict. **Hinge Question:** Why did Germany's unconditional promise of support empower Austro-Hungarian hardliners to issue an impossible ultimatum to Serbia?",
           "Source C": "Austria-Hungary delayed three weeks after the assassination before delivering a deliberately unacceptable ten-point ultimatum to Serbia. Points 5 and 6 demanded that Austrian police and judges enter Serbia to direct investigations, which Serbia could not accept without surrendering its sovereign independence. **Hinge Question:** Why did the Austro-Hungarian leadership intentionally draft the ultimatum so that Serbia could not possibly accept all its terms?",
-          "Source D": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan. **Hinge Question:** Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?",
+          "Source D": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity. **Class Discussion:** Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?",
           "Source E": "Too young under Austro-Hungarian law to receive the death penalty (which required a convict to be 20 years old at the time of the crime), Princip was sentenced to twenty years' hard labour in solitary confinement at the fortress of Theresienstadt. **Hinge Question:** Why did the physical youth and frail appearance of Gavrilo Princip contrast so sharply with the world-shattering geopolitical catastrophe his actions unleashed?"
         },
         "delivery_plan": {
@@ -7190,44 +7187,42 @@
             "letter": "D",
             "id": "gw_l5_src_d",
             "type": "written",
-            "title": "Source D (Imperial Mobilisation Decree): Tsar Nicholas II, Imperial Ukase on Russian General Mobilisation (30 July 1914)",
-            "context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan.",
-            "text": "“In view of the opening of hostilities between Austria-Hungary and Serbia, We decree that the Army and Navy of the Russian Empire shall be brought to a complete war footing, and that general mobilisation shall begin immediately on 31 July. Let our brave troops answer the sovereign call of duty to defend Holy Orthodox Slavdom against Austrian aggression.”",
-            "caption": "Source D: Imperial decree ordering full general mobilisation of the Russian Armed Forces on 30 July 1914.",
-            "question_badge": "Military Mobilisation",
-            "question": "Why did Russian mobilisation trigger an immediate declaration of war from Imperial Germany?",
-            "model_answer": "Germany’s Schlieffen Plan depended on defeating France before Russian armies could mobilise; once Russia mobilised, German generals believed they had to attack immediately or face a fatal two-front war.",
-            "source_context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan.",
+            "title": "Source D (Anti-War Rally Speech): Jean Jaurès at Lyon-Vaise (25 July 1914)",
+            "context": "During the tense July Crisis of 1914, while emperors and generals prepared mobilisation orders, European socialist and labour movements held urgent peace rallies. In this speech, Jaurès appealed to \"proletarians\"—meaning working-class people—across all the Great Powers to unite against war; six days later, a nationalist extremist assassinated him in Paris.",
+            "text": "“In this moment when we are threatened with murder and savagery the only chance for the maintenance of peace and the salvation of civilisation is for the working class [to] gather all the strength of its numerous brothers and that all the proletarians, French, English, German, Italian, Russian and we ourselves ask of these thousands of men to unite so that the unanimous beat of their hearts should thrust back this horrible nightmare.”",
+            "caption": "French socialist leader Jean Jaurès speaking to an anti-war crowd at Vaise, Lyon, on 25 July 1914—two days after Austria-Hungary’s ultimatum to Serbia and six days before his assassination.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did Jean Jaurès argue on 25 July 1914 that ordinary workers across Europe had the power to stop the outbreak of war?",
+            "model_answer": "Jaurès believed that European armies and factories could not fight if working-class men and women in France, Germany, Britain, and Russia united in a mass refusal to support war. His speech shows that mobilisation was fiercely contested rather than welcomed by everyone.",
+            "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity.",
             "teacher_notes": {
-              "source_context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan. **Hinge Question:** Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?",
-              "hinge_question": "Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?"
+              "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity. **Class Discussion:** Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?",
+              "hinge_question": "Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?"
             },
-            "src": "",
-            "image": "",
+            "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
             "studio_audio": "/audio/sources/great_war/lesson_5_sD.mp3",
-            "studio_voice_label": "Tsar Nicholas II Decree (30 July 1914)"
+            "studio_voice_label": "Jean Jaurès (25 July 1914)"
           },
           "sources": [
             {
               "letter": "D",
               "id": "gw_l5_src_d",
               "type": "written",
-              "title": "Source D (Imperial Mobilisation Decree): Tsar Nicholas II, Imperial Ukase on Russian General Mobilisation (30 July 1914)",
-              "context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan.",
-              "text": "“In view of the opening of hostilities between Austria-Hungary and Serbia, We decree that the Army and Navy of the Russian Empire shall be brought to a complete war footing, and that general mobilisation shall begin immediately on 31 July. Let our brave troops answer the sovereign call of duty to defend Holy Orthodox Slavdom against Austrian aggression.”",
-              "caption": "Source D: Imperial decree ordering full general mobilisation of the Russian Armed Forces on 30 July 1914.",
-              "question_badge": "Military Mobilisation",
-              "question": "Why did Russian mobilisation trigger an immediate declaration of war from Imperial Germany?",
-              "model_answer": "Germany’s Schlieffen Plan depended on defeating France before Russian armies could mobilise; once Russia mobilised, German generals believed they had to attack immediately or face a fatal two-front war.",
-              "source_context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan.",
+              "title": "Source D (Anti-War Rally Speech): Jean Jaurès at Lyon-Vaise (25 July 1914)",
+              "context": "During the tense July Crisis of 1914, while emperors and generals prepared mobilisation orders, European socialist and labour movements held urgent peace rallies. In this speech, Jaurès appealed to \"proletarians\"—meaning working-class people—across all the Great Powers to unite against war; six days later, a nationalist extremist assassinated him in Paris.",
+              "text": "“In this moment when we are threatened with murder and savagery the only chance for the maintenance of peace and the salvation of civilisation is for the working class [to] gather all the strength of its numerous brothers and that all the proletarians, French, English, German, Italian, Russian and we ourselves ask of these thousands of men to unite so that the unanimous beat of their hearts should thrust back this horrible nightmare.”",
+              "caption": "French socialist leader Jean Jaurès speaking to an anti-war crowd at Vaise, Lyon, on 25 July 1914—two days after Austria-Hungary’s ultimatum to Serbia and six days before his assassination.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did Jean Jaurès argue on 25 July 1914 that ordinary workers across Europe had the power to stop the outbreak of war?",
+              "model_answer": "Jaurès believed that European armies and factories could not fight if working-class men and women in France, Germany, Britain, and Russia united in a mass refusal to support war. His speech shows that mobilisation was fiercely contested rather than welcomed by everyone.",
+              "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity.",
               "teacher_notes": {
-                "source_context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan. **Hinge Question:** Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?",
-                "hinge_question": "Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?"
+                "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity. **Class Discussion:** Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?",
+                "hinge_question": "Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?"
               },
-              "src": "",
-              "image": "",
+              "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
               "studio_audio": "/audio/sources/great_war/lesson_5_sD.mp3",
-              "studio_voice_label": "Tsar Nicholas II Decree (30 July 1914)"
+              "studio_voice_label": "Jean Jaurès (25 July 1914)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Urgent midnight telegrams flashed between European capitals, yet diplomats were fast losing control to generals and pocket watches. Russia’s emperor, Tsar Nicholas II, felt bound by sacred honour to protect Slavic Serbia after 1908. At the end of July 1914, he ordered general mobilisation across the Russian Empire.</p><p class=\"prose-p\">Moving millions of soldiers toward borders relied on strict railway mobilisation timetables. Generals insisted that troop trains could not pause once started. Halting trains risked leaving borders unready and suffering total defeat, pushing leaders to strike first.</p>"
@@ -7700,22 +7695,21 @@
           "letter": "D",
           "id": "gw_l5_src_d",
           "type": "written",
-          "title": "Source D (Imperial Mobilisation Decree): Tsar Nicholas II, Imperial Ukase on Russian General Mobilisation (30 July 1914)",
-          "context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan.",
-          "text": "“In view of the opening of hostilities between Austria-Hungary and Serbia, We decree that the Army and Navy of the Russian Empire shall be brought to a complete war footing, and that general mobilisation shall begin immediately on 31 July. Let our brave troops answer the sovereign call of duty to defend Holy Orthodox Slavdom against Austrian aggression.”",
-          "caption": "Source D: Imperial decree ordering full general mobilisation of the Russian Armed Forces on 30 July 1914.",
-          "question_badge": "Military Mobilisation",
-          "question": "Why did Russian mobilisation trigger an immediate declaration of war from Imperial Germany?",
-          "model_answer": "Germany’s Schlieffen Plan depended on defeating France before Russian armies could mobilise; once Russia mobilised, German generals believed they had to attack immediately or face a fatal two-front war.",
-          "source_context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan.",
+          "title": "Source D (Anti-War Rally Speech): Jean Jaurès at Lyon-Vaise (25 July 1914)",
+          "context": "During the tense July Crisis of 1914, while emperors and generals prepared mobilisation orders, European socialist and labour movements held urgent peace rallies. In this speech, Jaurès appealed to \"proletarians\"—meaning working-class people—across all the Great Powers to unite against war; six days later, a nationalist extremist assassinated him in Paris.",
+          "text": "“In this moment when we are threatened with murder and savagery the only chance for the maintenance of peace and the salvation of civilisation is for the working class [to] gather all the strength of its numerous brothers and that all the proletarians, French, English, German, Italian, Russian and we ourselves ask of these thousands of men to unite so that the unanimous beat of their hearts should thrust back this horrible nightmare.”",
+          "caption": "French socialist leader Jean Jaurès speaking to an anti-war crowd at Vaise, Lyon, on 25 July 1914—two days after Austria-Hungary’s ultimatum to Serbia and six days before his assassination.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did Jean Jaurès argue on 25 July 1914 that ordinary workers across Europe had the power to stop the outbreak of war?",
+          "model_answer": "Jaurès believed that European armies and factories could not fight if working-class men and women in France, Germany, Britain, and Russia united in a mass refusal to support war. His speech shows that mobilisation was fiercely contested rather than welcomed by everyone.",
+          "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity.",
           "teacher_notes": {
-            "source_context": "On 30 July 1914, following the Austrian bombardment of Belgrade, Tsar Nicholas II ordered full general mobilisation across the Russian Empire. Because Russian mobilisation threatened Germany’s eastern frontier, it triggered Berlin’s immediate decision to launch the Schlieffen Plan. **Hinge Question:** Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?",
-            "hinge_question": "Why did Russia’s decision to mobilise its armies make a peaceful diplomatic solution impossible under the logic of European military plans?"
+            "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity. **Class Discussion:** Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?",
+            "hinge_question": "Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?"
           },
-          "src": "",
-          "image": "",
+          "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
           "studio_audio": "/audio/sources/great_war/lesson_5_sD.mp3",
-          "studio_voice_label": "Tsar Nicholas II Decree (30 July 1914)"
+          "studio_voice_label": "Jean Jaurès (25 July 1914)"
         },
         {
           "letter": "E",
@@ -8235,7 +8229,7 @@
           "Source A": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
           "Source B": "Professor Christopher Clark's work revolutionised modern understanding of 1914 by rejecting the traditional idea that Germany single-handedly planned the war. He argues that leaders across Britain, France, Russia, Germany, and Austria-Hungary made reckless calculations, sleepwalking together into catastrophe. **Hinge Question:** Why is Clark's metaphor of 'sleepwalkers' so powerful in explaining why none of Europe's leaders anticipated the catastrophic reality of trench warfare?",
           "Source C": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
-          "Source D": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government. **Hinge Question:** Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?",
+          "Source D": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
           "Source E": "Within thirty-seven days of the shots fired in Sarajevo, five of the world's greatest empires were at war. The July Crisis demonstrated how interlocking alliances, rigid military mobilisation timetables, and diplomatic miscalculations triggered a rapid, unstoppable chain reaction. **Hinge Question:** At which point in the July Crisis did the outbreak of general European war become inevitable?"
         },
         "delivery_plan": {
@@ -8724,47 +8718,43 @@
           "source": {
             "letter": "D",
             "type": "written",
-            "title": "Source D (Personal Letter): Prime Minister H. H. Asquith, Letter to Venetia Stanley on the Cabinet Crisis (2 August 1914)",
-            "text": "We had a long Cabinet this morning. Happily, we have avoided an immediate split, though John Morley and John Burns are both talking of resignation... There are two points on which we are all agreed: (1) We have no binding obligation to France or Russia to send an army or navy to their aid; (2) We cannot allow Germany to use the English Channel as a hostile base against France. But the real crux is: what are we to do about Belgium? If Germany invades Belgium in force, we cannot stand by and see a small, heroic nation whose neutrality we guaranteed crushed under the Prussian heel. That will unite the Cabinet and the country as nothing else could.",
-            "caption": "Personal letter written by British Prime Minister Herbert Henry Asquith to his confidante Venetia Stanley on the eve of Britain's declaration of war.",
-            "citation": "Bodleian Library, Oxford (Asquith Papers / Letters to Venetia Stanley, ed. Brock, Oxford University Press, 1982, p. 146).",
-            "context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government.",
-            "question_badge": "Reliability & Provenance",
-            "question": "What does Prime Minister Asquith's private letter reveal about the internal divisions inside the British government on the eve of war?",
-            "model_answer": "The letter reveals that Britain was not eager for war and had no binding treaty forcing it to aid France; only Germany's invasion of neutral Belgium provided the moral cause necessary to unite the divided Cabinet behind military intervention.",
-            "source_context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government.",
+            "title": "Source D (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
+            "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
+            "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
+            "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
+            "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
+            "question_badge": "Historical Interpretation",
+            "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
+            "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
+            "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
             "teacher_notes": {
-              "source_context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government. **Hinge Question:** Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?",
-              "hinge_question": "Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?"
+              "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
+              "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
             },
             "id": "gw_l6_src_d",
-            "src": "",
-            "image": "",
             "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-            "studio_voice_label": "PM H. H. Asquith (2 Aug 1914)"
+            "studio_voice_label": "Bertha von Suttner (1906)"
           },
           "sources": [
             {
               "letter": "D",
               "type": "written",
-              "title": "Source D (Personal Letter): Prime Minister H. H. Asquith, Letter to Venetia Stanley on the Cabinet Crisis (2 August 1914)",
-              "text": "We had a long Cabinet this morning. Happily, we have avoided an immediate split, though John Morley and John Burns are both talking of resignation... There are two points on which we are all agreed: (1) We have no binding obligation to France or Russia to send an army or navy to their aid; (2) We cannot allow Germany to use the English Channel as a hostile base against France. But the real crux is: what are we to do about Belgium? If Germany invades Belgium in force, we cannot stand by and see a small, heroic nation whose neutrality we guaranteed crushed under the Prussian heel. That will unite the Cabinet and the country as nothing else could.",
-              "caption": "Personal letter written by British Prime Minister Herbert Henry Asquith to his confidante Venetia Stanley on the eve of Britain's declaration of war.",
-              "citation": "Bodleian Library, Oxford (Asquith Papers / Letters to Venetia Stanley, ed. Brock, Oxford University Press, 1982, p. 146).",
-              "context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government.",
-              "question_badge": "Reliability & Provenance",
-              "question": "What does Prime Minister Asquith's private letter reveal about the internal divisions inside the British government on the eve of war?",
-              "model_answer": "The letter reveals that Britain was not eager for war and had no binding treaty forcing it to aid France; only Germany's invasion of neutral Belgium provided the moral cause necessary to unite the divided Cabinet behind military intervention.",
-              "source_context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government.",
+              "title": "Source D (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
+              "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
+              "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
+              "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
+              "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
+              "question_badge": "Historical Interpretation",
+              "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
+              "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
+              "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
               "teacher_notes": {
-                "source_context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government. **Hinge Question:** Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?",
-                "hinge_question": "Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?"
+                "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
+                "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
               },
               "id": "gw_l6_src_d",
-              "src": "",
-              "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-              "studio_voice_label": "PM H. H. Asquith (2 Aug 1914)"
+              "studio_voice_label": "Bertha von Suttner (1906)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Island Britain relied on sea trade and upheld the Two-Power Standard so the Royal Navy matched its next two rivals combined. When Portsmouth shipbuilders launched <em>HMS Dreadnought</em> in 1906, her revolutionary all-big-gun battleship technology and steam turbines made all older battleships outdated overnight.</p><p class=\"prose-p\">Because older fleets lost their value, the dreadnought race restarted from scratch and let Germany compete on equal terms. Across the North Sea, Admiral Tirpitz expanded Germany’s battlefleet hoping to scare London into neutrality. Instead, German warships near Britain’s coast fuelled public naval panic and war readiness.</p>",
@@ -9413,24 +9403,22 @@
         {
           "letter": "D",
           "type": "written",
-          "title": "Source D (Personal Letter): Prime Minister H. H. Asquith, Letter to Venetia Stanley on the Cabinet Crisis (2 August 1914)",
-          "text": "We had a long Cabinet this morning. Happily, we have avoided an immediate split, though John Morley and John Burns are both talking of resignation... There are two points on which we are all agreed: (1) We have no binding obligation to France or Russia to send an army or navy to their aid; (2) We cannot allow Germany to use the English Channel as a hostile base against France. But the real crux is: what are we to do about Belgium? If Germany invades Belgium in force, we cannot stand by and see a small, heroic nation whose neutrality we guaranteed crushed under the Prussian heel. That will unite the Cabinet and the country as nothing else could.",
-          "caption": "Personal letter written by British Prime Minister Herbert Henry Asquith to his confidante Venetia Stanley on the eve of Britain's declaration of war.",
-          "citation": "Bodleian Library, Oxford (Asquith Papers / Letters to Venetia Stanley, ed. Brock, Oxford University Press, 1982, p. 146).",
-          "context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government.",
-          "question_badge": "Reliability & Provenance",
-          "question": "What does Prime Minister Asquith's private letter reveal about the internal divisions inside the British government on the eve of war?",
-          "model_answer": "The letter reveals that Britain was not eager for war and had no binding treaty forcing it to aid France; only Germany's invasion of neutral Belgium provided the moral cause necessary to unite the divided Cabinet behind military intervention.",
-          "source_context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government.",
+          "title": "Source D (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
+          "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
+          "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
+          "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
+          "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
+          "question_badge": "Historical Interpretation",
+          "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
+          "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
+          "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
           "teacher_notes": {
-            "source_context": "Until 2 August 1914, the British Cabinet was deeply divided over whether to enter the war. A large faction of Liberal ministers opposed fighting for France or Russia. The German invasion of Belgium fundamentally transformed British politics, providing a legal, moral, and strategic justification that united the government. **Hinge Question:** Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?",
-            "hinge_question": "Why was the German invasion of Belgium the essential catalyst needed to unite a divided British government and public for war?"
+            "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
+            "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
           },
           "id": "gw_l6_src_d",
-          "src": "",
-          "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-          "studio_voice_label": "PM H. H. Asquith (2 Aug 1914)"
+          "studio_voice_label": "Bertha von Suttner (1906)"
         },
         {
           "letter": "E",
@@ -11050,7 +11038,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r3.mp3",
       "studio_audio": "/audio/reading/great_war/r3.mp3",
-      "studio_voice_label": "Studio Male Historian · Historical Story"
+      "studio_voice_label": "Studio Historian · Sarajevo Micro-Story"
     },
     {
       "lesson_index": 4,
@@ -11153,7 +11141,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r4.mp3",
       "studio_audio": "/audio/reading/great_war/r4.mp3",
-      "studio_voice_label": "Frontline Poets · Brooke & Sassoon",
+      "studio_voice_label": "War Poets · Brooke vs Sassoon",
       "plain_english": "When war began in late 1914, twenty-seven-year-old volunteer Rupert Brooke praised fighting as noble and pure. Three winters later, decorated frontline officer Siegfried Sassoon answered cheering home-front crowds with the grim truth of the trenches.\n\nIn “The Soldier” (1914), Brooke tells readers: if I die in battle, just remember that a corner of a foreign field will belong to England forever. He pictures his body enriching the soil with peaceful memories of English countryside, laughter, and friendship under a gentle “English heaven.”\n\nIn “Suicide in the Trenches” (1918), Sassoon tells a very different story. He knew a cheerful young soldier who smiled through life, slept soundly at night, and whistled early in the morning.\n\nThen came winter in the trenches: terrified, miserable, deafened by exploding shells (“crumps”), crawling with lice, and out of rum. The young soldier shot himself—and nobody ever spoke of him again.\n\nSassoon turns angrily on the comfortable, cheering crowds watching parades at home: go home quietly, he warns, and pray you never have to see the hell where young lives and laughter are destroyed.\n\nRead side by side, the two poems trace how Europe’s mood changed—from the patriotic confidence of August 1914 to winter mud, lice, and industrial artillery."
     },
     {
@@ -11257,7 +11245,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r5.mp3",
       "studio_audio": "/audio/reading/great_war/r5.mp3",
-      "studio_voice_label": "Princess Evelyn Blücher · 1914 Diary"
+      "studio_voice_label": "Eyewitness · August 1914 Mobilisation"
     }
   ],
   "assessments": [
