@@ -345,14 +345,14 @@ export function renderDashboard() {
         <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="all" data-filter="all" aria-selected="true" tabindex="0">
           <span class="lbl-desk">All Courses</span><span class="lbl-mob">All</span> <span class="hh-tab-cnt">${allCount}</span>
         </button>
-        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks2" data-filter="ks2" aria-selected="false" tabindex="-1">
-          <span class="lbl-desk">Primary &middot; KS2</span><span class="lbl-mob">KS2</span> <span class="hh-tab-cnt">${ks2Count}</span>
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="gcse-all" data-filter="gcse-all" aria-selected="false" tabindex="-1">
+          <span class="lbl-desk">GCSE</span><span class="lbl-mob">GCSE</span> <span class="hh-tab-cnt">${gcseTotalCount}</span>
         </button>
         <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks3" data-filter="ks3" aria-selected="false" tabindex="-1">
           <span class="lbl-desk">Secondary &middot; KS3</span><span class="lbl-mob">KS3</span> <span class="hh-tab-cnt">${ks3Count}</span>
         </button>
-        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="gcse-all" data-filter="gcse-all" aria-selected="false" tabindex="-1">
-          <span class="lbl-desk">GCSE</span><span class="lbl-mob">GCSE</span> <span class="hh-tab-cnt">${gcseTotalCount}</span>
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks2" data-filter="ks2" aria-selected="false" tabindex="-1">
+          <span class="lbl-desk">Primary &middot; KS2</span><span class="lbl-mob">KS2</span> <span class="hh-tab-cnt">${ks2Count}</span>
         </button>
       </div>
       <div class="hh-filter-tier2" id="hh-filter-tier2" hidden>
@@ -468,8 +468,8 @@ export function renderDashboard() {
             ? '#4f46e5'
             : '#2563eb';
 
-    const isAboveFoldCard = !isGcse && !isAqaGcse && !isOcrAncient && index < 8;
-    const isLcpHeroCard = !isGcse && !isAqaGcse && !isOcrAncient && index < 2;
+    const isAboveFoldCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 6;
+    const isLcpHeroCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 3;
     const imgLoadingAttr = isLcpHeroCard
       ? ' fetchpriority="high" decoding="async"'
       : isAboveFoldCard
@@ -536,77 +536,7 @@ export function renderDashboard() {
     `;
   };
 
-  // Key Stage 2 Section (Unified Compact Card Grid — Scales Cleanly as New KS2 Units Land)
-  if (ks2Units.length > 0) {
-    const ks2Meta = {
-      ks2_stone_to_iron_age: { stage: 'ks2', eraBadge: 'KS2 • Prehistory', badgeBg: 'rgba(146, 64, 14, 0.92)' },
-      ks2_romans: { stage: 'ks2', eraBadge: 'KS2 • Roman Britain', badgeBg: 'rgba(180, 83, 9, 0.92)' },
-      ks2_anglo_saxons_vikings: { stage: 'ks2', eraBadge: 'KS2 • Early Medieval', badgeBg: 'rgba(6, 95, 70, 0.92)' },
-      ks2_ww2: { stage: 'ks2', eraBadge: 'KS2 • Modern Study', badgeBg: 'rgba(67, 56, 202, 0.92)' },
-      ks2_ancient_egypt: { stage: 'ks2', eraBadge: 'KS2 • Ancient Egypt', badgeBg: 'rgba(161, 98, 7, 0.92)' },
-      ks2_ancient_greece: { stage: 'ks2', eraBadge: 'KS2 • Ancient Greece', badgeBg: 'rgba(3, 105, 161, 0.92)' },
-      ks2_early_islamic_baghdad: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(15, 118, 110, 0.92)' },
-      ks2_maya_civilisation: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(21, 128, 61, 0.92)' },
-      ks2_kingdom_of_benin: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(154, 52, 18, 0.92)' },
-      ks2_victorian_britain: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Study', badgeBg: 'rgba(55, 48, 163, 0.92)' },
-      ks2_crime_and_punishment: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Theme', badgeBg: 'rgba(29, 78, 216, 0.92)' },
-      ks2_local_history_detective: { stage: 'ks2', eraBadge: 'KS2 • Local History', badgeBg: 'rgba(13, 148, 136, 0.92)' },
-    };
-
-    html += `
-      <div class="dashboard-curriculum-block stage-block-ks2" id="block-ks2" style="margin-bottom: 24px;">
-        <div id="ks2-section" style="position: relative; top: -14px;"></div>
-        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
-          <div style="display: flex; align-items: center; gap: 10px;">
-            <span style="background: #e0e7ff; color: #3730a3; border: 1px solid #c7d2fe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 2</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
-              Primary History Enquiries
-            </h3>
-          </div>
-          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">${ks2Units.length} Curriculum ${ks2Units.length === 1 ? 'Unit' : 'Units'}</span>
-        </div>
-
-        <div class="modules-grid ks2-modules-grid" style="margin-bottom: 1.5rem;">
-          ${ks2Units
-            .map((ks2Unit, idx) => {
-              const meta = ks2Meta[ks2Unit.id] || { stage: 'ks2', eraBadge: 'Key Stage 2' };
-              return renderUnitCard(ks2Unit, idx, meta);
-            })
-            .join('')}
-        </div>
-      </div>
-    `;
-  }
-
-  // Key Stage 3 Section (Continuous 12-Unit Grid with Instant Year Filters)
-  if (ks3Units.length > 0) {
-    html += `
-      <div class="dashboard-curriculum-block stage-block-ks3" id="block-ks3" style="margin-bottom: 24px;">
-        <div id="ks3-section" style="position: relative; top: -14px;"></div>
-        <div id="year7-section" style="position: relative; top: -14px;"></div>
-        <div id="year8-section" style="position: relative; top: -14px;"></div>
-        <div id="year9-section" style="position: relative; top: -14px;"></div>
-
-        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
-          <div style="display: flex; align-items: center; gap: 10px;">
-            <span style="background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 3</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
-              Medieval, Early Modern &amp; Modern World
-            </h3>
-          </div>
-          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">${ks3Units.length} Curriculum ${ks3Units.length === 1 ? 'Unit' : 'Units'}</span>
-        </div>
-
-        <div class="modules-grid ks3-modules-grid" style="margin-bottom: 1.5rem;">
-    `;
-    ks3Units.forEach((u, idx) => {
-      const meta = ks3Meta[u.id] || { year: 7, stage: 'ks3', stageLabel: 'KS3' };
-      html += renderUnitCard(u, idx, meta);
-    });
-    html += `</div></div>`;
-  }
-
-  // Edexcel GCSE History (1HI0) — Standardized GCSE Exam Board Section
+  // Edexcel GCSE History (1HI0) — Standardized GCSE Exam Board Section (First for Core Secondary/GCSE TAM)
   if (gcseUnits.length > 0) {
     html += `
       <div class="dashboard-curriculum-block stage-block-gcse" id="block-gcse" style="margin-bottom: 24px;">
@@ -686,6 +616,76 @@ export function renderDashboard() {
             .map((u, idx) => {
               const meta = ocrAncientMeta[u.id] || { stage: 'ocr-ancient', paperBadge: 'OCR J198' };
               return renderUnitCard(u, idx, meta);
+            })
+            .join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Key Stage 3 Section (Continuous 12-Unit Grid with Instant Era Filters)
+  if (ks3Units.length > 0) {
+    html += `
+      <div class="dashboard-curriculum-block stage-block-ks3" id="block-ks3" style="margin-bottom: 24px;">
+        <div id="ks3-section" style="position: relative; top: -14px;"></div>
+        <div id="year7-section" style="position: relative; top: -14px;"></div>
+        <div id="year8-section" style="position: relative; top: -14px;"></div>
+        <div id="year9-section" style="position: relative; top: -14px;"></div>
+
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span style="background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 3</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+              Medieval, Early Modern &amp; Modern World
+            </h3>
+          </div>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">${ks3Units.length} Curriculum ${ks3Units.length === 1 ? 'Unit' : 'Units'}</span>
+        </div>
+
+        <div class="modules-grid ks3-modules-grid" style="margin-bottom: 1.5rem;">
+    `;
+    ks3Units.forEach((u, idx) => {
+      const meta = ks3Meta[u.id] || { year: 7, stage: 'ks3', stageLabel: 'KS3' };
+      html += renderUnitCard(u, idx, meta);
+    });
+    html += `</div></div>`;
+  }
+
+  // Key Stage 2 Section (Unified Compact Card Grid — Primary Enquiries)
+  if (ks2Units.length > 0) {
+    const ks2Meta = {
+      ks2_stone_to_iron_age: { stage: 'ks2', eraBadge: 'KS2 • Prehistory', badgeBg: 'rgba(146, 64, 14, 0.92)' },
+      ks2_romans: { stage: 'ks2', eraBadge: 'KS2 • Roman Britain', badgeBg: 'rgba(180, 83, 9, 0.92)' },
+      ks2_anglo_saxons_vikings: { stage: 'ks2', eraBadge: 'KS2 • Early Medieval', badgeBg: 'rgba(6, 95, 70, 0.92)' },
+      ks2_ww2: { stage: 'ks2', eraBadge: 'KS2 • Modern Study', badgeBg: 'rgba(67, 56, 202, 0.92)' },
+      ks2_ancient_egypt: { stage: 'ks2', eraBadge: 'KS2 • Ancient Egypt', badgeBg: 'rgba(161, 98, 7, 0.92)' },
+      ks2_ancient_greece: { stage: 'ks2', eraBadge: 'KS2 • Ancient Greece', badgeBg: 'rgba(3, 105, 161, 0.92)' },
+      ks2_early_islamic_baghdad: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(15, 118, 110, 0.92)' },
+      ks2_maya_civilisation: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(21, 128, 61, 0.92)' },
+      ks2_kingdom_of_benin: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(154, 52, 18, 0.92)' },
+      ks2_victorian_britain: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Study', badgeBg: 'rgba(55, 48, 163, 0.92)' },
+      ks2_crime_and_punishment: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Theme', badgeBg: 'rgba(29, 78, 216, 0.92)' },
+      ks2_local_history_detective: { stage: 'ks2', eraBadge: 'KS2 • Local History', badgeBg: 'rgba(13, 148, 136, 0.92)' },
+    };
+
+    html += `
+      <div class="dashboard-curriculum-block stage-block-ks2" id="block-ks2" style="margin-bottom: 24px;">
+        <div id="ks2-section" style="position: relative; top: -14px;"></div>
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span style="background: #e0e7ff; color: #3730a3; border: 1px solid #c7d2fe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 2</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+              Primary History Enquiries
+            </h3>
+          </div>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">${ks2Units.length} Curriculum ${ks2Units.length === 1 ? 'Unit' : 'Units'}</span>
+        </div>
+
+        <div class="modules-grid ks2-modules-grid" style="margin-bottom: 1.5rem;">
+          ${ks2Units
+            .map((ks2Unit, idx) => {
+              const meta = ks2Meta[ks2Unit.id] || { stage: 'ks2', eraBadge: 'Key Stage 2' };
+              return renderUnitCard(ks2Unit, idx, meta);
             })
             .join('')}
         </div>
