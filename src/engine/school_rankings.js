@@ -623,7 +623,7 @@ const PILLAR_META = {
     shortLabel: 'Academic',
     unitLabel: 'Half-Term Pts',
     description:
-      'Live Half-Term points across Quizzing & Flashcards, Literary Companion Read-Alouds (+25/story), Lesson Exploring (+10/lesson, max 5/day), Arcade Games, Rapid Blitz & Siege Defense, plus Daily Login (+5). Resets every half-term while your cumulative Year Total stays banked beneath your score.',
+      'Live Half-Term points across Quizzing & Flashcards, Literary Companion Read-Alouds (+25/story), Arcade Games, Rapid Blitz & Siege Defense, plus Daily Login (+5). Resets every half-term while your cumulative Year Total stays banked beneath your score.',
   },
   weekly: {
     id: 'weekly',
@@ -639,7 +639,7 @@ const PILLAR_META = {
     shortLabel: 'Quizzing',
     unitLabel: 'Quiz & Study Pts',
     description:
-      'Auto-banked points from Quizzes, Flashcards, Gap Fills & Do Now Recall (300 pts/day full XP + +10 XP Repetition Bonus per extra round), Literary Companion Read-Alouds (+25/story), Arcade games (120 pts/day) & Lesson Exploring (+10/lesson, max 5/day).',
+      'Auto-banked points from Quizzes, Flashcards, Gap Fills & Do Now Recall (300 pts/day full XP + +10 XP Repetition Bonus per extra round), Literary Companion Read-Alouds (+25/story) & Arcade games (120 pts/day).',
   },
   blitz: {
     id: 'blitz',
@@ -990,20 +990,20 @@ function buildBreakdownHtml(e, pillar, maxPills = 99) {
 
 function buildSignupTeaserInnerHtml(callsign) {
   if (!callsign) {
-    return '<span style="color:#94a3b8;">Select any Historical Callsign above to preview who or what it represents before locking your handle.</span>';
+    return '<span>Select any Historical Callsign above to preview who or what it represents before locking your handle.</span>';
   }
   const d = getCallsignDossierSync(callsign);
   if (!d) {
-    return `<strong style="color:#fde68a;">${escapeHtml(callsign)}</strong> — click <strong>Read profile</strong> to discover its story.`;
+    return `<strong class="wsr-teaser-title">${escapeHtml(callsign)}</strong> — click <strong>Read profile</strong> to discover its story.`;
   }
   const safeAttr = escapeHtml(callsign).replace(/'/g, "\\'");
   const contextBits = [d.kind && d.kind !== 'person' ? d.kindLabel : '', d.era].filter(Boolean).join(' • ');
   return `
     <span style="flex:1 1 240px;min-width:0;">
-      <strong style="color:#fde68a;">${escapeHtml(callsign)}${contextBits ? ` (${escapeHtml(contextBits)})` : ''}:</strong> ${escapeHtml(d.teaser || '')}
+      <strong class="wsr-teaser-title">${escapeHtml(callsign)}${contextBits ? ` (${escapeHtml(contextBits)})` : ''}:</strong> ${escapeHtml(d.teaser || '')}
     </span>
-    <button type="button" onclick="window.wsrOpenCallsignProfile('${safeAttr}');" style="border:none;background:none;color:#38bdf8;font-weight:800;cursor:pointer;padding:0;font-size:inherit;white-space:nowrap;">
-      Read profile →
+    <button type="button" class="wsr-teaser-link" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">
+      Read profile &rarr;
     </button>
   `;
 }
@@ -1055,8 +1055,8 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
 
     let chaseHint =
       myChess > 0
-        ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Browse a lesson (+10 pts), complete a Read-Aloud (+25 pts), or play a Quiz, Blitz, or Siege round to climb.`
-        : 'Read a Literary Companion story (+25 pts), explore a lesson (+10 pts), or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
+        ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Complete a Read-Aloud (+25 pts), or play a Quiz, Blitz, or Siege round to climb.`
+        : 'Read a Literary Companion story (+25 pts), or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
     if (myIdx === 0 && mySeason > 0) {
       chaseHint = 'You currently hold 1st place on the Whole-School Academic Ladder.';
     } else if (myIdx > 0 && mySeason > 0) {
@@ -1076,12 +1076,11 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
         <div class="wsr-my-standing-id">
           <div class="wsr-my-standing-name">
             ${buildCallsignThumbHtml(passport.callsign, 'row')}
-            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
+            <button type="button" class="wsr-callsign-link" title="Read historical bio for ${escapeHtml(passport.callsign)}" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
             ${myTrophyBadge}
             ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
-            <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">Bio</button>
-            <span style="font-size:0.74rem;padding:2px 8px;border-radius:999px;background:rgba(56,189,248,0.2);color:#7dd3fc;">${escapeHtml(passport.yearGroup)}</span>
-            <span class="wsr-house-badge" style="border-color:${myHouse.border};background:${myHouse.badgeBg};color:${myHouse.text};">
+            <span class="wsr-year-pill">${escapeHtml(passport.yearGroup)}</span>
+            <span class="wsr-house-badge" data-house="${escapeHtml(myHouse.id)}">
               ${myHouse.name}
             </span>
           </div>
@@ -1128,7 +1127,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
           }
           ${
             getSavedPinnedCourseCount() === 0
-              ? `<button type="button" class="wsr-action-btn" style="background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);border-color:#60a5fa;color:#ffffff;" onclick="window.wsrOpenCoursePicker();">
+              ? `<button type="button" class="wsr-action-btn wsr-course-cta" onclick="window.wsrOpenCoursePicker();">
                   <i class="fa-solid fa-thumbtack"></i> Pick My Courses
                 </button>`
               : ''
@@ -1143,10 +1142,10 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
     <details class="wsr-passport-box" id="wsr-passport-box" ${rankingsState.passportOpen ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
       <summary class="wsr-passport-summary">
         <div>
-          <strong style="color:#38bdf8;font-size:0.86rem;">My Pupil Passport:</strong>
-          <span style="color:#f8fafc;font-weight:700;font-size:0.86rem;margin-left:6px;">${passportSummaryLabel}</span>
+          <strong class="wsr-passport-label">My Pupil Passport:</strong>
+          <span class="wsr-passport-val">${passportSummaryLabel}</span>
         </div>
-        <span style="font-size:0.75rem;font-weight:800;color:#7dd3fc;">
+        <span class="wsr-passport-cta">
           ${passport.callsign ? `PIN: ${escapeHtml(passport.claimPin)} • Switch / Edit ▾` : 'Claim Handle or Log In ▾'}
         </span>
       </summary>
@@ -1173,7 +1172,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
             Historical Callsign (100% Anonymous — Zero Real Names)
             ${
               !isLoginMode
-                ? `<button type="button" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');" style="border:none;background:none;color:#38bdf8;font-size:0.7rem;font-weight:800;cursor:pointer;padding:0;margin-left:6px;">🎲 Random</button>`
+                ? `<button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');">🎲 Random</button>`
                 : ''
             }
           </label>
@@ -1183,7 +1182,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
               ${renderCallsignSelectOptionsHTML(formCallsign, '', '', { mode: isLoginMode ? 'login' : 'new' })}
             </select>
           </div>
-          <div id="wsr-callsign-taken-hint" style="display:none;margin-top:6px;font-size:0.76rem;font-weight:700;color:#fde68a;line-height:1.4;"></div>
+          <div id="wsr-callsign-taken-hint" class="wsr-taken-hint"></div>
           <div id="wsr-signup-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml(formCallsign)}</div>
         </div>
         <div class="wsr-field">
@@ -1224,11 +1223,11 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
       </form>
       ${
         rankingsState.statusMsg
-          ? `<div style="margin-top:9px;font-size:0.81rem;font-weight:700;color:${rankingsState.statusMsg.ok ? '#6ee7b7' : '#fda4af'};display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          ? `<div class="wsr-status-msg ${rankingsState.statusMsg.ok ? 'is-ok' : 'is-err'}">
               <span>${escapeHtml(rankingsState.statusMsg.text)}</span>
               ${
                 rankingsState.statusMsg.ok && getSavedPinnedCourseCount() === 0
-                  ? `<button type="button" onclick="window.wsrOpenCoursePicker();" style="background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);color:#ffffff;border:1px solid #60a5fa;border-radius:999px;padding:6px 13px;font-size:0.77rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 2px 8px rgba(37,99,235,0.35);">
+                  ? `<button type="button" class="wsr-status-course-btn" onclick="window.wsrOpenCoursePicker();">
                       <i class="fa-solid fa-thumbtack"></i>
                       <span>Step 2: Pick Your Courses &rarr;</span>
                     </button>`
@@ -1274,17 +1273,17 @@ function buildHouseCupHtml(board, isKs2) {
             <button
               type="button"
               class="wsr-house-card ${isSelected ? 'is-selected' : ''}"
+              data-house="${escapeHtml(h.id)}"
               aria-pressed="${isSelected}"
-              style="border-color:${h.border};background:linear-gradient(155deg, ${h.badgeBg} 0%, rgba(15,23,42,0.92) 78%), #0f172a;"
               onclick="window.wsrToggleHouse('${hId}');"
               title="Click to filter the leaderboard to House ${h.name}"
             >
-              <div class="wsr-house-card-top" style="color:${h.text};">
+              <div class="wsr-house-card-top">
                 <strong>${h.name}</strong>
                 ${
                   idx === 0 && pts > 0
-                    ? '<span style="font-size:0.66rem;font-weight:900;color:#fde68a;">1st Leading</span>'
-                    : `<span style="font-size:0.68rem;font-weight:800;opacity:0.85;">${pts > 0 ? formatOrdinalRank(idx + 1) : '—'}</span>`
+                    ? '<span class="wsr-house-rank-lead">1st Leading</span>'
+                    : `<span class="wsr-house-rank-pos">${pts > 0 ? formatOrdinalRank(idx + 1) : '—'}</span>`
                 }
               </div>
               <div class="wsr-house-card-pts">
@@ -1424,10 +1423,10 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
           <span class="wsr-eq-bar" style="height:7px;"></span>
           <span class="wsr-eq-bar" style="height:10px;"></span>
         </div>
-        <div style="min-width:0;font-size:0.77rem;line-height:1.35;">
-          <strong style="color:#fde68a;">Top-Three Historical Link</strong>
-          <span style="color:#64748b;margin:0 5px;">&bull;</span>
-          <span style="color:#cbd5e1;">${names.map(escapeHtml).join(' &bull; ')}</span>
+        <div class="wsr-audio-left-text">
+          <strong class="wsr-audio-heading">Top-Three Historical Link</strong>
+          <span class="wsr-audio-sep">&bull;</span>
+          <span class="wsr-audio-names">${names.map(escapeHtml).join(' &bull; ')}</span>
         </div>
       </div>
 
@@ -1440,12 +1439,12 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
               <div class="wsr-audio-track" aria-hidden="true">
                 <div class="wsr-audio-fill" id="wsr-audio-fill"></div>
               </div>
-              <span id="wsr-audio-timer" style="font-size:0.72rem;font-family:monospace;color:#94a3b8;">0:00</span>`
+              <span id="wsr-audio-timer" class="wsr-audio-timer">0:00</span>`
             : ''
         }
         ${
           transcript
-            ? `<button type="button" onclick="window.wsrTogglePodiumTranscript();" style="border:none;background:none;color:#7dd3fc;font-size:0.74rem;font-weight:800;cursor:pointer;padding:0;">
+            ? `<button type="button" class="wsr-audio-transcript-btn" onclick="window.wsrTogglePodiumTranscript();">
                 ${rankingsState.transcriptOpen ? 'Hide transcript' : 'Transcript'}
               </button>`
             : ''
@@ -1465,7 +1464,6 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
   if (!showPodium || scoredMatches.length < 2 || (isFullStaffBoardVisible(staffOn) && rankingsState.searchQuery.trim())) return '';
   const topThree = scoredMatches.slice(0, 3);
   const placeBadges = ['1st Place · Prize Leader', '2nd Place', '3rd Place'];
-  const badgeColors = ['#fde68a', '#e2e8f0', '#fdba74'];
   const fullStaff = isFullStaffBoardVisible(staffOn);
   return `
     <div class="wsr-podium-wrap">
@@ -1509,10 +1507,9 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                   ${buildCallsignThumbHtml(rawName, 'podium')}
                   <div class="wsr-podium-identity-text">
                     <div class="wsr-podium-name">
-                      <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">${displayHandle}</button>
+                      <button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">${displayHandle}</button>
                       ${buildHalfTermTrophyBadgeHtml(e)}
                       ${buildCallsignQuickSpeakBtnHtml(rawName)}
-                      <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">Bio</button>
                       ${staffStealthBadge}
                     </div>
                     ${subLine ? `<div class="wsr-podium-sub">${subLine}</div>` : ''}
@@ -1523,9 +1520,9 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
 
             return `
               <article class="wsr-podium-card place-${idx + 1}">
-                <div class="wsr-podium-rank" style="color:${badgeColors[idx] || '#fde68a'};">
+                <div class="wsr-podium-rank">
                   <span>${placeBadges[idx]}</span>
-                  <span style="color:#7dd3fc;">${escapeHtml(e.yearGroup || '—')}</span>
+                  <span class="wsr-podium-year">${escapeHtml(e.yearGroup || '—')}</span>
                 </div>
                 ${identityHtml}
                 <div class="wsr-podium-pts">
@@ -1631,7 +1628,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
           <div class="wsr-private-rank-left">
             <div class="wsr-private-rank-title">
               <span>🔒 Your Private Position: <strong>${formatOrdinalRank(myMatchIdx + 1)}</strong> of ${allMatches.length}</span>
-              <span style="color:#7dd3fc;">&bull; ${myLabel}</span>
+              <span class="wsr-private-rank-handle">&bull; ${myLabel}</span>
               ${myMatch.stealth ? '<span class="wsr-stealth-staff-badge">🕵️ Stealth ON</span>' : ''}
             </div>
             <div class="wsr-private-rank-sub">
@@ -1681,13 +1678,13 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
             </caption>
             <thead>
               <tr>
-                <th scope="col" style="width:74px;">Place</th>
+                <th scope="col" style="width:56px;">Place</th>
                 <th scope="col">Historical Callsign</th>
-                <th scope="col" style="width:72px;">Year</th>
-                <th scope="col" style="width:132px;">House</th>
+                <th scope="col" style="width:54px;">Year</th>
+                <th scope="col" style="width:108px;">House</th>
                 <th scope="col">Points Breakdown</th>
-                <th scope="col" class="col-num" style="width:118px;">${escapeHtml(ptsHeader)}</th>
-                ${fullStaff && rankingsState.pillar !== 'alumni' ? '<th scope="col" class="col-num" style="width:128px;">Staff</th>' : ''}
+                <th scope="col" class="col-num" style="width:104px;">${escapeHtml(ptsHeader)}</th>
+                ${fullStaff && rankingsState.pillar !== 'alumni' ? '<th scope="col" class="col-num" style="width:136px;">Staff</th>' : ''}
               </tr>
             </thead>
             <tbody>
@@ -1696,14 +1693,14 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                   const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
                   const hasScore = rankingsState.pillar === 'alumni' || e.displayPts > 0;
                   const rankLbl = !hasScore
-                    ? '<span style="color:#64748b;font-weight:700;" title="Score points to earn a rank">—</span>'
+                    ? '<span class="wsr-rank-empty" title="Score points to earn a rank">—</span>'
                     : i === 0
                       ? '<span class="wsr-rk-badge wsr-rk-1">1st</span>'
                       : i === 1
                         ? '<span class="wsr-rk-badge wsr-rk-2">2nd</span>'
                         : i === 2
                           ? '<span class="wsr-rk-badge wsr-rk-3">3rd</span>'
-                          : `<span style="padding-left:6px;font-weight:800;color:#cbd5e1;font-variant-numeric:tabular-nums;">${i + 1}</span>`;
+                          : `<span class="wsr-rank-num">${i + 1}</span>`;
                   const isMe = Boolean(
                     passport.callsign &&
                       e.callsign &&
@@ -1714,9 +1711,6 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                   const rawHandle = String(e.callsign || 'Historical Scholar');
                   const displayHandle = escapeHtml(rawHandle);
                   const safeHandleAttr = escapeHtml(rawHandle).replace(/'/g, "\\'");
-                  const lockIcon = e.pinLocked
-                    ? '<span title="Protected by 4-digit PIN" style="font-size:0.68rem;color:#34d399;margin-left:5px;font-weight:800;">PIN</span>'
-                    : '';
                   const staffStealthBadge =
                     fullStaff && e.stealth
                       ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce this Callsign aloud in class">🕵️ Stealth</span>'
@@ -1724,7 +1718,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                   const multiDeviceBadge =
                     fullStaff &&
                     Number(e.multiDeviceFlagAt || 0) > Date.now() - 7 * 24 * 60 * 60 * 1000
-                      ? '<span title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes" style="font-size:0.65rem;font-weight:800;color:#fde68a;background:rgba(245,158,11,0.22);border:1px solid rgba(251,191,36,0.55);border-radius:999px;padding:1px 6px;margin-left:5px;">2+ devices</span>'
+                      ? '<span class="wsr-multi-device-badge" title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes">2+ devices</span>'
                       : '';
                   const staffLastActiveBadge =
                     fullStaff && rankingsState.pillar !== 'alumni'
@@ -1738,16 +1732,12 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                       ? buildCumulativeScoreSublineHtml(e, e.displayPts, rankingsState.pillar)
                       : '';
                   const quickLoginBtn =
-                    !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
+                    !passport?.callsign && !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
                       ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
                       : '';
                   const speakBtn =
                     !masked && e.callsign
                       ? buildCallsignQuickSpeakBtnHtml(rawHandle)
-                      : '';
-                  const bioBtn =
-                    !masked && e.callsign
-                      ? `<button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');" title="Read about ${displayHandle}">Bio</button>`
                       : '';
                   const metricDisplay =
                     rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
@@ -1771,32 +1761,32 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                         <div class="wsr-row-identity">
                           ${e.callsign ? buildCallsignThumbHtml(rawHandle, 'row') : ''}
                           <div class="wsr-row-identity-main">
-                            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${bioBtn}${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
+                            <button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
                           </div>
                         </div>
                       `;
 
                   return `
                     <tr class="${hasScore && i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}" ${isMe ? 'id="wsr-my-row"' : ''}>
-                      <td data-label="Place" style="font-weight:900;white-space:nowrap;">${rankLbl}</td>
+                      <td data-label="Place" class="wsr-place-cell">${rankLbl}</td>
                       <th scope="row">${identityCellHtml}</th>
-                      <td data-label="Year" style="color:#38bdf8;font-weight:800;">${escapeHtml(e.yearGroup || '—')}</td>
+                      <td data-label="Year" class="wsr-year-cell">${escapeHtml(e.yearGroup || '—')}</td>
                       <td data-label="House">
-                        <span class="wsr-house-badge" style="border-color:${h.border};background:${h.badgeBg};color:${h.text};">
+                        <span class="wsr-house-badge" data-house="${escapeHtml(h.id)}">
                           ${h.name}
                         </span>
                       </td>
                       <td data-label="Breakdown">
                         ${buildBreakdownHtml(e, rankingsState.pillar)}
                       </td>
-                      <td data-label="${escapeHtml(ptsHeader)}" class="col-num" style="font-weight:900;color:#ffffff;font-size:0.92rem;font-variant-numeric:tabular-nums;">
+                      <td data-label="${escapeHtml(ptsHeader)}" class="col-num wsr-pts-cell">
                         <div>${metricDisplay}</div>
                         ${cumulSubline}
                       </td>
                       ${
                         fullStaff && rankingsState.pillar !== 'alumni'
                           ? `<td data-label="Staff" class="col-num">
-                              <span style="display:inline-flex;gap:5px;justify-content:flex-end;">
+                              <span class="wsr-staff-row-actions">
                                 <button type="button" class="wsr-staff-mini-btn" title="Unlock PIN so genuine pupil can claim a new 4-digit PIN" onclick="window.wsrStaffResetPin('${escapeHtml(e.id)}');">Unlock PIN</button>
                                 <button type="button" class="wsr-staff-mini-btn danger" title="Remove entry" onclick="window.wsrStaffDeleteEntry('${escapeHtml(e.id)}');">Delete</button>
                               </span>
@@ -1872,7 +1862,7 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
 
       <div class="wsr-tab-desc">
         <span>${escapeHtml(activeMeta.description)}</span>
-        <span style="font-size:0.74rem;color:#94a3b8;font-weight:700;">
+        <span class="wsr-updated-stamp">
           Updated ${formatRelativeUpdated(board.updatedAt)}
         </span>
       </div>
@@ -1965,30 +1955,30 @@ function buildStaffStripHtml(board, staffOn) {
     const activeHalfTermCount = allEntries.filter((e) => getAcademicSeasonTotal(e) > 0).length;
     const activePct = allEntries.length > 0 ? Math.round((activeHalfTermCount / allEntries.length) * 100) : 0;
     return `
-      <div class="wsr-staff-bar" ${previewingPupil ? 'style="border-color:rgba(251,191,36,0.6);background:rgba(245,158,11,0.14);"' : ''}>
+      <div class="wsr-staff-bar ${previewingPupil ? 'is-pupil-preview' : ''}">
         <div>
-          <strong style="color:${previewingPupil ? '#fde68a' : '#ddd6fe'};">Staff Controls:</strong>
+          <strong class="wsr-staff-title">Staff Controls:</strong>
           <span class="wsr-staff-uptake-pill" title="Scholars who have earned at least 1 Academic point since the last Half-Term Reset">
             Active this half-term: <strong>${activeHalfTermCount} / ${allEntries.length}</strong> (${activePct}%)
           </span>
-          <span style="color:#cbd5e1;margin-left:6px;">
+          <span class="wsr-staff-hint">
             ${
               previewingPupil
                 ? '<strong>Previewing Pupil Top-10 View</strong> (Stealth scholars appear as Mystery Scholar).'
                 : chessWindowMinsLeft > 0
-                  ? `<strong style="color:#6ee7b7;">Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Full board shown; 🕵️ marks Stealth pupils (never announce aloud).`
+                  ? `<strong class="wsr-chess-window-title">Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Full board shown; 🕵️ marks Stealth pupils (never announce aloud).`
                   : 'Full board shown; 🕵️ marks Stealth pupils (never announce aloud in class).'
             }
           </span>
         </div>
-        <div style="display:inline-flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="wsr-staff-mini-btn" style="${previewingPupil ? 'border-color:#fbbf24;color:#fde68a;background:rgba(245,158,11,0.22);' : ''}" onclick="window.wsrToggleStaffPupilPreview();">
+        <div class="wsr-staff-actions">
+          <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrToggleStaffPupilPreview();">
             ${previewingPupil ? '🔓 Back to Full Staff View' : '👁️ Preview Pupil Top-10'}
           </button>
           ${
             chessWindowMinsLeft > 0
               ? `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffToggleChessWindow(0);">Close Chess Window</button>`
-              : `<button type="button" class="wsr-staff-mini-btn" style="border-color:#34d399;color:#a7f3d0;background:rgba(16,185,129,0.18);" onclick="window.wsrStaffToggleChessWindow(10);">Open 10-Min Chess Window</button>`
+              : `<button type="button" class="wsr-staff-mini-btn is-success" onclick="window.wsrStaffToggleChessWindow(10);">Open 10-Min Chess Window</button>`
           }
           <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffRefreshPodiumAudio();">
             Refresh Podium Audio
@@ -2003,10 +1993,10 @@ function buildStaffStripHtml(board, staffOn) {
 
   if (chessWindowMinsLeft > 0) {
     return `
-      <div class="wsr-staff-bar" style="border-color:#34d399;background:rgba(16,185,129,0.18);">
+      <div class="wsr-staff-bar is-chess-open">
         <div>
-          <strong style="color:#6ee7b7;">Chess Club 10-Minute Claim Window is OPEN (${chessWindowMinsLeft}m left)</strong>
-          <span style="color:#e2e8f0;margin-left:4px;">Chess Team: pick your Club Callsign and lock your 4-digit PIN now.</span>
+          <strong class="wsr-chess-window-title">Chess Club 10-Minute Claim Window is OPEN (${chessWindowMinsLeft}m left)</strong>
+          <span class="wsr-chess-window-sub">Chess Team: pick your Club Callsign and lock your 4-digit PIN now.</span>
         </div>
       </div>
     `;
@@ -2031,7 +2021,7 @@ function computeSchoolMilestoneProgress(totalPts) {
   return { target, lastUnlocked, pct };
 }
 
-function buildMilestoneBannerHtml(eligibleEntries) {
+function buildMilestoneStripHtml(eligibleEntries) {
   const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicYearTotal(e), 0);
   const { target, lastUnlocked, pct } = computeSchoolMilestoneProgress(totalAcademicPts);
   const estHours = formatEstimatedStudyHours(totalAcademicPts);
@@ -2047,7 +2037,7 @@ function buildMilestoneBannerHtml(eligibleEntries) {
   const activeScholars = eligibleEntries.filter((e) => getAcademicYearTotal(e) > 0).length;
 
   return `
-    <section class="wsr-milestone-card" aria-label="Whole-School Academic Year Revision Milestone">
+    <div class="wsr-milestone-strip" aria-label="Whole-School Academic Year Revision Milestone">
       <div class="wsr-milestone-top">
         <div class="wsr-milestone-heading">
           <span>🎯 Whole-School Revision Target (Academic Year)</span>
@@ -2065,7 +2055,7 @@ function buildMilestoneBannerHtml(eligibleEntries) {
         <div class="wsr-milestone-bar-fill" style="width:${pct}%;"></div>
       </div>
       <div class="wsr-milestone-chips">
-        <span class="wsr-milestone-chip" title="Honest estimate at ~250 pts/hr across quizzes, reading, and lesson study">
+        <span class="wsr-milestone-chip" title="Honest estimate at ~250 pts/hr across quizzes, reading, and active study">
           ⏱️ est. ~${estHours} hrs active revision${estLessons > 0 ? ` (≈ ${estLessons.toLocaleString()} extra lessons)` : ''}
         </span>
         <span class="wsr-milestone-chip">
@@ -2080,10 +2070,7 @@ function buildMilestoneBannerHtml(eligibleEntries) {
           🏛️ ${activeScholars.toLocaleString()} active ${activeScholars === 1 ? 'scholar' : 'scholars'}
         </span>
       </div>
-      <div class="wsr-milestone-eef">
-        Grounded in Education Endowment Foundation (EEF) research on <strong>spaced retrieval</strong> and <strong>shared reading aloud</strong> — building long-term memory, historical vocabulary, and disciplinary literacy.
-      </div>
-    </section>
+    </div>
   `;
 }
 
@@ -2103,71 +2090,63 @@ function renderSchoolRankingsPageDOM() {
   );
   const totalScholars = eligibleEntries.length;
   const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicSeasonTotal(e), 0);
-  const safeMyHandleAttr = passport.callsign ? escapeHtml(passport.callsign).replace(/'/g, "\\'") : '';
 
   container.innerHTML = `
     <div class="wsr-page" id="wsr-page-root">
       <header class="wsr-hero">
-        <div class="wsr-hero-left">
-          <div class="wsr-hero-overline">
-            <span class="wsr-race-pill">Half-Term Chocolate Bar Race</span>
-            <span>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Years 3–6' : 'Years 6–11'}</span>
+        <div class="wsr-hero-top">
+          <div class="wsr-hero-left">
+            <div class="wsr-hero-overline">
+              <span class="wsr-race-pill">Half-Term Chocolate Bar Race</span>
+              <span>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Years 3–6' : 'Years 6–11'}</span>
+            </div>
+            <h1>School Rankings &amp; House Cup</h1>
+            <p class="wsr-hero-sub">
+              Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> — while your cumulative <strong>Year Total</strong> stays safely banked beneath your score. Click any Callsign to discover who they were in history.
+            </p>
           </div>
-          <h1>School Rankings &amp; House Cup</h1>
-          <p class="wsr-hero-sub">
-            Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> — while your cumulative <strong>Year Total</strong> stays safely banked beneath your score. Click any Callsign to discover who they were in history.
-          </p>
-        </div>
 
-        <div class="wsr-hero-right">
-          <div class="wsr-hero-stats">
-            <div class="wsr-stat-chip">
-              <span class="wsr-stat-chip-val">${totalScholars.toLocaleString()}</span>
-              <span class="wsr-stat-chip-lbl">Scholars</span>
+          <div class="wsr-hero-right">
+            <div class="wsr-hero-stats">
+              <div class="wsr-stat-chip">
+                <span class="wsr-stat-chip-val">${totalScholars.toLocaleString()}</span>
+                <span class="wsr-stat-chip-lbl">Scholars</span>
+              </div>
+              <div class="wsr-stat-chip">
+                <span class="wsr-stat-chip-val">${totalAcademicPts.toLocaleString()}</span>
+                <span class="wsr-stat-chip-lbl">Academic Pts</span>
+              </div>
             </div>
-            <div class="wsr-stat-chip">
-              <span class="wsr-stat-chip-val">${totalAcademicPts.toLocaleString()}</span>
-              <span class="wsr-stat-chip-lbl">Academic Pts</span>
+            <div class="wsr-hero-actions">
+              <button type="button" class="wsr-action-btn" onclick="window.wsrRefreshLiveBoard();" ${rankingsState.isRefreshing ? 'disabled' : ''}>
+                <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}"></i>
+                <span>${rankingsState.isRefreshing ? 'Syncing…' : 'Refresh'}</span>
+              </button>
+              <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenPassportEditor();">
+                <i class="fa-solid fa-id-badge"></i>
+                <span>${passport.callsign ? 'Switch Handle / PIN' : 'Claim Handle / Log In'}</span>
+              </button>
             </div>
-          </div>
-          <div class="wsr-hero-actions">
-            ${
-              passport.callsign
-                ? `<button type="button" class="wsr-action-btn" onclick="window.wsrOpenCallsignProfile('${safeMyHandleAttr}');">
-                    <span>${escapeHtml(passport.callsign)} &bull; ${escapeHtml(passport.yearGroup)}</span>
-                    <span class="wsr-bio-btn" style="margin-left:2px;">Bio</span>
-                  </button>`
-                : ''
-            }
-            <button type="button" class="wsr-action-btn" onclick="window.wsrRefreshLiveBoard();" ${rankingsState.isRefreshing ? 'disabled' : ''}>
-              <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}"></i>
-              <span>${rankingsState.isRefreshing ? 'Syncing…' : 'Refresh'}</span>
-            </button>
-            <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenPassportEditor();">
-              <i class="fa-solid fa-id-badge"></i>
-              <span>${passport.callsign ? 'Switch Handle / PIN' : 'Claim Handle / Log In'}</span>
-            </button>
           </div>
         </div>
+        ${buildMilestoneStripHtml(eligibleEntries)}
       </header>
-
-      ${buildMilestoneBannerHtml(eligibleEntries)}
 
       ${buildStaffStripHtml(board, staffOn)}
 
-      ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true })}
-
       ${buildPassportCardHtml(board, passport, isKs2, { includeStanding: true, staffOn })}
+
+      ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true })}
 
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
-          <span><i class="fa-solid fa-circle-question" style="color:#0284c7;margin-right:6px;"></i> How School Rankings &amp; Points Work</span>
-          <span style="font-size:0.75rem;color:#64748b;">Tap to expand ▾</span>
+          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How School Rankings &amp; Points Work</span>
+          <span class="wsr-guide-toggle">Tap to expand ▾</span>
         </summary>
         <div class="wsr-guide-grid">
           <div class="wsr-guide-item">
             <strong>Academic Overall vs Chess Club</strong>
-            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong>, <strong>Literary Companion Read-Alouds (+25 pts)</strong>, <strong>Lesson Exploring (+10 pts, max 5/day)</strong>, <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab.
+            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong>, <strong>Literary Companion Read-Alouds (+25 pts)</strong>, <strong>Arcade Games</strong>, <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab.
           </div>
           <div class="wsr-guide-item">
             <strong>Privacy-First Top 10 &amp; Stealth Mode</strong>
@@ -2177,6 +2156,9 @@ function renderSchoolRankingsPageDOM() {
             <strong>Half-Term Resets, Cumulative Totals &amp; House Cup</strong>
             Live scores reset to <strong>0 every half-term</strong> for a level playing field, while your previous points stay banked discreetly as your <strong>Year Total</strong>. The <strong>House Cup</strong> stays cumulative all year (+25 / +15 / +10 bonus to each half-term podium), <strong>This Week</strong> resets every Monday, and every 15 August Year 11 champions graduate into the Hall of Fame.
           </div>
+        </div>
+        <div class="wsr-guide-eef">
+          Grounded in Education Endowment Foundation (EEF) research on <strong>spaced retrieval</strong> and <strong>shared reading aloud</strong> — building long-term memory, historical vocabulary, and disciplinary literacy.
         </div>
       </details>
     </div>
@@ -2595,7 +2577,7 @@ async function openCallsignProfileDialog(callsign) {
       tagline: 'Curriculum figure honoured on The History Revision Hub.',
       microIntro: `${cleanName} is one of the historical callsigns scholars can claim on The History Revision Hub while earning points across revision activities.`,
       p1: `${cleanName} is one of the anonymous Historical Callsigns available across The History Revision Hub.`,
-      p2: 'Earn points across Quizzing, Flashcards, Lesson Exploring, Rapid Blitz, and Siege Defense to climb the whole-school standings.',
+      p2: 'Earn points across Quizzing, Flashcards, Read-Alouds, Arcade Games, Rapid Blitz, and Siege Defense to climb the whole-school standings.',
       legacy: 'Every Callsign connects your revision effort to a real person, role, or turning point in history.',
       audioPath: '',
       audioVoice: 'male_historian',
@@ -3216,7 +3198,7 @@ if (typeof window !== 'undefined') {
             .map((c) => `<strong>${escapeHtml(c.callsign)}</strong>${c.yearGroup ? ` (${escapeHtml(c.yearGroup)})` : ''}`)
             .join(', ');
           const extra = takenMatches.length > 3 ? ` + ${takenMatches.length - 3} more` : '';
-          hint.innerHTML = `🔒 Already taken and hidden from New Player list: ${preview}${extra}. Pick another Callsign — or <button type="button" onclick="window.wsrSetPassportMode('login');" style="border:none;background:none;color:#38bdf8;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;font-size:inherit;">switch to Returning Player (Log In)</button> if that's yours!`;
+          hint.innerHTML = `🔒 Already taken and hidden from New Player list: ${preview}${extra}. Pick another Callsign — or <button type="button" class="wsr-inline-link" onclick="window.wsrSetPassportMode('login');">switch to Returning Player (Log In)</button> if that's yours!`;
           hint.style.display = 'block';
         } else {
           hint.style.display = 'none';
@@ -3376,7 +3358,7 @@ if (typeof window !== 'undefined') {
         ok: true,
         text: wasLoginMode
           ? `✅ Logged in as ${callsign} (${finalYear})${bonusNote}! Your points & handle are now live on this device.`
-          : `✅ Saved & PIN-Locked${bonusNote}! Remember your 4-digit PIN (${claimPin}) — your Browsing, Quizzes, Arcade, Blitz, Siege & Chess scores now bank automatically.`,
+          : `✅ Saved & PIN-Locked${bonusNote}! Remember your 4-digit PIN (${claimPin}) — your Quizzes, Read-Alouds, Arcade, Blitz, Siege & Chess scores now bank automatically.`,
       };
     } else {
       if (res.board) rankingsState.board = res.board;
