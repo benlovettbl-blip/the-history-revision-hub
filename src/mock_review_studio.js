@@ -74,8 +74,8 @@ export const EDEXCEL_OPTIONS = [
     specFile: '/data/specifications/paper2_b2_richard_and_john.json',
     shortTitle: 'Richard I & King John',
     fullTitle: 'The reigns of King Richard I and King John, 1189–1216',
-    unitId: null,
-    hasFullUnit: false,
+    unitId: 'richard_and_john',
+    hasFullUnit: true,
   },
   {
     code: 'B3',
@@ -249,6 +249,48 @@ const CAT_BADGE_LABELS = {
   P: 'Timing',
 };
 
+const SPAG_REASONS = [
+  { id: 'spag_vocab', label: 'Needed more specialist historical vocabulary & key terms' },
+  { id: 'spag_punct', label: 'Needed clearer sentence punctuation, capital letters & paragraphing' },
+  { id: 'spag_spell', label: 'Lost marks on spelling of key historical names, places, or terms' },
+];
+
+const TOPIC_ANCHOR_HINTS = {
+  '33': {
+    'key-topic-1': 'KT1: Civil Rights 1954–60 (Brown v. Topeka, Little Rock, Montgomery Bus Boycott, Emmett Till)',
+    'key-topic-2': 'KT2: Civil Rights 1960–75 (Sit-ins, MLK, Selma, Malcolm X, Black Power, Panthers)',
+    'key-topic-3': 'KT3: Vietnam War 1954–75 (Diem, Gulf of Tonkin, Vietcong, Tet, Vietnamisation, Nixon)',
+    'key-topic-4': 'KT4: Anti-War Protests & US Exit (Media, My Lai, Kent State, Hard Hats, Paris Peace)',
+  },
+  P5: {
+    'key-topic-1': 'KT1: Birth of Israel 1945–63 (Mandate, 1948 War, Refugees, US Aid, Gaza 1955, Suez 1956)',
+    'key-topic-2': 'KT2: Escalating Conflict 1964–73 (Cairo Conf., Six Day War 1967, PLO, Munich, Yom Kippur 1973)',
+    'key-topic-3': 'KT3: Attempts at Peace 1974–95 (Shuttle Diplomacy, Camp David, Lebanon 1982, Intifada, Oslo I & II)',
+  },
+  B4: {
+    'key-topic-1': 'KT1: Queen, Government & Religion 1558–69 (Religious Settlement, Puritans, Mary Q. of Scots)',
+    'key-topic-2': 'KT2: Plots & Spain 1569–88 (Northern Earls, Ridolfi/Babington, Drake, Spanish Armada)',
+    'key-topic-3': 'KT3: Elizabethan Society & Exploration 1558–88 (Education, Poor Laws, Voyages, Roanoke)',
+  },
+  '11': {
+    'thematic-era-1': 'Medieval c1250–c1500 (Four Humours, Galen, Church, Black Death)',
+    'thematic-era-2': 'Renaissance c1500–c1700 (Vesalius, Harvey, Great Plague, Printing Press)',
+    'thematic-era-3': 'Industrial c1700–c1900 (Jenner, Pasteur, Koch, Snow, Nightingale, Lister, 1875 Act)',
+    'thematic-era-4': 'Modern c1900–present (Fleming, Penicillin, DNA, NHS, Lung Cancer)',
+  },
+  '31': {
+    'key-topic-1': 'KT1: Weimar Republic 1918–29 (Versailles, Spartacists, 1923 Hyperinflation, Stresemann)',
+    'key-topic-2': 'KT2: Hitler’s Rise 1919–33 (Munich Putsch, Wall St Crash, Propaganda, Chancellor 1933)',
+    'key-topic-3': 'KT3: Nazi Control 1933–39 (Reichstag Fire, Night of Long Knives, SS/Gestapo, Churches)',
+    'key-topic-4': 'KT4: Life in Nazi Germany 1933–39 (Women, Hitler Youth, Jobs/Strength Through Joy, Persecution)',
+  },
+  P4: {
+    'key-topic-1': 'KT1: Origins 1941–58 (Yalta/Potsdam, Truman Doctrine, Marshall Plan, Berlin Airlift, Hungary 1956)',
+    'key-topic-2': 'KT2: Crises 1958–70 (Berlin Wall 1961, Cuban Missile Crisis 1962, Prague Spring 1968)',
+    'key-topic-3': 'KT3: End of Cold War 1970–91 (Détente, Afghanistan, Reagan, Gorbachev, Fall of Berlin Wall)',
+  },
+};
+
 // Indicative Pearson Edexcel June 2025 raw boundaries out of 168
 const EDEXCEL_168_BOUNDARIES = [
   { grade: 9, min: 145 },
@@ -380,8 +422,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 2,
       ktMode: 'historic_env',
       skillKey: 'features_2',
+      blankReasonId: 'p1q1a_blank',
       fixRule:
         'Write 2 crisp sentences only: name one clear feature [1m], then add one specific site detail [1m].',
+      rescueFixRule:
+        'Aim for 2/2 fast: Sentence 1 = name one clear thing from the site [1m]. Sentence 2 = add one exact fact or example [1m].',
       reasons: [
         {
           id: 'p1q1a_t1',
@@ -398,6 +443,11 @@ const PAPER_QUESTIONS = {
           cat: 'P',
           label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
         },
+        {
+          id: 'p1q1a_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -408,8 +458,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 2,
       ktMode: 'historic_env',
       skillKey: 'features_2',
+      blankReasonId: 'p1q1b_blank',
       fixRule:
         'Write 2 crisp sentences only: name a second distinct feature [1m], then add specific detail [1m].',
+      rescueFixRule:
+        'Aim for 2/2 fast: Sentence 1 = name a second different feature [1m]. Sentence 2 = add one specific fact [1m].',
       reasons: [
         {
           id: 'p1q1b_t1',
@@ -426,6 +479,11 @@ const PAPER_QUESTIONS = {
           cat: 'P',
           label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
         },
+        {
+          id: 'p1q1b_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -436,8 +494,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 8,
       ktMode: 'historic_env',
       skillKey: 'utility_8',
+      blankReasonId: 'p1q2a_blank',
       fixRule:
         'Judge BOTH sources on Content (inference) + Provenance (who/when/why) + Own Site Knowledge. Never compare them.',
+      rescueFixRule:
+        'Bank 4–5/8 easily: for Source A and Source B, quote ONE detail + say what it shows + write ONE line on who made it and why.',
       stretchFixRule:
         'Move past generic provenance ("newspaper = biased"): use exact site/period facts to test WHY that author, at that exact date and for that audience, helps this specific enquiry.',
       reasons: [
@@ -462,6 +523,11 @@ const PAPER_QUESTIONS = {
           label: 'Wasted time comparing Source A with Source B (0 marks for comparing)',
         },
         {
+          id: 'p1q2a_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p1q2a_s1',
           cat: 'T',
           stretch: true,
@@ -477,8 +543,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'historic_env',
       skillKey: 'followup_4',
+      blankReasonId: 'p1q2b_blank',
       fixRule:
         'Keep all 4 boxes chained: exact quote → focused question on that quote → named contemporary archive record → specific detail inside it.',
+      rescueFixRule:
+        'Easy 4/4 template: Box 1 = copy 1 short quote; Box 2 = ask "How common was [that quote]?"; Box 3 = name 1 real site record; Box 4 = say what numbers/facts it gives.',
       reasons: [
         {
           id: 'p1q2b_t1',
@@ -495,6 +564,11 @@ const PAPER_QUESTIONS = {
           cat: 'T',
           label: 'Final box (“How this helps”) just repeated my question instead of what the record shows',
         },
+        {
+          id: 'p1q2b_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -505,8 +579,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'thematic_only',
       skillKey: 'comparison_4',
+      blankReasonId: 'p1q3_blank',
       fixRule:
         'Open with the direct similarity/difference in sentence 1, then splice matching specific details from BOTH eras in one paragraph.',
+      rescueFixRule:
+        'Write 3 sentences: "One way X was similar/different was… In [Era 1], … Similarly/In contrast, in [Era 2], …"',
       reasons: [
         {
           id: 'p1q3_t1',
@@ -523,6 +600,11 @@ const PAPER_QUESTIONS = {
           cat: 'K',
           label: 'Mixed up centuries or answered on the wrong theme (e.g. treatment instead of prevention)',
         },
+        {
+          id: 'p1q3_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -533,8 +615,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 12,
       ktMode: 'thematic_only',
       skillKey: 'explain_why_12',
+      blankReasonId: 'p1q4_blank',
       fixRule:
         'Write 3 paragraphs (2 stimulus + 1 own factor — missing a 3rd factor caps you at 8/12) and finish EVERY paragraph with a mini-judgement back to the question.',
+      rescueFixRule:
+        'Start with a simple 3-paragraph plan: Bullet 1 + Bullet 2 + 1 short 3rd factor from memory. End every paragraph with: "Therefore, this caused [question] because…"',
       stretchFixRule:
         'To hit 11–12/12, connect your 3 factors explicitly (show how Factor 1 triggered or amplified Factor 2) and keep every mini-judgement laser-focused on the exact wording of the stem.',
       reasons: [
@@ -564,6 +649,11 @@ const PAPER_QUESTIONS = {
           label: 'Only wrote 1–2 paragraphs / ran short of time',
         },
         {
+          id: 'p1q4_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p1q4_s1',
           cat: 'T',
           stretch: true,
@@ -581,8 +671,11 @@ const PAPER_QUESTIONS = {
       choiceOptions: ['Q5', 'Q6'],
       ktMode: 'thematic_only',
       skillKey: 'essay_16',
+      blankReasonId: 'p1q56_blank',
       fixRule:
         'Pick Q5 OR Q6 only. Weigh named factor vs 2 alternatives across the time span, end each paragraph with a mini-judgement, and reach a criteria-led verdict.',
+      rescueFixRule:
+        'Pick ONE essay only. Write 2 agree + 1 disagree paragraph + 3-line conclusion saying how far you agree. Even 2 solid paragraphs picks up 6–8/16.',
       stretchFixRule:
         'For 14–16/16, establish clear evaluative criteria from paragraph 1 (catalyst vs precondition, scale, or longevity) and weigh relative importance between factors rather than listing them equally.',
       reasons: [
@@ -617,6 +710,11 @@ const PAPER_QUESTIONS = {
           label: 'Accidentally answered BOTH Q5 and Q6',
         },
         {
+          id: 'p1q56_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p1q56_s1',
           cat: 'T',
           stretch: true,
@@ -641,8 +739,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'all',
       skillKey: 'consequence_4',
+      blankReasonId: 'p2pq1a_blank',
       fixRule:
         'State one clear consequence, add specific aftermath evidence, and explain how the event caused that outcome.',
+      rescueFixRule:
+        'Easy 3–4/4 formula: "One consequence was… After this event, [add 1 specific fact/number]… This mattered because…"',
       reasons: [
         {
           id: 'p2pq1a_t1',
@@ -659,6 +760,11 @@ const PAPER_QUESTIONS = {
           cat: 'K',
           label: 'Didn’t know the facts / hadn’t revised this topic',
         },
+        {
+          id: 'p2pq1a_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -669,8 +775,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'all',
       skillKey: 'consequence_4',
+      blankReasonId: 'p2pq1b_blank',
       fixRule:
         'State one clear consequence for Event B with specific aftermath detail — avoid repeating Q1(a).',
+      rescueFixRule:
+        'Easy 3–4/4 formula: focus strictly on what changed AFTER Event B (never retell Event B itself), using 1–2 exact details.',
       reasons: [
         {
           id: 'p2pq1b_t1',
@@ -687,6 +796,11 @@ const PAPER_QUESTIONS = {
           cat: 'K',
           label: 'Didn’t know the facts / hadn’t revised this topic',
         },
+        {
+          id: 'p2pq1b_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -697,8 +811,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 8,
       ktMode: 'all',
       skillKey: 'narrative_8',
+      blankReasonId: 'p2pq2_blank',
       fixRule:
         'Build 3 chronological stages (Beginning → Catalyst → Outcome) joined by causal links (“Consequently / This triggered”) + a 3rd step from own knowledge.',
+      rescueFixRule:
+        'Get 5–6/8 reliably: put Bullet 1, Bullet 2, and 1 extra event in date order, and join each step with "Because of this / This led to…"',
       stretchFixRule:
         'For 7–8/8, sharpen the turning-point mechanism between stages: prove WHY Stage 1 forced Stage 2 and Stage 3 rather than just joining events with "consequently".',
       reasons: [
@@ -723,6 +840,11 @@ const PAPER_QUESTIONS = {
           label: 'Didn’t know enough facts / hadn’t revised this topic',
         },
         {
+          id: 'p2pq2_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p2pq2_s1',
           cat: 'T',
           stretch: true,
@@ -738,8 +860,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 8,
       ktMode: 'all',
       skillKey: 'importance_8',
+      blankReasonId: 'p2pq3a_blank',
       fixRule:
         'Do not just describe X: prove WHY X mattered specifically for Y (the second half of the prompt) and end each paragraph with a mini-judgement.',
+      rescueFixRule:
+        'Circle the second half of the question ("for Y")! Write 2 short paragraphs, ending both with: "This was important for [Y] because…"',
       stretchFixRule:
         'For 7–8/8, show two distinct ways X shaped Y (e.g. immediate shift vs longer-term consequence) and anchor every final sentence directly to the exact "for Y" wording.',
       reasons: [
@@ -764,6 +889,11 @@ const PAPER_QUESTIONS = {
           label: 'Ran short of time on this booklet',
         },
         {
+          id: 'p2pq3a_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p2pq3a_s1',
           cat: 'T',
           stretch: true,
@@ -779,8 +909,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 8,
       ktMode: 'all',
       skillKey: 'importance_8',
+      blankReasonId: 'p2pq3b_blank',
       fixRule:
         'Pick ONLY 2 of 3 options, protect 55 mins strictly for this booklet, and explicitly prove why X mattered for Y.',
+      rescueFixRule:
+        'Always leave 12–14 mins for Choice 2 (pick only 2 of the 3 options) and end with: "This changed [Y] because…"',
       stretchFixRule:
         'For 7–8/8, show two distinct ways X shaped Y (e.g. immediate shift vs longer-term consequence) and keep your second Q3 choice just as developed as your first.',
       reasons: [
@@ -810,6 +943,11 @@ const PAPER_QUESTIONS = {
           label: 'Accidentally answered all 3 options instead of 2',
         },
         {
+          id: 'p2pq3b_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p2pq3b_s1',
           cat: 'T',
           stretch: true,
@@ -828,8 +966,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 2,
       ktMode: 'all',
       skillKey: 'features_2',
+      blankReasonId: 'p2bq1a_blank',
       fixRule:
         'Write 2 crisp sentences only: name one clear feature [1m], then add one specific historical detail [1m].',
+      rescueFixRule:
+        'Aim for 2/2 fast: Sentence 1 = name one clear feature [1m]. Sentence 2 = add one exact detail [1m].',
       reasons: [
         {
           id: 'p2bq1a_t1',
@@ -846,6 +987,11 @@ const PAPER_QUESTIONS = {
           cat: 'P',
           label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
         },
+        {
+          id: 'p2bq1a_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -856,8 +1002,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 2,
       ktMode: 'all',
       skillKey: 'features_2',
+      blankReasonId: 'p2bq1b_blank',
       fixRule:
         'Write 2 crisp sentences only: name a second distinct feature [1m], then add specific detail [1m].',
+      rescueFixRule:
+        'Aim for 2/2 fast: Sentence 1 = name a second different feature [1m]. Sentence 2 = add one exact detail [1m].',
       reasons: [
         {
           id: 'p2bq1b_t1',
@@ -874,6 +1023,11 @@ const PAPER_QUESTIONS = {
           cat: 'P',
           label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
         },
+        {
+          id: 'p2bq1b_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -884,8 +1038,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 12,
       ktMode: 'all',
       skillKey: 'explain_why_12',
+      blankReasonId: 'p2bq2_blank',
       fixRule:
         'Write 3 paragraphs (2 stimulus + 1 own factor — missing a 3rd factor caps you at 8/12) and finish EVERY paragraph with a mini-judgement back to the question.',
+      rescueFixRule:
+        'Start with 3 simple paragraphs: Bullet 1 + Bullet 2 + 1 short 3rd point from own knowledge. Finish each with: "This led to [question] because…"',
       stretchFixRule:
         'For 11–12/12, connect how one cause triggered or intensified another rather than writing 3 isolated paragraphs, and anchor every mini-judgement to the exact question.',
       reasons: [
@@ -915,6 +1072,11 @@ const PAPER_QUESTIONS = {
           label: 'Only wrote 1–2 paragraphs / ran short of time',
         },
         {
+          id: 'p2bq2_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p2bq2_s1',
           cat: 'T',
           stretch: true,
@@ -931,8 +1093,11 @@ const PAPER_QUESTIONS = {
       choiceOptions: ['Q3', 'Q4'],
       ktMode: 'all',
       skillKey: 'essay_16',
+      blankReasonId: 'p2bq34_blank',
       fixRule:
         'Choose 1 essay only, guard 55 mins strictly for Booklet B, weigh FOR vs AGAINST with a mini-judgement per paragraph, and end with a clear verdict.',
+      rescueFixRule:
+        'Pick ONE essay only. Write 1 agree + 1 disagree paragraph + 3-line verdict so you never leave a 16-marker blank.',
       stretchFixRule:
         'For 14–16/16, sustain clear evaluative criteria from paragraph 1 (e.g. direct survival threat vs short-term disruption) and prove why one factor outweighed the others.',
       reasons: [
@@ -967,6 +1132,11 @@ const PAPER_QUESTIONS = {
           label: 'Accidentally answered BOTH Q3 and Q4',
         },
         {
+          id: 'p2bq34_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p2bq34_s1',
           cat: 'T',
           stretch: true,
@@ -985,8 +1155,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'none',
       skillKey: 'inference_4',
+      blankReasonId: 'p3q1_blank',
       fixRule:
         'Put your deduction (“What I can infer”) FIRST, then the exact quote/visual detail from Source A (“Details in the source”) SECOND — never swap them.',
+      rescueFixRule:
+        'Easiest 4/4 on Paper 3 (0 facts needed): Box 1 = "I can infer that…" (what it hints at). Box 2 = copy 1 exact short quote/detail that proves it.',
       reasons: [
         {
           id: 'p3q1_t1',
@@ -1008,6 +1181,11 @@ const PAPER_QUESTIONS = {
           cat: 'T',
           label: 'Repeated the same inference twice in different words',
         },
+        {
+          id: 'p3q1_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -1018,8 +1196,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 12,
       ktMode: 'all',
       skillKey: 'explain_why_12',
+      blankReasonId: 'p3q2_blank',
       fixRule:
         'Write 3 paragraphs (2 stimulus + 1 own factor — missing a 3rd factor caps you at 8/12) and finish EVERY paragraph with a mini-judgement back to the question.',
+      rescueFixRule:
+        'Start with 3 short paragraphs: Bullet 1 + Bullet 2 + 1 extra factor from own knowledge. Finish each with: "Therefore, this caused [question] because…"',
       stretchFixRule:
         'For 11–12/12, build explicit causal links between your 3 factors (showing how one drove or enabled the next) and sharpen every mini-judgement.',
       reasons: [
@@ -1049,6 +1230,11 @@ const PAPER_QUESTIONS = {
           label: 'Only wrote 1–2 paragraphs / ran short of time',
         },
         {
+          id: 'p3q2_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p3q2_s1',
           cat: 'T',
           stretch: true,
@@ -1064,8 +1250,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 8,
       ktMode: 'all',
       skillKey: 'utility_8',
+      blankReasonId: 'p3q3a_blank',
       fixRule:
         'Evaluate Content (inference) + Provenance (who/when/why) + Own Knowledge for BOTH Source B and Source C. Never compare them.',
+      rescueFixRule:
+        'Bank 4–5/8 fast: for Source B and Source C, quote 1 detail + say what it shows + add 1 line on who made it and why + 1 own fact.',
       stretchFixRule:
         'For 7–8/8, replace generic provenance ("propaganda = unreliable") with contextualised provenance: use exact period knowledge to show why that author/purpose makes the source useful for THIS enquiry.',
       reasons: [
@@ -1090,6 +1279,11 @@ const PAPER_QUESTIONS = {
           label: 'Wasted time comparing Source B and Source C (0 marks for comparing)',
         },
         {
+          id: 'p3q3a_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
+        {
           id: 'p3q3a_s1',
           cat: 'T',
           stretch: true,
@@ -1105,8 +1299,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'none',
       skillKey: 'interp_diff_4',
+      blankReasonId: 'p3q3b_blank',
       fixRule:
         'State the clear contrasting overarching view of Interpretation 1 + short quote, vs the contrasting view of Interpretation 2 + short quote. Do NOT explain why they differ here.',
+      rescueFixRule:
+        'Easy 4/4 (0 own facts needed): "Interpretation 1 argues [view] shown by ‘[quote]’. However, Interpretation 2 argues [opposite view] shown by ‘[quote]’."',
       reasons: [
         {
           id: 'p3q3b_t1',
@@ -1123,6 +1320,11 @@ const PAPER_QUESTIONS = {
           cat: 'T',
           label: 'Only explained one interpretation and forgot to contrast the other',
         },
+        {
+          id: 'p3q3b_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
+        },
       ],
     },
     {
@@ -1133,8 +1335,11 @@ const PAPER_QUESTIONS = {
       maxMarks: 4,
       ktMode: 'none',
       skillKey: 'interp_why_4',
+      blankReasonId: 'p3q3c_blank',
       fixRule:
         'Show they gave weight to different sources of evidence: pair Interpretation 1 with Source B/C and Interpretation 2 with the other.',
+      rescueFixRule:
+        'Easy 4/4 template (0 own facts needed): "The historians gave weight to different sources. Interpretation 1 focuses on [quote] which matches Source B/C, whereas Interpretation 2 focuses on [quote] matching Source C/B."',
       reasons: [
         {
           id: 'p3q3c_t1',
@@ -1145,6 +1350,11 @@ const PAPER_QUESTIONS = {
           id: 'p3q3c_t2',
           cat: 'T',
           label: 'Didn’t link Interpretations 1 & 2 to Sources B & C to prove different emphasis',
+        },
+        {
+          id: 'p3q3c_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
         },
       ],
     },
@@ -1157,8 +1367,11 @@ const PAPER_QUESTIONS = {
       spagMax: 4,
       ktMode: 'all',
       skillKey: 'interp_verdict_16',
+      blankReasonId: 'p3q3d_blank',
       fixRule:
         'Protect ~34 mins at the end! Quote & evaluate Interpretation 2, counter using Interpretation 1, test BOTH with precise own knowledge, and give a clear verdict.',
+      rescueFixRule:
+        'Never leave Q3(d) blank (it is 20 marks!). Use this 3-step starter: Para 1 = quote Int. 2 + 2 facts that support it; Para 2 = quote Int. 1 + 2 facts against Int. 2; Verdict = 3 lines saying how far you agree.',
       stretchFixRule:
         'For 14–16/16 (+4 SPaG), interrogate each historian’s emphasis, framing, and selection of evidence across BOTH interpretations—judging how convincing the overall argument is rather than writing a standard essay with quotes.',
       reasons: [
@@ -1191,6 +1404,11 @@ const PAPER_QUESTIONS = {
           id: 'p3q3d_t3',
           cat: 'T',
           label: 'Weak or rushed final judgement',
+        },
+        {
+          id: 'p3q3d_blank',
+          cat: 'T',
+          label: 'Didn’t know how to start / left blank (need model check)',
         },
         {
           id: 'p3q3d_s1',
@@ -1263,7 +1481,15 @@ function getDefaultState() {
       p2p: true,
       p3: true,
     },
-    responses: {}, // { [qId]: { score: null|number, spagScore: null|number, choice: '', ktId: '', questionId: '', reasons: [], note: '', expanded: false } }
+    responses: {}, // { [qId]: { score: null|number, spagScore: null|number, choice: '', ktId: '', questionId: '', topicClue: '', notAttempted: false, spagReasons: [], reasons: [], note: '', expanded: false } }
+    greenPenFix: {
+      targetQId: '',
+      response: '',
+      completed: false,
+    },
+    sessionChecks: [false, false, false],
+    xpAwardedSession: '',
+    previousSnapshot: null,
   };
 }
 
@@ -1274,6 +1500,8 @@ function loadSavedState() {
     if (!raw) return base;
     const parsed = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return base;
+    const rawChecks = Array.isArray(parsed.sessionChecks) ? parsed.sessionChecks : [];
+    const rawGp = parsed.greenPenFix && typeof parsed.greenPenFix === 'object' ? parsed.greenPenFix : {};
     return {
       ...base,
       ...parsed,
@@ -1283,6 +1511,14 @@ function loadSavedState() {
       revisionHabits: Array.isArray(parsed.revisionHabits) ? parsed.revisionHabits : [],
       revisionHabitOther: String(parsed.revisionHabitOther || ''),
       responses: parsed.responses && typeof parsed.responses === 'object' ? parsed.responses : {},
+      greenPenFix: {
+        targetQId: String(rawGp.targetQId || ''),
+        response: String(rawGp.response || ''),
+        completed: Boolean(rawGp.completed),
+      },
+      sessionChecks: [Boolean(rawChecks[0]), Boolean(rawChecks[1]), Boolean(rawChecks[2])],
+      xpAwardedSession: String(parsed.xpAwardedSession || ''),
+      previousSnapshot: parsed.previousSnapshot && typeof parsed.previousSnapshot === 'object' ? parsed.previousSnapshot : null,
     };
   } catch (_) {
     return base;
@@ -1367,6 +1603,22 @@ async function ensureSelectedSpecsLoaded(st) {
   await Promise.all(jobs);
 }
 
+function formatPlainTopicOption(section, opt) {
+  if (!section) return '';
+  const hint = opt?.code && TOPIC_ANCHOR_HINTS[opt.code]?.[section.id];
+  if (hint) return hint;
+
+  const baseTitle = String(section.title || '').trim();
+  const topicClues = (section.topics || [])
+    .map((t) => String(t.title || '').replace(/^\d+\.\s*/, '').trim())
+    .filter(Boolean)
+    .slice(0, 3)
+    .join(', ');
+  if (!topicClues) return baseTitle;
+  const trimmedClues = topicClues.length > 74 ? `${topicClues.slice(0, 71)}…` : topicClues;
+  return `${baseTitle} (${trimmedClues})`;
+}
+
 function getKeyTopicChoicesForQuestion(qDef, opt, specJson) {
   if (qDef.ktMode === 'none' || !specJson || !Array.isArray(specJson.sections)) {
     return [];
@@ -1374,20 +1626,193 @@ function getKeyTopicChoicesForQuestion(qDef, opt, specJson) {
   const sections = specJson.sections;
   if (qDef.ktMode === 'historic_env') {
     const he = sections.find((s) => s.id === 'historic-environment') || sections[sections.length - 1];
-    return he ? [{ id: he.id, title: he.title, points: collectSectionPoints(he) }] : [];
+    return he
+      ? [
+          {
+            id: he.id,
+            title: he.title,
+            plainLabel: formatPlainTopicOption(he, opt),
+            points: collectSectionPoints(he),
+          },
+        ]
+      : [];
   }
   if (qDef.ktMode === 'thematic_only') {
     const thematic = sections
       .filter((s) => s.id !== 'historic-environment')
-      .map((s) => ({ id: s.id, title: s.title, points: collectSectionPoints(s) }));
+      .map((s) => ({
+        id: s.id,
+        title: s.title,
+        plainLabel: formatPlainTopicOption(s, opt),
+        points: collectSectionPoints(s),
+      }));
     thematic.push({
       id: 'cross_period',
       title: 'Cross-period / Multiple Eras',
+      plainLabel: 'Cross-period / Multiple Eras (spans 2+ time periods)',
       points: [],
     });
     return thematic;
   }
-  return sections.map((s) => ({ id: s.id, title: s.title, points: collectSectionPoints(s) }));
+  return sections.map((s) => ({
+    id: s.id,
+    title: s.title,
+    plainLabel: formatPlainTopicOption(s, opt),
+    points: collectSectionPoints(s),
+  }));
+}
+
+const CLUE_STOPWORDS = new Set([
+  'the', 'and', 'for', 'that', 'this', 'with', 'from', 'into', 'were', 'was', 'are', 'had', 'have',
+  'has', 'been', 'being', 'about', 'between', 'during', 'after', 'before', 'under', 'over', 'add',
+  'info', 'information', 'remember', 'should', 'more', 'some', 'detail', 'details', 'forgot',
+  'could', 'didnt', 'didn', 'not', 'sure', 'what', 'wrong', 'wrote', 'write', 'anything', 'need',
+  'check', 'answer', 'question', 'essay', 'paragraph', 'source', 'sources', 'interpretation',
+  'focus', 'tried', 'plan', 'much', 'less', 'also', 'well', 'very', 'just', 'like', 'know',
+  'used', 'using', 'made', 'make', 'only', 'both', 'than', 'other', 'such', 'couldnt', 'would',
+]);
+
+function levenshteinBounded(a, b, maxDist = 2) {
+  if (a === b) return 0;
+  if (Math.abs(a.length - b.length) > maxDist) return maxDist + 1;
+  const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let rowMin = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      const val = Math.min(cur[j - 1] + 1, prev[j] + 1, prev[j - 1] + cost);
+      cur.push(val);
+      if (val < rowMin) rowMin = val;
+    }
+    if (rowMin > maxDist) return maxDist + 1;
+    for (let j = 0; j <= b.length; j++) prev[j] = cur[j];
+  }
+  return prev[b.length];
+}
+
+function tokenMatchesText(tok, targetText, targetTokens) {
+  if (!tok || !targetText) return 0;
+  if (targetTokens.includes(tok)) return 1;
+  if (tok.length >= 4 && targetTokens.some((tt) => tt.startsWith(tok) || (tt.length >= 4 && tok.startsWith(tt)))) {
+    return 0.75;
+  }
+  if (tok.length >= 6 && targetTokens.some((tt) => tt.length >= 6 && levenshteinBounded(tok, tt, 2) <= 2)) {
+    return 0.65;
+  }
+  return 0;
+}
+
+function extractClueTokens(rawText) {
+  const clean = String(rawText || '')
+    .toLowerCase()
+    .replace(/[‘’'“”"]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+  if (!clean) return { clean: '', tokens: [] };
+  const tokens = clean
+    .split(/\s+/)
+    .filter((t) => (t.length >= 3 || ['un', 'us', 'uk', 'sa', 'ss'].includes(t)) && !CLUE_STOPWORDS.has(t));
+  return { clean, tokens: [...new Set(tokens)] };
+}
+
+export function matchClueToTopicAndLessons(clueText, noteText, qDef, opt, specJson, unitMockIndex) {
+  if (!qDef || qDef.ktMode === 'none' || qDef.ktMode === 'historic_env' || !specJson?.sections) {
+    return null;
+  }
+  const combined = `${clueText || ''} ${noteText || ''}`.trim();
+  if (!combined) return null;
+  const { clean, tokens } = extractClueTokens(combined);
+  if (tokens.length === 0) return null;
+
+  const candidateSections = specJson.sections.filter((s) =>
+    qDef.ktMode === 'thematic_only' ? s.id !== 'historic-environment' : true,
+  );
+  if (candidateSections.length === 0) return null;
+
+  const ktScores = new Map();
+  candidateSections.forEach((s) => ktScores.set(s.id, 0));
+
+  for (const s of candidateSections) {
+    const hintText = (opt?.code && TOPIC_ANCHOR_HINTS[opt.code]?.[s.id]) || '';
+    const secTopicsText = (s.topics || [])
+      .map((t) => `${t.title || ''} ${(t.points || []).join(' ')}`)
+      .join(' ');
+    const hintNorm = extractClueTokens(hintText);
+    const titleNorm = extractClueTokens(s.title || '');
+    const bodyNorm = extractClueTokens(secTopicsText);
+
+    let sc = 0;
+    for (const tok of tokens) {
+      const hHit = tokenMatchesText(tok, hintNorm.clean, hintNorm.tokens);
+      const tHit = tokenMatchesText(tok, titleNorm.clean, titleNorm.tokens);
+      const bHit = tokenMatchesText(tok, bodyNorm.clean, bodyNorm.tokens);
+      if (hHit) sc += 3.2 * hHit;
+      if (tHit) sc += 2.6 * tHit;
+      if (bHit) sc += 2.2 * bHit;
+    }
+
+    // Explicit KT number mentions like "kt3" or "key topic 3"
+    const ktNumMatch = clean.match(/\b(?:kt|key topic)\s*([1-4])\b/);
+    if (ktNumMatch && s.id.endsWith(`-${ktNumMatch[1]}`)) {
+      sc += 5;
+    }
+
+    ktScores.set(s.id, sc);
+  }
+
+  const catalog = Array.isArray(unitMockIndex?.lessonCatalog) ? unitMockIndex.lessonCatalog : [];
+  const candidateLessons = catalog.filter((l) =>
+    qDef.ktMode === 'thematic_only' ? l.ktId !== 'historic-environment' : true,
+  );
+
+  const scoredLessons = candidateLessons.map((l) => {
+    const titleNorm = extractClueTokens(l.cleanTitle || '');
+    const kwList = Array.isArray(l.keywords) ? l.keywords : [];
+    const kwClean = kwList.join(' ').toLowerCase();
+    const kwTokens = extractClueTokens(kwClean).tokens;
+
+    let lScore = 0;
+    for (const tok of tokens) {
+      const tHit = tokenMatchesText(tok, titleNorm.clean, titleNorm.tokens);
+      const kHit = tokenMatchesText(tok, kwClean, kwTokens);
+      if (tHit) lScore += 3.5 * tHit;
+      if (kHit) lScore += 2.6 * kHit;
+    }
+    for (const phrase of kwList) {
+      if (phrase.includes(' ') && phrase.length >= 5 && clean.includes(phrase)) {
+        lScore += 4.5;
+      }
+    }
+    return { ...l, score: lScore };
+  });
+
+  scoredLessons.forEach((l) => {
+    if (l.score > 0 && ktScores.has(l.ktId)) {
+      ktScores.set(l.ktId, ktScores.get(l.ktId) + l.score * 0.65);
+    }
+  });
+
+  const rankedKts = [...ktScores.entries()].sort((a, b) => b[1] - a[1]);
+  const [bestKtId, bestKtScore] = rankedKts[0] || ['', 0];
+  if (!bestKtId || bestKtScore < 2.0) return null;
+
+  const matchedSec = candidateSections.find((s) => s.id === bestKtId);
+  const plainLabel = formatPlainTopicOption(matchedSec, opt);
+  const shortLabel = plainLabel.split('(')[0].trim();
+
+  const matchedLessons = scoredLessons
+    .filter((l) => l.ktId === bestKtId && l.score >= 2.0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 2);
+
+  return {
+    matchedKtId: bestKtId,
+    matchedKtTitle: matchedSec?.title || bestKtId,
+    matchedKtShort: shortLabel,
+    matchedLessons,
+    confidenceScore: Math.round(bestKtScore * 10) / 10,
+  };
 }
 
 function collectSectionPoints(section) {
@@ -1667,6 +2092,33 @@ function buildTopicTargetLinks(t, origin) {
     return links;
   }
 
+  const clueLessons = Array.isArray(t.matchedLessons) && t.matchedLessons.length > 0 ? t.matchedLessons : [];
+  const ktLessons = Array.isArray(t.ktFallbackLessons) && t.ktFallbackLessons.length > 0 ? t.ktFallbackLessons : [];
+  const targetedLessons = clueLessons.length > 0 ? clueLessons : ktLessons.slice(0, 2);
+
+  if (t.hasFullUnit && targetedLessons.length > 0) {
+    const links = targetedLessons.map((lt) => ({
+      label: `Revise ${lt.lessonCode}: ${lt.cleanTitle}`,
+      url: `${origin}/?view=lessons&unit=${encodeURIComponent(t.unitId)}&lesson=${encodeURIComponent(lt.lessonId)}`,
+      action: 'lesson',
+      unitId: t.unitId,
+      lessonIndex: lt.lessonIndex,
+    }));
+    links.push({
+      label: 'Topic Quiz & Flashcards',
+      url: `${origin}/?view=quiz&unit=${encodeURIComponent(t.unitId)}`,
+      action: 'interactive',
+      unitId: t.unitId,
+    });
+    links.push({
+      label: 'Spec & Mind Map',
+      url: `${origin}/?view=mock-exams&unit=${encodeURIComponent(t.unitId)}&tab=spec`,
+      action: 'spec',
+      unitId: t.unitId,
+    });
+    return links;
+  }
+
   return t.hasFullUnit
     ? [
         {
@@ -1698,6 +2150,424 @@ function buildTopicTargetLinks(t, origin) {
       ];
 }
 
+function buildCoachingBandMeta(curGradeNum, targetNum, enteredQuestionsCount) {
+  if (enteredQuestionsCount > 0 && curGradeNum <= 3) {
+    return {
+      id: 'rescue',
+      label: 'Grade 1–3 Rescue Ladder (Fastest +15 Marks First)',
+      badge: 'Rescue Ladder',
+      summary:
+        'Start with the fastest accessible marks first: 4-mark source/consequence questions, clear 3rd factors, and zero blank questions.',
+    };
+  }
+  if (enteredQuestionsCount > 0 && (curGradeNum >= 7 || (targetNum >= 7 && curGradeNum >= 6))) {
+    return {
+      id: 'grade79',
+      label: 'Grade 7–9 Surgical Polish',
+      badge: 'Grade 7–9 Polish',
+      summary:
+        'Your core foundation is strong — sharpen Level 4 criteria judgements, contextualised provenance, and historian emphasis to lock in Grades 8–9.',
+    };
+  }
+  return {
+    id: 'cap_breaker',
+    label: 'Grade 4–6 Cap-Breaker Playbook',
+    badge: 'Cap-Breaker',
+    summary:
+      'Focus on breaking Edexcel ceilings: always add a 3rd own-knowledge factor (past 8/12), link provenance to the enquiry, and finish every paragraph back to the question.',
+  };
+}
+
+function buildGreenPenPrompt(candidates = [], coachingBandId = 'cap_breaker', origin = SITE_ORIGIN_FALLBACK) {
+  const lostList = candidates.filter((c) => c.entered && c.lostMarks > 0);
+  if (lostList.length === 0) return null;
+
+  const rescueOrder = [
+    'inference_4',
+    'interp_diff_4',
+    'interp_why_4',
+    'features_2',
+    'consequence_4',
+    'comparison_4',
+    'followup_4',
+    'explain_why_12',
+    'utility_8',
+    'narrative_8',
+    'importance_8',
+    'essay_16',
+    'interp_verdict_16',
+  ];
+
+  const sorted = [...lostList].sort((a, b) => {
+    if (coachingBandId === 'rescue') {
+      const ia = rescueOrder.indexOf(a.skillKey);
+      const ib = rescueOrder.indexOf(b.skillKey);
+      if (ia !== ib) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    }
+    return b.lostMarks - a.lostMarks || b.maxMarks - a.maxMarks;
+  });
+
+  const c = sorted[0];
+  let title = `Upgrade ${c.paperShort} • ${c.qLabel}`;
+  let instruction = '';
+  let checklist = [];
+  let placeholder = 'Write your 15-minute Green-Pen fix here (aim for 4–6 focused sentences)…';
+
+  switch (c.skillKey) {
+    case 'inference_4':
+      instruction = `Rewrite TWO crisp inference pairs for ${c.paperShort} ${c.qLabel} without copying the source or adding own knowledge.`;
+      checklist = [
+        'Line 1: "What I can infer: …" (read between the lines)',
+        'Line 2: "Details in the source: ‘…’" (exact short quote/detail)',
+        'Make Inference 2 clearly different from Inference 1',
+      ];
+      placeholder = 'Inference 1: I can infer that...\nDetails in the source: "..."\n\nInference 2: I can infer that...\nDetails in the source: "..."';
+      break;
+    case 'interp_diff_4':
+      instruction = `Write a 4-sentence answer for ${c.paperShort} ${c.qLabel} contrasting Interpretation 1 and Interpretation 2 (NO reasons why yet).`;
+      checklist = [
+        'State Interpretation 1’s main message + 1 short quote',
+        'Use "However / In contrast" to state Interpretation 2’s opposite view + 1 short quote',
+      ];
+      break;
+    case 'interp_why_4':
+      instruction = `Write 3–4 sentences for ${c.paperShort} ${c.qLabel} proving Interpretations 1 & 2 gave weight to different sources.`;
+      checklist = [
+        'Pair Interpretation 1 + quote with Source B or Source C',
+        'Pair Interpretation 2 + quote with the other source to show different emphasis',
+      ];
+      break;
+    case 'features_2':
+      instruction = `Write 4 crisp sentences for ${c.paperShort} ${c.qLabel}: 2 features, each backed by 1 exact site/period fact.`;
+      checklist = ['Feature 1 + specific detail (2 sentences)', 'Feature 2 + specific detail (2 sentences)'];
+      break;
+    case 'consequence_4':
+      instruction = `Write ONE 3–4 sentence consequence paragraph for ${c.paperShort} ${c.qLabel} focusing strictly on what changed AFTER the event.`;
+      checklist = [
+        'Name one clear consequence in sentence 1',
+        'Add 1–2 exact aftermath facts/dates',
+        'Explain why the event caused that outcome',
+      ];
+      break;
+    case 'utility_8':
+      instruction = `Upgrade ONE source paragraph from ${c.paperShort} ${c.qLabel}: combine Content inference + Contextualised Provenance + Own Knowledge.`;
+      checklist = [
+        'Quote 1 useful detail and state what it reveals',
+        'Explain how who/when/why makes it useful (avoid "biased = useless")',
+        'Test the claim against 1–2 exact period facts',
+      ];
+      break;
+    case 'narrative_8':
+      instruction = `Write ONE missing chronological stage + causal link for ${c.paperShort} ${c.qLabel} (moving from story to "Consequently / This triggered…").`;
+      checklist = [
+        'State what triggered this stage in exact date order',
+        'Include 2 specific names/dates/terms from own knowledge',
+        'End with how this directly forced the next event',
+      ];
+      break;
+    case 'importance_8':
+      instruction = `Write ONE 4–5 sentence paragraph for ${c.paperShort} ${c.qLabel} proving WHY X mattered specifically for the second half of the question ("for Y").`;
+      checklist = [
+        'Do not just retell X — explain the direct effect on Y',
+        'Include 2 precise historical specifics',
+        'End with: "Therefore, X was crucial for [Y] because…"',
+      ];
+      break;
+    case 'explain_why_12':
+      instruction = `Write ONE missing 3rd own-knowledge factor paragraph (4–5 sentences) for ${c.paperShort} ${c.qLabel}, ending with a mini-judgement.`;
+      checklist = [
+        'Introduce a 3rd factor NOT on the 2 stimulus bullet points',
+        'Support with 2 precise names, dates, or events',
+        'Link the final sentence explicitly to the exact question stem',
+      ];
+      break;
+    case 'interp_verdict_16':
+    case 'essay_16':
+      if (coachingBandId === 'rescue') {
+        instruction = `Build a starter 4–5 sentence paragraph for ${c.paperShort} ${c.qLabel}: state your side, quote/name the main point, and prove it with 2 real facts.`;
+        checklist = [
+          'Open by directly answering "How far do you agree?"',
+          'Add 2 specific facts/dates from memory',
+          'Finish with: "This supports/challenges the view because…"',
+        ];
+      } else if (coachingBandId === 'grade79') {
+        instruction = `Upgrade ONE paragraph + your verdict for ${c.paperShort} ${c.qLabel} using explicit evaluative criteria (why one factor/historian is more convincing than the other).`;
+        checklist = [
+          c.skillKey === 'interp_verdict_16'
+            ? 'Interrogate the historian’s emphasis/framing across BOTH interpretations'
+            : 'Weigh relative importance using clear criteria (e.g. catalyst vs precondition)',
+          'Test claims with 2 precise contextual facts',
+          'Finish with a decisive, criteria-led judgement',
+        ];
+      } else {
+        instruction = `Write ONE balanced counter-paragraph + a 3-sentence verdict for ${c.paperShort} ${c.qLabel}.`;
+        checklist = [
+          c.skillKey === 'interp_verdict_16'
+            ? 'Quote Interpretation 1 as the counter-view and test with own knowledge'
+            : 'Weigh an alternative factor against the one named in the question',
+          'Finish with a clear "How far do you agree?" verdict',
+        ];
+      }
+      break;
+    default:
+      instruction = `Write ONE improved 4-sentence paragraph for ${c.paperShort} ${c.qLabel} fixing your main dropped-mark gap.`;
+      checklist = ['Include 2 specific historical facts', 'Finish with a direct link back to the question'];
+  }
+
+  const practiceUrl = c.wagollUrl || (c.hasFullUnit
+    ? `${origin}/?view=mock-exams&unit=${encodeURIComponent(c.unitId)}&tab=questions${c.slotId ? `&slot=${encodeURIComponent(c.slotId)}` : ''}`
+    : `${origin}/?view=mock-review&spec=${encodeURIComponent(c.specId)}`);
+
+  return {
+    targetQId: c.id,
+    qLabel: c.qLabel,
+    paperShort: c.paperShort,
+    scoreLabel: c.scoreLabel,
+    lostMarks: c.lostMarks,
+    title,
+    instruction,
+    checklist,
+    placeholder,
+    practiceLabel: c.wagollLabel || (c.hasFullUnit ? `Open ${c.qLabel} Model / Trainer` : `View ${c.optionCode} Spec`),
+    practiceUrl,
+    wagollAction: c.wagollAction || (c.hasFullUnit ? 'slot' : 'open-spec'),
+    unitId: c.unitId,
+    slotId: c.slotId,
+    specId: c.specId,
+    lessonIndex: c.lessonIndex ?? null,
+    questionNum: c.questionNum ?? null,
+  };
+}
+
+function buildRevisionSessions(topWeakTopics, topSkillFixes, grade79Guidance, spagGuidance, coachingBand, habits, primaryUnitId, origin) {
+  const sessions = [];
+  const t1 = topWeakTopics[0] || null;
+  const t2 = topWeakTopics[1] || null;
+  const s1 = topSkillFixes[0] || grade79Guidance[0] || null;
+  const s2 = topSkillFixes[1] || grade79Guidance[1] || null;
+
+  // Session 1: #1 Knowledge Gap (Read/Audio -> Closed-Book Blurt -> Quiz)
+  if (t1) {
+    sessions.push({
+      index: 0,
+      badge: 'Session 1 • 20 mins',
+      title: `Close #1 Topic Gap: ${t1.keyTopicTitle}`,
+      steps: '5m Read/Audio Hub lesson → 5m Closed-Book Blurt (notes shut) → 10m Hub Topic Quiz',
+      links: (t1.links || []).slice(0, 2),
+    });
+  } else {
+    const unit = primaryUnitId || 'cme_new';
+    sessions.push({
+      index: 0,
+      badge: 'Session 1 • 20 mins',
+      title: 'Active Recall Warm-Up (Blurt + Hub Quiz)',
+      steps: '5m Closed-Book Blurt on a weak Key Topic → 5m Green-Pen spec check → 10m Hub Quiz',
+      links: [
+        {
+          label: 'Open Hub Topic Quiz',
+          url: `${origin}/?view=quiz&unit=${encodeURIComponent(unit)}`,
+          action: 'interactive',
+          unitId: unit,
+        },
+      ],
+    });
+  }
+
+  // Session 2: #1 Exam Craft Fix (WAGOLL -> 60s Plan -> Timed Paragraph)
+  if (s1) {
+    const skillTitle = s1.qLabel ? `Fix #1 Question Skill: ${s1.paperShort} ${s1.qLabel}` : 'Fix #1 Question Skill';
+    const url = s1.practiceUrl || s1.wagollUrl || '';
+    const action = s1.wagollAction || (s1.hasFullUnit ? 'slot' : 'open-spec');
+    sessions.push({
+      index: 1,
+      badge: 'Session 2 • 20 mins',
+      title: skillTitle,
+      steps:
+        coachingBand.id === 'rescue'
+          ? '5m Read Grade 9 WAGOLL starter → 5m copy structure plan → 10m write 1 clean timed paragraph'
+          : '5m Compare with Grade 9 WAGOLL → 3m 60-Second Plan → 12m write 1 timed paragraph applying fix rule',
+      links: url
+        ? [
+            {
+              label: s1.practiceLabel || s1.wagollLabel || 'Open WAGOLL & Question Drill',
+              url,
+              action,
+              unitId: s1.unitId,
+              slotId: s1.slotId,
+              specId: s1.specId,
+              lessonIndex: s1.lessonIndex,
+              questionNum: s1.questionNum,
+            },
+          ]
+        : [],
+    });
+  } else {
+    const unit = primaryUnitId || 'cme_new';
+    sessions.push({
+      index: 1,
+      badge: 'Session 2 • 20 mins',
+      title: '60-Second Exam Plan + Grade 9 WAGOLL Check',
+      steps: '5m Bullet-plan 3 factors in 60 seconds → 5m compare vs Grade 9 WAGOLL → 10m timed paragraph',
+      links: [
+        {
+          label: 'Open Exam Question Trainer',
+          url: `${origin}/?view=mock-exams&unit=${encodeURIComponent(unit)}&tab=questions`,
+          action: 'mock-questions',
+          unitId: unit,
+        },
+      ],
+    });
+  }
+
+  // Session 3: Spaced Day-3 Re-Test + #2 Topic or SPaG / #2 Skill
+  if (t2) {
+    sessions.push({
+      index: 2,
+      badge: 'Session 3 (3 Days Later) • 20 mins',
+      title: `Spaced Re-Test + #2 Gap: ${t2.keyTopicTitle}`,
+      steps: `5m Re-test Session 1 flashcards/quiz from memory → 10m Revise #2 topic gap → 5m Mini-test`,
+      links: (t2.links || []).slice(0, 2),
+    });
+  } else if (spagGuidance) {
+    sessions.push({
+      index: 2,
+      badge: 'Session 3 (3 Days Later) • 20 mins',
+      title: `Spaced Re-Test + Boost SPaG (${spagGuidance.spagScore}/${spagGuidance.spagMax} → 4/4)`,
+      steps: '5m Re-test Session 1 topic → 10m Build 8-term specialist vocabulary bank → 5m Edit essay punctuation',
+      links: primaryUnitId
+        ? [
+            {
+              label: 'Flashcards & Key Terms',
+              url: `${origin}/?view=quiz&unit=${encodeURIComponent(primaryUnitId)}`,
+              action: 'interactive',
+              unitId: primaryUnitId,
+            },
+          ]
+        : [],
+    });
+  } else if (s2) {
+    const url = s2.practiceUrl || s2.wagollUrl || '';
+    sessions.push({
+      index: 2,
+      badge: 'Session 3 (3 Days Later) • 20 mins',
+      title: `Spaced Re-Test + ${s2.qLabel || 'Exam Timing Drill'}`,
+      steps: '5m Re-test Session 1 topic → 15m Timed question sprint sticking strictly to minute limits',
+      links: url
+        ? [
+            {
+              label: s2.practiceLabel || s2.wagollLabel || 'Practise Question',
+              url,
+              action: s2.wagollAction || (s2.hasFullUnit ? 'slot' : 'open-spec'),
+              unitId: s2.unitId,
+              slotId: s2.slotId,
+              specId: s2.specId,
+            },
+          ]
+        : [],
+    });
+  } else {
+    const unit = primaryUnitId || 'cme_new';
+    sessions.push({
+      index: 2,
+      badge: 'Session 3 (3 Days Later) • 20 mins',
+      title: 'Spaced Day-3 Retrieval Check',
+      steps: '10m Mixed Hub Quiz across weaker topics → 10m Check missed answers against Spec Checklist',
+      links: [
+        {
+          label: 'Open Spec & Mind Map',
+          url: `${origin}/?view=mock-exams&unit=${encodeURIComponent(unit)}&tab=spec`,
+          action: 'spec',
+          unitId: unit,
+        },
+      ],
+    });
+  }
+
+  return sessions;
+}
+
+function computeReadinessWarnings(st, satSlots, loadedSpecs, loadedMockIndices) {
+  const warnings = [];
+  if (!String(st.pupilName || '').trim()) {
+    warnings.push({
+      id: 'missing_name',
+      text: 'Add your First Name + Initial at the top so your teacher knows whose review this is.',
+      focusId: 'mrs-pupil-name',
+    });
+  }
+
+  let blankNoScoreCount = 0;
+  let firstBlankQ = null;
+  let missingKtCount = 0;
+  let firstMissingKtQ = null;
+
+  for (const slot of satSlots) {
+    const opt = OPTION_BY_CODE.get(st.selectedOptions[slot]);
+    if (!opt) continue;
+    const pMeta = PAPER_META[slot];
+    const specJson = loadedSpecs.get(opt.specFile) || null;
+    const unitMockIndex = opt.unitId ? loadedMockIndices.get(opt.unitId) || null : null;
+
+    for (const qDef of PAPER_QUESTIONS[slot] || []) {
+      const resp = st.responses[qDef.id] || {};
+      const hasScore = typeof resp.score === 'number' && !Number.isNaN(resp.score);
+      const hasActivity = (resp.reasons?.length || 0) > 0 || Boolean(String(resp.note || '').trim());
+      if (!hasScore) {
+        if (hasActivity) {
+          warnings.push({
+            id: `blank_with_reason_${qDef.id}`,
+            text: `${pMeta.label} ${qDef.label}: you ticked a reason or wrote a note, but left the mark empty — enter 0 or tap "0 / Blank".`,
+            paperSlot: slot,
+            qId: qDef.id,
+          });
+        } else {
+          blankNoScoreCount += 1;
+          if (!firstBlankQ) firstBlankQ = { slot, qId: qDef.id };
+        }
+        continue;
+      }
+
+      const rowMax = getRowMaxTotal(qDef);
+      const { total } = getRowEnteredTotal(qDef, resp);
+      const lostMarks = Math.max(0, rowMax - total);
+      const selectedMockQ = findQuestionInUnitIndex(unitMockIndex, qDef.slotGroup, resp.questionId);
+      const resolvedKt = resp.ktId || selectedMockQ?.ktId || '';
+      if (lostMarks > 0 && qDef.ktMode !== 'none' && qDef.ktMode !== 'historic_env' && !resolvedKt) {
+        missingKtCount += 1;
+        if (!firstMissingKtQ) firstMissingKtQ = { slot, qId: qDef.id };
+      }
+    }
+  }
+
+  if (blankNoScoreCount > 0 && firstBlankQ) {
+    warnings.push({
+      id: 'blank_scores',
+      text: `${blankNoScoreCount} question${blankNoScoreCount === 1 ? '' : 's'} still ${blankNoScoreCount === 1 ? 'has' : 'have'} no mark entered (if you skipped it, tap "0 / Blank").`,
+      paperSlot: firstBlankQ.slot,
+      qId: firstBlankQ.qId,
+    });
+  }
+
+  if (missingKtCount > 0 && firstMissingKtQ) {
+    warnings.push({
+      id: 'missing_kt',
+      text: `${missingKtCount} dropped-mark question${missingKtCount === 1 ? '' : 's'} ${missingKtCount === 1 ? 'needs' : 'need'} a Key Topic (or type a 1-word topic clue like "Diem" or "Oslo") so your Hub links match the exact lesson.`,
+      paperSlot: firstMissingKtQ.slot,
+      qId: firstMissingKtQ.qId,
+    });
+  }
+
+  if ((st.revisionHabits?.length || 0) === 0 && !String(st.revisionHabitOther || '').trim()) {
+    warnings.push({
+      id: 'missing_habits',
+      text: 'Tap at least one "How did you mostly revise?" pill at the top so your plan tailors your study tips.',
+      focusId: 'mrs-habits-anchor',
+    });
+  }
+
+  return warnings;
+}
+
 export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMockIndices = mockIndexCache) {
   const origin = buildHubOrigin();
   const satSlots = ['p1', 'p2b', 'p2p', 'p3'].filter((s) => st.satPapers[s]);
@@ -1707,6 +2577,8 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
   const topicBuckets = new Map();
   const skillBuckets = new Map();
   const grade79Candidates = [];
+  const allQuestionRecords = [];
+  const spagDrops = [];
 
   let totalScore = 0;
   let totalMax = 0;
@@ -1744,12 +2616,26 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
 
       const selectedMockQ = findQuestionInUnitIndex(unitMockIndex, qDef.slotGroup, resp.questionId);
       const ktChoices = getKeyTopicChoicesForQuestion(qDef, opt, specJson);
-      let resolvedKtId = resp.ktId || selectedMockQ?.ktId || '';
+      const clueMatch = matchClueToTopicAndLessons(
+        resp.topicClue || '',
+        resp.note || '',
+        qDef,
+        opt,
+        specJson,
+        unitMockIndex,
+      );
+
+      let resolvedKtId = resp.ktId || selectedMockQ?.ktId || clueMatch?.matchedKtId || '';
       let resolvedKtObj = ktChoices.find((k) => k.id === resolvedKtId) || null;
       if (qDef.ktMode === 'historic_env' && ktChoices[0]) {
         resolvedKtObj = ktChoices[0];
         resolvedKtId = resolvedKtObj.id;
       }
+
+      const ktFallbackLessons =
+        resolvedKtId && Array.isArray(unitMockIndex?.lessonCatalog)
+          ? unitMockIndex.lessonCatalog.filter((l) => l.ktId === resolvedKtId)
+          : [];
 
       const selectedReasonObjs = (resp.reasons || [])
         .map((rid) => qDef.reasons.find((r) => r.id === rid))
@@ -1765,6 +2651,66 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
 
       const slotId = opt.unitId && UNIT_SLOT_MAP[opt.unitId] ? UNIT_SLOT_MAP[opt.unitId][qDef.id] : null;
       const isHighScoreWithLoss = hasScore && lostMarks > 0 && total >= rowMax * 0.75;
+      const displayLabel =
+        qDef.choiceOptions && resp.choice
+          ? `${qDef.label.replace(/Q5 or Q6|Q3 or Q4/, resp.choice)}`
+          : qDef.label;
+
+      const wagollTarget = selectedMockQ?.eqNum && selectedMockQ.lessonTargets?.[0];
+      const wagollUrl = wagollTarget
+        ? `${origin}/?view=exam-trainer&unit=${encodeURIComponent(opt.unitId)}&lesson=${encodeURIComponent(
+            wagollTarget.lessonId,
+          )}&eq=${selectedMockQ.eqNum}`
+        : opt.hasFullUnit
+          ? `${origin}/?view=mock-exams&unit=${encodeURIComponent(opt.unitId)}&tab=questions${
+              slotId ? `&slot=${encodeURIComponent(slotId)}` : ''
+            }`
+          : `${origin}/?view=mock-review&spec=${encodeURIComponent(opt.specId)}`;
+
+      allQuestionRecords.push({
+        id: qDef.id,
+        paperSlot: slot,
+        optionCode: opt.code,
+        paperShort: `${pMeta.label} (${opt.shortTitle})`,
+        qLabel: displayLabel,
+        skillKey: qDef.skillKey,
+        maxMarks: rowMax,
+        entered: hasScore,
+        scoreTotal: total,
+        lostMarks,
+        ratio: rowMax > 0 ? total / rowMax : 0,
+        scoreLabel: `${total}/${rowMax}`,
+        unitId: opt.unitId,
+        hasFullUnit: opt.hasFullUnit,
+        specId: opt.specId,
+        slotId,
+        wagollAction: wagollTarget ? 'wagoll' : opt.hasFullUnit ? 'slot' : 'open-spec',
+        lessonIndex: wagollTarget ? wagollTarget.lessonIndex : null,
+        questionNum: wagollTarget ? selectedMockQ.eqNum : null,
+        wagollLabel: wagollTarget
+          ? 'Compare with Grade 9 Model Answer'
+          : opt.hasFullUnit
+            ? `View Grade 9 ${qDef.label} WAGOLLs`
+            : `View ${opt.code} Spec`,
+        wagollUrl,
+      });
+
+      if (qDef.spagMax && hasScore && typeof resp.spagScore === 'number' && resp.spagScore <= 2) {
+        const spagSelectedLabels = (resp.spagReasons || [])
+          .map((id) => SPAG_REASONS.find((sr) => sr.id === id)?.label)
+          .filter(Boolean);
+        spagDrops.push({
+          qId: qDef.id,
+          qLabel: `${pMeta.label} ${displayLabel}`,
+          spagScore: resp.spagScore,
+          spagMax: qDef.spagMax,
+          selectedReasons: spagSelectedLabels,
+          tip:
+            spagSelectedLabels.length > 0
+              ? `SPaG (${resp.spagScore}/${qDef.spagMax}): focus on ${spagSelectedLabels.join(' & ').toLowerCase()}.`
+              : `SPaG (${resp.spagScore}/${qDef.spagMax}): add 5–6 accurate historical terms, proofread capitals/full stops, and check spelling of key names to gain +${qDef.spagMax - resp.spagScore} quick marks.`,
+        });
+      }
 
       if (lostMarks > 0) {
         if (selectedReasonObjs.length > 0) {
@@ -1786,7 +2732,7 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
             ? `${resolvedKtObj?.title || opt.shortTitle} — “${selectedMockQ.stem.slice(0, 74)}${
                 selectedMockQ.stem.length > 74 ? '…' : ''
               }”`
-            : resolvedKtObj?.title || `${opt.shortTitle} (Select Key Topic to narrow down)`;
+            : resolvedKtObj?.title || `${opt.shortTitle} (Pick Key Topic or add 1-word clue)`;
           if (!topicBuckets.has(topicKey)) {
             topicBuckets.set(topicKey, {
               key: topicKey,
@@ -1800,25 +2746,37 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
               keyTopicTitle: topicTitle,
               points: resolvedKtObj?.points || [],
               questionObj: selectedMockQ,
+              matchedLessons: [],
+              ktFallbackLessons,
               isConsequence: qDef.slotGroup === 'p2p_q1',
               lostMarks: 0,
             });
           }
-          topicBuckets.get(topicKey).lostMarks += lostMarks;
+          const tb = topicBuckets.get(topicKey);
+          tb.lostMarks += lostMarks;
+          if (clueMatch && clueMatch.matchedKtId === resolvedKtId && clueMatch.matchedLessons?.length > 0) {
+            clueMatch.matchedLessons.forEach((ml) => {
+              if (!tb.matchedLessons.some((x) => x.lessonId === ml.lessonId)) {
+                tb.matchedLessons.push(ml);
+              }
+            });
+          }
         }
 
-        // Skill Bucket (use stretchFixRule when scoring >=75% with 1-3 marks leaked)
+        // Skill Bucket
         const skillBucketKey = `${opt.code}::${qDef.skillKey}${isHighScoreWithLoss ? '::stretch' : ''}`;
         const chosenFixRule = isHighScoreWithLoss && qDef.stretchFixRule ? qDef.stretchFixRule : qDef.fixRule;
         if (!skillBuckets.has(skillBucketKey)) {
           skillBuckets.set(skillBucketKey, {
             key: skillBucketKey,
+            baseKey: `${opt.code}::${qDef.skillKey}`,
             paperSlot: slot,
             optionCode: opt.code,
             paperShort: `${pMeta.label} (${opt.shortTitle})`,
-            qLabel: qDef.label,
+            qLabel: displayLabel,
             skillKey: qDef.skillKey,
             fixRule: chosenFixRule,
+            rescueFixRule: qDef.rescueFixRule || qDef.fixRule,
             isStretch: isHighScoreWithLoss && Boolean(qDef.stretchFixRule),
             unitId: opt.unitId,
             hasFullUnit: opt.hasFullUnit,
@@ -1838,12 +2796,9 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
         skillBuckets.get(skillBucketKey).lostMarks += lostMarks;
 
         if (qDef.stretchFixRule && (total >= rowMax * 0.7 || qDef.maxMarks >= 8)) {
-          const wagollTarget = selectedMockQ?.eqNum && selectedMockQ.lessonTargets?.[0];
           grade79Candidates.push({
-            qLabel:
-              qDef.choiceOptions && resp.choice
-                ? `${qDef.label.replace(/Q5 or Q6|Q3 or Q4/, resp.choice)}`
-                : qDef.label,
+            baseKey: `${opt.code}::${qDef.skillKey}`,
+            qLabel: displayLabel,
             paperShort: `${pMeta.label} (${opt.shortTitle})`,
             scoreLabel: `${total}/${rowMax}`,
             lostMarks,
@@ -1861,37 +2816,29 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
               : opt.hasFullUnit
                 ? `View Grade 9 ${qDef.label} WAGOLLs`
                 : `View ${opt.code} Spec`,
-            wagollUrl: wagollTarget
-              ? `${origin}/?view=exam-trainer&unit=${encodeURIComponent(opt.unitId)}&lesson=${encodeURIComponent(
-                  wagollTarget.lessonId,
-                )}&eq=${selectedMockQ.eqNum}`
-              : opt.hasFullUnit
-                ? `${origin}/?view=mock-exams&unit=${encodeURIComponent(opt.unitId)}&tab=questions${
-                    slotId ? `&slot=${encodeURIComponent(slotId)}` : ''
-                  }`
-                : `${origin}/?view=mock-review&spec=${encodeURIComponent(opt.specId)}`,
+            wagollUrl,
           });
         }
       }
 
       questionsOut.push({
         id: qDef.id,
-        label:
-          qDef.choiceOptions && resp.choice
-            ? `${qDef.label.replace(/Q5 or Q6|Q3 or Q4/, resp.choice)}`
-            : qDef.label,
+        label: displayLabel,
         maxMarks: qDef.maxMarks,
         spagMax: qDef.spagMax || null,
         score: hasScore ? raw : 0,
         spagScore: qDef.spagMax && hasScore ? spag : null,
         entered: hasScore,
+        notAttempted: Boolean(resp.notAttempted),
         lostMarks,
         choice: resp.choice || '',
         questionId: selectedMockQ?.id || '',
         questionStem: selectedMockQ?.stem || '',
+        topicClue: String(resp.topicClue || '').trim(),
         keyTopicId: resolvedKtId,
         keyTopicTitle: resolvedKtObj?.title || (qDef.ktMode === 'none' ? 'Source / Interp Skill' : 'Not selected'),
         selectedReasons: selectedReasonObjs,
+        spagReasons: Array.isArray(resp.spagReasons) ? [...resp.spagReasons] : [],
         note: String(resp.note || '').trim(),
       });
     }
@@ -1924,6 +2871,28 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
 
   const overallPct = totalMax > 0 ? Math.round((totalScore / totalMax) * 100) : 0;
   const gradeInfo = computeGradeInfo(totalScore, totalMax);
+  const curGradeNum = gradeInfo.indicativeGrade === 'U' || gradeInfo.indicativeGrade === '—' ? 0 : Number(gradeInfo.indicativeGrade);
+  const targetNum = Number(st.targetGrade || 0);
+  const coachingBand = buildCoachingBandMeta(curGradeNum, targetNum, enteredQuestionsCount);
+
+  // Banked Strengths First
+  const strong75 = allQuestionRecords
+    .filter((q) => q.entered && q.ratio >= 0.75 && q.scoreTotal > 0)
+    .sort((a, b) => b.ratio - a.ratio || b.scoreTotal - a.scoreTotal);
+  const strengths = (
+    strong75.length > 0
+      ? strong75
+      : allQuestionRecords
+          .filter((q) => q.entered && q.ratio >= 0.5 && q.scoreTotal > 0)
+          .sort((a, b) => b.ratio - a.ratio || b.scoreTotal - a.scoreTotal)
+  )
+    .slice(0, 4)
+    .map((q) => ({
+      paperShort: q.paperShort,
+      qLabel: q.qLabel,
+      scoreLabel: q.scoreLabel,
+      pct: Math.round(q.ratio * 100),
+    }));
 
   const topWeakTopics = [...topicBuckets.values()]
     .sort((a, b) => b.lostMarks - a.lostMarks)
@@ -1933,14 +2902,11 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
       links: buildTopicTargetLinks(t, origin),
     }));
 
-  const topSkillFixes = [...skillBuckets.values()]
-    .sort((a, b) => b.lostMarks - a.lostMarks)
-    .slice(0, 3);
-
-  const curGradeNum = gradeInfo.indicativeGrade === 'U' || gradeInfo.indicativeGrade === '—' ? 0 : Number(gradeInfo.indicativeGrade);
-  const targetNum = Number(st.targetGrade || 0);
-  const showGrade79 = enteredQuestionsCount > 0 && (curGradeNum >= 7 || (targetNum >= 7 && curGradeNum >= 6));
+  const showGrade79 = coachingBand.id === 'grade79';
   let grade79Guidance = [];
+  const shownStretchBaseKeys = new Set();
+  const shownStretchTips = new Set();
+
   if (showGrade79) {
     grade79Guidance = [...grade79Candidates]
       .sort((a, b) => b.ratio - a.ratio || b.lostMarks - a.lostMarks)
@@ -1948,6 +2914,7 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
     if (grade79Guidance.length === 0) {
       grade79Guidance = [
         {
+          baseKey: 'all::consistency',
           qLabel: 'Exam-Hall Consistency (Grade 9 Margin)',
           paperShort: 'All Papers',
           scoreLabel: 'Near full marks',
@@ -1960,8 +2927,61 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
         },
       ];
     }
+    grade79Guidance.forEach((g) => {
+      if (g.baseKey) shownStretchBaseKeys.add(g.baseKey);
+      if (g.tip) shownStretchTips.add(g.tip);
+    });
   }
 
+  const rescueSkillOrder = [
+    'inference_4',
+    'interp_diff_4',
+    'interp_why_4',
+    'features_2',
+    'consequence_4',
+    'comparison_4',
+    'followup_4',
+    'explain_why_12',
+    'utility_8',
+    'narrative_8',
+    'importance_8',
+    'essay_16',
+    'interp_verdict_16',
+  ];
+
+  const topSkillFixes = [...skillBuckets.values()]
+    .filter((s) => !(showGrade79 && (shownStretchTips.has(s.fixRule) || (s.isStretch && shownStretchBaseKeys.has(s.baseKey)))))
+    .map((s) => ({
+      ...s,
+      fixRule: coachingBand.id === 'rescue' ? s.rescueFixRule || s.fixRule : s.fixRule,
+    }))
+    .sort((a, b) => {
+      if (coachingBand.id === 'rescue') {
+        const ia = rescueSkillOrder.indexOf(a.skillKey);
+        const ib = rescueSkillOrder.indexOf(b.skillKey);
+        if (ia !== ib) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      }
+      return b.lostMarks - a.lostMarks;
+    })
+    .slice(0, 3);
+
+  const spagGuidance = spagDrops.length > 0 ? spagDrops[0] : null;
+  const greenPenPrompt = buildGreenPenPrompt(allQuestionRecords, coachingBand.id, origin);
+  const revisionSessions =
+    enteredQuestionsCount > 0 || topWeakTopics.length > 0 || topSkillFixes.length > 0
+      ? buildRevisionSessions(
+          topWeakTopics,
+          topSkillFixes,
+          grade79Guidance,
+          spagGuidance,
+          coachingBand,
+          st.revisionHabits,
+          primaryUnitId,
+          origin,
+        )
+      : [];
+
+  const readinessWarnings = computeReadinessWarnings(st, satSlots, loadedSpecs, loadedMockIndices);
   const habitNudge = getRevisionHabitNudge(st.revisionHabits);
   const revisionUpgrades = buildRevisionUpgradeRecommendations(
     st.revisionHabits,
@@ -1969,6 +2989,16 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
     primaryUnitId || 'cme_new',
     origin,
   );
+
+  let mockDelta = null;
+  if (st.previousSnapshot && typeof st.previousSnapshot.totalScore === 'number' && st.previousSnapshot.totalMax === totalMax && enteredQuestionsCount > 0) {
+    mockDelta = {
+      prevScore: st.previousSnapshot.totalScore,
+      prevGrade: st.previousSnapshot.indicativeGrade || '—',
+      prevDate: st.previousSnapshot.dateLabel || 'Mock 1',
+      diff: totalScore - st.previousSnapshot.totalScore,
+    };
+  }
 
   return {
     pupil: {
@@ -1994,6 +3024,10 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
       marksToNextGrade: gradeInfo.marksToNextGrade,
       lostByCategory: roundedCats,
       patternCounts,
+      coachingBand,
+      strengths,
+      spagGuidance,
+      mockDelta,
       habitNudge,
       revisionUpgrades,
     },
@@ -2001,6 +3035,15 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
     topWeakTopics,
     topSkillFixes,
     grade79Guidance,
+    greenPenFix: {
+      prompt: greenPenPrompt,
+      targetQId: st.greenPenFix?.targetQId || greenPenPrompt?.targetQId || '',
+      response: String(st.greenPenFix?.response || ''),
+      completed: Boolean(st.greenPenFix?.completed),
+    },
+    revisionSessions,
+    sessionChecks: Array.isArray(st.sessionChecks) ? [...st.sessionChecks] : [false, false, false],
+    readinessWarnings,
   };
 }
 
@@ -2015,10 +3058,48 @@ function renderPaperSelectOptions(slot, selectedCode) {
     .join('');
 }
 
+function renderClueStatusHTML(qDef, resp = {}, opt, specJson, unitMockIndex) {
+  if (!qDef || qDef.ktMode === 'none' || qDef.ktMode === 'historic_env') return '';
+  const match = matchClueToTopicAndLessons(
+    resp.topicClue || '',
+    resp.note || '',
+    qDef,
+    opt,
+    specJson,
+    unitMockIndex,
+  );
+  if (!match) return '';
+  if (!resp.ktId || resp.ktId === match.matchedKtId) {
+    const lessonTag = match.matchedLessons?.[0] ? ` → ${match.matchedLessons[0].lessonCode}` : '';
+    return `<span class="mrs-auto-match-pill">✓ Matched: ${esc(match.matchedKtShort)}${esc(lessonTag)}</span>`;
+  }
+  if (resp.ktId && resp.ktId !== match.matchedKtId && resp.ktId !== 'cross_period') {
+    return `<span class="mrs-mismatch-alert">💡 Your clue/note mentions <strong>${esc(
+      match.matchedKtShort,
+    )}</strong> <button type="button" class="mrs-switch-kt-btn" data-mrs-apply-kt="${esc(
+      qDef.id,
+    )}" data-kt-val="${esc(match.matchedKtId)}">Switch?</button></span>`;
+  }
+  return '';
+}
+
 function renderDashboardAndShelvesHTML(analysis) {
-  const { summary, papers, topWeakTopics, topSkillFixes, grade79Guidance = [], pupil } = analysis;
+  const {
+    summary,
+    papers,
+    topWeakTopics,
+    topSkillFixes,
+    grade79Guidance = [],
+    pupil,
+    greenPenFix = {},
+    revisionSessions = [],
+    sessionChecks = [false, false, false],
+  } = analysis;
   const pc = summary.patternCounts || { K: 0, T: 0, P: 0, flaggedQuestions: 0 };
   const upgrades = summary.revisionUpgrades || { headline: '', tips: [] };
+  const band = summary.coachingBand || { id: 'cap_breaker', label: 'Grade 4–6 Cap-Breaker Playbook', summary: '' };
+  const strengths = Array.isArray(summary.strengths) ? summary.strengths : [];
+  const spagG = summary.spagGuidance || null;
 
   let targetNote = '';
   if (pupil.targetGrade && summary.indicativeGrade !== '—') {
@@ -2034,6 +3115,31 @@ function renderDashboardAndShelvesHTML(analysis) {
   const nextMsg = summary.nextGrade
     ? `${summary.marksToNextGrade} mark${summary.marksToNextGrade === 1 ? '' : 's'} unlocks Grade ${summary.nextGrade}`
     : 'Top Grade 9 band';
+
+  const deltaBadgeHtml = summary.mockDelta
+    ? `<div class="mrs-delta-pill ${summary.mockDelta.diff >= 0 ? 'is-up' : 'is-down'}">${
+        summary.mockDelta.diff >= 0 ? '+' : ''
+      }${summary.mockDelta.diff} mark${Math.abs(summary.mockDelta.diff) === 1 ? '' : 's'} vs ${esc(
+        summary.mockDelta.prevDate,
+      )} (${summary.mockDelta.prevScore}, Grade ${esc(summary.mockDelta.prevGrade)})</div>`
+    : '';
+
+  const strengthsHtml =
+    strengths.length > 0
+      ? `<div class="mrs-strengths-strip">
+          <div class="mrs-strengths-head"><i class="fa-solid fa-circle-check"></i> What You Already Banked</div>
+          <div class="mrs-strengths-pills">
+            ${strengths
+              .map(
+                (s) =>
+                  `<span class="mrs-strength-pill">${esc(s.paperShort)} &bull; ${esc(s.qLabel)} <strong>${esc(
+                    s.scoreLabel,
+                  )}</strong> (${s.pct}%)</span>`,
+              )
+              .join('')}
+          </div>
+        </div>`
+      : '';
 
   const paperBarsHtml = papers
     .map(
@@ -2057,9 +3163,14 @@ function renderDashboardAndShelvesHTML(analysis) {
           <div><span class="mrs-cat-tag mrs-cat-P">Timing</span> Pacing / time pressure: ${pc.P} question${pc.P === 1 ? '' : 's'}</div>
         </div>`;
 
+  const topicsTitle =
+    band.id === 'grade79' && summary.overallPct >= 88
+      ? 'Fine-Margin Content Checks'
+      : 'Top 3 Topics to &ldquo;Knowledge Up&rdquo;';
+
   const topicsHtml =
     topWeakTopics.length === 0
-      ? `<p style="margin:0;font-size:0.84rem;color:#64748b;">Enter marks on questions where you dropped marks (and pick the question or Key Topic) to build your direct Hub revision links.</p>`
+      ? `<p style="margin:0;font-size:0.84rem;color:#64748b;">Enter marks on questions where you dropped marks (and pick the Key Topic or type a 1-word clue) to build your direct Hub revision links.</p>`
       : topWeakTopics
           .map(
             (t, idx) => `
@@ -2100,10 +3211,24 @@ function renderDashboardAndShelvesHTML(analysis) {
           )
           .join('');
 
+  const spagHtml = spagG
+    ? `<div class="mrs-plan-item is-spag">
+        <div class="mrs-plan-item-head">
+          <span class="mrs-plan-item-name">SPaG Quick Gain &bull; ${esc(spagG.qLabel)}</span>
+          <span class="mrs-lost-pill">${spagG.spagScore}/${spagG.spagMax} SPaG</span>
+        </div>
+        <div style="font-size:0.8rem;color:#334155;line-height:1.4;">${esc(spagG.tip)}</div>
+      </div>`
+    : '';
+
   const skillsHtml =
-    topSkillFixes.length === 0
-      ? `<p style="margin:0;font-size:0.84rem;color:#64748b;">Once marks are entered, your 3 highest-gain question fixes and WAGOLL drills appear here.</p>`
-      : topSkillFixes
+    topSkillFixes.length === 0 && !spagG
+      ? `<p style="margin:0;font-size:0.84rem;color:#64748b;">${
+          band.id === 'grade79' && grade79Guidance.length > 0
+            ? 'Your core exam technique is already strong — use the Grade 7–9 Fine-Margin Targets below for final polish.'
+            : 'Once marks are entered, your 3 highest-gain question fixes and WAGOLL drills appear here.'
+        }</p>`
+      : `${topSkillFixes
           .map(
             (s, idx) => `
           <div class="mrs-plan-item is-skill">
@@ -2123,7 +3248,102 @@ function renderDashboardAndShelvesHTML(analysis) {
             </div>
           </div>`,
           )
-          .join('');
+          .join('')}${spagHtml}`;
+
+  const gp = greenPenFix.prompt;
+  const gpWordCount = String(greenPenFix.response || '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
+  const greenPenHtml = gp
+    ? `<div class="mrs-greenpen-card ${greenPenFix.completed ? 'is-done' : ''}">
+        <div class="mrs-card-head" style="margin-bottom:8px;">
+          <div>
+            <div class="mrs-greenpen-kicker"><i class="fa-solid fa-pen-nib"></i> 15-Minute Green-Pen Fix (Do This Now in Lesson)</div>
+            <h3 class="mrs-card-title" style="margin-top:3px;">${esc(gp.title)} <span class="mrs-lost-pill">-${gp.lostMarks} marks (${esc(gp.scoreLabel)})</span></h3>
+          </div>
+          ${
+            gp.practiceUrl
+              ? `<a class="mrs-plan-link" href="${esc(gp.practiceUrl)}" data-mrs-nav="${esc(
+                  gp.wagollAction || 'slot',
+                )}" data-unit-id="${esc(gp.unitId || '')}" data-slot-id="${esc(gp.slotId || '')}" data-spec-id="${esc(
+                  gp.specId || '',
+                )}" data-lesson-index="${
+                  typeof gp.lessonIndex === 'number' ? gp.lessonIndex : ''
+                }" data-question-num="${typeof gp.questionNum === 'number' ? gp.questionNum : ''}">
+                  <i class="fa-solid fa-star"></i> ${esc(gp.practiceLabel)}
+                </a>`
+              : ''
+          }
+        </div>
+        <p class="mrs-greenpen-instruction">${esc(gp.instruction)}</p>
+        <ul class="mrs-greenpen-checklist">
+          ${(gp.checklist || []).map((c) => `<li>${esc(c)}</li>`).join('')}
+        </ul>
+        <textarea class="mrs-greenpen-textarea" id="mrs-greenpen-input" rows="4" maxlength="1600"
+          placeholder="${esc(gp.placeholder)}">${esc(greenPenFix.response || '')}</textarea>
+        <div class="mrs-greenpen-footer">
+          <span class="mrs-greenpen-wc" id="mrs-greenpen-wc">${gpWordCount} word${gpWordCount === 1 ? '' : 's'}</span>
+          <button type="button" class="mrs-btn ${greenPenFix.completed ? 'mrs-btn-emerald' : 'mrs-btn-primary'}" id="mrs-greenpen-done-btn">
+            <i class="fa-solid ${greenPenFix.completed ? 'fa-circle-check' : 'fa-check'}"></i>
+            ${greenPenFix.completed ? 'Green-Pen Fix Completed ✓' : 'Mark Green-Pen Fix Done (+25 XP)'}
+          </button>
+        </div>
+      </div>`
+    : '';
+
+  const sessionsHtml =
+    revisionSessions.length > 0
+      ? `<div class="mrs-card">
+          <div class="mrs-card-head" style="margin-bottom:8px;">
+            <h3 class="mrs-card-title"><i class="fa-solid fa-calendar-check" style="color:#059669;"></i> Your Next 3 &times; 20-Minute Revision Sessions</h3>
+            <span style="font-size:0.75rem;color:#475569;font-weight:700;">Short, spaced bursts beat marathon cramming</span>
+          </div>
+          <div class="mrs-sessions-grid">
+            ${revisionSessions
+              .map((sess, i) => {
+                const isDone = Boolean(sessionChecks[i]);
+                return `
+                  <article class="mrs-session-card ${isDone ? 'is-done' : ''}">
+                    <div class="mrs-session-top">
+                      <span class="mrs-session-badge">${esc(sess.badge)}</span>
+                      <button type="button" class="mrs-session-check-btn ${isDone ? 'is-done' : ''}" data-mrs-session-check="${i}">
+                        ${isDone ? '✓ Done' : 'Mark Done'}
+                      </button>
+                    </div>
+                    <div class="mrs-session-title">${esc(sess.title)}</div>
+                    <div class="mrs-session-steps">${esc(sess.steps)}</div>
+                    ${
+                      sess.links?.length > 0
+                        ? `<div class="mrs-plan-links" style="margin-top:auto;padding-top:4px;">
+                            ${sess.links
+                              .map(
+                                (lnk) =>
+                                  `<a class="mrs-plan-link" href="${esc(lnk.url)}" data-mrs-nav="${esc(
+                                    lnk.action,
+                                  )}" data-unit-id="${esc(lnk.unitId || '')}" data-spec-id="${esc(
+                                    lnk.specId || '',
+                                  )}" data-slot-id="${esc(lnk.slotId || '')}" data-lesson-index="${
+                                    typeof lnk.lessonIndex === 'number' ? lnk.lessonIndex : ''
+                                  }" data-block-index="${
+                                    typeof lnk.blockIndex === 'number' ? lnk.blockIndex : ''
+                                  }" data-question-num="${
+                                    typeof lnk.questionNum === 'number' ? lnk.questionNum : ''
+                                  }">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> ${esc(lnk.label)}
+                                  </a>`,
+                              )
+                              .join('')}
+                          </div>`
+                        : ''
+                    }
+                  </article>`;
+              })
+              .join('')}
+          </div>
+        </div>`
+      : '';
 
   const grade79ShelfHtml =
     grade79Guidance.length > 0
@@ -2193,6 +3413,10 @@ function renderDashboardAndShelvesHTML(analysis) {
         <h3 class="mrs-card-title"><i class="fa-solid fa-chart-line" style="color:#2563eb;"></i> Live Mock Score &amp; Diagnosis</h3>
         <span style="font-size:0.75rem;color:#64748b;font-weight:700;">Indicative Edexcel 2025 boundaries (scaled if partial mock)</span>
       </div>
+      <div class="mrs-band-banner is-${esc(band.id)}">
+        <span class="mrs-band-pill">${esc(band.label)}</span>
+        <span class="mrs-band-summary">${esc(band.summary)}</span>
+      </div>
       <div class="mrs-dash-grid">
         <div class="mrs-stat-box">
           <div class="mrs-label">Total Mock Score (${summary.enteredQuestionsCount} of ${summary.totalQuestionsCount} questions entered)</div>
@@ -2201,6 +3425,7 @@ function renderDashboardAndShelvesHTML(analysis) {
             Indicative <strong>Grade ${esc(summary.indicativeGrade)}</strong> &bull; ${esc(nextMsg)}
             ${targetNote ? `<br/><span style="color:#0f172a;">${esc(targetNote)}</span>` : ''}
           </div>
+          ${deltaBadgeHtml}
           ${
             summary.enteredQuestionsCount > 0 && summary.enteredQuestionsCount < summary.totalQuestionsCount
               ? `<div class="mrs-progress-pill">In progress &mdash; keep entering remaining papers for full grade</div>`
@@ -2221,10 +3446,13 @@ function renderDashboardAndShelvesHTML(analysis) {
           ${paperBarsHtml}
         </div>
       </div>
+      ${strengthsHtml}
     `,
+    greenPenHtml,
+    sessionsHtml,
     shelvesHtml: `
       <div class="mrs-shelf">
-        <h3 class="mrs-shelf-title"><i class="fa-solid fa-book-open-reader" style="color:#2563eb;"></i> Top 3 Topics to &ldquo;Knowledge Up&rdquo;</h3>
+        <h3 class="mrs-shelf-title"><i class="fa-solid fa-book-open-reader" style="color:#2563eb;"></i> ${topicsTitle}</h3>
         ${topicsHtml}
       </div>
       <div class="mrs-shelf">
@@ -2251,7 +3479,7 @@ function buildQuestionBadgeSlotHTML(qDef, hasScore, lostMarks, total, rowMax, sh
   return '';
 }
 
-function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}) {
+function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}, selectedMockPaperObj = null, allSlotResponses = {}) {
   const rowMax = getRowMaxTotal(qDef);
   const hasScore = typeof resp.score === 'number' && !Number.isNaN(resp.score);
   const { total } = getRowEnteredTotal(qDef, resp);
@@ -2260,6 +3488,7 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}) {
   const isNearFull = hasScore && lostMarks > 0 && total >= rowMax * 0.75;
   const isPriority = hasScore && total < rowMax * 0.5;
   const showDiag = !isFullMarks || Boolean(resp.expanded) || (resp.reasons?.length || 0) > 0 || Boolean(resp.note);
+  const isZeroBlank = Boolean(resp.notAttempted && resp.score === 0);
 
   const ktChoices = getKeyTopicChoicesForQuestion(qDef, opt, specJson);
   let ktControlHtml = '';
@@ -2275,10 +3504,81 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}) {
         ${ktChoices
           .map(
             (k) =>
-              `<option value="${esc(k.id)}" ${resp.ktId === k.id ? 'selected' : ''}>${esc(k.title)}</option>`,
+              `<option value="${esc(k.id)}" ${resp.ktId === k.id ? 'selected' : ''}>${esc(k.plainLabel || k.title)}</option>`,
           )
           .join('')}
       </select>`;
+  }
+
+  const clueRowHtml =
+    qDef.ktMode !== 'none' && qDef.ktMode !== 'historic_env'
+      ? `<div class="mrs-clue-row">
+          <input class="mrs-clue-input" type="text" maxlength="80" data-mrs-clue="${esc(qDef.id)}"
+            value="${esc(resp.topicClue || '')}"
+            placeholder="Optional 1-word topic clue (e.g. Diem, Oslo, Gaza) to auto-match lesson…"
+            aria-label="Topic clue for ${esc(qDef.label)}" />
+          <span class="mrs-clue-status-slot" data-mrs-clue-status="${esc(qDef.id)}">${renderClueStatusHTML(
+            qDef,
+            resp,
+            opt,
+            specJson,
+            unitMockIndex,
+          )}</span>
+        </div>`
+      : '';
+
+  // Optional 3-option or 2-essay quick pills when a Hub Mock Paper preset is active
+  let presetChoicePillsHtml = '';
+  if (selectedMockPaperObj?.slots) {
+    if ((qDef.id === 'p2p_q3a' || qDef.id === 'p2p_q3b') && Array.isArray(selectedMockPaperObj.slots.p2p_q3_options)) {
+      const siblingId = qDef.id === 'p2p_q3a' ? 'p2p_q3b' : 'p2p_q3a';
+      const siblingPicked = allSlotResponses[siblingId]?.questionId || '';
+      const q3Opts = selectedMockPaperObj.slots.p2p_q3_options
+        .map((qid) => findQuestionInUnitIndex(unitMockIndex, qDef.slotGroup, qid))
+        .filter(Boolean);
+      if (q3Opts.length > 0) {
+        presetChoicePillsHtml = `
+          <div class="mrs-mock-choice-pills">
+            <span class="mrs-q-picker-label">Pick Q3 option you wrote:</span>
+            ${q3Opts
+              .map((oq) => {
+                const isActive = resp.questionId === oq.id;
+                const isTakenByOther = siblingPicked && siblingPicked === oq.id && !isActive;
+                const shortStem = oq.stem.length > 58 ? `${oq.stem.slice(0, 55)}…` : oq.stem;
+                return `<button type="button" class="mrs-mock-pill ${isActive ? 'is-active' : ''}" data-mrs-preset-q="${esc(
+                  qDef.id,
+                )}" data-qid="${esc(oq.id)}" ${isTakenByOther ? 'disabled title="Already chosen for your other Q3 slot"' : ''}>${esc(
+                  shortStem,
+                )}</button>`;
+              })
+              .join('')}
+          </div>`;
+      }
+    } else if ((qDef.id === 'p1_q56' || qDef.id === 'p2b_q34') && Array.isArray(selectedMockPaperObj.slots[qDef.id])) {
+      const essayOpts = selectedMockPaperObj.slots[qDef.id]
+        .map((qid, idx) => ({
+          obj: findQuestionInUnitIndex(unitMockIndex, qDef.slotGroup, qid),
+          choiceTag: qDef.choiceOptions?.[idx] || `Opt ${idx + 1}`,
+        }))
+        .filter((x) => x.obj);
+      if (essayOpts.length > 0) {
+        presetChoicePillsHtml = `
+          <div class="mrs-mock-choice-pills">
+            <span class="mrs-q-picker-label">Pick essay you answered:</span>
+            ${essayOpts
+              .map(({ obj, choiceTag }) => {
+                const isActive = resp.questionId === obj.id;
+                const shortStem = obj.stem.length > 62 ? `${obj.stem.slice(0, 59)}…` : obj.stem;
+                return `<button type="button" class="mrs-mock-pill ${isActive ? 'is-active' : ''}" data-mrs-preset-q="${esc(
+                  qDef.id,
+                )}" data-qid="${esc(obj.id)}" data-choice-sync="${esc(choiceTag)}"><strong>${esc(
+                  choiceTag,
+                )}:</strong> ${esc(shortStem)}</button>`;
+              })
+              .join('')}
+          </div>`;
+      }
+    }
   }
 
   const indexedQs = unitMockIndex?.questionsBySlot?.[qDef.slotGroup] || [];
@@ -2324,6 +3624,29 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}) {
       </div>`
     : '';
 
+  const showSpagReasons =
+    Boolean(qDef.spagMax) &&
+    ((typeof resp.spagScore === 'number' && resp.spagScore <= 2) || (resp.spagReasons?.length || 0) > 0);
+  const spagReasonsHtml = qDef.spagMax
+    ? `<div class="mrs-spag-panel" data-mrs-spag-panel="${esc(qDef.id)}" style="display:${
+        showSpagReasons ? 'flex' : 'none'
+      };">
+        <div class="mrs-spag-panel-head"><span class="mrs-cat-tag mrs-cat-S">SPaG</span> What cost you SPaG marks?</div>
+        <div class="mrs-reasons-grid">
+          ${SPAG_REASONS.map((sr) => {
+            const checked = Array.isArray(resp.spagReasons) && resp.spagReasons.includes(sr.id);
+            return `
+              <label class="mrs-reason-item is-spag-item ${checked ? 'is-checked' : ''}">
+                <input type="checkbox" data-mrs-spag-reason="${esc(qDef.id)}" value="${esc(sr.id)}" ${
+                  checked ? 'checked' : ''
+                } />
+                <span>${esc(sr.label)}</span>
+              </label>`;
+          }).join('')}
+        </div>
+      </div>`
+    : '';
+
   const reasonsHtml = qDef.reasons
     .map((r) => {
       const checked = Array.isArray(resp.reasons) && resp.reasons.includes(r.id);
@@ -2357,15 +3680,20 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}) {
             <span class="mrs-mark-max">/${qDef.maxMarks}</span>
           </div>
           ${spagHtml}
+          <button type="button" class="mrs-zero-btn ${isZeroBlank ? 'is-active' : ''}" data-mrs-zero-blank="${esc(
+            qDef.id,
+          )}" title="Mark as left blank (0 marks)">0 / Blank</button>
         </div>
 
-        <div>${ktControlHtml}</div>
+        <div>${ktControlHtml}${clueRowHtml}</div>
       </div>
 
+      ${presetChoicePillsHtml}
       ${questionPickerHtml}
 
       <div class="mrs-q-diag-body" style="display:${showDiag ? 'flex' : 'none'};">
         <div class="mrs-reasons-grid">${reasonsHtml}</div>
+        ${spagReasonsHtml}
         <input class="mrs-note-input" type="text" maxlength="240" data-mrs-note="${esc(qDef.id)}"
           value="${esc(resp.note || '')}" placeholder="Other / my own note (optional)…" />
       </div>
@@ -2380,18 +3708,22 @@ function renderActivePaperQuestionsHTML(st) {
   const specJson = specCache.get(opt.specFile) || null;
   const unitMockIndex = opt.unitId ? mockIndexCache.get(opt.unitId) || null : null;
   const qDefs = PAPER_QUESTIONS[slot] || [];
+  const selectedPreset = st.selectedMockPapers?.[slot] || '';
+  const mockPapers = unitMockIndex?.mockPapers || [];
+  const selectedMockPaperObj = selectedPreset ? mockPapers.find((m) => m.id === selectedPreset) || null : null;
+
   const rowsHtml = qDefs
-    .map((qDef) => renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, st.responses[qDef.id]))
+    .map((qDef) =>
+      renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, st.responses[qDef.id], selectedMockPaperObj, st.responses),
+    )
     .join('');
 
-  const mockPapers = unitMockIndex?.mockPapers || [];
-  const selectedPreset = st.selectedMockPapers?.[slot] || '';
   const presetBarHtml =
     mockPapers.length > 0
       ? `<div class="mrs-mock-preset-bar">
-          <label for="mrs-mock-preset-${esc(slot)}"><i class="fa-solid fa-wand-magic-sparkles" style="color:#2563eb;"></i> Quick-fill from Hub Mock Paper (optional):</label>
+          <label for="mrs-mock-preset-${esc(slot)}"><i class="fa-solid fa-wand-magic-sparkles" style="color:#2563eb;"></i> Sat a Hub Mock Paper? (optional quick-fill):</label>
           <select id="mrs-mock-preset-${esc(slot)}" data-mrs-mock-preset="${esc(slot)}">
-            <option value="">-- Choose mock paper sat to pre-fill all questions --</option>
+            <option value="">-- Optional: sat a Hub Mock Paper? Choose here to auto-fill --</option>
             ${mockPapers
               .map(
                 (mp) =>
@@ -2451,18 +3783,62 @@ function renderPaperTabsHTML(st, analysis) {
     .join('');
 }
 
+function renderReadinessBannerHTML(warnings = []) {
+  if (!Array.isArray(warnings) || warnings.length === 0) return '';
+  return `
+    <div class="mrs-readiness-banner" role="alert">
+      <div class="mrs-readiness-head">
+        <strong><i class="fa-solid fa-triangle-exclamation"></i> Quick Check Before You Download (${warnings.length} item${
+          warnings.length === 1 ? '' : 's'
+        })</strong>
+        <button type="button" class="mrs-btn mrs-btn-emerald" id="mrs-download-anyway-btn">
+          Download Anyway
+        </button>
+      </div>
+      <ul class="mrs-readiness-list">
+        ${warnings
+          .map(
+            (w) => `
+          <li>
+            <span>${esc(w.text)}</span>
+            ${
+              w.qId || w.focusId
+                ? `<button type="button" class="mrs-jump-fix-btn" data-mrs-jump-slot="${esc(
+                    w.paperSlot || '',
+                  )}" data-mrs-jump-q="${esc(w.qId || '')}" data-mrs-jump-el="${esc(w.focusId || '')}">Jump to fix</button>`
+                : ''
+            }
+          </li>`,
+          )
+          .join('')}
+      </ul>
+    </div>`;
+}
+
 function refreshLiveOutputsOnly(root, st) {
   const analysis = buildReviewAnalysisPayload(st, specCache, mockIndexCache);
   const tabsEl = root.querySelector('#mrs-paper-tabs');
   if (tabsEl) tabsEl.innerHTML = renderPaperTabsHTML(st, analysis);
 
   const dashEl = root.querySelector('#mrs-dashboard-mount');
+  const gpEl = root.querySelector('#mrs-greenpen-mount');
+  const sessEl = root.querySelector('#mrs-sessions-mount');
   const shelvesEl = root.querySelector('#mrs-shelves-mount');
   const extraShelvesEl = root.querySelector('#mrs-extra-shelves-mount');
-  const { dashboardHtml, shelvesHtml, extraShelvesHtml } = renderDashboardAndShelvesHTML(analysis);
+  const { dashboardHtml, greenPenHtml, sessionsHtml, shelvesHtml, extraShelvesHtml } =
+    renderDashboardAndShelvesHTML(analysis);
   if (dashEl) dashEl.innerHTML = dashboardHtml;
+  if (gpEl && (typeof document === 'undefined' || document.activeElement?.id !== 'mrs-greenpen-input')) {
+    gpEl.innerHTML = greenPenHtml;
+  }
+  if (sessEl) sessEl.innerHTML = sessionsHtml;
   if (shelvesEl) shelvesEl.innerHTML = shelvesHtml;
   if (extraShelvesEl) extraShelvesEl.innerHTML = extraShelvesHtml;
+
+  const readyEl = root.querySelector('#mrs-readiness-mount');
+  if (readyEl && readyEl.innerHTML.trim() !== '') {
+    readyEl.innerHTML = renderReadinessBannerHTML(analysis.readinessWarnings);
+  }
 }
 
 function showToast(root, msg) {
@@ -2560,15 +3936,64 @@ function syncQuestionCardLiveDOM(root, qDef) {
     badgeSlot.innerHTML = buildQuestionBadgeSlotHTML(qDef, hasScore, lostMarks, total, rowMax, showDiag);
   }
 
+  const zeroBtn = card.querySelector(`[data-mrs-zero-blank="${qId}"]`);
+  if (zeroBtn) {
+    zeroBtn.classList.toggle('is-active', Boolean(resp.notAttempted && resp.score === 0));
+  }
+
+  const spagPanel = card.querySelector(`[data-mrs-spag-panel="${qId}"]`);
+  if (spagPanel) {
+    const showSpag =
+      (typeof resp.spagScore === 'number' && resp.spagScore <= 2) || (resp.spagReasons?.length || 0) > 0;
+    spagPanel.style.display = showSpag ? 'flex' : 'none';
+  }
+
   const diag = card.querySelector('.mrs-q-diag-body');
   if (diag) {
     diag.style.display = showDiag ? 'flex' : 'none';
   }
 }
 
+function handleClueOrNoteTopicSync(root, qId) {
+  const qDef = (PAPER_QUESTIONS[activeTabPaper] || []).find((q) => q.id === qId);
+  if (!qDef || qDef.ktMode === 'none' || qDef.ktMode === 'historic_env') return;
+  const opt = OPTION_BY_CODE.get(activeState.selectedOptions[activeTabPaper]);
+  if (!opt) return;
+  const specJson = specCache.get(opt.specFile) || null;
+  const unitMockIndex = opt.unitId ? mockIndexCache.get(opt.unitId) || null : null;
+  const resp = activeState.responses[qId] || {};
+
+  const match = matchClueToTopicAndLessons(
+    resp.topicClue || '',
+    resp.note || '',
+    qDef,
+    opt,
+    specJson,
+    unitMockIndex,
+  );
+
+  if (match && !resp.ktId) {
+    activeState.responses[qId] = { ...resp, ktId: match.matchedKtId };
+    const ktDom = root.querySelector(`[data-mrs-kt="${qId}"]`);
+    if (ktDom) ktDom.value = match.matchedKtId;
+  }
+
+  const statusSlot = root.querySelector(`[data-mrs-clue-status="${qId}"]`);
+  if (statusSlot) {
+    statusSlot.innerHTML = renderClueStatusHTML(
+      qDef,
+      activeState.responses[qId] || {},
+      opt,
+      specJson,
+      unitMockIndex,
+    );
+  }
+}
+
 function renderFullStudio(root, st) {
   const analysis = buildReviewAnalysisPayload(st, specCache, mockIndexCache);
-  const { dashboardHtml, shelvesHtml, extraShelvesHtml } = renderDashboardAndShelvesHTML(analysis);
+  const { dashboardHtml, greenPenHtml, sessionsHtml, shelvesHtml, extraShelvesHtml } =
+    renderDashboardAndShelvesHTML(analysis);
 
   root.innerHTML = `
     <div class="mrs-wrap">
@@ -2622,7 +4047,7 @@ function renderFullStudio(root, st) {
             .join('')}
         </div>
 
-        <div class="mrs-habits-wrap">
+        <div class="mrs-habits-wrap" id="mrs-habits-anchor">
           <div class="mrs-label">How did you mostly revise for this mock? (Tap all that apply)</div>
           <div class="mrs-habits-chips">
             ${REVISION_HABITS.map((h) => {
@@ -2643,7 +4068,7 @@ function renderFullStudio(root, st) {
         <div class="mrs-setup-actions">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <button type="button" class="mrs-btn" id="mrs-copy-class-link">
-              <i class="fa-solid fa-link"></i> Copy Teacher Class Link
+              <i class="fa-solid fa-link"></i> Copy Class Setup Link
             </button>
             <span id="mrs-toast-slot"></span>
           </div>
@@ -2668,6 +4093,16 @@ function renderFullStudio(root, st) {
         ${dashboardHtml}
       </section>
 
+      <!-- Immediate 15-Minute Green-Pen Fix -->
+      <section id="mrs-greenpen-mount">
+        ${greenPenHtml}
+      </section>
+
+      <!-- Next 3 x 20-Minute Revision Sessions -->
+      <section id="mrs-sessions-mount">
+        ${sessionsHtml}
+      </section>
+
       <!-- Personalised Revision Plan Shelves -->
       <section class="mrs-shelves-grid" id="mrs-shelves-mount">
         ${shelvesHtml}
@@ -2677,6 +4112,9 @@ function renderFullStudio(root, st) {
       <section class="mrs-extra-shelves-grid" id="mrs-extra-shelves-mount">
         ${extraShelvesHtml}
       </section>
+
+      <!-- Readiness Check Banner -->
+      <div id="mrs-readiness-mount"></div>
 
       <!-- Bottom Export Bar -->
       <div class="mrs-export-bar">
@@ -2691,6 +4129,9 @@ function renderFullStudio(root, st) {
           <button type="button" class="mrs-btn" id="mrs-print-btn">
             <i class="fa-solid fa-print"></i> Print / Save PDF
           </button>
+          <button type="button" class="mrs-btn" id="mrs-save-snapshot-btn">
+            <i class="fa-solid fa-flag-checkered"></i> Save as Mock 1 &amp; Start New Mock
+          </button>
           <button type="button" class="mrs-btn" id="mrs-reset-btn">
             <i class="fa-solid fa-rotate-left"></i> Reset Scores
           </button>
@@ -2702,32 +4143,36 @@ function renderFullStudio(root, st) {
   bindStudioEvents(root);
 }
 
-function handleDocxDownload(root) {
+function handleDocxDownload(root, forceBypass = false) {
   const nameInput = root.querySelector('#mrs-pupil-name');
   const nameWarn = root.querySelector('#mrs-name-warn');
   const trimmedName = String(activeState.pupilName || '').trim();
+  const payload = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
+  const warnings = payload.readinessWarnings || [];
+  const readyMount = root.querySelector('#mrs-readiness-mount');
 
-  if (!trimmedName && !warnedMissingName) {
-    warnedMissingName = true;
-    if (nameInput) {
-      nameInput.classList.add('is-needs-attention');
-      nameInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      nameInput.focus();
+  if (!forceBypass && warnings.length > 0) {
+    if (readyMount) {
+      readyMount.innerHTML = renderReadinessBannerHTML(warnings);
+      readyMount.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
-    if (nameWarn) {
-      nameWarn.textContent =
-        'Add your First Name + Initial above first so your teacher knows whose file this is — or click Download again to continue anyway.';
-      nameWarn.style.display = 'block';
+    if (!trimmedName && !warnedMissingName) {
+      warnedMissingName = true;
+      if (nameInput) nameInput.classList.add('is-needs-attention');
+      if (nameWarn) {
+        nameWarn.textContent = 'Add your First Name + Initial above so your teacher knows whose file this is.';
+        nameWarn.style.display = 'block';
+      }
     }
-    showToast(root, 'Add your First Name + Initial first (or click Download again).');
+    showToast(root, `Check ${warnings.length} quick item${warnings.length === 1 ? '' : 's'} below — or click "Download Anyway".`);
     return;
   }
 
+  if (readyMount) readyMount.innerHTML = '';
   if (nameInput) nameInput.classList.remove('is-needs-attention');
   if (nameWarn) nameWarn.style.display = 'none';
 
   saveState();
-  const payload = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
   const blob = buildMockReviewDocxBlob(payload);
   const safeClass = (activeState.className || '')
     .replace(/[^a-z0-9]+/gi, '_')
@@ -2830,6 +4275,22 @@ function bindStudioEvents(root) {
     if (ktSel) {
       const qId = ktSel.getAttribute('data-mrs-kt');
       activeState.responses[qId] = { ...(activeState.responses[qId] || {}), ktId: ktSel.value };
+      handleClueOrNoteTopicSync(root, qId);
+      saveState();
+      refreshLiveOutputsOnly(root, activeState);
+      return;
+    }
+
+    const spagReasonCb = e.target.closest('[data-mrs-spag-reason]');
+    if (spagReasonCb) {
+      const qId = spagReasonCb.getAttribute('data-mrs-spag-reason');
+      const val = spagReasonCb.value;
+      const cur = activeState.responses[qId] || {};
+      const list = new Set(Array.isArray(cur.spagReasons) ? cur.spagReasons : []);
+      if (spagReasonCb.checked) list.add(val);
+      else list.delete(val);
+      activeState.responses[qId] = { ...cur, spagReasons: [...list] };
+      spagReasonCb.closest('.mrs-reason-item')?.classList.toggle('is-checked', spagReasonCb.checked);
       saveState();
       refreshLiveOutputsOnly(root, activeState);
       return;
@@ -2875,6 +4336,23 @@ function bindStudioEvents(root) {
       return;
     }
 
+    if (e.target.id === 'mrs-greenpen-input') {
+      activeState.greenPenFix = {
+        ...(activeState.greenPenFix || {}),
+        response: e.target.value,
+      };
+      saveState();
+      const wcEl = root.querySelector('#mrs-greenpen-wc');
+      if (wcEl) {
+        const wc = String(e.target.value || '')
+          .trim()
+          .split(/\s+/)
+          .filter(Boolean).length;
+        wcEl.textContent = `${wc} word${wc === 1 ? '' : 's'}`;
+      }
+      return;
+    }
+
     const scoreInp = e.target.closest('[data-mrs-score]');
     if (scoreInp) {
       const qId = scoreInp.getAttribute('data-mrs-score');
@@ -2888,7 +4366,12 @@ function bindStudioEvents(root) {
           scoreInp.value = String(val);
         }
       }
-      activeState.responses[qId] = { ...(activeState.responses[qId] || {}), score: val };
+      const cur = activeState.responses[qId] || {};
+      activeState.responses[qId] = {
+        ...cur,
+        score: val,
+        notAttempted: val === 0 ? Boolean(cur.notAttempted) : false,
+      };
       saveState();
       syncQuestionCardLiveDOM(root, qDef);
       refreshLiveOutputsOnly(root, activeState);
@@ -2916,11 +4399,23 @@ function bindStudioEvents(root) {
       return;
     }
 
+    const clueInp = e.target.closest('[data-mrs-clue]');
+    if (clueInp) {
+      const qId = clueInp.getAttribute('data-mrs-clue');
+      activeState.responses[qId] = { ...(activeState.responses[qId] || {}), topicClue: clueInp.value };
+      handleClueOrNoteTopicSync(root, qId);
+      saveState();
+      refreshLiveOutputsOnly(root, activeState);
+      return;
+    }
+
     const noteInp = e.target.closest('[data-mrs-note]');
     if (noteInp) {
       const qId = noteInp.getAttribute('data-mrs-note');
       activeState.responses[qId] = { ...(activeState.responses[qId] || {}), note: noteInp.value };
+      handleClueOrNoteTopicSync(root, qId);
       saveState();
+      refreshLiveOutputsOnly(root, activeState);
     }
   });
 
@@ -2930,15 +4425,20 @@ function bindStudioEvents(root) {
       const url = buildClassShareUrl(activeState);
       try {
         await navigator.clipboard.writeText(url);
-        showToast(root, 'Copied 1-click Class Link!');
+        showToast(root, 'Copied 1-click Class Setup Link!');
       } catch (_) {
-        window.prompt('Copy this 1-click Class Link:', url);
+        window.prompt('Copy this 1-click Class Setup Link:', url);
       }
       return;
     }
 
     if (e.target.closest('#mrs-download-docx-top') || e.target.closest('#mrs-download-docx-bottom')) {
-      handleDocxDownload(root);
+      handleDocxDownload(root, false);
+      return;
+    }
+
+    if (e.target.closest('#mrs-download-anyway-btn')) {
+      handleDocxDownload(root, true);
       return;
     }
 
@@ -2947,14 +4447,203 @@ function bindStudioEvents(root) {
       return;
     }
 
+    if (e.target.closest('#mrs-save-snapshot-btn')) {
+      const payload = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
+      if (payload.summary.enteredQuestionsCount === 0) {
+        showToast(root, 'Enter at least one question mark before saving a snapshot.');
+        return;
+      }
+      if (!window.confirm('Save your current mock total for comparison and clear scores to enter a new mock?')) {
+        return;
+      }
+      activeState.previousSnapshot = {
+        dateLabel: payload.dateLabel,
+        totalScore: payload.summary.totalScore,
+        totalMax: payload.summary.totalMax,
+        overallPct: payload.summary.overallPct,
+        indicativeGrade: payload.summary.indicativeGrade,
+      };
+      activeState.responses = {};
+      activeState.greenPenFix = { targetQId: '', response: '', completed: false };
+      activeState.sessionChecks = [false, false, false];
+      activeState.xpAwardedSession = '';
+      activeState.selectedMockPapers = { p1: '', p2b: '', p2p: '', p3: '' };
+      saveState();
+      renderFullStudio(root, activeState);
+      showToast(root, `Saved ${activeState.previousSnapshot.totalScore}/${activeState.previousSnapshot.totalMax} (Grade ${activeState.previousSnapshot.indicativeGrade}) for Mock 2 comparison.`);
+      return;
+    }
+
     if (e.target.closest('#mrs-reset-btn')) {
       if (!window.confirm('Clear all entered marks, ticked reasons, and notes?')) return;
       activeState.responses = {};
       activeState.revisionHabits = [];
       activeState.revisionHabitOther = '';
+      activeState.greenPenFix = { targetQId: '', response: '', completed: false };
+      activeState.sessionChecks = [false, false, false];
       activeState.selectedMockPapers = { p1: '', p2b: '', p2p: '', p3: '' };
       saveState();
       renderFullStudio(root, activeState);
+      return;
+    }
+
+    const zeroBtn = e.target.closest('[data-mrs-zero-blank]');
+    if (zeroBtn) {
+      const qId = zeroBtn.getAttribute('data-mrs-zero-blank');
+      const qDef = (PAPER_QUESTIONS[activeTabPaper] || []).find((q) => q.id === qId);
+      if (!qDef) return;
+      const cur = activeState.responses[qId] || {};
+      const togglingOff = Boolean(cur.notAttempted && cur.score === 0);
+      const reasons = new Set(Array.isArray(cur.reasons) ? cur.reasons : []);
+
+      if (togglingOff) {
+        if (qDef.blankReasonId) reasons.delete(qDef.blankReasonId);
+        activeState.responses[qId] = {
+          ...cur,
+          score: null,
+          ...(qDef.spagMax ? { spagScore: null } : {}),
+          notAttempted: false,
+          reasons: [...reasons],
+        };
+      } else {
+        if (qDef.blankReasonId) reasons.add(qDef.blankReasonId);
+        activeState.responses[qId] = {
+          ...cur,
+          score: 0,
+          ...(qDef.spagMax ? { spagScore: 0 } : {}),
+          notAttempted: true,
+          reasons: [...reasons],
+        };
+      }
+
+      const card = root.querySelector(`[data-mrs-qcard="${qId}"]`);
+      if (card) {
+        const sInp = card.querySelector(`[data-mrs-score="${qId}"]`);
+        if (sInp) sInp.value = togglingOff ? '' : '0';
+        const spInp = card.querySelector(`[data-mrs-spag="${qId}"]`);
+        if (spInp) spInp.value = togglingOff ? '' : '0';
+        if (qDef.blankReasonId) {
+          const cb = card.querySelector(`[data-mrs-reason="${qId}"][value="${qDef.blankReasonId}"]`);
+          if (cb) {
+            cb.checked = !togglingOff;
+            cb.closest('.mrs-reason-item')?.classList.toggle('is-checked', !togglingOff);
+          }
+        }
+      }
+      saveState();
+      syncQuestionCardLiveDOM(root, qDef);
+      refreshLiveOutputsOnly(root, activeState);
+      return;
+    }
+
+    const applyKtBtn = e.target.closest('[data-mrs-apply-kt]');
+    if (applyKtBtn) {
+      const qId = applyKtBtn.getAttribute('data-mrs-apply-kt');
+      const nextKt = applyKtBtn.getAttribute('data-kt-val') || '';
+      if (qId && nextKt) {
+        activeState.responses[qId] = { ...(activeState.responses[qId] || {}), ktId: nextKt };
+        const ktDom = root.querySelector(`[data-mrs-kt="${qId}"]`);
+        if (ktDom) ktDom.value = nextKt;
+        handleClueOrNoteTopicSync(root, qId);
+        saveState();
+        refreshLiveOutputsOnly(root, activeState);
+      }
+      return;
+    }
+
+    const presetQBtn = e.target.closest('[data-mrs-preset-q]');
+    if (presetQBtn) {
+      const qId = presetQBtn.getAttribute('data-mrs-preset-q');
+      const targetQId = presetQBtn.getAttribute('data-qid') || '';
+      const choiceSync = presetQBtn.getAttribute('data-choice-sync') || '';
+      const qDef = (PAPER_QUESTIONS[activeTabPaper] || []).find((q) => q.id === qId);
+      const opt = OPTION_BY_CODE.get(activeState.selectedOptions[activeTabPaper]);
+      const unitMockIndex = opt?.unitId ? mockIndexCache.get(opt.unitId) || null : null;
+      const qObj = findQuestionInUnitIndex(unitMockIndex, qDef?.slotGroup, targetQId);
+      const cur = activeState.responses[qId] || {};
+      activeState.responses[qId] = {
+        ...cur,
+        questionId: targetQId,
+        ...(choiceSync ? { choice: choiceSync } : {}),
+        ...(qDef && qDef.ktMode !== 'none' && qDef.ktMode !== 'historic_env' && qObj?.ktId ? { ktId: qObj.ktId } : {}),
+      };
+      saveState();
+      const qMount = root.querySelector('#mrs-questions-mount');
+      if (qMount) qMount.innerHTML = renderActivePaperQuestionsHTML(activeState);
+      refreshLiveOutputsOnly(root, activeState);
+      return;
+    }
+
+    if (e.target.closest('#mrs-greenpen-done-btn')) {
+      const payload = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
+      const nextDone = !Boolean(activeState.greenPenFix?.completed);
+      activeState.greenPenFix = {
+        ...(activeState.greenPenFix || {}),
+        targetQId: payload.greenPenFix?.prompt?.targetQId || activeState.greenPenFix?.targetQId || '',
+        completed: nextDone,
+      };
+      if (nextDone && typeof window !== 'undefined' && !activeState.xpAwardedSession) {
+        const todayIso = new Date().toISOString().slice(0, 10);
+        activeState.xpAwardedSession = todayIso;
+        try {
+          const { awardXp } = await import('./mobile_gamification.js');
+          const primaryOpt = ['p1', 'p2b', 'p2p', 'p3']
+            .filter((s) => activeState.satPapers[s])
+            .map((s) => OPTION_BY_CODE.get(activeState.selectedOptions[s]))
+            .find((o) => o?.unitId);
+          awardXp({
+            amount: 25,
+            source: 'mock_review_greenpen',
+            unitId: primaryOpt?.unitId || 'gcse',
+          });
+        } catch (_) {}
+        showToast(root, 'Green-Pen Fix completed! +25 Study XP awarded.');
+      }
+      saveState();
+      const gpEl = root.querySelector('#mrs-greenpen-mount');
+      if (gpEl) {
+        const refreshed = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
+        gpEl.innerHTML = renderDashboardAndShelvesHTML(refreshed).greenPenHtml;
+      }
+      return;
+    }
+
+    const sessBtn = e.target.closest('[data-mrs-session-check]');
+    if (sessBtn) {
+      const idx = Number(sessBtn.getAttribute('data-mrs-session-check'));
+      if (!Number.isNaN(idx) && idx >= 0 && idx < 3) {
+        const nextChecks = Array.isArray(activeState.sessionChecks) ? [...activeState.sessionChecks] : [false, false, false];
+        nextChecks[idx] = !nextChecks[idx];
+        activeState.sessionChecks = nextChecks;
+        saveState();
+        refreshLiveOutputsOnly(root, activeState);
+      }
+      return;
+    }
+
+    const jumpBtn = e.target.closest('[data-mrs-jump-slot], [data-mrs-jump-el]');
+    if (jumpBtn) {
+      const targetSlot = jumpBtn.getAttribute('data-mrs-jump-slot');
+      const targetQId = jumpBtn.getAttribute('data-mrs-jump-q');
+      const targetElId = jumpBtn.getAttribute('data-mrs-jump-el');
+      if (targetSlot && targetSlot !== activeTabPaper) {
+        activeTabPaper = targetSlot;
+        const qMount = root.querySelector('#mrs-questions-mount');
+        if (qMount) qMount.innerHTML = renderActivePaperQuestionsHTML(activeState);
+        const analysis = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
+        const tabsEl = root.querySelector('#mrs-paper-tabs');
+        if (tabsEl) tabsEl.innerHTML = renderPaperTabsHTML(activeState, analysis);
+      }
+      const targetNode = targetQId
+        ? root.querySelector(`[data-mrs-qcard="${targetQId}"]`)
+        : targetElId
+          ? root.querySelector(`#${targetElId}`)
+          : null;
+      if (targetNode) {
+        targetNode.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const focusTarget = targetNode.querySelector('input, select') || targetNode;
+        if (typeof focusTarget.focus === 'function') focusTarget.focus({ preventScroll: true });
+      }
       return;
     }
 

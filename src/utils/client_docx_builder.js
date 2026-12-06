@@ -223,6 +223,12 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   const topSkills = Array.isArray(reviewPayload.topSkillFixes) ? reviewPayload.topSkillFixes : [];
   const grade79Guidance = Array.isArray(reviewPayload.grade79Guidance) ? reviewPayload.grade79Guidance : [];
   const revisionUpgrades = summary.revisionUpgrades || { headline: '', tips: [] };
+  const coachingBand = summary.coachingBand || null;
+  const strengths = Array.isArray(summary.strengths) ? summary.strengths : [];
+  const spagGuidance = summary.spagGuidance || null;
+  const greenPenFix = reviewPayload.greenPenFix || {};
+  const revisionSessions = Array.isArray(reviewPayload.revisionSessions) ? reviewPayload.revisionSessions : [];
+  const sessionChecks = Array.isArray(reviewPayload.sessionChecks) ? reviewPayload.sessionChecks : [false, false, false];
 
   const hyperlinks = [];
   const registerLink = (url) => {
@@ -316,7 +322,11 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
     `<w:tr>${wCell(
       wPara(
         wRun('How I Revised: ', { bold: true, sizeHalfPts: 18, color: '475569' }) +
-          wRun(habitsText, { sizeHalfPts: 18 }),
+          wRun(habitsText, { sizeHalfPts: 18 }) +
+          (coachingBand?.label
+            ? wRun('   •   Coaching Band: ', { bold: true, sizeHalfPts: 18, color: '475569' }) +
+              wRun(coachingBand.label, { bold: true, sizeHalfPts: 18, color: '1E3A8A' })
+            : ''),
         { spaceAfter: 0 },
       ),
       10460,
@@ -419,6 +429,31 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
 
   bodyParts.push(wTable([6260, 2100, 2100], summaryHeader + paperRows + summaryFooterRow));
 
+  if (summary.mockDelta) {
+    const sign = summary.mockDelta.diff >= 0 ? '+' : '';
+    bodyParts.push(
+      wPara(
+        wRun('Mock Progress: ', { bold: true, sizeHalfPts: 18, color: '1E3A8A' }) +
+          wRun(
+            `${sign}${summary.mockDelta.diff} mark${Math.abs(summary.mockDelta.diff) === 1 ? '' : 's'} compared with ${summary.mockDelta.prevDate} (${summary.mockDelta.prevScore}, Grade ${summary.mockDelta.prevGrade})`,
+            { bold: true, sizeHalfPts: 18, color: '0F172A' },
+          ),
+        { spaceBefore: 60, spaceAfter: 30, shading: 'EFF6FF' },
+      ),
+    );
+  }
+
+  if (strengths.length > 0) {
+    const strText = strengths.map((s) => `${s.paperShort} ${s.qLabel}: ${s.scoreLabel} (${s.pct}%)`).join('   •   ');
+    bodyParts.push(
+      wPara(
+        wRun('What You Already Banked: ', { bold: true, sizeHalfPts: 18, color: '166534' }) +
+          wRun(strText, { bold: true, sizeHalfPts: 18, color: '0F172A' }),
+        { spaceBefore: 60, spaceAfter: 40, shading: 'F0FDF4' },
+      ),
+    );
+  }
+
   const pc = summary.patternCounts || { K: 0, T: 0, P: 0, flaggedQuestions: 0 };
   if (pc.flaggedQuestions > 0) {
     const qWord = (n) => `${n} question${n === 1 ? '' : 's'}`;
@@ -433,15 +468,125 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
             `Topic Facts: ${qWord(pc.K)}   •   How You Answered: ${qWord(pc.T)}   •   Timing & Pacing: ${qWord(pc.P)}`,
             { bold: true, sizeHalfPts: 18, color: '0F172A' },
           ),
-        { spaceBefore: 70, spaceAfter: 70, shading: 'F8FAFC' },
+        { spaceBefore: 50, spaceAfter: 60, shading: 'F8FAFC' },
       ),
     );
+  }
+
+  // Section 2: Immediate 15-Minute Green-Pen Fix
+  if (greenPenFix.prompt) {
+    const gp = greenPenFix.prompt;
+    bodyParts.push(
+      wPara(
+        wRun('2. IMMEDIATE 15-MINUTE GREEN-PEN FIX', {
+          bold: true,
+          sizeHalfPts: 21,
+          color: '065F46',
+        }),
+        { spaceBefore: 100, spaceAfter: 45, bottomBorder: 'A7F3D0', keepNext: true },
+      ),
+    );
+    const gpLinkXml = gp.practiceUrl
+      ? wRun('  →  ', { sizeHalfPts: 17, color: '475569' }) +
+        wHyperlink(gp.practiceLabel || 'Open Model Answer / Trainer', gp.practiceUrl, 17)
+      : '';
+    const gpRespTrimmed = String(greenPenFix.response || '').trim();
+    const gpStatusText = greenPenFix.completed ? ' [Completed ✓]' : '';
+    const gpInner = [
+      wPara(
+        wRun(`${gp.title} (${gp.scoreLabel})${gpStatusText}`, { bold: true, sizeHalfPts: 18, color: '065F46' }) +
+          gpLinkXml,
+        { spaceAfter: 30 },
+      ),
+      wPara(wRun(gp.instruction, { sizeHalfPts: 18, color: '0F172A' }), { spaceAfter: 40 }),
+      gpRespTrimmed
+        ? wPara(
+            wRun('My Green-Pen Rewrite: ', { bold: true, sizeHalfPts: 18, color: '065F46' }) +
+              wRun(gpRespTrimmed, { sizeHalfPts: 18, color: '1E293B' }),
+            { spaceAfter: 0 },
+          )
+        : wPara(
+            wRun(
+              'My Green-Pen Rewrite: ____________________________________________________________________________\n___________________________________________________________________________________________________',
+              { italic: true, sizeHalfPts: 17, color: '64748B' },
+            ),
+            { spaceAfter: 0 },
+          ),
+    ].join('');
+    bodyParts.push(
+      wTable(
+        [10460],
+        `<w:tr>${wCell(gpInner, 10460, { shading: 'ECFDF5', padTop: 80, padBottom: 80 })}</w:tr>`,
+        { borderColor: '6EE7B7', borderSize: 6 },
+      ),
+    );
+  }
+
+  // Section 3: Next 3 x 20-Minute Revision Sessions
+  if (revisionSessions.length > 0) {
+    bodyParts.push(
+      wPara(
+        wRun('3. YOUR NEXT 3 × 20-MINUTE REVISION SESSIONS', {
+          bold: true,
+          sizeHalfPts: 21,
+          color: '1E3A8A',
+        }),
+        { spaceBefore: 110, spaceAfter: 45, bottomBorder: 'CBD5E1', keepNext: true },
+      ),
+    );
+    const sessHeader = `<w:tr>${wCell(
+      wPara(wRun('Session', { bold: true, sizeHalfPts: 17, color: 'FFFFFF' }), { spaceAfter: 0 }),
+      2100,
+      { shading: '1E293B' },
+    )}${wCell(
+      wPara(wRun('Focus & 20-Minute Plan', { bold: true, sizeHalfPts: 17, color: 'FFFFFF' }), { spaceAfter: 0 }),
+      5460,
+      { shading: '1E293B' },
+    )}${wCell(
+      wPara(wRun('Direct Hub Links', { bold: true, sizeHalfPts: 17, color: 'FFFFFF' }), { spaceAfter: 0 }),
+      2900,
+      { shading: '1E293B' },
+    )}</w:tr>`;
+
+    const sessRows = revisionSessions
+      .map((sess, i) => {
+        const bg = i % 2 === 0 ? 'FFFFFF' : 'F8FAFC';
+        const isDone = Boolean(sessionChecks[i]);
+        const linkRuns = (sess.links || [])
+          .map((lnk) => wHyperlink(lnk.label, lnk.url, 16))
+          .join(wRun('  |  ', { sizeHalfPts: 16, color: '94A3B8' }));
+        return `<w:tr>${wCell(
+          wPara(
+            wRun(`${isDone ? '[✓] ' : '[ ] '}${sess.badge}`, {
+              bold: true,
+              sizeHalfPts: 17,
+              color: isDone ? '166534' : '0F172A',
+            }),
+            { spaceAfter: 0 },
+          ),
+          2100,
+          { shading: bg },
+        )}${wCell(
+          wPara(wRun(sess.title, { bold: true, sizeHalfPts: 17, color: '0F172A' }), { spaceAfter: 25 }) +
+            wPara(wRun(sess.steps, { sizeHalfPts: 17, color: '334155' }), { spaceAfter: 0 }),
+          5460,
+          { shading: bg },
+        )}${wCell(
+          wPara(linkRuns || wRun('Use links below', { italic: true, sizeHalfPts: 16, color: '64748B' }), {
+            spaceAfter: 0,
+          }),
+          2900,
+          { shading: bg },
+        )}</w:tr>`;
+      })
+      .join('');
+    bodyParts.push(wTable([2100, 5460, 2900], sessHeader + sessRows));
   }
 
   // Personalised Revision Plan (Real clickable hyperlinks)
   bodyParts.push(
     wPara(
-      wRun('2. YOUR PERSONALISED REVISION PLAN (CLICKABLE HUB LINKS)', {
+      wRun('4. TARGETED TOPICS, EXAM CRAFT & REVISION HABITS (CLICKABLE HUB LINKS)', {
         bold: true,
         sizeHalfPts: 21,
         color: '1E3A8A',
@@ -517,6 +662,18 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
         );
       });
     }
+    if (spagGuidance) {
+      bodyParts.push(
+        wPara(
+          wRun(`SPaG Quick Gain (${spagGuidance.qLabel}): `, {
+            bold: true,
+            sizeHalfPts: 18,
+            color: '5B21B6',
+          }) + wRun(spagGuidance.tip, { sizeHalfPts: 18, color: '334155' }),
+          { spaceBefore: 25, spaceAfter: 40 },
+        ),
+      );
+    }
   }
 
   if (grade79Guidance.length > 0) {
@@ -590,7 +747,7 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   // Question-by-Question Breakdown per paper
   bodyParts.push(
     wPara(
-      wRun('3. QUESTION-BY-QUESTION BREAKDOWN', {
+      wRun('5. QUESTION-BY-QUESTION BREAKDOWN', {
         bold: true,
         sizeHalfPts: 21,
         color: '1E3A8A',
@@ -640,10 +797,16 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
         const catNames = { K: 'Facts', T: 'Answer Craft', P: 'Timing' };
         const reasonTexts = (q.selectedReasons || []).map((r) => `[${catNames[r.cat] || r.cat}] ${r.label}`);
         const noteText = q.note ? `Note: ${q.note}` : '';
+        const clueText = q.topicClue ? `Topic clue: ${q.topicClue}` : '';
         const diagParagraphs = [
           reasonTexts.length > 0
             ? wPara(wRun(reasonTexts.join(' • '), { sizeHalfPts: 17, color: '1E293B' }), {
-                spaceAfter: noteText ? 30 : 0,
+                spaceAfter: noteText || clueText ? 30 : 0,
+              })
+            : '',
+          clueText
+            ? wPara(wRun(clueText, { sizeHalfPts: 16, color: '1E40AF' }), {
+                spaceAfter: noteText ? 25 : 0,
               })
             : '',
           noteText
@@ -658,11 +821,13 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
           diagParagraphs ||
           wPara(
             wRun(
-              q.entered && q.lostMarks === 0
-                ? 'Full marks (100%)'
-                : q.entered
-                  ? 'No reason ticked'
-                  : 'Score not entered',
+              q.notAttempted
+                ? 'Left blank (0)'
+                : q.entered && q.lostMarks === 0
+                  ? 'Full marks (100%)'
+                  : q.entered
+                    ? 'No reason ticked'
+                    : 'Score not entered',
               {
                 italic: true,
                 sizeHalfPts: 17,
@@ -672,8 +837,9 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
             { spaceAfter: 0 },
           );
 
-        const markDisplay =
-          typeof q.spagScore === 'number'
+        const markDisplay = q.notAttempted
+          ? `0/${q.maxMarks} (Blank)`
+          : typeof q.spagScore === 'number'
             ? `${q.score}/${q.maxMarks} (+${q.spagScore}/${q.spagMax} SPaG)`
             : `${q.score}/${q.maxMarks}`;
 

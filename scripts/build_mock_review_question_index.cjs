@@ -27,13 +27,16 @@ const LEGACY_MONOLITH = path.join(ROOT, 'public', 'data', 'mock_review_question_
 const UNIT_META = [
   { unitId: 'crime_punishment', slot: 'p1', code: '10', specFile: 'paper1_10_crime_punishment.json', isThematic: true },
   { unitId: 'edexcel_medicine', slot: 'p1', code: '11', specFile: 'paper1_11_medicine_britain.json', isThematic: true },
+  { unitId: 'warfare_british_society', slot: 'p1', code: '12', specFile: 'paper1_12_warfare_british_society.json', isThematic: true },
   { unitId: 'migrants_britain', slot: 'p1', code: '13', specFile: 'paper1_13_migrants_britain.json', isThematic: true },
   { unitId: 'anglo_saxon_norman', slot: 'p2b', code: 'B1', specFile: 'paper2_b1_anglo_saxon_norman.json', isThematic: false },
+  { unitId: 'richard_and_john', slot: 'p2b', code: 'B2', specFile: 'paper2_b2_richard_and_john.json', isThematic: false },
   { unitId: 'henry_viii_ministers', slot: 'p2b', code: 'B3', specFile: 'paper2_b3_henry_viii_ministers.json', isThematic: false },
   { unitId: 'eee', slot: 'p2b', code: 'B4', specFile: 'paper2_b4_early_elizabethan_england.json', isThematic: false },
   { unitId: 'american_west', slot: 'p2p', code: 'P3', specFile: 'paper2_p3_american_west.json', isThematic: false },
   { unitId: 'gcse_cold_war', slot: 'p2p', code: 'P4', specFile: 'paper2_p4_superpower_cold_war.json', isThematic: false },
   { unitId: 'cme_new', slot: 'p2p', code: 'P5', specFile: 'paper2_p5_middle_east.json', isThematic: false },
+  { unitId: 'russia_soviet_union', slot: 'p3', code: '30', specFile: 'paper3_30_russia_soviet_union.json', isThematic: false },
   { unitId: 'weimar_nazi_germany', slot: 'p3', code: '31', specFile: 'paper3_31_weimar_nazi_germany.json', isThematic: false },
   { unitId: 'usa', slot: 'p3', code: '33', specFile: 'paper3_33_usa_conflict_home_abroad.json', isThematic: false },
 ];
@@ -134,6 +137,80 @@ function extractProperPhrases(text) {
     }
   }
   return [...new Set(phrases)];
+}
+
+const SHORT_HISTORICAL_TOKENS = new Set([
+  'mlk', 'plo', 'un', 'usa', 'ss', 'sa', 'nhs', 'tet', 'jfk', 'lbj',
+  'ww1', 'ww2', 'kpd', 'spd', 'dap', 'idf', 'raf', 'dna', 'gdp', 'nato', 'nep',
+]);
+
+function buildLessonCatalog(lessons, unitMeta, specJson) {
+  const catalog = [];
+  lessons.forEach((lesson, idx) => {
+    if (unitMeta.unitId === 'cme_new' && (idx === 0 || lesson.id === 'lesson_0' || /KT\s*1\.0\b/i.test(lesson.title || ''))) {
+      return;
+    }
+    const meta = getLessonCodeAndCleanTitle(lesson, idx);
+    const ktId = resolveLessonKtId(lesson, unitMeta, specJson);
+    const blockTitles = (lesson.narrative_blocks || []).map((b) => stripHtml(b.title || '')).filter(Boolean);
+    const stageTitles = (lesson.workbook_stages || []).map((s) => stripHtml(s.title || '')).filter(Boolean);
+    const vocabTerms = (lesson.vocab || []).map((v) => stripHtml(v.term || '')).filter(Boolean);
+    const keyIndivs = (lesson.key_individuals || lesson.key_figures || []).map((k) => stripHtml(k.name || '')).filter(Boolean);
+
+    const priorityText = [
+      meta.cleanTitle,
+      ...blockTitles,
+      ...stageTitles,
+      ...vocabTerms,
+      ...keyIndivs,
+    ].join(' ');
+
+    const bodyText = (lesson.narrative_blocks || []).map((b) => stripHtml(b.text || '')).join(' ');
+    const properPhrases = extractProperPhrases(`${priorityText} ${bodyText}`);
+
+    const rawClean = `${priorityText} ${bodyText}`
+      .toLowerCase()
+      .replace(/[‘’'“”"]/g, '')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+
+    const rawTokens = rawClean ? rawClean.split(/\s+/) : [];
+    const freq = new Map();
+    for (const t of rawTokens) {
+      if ((t.length >= 3 && !STOPWORDS.has(t)) || SHORT_HISTORICAL_TOKENS.has(t)) {
+        freq.set(t, (freq.get(t) || 0) + 1);
+      }
+    }
+
+    const priorityTokens = [
+      ...new Set(
+        priorityText
+          .toLowerCase()
+          .replace(/[‘’'“”"]/g, '')
+          .replace(/[^a-z0-9]+/g, ' ')
+          .trim()
+          .split(/\s+/)
+          .filter((t) => (t.length >= 3 && !STOPWORDS.has(t)) || SHORT_HISTORICAL_TOKENS.has(t)),
+      ),
+    ];
+
+    const bodyTopTokens = [...freq.entries()]
+      .filter(([t]) => !priorityTokens.includes(t))
+      .sort((a, b) => b[1] - a[1])
+      .map(([t]) => t);
+
+    const mergedKeywords = [...new Set([...properPhrases.slice(0, 10), ...priorityTokens, ...bodyTopTokens])].slice(0, 32);
+
+    catalog.push({
+      lessonIndex: idx,
+      lessonId: lesson.id || `lesson_${idx + 1}`,
+      lessonCode: meta.code,
+      cleanTitle: meta.cleanTitle,
+      ktId,
+      keywords: mergedKeywords,
+    });
+  });
+  return catalog;
 }
 
 function getLessonCodeAndCleanTitle(lesson, idx) {
@@ -813,10 +890,13 @@ async function main() {
       };
     });
 
+    const lessonCatalog = buildLessonCatalog(lessons, unitMeta, specJson);
+
     indexOut.units[unitId] = {
       unitId,
       slot,
       mockPapers,
+      lessonCatalog,
       questionsBySlot,
     };
   }

@@ -1170,6 +1170,7 @@ function selectivePublicCopyPlugin() {
           if (!keepAudio && childRel === 'audio') continue;
           if (!keepVideo && childRel === 'video') continue;
           if (childRel === 'database.json') continue;
+          if (childRel === 'pdfs/master_provenance_copyright_register.pdf') continue;
           const sPath = path.join(src, entry.name);
           const dPath = path.join(dst, entry.name);
           if (entry.isDirectory()) {
@@ -1440,7 +1441,7 @@ export default defineConfig({
             },
             {
               name: 'lesson-modes',
-              test: /src[\\/]engine[\\/](ancient_lesson_renderer|laptop_mode)\.js/,
+              test: /src[\\/]engine[\\/](ancient_lesson_renderer|laptop_mode|writing_workspace)\.js/,
               priority: 42,
             },
             {

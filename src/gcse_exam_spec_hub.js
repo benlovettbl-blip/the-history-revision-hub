@@ -2013,7 +2013,25 @@ export async function renderGcseExamSpecHub(rawUnitId, options = {}) {
   closeSpecOverlays();
   stopExamTrainerAudioAndTimers();
 
-  const unitId = resolveGcseExamUnitId(rawUnitId || state.selectedUnitId || window.currentUnitId);
+  const urlParams =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+  const urlTab = (urlParams?.get('tab') || '').toLowerCase();
+  const urlView = (urlParams?.get('view') || '').toLowerCase();
+  const urlSlot = urlParams?.get('slot') || '';
+  const hasUrlEq = Boolean(urlParams?.get('eq') || options.questionNum || typeof options.lessonIndex === 'number');
+
+  const wantsReviewTab =
+    options.initialTab === 'review' ||
+    urlTab === 'review' ||
+    urlTab === 'mock-review' ||
+    urlView === 'mock-review' ||
+    urlView === 'mock_review' ||
+    urlView === 'mock-feedback';
+
+  let unitId = resolveGcseExamUnitId(rawUnitId || state.selectedUnitId || window.currentUnitId);
+  if (wantsReviewTab && getCourseBoardKey(unitId) !== 'edexcel') {
+    unitId = getPinnedGcseCourseIds().find((id) => getCourseBoardKey(id) === 'edexcel') || 'cme_new';
+  }
   const switchedUnit = hubState.unitId !== unitId;
   hubState.unitId = unitId;
   state.selectedUnitId = unitId;
@@ -2025,13 +2043,6 @@ export async function renderGcseExamSpecHub(rawUnitId, options = {}) {
     hubState.activeSlotId = null;
     hubState.weakFocusMode = false;
   }
-
-  const urlParams =
-    typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
-  const urlTab = (urlParams?.get('tab') || '').toLowerCase();
-  const urlView = (urlParams?.get('view') || '').toLowerCase();
-  const urlSlot = urlParams?.get('slot') || '';
-  const hasUrlEq = Boolean(urlParams?.get('eq') || options.questionNum || typeof options.lessonIndex === 'number');
 
   // Resolve initial tab:
   // 1. Explicit option or URL param (?tab=spec | ?tab=mocks | ?tab=review | ?view=mock-review)

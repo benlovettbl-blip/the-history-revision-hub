@@ -215,6 +215,9 @@ function run() {
     'TopWeakTopics',
     'TopTraps',
     'Notes',
+    'CoachingBand',
+    'GreenPenCompleted',
+    'GreenPenResponse',
   ];
   csvRows.push(headers.map(csvCell).join(','));
 
@@ -283,6 +286,8 @@ function run() {
     const topWeakStr = (d.topWeakTopics || [])
       .map((t) => `${t.keyTopicTitle} (-${t.lostMarks})`)
       .join(' | ');
+    const gp = d.greenPenFix || {};
+    const bandLabel = sum.coachingBand?.badge || sum.coachingBand?.id || '';
 
     csvRows.push(
       [
@@ -305,6 +310,9 @@ function run() {
         topWeakStr,
         pupilTraps.slice(0, 6).join(' | '),
         allNotes.join(' | '),
+        bandLabel,
+        gp.completed ? 'Yes' : 'No',
+        String(gp.response || '').replace(/\s+/g, ' ').trim(),
       ]
         .map(csvCell)
         .join(','),
@@ -363,11 +371,15 @@ function run() {
     'utf8',
   );
 
+  const gpDoneCount = pupils.filter((p) => p.data?.greenPenFix?.completed).length;
+  const gpWithTextCount = pupils.filter((p) => String(p.data?.greenPenFix?.response || '').trim().length > 0).length;
+
   console.log('\n============================================================');
   console.log('  THE HISTORY REVISION HUB — WHOLE-CLASS THERAPY REPORT');
   console.log('============================================================');
   console.log(`Pupils parsed: ${pupils.length}${errors.length ? ` (${errors.length} skipped)` : ''}`);
   console.log(`Class Mean: ${meanOverall} marks (${meanPct}%) | Median: ${medianOverall} marks`);
+  console.log(`Green-Pen Fixes: ${gpDoneCount}/${pupils.length} marked done (${gpWithTextCount} with written rewrite)`);
   console.log('\nPer-Paper Class Averages:');
   for (const [, ps] of paperStats.entries()) {
     const avgS = Math.round((ps.scores.reduce((a, b) => a + b, 0) / ps.scores.length) * 10) / 10;
