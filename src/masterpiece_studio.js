@@ -1404,16 +1404,147 @@ function ensureGalleryStyles() {
     /* Painter Pill & Post-Story Class Challenge Pill */
     .hrh-painter-pill {
       margin-left: 12px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #f8fafc;
-      padding: 5px 12px;
-      font-size: 0.76rem;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      color: #fde68a;
+      padding: 6px 13px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .hrh-painter-pill:hover {
+      background: rgba(251, 191, 36, 0.24);
+      border-color: rgba(251, 191, 36, 0.7);
+      color: #ffffff;
     }
     .hrh-painter-pill.is-on {
-      background: rgba(251, 191, 36, 0.2);
-      border-color: rgba(251, 191, 36, 0.45);
-      color: #fde68a;
+      background: rgba(251, 191, 36, 0.26);
+      border-color: rgba(251, 191, 36, 0.65);
+      color: #fef3c7;
+    }
+
+    /* Seamless "Up Next: Meet the Artist" Transition Card */
+    .hrh-upnext-card {
+      position: absolute;
+      left: 50%;
+      bottom: 20px;
+      transform: translateX(-50%) translateY(16px);
+      width: min(520px, calc(100% - 28px));
+      background: rgba(9, 14, 26, 0.94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      border-radius: 16px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.75);
+      color: #f8fafc;
+      z-index: 26;
+      overflow: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hrh-upnext-card.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+    .hrh-upnext-body {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+    }
+    .hrh-upnext-thumb {
+      width: 60px;
+      height: 74px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      object-fit: cover;
+      object-position: top center;
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      background: #0f172a;
+    }
+    .hrh-upnext-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .hrh-upnext-kicker {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fbbf24;
+      margin-bottom: 3px;
+    }
+    .hrh-upnext-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.25;
+      margin: 0 0 3px;
+    }
+    .hrh-upnext-sub {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      line-height: 1.35;
+      margin: 0 0 10px;
+    }
+    .hrh-upnext-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .hrh-upnext-btn-play {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #070a11;
+      border: 1px solid rgba(253, 230, 138, 0.7);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hrh-upnext-btn-play:hover {
+      background: #fde68a;
+    }
+    .hrh-upnext-btn-stay {
+      background: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .hrh-upnext-btn-stay:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+    .hrh-upnext-bar {
+      height: 3px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .hrh-upnext-fill {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+      transform-origin: left center;
+    }
+    @media (max-width: 560px) {
+      .hrh-upnext-body {
+        padding: 12px;
+        gap: 11px;
+      }
+      .hrh-upnext-thumb {
+        width: 48px;
+        height: 60px;
+      }
     }
     .hrh-cbtn-challenge {
       background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
@@ -2107,6 +2238,11 @@ export async function openProjectorMode(targetItemOrId) {
     : `
       <div class="hrh-cinema-stage" data-cinema-stage style="cursor:${dare ? 'crosshair' : 'default'};">
         <img class="hrh-cinema-img" src="${imgUrl}" alt="${item.title}" draggable="false" />
+        ${
+          tour?.painterTrack
+            ? `<div class="hrh-upnext-card" data-upnext-card role="region" aria-live="polite" hidden></div>`
+            : ''
+        }
       </div>
     `;
 
@@ -2321,7 +2457,20 @@ export async function openProjectorMode(targetItemOrId) {
   const challengeBtn = dialog.querySelector('[data-open-challenge]');
   const challengeOverlay = dialog.querySelector('[data-challenge-overlay]');
   const challengePanel = dialog.querySelector('[data-ch-panel]');
+  const upNextCard = dialog.querySelector('[data-upnext-card]');
   let beatDots = Array.from(dialog.querySelectorAll('.hrh-beat-dot'));
+  let upNextTimer = null;
+
+  const clearUpNext = (hideCard = true) => {
+    if (upNextTimer) {
+      clearInterval(upNextTimer);
+      upNextTimer = null;
+    }
+    if (hideCard && upNextCard) {
+      upNextCard.classList.remove('is-visible');
+      upNextCard.hidden = true;
+    }
+  };
 
   const toggleSubtitles = () => {
     studioState.subtitlesEnabled = !studioState.subtitlesEnabled;
@@ -2615,6 +2764,7 @@ export async function openProjectorMode(targetItemOrId) {
     };
 
     const startOrToggle = () => {
+      clearUpNext(true);
       if (audio.paused) {
         pauseOtherPageAudio(audio);
         if (audio.ended) {
@@ -2635,6 +2785,7 @@ export async function openProjectorMode(targetItemOrId) {
     const bindBeatDots = () => {
       beatDots.forEach((dot) => {
         dot.onclick = () => {
+          clearUpNext(true);
           const track = getActiveTrack();
           const idx = Number(dot.dataset.beatIdx);
           const b = track?.beats?.[idx];
@@ -2653,6 +2804,7 @@ export async function openProjectorMode(targetItemOrId) {
 
     const switchTrackMode = (mode) => {
       if (!tour.painterTrack || activeTrackMode === mode) return;
+      clearUpNext(true);
       audio.pause();
       activeTrackMode = mode;
       currentBeatIdx = -1;
@@ -2749,13 +2901,143 @@ export async function openProjectorMode(targetItemOrId) {
       syncPlayUi();
     });
 
+    const showUpNextPainter = () => {
+      if (!upNextCard || !tour?.painterTrack) return;
+      clearUpNext(false);
+      const pt = tour.painterTrack;
+      const thumbUrl = getAssetUrl(pt.image);
+      const durText = fmtMmSs(pt.durationSec || 45);
+      const artistLabel = escapeHtml(pt.name || cleanArtistName(item.artist));
+      const datesLabel = pt.dates ? ` (${escapeHtml(pt.dates)})` : '';
+      const manualOnly = Boolean(studioState.pauseBetweenBeats);
+      let secsLeft = 5;
+
+      upNextCard.innerHTML = `
+        <div class="hrh-upnext-body">
+          <img class="hrh-upnext-thumb" src="${thumbUrl}" alt="${artistLabel}" />
+          <div class="hrh-upnext-meta">
+            <div class="hrh-upnext-kicker">Up Next · Meet the Artist (${durText})</div>
+            <div class="hrh-upnext-title">${artistLabel}${datesLabel}</div>
+            <p class="hrh-upnext-sub" data-upnext-countdown>${
+              manualOnly
+                ? 'Now meet the painter behind the canvas — press Play when ready.'
+                : `Now let’s meet the painter — starting in ${secsLeft}s…`
+            }</p>
+            <div class="hrh-upnext-actions">
+              <button type="button" class="hrh-upnext-btn-play" data-upnext-play>
+                <i class="fa-solid fa-play"></i> Play Now
+              </button>
+              <button type="button" class="hrh-upnext-btn-stay" data-upnext-stay>
+                Stay on Painting
+              </button>
+            </div>
+          </div>
+        </div>
+        ${manualOnly ? '' : '<div class="hrh-upnext-bar"><div class="hrh-upnext-fill" data-upnext-fill></div></div>'}
+      `;
+
+      upNextCard.hidden = false;
+      requestAnimationFrame(() => {
+        upNextCard.classList.add('is-visible');
+        const fillEl = upNextCard.querySelector('[data-upnext-fill]');
+        if (fillEl) {
+          fillEl.style.transition = 'none';
+          fillEl.style.width = '100%';
+          void fillEl.offsetWidth;
+          fillEl.style.transition = 'width 5s linear';
+          fillEl.style.width = '0%';
+        }
+      });
+
+      const playNowBtn = upNextCard.querySelector('[data-upnext-play]');
+      const stayBtn = upNextCard.querySelector('[data-upnext-stay]');
+      const countEl = upNextCard.querySelector('[data-upnext-countdown]');
+
+      if (playNowBtn) {
+        playNowBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+          switchTrackMode('painter');
+        };
+      }
+      if (stayBtn) {
+        stayBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+        };
+      }
+
+      if (!manualOnly) {
+        upNextTimer = setInterval(() => {
+          secsLeft -= 1;
+          if (secsLeft <= 0) {
+            clearUpNext(true);
+            switchTrackMode('painter');
+          } else if (countEl) {
+            countEl.textContent = `Now let’s meet the painter — starting in ${secsLeft}s…`;
+          }
+        }, 1000);
+      }
+    };
+
+    const showPainterFinished = () => {
+      if (!upNextCard || !tour?.painterTrack) return;
+      clearUpNext(false);
+      const paintingTitle = escapeHtml(cleanShortTitle(item.title));
+      upNextCard.innerHTML = `
+        <div class="hrh-upnext-body">
+          <img class="hrh-upnext-thumb" src="${imgUrl}" alt="${paintingTitle}" />
+          <div class="hrh-upnext-meta">
+            <div class="hrh-upnext-kicker">Artist Portrait Complete</div>
+            <div class="hrh-upnext-title">Return to ${paintingTitle}</div>
+            <p class="hrh-upnext-sub">Go back to the full canvas or launch the Class Challenge.</p>
+            <div class="hrh-upnext-actions">
+              <button type="button" class="hrh-upnext-btn-play" data-upnext-back>
+                ← Back to Painting
+              </button>
+              ${
+                tour?.classChallenge
+                  ? '<button type="button" class="hrh-upnext-btn-stay" data-upnext-challenge>Class Challenge ▸</button>'
+                  : ''
+              }
+            </div>
+          </div>
+        </div>
+      `;
+      upNextCard.hidden = false;
+      requestAnimationFrame(() => upNextCard.classList.add('is-visible'));
+
+      const backBtn = upNextCard.querySelector('[data-upnext-back]');
+      if (backBtn) {
+        backBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+          switchTrackMode('main');
+        };
+      }
+      const chBtn = upNextCard.querySelector('[data-upnext-challenge]');
+      if (chBtn) {
+        chBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+          switchTrackMode('main');
+          setChallengeOpen(true);
+        };
+      }
+    };
+
     audio.addEventListener('play', syncPlayUi);
     audio.addEventListener('pause', syncPlayUi);
     audio.addEventListener('ended', () => {
       syncPlayUi();
       glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      if (activeTrackMode === 'main' && challengeBtn) {
+      if (challengeBtn) {
         challengeBtn.classList.add('is-visible');
+      }
+      if (activeTrackMode === 'main' && tour?.painterTrack) {
+        showUpNextPainter();
+      } else if (activeTrackMode === 'painter') {
+        showPainterFinished();
       }
     });
 
@@ -2955,6 +3237,7 @@ export async function openProjectorMode(targetItemOrId) {
     if (!challengeOverlay || !tour?.classChallenge) return;
     const isOpen = Boolean(openState);
     if (isOpen) {
+      clearUpNext(true);
       if (teacherDrawer) {
         teacherDrawer.classList.remove('is-open');
         if (teacherBtn) teacherBtn.classList.remove('is-on');
@@ -3033,6 +3316,7 @@ export async function openProjectorMode(targetItemOrId) {
   });
 
   activeCinemaCleanup = () => {
+    clearUpNext(true);
     document.removeEventListener('keydown', onKeyDown);
     if (stageResizeObserver) {
       try {
