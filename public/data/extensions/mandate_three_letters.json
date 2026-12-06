@@ -45,13 +45,26 @@
       "Others argue Britain deliberately left key phrases vague (‘national home’, ‘districts of Damascus’) to keep military and trade control over Palestine, Haifa’s port, and the Suez Canal once Ottoman rule fell. Either way, once the League of Nations handed Britain the Mandate in 1922, keeping one promise meant breaking another."
     ]
   },
-  "verdictPrompt": {
-    "heading": "Your Diplomatic Judgement (Optional)",
-    "question": "Looking at the exact wording of all three letters, was Britain’s post-war crisis in Palestine caused more by rushed wartime guesswork or by deliberately vague promises?",
-    "starterStems": [
-      "Comparing the exact clauses of 1915–1917 suggests the deeper cause was...",
-      "The wording of the Balfour Declaration created an unavoidable clash because...",
-      "Even if Britain acted out of wartime panic in 1915–17, the secret Sykes–Picot map shows..."
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Your Diplomatic Judgement on 1915–1917",
+    "question": "Looking at the exact clauses of all three documents, why did Britain trap itself in Palestine by 1922?",
+    "options": [
+      {
+        "label": "Uncoordinated Wartime Guessing",
+        "summary": "Separate British offices in Cairo and London scrambled for allies without checking each other’s wording.",
+        "insight": "During the darkest war years, officials improvising on three fronts created incompatible expectations across Arabia, France, and Zionist leaders."
+      },
+      {
+        "label": "Deliberately Vague Imperial Strings",
+        "summary": "Ministers left terms like 'districts' and 'national home' blurred to protect Suez and imperial control.",
+        "insight": "Secret Sykes–Picot borders alongside fuzzy public clauses preserved British access to Haifa and the Suez Canal after Ottoman collapse."
+      },
+      {
+        "label": "Short-Term Survival Over Long-Term Peace",
+        "summary": "Every pledge solved an urgent 1915–17 war problem while kicking the Arab–Jewish clash past 1918.",
+        "insight": "Whether chaotic or calculated, vague wording guaranteed that enforcing one 1917 promise under the 1922 Mandate meant breaking another."
+      }
     ]
   },
   "furtherCuriosity": [

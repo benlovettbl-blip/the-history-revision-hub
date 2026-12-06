@@ -1,0 +1,75 @@
+{
+  "slug": "ks2_vindolanda_birthday_invite",
+  "unitId": "ks2_romans",
+  "lessonIndex": 3,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Muddy Postcard",
+  "format": "ks2_postcard_magnifier",
+  "badge": "History Detective • AD 100",
+  "readingMinutes": 4,
+  "title": "History Detective: Open a 1,900-Year-Old Birthday Invite!",
+  "subtitle": "Tap four clues on Claudia Severa’s wooden letter from Vindolanda—the oldest surviving woman’s handwriting in Britain.",
+  "mysteryHook": "Deep beneath wet Roman mud near Hadrian’s Wall, archaeologists dug up postcard-thin wooden letters written around AD 100. One ink tablet belonged to Claudia Severa, an army commander’s wife inviting her best friend Sulpicia Lepidina to a birthday party. Tap all four clues to collect your History Detective stamps!",
+  "tabletExcerpt": {
+    "heading": "Claudia Severa’s Birthday Invitation (Vindolanda Tablet 291)",
+    "quote": "On 11 September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us... I shall expect you, sister. Farewell, sister, my dearest soul, as I hope to prosper, and hail.",
+    "caption": "Written in neat Latin ink on a strip of thin alder wood—and signed in Claudia Severa’s own hand at the bottom!"
+  },
+  "spotsHeading": "Tap All 4 Detective Spots to Collect Your Stamps",
+  "magnifierSpots": [
+    {
+      "title": "Two Different Handwritings!",
+      "teaser": "Look closely at the ink at the bottom of the postcard.",
+      "discovery": "A paid scribe wrote the main invitation, then Claudia picked up the pen herself to add the warm goodbye. It is the oldest handwriting by a woman ever found in Britain!"
+    },
+    {
+      "title": "Warm Socks & Underpants Parcel",
+      "teaser": "What did Roman soldiers near Scotland beg for in winter?",
+      "discovery": "Another muddy wooden tablet (Tablet 346) thanks family back home for a warm parcel. Inside were woollen socks, two pairs of sandals, and two pairs of warm underpants!"
+    },
+    {
+      "title": "Friends Across the Frontier",
+      "teaser": "Why did Claudia call Lepidina ‘sister’?",
+      "discovery": "They were not blood sisters—it was a friendly Roman nickname! Families lived inside cosy commander houses near noisy barracks and muddy fort streets."
+    },
+    {
+      "title": "A Syrian & British Family at Arbeia",
+      "teaser": "Who else left clues near the east end of Hadrian’s Wall?",
+      "discovery": "At South Shields (Arbeia), Barates from Syria carved a loving stone memorial for his British wife Regina. Soldiers and families came from three continents!"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "What Surprised You Most About Roman Britain?",
+    "question": "After stamping all four Vindolanda clues, which discovery surprised you most about life near Hadrian’s Wall?",
+    "options": [
+      {
+        "label": "Ordinary Daily Messages",
+        "summary": "Romans wrote party invites and asked for cosy socks—just like notes today!",
+        "insight": "Great spotting! Wooden tablets show real Roman feelings—friendship, cold toes, and family care—not just armour and battles."
+      },
+      {
+        "label": "People From Three Continents",
+        "summary": "Syrians, Britons, and North Africans lived side by side along northern forts.",
+        "insight": "Brilliant connection! Tombstones and letters prove Roman Britain connected families from Europe, Africa, and the Middle East."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Vindolanda Birthday Invitation (Tablet 291)",
+      "archiveOrMuseum": "The British Museum, London",
+      "note": "See Claudia Severa’s actual thin wooden postcard preserved in ink after 1,900 years.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "Roman Vindolanda Fort & Museum",
+      "archiveOrMuseum": "Northumberland (near Hadrian’s Wall)",
+      "note": "Visit the wet ditches where leather shoes, wooden tablets, and boxing gloves still turn up in digs.",
+      "url": "https://www.vindolanda.com/"
+    }
+  ],
+  "provenanceNote": "Grounded in Vindolanda Tablets 291 & 346 (British Museum) and RIB 1065 (Arbeia, South Shields)"
+}

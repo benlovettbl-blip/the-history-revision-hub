@@ -66,13 +66,26 @@
       "rightsTier": "Public Domain (Parliamentary record)"
     }
   ],
-  "verdictPrompt": {
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
     "heading": "Who Deserves Credit for the Iron Revolution?",
-    "question": "How should fair historians honour Jamaica’s 76 Black metallurgists while keeping strictly to what the archives prove about Henry Cort?",
-    "starterStems": [
-      "The evidence proves Cort did not work alone because...",
-      "At Reeder’s Pen in Jamaica, the petitions prove Black ironworkers really...",
-      "Fair historians should separate proven skill from unproven links because..."
+    "question": "How should fair historians credit Jamaica’s 76 Black metallurgists while keeping strictly to what archives prove about Henry Cort?",
+    "options": [
+      {
+        "label": "Honour Both Stories Separately",
+        "summary": "Praise Jamaica’s skilled ironworkers in their own right, while keeping Funtley and Reeder’s Pen proven separate.",
+        "insight": "Most historians now take this view: DHC petitions show enslaved smiths mastered casting, yet 1781–1783 archives disprove direct transfer."
+      },
+      {
+        "label": "Shared Network, Not Lone Genius",
+        "summary": "Replace the lonely hero myth by naming Cort, Crawshay, Homfray, and earlier British pioneers together.",
+        "insight": "Parliament rejected Cort’s son’s 1812 claim precisely because ironmaking grew from overlapping workshops rather than one solitary inventor."
+      },
+      {
+        "label": "Audit Whose Names Vanished",
+        "summary": "Ask why British patents preserved white owners’ names while colonial petitions hid enslaved workers’ exact craft secrets.",
+        "insight": "Checking archival bias sharpens historical method: you can call out missing Black voices without stretching dates or machinery facts."
+      }
     ]
   },
   "furtherCuriosity": [

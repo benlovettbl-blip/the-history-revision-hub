@@ -1,0 +1,79 @@
+{
+  "slug": "john_snow_two_outliers",
+  "unitId": "water_and_sanitation",
+  "lessonIndex": 4,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Extension Reading",
+  "format": "outlier_detective",
+  "badge": "Scientific Logic Puzzle • 1854",
+  "readingMinutes": 4,
+  "title": "The Two Weird Clues That Nearly Broke John Snow’s Map (1854)",
+  "subtitle": "Click four real Soho clues to solve the two weird cases that looked wrong on paper—yet proved polluted water caused cholera.",
+  "mysteryHook": "Dr John Snow’s famous 1854 Soho map showed hundreds of cholera deaths clustered tightly around the Broad Street water pump. Yet two strange puzzle pieces did not fit the pattern at all! Inside Broad Street itself, 70 brewery workers escaped untouched—while miles away on breezy Hampstead Hill, a wealthy widow suddenly died of Soho’s outbreak.",
+  "outlierHeading": "Tap All Four Clues to Solve the Two 1854 Anomalies",
+  "outlierMysteries": [
+    {
+      "caseBadge": "Mystery 1 • Inside Soho",
+      "title": "The 70 Untouched Workers at Lion Brewery",
+      "puzzle": "Lion Brewery stood right on Broad Street, just yards from the deadly pump—yet none of its 70 workers died. Why did ‘bad air’ skip one building?",
+      "clues": [
+        {
+          "label": "Clue A: Ask Brewery Manager Mr Huggins",
+          "reveal": "Snow interviewed the manager, who confirmed his men rarely drank plain water—each worker received free daily rations of malt beer!"
+        },
+        {
+          "label": "Clue B: Check the Brewery’s Pipes",
+          "reveal": "Lion Brewery also had its own private deep well on site, AND brewing beer boiled the water—killing invisible cholera germs."
+        }
+      ]
+    },
+    {
+      "caseBadge": "Mystery 2 • Miles Away",
+      "title": "Susannah Eley’s Death in Leafy Hampstead",
+      "puzzle": "Widow Susannah Eley lived in clean, hilltop Hampstead three miles from Soho’s slums. How could she catch Broad Street’s disease?",
+      "clues": [
+        {
+          "label": "Clue C: Follow the Daily Delivery Cart",
+          "reveal": "Snow visited her son and discovered Mrs Eley used to live on Broad Street—and preferred the crisp taste of its pump water."
+        },
+        {
+          "label": "Clue D: Check the Sealed Stone Jug",
+          "reveal": "Every day, her servant brought a large bottle of Broad Street water up to Hampstead by cart. Mrs Eley and her visiting niece drank it—and both died."
+        }
+      ]
+    }
+  ],
+  "caseSolvedNote": "By chasing the exceptions instead of hiding them, Dr John Snow proved cholera travelled in swallowed water—not drifting bad air (miasma).",
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Why Are ‘Odd Clues’ So Valuable to Scientists & Historians?",
+    "question": "Which weird outlier gave John Snow the strongest proof against the government’s ‘bad air’ (miasma) belief?",
+    "options": [
+      {
+        "label": "The Brewery Workers",
+        "summary": "They breathed the exact same Broad Street air as dying neighbours, yet drank boiled beer.",
+        "insight": "Brilliant scientific logic: keeping the air identical while changing only the drink proved the killer was swallowed, not breathed!"
+      },
+      {
+        "label": "Susannah Eley’s Hampstead Jug",
+        "summary": "Broad Street’s water killed her in clean hilltop air three miles away.",
+        "insight": "Cleanest natural experiment imaginable: she had never stepped near Soho’s smelly air, yet the bottled pump water carried cholera straight to her door."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "John Snow, On the Mode of Communication of Cholera (1855)",
+      "archiveOrMuseum": "UCLA / Wellcome Collection Digital Library",
+      "note": "Read Snow’s own clear detective notes describing his visit to Lion Brewery and Mrs Eley’s family in Hampstead.",
+      "url": "https://wellcomecollection.org/"
+    },
+    {
+      "title": "The Broad Street Pump Memorial, Soho",
+      "archiveOrMuseum": "Broadwick Street, London W1",
+      "note": "Spot the handle-less replica pump outside the John Snow pub marking the 1854 Soho breakthrough.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Dr John Snow, On the Mode of Communication of Cholera (2nd ed., 1855)"
+}

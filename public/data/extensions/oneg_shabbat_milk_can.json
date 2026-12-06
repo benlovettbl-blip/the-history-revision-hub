@@ -1,0 +1,89 @@
+{
+  "slug": "oneg_shabbat_milk_can",
+  "unitId": "the_shoah",
+  "lessonIndex": 2,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Extension Reading",
+  "format": "curator_tray",
+  "badge": "Archival Witness • Warsaw 1942",
+  "readingMinutes": 5,
+  "title": "Inside the Milk Can: Curating the Oneg Shabbat Archive (1942)",
+  "subtitle": "Select three everyday objects buried beneath the Warsaw Ghetto to see how ordinary families refused to let their voices be erased.",
+  "mysteryHook": "In August 1942, Nazi deportation trains began emptying the Warsaw Ghetto. Nineteen-year-old helper David Graber and two friends packed thousands of secret papers into metal boxes and milk cans. They buried them deep beneath a school cellar at 68 Nowolipki Street. All three died soon after—yet two caches were dug from Warsaw’s ruins in 1946 and 1950.",
+  "trayHeading": "Select 3 Items From the Buried Milk Can for a Museum Display",
+  "maxSelect": 3,
+  "curatorItems": [
+    {
+      "category": "Child’s Voice",
+      "title": "A Schoolboy’s Secret Essay on Hunger",
+      "description": "Written on torn scrap paper inside a hidden ghetto classroom run illegally in a cold flat.",
+      "curatorNote": "Proves families risked execution to keep children learning and expressing their inner thoughts behind brick walls."
+    },
+    {
+      "category": "Daily Rationing",
+      "title": "A Blue Tram Ticket & Bread Card",
+      "description": "Printed Nazi-stamped ration coupons limiting Jewish residents to barely 180–220 calories a day.",
+      "curatorNote": "Material proof showing how Nazi bureaucracy used starvation rations as a deliberate weapon before death camps opened."
+    },
+    {
+      "category": "Mutual Aid",
+      "title": "A Soup-Kitchen Ledger From Leszno Street",
+      "description": "Neat ink columns recording bowls of watery soup shared among starving neighbours and orphan children.",
+      "curatorNote": "Shows community solidarity: teachers, doctors, and volunteers organised care even while facing death themselves."
+    },
+    {
+      "category": "Childhood Memory",
+      "title": "A Smuggled ‘Ghetto Sweet’ Wrapper",
+      "description": "A tiny paper sweet wrapper saved by Ringelblum’s team to document normal life inside impossible cruelty.",
+      "curatorNote": "Ringelblum insisted historians must preserve joyful or ordinary traces too—so victims are remembered as whole human beings."
+    },
+    {
+      "category": "Cultural Life",
+      "title": "A Clandestine Concert Handbill",
+      "description": "Hand-lettered notice inviting neighbours to a secret poetry reading and violin evening after curfew.",
+      "curatorNote": "Refusing spiritual defeat, ghetto musicians and writers preserved Jewish literature and music until the very last days."
+    },
+    {
+      "category": "Final Witness",
+      "title": "David Graber’s Last Testament (3 Aug 1942)",
+      "description": "Written in pencil by the 19-year-old student the very hour he sealed the metal boxes beneath Nowolipki Street.",
+      "curatorNote": "Turns silent ruins into direct human testimony—speaking straight across time to readers like you today."
+    }
+  ],
+  "graberTestament": {
+    "quote": "What we were unable to cry and shriek out to the world we buried in the ground... May this treasure fall into good hands, may it last into better times, may it alarm and alert the world.",
+    "attribution": "David Graber, aged 19 — written 3 August 1942 before burying the first Oneg Shabbat cache"
+  },
+  "stancePrompt": {
+    "eyebrow": "Solemn Reflection",
+    "heading": "Why Keep Everyday Objects Beside Official Nazi Orders?",
+    "question": "If you were designing a quiet memorial cabinet for these three objects, what truth do they add that Nazi police files can never show?",
+    "options": [
+      {
+        "label": "Humanity & Dignity",
+        "summary": "Everyday essays and music show people as individuals, not just statistics.",
+        "insight": "A vital historical lesson: Nazi lists reduced people to numbers, whereas Ringelblum’s archive restored their names, talents, and love."
+      },
+      {
+        "label": "Spiritual Resistance",
+        "summary": "Recording truth when facing death was itself an act of brave defiance.",
+        "insight": "Resistance was not only armed fighting—preserving memory meant Nazi perpetrators could never bury the truth alongside their victims."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The Ringelblum Archive (UNESCO Memory of the World)",
+      "archiveOrMuseum": "Jewish Historical Institute (ŻIH), Warsaw",
+      "note": "Over 35,000 surviving pages and original rusted milk cans are preserved in Warsaw today.",
+      "url": "https://www.jhi.pl/en/oneg-shabbat"
+    },
+    {
+      "title": "Oneg Shabbat Underground Archive Collection",
+      "archiveOrMuseum": "USHMM & Yad Vashem Digital Archives",
+      "note": "View photographs of the 1946 excavation pulling the sealed tin boxes from the rubble.",
+      "url": "https://www.yadvashem.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in the Emanuel Ringelblum Oneg Shabbat Archive (ŻIH Warsaw, 1942–1950)"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "stalin_famine_red_pen",
+  "unitId": "russia_soviet_union",
+  "lessonIndex": 12,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • Edexcel Paper 3",
+  "format": "red_pen_censor",
+  "badge": "Red-Pen Media Fact-Check • 1933",
+  "readingMinutes": 4,
+  "title": "The Censor’s Red Pen (1933): Gareth Jones vs Walter Duranty’s Pulitzer",
+  "subtitle": "Click each claim from a Pulitzer-winning New York Times report to test it against Gareth Jones’s secret 1933 Ukraine diary.",
+  "mysteryHook": "In March 1933, young Welsh journalist Gareth Jones slipped off a train in Soviet Ukraine and walked alone through twenty starving villages. Days later in Berlin, Jones told the world millions were dying of famine. Within 48 hours, Moscow-based New York Times reporter Walter Duranty—fresh from winning a 1932 Pulitzer Prize—published a famous rebuttal denying any famine existed.",
+  "paperMeta": {
+    "eyebrow": "Interactive Red-Pen Fact-Check",
+    "heading": "Strike Out Four Claims Inside Walter Duranty’s 1933 Article",
+    "publication": "The New York Times",
+    "dateAndByline": "31 March 1933 • “Russians Hungry, But Not Starving” by Walter Duranty"
+  },
+  "censorClaims": [
+    {
+      "publishedClaim": "Conditions are bad, but there is no famine.",
+      "jonesEvidence": "Jones walked across Kharkiv region villages in March 1933 and logged dead bodies in carts, swollen children, and peasants eating tree bark and cattle fodder.",
+      "archiveProof": "Post-1991 Soviet archives recorded roughly 3.9 million famine deaths in Ukraine alone during 1932–33."
+    },
+    {
+      "publishedClaim": "There is a serious food shortage, not actual starvation.",
+      "jonesEvidence": "In a guarded private letter to the British Embassy months later, Duranty privately admitted around 10 million people may have died—the exact opposite of his public headline.",
+      "archiveProof": "Blacklisted Ukrainian villages had all remaining grain, seeds, and household food confiscated by OGPU squads."
+    },
+    {
+      "publishedClaim": "Peasants suffered only from temporary harvest muddles.",
+      "jonesEvidence": "Jones overheard Red Army guards blocking railway tickets so starving farmers could not buy bread in Moscow or Kharkiv.",
+      "archiveProof": "Stalin’s August 1932 ‘Law of Five Ears of Grain’ ordered shooting or 10 years’ camp for picking fallen wheat stalks."
+    },
+    {
+      "publishedClaim": "You cannot make an omelette without breaking eggs.",
+      "jonesEvidence": "Jones warned editors that Western reporters protected their Moscow visas by repeating Kremlin excuses while rural families starved in silence.",
+      "archiveProof": "Soviet state ledgers show the USSR still exported over 1.7 million tonnes of grain abroad in 1932–33 to buy factory machinery."
+    }
+  ],
+  "exportContext": {
+    "heading": "Why Did Moscow Hide the Famine?",
+    "paragraphs": [
+      "Foreign journalists in Moscow risked losing their visas—and access to Stalin—if they defied Soviet censors. Duranty enjoyed luxury flats and rare Kremlin interviews, whereas Jones was banned from the USSR immediately after his March 1933 press conference.",
+      "In 2003, the Pulitzer Prize Board reviewed Duranty’s 1932 award after historians proved his 1933 famine denials were false. Even though the Board called his dispatches deeply flawed, it voted narrowly not to strip the prize retroactively."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "You Sit on the 2003 Pulitzer Review Board",
+    "question": "Should Walter Duranty’s 1932 Pulitzer Prize be stripped or kept in the museum record with a warning plaque?",
+    "options": [
+      {
+        "label": "Revoke the Prize",
+        "summary": "Publicly strip the award because Duranty knowingly hid mass starvation.",
+        "insight": "A strong media-ethics stance: keeping a prestigious prize on false reporting insults millions of famine victims and rewards state propaganda."
+      },
+      {
+        "label": "Keep With a Permanent Red-Ink Plaque",
+        "summary": "Leave the 1932 award on the books, stamped beside Gareth Jones’s truth.",
+        "insight": "A classic archival preservation stance: erasing history hides the warning lesson about how easily democratic newspapers can be fooled by dictators."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Gareth Jones’s 1933 Ukraine Diaries & Press Releases",
+      "archiveOrMuseum": "National Library of Wales, Aberystwyth",
+      "note": "Read scans of the small pocket notebooks Jones carried through starved Ukrainian villages in March 1933.",
+      "url": "https://www.library.wales/"
+    },
+    {
+      "title": "Pulitzer Board Statement on Walter Duranty (2003)",
+      "archiveOrMuseum": "The Pulitzer Prizes Official Archive",
+      "note": "Read why the Pulitzer Board condemned Duranty’s reporting yet declined to revoke his 1932 prize.",
+      "url": "https://www.pulitzer.org/news/statement-walter-duranty"
+    }
+  ],
+  "provenanceNote": "Grounded in Gareth Jones’s 1933 diaries (National Library of Wales) and Pulitzer Archive records"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "extensions": [
     {
       "unitId": "industrialisation_and_empire",
@@ -203,6 +203,179 @@
       ],
       "personNames": [
         "King Raedwald of East Anglia & Edith Pretty"
+      ]
+    },
+    {
+      "unitId": "russia_soviet_union",
+      "lessonIndex": 12,
+      "keyStage": "GCSE",
+      "format": "red_pen_censor",
+      "slug": "stalin_famine_red_pen",
+      "title": "The Censor’s Red Pen (1933): Gareth Jones vs Walter Duranty’s Pulitzer",
+      "pillTitle": "Red Pen Fact-Check: 1933 Famine",
+      "subtitle": "Click each claim from a Pulitzer-winning New York Times report to test it against Gareth Jones’s secret 1933 Ukraine diary.",
+      "readingMinutes": 4,
+      "badge": "Red-Pen Media Fact-Check • 1933",
+      "triggerKeywords": [
+        "Holodomor",
+        "Famine in Ukraine",
+        "Law of Five Ears",
+        "kolkhozes"
+      ],
+      "personNames": [
+        "Joseph Stalin",
+        "Anna Akhmatova & Everyday Cultural Witnesses"
+      ]
+    },
+    {
+      "unitId": "migrants_britain",
+      "lessonIndex": 4,
+      "keyStage": "GCSE",
+      "format": "source_microscope",
+      "slug": "john_blanke_microscope",
+      "title": "John Blanke’s 1511 Pay-Rise Petition: Under the Historian’s Microscope",
+      "pillTitle": "Microscope: John Blanke (1511)",
+      "subtitle": "Click four real clues inside a 6-line Tudor parchment to see how historians prove free Black Tudors held legal status at court.",
+      "readingMinutes": 4,
+      "badge": "Archival Microscope • 1511",
+      "triggerKeywords": [
+        "John Blanke",
+        "Westminster Tournament",
+        "Jacques Francis",
+        "Mary Fillis"
+      ],
+      "personNames": [
+        "John Blanke"
+      ]
+    },
+    {
+      "unitId": "the_shoah",
+      "lessonIndex": 2,
+      "keyStage": "KS3",
+      "format": "curator_tray",
+      "slug": "oneg_shabbat_milk_can",
+      "title": "Inside the Milk Can: Curating the Oneg Shabbat Archive (1942)",
+      "pillTitle": "Inside the Milk Can (Warsaw 1942)",
+      "subtitle": "Select three everyday objects buried beneath the Warsaw Ghetto to see how ordinary families refused to let their voices be erased.",
+      "readingMinutes": 5,
+      "badge": "Archival Witness • Warsaw 1942",
+      "triggerKeywords": [
+        "Emanuel Ringelblum",
+        "Oyneg Shabes",
+        "milk cans",
+        "David Graber"
+      ],
+      "personNames": [
+        "Emanuel Ringelblum & The Oneg Shabbat Archive"
+      ]
+    },
+    {
+      "unitId": "ocr_persian_empire",
+      "lessonIndex": 5,
+      "keyStage": "GCSE",
+      "format": "alibi_crossexam",
+      "slug": "darius_behistun_alibi",
+      "title": "Cross-Examining a King: Did Darius I Lie on the Bisitun Cliff?",
+      "pillTitle": "Cross-Examine Darius I (522 BC)",
+      "subtitle": "Put Darius the Great on the witness stand to test his 300-foot cliff inscription against Herodotus and Babylonian clay tablets.",
+      "readingMinutes": 5,
+      "badge": "Ancient Cross-Exam • 522 BC",
+      "triggerKeywords": [
+        "Bardiya",
+        "Gaumata",
+        "Bisitun",
+        "Cambyses",
+        "Herodotus"
+      ],
+      "personNames": [
+        "Darius I (\"Darius the Great\")",
+        "Bardiya / Smerdis / \"Gaumata the Magian\""
+      ]
+    },
+    {
+      "unitId": "usa",
+      "lessonIndex": 2,
+      "keyStage": "GCSE",
+      "format": "counterfactual_lab",
+      "slug": "montgomery_strategy_switchboard",
+      "title": "Before Rosa Parks: The 1955 Montgomery Strategy Switchboard",
+      "pillTitle": "1955 Montgomery Switchboard",
+      "subtitle": "Toggle four real protest pillars ON or OFF to see why a ‘spontaneous’ bus boycott actually took years of careful organising.",
+      "readingMinutes": 4,
+      "badge": "Strategy Switchboard • 1955–1956",
+      "triggerKeywords": [
+        "Rosa Parks",
+        "Jo Ann Robinson",
+        "Browder v. Gayle",
+        "381 days"
+      ],
+      "personNames": [
+        "Rosa Parks & Jo Ann Robinson"
+      ]
+    },
+    {
+      "unitId": "edexcel_medicine",
+      "lessonIndex": 25,
+      "keyStage": "GCSE",
+      "format": "innovation_flip",
+      "slug": "sidcup_tin_noses_1917",
+      "title": "The Tin Noses Shop & Sidcup (1917): When Surgery Met Sculpture",
+      "pillTitle": "Sidcup & Tin Noses Shop (1917)",
+      "subtitle": "Flip three Western Front medical breakthroughs to see how surgeons, sculptors, and portrait painters rebuilt shattered faces.",
+      "readingMinutes": 4,
+      "badge": "Medical-Art Flip Deck • 1917",
+      "triggerKeywords": [
+        "Harold Gillies",
+        "Queen's Hospital",
+        "Oswald Robertson",
+        "Harvey Cushing"
+      ],
+      "personNames": [
+        "Harold Gillies",
+        "Oswald Hope Robertson"
+      ]
+    },
+    {
+      "unitId": "water_and_sanitation",
+      "lessonIndex": 4,
+      "keyStage": "KS3",
+      "format": "outlier_detective",
+      "slug": "john_snow_two_outliers",
+      "title": "The Two Weird Clues That Nearly Broke John Snow’s Map (1854)",
+      "pillTitle": "Solve Snow’s Two 1854 Anomalies",
+      "subtitle": "Click four real Soho clues to solve the two weird cases that looked wrong on paper—yet proved polluted water caused cholera.",
+      "readingMinutes": 4,
+      "badge": "Scientific Logic Puzzle • 1854",
+      "triggerKeywords": [
+        "John Snow",
+        "Broad Street",
+        "Germ Theory"
+      ],
+      "personNames": [
+        "Dr John Snow"
+      ]
+    },
+    {
+      "unitId": "ks2_romans",
+      "lessonIndex": 3,
+      "keyStage": "KS2",
+      "format": "ks2_postcard_magnifier",
+      "slug": "ks2_vindolanda_birthday_invite",
+      "title": "History Detective: Open a 1,900-Year-Old Birthday Invite!",
+      "pillTitle": "1,900-Year-Old Birthday Invite",
+      "subtitle": "Tap four clues on Claudia Severa’s wooden letter from Vindolanda—the oldest surviving woman’s handwriting in Britain.",
+      "readingMinutes": 4,
+      "badge": "History Detective • AD 100",
+      "triggerKeywords": [
+        "Vindolanda",
+        "Claudia Severa",
+        "Sulpicia Lepidina",
+        "Hadrian's Wall",
+        "Regina"
+      ],
+      "personNames": [
+        "Claudia Severa",
+        "Regina & Barates of Palmyra"
       ]
     }
   ]

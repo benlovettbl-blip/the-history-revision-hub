@@ -58,13 +58,26 @@
       ]
     }
   ],
-  "verdictPrompt": {
-    "heading": "Rewrite the Museum Label (30–40 Words)",
-    "question": "Imagine the British Library asked you to write a fair 3-sentence museum label beside Tupaia’s 1769 Chart so visitors never dismiss it as a ‘wrong’ map. What must your label explain?",
-    "starterStems": [
-      "Drawn aboard HMS Endeavour in 1769, this chart is not a flawed European map because...",
-      "To read Tupaia’s islands fairly, visitors must picture...",
-      "Because the surviving ink copy was traced by Cook and Banks, historians also remember that..."
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Rewrite the British Library Museum Label",
+    "question": "If the British Library asked what visitors must understand first about Tupaia’s 1769 chart, which headline message matters most?",
+    "options": [
+      {
+        "label": "Star-Path Directions, Not Broken Grid",
+        "summary": "Explain that Tupaia mapped island-to-island canoe bearings from Tahiti rather than flat compass squares.",
+        "insight": "Once visitors picture a navigator standing on a canoe deck using avatea (midday sun), every 'stretched' island locks into clear logic."
+      },
+      {
+        "label": "Vast Pacific Knowledge Without Brass Tools",
+        "summary": "Spotlight that Tupaia knew over 130 islands across 2,000 miles of ocean from memory alone.",
+        "insight": "Centring Polynesia’s deep mental geography overturns the myth that Pacific islanders drifted accidentally across empty sea."
+      },
+      {
+        "label": "Two Hands on One Paper Sheet",
+        "summary": "Warn visitors that Cook and Banks traced Tupaia’s lost draft, blending two map cultures on one page.",
+        "insight": "Great museum labels treat artefacts as sources with layers: European ink labels sit atop Polynesian oral navigation."
+      }
     ]
   },
   "furtherCuriosity": [

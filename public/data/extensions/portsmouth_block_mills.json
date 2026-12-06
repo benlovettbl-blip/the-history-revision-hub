@@ -50,13 +50,26 @@
     "whatSurvives": "The red-brick 1803 factory still stands inside Portsmouth Naval Base, just yards from HMS Victory and HMS Warrior. Several original Maudslay-Brunel machines survive in the Science Museum and Portsmouth Historic Dockyard.",
     "archiveNote": "National Museum of the Royal Navy & Historic England List Entry 1272039"
   },
-  "verdictPrompt": {
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
     "heading": "Spot the Global Trace on Your Doorstep",
-    "question": "Textbooks often say Henry Ford (1913) or Manchester cotton mills invented modern mass production. Why does Portsmouth’s 1803 Block Mill challenge that story—and what does it show about war and empire?",
-    "starterStems": [
-      "Portsmouth’s Block Mills prove mass production began earlier because...",
-      "The link between Jamaican hardwood and Hampshire steam engines shows...",
-      "Royal Navy wartime spending sped up factory invention by..."
+    "question": "What does Portsmouth’s 1803 Block Mill prove most clearly about Britain’s Industrial Revolution and empire?",
+    "options": [
+      {
+        "label": "Mass Production Began Before Ford",
+        "summary": "Interchangeable steam-machined parts arrived in Hampshire more than a century before Detroit’s Model T.",
+        "insight": "Replacing 110 hand-carvers with 10 workers running 45 metal machines shifts the birth of modern assembly lines straight to 1803 Portsmouth."
+      },
+      {
+        "label": "War & the Navy Funded Factory Invention",
+        "summary": "Urgent Napoleonic fleet demand pushed the Admiralty to back risky precision machinery with public money.",
+        "insight": "Samuel Bentham’s Navy backing shows British industrialisation was driven by state naval warfare as well as private cotton barons."
+      },
+      {
+        "label": "Local Steam Needed Tropical Timber",
+        "summary": "English iron lathes still depended on rock-hard Caribbean lignum vitae shipped across Atlantic sea lanes.",
+        "insight": "Even a local Hampshire brick building links global imperial trade directly to HMS Victory’s survival at Trafalgar."
+      }
     ]
   },
   "furtherCuriosity": [

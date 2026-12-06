@@ -1,0 +1,78 @@
+{
+  "slug": "darius_behistun_alibi",
+  "unitId": "ocr_persian_empire",
+  "lessonIndex": 5,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • OCR Paper 1",
+  "format": "alibi_crossexam",
+  "badge": "Ancient Cross-Exam • 522 BC",
+  "readingMinutes": 5,
+  "title": "Cross-Examining a King: Did Darius I Lie on the Bisitun Cliff?",
+  "subtitle": "Put Darius the Great on the witness stand to test his 300-foot cliff inscription against Herodotus and Babylonian clay tablets.",
+  "mysteryHook": "In September 522 BC, 28-year-old spear-bearer Darius and six Persian nobles stormed a hilltop fort and killed the ruling Great King. Within months, Darius carved a 300-foot propaganda cliff monument at Bisitun insisting he had slain a lookalike impostor named Gaumata, not Cyrus’s real son Bardiya. Did Darius tell the truth—or carve history’s boldest cover-up in stone?",
+  "crossExamHeading": "Click Each Prosecution Question to Test Darius’s Cliff Alibi",
+  "crossExamQuestions": [
+    {
+      "question": "If Cambyses secretly murdered his brother Bardiya years earlier, why did nobody notice?",
+      "dariusClaim": "Bisitun §10 claims Cambyses slew Bardiya in utter secrecy before invading Egypt in 525 BC, leaving the whole Persian army clueless.",
+      "contradiction": "Herodotus (3.64) admits Cambyses’ own courtiers swore Bardiya was still alive. Killing a royal prince quietly for years strains belief."
+    },
+    {
+      "question": "Why do dated Babylonian clay contracts list ‘Bardiya, King of Lands’ for months in 522 BC?",
+      "dariusClaim": "Darius insists ‘Gaumata the Magian’ seized power illegally in March 522 BC while Cambyses was still marching home from Egypt.",
+      "contradiction": "Clay loan tablets from Babylon show merchants dated contracts cleanly to ‘Bardiya’ from April to September 522 BC—with zero sign of a sudden Magian takeover."
+    },
+    {
+      "question": "Why did nine provinces immediately rebel against you if you had just ‘rescued’ Persia?",
+      "dariusClaim": "Bisitun §13–14 boasts Darius restored rightful rule, temples, and pastures stolen by Gaumata the Liar.",
+      "contradiction": "Herodotus (3.67) notes all Asia mourned the dead king because he cut taxes and army service for three years. Nine rebellions—even in Cyrus’s homeland Persis—suggest subjects knew Darius had killed the real heir!"
+    },
+    {
+      "question": "Why did you marry Cyrus’s daughters Atossa and Artystone right after the killing?",
+      "dariusClaim": "Bisitun §1–4 claims Darius belonged to an ancient royal branch descended from Achaemenes—giving him a right to rule.",
+      "contradiction": "Darius’s own father Hystaspes was still alive yet never made king! Marrying Bardiya’s widow and Cyrus’s daughters looks like a desperate bid by a cousin to legitimise a coup."
+    }
+  ],
+  "juryScale": {
+    "heading": "Slide to Record Your Jury Reading of 522 BC",
+    "labels": [
+      "1 — Rightful Restorer (Darius told the truth)",
+      "2 — Mostly Honest (Exaggerated details only)",
+      "3 — Unproven Mystery (Too many gaps to tell)",
+      "4 — Suspicious Coup (Likely killed real Bardiya)",
+      "5 — Cold-Blooded Usurper (Pure cliff propaganda)"
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Why Does Bisitun Still Fool—or Warn—Historians Today?",
+    "question": "What is the sharpest lesson from cross-examining Darius’s Bisitun Inscription against Herodotus and Babylonian tablets?",
+    "options": [
+      {
+        "label": "Winners Carve the Cliff",
+        "summary": "Monumental stone inscriptions preserve the victor’s alibi, not neutral truth.",
+        "insight": "Crucial OCR Paper 1 judgement: never treat an ancient inscription as ‘more true’ than Greek writers just because it is older—Darius had a huge motive to lie."
+      },
+      {
+        "label": "Two Flawed Witnesses",
+        "summary": "Neither Darius nor Herodotus is spotless, yet clay tax tablets expose cracks.",
+        "insight": "Top-tier source evaluation: cross-checking royal propaganda against boring everyday business tablets from Babylon catches contradictions neither king nor historian wanted seen."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The Bisitun (Behistun) Inscription Translation",
+      "archiveOrMuseum": "Livius.org / UNESCO World Heritage (Iran)",
+      "note": "Read Darius’s full Old Persian cliff declaration alongside Henry Rawlinson’s 1840s decipherment story.",
+      "url": "https://www.livius.org/articles/place/behistun/"
+    },
+    {
+      "title": "Herodotus, Histories Book 3 (Sections 61–79)",
+      "archiveOrMuseum": "OCR Ancient History Prescribed Text",
+      "note": "Compare Darius’s terse cliff lines against Herodotus’ dramatic tale of the Seven Conspirators.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in the Bisitun Inscription (§10–14), Herodotus 3.61–79, and Neo-Babylonian tablet dates (522 BC)"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "sidcup_tin_noses_1917",
+  "unitId": "edexcel_medicine",
+  "lessonIndex": 25,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • Edexcel Paper 1",
+  "format": "innovation_flip",
+  "badge": "Medical-Art Flip Deck • 1917",
+  "readingMinutes": 4,
+  "title": "The Tin Noses Shop & Sidcup (1917): When Surgery Met Sculpture",
+  "subtitle": "Flip three Western Front medical breakthroughs to see how surgeons, sculptors, and portrait painters rebuilt shattered faces.",
+  "mysteryHook": "Modern steel helmets saved thousands of lives in WWI trenches, yet left faces exposed to jagged shrapnel and sniper bullets. Men with torn jaws or missing noses often hid indoors out of shame. At Queen’s Hospital in Sidcup and the ‘Tin Noses Shop’ in London, pioneering surgeons teamed up with sculptors and artists to give soldiers back both their faces and their confidence.",
+  "flipHeading": "Click Each Card to Flip From Battlefield Problem to 1917 Solution",
+  "flipCards": [
+    {
+      "badge": "Case 1 • Surgery",
+      "problemTitle": "Skin Grafts Rotted Before Healing",
+      "problemDetail": "Moving large flaps of skin from a soldier’s chest or shoulder up to his jaw often died mid-way because blood vessels were cut off.",
+      "innovator": "Harold Gillies (Sidcup, 1917)",
+      "solutionTitle": "The Tubed Pedicle Flap",
+      "solutionDetail": "New Zealand surgeon Harold Gillies rolled living skin into a sealed tube (‘pedicle’) still attached to its original blood supply—keeping tissue alive until it anchored to the face. Over 5,000 men received 11,000+ operations at Sidcup."
+    },
+    {
+      "badge": "Case 2 • Sculpture",
+      "problemTitle": "Wounds Beyond Even Surgery’s Reach",
+      "problemDetail": "When a soldier’s entire cheekbone, eye socket, or nose was shattered, even repeated grafts left painful gaps that frightened strangers in the street.",
+      "innovator": "Derwent Wood & Anna Coleman Ladd",
+      "solutionTitle": "The ‘Tin Noses Shop’ Masks",
+      "solutionDetail": "In Wandsworth, sculptor Francis Derwent Wood—and later Anna Coleman Ladd in Paris—used pre-war photos to cast wafer-thin copper masks painted in lifelike oils and held onto glasses."
+    },
+    {
+      "badge": "Case 3 • Medical Art",
+      "problemTitle": "Black-and-White Photos Hid Surgical Depth",
+      "problemDetail": "Early 1917 cameras captured harsh shadows, making it hard for teams at Queen’s Hospital to plan delicate multi-stage bone and tissue repairs.",
+      "innovator": "Henry Tonks (Slade Art Professor)",
+      "solutionTitle": "Surgical Pastel Portraits",
+      "solutionDetail": "Trained both as a surgeon and painter, Henry Tonks drew 72 hauntingly exact colour pastel portraits showing tissue tone, scar healing, and step-by-step plans for Gillies’s operating theatre."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Made Sidcup’s Facial Revolution Possible?",
+    "question": "Looking at all three flip cards, what mattered most in rebuilding soldiers’ lives after the Western Front?",
+    "options": [
+      {
+        "label": "Teamwork Across Disciplines",
+        "summary": "Putting surgeons, dentists, sculptors, and painters in one hospital.",
+        "insight": "A classic Medicine factor insight: war forced medical specialists to collaborate with artists and dentists rather than working in isolated silos."
+      },
+      {
+        "label": "Dignity Beyond Survival",
+        "summary": "Healing meant helping veterans return to public life, work, and family—not just staying alive.",
+        "insight": "Key context for KT5.6: plastic reconstruction and painted masks tackled mental trauma and social stigma as much as physical wounds."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Henry Tonks’s Queen’s Hospital Pastel Collection",
+      "archiveOrMuseum": "Royal College of Surgeons Hunterian Museum, London",
+      "note": "Explore the archived surgical drawings documenting Harold Gillies’s pioneering facial reconstructions.",
+      "url": "https://hunterianmuseum.org/"
+    },
+    {
+      "title": "Masks for Facial Disfigurement (1917–1919)",
+      "archiveOrMuseum": "Imperial War Museum / Smithsonian Archives",
+      "note": "Read how Francis Derwent Wood and Anna Coleman Ladd crafted custom painted copper masks for WWI veterans.",
+      "url": "https://www.iwm.org.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in Queen’s Hospital Sidcup archives (1917–21) and RCS Hunterian Museum collections"
+}

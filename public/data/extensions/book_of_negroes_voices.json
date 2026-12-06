@@ -36,7 +36,21 @@
         "\"Formerly the property of Genl. Washington; left him 7 years ago\""
       ]
     ],
-    "caption": "British and American officers checked passengers before sailing so former owners could later claim money. By accident, they created the richest surviving record of Black freedom seekers from the American Revolution."
+    "caption": "British and American officers checked passengers before sailing so former owners could later claim money. By accident, they created the richest surviving record of Black freedom seekers from the American Revolution.",
+    "rowInsights": [
+      {
+        "person": "Deborah Squash (Age 20)",
+        "beyondTheInk": "The clerk wrote only 'Stout wench', hiding her courage. She escaped George Washington's estate at sixteen and proved her General Birch freedom pass before sailing on Polly."
+      },
+      {
+        "person": "Boston King (Age 23)",
+        "beyondTheInk": "Behind the cold phrase 'Stout fellow' stood a skilled carpenter and preacher. His 1798 memoir reveals his terror during the 1783 peace talks before founding Freetown."
+      },
+      {
+        "person": "Harry Washington (Age 43)",
+        "beyondTheInk": "The register calls him a 'Fine fellow', almost masking seven years of dangerous service in the Black Pioneers after fleeing Mount Vernon to win his liberty."
+      }
+    ]
   },
   "profilesHeading": "Two Parallel Journeys Beyond the Ledger",
   "parallelProfiles": [
@@ -61,13 +75,26 @@
       "aftermathTag": "Became a teacher and preacher in Freetown, leaving one of the earliest Black autobiographies in Britain."
     }
   ],
-  "verdictPrompt": {
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
     "heading": "What the Clerk Recorded — and What the Ledger Hid",
-    "question": "British clerks wrote the Book of Negroes to settle money claims over people. Why is this list still so valuable for showing how enslaved people won their own freedom—and what parts of their real story can a clerk’s list never tell us?",
-    "starterStems": [
-      "The 1783 ledger proves enslaved people seized their own freedom because...",
-      "Comparing the clerk’s cold label ‘Stout fellow’ with Boston King’s own 1798 quote shows...",
-      "A clerk’s list can never tell us every feeling or motive because..."
+    "question": "British clerks wrote this list to settle money claims over people. What is its greatest value to historians today?",
+    "options": [
+      {
+        "label": "Proves Black Loyalists Seized Freedom",
+        "summary": "Thousands escaped plantations years before peace talks and claimed British freedom passes.",
+        "insight": "Deborah Squash and Harry Washington did not wait to be freed. By walking out during wartime, they forced Britain to honour its promises in 1783."
+      },
+      {
+        "label": "Cold Ink Needs Personal Memoirs",
+        "summary": "Clerks listed ages and ships, so we need Boston King’s 1798 voice to feel their fear and hope.",
+        "insight": "Putting TNA ledger rows beside King’s memoir turns numbers back into real people with families, skills, and tough choices."
+      },
+      {
+        "label": "Broken Promises After 1783",
+        "summary": "Escaping slavery was only step one, because Nova Scotia broke land promises and pushed families toward Sierra Leone.",
+        "insight": "Tracking Deborah Squash to Birchtown and Boston King to Freetown shows emancipation triggered decades of struggle for fair land."
+      }
     ]
   },
   "furtherCuriosity": [

@@ -52,15 +52,26 @@
       "Sutton Hoo sits right inside Raedwald’s East Anglian kingdom near Rendlesham."
     ]
   },
-  "verdictPrompt": {
-    "eyebrow": "Your Detective Conclusion",
-    "heading": "Case Closed—or Still a Mystery?",
-    "question": "Why do most archaeologists think Mound 1 belonged to King Raedwald—and why can we never be 100% sure?",
-    "printLines": 3,
-    "starterStems": [
-      "The strongest clue pointing to King Raedwald is...",
-      "The silver spoons and pagan weapons together show...",
-      "We can never be 100% sure because no..."
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "Case Closed — or Still a Mystery?",
+    "question": "Tap the big detective answer that best explains Sutton Hoo Mound 1!",
+    "options": [
+      {
+        "label": "Most Clues Point to King Raedwald",
+        "summary": "Coins match AD 625 and Christian spoons sit beside pagan battle gear.",
+        "insight": "Bede wrote that King Raedwald kept both faiths! Matching dates, East Anglian wealth, and mixed faith clues fit Raedwald best."
+      },
+      {
+        "label": "Rich Trade Across the Whole World",
+        "summary": "French gold coins and Indian gemstones prove Anglo-Saxon kings were not cut off.",
+        "insight": "Even a king buried beside a quiet Suffolk river wore treasures crafted from Sri Lanka, Greece, France, and Sweden."
+      },
+      {
+        "label": "We Still Cannot Be 100% Certain",
+        "summary": "Soil dissolved the body and no nameplate survived inside the ghost ship.",
+        "insight": "Real historians stay honest about missing clues! Mound 1 could hold another rich East Anglian leader from the same years."
+      }
     ]
   },
   "furtherCuriosity": [

@@ -1,0 +1,84 @@
+{
+  "slug": "john_blanke_microscope",
+  "unitId": "migrants_britain",
+  "lessonIndex": 4,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • Edexcel Paper 1",
+  "format": "source_microscope",
+  "badge": "Archival Microscope • 1511",
+  "readingMinutes": 4,
+  "title": "John Blanke’s 1511 Pay-Rise Petition: Under the Historian’s Microscope",
+  "subtitle": "Click four real clues inside a 6-line Tudor parchment to see how historians prove free Black Tudors held legal status at court.",
+  "mysteryHook": "Everyone spots John Blanke riding a grey horse with his royal green-and-gold turban on Henry VIII’s 1511 Westminster Tournament Roll. Yet few people know about the tiny parchment slip preserved at The National Archives (E 101/417/4). In it, Blanke wrote directly to the young King Henry VIII asking to double his daily wages—and won.",
+  "microscopeDoc": {
+    "heading": "Tap Four Clues Inside the 1511 Pay Petition",
+    "documentTitle": "John Blanke’s Petition for Increased Wages (Exchequer Accounts)",
+    "archiveRef": "The National Archives, Kew (TNA E 101/417/4)",
+    "introText": "“To the King our Sovereign Lord... humbly showeth unto your Highness your servant John Blanke, the Black Trumpet... considering the great cost and charge he hath had... it may please your Highness to grant him 16d by the day, as Dominic had.” [Signed by the King: HR]",
+    "hotspots": [
+      {
+        "phrase": "your servant John Blanke, the Black Trumpet",
+        "whatItProves": "‘Black Trumpet’ was his proud court title, not an insult. Paid directly by the Crown since Henry VII’s reign in 1507, Blanke worked alongside white royal musicians as a salaried court specialist."
+      },
+      {
+        "phrase": "16d by the day, as Dominic had",
+        "whatItProves": "Previously paid 8 pence (8d) a day, Blanke saw a deceased trumpeter named Dominic had earned 16 pence—and demanded exact equal pay for equal skill."
+      },
+      {
+        "phrase": "great cost and charge he hath had",
+        "whatItProves": "Blanke was about to marry and run a London household. Far from being enslaved property, he controlled his own money and supported his family inside English parish life."
+      },
+      {
+        "phrase": "Signed by the King: HR",
+        "whatItProves": "Henry VIII’s own royal signature (‘Henricus Rex’) approved the pay rise immediately. In 1512, the Great Wardrobe even gifted Blanke a violet wedding gown and bonnet."
+      }
+    ]
+  },
+  "mythsHeading": "Flip Three Common Myths Against the Tudor Archive",
+  "mythFlipCards": [
+    {
+      "myth": "No Black people lived in Britain before the 1948 Empire Windrush.",
+      "reality": "Historian Miranda Kaufmann traced over 360 African men, women, and children in Tudor and early Stuart parish, court, and tax records."
+    },
+    {
+      "myth": "Every African in Tudor England must have been enslaved.",
+      "reality": "English common law had no slavery statute in 1511. Blanke, Portsmouth diver Jacques Francis (1547), and weaver Reasonable Blackman lived as free wage earners."
+    },
+    {
+      "myth": "Ordinary Tudor migrants never left voices in royal records.",
+      "reality": "Blanke’s signed petition, Jacques Francis’s Admiralty court testimony, and Mary Fillis’s 1597 baptism entry prove migrants claimed legal rights in person."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Does One 6-Line Petition Change?",
+    "question": "Which single detail in TNA E 101/417/4 most powerfully reshapes how we picture Tudor England?",
+    "options": [
+      {
+        "label": "Legal Confidence",
+        "summary": "Blanke knew his rights well enough to demand equal pay with Dominic.",
+        "insight": "Spot on: petitioners only asked for double wages when they felt legally secure as valued royal specialists."
+      },
+      {
+        "label": "Royal Integration",
+        "summary": "Henry VIII personally signed ‘HR’ and later funded Blanke’s wedding outfit.",
+        "insight": "A key Paper 1 insight: Tudor court status depended far more on royal favour and rank than on later 18th-century racial slavery laws."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "John Blanke’s 1511 Petition (E 101/417/4)",
+      "archiveOrMuseum": "The National Archives, Kew",
+      "note": "View the high-resolution scan of Henry VIII’s royal monogram approving Blanke’s wage rise.",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/black-presence/"
+    },
+    {
+      "title": "Westminster Tournament Roll (1511)",
+      "archiveOrMuseum": "College of Arms, London",
+      "note": "The 60-foot painted vellum roll depicting Blanke twice on horseback during Prince Henry’s celebrations.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in TNA E 101/417/4 (1511) and College of Arms Westminster Tournament Roll"
+}

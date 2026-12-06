@@ -1,0 +1,72 @@
+{
+  "slug": "montgomery_strategy_switchboard",
+  "unitId": "usa",
+  "lessonIndex": 2,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension Reading • Edexcel Paper 3",
+  "format": "counterfactual_lab",
+  "badge": "Strategy Switchboard • 1955–1956",
+  "readingMinutes": 4,
+  "title": "Before Rosa Parks: The 1955 Montgomery Strategy Switchboard",
+  "subtitle": "Toggle four real protest pillars ON or OFF to see why a ‘spontaneous’ bus boycott actually took years of careful organising.",
+  "mysteryHook": "Many books still say Rosa Parks simply sat down because her feet were tired, sparking an accidental boycott. In truth, Parks was a trained NAACP investigator. Black women in Montgomery had already been waiting for the right legal test case since March 1955, when 15-year-old Claudette Colvin was arrested on a city bus.",
+  "switchHeading": "Flip Any Pillar OFF to Test What Kept the 381-Day Boycott Alive",
+  "strategySwitches": [
+    {
+      "dateTag": "Mar vs Dec 1955",
+      "pillarTitle": "Choosing Rosa Parks Over Claudette Colvin",
+      "whatHappened": "In March 1955, 15-year-old Claudette Colvin refused her seat first. Local leaders waited because white courts could smear an unmarried pregnant teenager—then rallied behind respected seamstress Rosa Parks in December.",
+      "ifRemoved": "Launching in March 1955 would have exposed Colvin to vicious press attacks that split conservative churchgoers. Even so, Colvin bravely became a key plaintiff in the winning Browder v. Gayle lawsuit!"
+    },
+    {
+      "dateTag": "Night of 1 Dec 1955",
+      "pillarTitle": "Jo Ann Robinson’s 52,000 Mimeographed Leaflets",
+      "whatHappened": "Through the midnight hours of 1–2 December, Alabama State professor Jo Ann Robinson and two students secretly printed 52,000 boycott flyers with the Women’s Political Council.",
+      "ifRemoved": "Without the Women’s Political Council distributing flyers across churches and barber shops before Monday morning, fewer than half of Black commuters would have stayed off buses."
+    },
+    {
+      "dateTag": "Dec 1955 – Dec 1956",
+      "pillarTitle": "The 300-Vehicle Carpool Network",
+      "whatHappened": "The MIA bought station wagons with church donations, ran 48 dispatch stations, and got Black cab drivers to match 10-cent bus fares across rain and heat.",
+      "ifRemoved": "Without reliable carpools for domestic workers walking six miles to work, economic exhaustion would have forced commuters back onto segregated buses within weeks."
+    },
+    {
+      "dateTag": "Nov 1956",
+      "pillarTitle": "Filing Federal Lawsuit Browder v. Gayle",
+      "whatHappened": "When white city officials arrested boycotters and refused to talk, NAACP lawyers challenged Alabama bus segregation under the 14th Amendment in federal court.",
+      "ifRemoved": "Even after cutting bus revenue by 65%, city leaders dug in. Without the Supreme Court’s November 1956 Browder v. Gayle ruling, the boycott alone might never have changed state law."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Really Broke Segregation on Montgomery’s Buses?",
+    "question": "After testing all four pillars on the switchboard, which factor deserves top credit for winning the 381-day boycott?",
+    "options": [
+      {
+        "label": "Grassroots Women’s Organising",
+        "summary": "Jo Ann Robinson’s WPC, Rosa Parks, and carpool riders made the boycott unbreakable.",
+        "insight": "A crucial Paper 3 correction: Dr King gave eloquent speeches, yet Black women’s networks built and ran the boycott from hour one."
+      },
+      {
+        "label": "Combination of Boycott + Federal Law",
+        "summary": "Economic pressure kept unity alive long enough for Browder v. Gayle to win in court.",
+        "insight": "Top causal thinking: mass protest created national pressure, while NAACP lawyers locked victory into binding federal constitutional law."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Jo Ann Robinson’s Boycott Flyer (2 December 1955)",
+      "archiveOrMuseum": "Alabama Department of Archives and History",
+      "note": "Read the mimeographed sheet urging Montgomery residents: ‘Don’t ride the bus to work, to town, to school, or any place on Monday.’",
+      "url": "https://digital.archives.alabama.gov/"
+    },
+    {
+      "title": "Claudette Colvin & Browder v. Gayle Case File (1956)",
+      "archiveOrMuseum": "U.S. National Archives",
+      "note": "Discover how four Montgomery women—including teenager Claudette Colvin—won the Supreme Court case ending bus segregation.",
+      "url": "https://www.archives.gov/"
+    }
+  ],
+  "provenanceNote": "Grounded in Jo Ann Robinson’s 1955 WPC records, MIA archives, and Browder v. Gayle (1956)"
+}

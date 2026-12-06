@@ -41,6 +41,28 @@
       "examples": "Exiled Sopade couriers smuggling miniature leaflets (Tarnschriften); Dietrich Bonhoeffer’s underground seminary and plot ties."
     }
   ],
+  "quickClassify": [
+    {
+      "scenario": "Whispering a joke about Hermann Göring’s medals in a Munich beer hall, while still paying Nazi charity collectors at the door.",
+      "correctTier": 1,
+      "feedback": "Tier 1 (Anpassung): Private grumbling did not challenge Nazi control when outward compliance stayed intact."
+    },
+    {
+      "scenario": "Teenagers in Hamburg growing long hair, dancing to banned American jazz, and welcoming Jewish friends into their club.",
+      "correctTier": 2,
+      "feedback": "Tier 2 (Nonkonformität): Swing Youth broke Nazi lifestyle rules for personal freedom without plotting a political coup."
+    },
+    {
+      "scenario": "Pastor Martin Niemöller preaching openly from his Berlin pulpit against Nazi attempts to rewrite Christian teaching.",
+      "correctTier": 3,
+      "feedback": "Tier 3 (Verweigerung / Resistenz): Publicly blocking specific Nazi demands on church conscience pushed back against total control."
+    },
+    {
+      "scenario": "Exiled Sopade couriers smuggling anti-Nazi leaflets hidden inside shampoo adverts to undermine Hitler’s dictatorship.",
+      "correctTier": 4,
+      "feedback": "Tier 4 (Widerstand): Organised, illegal underground networks directly aimed to weaken and overthrow the regime."
+    }
+  ],
   "scholarsHeading": "How Leading Historians Weigh Conformity vs Opposition",
   "historianPerspectives": [
     {
@@ -58,15 +80,27 @@
       "critiqueNote": "Sharpens Paper 3 Q3(d) answers by showing why partial dissent rarely threatened Nazi power."
     }
   ],
-  "verdictPrompt": {
+  "stancePrompt": {
     "eyebrow": "Grade 8/9 Nuance Upgrade",
-    "heading": "Rewrite a Weak All-or-Nothing Essay Claim",
+    "heading": "Upgrade an All-or-Nothing Essay Claim",
     "weakClaimToUpgrade": "Most Germans either completely supported Hitler or bravely resisted the Nazis between 1933 and 1939.",
-    "question": "Rewrite that weak sentence into a sharp 2–3 sentence Grade 8/9 judgement using at least two tiers from the scale above.",
-    "starterStems": [
-      "Rather than a simple split between loyalists and rebels, most Germans between 1933 and 1939...",
-      "While cultural non-conformity like the Swing Youth irritated Himmler, it differed from active Widerstand because...",
-      "As Kershaw and Fulbrook show, everyday grumbling could exist alongside..."
+    "question": "Which Grade 8/9 judgement replaces that weak claim best using Peukert’s ladder, Kershaw, and Fulbrook?",
+    "options": [
+      {
+        "label": "Everyday Complicity Alongside Grumbling",
+        "summary": "Most Germans complained about daily hardships while still joining Party groups and admiring Nazi wins.",
+        "insight": "Kershaw’s 'Hitler Myth' and Fulbrook both stress that Tier 1 grumbling rarely threatened Nazi rule when people kept conforming outward."
+      },
+      {
+        "label": "Cultural & Conscience Pushback (Tiers 2–3)",
+        "summary": "Groups like Swing Youth and the Confessing Church protected music or faith without trying to topple Hitler.",
+        "insight": "Separating lifestyle Nonkonformität and selective Resistenz from full Widerstand stops Paper 3 Q3(d) essays exaggerating rebellion."
+      },
+      {
+        "label": "Only Small Networks Attempted Resistance",
+        "summary": "True Tier 4 plots stayed tiny because Gestapo terror crushed organised socialist and underground networks early.",
+        "insight": "Combining Sopade leaflet smuggles with Himmler’s police terror explains both why heroic dissent existed and why no mass uprising broke out before 1939."
+      }
     ]
   },
   "furtherCuriosity": [

@@ -52,13 +52,26 @@
       "fatalRisk": "Breaks the sacred taboo against executing a crowned queen, outrages Catholic Europe, and speeds up Philip II’s 1588 Armada."
     }
   ],
-  "verdictPrompt": {
-    "heading": "Your Privy Council Advice (Optional)",
-    "question": "Even after Phelippes cracked the Babington cipher in July 1586, Elizabeth stalled until February 1587—and then jailed clerk William Davison for sending the warrant. Why was signing Mary’s execution the hardest decision of Elizabeth’s reign?",
-    "starterStems": [
-      "Cracking the Babington cipher changed Elizabeth’s dilemma because...",
-      "Elizabeth delayed for months after Fotheringhay because executing a crowned queen risked...",
-      "Ultimately, Burghley and Walsingham pushed ahead because..."
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Your Privy Council Advice to Elizabeth I",
+    "question": "Why was signing Mary, Queen of Scots’s death warrant the hardest decision of Elizabeth’s reign?",
+    "options": [
+      {
+        "label": "Taboo Against Killing an Anointed Queen",
+        "summary": "Executing a fellow monarch risked inviting Catholic crusades and weakening royal sacredness everywhere.",
+        "insight": "Elizabeth stalled for months and jailed clerk William Davison because killing an anointed queen shook every throne in Europe, inspiring Philip II’s 1588 Armada."
+      },
+      {
+        "label": "Waiting Left Elizabeth One Assassin Away",
+        "summary": "Ridolfi (1571), Throckmorton (1583), and Babington (1586) proved Mary stayed dangerous inside any castle.",
+        "insight": "Burghley and Walsingham argued mercy after Fotheringhay invited fresh Catholic plots, especially once Mary willed her claim to Spain."
+      },
+      {
+        "label": "Walsingham’s Intercept Changed Everything",
+        "summary": "Phelippes’s decoded 'THE SIX GENTLEMEN' line gave hard treason proof under the 1585 Act.",
+        "insight": "Without the beer-barrel cipher and Phelippes’s trap, Parliament and Privy Councillors could never have pinned an explicit murder plot directly on Mary."
+      }
     ]
   },
   "furtherCuriosity": [
