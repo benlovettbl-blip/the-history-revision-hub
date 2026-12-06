@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-05T23:16:32.929Z",
+  "updatedAt": "2026-12-06T00:39:55.094Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -5758,11 +5758,11 @@
       "uploadedAt": "2026-11-30T09:23:34.973Z"
     },
     "audio/lessons/crime_punishment/lesson_4_3_b1.mp3": {
-      "sha256": "20a363b86a06a7f8b1f950a3ac669137c7ca250cb74c13cd251dc9f26d6fc030",
-      "md5": "4fb59b5fae0e39867dac9a0d7b987159",
-      "bytes": 258668,
-      "mtimeMs": 1795993280906,
-      "uploadedAt": "2026-11-30T09:23:34.978Z"
+      "sha256": "4a71a2ec31618464bd38b837223c97b3a6388d0aa7036340f8990690e99da166",
+      "md5": "a120d6bc848dd1bf912dd28967832e41",
+      "bytes": 265868,
+      "mtimeMs": 1796513728796,
+      "uploadedAt": "2026-12-05T23:38:18.879Z"
     },
     "audio/lessons/crime_punishment/lesson_4_2_b5.mp3": {
       "sha256": "f34ac5e5512c8042f6f32ecc2d8862c15408a4bba0350528fe18748a7c1c98e8",
@@ -5954,11 +5954,11 @@
       "uploadedAt": "2026-11-30T09:23:35.189Z"
     },
     "audio/lessons/crime_punishment/timings.json": {
-      "sha256": "768900bb06301f7980c068ca6b97ffa010f9bd54decb31ac85beaca8d048992e",
-      "md5": "f6dd163b34c7b28a37586e61f2a20486",
-      "bytes": 34116,
-      "mtimeMs": 1795993452268,
-      "uploadedAt": "2026-11-30T09:23:35.196Z"
+      "sha256": "4ba9f520a35c37d1710011f0952fa4f1da9496b60d39afeb89b465be37f11bb5",
+      "md5": "bb4a5efb572f8198ad6d6861e97d72ff",
+      "bytes": 34115,
+      "mtimeMs": 1796513779565,
+      "uploadedAt": "2026-12-05T23:38:18.882Z"
     },
     "audio/lessons/crime_punishment/lesson_5_4_b1.mp3": {
       "sha256": "797b90b0be2fabb0273afd8115830266bf77d739c983e6603d24b486a191d2cf",
@@ -26611,11 +26611,11 @@
       "uploadedAt": "2026-11-30T09:24:07.835Z"
     },
     "audio/sources/crime_punishment/timings.json": {
-      "sha256": "ff40a080d90284f8f24b3691ab17c23e99398982558feeabec9ff0fecbab5498",
-      "md5": "96b3ab86f52f311ade4cffa5f44b8a2f",
-      "bytes": 11494,
-      "mtimeMs": 1795998113753,
-      "uploadedAt": "2026-11-30T09:24:07.842Z"
+      "sha256": "7d55e0727b3ba7469eb4a8ec44ed38e7f8ab1aa0dee6030d565a4fb7150d3be7",
+      "md5": "dbb57c2a3fd81dd8d6658261a7fa9a26",
+      "bytes": 12134,
+      "mtimeMs": 1796513896878,
+      "uploadedAt": "2026-12-05T23:38:18.849Z"
     },
     "audio/sources/crime_punishment/lesson_5_3_sE.mp3": {
       "sha256": "ce2536c2da47a7202e5a6fc3823d0b81ebfea712e3490ca8d354639a87946443",
@@ -37454,11 +37454,11 @@
       "uploadedAt": "2026-11-30T09:24:19.525Z"
     },
     "audio/visual_sheets/crime_punishment/l01_s3.mp3": {
-      "sha256": "a5b7969717db2c995667adfc435b28b6c125d4d298da5d78ce957998b7e3d3db",
-      "md5": "8426d15e4265169ce99485015638f017",
-      "bytes": 52364,
-      "mtimeMs": 1795968077000,
-      "uploadedAt": "2026-11-30T09:24:19.534Z"
+      "sha256": "0b7946131bbe16c905e5d3d52546d7461c315f44d6868770cd7197ad0bdd791f",
+      "md5": "bc59b10e45628f1b31670ef80c891c9f",
+      "bytes": 53516,
+      "mtimeMs": 1796513504593,
+      "uploadedAt": "2026-12-05T23:38:18.852Z"
     },
     "audio/visual_sheets/cold_war/l07_s2.mp3": {
       "sha256": "6a1429529b98ca5bc5123e8e1a4802a3bda967986191ce28e1feff623b5af5da",
@@ -37482,32 +37482,32 @@
       "uploadedAt": "2026-11-30T09:24:19.551Z"
     },
     "audio/visual_sheets/crime_punishment/l01_s1.mp3": {
-      "sha256": "08b858ea90b27a6d868b004577343b2cb2b5be5b820db4e85808a2b71d8969fb",
-      "md5": "b60a71e440f8cd9038fcdd9a6db52a5e",
-      "bytes": 76556,
-      "mtimeMs": 1795968076485,
-      "uploadedAt": "2026-11-30T09:24:19.557Z"
+      "sha256": "1f89ba1cfd0d4c9cd69ac02190a220f64bb532a12ef3856a88893337ba707359",
+      "md5": "bcdc3f93d70742bc500e9d9c34a8cbbc",
+      "bytes": 74540,
+      "mtimeMs": 1796513503644,
+      "uploadedAt": "2026-12-05T23:38:18.859Z"
     },
     "audio/visual_sheets/crime_punishment/l01_s4.mp3": {
-      "sha256": "4714975920d95f16f7dcbb992356e357c2556916c4f8f763382566f489a0fa32",
-      "md5": "f625457a06a435cc7a182f38ac61bd11",
-      "bytes": 50348,
-      "mtimeMs": 1795968077199,
-      "uploadedAt": "2026-11-30T09:24:19.576Z"
+      "sha256": "f8c370a6d8858ae94ee50e007ee112ff7784b35eb169a00eded0dd0862582e97",
+      "md5": "b2a15fefc6adccb77e6236a851b5715e",
+      "bytes": 48236,
+      "mtimeMs": 1796513505600,
+      "uploadedAt": "2026-12-05T23:38:18.874Z"
     },
     "audio/visual_sheets/crime_punishment/l01_s2.mp3": {
-      "sha256": "7cf884554c31feacbe5eb30785618e1784865713de8bfda9477a91dbffc7c96b",
-      "md5": "8a49f5cb5b48d73943bf259a21e1316b",
-      "bytes": 44108,
-      "mtimeMs": 1795968076786,
-      "uploadedAt": "2026-11-30T09:24:19.591Z"
+      "sha256": "4543dc6e257a84adf34e94a99c6f23fb95cee8b05bb533c0ebf3f40ebc33556a",
+      "md5": "ab74c1a0b32be1e0e64528e2b0a80a18",
+      "bytes": 38060,
+      "mtimeMs": 1796513504039,
+      "uploadedAt": "2026-12-05T23:38:18.922Z"
     },
     "audio/visual_sheets/crime_punishment/l01_s6.mp3": {
-      "sha256": "db870159dc7fa635e6b5db506c2018746385b7aee08747057f2ee19ad5dccd5e",
-      "md5": "952e757bd1d726007d0f354e30a7793a",
-      "bytes": 55532,
-      "mtimeMs": 1795968077642,
-      "uploadedAt": "2026-11-30T09:24:19.594Z"
+      "sha256": "2b9e0bd4bad27dbafbaa43fc6c7613068a9cabfe014c97a72cb50cdd440609d1",
+      "md5": "324273be23d25ca17a6adfef110d8bb8",
+      "bytes": 47756,
+      "mtimeMs": 1796513506867,
+      "uploadedAt": "2026-12-05T23:38:18.887Z"
     },
     "audio/visual_sheets/cold_war/l07_s5.mp3": {
       "sha256": "736aa31637b8d842c7626633a1f51b78fea6399c85d1d5020f0570f14cfa1686",
@@ -37524,928 +37524,928 @@
       "uploadedAt": "2026-11-30T09:24:19.604Z"
     },
     "audio/visual_sheets/crime_punishment/l02_s2.mp3": {
-      "sha256": "bf1ef4ed8a3b562794ad0c0656c964ed95dc9c39a7274f79b5f4c359816fac0b",
-      "md5": "3b90e8acdfc0a5f548914b9a89f21861",
-      "bytes": 42380,
-      "mtimeMs": 1795968078313,
-      "uploadedAt": "2026-11-30T09:24:19.619Z"
+      "sha256": "708dc4d2e3b1661f14c94db4cf6c23091716b1883988c8de2ac4dd8234177a70",
+      "md5": "6de5f3b3b5f26f741c55d06a16a4c72d",
+      "bytes": 44012,
+      "mtimeMs": 1796513508332,
+      "uploadedAt": "2026-12-05T23:38:18.918Z"
     },
     "audio/visual_sheets/crime_punishment/l02_s4.mp3": {
-      "sha256": "94b0b0cd3b5c0c552c506bb8439879add520593f172a98130b591ed4e718c211",
-      "md5": "7acc820c6d5f97fc42de33624b077aba",
-      "bytes": 47276,
-      "mtimeMs": 1795968078735,
-      "uploadedAt": "2026-11-30T09:24:19.623Z"
+      "sha256": "666b065ab780de7c1a51bc420d877df66e88b4cecddc29c157299939a62b35f7",
+      "md5": "3d398bf074449f46b218ac0f800f693c",
+      "bytes": 39788,
+      "mtimeMs": 1796513509685,
+      "uploadedAt": "2026-12-05T23:38:18.897Z"
     },
     "audio/visual_sheets/crime_punishment/l02_s1.mp3": {
-      "sha256": "db0d5fe8d8270d8b1ce861d584f8e7388baa785872eae0e8598e64ac7c3eef9c",
-      "md5": "16020008b6fc7f397fd2fec1e6b80cec",
-      "bytes": 69932,
-      "mtimeMs": 1795968078123,
-      "uploadedAt": "2026-11-30T09:24:19.626Z"
+      "sha256": "4636d7891cd3da258b5f436621493f71b5ce0c39b9e15502d4b04a13c5a33f0b",
+      "md5": "e310f07861d6202479878037423cde07",
+      "bytes": 63116,
+      "mtimeMs": 1796513507687,
+      "uploadedAt": "2026-12-05T23:38:18.900Z"
     },
     "audio/visual_sheets/crime_punishment/l01_takeaway.mp3": {
-      "sha256": "dad48d10b051a4f8003933b70b96e1c827ef932f68164352b65ddca340069234",
-      "md5": "705ca9ba8f64b2cc0a31987e1c354ab9",
-      "bytes": 77708,
-      "mtimeMs": 1795968077890,
-      "uploadedAt": "2026-11-30T09:24:19.628Z"
+      "sha256": "26db2b5d247b9d033fcc81ea421de2583e7d9eb1d3987d2b68b39f4b58844417",
+      "md5": "c4b5d8104fa4d6751d5d87b86f6e40e8",
+      "bytes": 69068,
+      "mtimeMs": 1796513507268,
+      "uploadedAt": "2026-12-05T23:38:18.854Z"
     },
     "audio/visual_sheets/crime_punishment/l02_s5.mp3": {
-      "sha256": "1fa687fff698bb0eb3d9803dbaa21d42eb835607c6224af75d659c0867af016d",
-      "md5": "71c2f1ba864232874d204309f9deacfe",
-      "bytes": 41036,
-      "mtimeMs": 1795968078919,
-      "uploadedAt": "2026-11-30T09:24:19.631Z"
+      "sha256": "abc10c103367ec26217281b0f8e888ad6a56455fa95a6cddc6c0f9b69b0fdf4c",
+      "md5": "f21c7c015cfa4556906f354d9c726477",
+      "bytes": 39500,
+      "mtimeMs": 1796513510372,
+      "uploadedAt": "2026-12-05T23:38:19.063Z"
     },
     "audio/visual_sheets/crime_punishment/l02_takeaway.mp3": {
-      "sha256": "412205ab04d7495d0294d79c3426d8672f6e1d6cd9e28767ce1ccc5b5f4ddda9",
-      "md5": "ff9c324758f2de4ee984df224fb643df",
-      "bytes": 84140,
-      "mtimeMs": 1795968079425,
-      "uploadedAt": "2026-11-30T09:24:19.634Z"
+      "sha256": "3db77812db567b4dc991cfcf3d294c56cf5ab17f3022976332eba138493b7415",
+      "md5": "26f1b0a7962ad8724ec6f415bd44179c",
+      "bytes": 67052,
+      "mtimeMs": 1796513511618,
+      "uploadedAt": "2026-12-05T23:38:19.010Z"
     },
     "audio/visual_sheets/crime_punishment/l03_s1.mp3": {
-      "sha256": "bf466ca5d5bd3995796792a3264c1d5f4906d1296dc15a6baa5221e34244c9b5",
-      "md5": "d3d74ea248f4adbe976edec0dfffd288",
-      "bytes": 71468,
-      "mtimeMs": 1795968079688,
-      "uploadedAt": "2026-11-30T09:24:19.638Z"
+      "sha256": "427230b1bc8ca96c1638c8e44255f30572bf627001d0cb1233c79f71cbfc9b09",
+      "md5": "ffa02e703deea6c1d43298e9382c4d21",
+      "bytes": 79052,
+      "mtimeMs": 1796513512105,
+      "uploadedAt": "2026-12-05T23:38:19.204Z"
     },
     "audio/visual_sheets/crime_punishment/l02_s6.mp3": {
-      "sha256": "2e7540100b4d6fd257436cfeb39bfafd79ae7e413e94949624c1a5453dd8a5e4",
-      "md5": "010a7fc7ef6300d9eb9bf342def424f8",
-      "bytes": 56396,
-      "mtimeMs": 1795968079159,
-      "uploadedAt": "2026-11-30T09:24:19.641Z"
+      "sha256": "44fc87a33a6ea1ba1eedbb9b0facf8a60633eebf84fcec8d07a118a44cd2c30e",
+      "md5": "cb724e9b2898132355c5c75cc35ca7ff",
+      "bytes": 52652,
+      "mtimeMs": 1796513511113,
+      "uploadedAt": "2026-12-05T23:38:18.986Z"
     },
     "audio/visual_sheets/crime_punishment/l03_s2.mp3": {
-      "sha256": "927b54b8afc45f76846174e28ccb6e2ae18c5913eabe2672f9eade0f1463c6ae",
-      "md5": "332de303bd01324222b66b7300ce0fc0",
-      "bytes": 53324,
-      "mtimeMs": 1795968080171,
-      "uploadedAt": "2026-11-30T09:24:19.643Z"
+      "sha256": "60eeca6cc6c48c9cd33a2aa0e0f6dfa9f710e4f18003f74d85943256ef2fd652",
+      "md5": "34f2c21153b32a8ae122100c39f565be",
+      "bytes": 52076,
+      "mtimeMs": 1796513517048,
+      "uploadedAt": "2026-12-05T23:38:19.073Z"
     },
     "audio/visual_sheets/crime_punishment/l03_s3.mp3": {
-      "sha256": "2774505123182634b362188d18969063833766576c01d50dce05b35c7d9502d5",
-      "md5": "7ac4d28de690763554959dc1b5d86c06",
-      "bytes": 50828,
-      "mtimeMs": 1795968080402,
-      "uploadedAt": "2026-11-30T09:24:19.651Z"
+      "sha256": "4a36dd54593ebf8f8f5884a1290273479e470e83e0683582d83cccd493c0f50b",
+      "md5": "80df7ee79ba5a0bfbaf5c26e2928b1a8",
+      "bytes": 49004,
+      "mtimeMs": 1796513517507,
+      "uploadedAt": "2026-12-05T23:38:19.006Z"
     },
     "audio/visual_sheets/crime_punishment/l02_s3.mp3": {
-      "sha256": "2eb058d723387421cfc98ef34070eec9de9b95cda9116d2ee2bde9135e976649",
-      "md5": "6c02ef6b3595ed28f44d7e6615354e75",
-      "bytes": 51596,
-      "mtimeMs": 1795968078520,
-      "uploadedAt": "2026-11-30T09:24:19.656Z"
+      "sha256": "159047b31357cf298a43720a2f95188046c2b8c8d123cf863c6a9d7a8d42f06e",
+      "md5": "27adcba4f8a2bf2c2a74c52bf9fc64f4",
+      "bytes": 46508,
+      "mtimeMs": 1796513508971,
+      "uploadedAt": "2026-12-05T23:38:18.833Z"
     },
     "audio/visual_sheets/crime_punishment/l03_s4.mp3": {
-      "sha256": "c879e5e86fda961bbc7052318e931fd4e0e19844e13c67456d9cdeb6201f2048",
-      "md5": "c4a9c6af12d6c6faa9278284945e80b7",
-      "bytes": 48428,
-      "mtimeMs": 1795968080607,
-      "uploadedAt": "2026-11-30T09:24:19.662Z"
+      "sha256": "4f95f11806eb34685bc949bb049ce48b4063d5a4f93988eb233144a25a939344",
+      "md5": "0e49c34f008f75f389e9006fc75f9b3d",
+      "bytes": 51116,
+      "mtimeMs": 1796513517963,
+      "uploadedAt": "2026-12-05T23:38:19.051Z"
     },
     "audio/visual_sheets/crime_punishment/l01_s5.mp3": {
-      "sha256": "12b324c72c4ba4da6d4bad92df97843c20eef018362e1b61812fe5f8e33a0a2e",
-      "md5": "e20a3e1a655d09efb08256d955e37fbd",
-      "bytes": 48812,
-      "mtimeMs": 1795968077406,
-      "uploadedAt": "2026-11-30T09:24:19.671Z"
+      "sha256": "20a418a5971ad9c0bc34444a2140c507c1f533ba1ba29e154474bb658f9798f6",
+      "md5": "955c13d99e5283cca6759d5da85de1da",
+      "bytes": 40076,
+      "mtimeMs": 1796513506496,
+      "uploadedAt": "2026-12-05T23:38:18.885Z"
     },
     "audio/visual_sheets/crime_punishment/l04_s1.mp3": {
-      "sha256": "59a996f8cbdff6f3259a3df06245941fdf9331676fa6f509246b449a2509ccbf",
-      "md5": "44c9514dc08fd86b02d079c57d8227fa",
-      "bytes": 74252,
-      "mtimeMs": 1795968081586,
-      "uploadedAt": "2026-11-30T09:24:19.692Z"
+      "sha256": "ac5ce5ff71d9ff8c78185bd885ffaf0128888548a29fdc9eaabd2a8881b4016a",
+      "md5": "0cb574c9de277c0ad51c8745dba3218a",
+      "bytes": 73388,
+      "mtimeMs": 1796513520401,
+      "uploadedAt": "2026-12-05T23:38:19.039Z"
     },
     "audio/visual_sheets/crime_punishment/l04_s2.mp3": {
-      "sha256": "0a9e7f88be22e59369b7ed18122d40fb4b210a2898da1f6dcb7c6917b76e7629",
-      "md5": "a49c8c5c185d36953f547abe58ab8088",
-      "bytes": 50060,
-      "mtimeMs": 1795968081806,
-      "uploadedAt": "2026-11-30T09:24:19.696Z"
+      "sha256": "3c6d4ecd02cc7f529ca41ebf61a396f8378d2d519ef28b0d4e3063d27bb5f87b",
+      "md5": "b6a2a0ce369fa83eddcf661211311a77",
+      "bytes": 52268,
+      "mtimeMs": 1796513520935,
+      "uploadedAt": "2026-12-05T23:38:19.123Z"
     },
     "audio/visual_sheets/crime_punishment/l03_takeaway.mp3": {
-      "sha256": "7d3d8dc8ad486497237394a096a5a078aa8100fe00d4d03a13bd2c5a92bdee0a",
-      "md5": "f757d13d3bada824c395b5ea1af34b0e",
-      "bytes": 111692,
-      "mtimeMs": 1795968081339,
-      "uploadedAt": "2026-11-30T09:24:19.704Z"
+      "sha256": "d460908916d3df75286a740d439fa8fdb06205ab22a03940c04e838c1a14968b",
+      "md5": "a153e3bcbe97c6b384b2712084503b4f",
+      "bytes": 70988,
+      "mtimeMs": 1796513519462,
+      "uploadedAt": "2026-12-05T23:38:19.324Z"
     },
     "audio/visual_sheets/crime_punishment/l04_s3.mp3": {
-      "sha256": "4b1ddc39034bf89a94ef1a02225bfe8c8b0eebafbbf8d4f64550402699ab541d",
-      "md5": "6470ad8f5880cfd2549d052cfa0144de",
-      "bytes": 47756,
-      "mtimeMs": 1795968082012,
-      "uploadedAt": "2026-11-30T09:24:19.708Z"
+      "sha256": "1e988e0fc4a3a981d8ae416608fed26ff8b4a4cbbb8fb171bda7a053420d8684",
+      "md5": "12a94b77a2e9ec5fa709020674dfcd2d",
+      "bytes": 48236,
+      "mtimeMs": 1796513521618,
+      "uploadedAt": "2026-12-05T23:38:19.094Z"
     },
     "audio/visual_sheets/crime_punishment/l03_s5.mp3": {
-      "sha256": "d9bcf204fbbe61ad196ce792d11b0e3c48dd515d207581e0d7c90135ebba0600",
-      "md5": "d33197703d9a47f21ca9176255ac862e",
-      "bytes": 45356,
-      "mtimeMs": 1795968080807,
-      "uploadedAt": "2026-11-30T09:24:19.722Z"
+      "sha256": "28115ed885c4b5f8cc20fdc2b049904aecf279419e18fb37b414c3fe07252785",
+      "md5": "9f1ca5679bc3a528f48991f7cc212825",
+      "bytes": 45068,
+      "mtimeMs": 1796513518358,
+      "uploadedAt": "2026-12-05T23:38:19.045Z"
     },
     "audio/visual_sheets/crime_punishment/l04_s4.mp3": {
-      "sha256": "83d3a44438628ad4814986250870fa5ff1d32c080743899d518d068b734598b1",
-      "md5": "4355bfd640428537af044768ee5e0c0a",
-      "bytes": 52748,
-      "mtimeMs": 1795968082240,
-      "uploadedAt": "2026-11-30T09:24:19.725Z"
+      "sha256": "cb8660bbf35661abac72c5f226ade8c8b2d5ca5147d022b956db89e02278430a",
+      "md5": "2649f3b234257e9302ada19ccf80a04e",
+      "bytes": 46412,
+      "mtimeMs": 1796513522283,
+      "uploadedAt": "2026-12-05T23:38:19.064Z"
     },
     "audio/visual_sheets/crime_punishment/l04_s6.mp3": {
-      "sha256": "100e435efcdac963509c78ed437552ef5d8909e80778bd604b87f6ce1c89a850",
-      "md5": "54bcec2fd1a49f3eed77932733cc9e6b",
-      "bytes": 43916,
-      "mtimeMs": 1795968082700,
-      "uploadedAt": "2026-11-30T09:24:19.728Z"
+      "sha256": "37b2fe4195ccb9d927071e4455e9db43481bca6a0cfeb4c7d89c8476663b5a7c",
+      "md5": "aa50fa9ef7e3757cc8b2611b74825eba",
+      "bytes": 44012,
+      "mtimeMs": 1796513524717,
+      "uploadedAt": "2026-12-05T23:38:19.078Z"
     },
     "audio/visual_sheets/crime_punishment/l03_s6.mp3": {
-      "sha256": "11e57282e40a26d7a3c7bbe6c8acbab5173d7dcc02ea8319f856caf7c65e9402",
-      "md5": "2e17fd51261470e4297d2969468315e7",
-      "bytes": 56876,
-      "mtimeMs": 1795968081019,
-      "uploadedAt": "2026-11-30T09:24:19.733Z"
+      "sha256": "0bf68b7afd3d78068a138bc48f6a17323f3f02a6f09e08ea118ab0e05dc59a8d",
+      "md5": "b4066c940a6fe90807790c00768f4650",
+      "bytes": 57932,
+      "mtimeMs": 1796513518791,
+      "uploadedAt": "2026-12-05T23:38:19.109Z"
     },
     "audio/visual_sheets/crime_punishment/l04_s5.mp3": {
-      "sha256": "91221dc0816ac40a9d4d178e15ca944ba77988dc09a1708f11548ca98ba65dd3",
-      "md5": "c5e0d78cc6018b59a639d002951b5b33",
-      "bytes": 51308,
-      "mtimeMs": 1795968082485,
-      "uploadedAt": "2026-11-30T09:24:19.737Z"
+      "sha256": "35a54b048d274c8ce09af27f2317ad36ef8a08a1f623a2eba462ad5c2cc11410",
+      "md5": "bea66c3b78df99827395576f13a1eb30",
+      "bytes": 48620,
+      "mtimeMs": 1796513523865,
+      "uploadedAt": "2026-12-05T23:38:19.091Z"
     },
     "audio/visual_sheets/crime_punishment/l04_takeaway.mp3": {
-      "sha256": "b583eb52c30fc32ac4ac0476ea501f6e0ff2ca0d66bcbf00719653b1b3157955",
-      "md5": "97fa381c9baac4ca1e5eb68ddbb8bd1f",
-      "bytes": 91820,
-      "mtimeMs": 1795968082970,
-      "uploadedAt": "2026-11-30T09:24:19.740Z"
+      "sha256": "9ba4c32cbcdd7ce190966d3f2a43485b33ae49cfb197cf72eb8caf2f0106d734",
+      "md5": "a0333907256db44d7c0a4d6b4b0353bc",
+      "bytes": 66956,
+      "mtimeMs": 1796513525621,
+      "uploadedAt": "2026-12-05T23:38:19.142Z"
     },
     "audio/visual_sheets/crime_punishment/l05_s3.mp3": {
-      "sha256": "f3ddfb11c14bb80ef64393f2a2ab72f2220522c8c4bacedf00219eb000f57c2a",
-      "md5": "1c777da82c4f3c465a8e5b102af53e83",
-      "bytes": 49868,
-      "mtimeMs": 1795968095658,
-      "uploadedAt": "2026-11-30T09:24:19.745Z"
+      "sha256": "d0fdea1ed4cff86072ed1276974f02a44737b93b11b78e9bc9cd6f54fa05a3ca",
+      "md5": "860876fe130112c0b5b4be8aade5ce09",
+      "bytes": 51020,
+      "mtimeMs": 1796513528837,
+      "uploadedAt": "2026-12-05T23:38:19.235Z"
     },
     "audio/visual_sheets/crime_punishment/l05_s2.mp3": {
-      "sha256": "c2dd5a6eeb3031871d443f26ab2bbf9b28e3e210273d7d777bff1befedcb4d82",
-      "md5": "bc1e4e70b015299f92768b0cec662756",
-      "bytes": 53900,
-      "mtimeMs": 1795968083607,
-      "uploadedAt": "2026-11-30T09:24:19.754Z"
+      "sha256": "e729c90f661cdba74d7431e8ceb768570a6aea66114856ef2b9c3429cce13cc0",
+      "md5": "ddcdc46b5cba182cc5c25a4cb118c27b",
+      "bytes": 51884,
+      "mtimeMs": 1796513527592,
+      "uploadedAt": "2026-12-05T23:38:19.138Z"
     },
     "audio/visual_sheets/crime_punishment/l05_s4.mp3": {
-      "sha256": "d9f7b0fea0f2aa268e443b27fe080281caca53313be639517fce50c3ad20a701",
-      "md5": "a3c1e383c9bd757f6aa2443056273fcc",
-      "bytes": 45740,
-      "mtimeMs": 1795968095863,
-      "uploadedAt": "2026-11-30T09:24:19.757Z"
+      "sha256": "a1b972daa12d679b7aa820904caea90ecd3bf87790cca880b8bf6533bd06187d",
+      "md5": "87c56f4c19a83279bf46ab593e09b919",
+      "bytes": 44396,
+      "mtimeMs": 1796513529238,
+      "uploadedAt": "2026-12-05T23:38:19.200Z"
     },
     "audio/visual_sheets/crime_punishment/l06_s2.mp3": {
-      "sha256": "82ddeed194b622a20614f7d978de796eb34c26cb186ffdd2ed74c7eb496f340f",
-      "md5": "01bedac1c65b8c5975b2036b47495b00",
-      "bytes": 49868,
-      "mtimeMs": 1795968097104,
-      "uploadedAt": "2026-11-30T09:24:19.771Z"
+      "sha256": "0073daa14d0cf6c698713e6434de9303f89d87b1a64c1813bd8fd370e25b3638",
+      "md5": "684e52c7ba588ccaa24b2212e782505d",
+      "bytes": 64748,
+      "mtimeMs": 1796513532201,
+      "uploadedAt": "2026-12-05T23:38:19.245Z"
     },
     "audio/visual_sheets/crime_punishment/l05_takeaway.mp3": {
-      "sha256": "64ac3399a32e06b09365a5cc7b5265888a7daf498bb063fb2d05fed4faf6723a",
-      "md5": "847124923d40ba8b8935591de70c03cf",
-      "bytes": 87020,
-      "mtimeMs": 1795968096542,
-      "uploadedAt": "2026-11-30T09:24:19.788Z"
+      "sha256": "32726a3c65d4e6703d508e4a7a264fc9ba95f13b43d0ddfc366ff804aaead55c",
+      "md5": "636d20cb30d8be56fce1f9f9727cb376",
+      "bytes": 76748,
+      "mtimeMs": 1796513530983,
+      "uploadedAt": "2026-12-05T23:38:19.261Z"
     },
     "audio/visual_sheets/crime_punishment/l06_s4.mp3": {
-      "sha256": "127500d8cd17c845f39fa4dbc1261fc6a40d155d1d6eb8513dbb0f87a40cb6bd",
-      "md5": "d43131c000e2a6c9a65d5ff87a2d07a6",
-      "bytes": 47180,
-      "mtimeMs": 1795968097537,
-      "uploadedAt": "2026-11-30T09:24:19.793Z"
+      "sha256": "5daf8cccc8c55a1bd3653d68dea89a7febd30429c6bd9d30d7bc9db68465229c",
+      "md5": "2671049cf7ed22afbb1da78abcf228fc",
+      "bytes": 46028,
+      "mtimeMs": 1796513533874,
+      "uploadedAt": "2026-12-05T23:38:19.336Z"
     },
     "audio/visual_sheets/crime_punishment/l06_s3.mp3": {
-      "sha256": "1961bb0333b5cce6a22747ab09c0ce82eda12c52fb9ecbf7dba0ce85b5d04f97",
-      "md5": "d18dce37dcfb6930cf910b63095a9aa7",
-      "bytes": 48236,
-      "mtimeMs": 1795968097323,
-      "uploadedAt": "2026-11-30T09:24:19.796Z"
+      "sha256": "effc1e11b0107da0ada3f42577b3816d328c68a2e72a3d2192c30b32f14e3a6d",
+      "md5": "c126cf469d66fae8ee57ab572c451e13",
+      "bytes": 44780,
+      "mtimeMs": 1796513532988,
+      "uploadedAt": "2026-12-05T23:38:19.263Z"
     },
     "audio/visual_sheets/crime_punishment/l06_s1.mp3": {
-      "sha256": "05c716809de6ceef11995cc664720de690092d5ddef5614a11f6a200f2cce23c",
-      "md5": "816edc5b5808f98f108f16d4b204612d",
-      "bytes": 72524,
-      "mtimeMs": 1795968096871,
-      "uploadedAt": "2026-11-30T09:24:19.800Z"
+      "sha256": "5e461e3cb8f77ac03d125b9ff5b0fc157209d807ca4cb9bf29442fffc9463852",
+      "md5": "9292c8091fe9a4055e016852270d05ae",
+      "bytes": 70220,
+      "mtimeMs": 1796513531651,
+      "uploadedAt": "2026-12-05T23:38:19.259Z"
     },
     "audio/visual_sheets/crime_punishment/l05_s5.mp3": {
-      "sha256": "2fe28861f5b4e35912c88216797d2eb1ee7ef7f90bcdb955d0d17b679e13d7b4",
-      "md5": "0374b29c50bfdf729beea464c112fe49",
-      "bytes": 44204,
-      "mtimeMs": 1795968096065,
-      "uploadedAt": "2026-11-30T09:24:19.803Z"
+      "sha256": "2f38845f086437d88a7c9a7073301c0659eab8e70ad0ec40a603ea29e92d3ff7",
+      "md5": "5b9e6443cd497c430431834014ba8a04",
+      "bytes": 41036,
+      "mtimeMs": 1796513529781,
+      "uploadedAt": "2026-12-05T23:38:19.230Z"
     },
     "audio/visual_sheets/crime_punishment/l05_s6.mp3": {
-      "sha256": "4e06f9d2cdc13469858b072f1e4c0a137ac7afa72d684db3b35352bdf24ab748",
-      "md5": "9525d7202b7d57e1255a93c593813680",
-      "bytes": 45644,
-      "mtimeMs": 1795968096258,
-      "uploadedAt": "2026-11-30T09:24:19.806Z"
+      "sha256": "b7f3c60681e73dad38256e6d2ac2a701df4c175ccde1caec7700fe6d694208e6",
+      "md5": "f95963d81a738d27e4c98c55e88789ea",
+      "bytes": 48524,
+      "mtimeMs": 1796513530551,
+      "uploadedAt": "2026-12-05T23:38:19.253Z"
     },
     "audio/visual_sheets/crime_punishment/l06_s6.mp3": {
-      "sha256": "f7543049a6c7532619f2fd2e628792b15cdcffc031b01941cf3f2f9ffa7e9eec",
-      "md5": "1963adf674a2691dc1680d7b31e3d003",
-      "bytes": 42860,
-      "mtimeMs": 1795968098026,
-      "uploadedAt": "2026-11-30T09:24:19.809Z"
+      "sha256": "d93eda87fc115f8d671cff194f4c753cc52a0af6a6752c48fc4035dd9517ff15",
+      "md5": "3cb07807f4c2bbfeecf64830000fffc0",
+      "bytes": 43340,
+      "mtimeMs": 1796513535186,
+      "uploadedAt": "2026-12-05T23:38:19.329Z"
     },
     "audio/visual_sheets/crime_punishment/l06_takeaway.mp3": {
-      "sha256": "21e201c985265fbc64bab1a0fd0fec17ea7f532ab439bd5103f2a250f17c2268",
-      "md5": "cb4ffce2649baf51350a63a89273b991",
-      "bytes": 77036,
-      "mtimeMs": 1795968098325,
-      "uploadedAt": "2026-11-30T09:24:19.824Z"
+      "sha256": "81f8505f2d76ca21bff915e9a25099167d6a2542d039bb8b2599d40b9cfde112",
+      "md5": "2df0148e219d99bea46d0acdfa4fb53a",
+      "bytes": 69068,
+      "mtimeMs": 1796513535985,
+      "uploadedAt": "2026-12-05T23:38:19.365Z"
     },
     "audio/visual_sheets/crime_punishment/l07_s4.mp3": {
-      "sha256": "4e24c281bf2ca9427f4f89bdd703b7cb1dfb3cdcde0fde076eec1fe5f78dc618",
-      "md5": "932b9f3ab54c35c8db51be4658970da4",
-      "bytes": 44396,
-      "mtimeMs": 1795968067923,
-      "uploadedAt": "2026-11-30T09:24:19.828Z"
+      "sha256": "e53fe8078cbd084e0c55253b1d39b13315f41ce1a216d34fc966d8a7c9c55d5e",
+      "md5": "25da4fa07ef2d6ce76af79a786169959",
+      "bytes": 48140,
+      "mtimeMs": 1796513541464,
+      "uploadedAt": "2026-12-05T23:38:19.401Z"
     },
     "audio/visual_sheets/crime_punishment/l06_s5.mp3": {
-      "sha256": "c437f7ddeb9ff4cf4ca1138378fb34d250677a0fff2941361652a18f4233076a",
-      "md5": "a4c6b84c1d339e6f0319e9ea7caba088",
-      "bytes": 47756,
-      "mtimeMs": 1795968097817,
-      "uploadedAt": "2026-11-30T09:24:19.831Z"
+      "sha256": "397c5b5cc03809c786b952edef7a20dcaa1f9aa8bbc65a3282185fd6064ca047",
+      "md5": "312f079a87ea229932b4b0ae5f765c99",
+      "bytes": 44972,
+      "mtimeMs": 1796513534450,
+      "uploadedAt": "2026-12-05T23:38:19.311Z"
     },
     "audio/visual_sheets/crime_punishment/l07_s1.mp3": {
-      "sha256": "6f3e9db08fe109419d9e9de33b8319a43d67bd9828c23d8607cda2193d6822b1",
-      "md5": "1382a0b87375b56e9d85638be9e2b38a",
-      "bytes": 70796,
-      "mtimeMs": 1795968098592,
-      "uploadedAt": "2026-11-30T09:24:19.835Z"
+      "sha256": "4ca2368f57d6c8768bdd2909e71106fa0781f47b667fb8c0cd074cb4951a98c9",
+      "md5": "d3bf2b316a478ec25c3b26ad2e840f81",
+      "bytes": 79436,
+      "mtimeMs": 1796513537274,
+      "uploadedAt": "2026-12-05T23:38:19.349Z"
     },
     "audio/visual_sheets/crime_punishment/l07_s2.mp3": {
-      "sha256": "51f3510a9a3eb4a0e9e93eee6570bb2e1583be402f8464dbef9381d85c7c0e71",
-      "md5": "edef2a547ddc60708c2735904dcb23a4",
-      "bytes": 45164,
-      "mtimeMs": 1795968098804,
-      "uploadedAt": "2026-11-30T09:24:19.840Z"
+      "sha256": "1d374a16c59673f89aa1963df69b4266901c90810bd847cc8e9276228d6ed5e4",
+      "md5": "8f1d182591936ce67011b892f459a596",
+      "bytes": 44012,
+      "mtimeMs": 1796513539150,
+      "uploadedAt": "2026-12-05T23:38:19.393Z"
     },
     "audio/visual_sheets/crime_punishment/l05_s1.mp3": {
-      "sha256": "b5f462d71bbb943f81d89d48d7bb801e46cea4d65fa62855e17e1d90d4f2441b",
-      "md5": "cc3859f9a77a27f787561e87c52306a9",
-      "bytes": 69740,
-      "mtimeMs": 1795968083221,
-      "uploadedAt": "2026-11-30T09:24:19.842Z"
+      "sha256": "b0ea8387a73a6cda5a32cc7b7682a61683432c0c9d00dacef2de0101b0a0e9cd",
+      "md5": "4c5bd7a32553fc89ace9808d5316a517",
+      "bytes": 65900,
+      "mtimeMs": 1796513526617,
+      "uploadedAt": "2026-12-05T23:38:19.219Z"
     },
     "audio/visual_sheets/crime_punishment/l07_s3.mp3": {
-      "sha256": "2b94a2ac3167ed2f6a9f98a09d8d583fc5be404eb4fe673f1145a88fd977f476",
-      "md5": "d90b37edca41b817c7c7b8ee94b3ca85",
-      "bytes": 45452,
-      "mtimeMs": 1795968099006,
-      "uploadedAt": "2026-11-30T09:24:19.854Z"
+      "sha256": "07d5198ff2b59cb1f01d06849e8b77c818f68a184dcbffb5fcee3b4edc13ae5f",
+      "md5": "19874951ad403ac68c6325c1438256a6",
+      "bytes": 46508,
+      "mtimeMs": 1796513539999,
+      "uploadedAt": "2026-12-05T23:38:19.385Z"
     },
     "audio/visual_sheets/crime_punishment/l08_s2.mp3": {
-      "sha256": "116a0bd555be0c42572bce87713db3d1f0dde79db2d4736fb390199bd900d8d5",
-      "md5": "7edde042292bdcdd666258c7e3af5843",
-      "bytes": 46604,
-      "mtimeMs": 1795968069202,
-      "uploadedAt": "2026-11-30T09:24:19.873Z"
+      "sha256": "858d2f5dca2161d02324828ac4fcf4d4aedebefc08d6670d60a7f9c2d415bcf3",
+      "md5": "b40d49ae72eddf3790c27e5fcd532fd5",
+      "bytes": 41996,
+      "mtimeMs": 1796513543981,
+      "uploadedAt": "2026-12-05T23:38:19.460Z"
     },
     "audio/visual_sheets/crime_punishment/l08_s3.mp3": {
-      "sha256": "23fe8a7023c129378b216db6ee222b6da91256f83424c15fabfb0b962c364159",
-      "md5": "c36dd8e9a3150655c8d5c240c82f5067",
-      "bytes": 45452,
-      "mtimeMs": 1795968069433,
-      "uploadedAt": "2026-11-30T09:24:19.878Z"
+      "sha256": "7e1db091595938c0a990ae67b830ce8841f3633499e423f2fe6ef932c23a12fd",
+      "md5": "cc112be5a5970ee52464a01c300630ec",
+      "bytes": 49196,
+      "mtimeMs": 1796513544547,
+      "uploadedAt": "2026-12-05T23:38:19.440Z"
     },
     "audio/visual_sheets/crime_punishment/l08_s4.mp3": {
-      "sha256": "296faff43d75f4d6a641e3555eef0fb8816e722c2a003158a7832d1d65b4d42a",
-      "md5": "44e15eec59f8ca05ac0470bf0392faeb",
-      "bytes": 46988,
-      "mtimeMs": 1795968069643,
-      "uploadedAt": "2026-11-30T09:24:19.888Z"
+      "sha256": "88da0ed06c98fd5ea3aae6688ac8b475ce452e7082d81935b255b064ee8771c2",
+      "md5": "afa20d68aaaaddfd4df8afadf5b9bab7",
+      "bytes": 55436,
+      "mtimeMs": 1796513545033,
+      "uploadedAt": "2026-12-05T23:38:19.468Z"
     },
     "audio/visual_sheets/crime_punishment/l07_s6.mp3": {
-      "sha256": "485d45f1229373252e8bd995f4c36a3d0072151eaa858ac4ddb65e7d0b5da9f8",
-      "md5": "142f408f4706e1fe999e1f71d7e7f5d1",
-      "bytes": 49388,
-      "mtimeMs": 1795968068438,
-      "uploadedAt": "2026-11-30T09:24:19.892Z"
+      "sha256": "e16bbfa0907120f1113c60e3db4c93ea4f8a5419485dbdb4dea0958cfd045129",
+      "md5": "7ae2a223c3f11bedb42e6bcd6d91335c",
+      "bytes": 52460,
+      "mtimeMs": 1796513542237,
+      "uploadedAt": "2026-12-05T23:38:19.443Z"
     },
     "audio/visual_sheets/crime_punishment/l07_s5.mp3": {
-      "sha256": "fdc7afc0aca186f01795bda4f36495ceff682ddc8ca004dbe9b2132b074fd863",
-      "md5": "26bdc226c08613a7e798b69154a110fc",
-      "bytes": 45836,
-      "mtimeMs": 1795968068180,
-      "uploadedAt": "2026-11-30T09:24:19.894Z"
+      "sha256": "275b7305b2efd152596878384042e1bebf7e22dcbdd1099a52b59dc69884440c",
+      "md5": "1558959ca2d4cd5f50098bde1e84801d",
+      "bytes": 49964,
+      "mtimeMs": 1796513541865,
+      "uploadedAt": "2026-12-05T23:38:19.475Z"
     },
     "audio/visual_sheets/crime_punishment/l08_s5.mp3": {
-      "sha256": "af69075e435c54c47437bc94caec56090521ec1236ffa4156e5dc131218b1f2e",
-      "md5": "b4f07f9500c9d426274ca0265c672d05",
-      "bytes": 55532,
-      "mtimeMs": 1795968069869,
-      "uploadedAt": "2026-11-30T09:24:19.898Z"
+      "sha256": "a3569d62afcc85b5c00f2d48628b9ef469be84e61a3d5392e4e9c9beaccbfe6d",
+      "md5": "4c5f63b3c59f8dcd7beef02b07054e19",
+      "bytes": 53228,
+      "mtimeMs": 1796513545497,
+      "uploadedAt": "2026-12-05T23:38:19.518Z"
     },
     "audio/visual_sheets/crime_punishment/l07_takeaway.mp3": {
-      "sha256": "1b22aa7a79f6e580182eaa363c7f9c8924c6fad0c362e3a0dd4cadb97c7a7b5c",
-      "md5": "a99fc609cd34de1f0a65316b05dc1048",
-      "bytes": 75788,
-      "mtimeMs": 1795968068703,
-      "uploadedAt": "2026-11-30T09:24:19.902Z"
+      "sha256": "f89ffebf87592d1abae79a5b577cc6a92f1233912a249e0324ca7f5083bc2dbe",
+      "md5": "4d5afac6f8d10172d64fd8369b0cf32d",
+      "bytes": 62828,
+      "mtimeMs": 1796513542664,
+      "uploadedAt": "2026-12-05T23:38:19.431Z"
     },
     "audio/visual_sheets/crime_punishment/l08_s1.mp3": {
-      "sha256": "a8f40c1a16b3a085d74c832f0fd43b0837e882796f518d021a5d29f93a7f9d96",
-      "md5": "5ed9651aa928d8147b02bb1c2f66cb52",
-      "bytes": 88844,
-      "mtimeMs": 1795968068975,
-      "uploadedAt": "2026-11-30T09:24:19.909Z"
+      "sha256": "8809c6b99b13f4a72be8db8053250ee158718827fec2201b9f90a4b87427c6b7",
+      "md5": "c88a776b16c99b793de8c842d8e70741",
+      "bytes": 84140,
+      "mtimeMs": 1796513543260,
+      "uploadedAt": "2026-12-05T23:38:19.435Z"
     },
     "audio/visual_sheets/crime_punishment/l08_s6.mp3": {
-      "sha256": "f4d86771d2947cea7d3bbdaec409874aa9ec050d417b5eacca77d27bfb27d681",
-      "md5": "d270d62afedeedd6ebeb45c84ac3b374",
-      "bytes": 48044,
-      "mtimeMs": 1795968070092,
-      "uploadedAt": "2026-11-30T09:24:19.912Z"
+      "sha256": "e346a9590a790e4b62abd281d3c6da361ba1897c2ef9b5ca6f30f85a2b9ee208",
+      "md5": "710504f97cc20fc472ed7ec279b5e836",
+      "bytes": 39596,
+      "mtimeMs": 1796513545982,
+      "uploadedAt": "2026-12-05T23:38:19.520Z"
     },
     "audio/visual_sheets/crime_punishment/l08_takeaway.mp3": {
-      "sha256": "a08f8f1049cff52cbd76604be2f27acfac7ede2e31b4506cd24cba85df7cc443",
-      "md5": "96e7bf6a71131608d4bce67da6afaf36",
-      "bytes": 88268,
-      "mtimeMs": 1795968070404,
-      "uploadedAt": "2026-11-30T09:24:19.922Z"
+      "sha256": "2f0b706bd91c5333d3892370a1cdffa63c1e1ec42ddb58a9a0d42a7413a25c8a",
+      "md5": "8c92d029bfe4b7f51cb473b830b8b2fd",
+      "bytes": 77900,
+      "mtimeMs": 1796513546750,
+      "uploadedAt": "2026-12-05T23:38:19.509Z"
     },
     "audio/visual_sheets/crime_punishment/l09_s1.mp3": {
-      "sha256": "ac415d9f8d97a6504bb4f8bc459e743cbdfef98363c2d0ddc55d8a56ed1f2371",
-      "md5": "5d960a9b9e5e30e86fd566218c1aa8d9",
-      "bytes": 67532,
-      "mtimeMs": 1795968070685,
-      "uploadedAt": "2026-11-30T09:24:19.934Z"
+      "sha256": "f07307ea586ae54e80e3a080b5c1a9557c3cfa49651e3123bf2e3b671394b91c",
+      "md5": "2e8bf101f9b19cd793e091d2e894473c",
+      "bytes": 67628,
+      "mtimeMs": 1796513547561,
+      "uploadedAt": "2026-12-05T23:38:19.499Z"
     },
     "audio/visual_sheets/crime_punishment/l09_s2.mp3": {
-      "sha256": "a39820e4d5da50df03985f6133868fee27cf799f302fe8cfa5877d264a3a43e4",
-      "md5": "e9e1172e01d5230060607d930897f043",
-      "bytes": 50540,
-      "mtimeMs": 1795968070897,
-      "uploadedAt": "2026-11-30T09:24:19.940Z"
+      "sha256": "d581ec1174b8b5e736d5c396ce5ae8ed7bdebfb3605d3daa5fa3aef3015353ce",
+      "md5": "8a83f1983a6344a4562a3facebfcbcea",
+      "bytes": 50156,
+      "mtimeMs": 1796513548033,
+      "uploadedAt": "2026-12-05T23:38:19.502Z"
     },
     "audio/visual_sheets/crime_punishment/l09_takeaway.mp3": {
-      "sha256": "e95e0ca60cc724c1045381823744021452c3196d9127ce4889d69b77dbeca268",
-      "md5": "7191f48d2e3a4938b006a57b8b0a844e",
-      "bytes": 84620,
-      "mtimeMs": 1795968163400,
-      "uploadedAt": "2026-11-30T09:24:19.943Z"
+      "sha256": "e7c2a1e3a5c36c69839ece0a512bf0ef33117fa1f3b47d221b0979eafc95ca90",
+      "md5": "f4e455b680f830d40fb5bc1f39605592",
+      "bytes": 70220,
+      "mtimeMs": 1796513633501,
+      "uploadedAt": "2026-12-05T23:38:19.603Z"
     },
     "audio/visual_sheets/crime_punishment/l09_s5.mp3": {
-      "sha256": "f2a2c7d4b3c46bf89bd21dc779502fcdee85f9ebea554b48cb0e45d37dfa72e1",
-      "md5": "03e5238d8cc0532eb81a1f28b41789d6",
-      "bytes": 47084,
-      "mtimeMs": 1795968161648,
-      "uploadedAt": "2026-11-30T09:24:19.956Z"
+      "sha256": "c3b054c1dc0bc7ed0dfe20872b47d3e76bbad4332e974bb5ef4af66a603f7a62",
+      "md5": "370da71183046a79dba8dfbb4fb4d862",
+      "bytes": 44492,
+      "mtimeMs": 1796513631360,
+      "uploadedAt": "2026-12-05T23:38:19.554Z"
     },
     "audio/visual_sheets/crime_punishment/l09_s4.mp3": {
-      "sha256": "7b571c73fe3e94f722e366c4abcec7917420770b2ce25a918e9a2b476daabcc4",
-      "md5": "21dd5c6413ef57536926dda5dc5994c9",
-      "bytes": 52940,
-      "mtimeMs": 1795968071354,
-      "uploadedAt": "2026-11-30T09:24:19.960Z"
+      "sha256": "014e7261d15dcd7f56063ca1153db7c4d1d6efee180bcaec7c94c9946e17c583",
+      "md5": "67198158a726260ba29277fca2c4734c",
+      "bytes": 48236,
+      "mtimeMs": 1796513548986,
+      "uploadedAt": "2026-12-05T23:38:19.574Z"
     },
     "audio/visual_sheets/crime_punishment/l09_s3.mp3": {
-      "sha256": "3ca032b87729d83eb446e47ac6de84de657e72823b73ce288cd0cbf21e14298b",
-      "md5": "51d73edc1b560cc4fd7dc3e62028f3a9",
-      "bytes": 49388,
-      "mtimeMs": 1795968071121,
-      "uploadedAt": "2026-11-30T09:24:19.966Z"
+      "sha256": "acd3ccc74b70da70d3040bf7c17c7a1e45edc91cd78f0d817b9a7db008dfd7d3",
+      "md5": "14091674884322cf2d46ac071617390d",
+      "bytes": 53708,
+      "mtimeMs": 1796513548533,
+      "uploadedAt": "2026-12-05T23:38:19.557Z"
     },
     "audio/visual_sheets/crime_punishment/l10_s3.mp3": {
-      "sha256": "69d225d8fcc3c844e35e81d41286d36c34f36f0c60e6361950f56aa5b1f224a9",
-      "md5": "3a6053e763b13af5f804f1e953f47ed6",
-      "bytes": 51020,
-      "mtimeMs": 1795968164467,
-      "uploadedAt": "2026-11-30T09:24:19.970Z"
+      "sha256": "ba32c3e4c1b503b110231e413bda1ae56e5513288b698233cc02ee140fc65811",
+      "md5": "a3d58d1623ec2b91d46bef36667d2068",
+      "bytes": 53420,
+      "mtimeMs": 1796513635443,
+      "uploadedAt": "2026-12-05T23:38:19.619Z"
     },
     "audio/visual_sheets/crime_punishment/l10_s2.mp3": {
-      "sha256": "5a0536fabee4b113420469c330fb29b731523f270c3f6286976fa587ba998e7f",
-      "md5": "473188a5b9e7da9fb1d03d8d35ee8db5",
-      "bytes": 41708,
-      "mtimeMs": 1795968164168,
-      "uploadedAt": "2026-11-30T09:24:19.972Z"
+      "sha256": "032c310c13379f731499e14b686c3e8865b662878a3ff31354a0abb680b14f6d",
+      "md5": "b3c5e2b9aab257027647fd92a92ddebc",
+      "bytes": 44108,
+      "mtimeMs": 1796513634817,
+      "uploadedAt": "2026-12-05T23:38:19.614Z"
     },
     "audio/visual_sheets/crime_punishment/l09_s6.mp3": {
-      "sha256": "35879608609128f1cb0fc37273a7c6166a015e3a2c83b94ad61d9a81c4c9e207",
-      "md5": "1531da9569d7cea32cf65bdf99b12dd3",
-      "bytes": 60908,
-      "mtimeMs": 1795968162854,
-      "uploadedAt": "2026-11-30T09:24:19.977Z"
+      "sha256": "46acd4dc1e1ad917523ce3dd4a6735fad36ea80f18f12c95fea8cc8d95d9f728",
+      "md5": "b48c3de1b33e5fb5346afa0e7fb6c396",
+      "bytes": 52556,
+      "mtimeMs": 1796513632410,
+      "uploadedAt": "2026-12-05T23:38:19.565Z"
     },
     "audio/visual_sheets/crime_punishment/l10_s1.mp3": {
-      "sha256": "9606ad6cc47576d4e1660f6eb44238af964fe81f20cde4d32520077baf4e90b3",
-      "md5": "1bc191df7462524cff90b49d545e433d",
-      "bytes": 83468,
-      "mtimeMs": 1795968163818,
-      "uploadedAt": "2026-11-30T09:24:19.981Z"
+      "sha256": "69659f23c6d5c437c75415e59526e830da8b2127f6dc8c167fe6ed7e8918391a",
+      "md5": "bbe691ac4b93f0befc46de8c42823a27",
+      "bytes": 78572,
+      "mtimeMs": 1796513634197,
+      "uploadedAt": "2026-12-05T23:38:19.612Z"
     },
     "audio/visual_sheets/crime_punishment/l10_s6.mp3": {
-      "sha256": "dbf0fbe57d61046a5e35802da359c400d5a1bf9dd1137b88fcbadb5d8f1cf4ee",
-      "md5": "4fe46e0e95d963a52e76de73220efb14",
-      "bytes": 60620,
-      "mtimeMs": 1795968165765,
-      "uploadedAt": "2026-11-30T09:24:20.014Z"
+      "sha256": "c9f1b0e2781493cf2ebe1ca81a1d1e8cc98c8ef5752d6cfbd001ed46b6684abe",
+      "md5": "9a6906abba53a0162356319b674e4de9",
+      "bytes": 58028,
+      "mtimeMs": 1796513636692,
+      "uploadedAt": "2026-12-05T23:38:19.637Z"
     },
     "audio/visual_sheets/crime_punishment/l10_s5.mp3": {
-      "sha256": "df213d0591de2e06cd05819acf9b04affa1bdb961c64975f4fcd25606a589b4c",
-      "md5": "fd8817bfcf7697dff5b775fb7de2545e",
-      "bytes": 45836,
-      "mtimeMs": 1795968165220,
-      "uploadedAt": "2026-11-30T09:24:20.020Z"
+      "sha256": "ce1ef37ca70a8edd16530090a4c375cb0b9a09b3d90a4828e2faf1bacb4cf9f5",
+      "md5": "80631eb811dca929fb40e47ade261d64",
+      "bytes": 45548,
+      "mtimeMs": 1796513636242,
+      "uploadedAt": "2026-12-05T23:38:19.617Z"
     },
     "audio/visual_sheets/crime_punishment/l10_takeaway.mp3": {
-      "sha256": "4b59b22c90729e1d15a2e9c0ceb61f5a028e14a15d1fc0597f139d8cfc9aad7c",
-      "md5": "e7693e9a11f1e90e2d24a6e41b84f462",
-      "bytes": 83948,
-      "mtimeMs": 1795968166213,
-      "uploadedAt": "2026-11-30T09:24:20.024Z"
+      "sha256": "e78571be65e9278c687fe027758266112234064824b88d63e3bee3e9e6b2329f",
+      "md5": "9ea6e951cedfdd3946313d352add9342",
+      "bytes": 76748,
+      "mtimeMs": 1796513637175,
+      "uploadedAt": "2026-12-05T23:38:19.667Z"
     },
     "audio/visual_sheets/crime_punishment/l10_s4.mp3": {
-      "sha256": "53573b03014df8b38a1554a196aba236934cff4e48345e489d0e824d7660c09f",
-      "md5": "6c6456cef664ac8c5ea7e54b2c3274e4",
-      "bytes": 56588,
-      "mtimeMs": 1795968164905,
-      "uploadedAt": "2026-11-30T09:24:20.027Z"
+      "sha256": "f60c7fd02c719709113b22a5c8966e7d9cfd7b4edc70c7bef0dd6640322b97d8",
+      "md5": "1e9109469f9c3aca0e4440d57adcd6d6",
+      "bytes": 57548,
+      "mtimeMs": 1796513635889,
+      "uploadedAt": "2026-12-05T23:38:19.616Z"
     },
     "audio/visual_sheets/crime_punishment/l11_s3.mp3": {
-      "sha256": "5a386c2e328fd1f445ee1abd6b1d065d5404ad7a10e1c068b0ed5a6279834771",
-      "md5": "4b89e5d08a32cd4b70e585c55d669373",
-      "bytes": 46220,
-      "mtimeMs": 1795968167185,
-      "uploadedAt": "2026-11-30T09:24:20.039Z"
+      "sha256": "7c6005685dcecdf96af44ceb06ff7a5cc6f6c583df0b3a146dfa4ecbe932dc8c",
+      "md5": "380e55aaa885415c01876e431e8254cc",
+      "bytes": 46508,
+      "mtimeMs": 1796513638658,
+      "uploadedAt": "2026-12-05T23:38:19.691Z"
     },
     "audio/visual_sheets/crime_punishment/l11_s2.mp3": {
-      "sha256": "61728399297378c3bed8c2bb5393297d82723313a34dffc70b2f6ac428a37ab7",
-      "md5": "070754819378914ce63083213ab5e8b9",
-      "bytes": 44012,
-      "mtimeMs": 1795968166912,
-      "uploadedAt": "2026-11-30T09:24:20.042Z"
+      "sha256": "718eac3852e7369840e981c0918575f9d8e832dfb178b11fc0d353e0cd0ee304",
+      "md5": "d9291a9250ebcbfef251b107c95a1a46",
+      "bytes": 52556,
+      "mtimeMs": 1796513638302,
+      "uploadedAt": "2026-12-05T23:38:19.711Z"
     },
     "audio/visual_sheets/crime_punishment/l12_s1.mp3": {
-      "sha256": "44da5b743b4d1510cd77882f297b3621ccd78b6634d1e9cc3c3b9cab4905c107",
-      "md5": "4529f5e10305c1e453d451654e454bfb",
-      "bytes": 71756,
-      "mtimeMs": 1795968206616,
-      "uploadedAt": "2026-11-30T09:24:20.061Z"
+      "sha256": "9a5ecfda988dc5a2b3719ddbb1272c02be2c300a6f29802d022544c61d890697",
+      "md5": "9f84620c5f60d92d26690c096a912ed7",
+      "bytes": 86252,
+      "mtimeMs": 1796513654618,
+      "uploadedAt": "2026-12-05T23:38:19.743Z"
     },
     "audio/visual_sheets/crime_punishment/l11_s4.mp3": {
-      "sha256": "8d8eba2fadb203cc5c69b26c370656895871fef6076995d7d476d66b732cba32",
-      "md5": "206d3706a173957beaf71954b085eff9",
-      "bytes": 41516,
-      "mtimeMs": 1795968167467,
-      "uploadedAt": "2026-11-30T09:24:20.066Z"
+      "sha256": "e56239c6cb575d55ca2f6a76f52ea4a0b1c12aec277ceb89e61d3b0f51f3497a",
+      "md5": "6b172cd3fc002a4cbd3708588b5e75fb",
+      "bytes": 58604,
+      "mtimeMs": 1796513639078,
+      "uploadedAt": "2026-12-05T23:38:19.658Z"
     },
     "audio/visual_sheets/crime_punishment/l12_s2.mp3": {
-      "sha256": "b02fac0bc213c38ad86237b7f25fa7887c12f6d4a9f6398cc71dd56ef1738fd4",
-      "md5": "a8334224bbbbfda176ba3e4f56868de8",
-      "bytes": 51308,
-      "mtimeMs": 1795968206908,
-      "uploadedAt": "2026-11-30T09:24:20.071Z"
+      "sha256": "a14fa1a759286c488f41a42e5d5d10e8773c3ecb3926e42dc1871c64a307c99a",
+      "md5": "463c33bf1f9c1c53700733bba4996422",
+      "bytes": 52748,
+      "mtimeMs": 1796513655045,
+      "uploadedAt": "2026-12-05T23:38:19.766Z"
     },
     "audio/visual_sheets/crime_punishment/l12_s3.mp3": {
-      "sha256": "9fb294fcb8e3d19675710e180e1c9411f4fb3f057809b2ae6ea7688454a12388",
-      "md5": "077899ef2505a9af51819e429663077a",
-      "bytes": 43916,
-      "mtimeMs": 1795968207139,
-      "uploadedAt": "2026-11-30T09:24:20.075Z"
+      "sha256": "a77a7b073d177d41312d2ee587053dca50ce3c0eebf6c0633651c7ea3be837d4",
+      "md5": "cdb209b9c640b09e728a9bdc47d8609a",
+      "bytes": 48236,
+      "mtimeMs": 1796513655460,
+      "uploadedAt": "2026-12-05T23:38:19.778Z"
     },
     "audio/visual_sheets/crime_punishment/l12_s4.mp3": {
-      "sha256": "fac92976803455e2846938d8d2729a61edb5b1f7e3deea9592c2d86a3df8377d",
-      "md5": "c8b3fb19c7ca4dce046db954d90443f2",
-      "bytes": 59660,
-      "mtimeMs": 1795968207387,
-      "uploadedAt": "2026-11-30T09:24:20.078Z"
+      "sha256": "a9b09f0fbe7db3ebdbf5ba4661535e671fe9b52be3a68e15bff700b6be506bfd",
+      "md5": "0f11c4e70e10e82bf2a36eac9e4237fc",
+      "bytes": 58796,
+      "mtimeMs": 1796513655921,
+      "uploadedAt": "2026-12-05T23:38:19.786Z"
     },
     "audio/visual_sheets/crime_punishment/l11_takeaway.mp3": {
-      "sha256": "43e976759eb361c375282d048fa8fae749eaa9023aa102de735188ffbd30e8b3",
-      "md5": "3f2dbe4d38ac1050f9bddac0d53ac939",
-      "bytes": 99308,
-      "mtimeMs": 1795968206330,
-      "uploadedAt": "2026-11-30T09:24:20.082Z"
+      "sha256": "a2fa929651c121bb4350f9df0e48ebd03e3c53c4a95c79f596aa55cdc70d0156",
+      "md5": "01341632c28b35da67a96db577a9464a",
+      "bytes": 85676,
+      "mtimeMs": 1796513653955,
+      "uploadedAt": "2026-12-05T23:38:19.769Z"
     },
     "audio/visual_sheets/crime_punishment/l12_s6.mp3": {
-      "sha256": "81d7decbd8b78b61e18eea944886c3b451f56e320ecb9802881d00f1cdb5dd41",
-      "md5": "5106e214057c156e6daf6890daa7df1b",
-      "bytes": 49388,
-      "mtimeMs": 1795968207911,
-      "uploadedAt": "2026-11-30T09:24:20.101Z"
+      "sha256": "86f5bb9ccd5ed72240bd0735f9fbad62931bc55ee7d521b2df0b8be7ac181981",
+      "md5": "843a2d5d5c57fe6172ed6cb60d8e6783",
+      "bytes": 47756,
+      "mtimeMs": 1796513656973,
+      "uploadedAt": "2026-12-05T23:38:19.842Z"
     },
     "audio/visual_sheets/crime_punishment/l12_takeaway.mp3": {
-      "sha256": "5d32f752d2ebe828f3bf3740769372309a75e67dccd54158864aeb9e962baf93",
-      "md5": "973e9d2f7970c5708bf151f27d41d8c6",
-      "bytes": 97964,
-      "mtimeMs": 1795968208248,
-      "uploadedAt": "2026-11-30T09:24:20.105Z"
+      "sha256": "2c4e62c21af337e7f46e79ce79a95c0b72ea4d845811262c0f307011609e9ed7",
+      "md5": "597cf485fb5dcf6d42be55450b3a4bb7",
+      "bytes": 88364,
+      "mtimeMs": 1796513658263,
+      "uploadedAt": "2026-12-05T23:38:19.792Z"
     },
     "audio/visual_sheets/crime_punishment/l11_s6.mp3": {
-      "sha256": "647acc0ea22a8e87216b9938ec382151e65c02fd78d933e45a0f12624ac949e1",
-      "md5": "6575db2179304dccf3c898970d4cdfd5",
-      "bytes": 50540,
-      "mtimeMs": 1795968205964,
-      "uploadedAt": "2026-11-30T09:24:20.112Z"
+      "sha256": "8bbf8f8655cb456401f1e4781a6bfd3b0f84893dd8883199828b16b92e15ef39",
+      "md5": "f28306113d8434b346fc67bff2cf50fe",
+      "bytes": 51116,
+      "mtimeMs": 1796513653309,
+      "uploadedAt": "2026-12-05T23:38:19.713Z"
     },
     "audio/visual_sheets/crime_punishment/l13_s6.mp3": {
-      "sha256": "82b511fe3b1f97b926480d8dd8dc50d54e13d1243bd543cf6b334d91c98bcede",
-      "md5": "fa960041c417f65bd13ed390827fa2ff",
-      "bytes": 42284,
-      "mtimeMs": 1795968209903,
-      "uploadedAt": "2026-11-30T09:24:20.120Z"
+      "sha256": "f58450cd9f7701810525ecca29df49af3e774f64d2cc735e974b09ae11259a7c",
+      "md5": "6daff8b4b570e72f402251f30cd71be1",
+      "bytes": 48908,
+      "mtimeMs": 1796513662197,
+      "uploadedAt": "2026-12-05T23:38:19.882Z"
     },
     "audio/visual_sheets/crime_punishment/l13_s1.mp3": {
-      "sha256": "619fb63e8168e1095ac160b65004bd59ed6057ca159bf281d474ee9044a3e319",
-      "md5": "6bc08b006a8795f32a922cc52dba47b7",
-      "bytes": 74348,
-      "mtimeMs": 1795968208576,
-      "uploadedAt": "2026-11-30T09:24:20.124Z"
+      "sha256": "b80e1c91c7118d1f9e299161268987561510dfdd8dd8f55c73c6594b1e0e6a33",
+      "md5": "50d53042b175208a85f8e52be2871fc5",
+      "bytes": 68684,
+      "mtimeMs": 1796513658975,
+      "uploadedAt": "2026-12-05T23:38:19.788Z"
     },
     "audio/visual_sheets/crime_punishment/l13_s2.mp3": {
-      "sha256": "da35088705bd1f5b070230c1e576608f50b5b1ff6b809c63449c54c16d7d95d0",
-      "md5": "33b42d564b0936e49cc4f69b1dd9e6d7",
-      "bytes": 42092,
-      "mtimeMs": 1795968208839,
-      "uploadedAt": "2026-11-30T09:24:20.127Z"
+      "sha256": "31e3b5286a8151d99badc32007801a617c8adf94b7ff9170a0bc21545fe4f2e5",
+      "md5": "10996890168b023988e089ae3f84a4cd",
+      "bytes": 38636,
+      "mtimeMs": 1796513659523,
+      "uploadedAt": "2026-12-05T23:38:19.885Z"
     },
     "audio/visual_sheets/crime_punishment/l12_s5.mp3": {
-      "sha256": "b610c9a9313c8ea5ff927f7a2351be942d9e02a097c71d6006eec0fc824c3235",
-      "md5": "ef0d5c2e9808f9cb239c936794773249",
-      "bytes": 43820,
-      "mtimeMs": 1795968207635,
-      "uploadedAt": "2026-11-30T09:24:20.131Z"
+      "sha256": "63e34f6615ee0372b59ef47df0fb62507750872254cee2e5bdc294a9800f643a",
+      "md5": "49a9e0e6022c8953234be4cab8d69b63",
+      "bytes": 51596,
+      "mtimeMs": 1796513656395,
+      "uploadedAt": "2026-12-05T23:38:19.801Z"
     },
     "audio/visual_sheets/crime_punishment/l13_s3.mp3": {
-      "sha256": "a20987b5ff418be4381e5c172591fd01a6a734aa71b2fcd23daee0d08e5dad4d",
-      "md5": "3e706028fb4e69ee136cde836cb39bbf",
-      "bytes": 52076,
-      "mtimeMs": 1795968209169,
-      "uploadedAt": "2026-11-30T09:24:20.136Z"
+      "sha256": "968a0d226453ac00013145e66f9a194179f845ab87f93ecbe17cf06eda324134",
+      "md5": "57e6bf385ceb6c2c99bb4d5e9cb05d0c",
+      "bytes": 46508,
+      "mtimeMs": 1796513660094,
+      "uploadedAt": "2026-12-05T23:38:19.845Z"
     },
     "audio/visual_sheets/crime_punishment/l11_s5.mp3": {
-      "sha256": "71f3968e81151658c0e6bb54de96f6b0b3f505cfba517b4704a30bc0cd28652b",
-      "md5": "bf9e66876d589c7acc614a359a3794c2",
-      "bytes": 50156,
-      "mtimeMs": 1795968167728,
-      "uploadedAt": "2026-11-30T09:24:20.139Z"
+      "sha256": "dd3928c107677465f0ae7ec108ab9affa94ca4b172218b2f9b0d28585e57cec1",
+      "md5": "1d75d4ae2b8c9874fa845b23a85248c4",
+      "bytes": 61388,
+      "mtimeMs": 1796513639470,
+      "uploadedAt": "2026-12-05T23:38:19.746Z"
     },
     "audio/visual_sheets/crime_punishment/l14_s2.mp3": {
-      "sha256": "22ff4631bd7cf09206f340c94056c017a1c5fdef3949cef7d7501b692e343e0a",
-      "md5": "85b008754e40d8693d352a8ee80f7959",
-      "bytes": 58316,
-      "mtimeMs": 1795968215826,
-      "uploadedAt": "2026-11-30T09:24:20.161Z"
+      "sha256": "2b47c85a3c05502e10ad6479875963e27afe91578ae0240cd4c79bfdbc1a8f8b",
+      "md5": "3c38c6c88e6f28016e02c86470a7da1a",
+      "bytes": 55148,
+      "mtimeMs": 1796513665976,
+      "uploadedAt": "2026-12-05T23:38:19.907Z"
     },
     "audio/visual_sheets/crime_punishment/l13_takeaway.mp3": {
-      "sha256": "03ffe33b0cd4c2abce0ceb4381fa47e82db2306ecd7fe96aa4c02dbcc2c9f82a",
-      "md5": "d13253f8c2e730a8d0a6606d37e6e480",
-      "bytes": 90092,
-      "mtimeMs": 1795968215224,
-      "uploadedAt": "2026-11-30T09:24:20.168Z"
+      "sha256": "54c693c603be4d0aa38cfdfc7a368328e477e1cb000a4a99f80e2f4811d9debd",
+      "md5": "4cc1585c18068319e4deff761bf20a86",
+      "bytes": 75212,
+      "mtimeMs": 1796513664136,
+      "uploadedAt": "2026-12-05T23:38:19.912Z"
     },
     "audio/visual_sheets/crime_punishment/l14_s1.mp3": {
-      "sha256": "d73e80554a75ad49fec13e2f76abf862b812836b23f5ca74fc830126748f6f15",
-      "md5": "b8674e20fa847230463c556db7351078",
-      "bytes": 73196,
-      "mtimeMs": 1795968215526,
-      "uploadedAt": "2026-11-30T09:24:20.172Z"
+      "sha256": "d3259b2d8a17cb57266e934373962d0f7d7dfa8383101e0c355116ab9dc59c32",
+      "md5": "a3037978e170a4797a1e1237e04ad582",
+      "bytes": 70892,
+      "mtimeMs": 1796513665468,
+      "uploadedAt": "2026-12-05T23:38:19.887Z"
     },
     "audio/visual_sheets/crime_punishment/l14_s3.mp3": {
-      "sha256": "436dd55dfdad898f08bbd68cdeaf2b7ac04564f6a5d9192e1b569eaa7c1fcc16",
-      "md5": "b97a257b8e3bf4cadf4c561bf6d13e60",
-      "bytes": 62636,
-      "mtimeMs": 1795968216340,
-      "uploadedAt": "2026-11-30T09:24:20.175Z"
+      "sha256": "41adb54dfeb438f0f755f0887f635fbe0279e0ee4db8d29b9ea96aceb1746326",
+      "md5": "4764f80918a07b3673482b27755e2328",
+      "bytes": 69452,
+      "mtimeMs": 1796513666828,
+      "uploadedAt": "2026-12-05T23:38:19.942Z"
     },
     "audio/visual_sheets/crime_punishment/l11_s1.mp3": {
-      "sha256": "496ea23e55f835b0c79d13b59daebed268fa6c09382d8f87b78f6ccd64768761",
-      "md5": "a0cb3de20df372bc7abd1ad91de58887",
-      "bytes": 65708,
-      "mtimeMs": 1795968166621,
-      "uploadedAt": "2026-11-30T09:24:20.188Z"
+      "sha256": "55547fdb4e333a9649dbd9800be0db5046c46a203a6de674544d296be83750ab",
+      "md5": "1c9747db898cef7839465408fbd99f07",
+      "bytes": 71660,
+      "mtimeMs": 1796513637687,
+      "uploadedAt": "2026-12-05T23:38:19.662Z"
     },
     "audio/visual_sheets/crime_punishment/l14_s4.mp3": {
-      "sha256": "47f43d75463194a75790200a75a19bf02ca9153104a3674b153d30449fd0788b",
-      "md5": "80d45c79a01f74a1be02cf7ae4a30164",
-      "bytes": 63596,
-      "mtimeMs": 1795968216678,
-      "uploadedAt": "2026-11-30T09:24:20.192Z"
+      "sha256": "b69a2b73ad8a082a8f444b724e9a97efcf5e31dab1f53a633b535f4e08de3002",
+      "md5": "eec2951188448579382f3d2cb8078243",
+      "bytes": 64748,
+      "mtimeMs": 1796513668311,
+      "uploadedAt": "2026-12-05T23:38:19.944Z"
     },
     "audio/visual_sheets/crime_punishment/l14_s6.mp3": {
-      "sha256": "8df7b52e6c3be810466b9da8e2874870247de5c3fc65df1060cd3d05e63add23",
-      "md5": "fb99075dcde1927e620d620d600d52c5",
-      "bytes": 50924,
-      "mtimeMs": 1795968217178,
-      "uploadedAt": "2026-11-30T09:24:20.200Z"
+      "sha256": "3c6e2cce299cfb58f14b28abce73ea667a003267608086b26dffce4612b9a86d",
+      "md5": "892687b8b402a246ca6909c4e5a3b8d7",
+      "bytes": 54860,
+      "mtimeMs": 1796513669277,
+      "uploadedAt": "2026-12-05T23:38:19.956Z"
     },
     "audio/visual_sheets/crime_punishment/l13_s4.mp3": {
-      "sha256": "7fe45f31a4e4522234174d5d27c258e9e0d5d8540f66acad22964d5bb464a296",
-      "md5": "527f712a12364033a10781bad0e186a7",
-      "bytes": 51308,
-      "mtimeMs": 1795968209414,
-      "uploadedAt": "2026-11-30T09:24:20.203Z"
+      "sha256": "cf5879e4cb55efada0215033eb357ec72f237d7d0484db67cb495f0f55038044",
+      "md5": "0c3f1138e78afd8e5db823282b1df8a0",
+      "bytes": 54188,
+      "mtimeMs": 1796513660928,
+      "uploadedAt": "2026-12-05T23:38:19.910Z"
     },
     "audio/visual_sheets/crime_punishment/l13_s5.mp3": {
-      "sha256": "cc2985cfa4279303eb8eaf02bb8aabcdc7cd9a3f7ccda182dcde80c02e673191",
-      "md5": "6e5fa85772ae656fc15a0ad387326f33",
-      "bytes": 54860,
-      "mtimeMs": 1795968209681,
-      "uploadedAt": "2026-11-30T09:24:20.221Z"
+      "sha256": "11fcde1a0c0d1919df06723e76dea0249d39235be28b5cbac8b77ea87f199c7f",
+      "md5": "82599d7e3d67b37d9d0ca88fadfa960e",
+      "bytes": 53900,
+      "mtimeMs": 1796513661744,
+      "uploadedAt": "2026-12-05T23:38:19.852Z"
     },
     "audio/visual_sheets/crime_punishment/l15_s3.mp3": {
-      "sha256": "744ee56491a64c90bb4519f996c354c29091f92949540074e7d484a62f9325fb",
-      "md5": "f2b412b768b9b1d9e9c79d74fe15902d",
-      "bytes": 50924,
-      "mtimeMs": 1795968218329,
-      "uploadedAt": "2026-11-30T09:24:20.225Z"
+      "sha256": "4c0e6c6b83e4ec9d568ba5692a33bf82dfe04d75bf4d1e466fc288220f66dad7",
+      "md5": "37785b2117ade7353b54b4dcdb3a89b1",
+      "bytes": 47564,
+      "mtimeMs": 1796513671490,
+      "uploadedAt": "2026-12-05T23:38:20.055Z"
     },
     "audio/visual_sheets/crime_punishment/l14_takeaway.mp3": {
-      "sha256": "e44d8aa7ecae123b34b97363818d35ce71485c057f8460ae816a09c24da8faec",
-      "md5": "ac595967090bd7d5b63c1dccef26a306",
-      "bytes": 131852,
-      "mtimeMs": 1795968217555,
-      "uploadedAt": "2026-11-30T09:24:20.231Z"
+      "sha256": "8b63d94872d4aa24d0de01f648aabb4a3532802d78eb2a3daf26bcd9d5d3edc0",
+      "md5": "634effdb014f8bbac78d361a6086277f",
+      "bytes": 78956,
+      "mtimeMs": 1796513669794,
+      "uploadedAt": "2026-12-05T23:38:20.003Z"
     },
     "audio/visual_sheets/crime_punishment/l15_s5.mp3": {
-      "sha256": "8cdb5980b359810e3bdb974e4cc8ca4230bdd9732e0ee49ce414b6aa192c5ab7",
-      "md5": "993ef50d56c144908b91a4120c55346d",
-      "bytes": 62444,
-      "mtimeMs": 1795968219192,
-      "uploadedAt": "2026-11-30T09:24:20.234Z"
+      "sha256": "5292d30597d2583fb2cba2dbfdaa292b7f1b40389d8f049d76dd5b7d0e8951a9",
+      "md5": "a011b1d81f0a86dbb0a2d34f419fde27",
+      "bytes": 55244,
+      "mtimeMs": 1796513672392,
+      "uploadedAt": "2026-12-05T23:38:20.005Z"
     },
     "audio/visual_sheets/crime_punishment/l15_s1.mp3": {
-      "sha256": "b191d2bbfa44815dc4f263977501cb403e07537474a11ece863059712c4e3bef",
-      "md5": "73ad22e7e9bc3523e4422c3ca315fcfa",
-      "bytes": 83468,
-      "mtimeMs": 1795968217853,
-      "uploadedAt": "2026-11-30T09:24:20.239Z"
+      "sha256": "a0c2204b979cd6466359793967dec52490f3b216ea4b02436b4eef733f5a559e",
+      "md5": "fbb1b31e43294acb0fdfeca9905a0de1",
+      "bytes": 78668,
+      "mtimeMs": 1796513670429,
+      "uploadedAt": "2026-12-05T23:38:19.946Z"
     },
     "audio/visual_sheets/crime_punishment/l14_s5.mp3": {
-      "sha256": "83d2757ae5cfe85de34aa2252579d4a8ec73344deaeb7a1655ad26b2d9ab69f1",
-      "md5": "76af47551853aba82c7d994966d1ee56",
-      "bytes": 51212,
-      "mtimeMs": 1795968216911,
-      "uploadedAt": "2026-11-30T09:24:20.242Z"
+      "sha256": "52d76b292d7c03cc6dbd6deca5239bb315cec45fb5fe9cb99106d4a5ea6f4478",
+      "md5": "11c3493edd5118d2450d2ecf7859dfec",
+      "bytes": 50828,
+      "mtimeMs": 1796513668811,
+      "uploadedAt": "2026-12-05T23:38:19.940Z"
     },
     "audio/visual_sheets/crime_punishment/l15_s4.mp3": {
-      "sha256": "022e9f9cf05f080496316e5a1574795ef8bc1e7f8a6bd1bdf3699581df1a5f79",
-      "md5": "8587b5822039ae6556240341bdd4d3cf",
-      "bytes": 56780,
-      "mtimeMs": 1795968218626,
-      "uploadedAt": "2026-11-30T09:24:20.244Z"
+      "sha256": "57b57a61611c1e4a3499d9250054d985181814f929ef0da57baba39d28a02fa2",
+      "md5": "a96b458ea490a016a488abacf4210b98",
+      "bytes": 64460,
+      "mtimeMs": 1796513671974,
+      "uploadedAt": "2026-12-05T23:38:19.997Z"
     },
     "audio/visual_sheets/crime_punishment/l15_s6.mp3": {
-      "sha256": "a9135028202eb13c503779d550ef80835bb86aecf0213bd300df423263b4a5a2",
-      "md5": "c401c9d308345c31c755a8f5a714760b",
-      "bytes": 50060,
-      "mtimeMs": 1795968219419,
-      "uploadedAt": "2026-11-30T09:24:20.252Z"
+      "sha256": "8041d49a82628227633fcb87f678962b0e50869cfdb8221190189cafe9b487b8",
+      "md5": "de8c0c9259fdfa8d4aaf9385aaf45745",
+      "bytes": 49868,
+      "mtimeMs": 1796513672811,
+      "uploadedAt": "2026-12-05T23:38:20.018Z"
     },
     "audio/visual_sheets/crime_punishment/l16_s3.mp3": {
-      "sha256": "e3704b0999245c519dd85641e790e81811e0b3a22d66db644543db26509a60ff",
-      "md5": "cc1d7e27a76e1c90dd45995e126f2098",
-      "bytes": 57932,
-      "mtimeMs": 1795968197807,
-      "uploadedAt": "2026-11-30T09:24:20.265Z"
+      "sha256": "0db63e86c8484ee7f80322ca7838b49d1fd70bde32634a2fa8973c0615420181",
+      "md5": "24ef7e839587ff4b9d0607402e50e146",
+      "bytes": 58700,
+      "mtimeMs": 1796513643567,
+      "uploadedAt": "2026-12-05T23:38:20.073Z"
     },
     "audio/visual_sheets/crime_punishment/l16_s2.mp3": {
-      "sha256": "70e123cb31e292ec62d66bc272e381477905fc41e5d151e4c85adf61ca980fe5",
-      "md5": "6a2a2a5e74d09a829ef61106ef3f43e7",
-      "bytes": 48620,
-      "mtimeMs": 1795968197512,
-      "uploadedAt": "2026-11-30T09:24:20.268Z"
+      "sha256": "47e49120957a225f82f35937effd89f792e90a9816abeaba3e6afc6de30d3308",
+      "md5": "a7c809893cce7ed75ee204d3a6d61029",
+      "bytes": 55820,
+      "mtimeMs": 1796513643141,
+      "uploadedAt": "2026-12-05T23:38:20.071Z"
     },
     "audio/visual_sheets/crime_punishment/l15_takeaway.mp3": {
-      "sha256": "b06151f78804b1c3c53ff299547bbe407237227906abafa93696d7a9b9fb70f5",
-      "md5": "5135cd52295630da5a9b44eb63ffe7f2",
-      "bytes": 121868,
-      "mtimeMs": 1795968219896,
-      "uploadedAt": "2026-11-30T09:24:20.271Z"
+      "sha256": "1a62eed1758f7507867e72079d1fcfc1a781faeb023cfc4eb485c5ec24c51019",
+      "md5": "826228591a5f4fbf6487c0e7511c44b1",
+      "bytes": 89516,
+      "mtimeMs": 1796513673384,
+      "uploadedAt": "2026-12-05T23:38:20.113Z"
     },
     "audio/visual_sheets/crime_punishment/l15_s2.mp3": {
-      "sha256": "aa8bcc45b27e0b95e2df4e53570df22b48f4bf4f6b949ad5cc27d453bda2fc0a",
-      "md5": "d52935f8b9031cd7709046d492f252a6",
-      "bytes": 52076,
-      "mtimeMs": 1795968218097,
-      "uploadedAt": "2026-11-30T09:24:20.276Z"
+      "sha256": "8383ad3f0ca0251801b437a416243dd31c967ba9a0bd3d18efbf0c42c7576b7f",
+      "md5": "80f2f32f5587b63ab448177cf6cd1419",
+      "bytes": 46316,
+      "mtimeMs": 1796513671060,
+      "uploadedAt": "2026-12-05T23:38:19.960Z"
     },
     "audio/visual_sheets/crime_punishment/l16_s1.mp3": {
-      "sha256": "a7e12a49d1ea4ca0c365a6b344ae8bbf785d7b2af49f8cda6101e1b6e3a04686",
-      "md5": "986f0d4d7c500416abe39cc2693b8e56",
-      "bytes": 64364,
-      "mtimeMs": 1795968197233,
-      "uploadedAt": "2026-11-30T09:24:20.282Z"
+      "sha256": "abc626b21c59e2cf59f782fd356b28a384e071692462733293e2c04f80af40ad",
+      "md5": "a6076b73fafe6913e2389aed9a1ee1cb",
+      "bytes": 76460,
+      "mtimeMs": 1796513642772,
+      "uploadedAt": "2026-12-05T23:38:20.034Z"
     },
     "audio/visual_sheets/crime_punishment/l16_s5.mp3": {
-      "sha256": "cbaaf937d442d3b64038af6b6cb80df6709b49e01bd32b3d659e8d9714812672",
-      "md5": "00fe9f1f4ba148fe10208cf5846e7446",
-      "bytes": 42860,
-      "mtimeMs": 1795968198348,
-      "uploadedAt": "2026-11-30T09:24:20.288Z"
+      "sha256": "457787897eeb3a18eed4417045e061af1e9a55027110c9fa877059b765fcb27e",
+      "md5": "7bde2acb0873d19bdc91cf0d2addf31c",
+      "bytes": 47468,
+      "mtimeMs": 1796513644512,
+      "uploadedAt": "2026-12-05T23:38:20.115Z"
     },
     "audio/visual_sheets/crime_punishment/l16_s4.mp3": {
-      "sha256": "5dca0e3564a792a527abf8f9a4fc9b6aee4eb09c87e8ee23f77c0a3032753f4e",
-      "md5": "94e6ba8fd222275bb4874e839f8fb4e3",
-      "bytes": 52268,
-      "mtimeMs": 1795968198083,
-      "uploadedAt": "2026-11-30T09:24:20.297Z"
+      "sha256": "600534f194e84126c1abbb6af314d08995e7653e01322e8705e7b859f3d09c9f",
+      "md5": "f06d88685be6eb6d092fa737fce199f7",
+      "bytes": 47468,
+      "mtimeMs": 1796513643965,
+      "uploadedAt": "2026-12-05T23:38:20.078Z"
     },
     "audio/visual_sheets/crime_punishment/l17_s1.mp3": {
-      "sha256": "d91101252c4009ac444d36290de377c2dd37f4c4c5bb4b382fd3122fad011f9e",
-      "md5": "6eeca415446b7acc2e0502636cf84c07",
-      "bytes": 62636,
-      "mtimeMs": 1795968199258,
-      "uploadedAt": "2026-11-30T09:24:20.302Z"
+      "sha256": "6cf63a6e50fe2a5450c402bc7cfed61b44633c744f1fe57c01e8c27b507d33fe",
+      "md5": "da14f9cbf927a55f417620eae8f8755f",
+      "bytes": 65420,
+      "mtimeMs": 1796513645781,
+      "uploadedAt": "2026-12-05T23:38:20.119Z"
     },
     "audio/visual_sheets/crime_punishment/l16_takeaway.mp3": {
-      "sha256": "7b4eab5fc8d83a843ca83ae28a05000e8a48be7309aa3a7c8856be8fdd4cb935",
-      "md5": "199b8be8ba0ff6abe5d2e3eaa15c4249",
-      "bytes": 133004,
-      "mtimeMs": 1795968198990,
-      "uploadedAt": "2026-11-30T09:24:20.320Z"
+      "sha256": "8e77a7dde53ab1629d70887f547caf0dc3f5b4f1b05d79840b1ebd5840c32aa5",
+      "md5": "3a1f5ec8f965d15cfada59c758177cce",
+      "bytes": 79628,
+      "mtimeMs": 1796513645384,
+      "uploadedAt": "2026-12-05T23:38:20.117Z"
     },
     "audio/visual_sheets/crime_punishment/l16_s6.mp3": {
-      "sha256": "c19649a7364c62e4a1e8eac2ee9c0771692b4fbdeeb4ed746ff52e3ba3b0e6ad",
-      "md5": "e66558350cd78a845321535130fc02fc",
-      "bytes": 58412,
-      "mtimeMs": 1795968198622,
-      "uploadedAt": "2026-11-30T09:24:20.323Z"
+      "sha256": "42ebd8155538ed4abe1bd559441300b5d3d23c77475407c5fbae7aea507524c4",
+      "md5": "15cfcae350dc1b27288b731649abc6ed",
+      "bytes": 57356,
+      "mtimeMs": 1796513644929,
+      "uploadedAt": "2026-12-05T23:38:20.100Z"
     },
     "audio/visual_sheets/crime_punishment/l17_s6.mp3": {
-      "sha256": "353d306a5bcb13129cf38d393313d5042bfb4d25b077141efc82609cbe305864",
-      "md5": "f096bc4a53164213734dd0d062487553",
-      "bytes": 43628,
-      "mtimeMs": 1795968200365,
-      "uploadedAt": "2026-11-30T09:24:20.342Z"
+      "sha256": "27d80f4e0e67d8ba1b6e883c0b1c137dbe26315703eb10f821fce813eb0f4d2d",
+      "md5": "7fc5afac1bea15ff924a1956dcdde0f9",
+      "bytes": 45836,
+      "mtimeMs": 1796513648425,
+      "uploadedAt": "2026-12-05T23:38:20.168Z"
     },
     "audio/visual_sheets/crime_punishment/l17_s5.mp3": {
-      "sha256": "db9352296891cb3aae0c6d1b23a43bbb2d6069abb1aa2edd623025ca754b6f20",
-      "md5": "1a1746bbc0e87e87ddbfab60a1013e02",
-      "bytes": 46796,
-      "mtimeMs": 1795968200147,
-      "uploadedAt": "2026-11-30T09:24:20.353Z"
+      "sha256": "f185b95835c021d4aa76466b1b267af6ce2951416daf91b0eaba99a3c8d21db7",
+      "md5": "707d38fa8456e075ace23768feda7b17",
+      "bytes": 42380,
+      "mtimeMs": 1796513648046,
+      "uploadedAt": "2026-12-05T23:38:20.217Z"
     },
     "audio/visual_sheets/crime_punishment/l17_s4.mp3": {
-      "sha256": "5c4565bc0add51181b9a8954acf68c05b4eae53209158ca19f3b56dc21b5e07f",
-      "md5": "ddac2cebe805213b73949699a734808a",
-      "bytes": 43916,
-      "mtimeMs": 1795968199907,
-      "uploadedAt": "2026-11-30T09:24:20.357Z"
+      "sha256": "0f3773686257b9f7b5c79a89f79d077ba1f6258044cbb3d73bd2632400f83fdb",
+      "md5": "8a774c23c82eac6fe306dbff1013b7e7",
+      "bytes": 47468,
+      "mtimeMs": 1796513647045,
+      "uploadedAt": "2026-12-05T23:38:20.150Z"
     },
     "audio/visual_sheets/crime_punishment/l17_s2.mp3": {
-      "sha256": "fe14d8695aaf6c2e6708f98e1efcf4f19412b1d4969f5e01dd8ed2c477a23ae2",
-      "md5": "13fa2b9cd92e85c515285e117e7255c7",
-      "bytes": 55436,
-      "mtimeMs": 1795968199480,
-      "uploadedAt": "2026-11-30T09:24:20.361Z"
+      "sha256": "f59b08d17f77ca3aa7a3402e977bfd5434b3da06110a7ef6dd6894563e2a2e31",
+      "md5": "d1bf544cc1d1167d0a47b24d57bb5657",
+      "bytes": 56396,
+      "mtimeMs": 1796513646161,
+      "uploadedAt": "2026-12-05T23:38:20.107Z"
     },
     "audio/visual_sheets/crime_punishment/l18_s1.mp3": {
-      "sha256": "7f76ca67267414cf542cda9a429fa52c3befc56cc84a3912f84f464b6d6311b5",
-      "md5": "bdaeb1613cea9218f9dc46f1e5f311c8",
-      "bytes": 72908,
-      "mtimeMs": 1795968200979,
-      "uploadedAt": "2026-11-30T09:24:20.365Z"
+      "sha256": "fc0ef7c2f739a8fb85e7539fa86bafe9e3bd5ad913e24491dbb0802dacb7558f",
+      "md5": "26277dceb3b6113f8d3ed8452d1b24fd",
+      "bytes": 73196,
+      "mtimeMs": 1796513649513,
+      "uploadedAt": "2026-12-05T23:38:20.207Z"
     },
     "audio/visual_sheets/crime_punishment/l17_takeaway.mp3": {
-      "sha256": "395599bb0ea644192fd967c2efc318ff7e22778568b0a01a367b2e703bb13e76",
-      "md5": "a1d864508dbbfaf73827b4f385cf607e",
-      "bytes": 93548,
-      "mtimeMs": 1795968200676,
-      "uploadedAt": "2026-11-30T09:24:20.369Z"
+      "sha256": "11b71ea7d30e76b597e60073fd1e10c7a1b5b6b0ac2099148dc75a27b0ec3ccc",
+      "md5": "0e764e013e2c53e4601bf9ceb922f548",
+      "bytes": 78764,
+      "mtimeMs": 1796513648905,
+      "uploadedAt": "2026-12-05T23:38:20.188Z"
     },
     "audio/visual_sheets/crime_punishment/l18_s2.mp3": {
-      "sha256": "27c6eb895d7c5c50f00ec75606ae43f1641dbc84e4e96552f6c9c35b3d17f8aa",
-      "md5": "8bf8188f5c0b26675771ff3ed881593c",
-      "bytes": 41996,
-      "mtimeMs": 1795968275677,
-      "uploadedAt": "2026-11-30T09:24:20.374Z"
+      "sha256": "d6b0b40a4184230a2533f8dc07418a6483b9357abce685fe32d1615195b46a41",
+      "md5": "cee4cbe4f3277c9c6fdfa268ba5903ed",
+      "bytes": 43916,
+      "mtimeMs": 1796513710785,
+      "uploadedAt": "2026-12-05T23:38:20.223Z"
     },
     "audio/visual_sheets/crime_punishment/l17_s3.mp3": {
-      "sha256": "851a5812e2e7217f54dd5bec0f1b4fac27234df069c5a6c0e62b1b5c7fe28707",
-      "md5": "2cb9cd077a1eb25844926fd8178ba1b9",
-      "bytes": 39692,
-      "mtimeMs": 1795968199695,
-      "uploadedAt": "2026-11-30T09:24:20.384Z"
+      "sha256": "dc5b1c4bb3d82e88583fa95fb25991eb62b6810fc9e0c2ec0e36250fa5c8d042",
+      "md5": "3ec38c0c59adab3c563c6e2f4842b357",
+      "bytes": 48236,
+      "mtimeMs": 1796513646504,
+      "uploadedAt": "2026-12-05T23:38:20.104Z"
     },
     "audio/visual_sheets/crime_punishment/l19_s1.mp3": {
-      "sha256": "e6bc76d096ba51382ff415a24afb594333d3d415d93d790fd27fd807ec2f1417",
-      "md5": "403c9fb11215b53644fc882b9bf4030f",
-      "bytes": 67244,
-      "mtimeMs": 1795968278286,
-      "uploadedAt": "2026-11-30T09:24:20.389Z"
+      "sha256": "b6c152434e7b2f23d4d7d72eb4205d17cb43e1a3057d849e409812bd877f1000",
+      "md5": "206ce7abb513730373657235fd75d507",
+      "bytes": 64940,
+      "mtimeMs": 1796513714526,
+      "uploadedAt": "2026-12-05T23:38:20.268Z"
     },
     "audio/visual_sheets/crime_punishment/l19_s3.mp3": {
-      "sha256": "687955574aa0b6f2fbe8bcdefd5d249d78aec0aac75e44fb12e0674e7164751c",
-      "md5": "a54c96b62c6706d3443ebd2a947b1307",
-      "bytes": 32876,
-      "mtimeMs": 1795968279229,
-      "uploadedAt": "2026-11-30T09:24:20.405Z"
+      "sha256": "91ad33145dd1da79d5cf8e09145f387b14622c262edf880e07f56bb1ffda5d88",
+      "md5": "5f380689bcf1406baa23fc4a686c639c",
+      "bytes": 44396,
+      "mtimeMs": 1796513715737,
+      "uploadedAt": "2026-12-05T23:38:20.278Z"
     },
     "audio/visual_sheets/crime_punishment/l18_s3.mp3": {
-      "sha256": "02b49eac4b432cf62cb42f2793f0405965d8f2a606ef1bf227195e9bca50b268",
-      "md5": "c54dc85dbc084090227710c563377dff",
-      "bytes": 40940,
-      "mtimeMs": 1795968276055,
-      "uploadedAt": "2026-11-30T09:24:20.409Z"
+      "sha256": "e1825763ef1a1b3d405f9f6d7ffdd28ff76920a41ec8fbf9e588e7bbed664f20",
+      "md5": "f843b3fa53cdd8785ef3f64b653155a7",
+      "bytes": 48428,
+      "mtimeMs": 1796513711804,
+      "uploadedAt": "2026-12-05T23:38:20.254Z"
     },
     "audio/visual_sheets/crime_punishment/l19_s2.mp3": {
-      "sha256": "a6ab29b29c4391609061597521225f68275f22e4bd1cc7c81d11a296607775c1",
-      "md5": "b8f91b6b73b5b0a1c1c903aee3ad8134",
-      "bytes": 42476,
-      "mtimeMs": 1795968278906,
-      "uploadedAt": "2026-11-30T09:24:20.412Z"
+      "sha256": "7473bdeced07ca96ae74efa6bd5db67885a57914dd0911ee15e76781b4ed43f3",
+      "md5": "b92c6c0a38367871c20393c074fd8aad",
+      "bytes": 46124,
+      "mtimeMs": 1796513714922,
+      "uploadedAt": "2026-12-05T23:38:20.291Z"
     },
     "audio/visual_sheets/crime_punishment/l18_s4.mp3": {
-      "sha256": "6ae7ec745f8bd7e7756a54fc9f7428c5bc19ab5611a74e35fd6eaa367285809b",
-      "md5": "13af499e21b89cec8322d160d96465ff",
-      "bytes": 48044,
-      "mtimeMs": 1795968276351,
-      "uploadedAt": "2026-11-30T09:24:20.417Z"
+      "sha256": "bedb0253b5872a695666c560d94a01538617bb5354c381ab545b457f1126892a",
+      "md5": "d61ae90831191bc07e478ef0f3b05285",
+      "bytes": 45452,
+      "mtimeMs": 1796513712857,
+      "uploadedAt": "2026-12-05T23:38:20.220Z"
     },
     "audio/visual_sheets/crime_punishment/l18_s6.mp3": {
-      "sha256": "91701a5ab31d9336c13b39a09850e2cd7529c551c06c2a7395d91a24d99c5b7f",
-      "md5": "c2094307508b40eea47346f5f9d89301",
-      "bytes": 37100,
-      "mtimeMs": 1795968277269,
-      "uploadedAt": "2026-11-30T09:24:20.421Z"
+      "sha256": "b2f1f7f148d8bac20b6c554716a34bef496a1607f1bdf53ab6674db0eafbde34",
+      "md5": "ac41449eefb72117aff30a5500394857",
+      "bytes": 39308,
+      "mtimeMs": 1796513713775,
+      "uploadedAt": "2026-12-05T23:38:20.296Z"
     },
     "audio/visual_sheets/crime_punishment/l19_s6.mp3": {
-      "sha256": "73661390e011b0033b0b69dbc1168b75005742321e0a1801884814742166dc33",
-      "md5": "230e1311a1676c2e210e601a6cabf017",
-      "bytes": 41996,
-      "mtimeMs": 1795968280010,
-      "uploadedAt": "2026-11-30T09:24:20.425Z"
+      "sha256": "6925e7ff22f361c2af33852ca3ee87c2a0547a6e1724e9b7c48631670c06fb95",
+      "md5": "21cf2d0e90c9de272e12f8d32a989869",
+      "bytes": 38540,
+      "mtimeMs": 1796513716904,
+      "uploadedAt": "2026-12-05T23:38:20.417Z"
     },
     "audio/visual_sheets/crime_punishment/l19_s5.mp3": {
-      "sha256": "08ff03f0ce56d6a3898b8b97e3dc9ea9824a3c45ffd72d3c268ebc5d7da43669",
-      "md5": "01a6561257dbc415b810b4876ecd7f65",
-      "bytes": 55916,
-      "mtimeMs": 1795968279780,
-      "uploadedAt": "2026-11-30T09:24:20.429Z"
+      "sha256": "7aef03b23adcdf92dbd59923bdf7bf4c5146fbdb05cf49f7d5f7ce9ff3bc589c",
+      "md5": "a4c2bb236664cacb19faf597acb16dd5",
+      "bytes": 46796,
+      "mtimeMs": 1796513716532,
+      "uploadedAt": "2026-12-05T23:38:20.311Z"
     },
     "audio/visual_sheets/crime_punishment/l18_takeaway.mp3": {
-      "sha256": "70cd26153e81f5a346af60bc4a8131822172394fd7e786253d1270c45b4357b2",
-      "md5": "e34bf06ebeb00628b3190c0773027659",
-      "bytes": 94604,
-      "mtimeMs": 1795968277757,
-      "uploadedAt": "2026-11-30T09:24:20.434Z"
+      "sha256": "52800c886fd21f6b4756841706407493e1af4dbc18928147bfb3427eaf10e776",
+      "md5": "8d38b57c82ee834d8ade22dd27d4a54a",
+      "bytes": 85868,
+      "mtimeMs": 1796513714152,
+      "uploadedAt": "2026-12-05T23:38:20.274Z"
     },
     "audio/visual_sheets/crime_punishment/l18_s5.mp3": {
-      "sha256": "34754904f6af8fedfab10a0888e90ab36e5703eb92fcc7013163eed751d02b4c",
-      "md5": "a4ebd738ca68ce3400d30c8b60bf5e01",
-      "bytes": 48140,
-      "mtimeMs": 1795968276745,
-      "uploadedAt": "2026-11-30T09:24:20.438Z"
+      "sha256": "123dd50e4483ef82e94da38671e38e32added1c0962c7a2e514b0e62b4de8bbf",
+      "md5": "282ce50c7091c0523473e1a7a1079080",
+      "bytes": 45740,
+      "mtimeMs": 1796513713394,
+      "uploadedAt": "2026-12-05T23:38:20.229Z"
     },
     "audio/visual_sheets/crime_punishment/l19_s4.mp3": {
-      "sha256": "882738861d5468f4bbaaa2f85b1a558ca59c10360afd59398c67ba157ed342ea",
-      "md5": "7264bb71d04a77c27dfa4e7d055c37cc",
-      "bytes": 40748,
-      "mtimeMs": 1795968279503,
-      "uploadedAt": "2026-11-30T09:24:20.441Z"
+      "sha256": "225198cf1552243c800531e818acdec29ab3374dd87a2dbf5db852c06350bc4b",
+      "md5": "203cc23ac6641927509e5ec5c187c9f7",
+      "bytes": 40652,
+      "mtimeMs": 1796513716137,
+      "uploadedAt": "2026-12-05T23:38:20.300Z"
     },
     "audio/visual_sheets/crime_punishment/l19_takeaway.mp3": {
-      "sha256": "68b0a4f79fde5679fa08f3fc546932f8557664a723eef7f213bbf2f40503e694",
-      "md5": "d4c033e016be62ead10233f4417d05af",
-      "bytes": 87980,
-      "mtimeMs": 1795968280346,
-      "uploadedAt": "2026-11-30T09:24:20.445Z"
+      "sha256": "ab18ba3d2f24b41b43a18d6fd9038b6ce29edada2a3791bc596f4f07e25c6a88",
+      "md5": "356ffe2c2b19db6ef78811029f127485",
+      "bytes": 81260,
+      "mtimeMs": 1796513717731,
+      "uploadedAt": "2026-12-05T23:38:20.343Z"
     },
     "audio/visual_sheets/crime_punishment/l20_s4.mp3": {
-      "sha256": "4d0b5c3ef71f3708b9ae9dd9877ca8560b28e50add1be349fe9752454192b766",
-      "md5": "cd75264c8642873502633a014da95bdd",
-      "bytes": 86636,
-      "mtimeMs": 1795968317186,
-      "uploadedAt": "2026-11-30T09:24:20.459Z"
+      "sha256": "47c22be6b4a48d0b51c17f55321e112a0d4be5afec40bbea4a5fdc67408ef275",
+      "md5": "eaeca5c2d444af89c9aa1f00bb75eff8",
+      "bytes": 61772,
+      "mtimeMs": 1796513724541,
+      "uploadedAt": "2026-12-05T23:38:20.389Z"
     },
     "audio/visual_sheets/crime_punishment/l20_s1.mp3": {
-      "sha256": "77da30668f447604aa9c1cc065b2c9ec27f4b58923f0574cfb2f4b6e6fb1ec86",
-      "md5": "b6f581ace2e0561bd2ddf98310b12c41",
-      "bytes": 68780,
-      "mtimeMs": 1795968280600,
-      "uploadedAt": "2026-11-30T09:24:20.464Z"
+      "sha256": "462f5dd2a36d37f3761767bbe84b3a1b622865ee6c53aaf12e82c8c588c78568",
+      "md5": "12a18780ad3dab4d95186131389109c4",
+      "bytes": 78476,
+      "mtimeMs": 1796513718897,
+      "uploadedAt": "2026-12-05T23:38:20.404Z"
     },
     "audio/visual_sheets/crime_punishment/l20_s3.mp3": {
-      "sha256": "d6d647fe67492fced09d7183ab8a91fd77d2d80f9399336d8247efc722afde31",
-      "md5": "56c17704de451857e691f415271117d8",
-      "bytes": 41036,
-      "mtimeMs": 1795968316874,
-      "uploadedAt": "2026-11-30T09:24:20.468Z"
+      "sha256": "df5b97bcdf5a50f91151a2c01f9007713f6b8b9fb29e59071821737cd2917c4b",
+      "md5": "7d2c9f60d72325cd08175c6edb828e1f",
+      "bytes": 50828,
+      "mtimeMs": 1796513723726,
+      "uploadedAt": "2026-12-05T23:38:20.367Z"
     },
     "audio/visual_sheets/crime_punishment/l20_s2.mp3": {
-      "sha256": "2b8bf8a2c9e9f53889a5b3068a23ff7a77bc161d35a84990a8736b8bce3a4ec8",
-      "md5": "e2c6771462f0d71466ac6bd3568fcebe",
-      "bytes": 41804,
-      "mtimeMs": 1795968280838,
-      "uploadedAt": "2026-11-30T09:24:20.472Z"
+      "sha256": "e78203c192c5c33ffeaaccb9a8a3b192046085056b83417d284fa19d28e5b79a",
+      "md5": "7f900a8562d108ce05acbbb6ed0403f0",
+      "bytes": 48620,
+      "mtimeMs": 1796513719376,
+      "uploadedAt": "2026-12-05T23:38:20.332Z"
     },
     "audio/visual_sheets/edexcel_medicine/l01_s1.mp3": {
       "sha256": "4f3bb0bd83074a12c157a0fd561a60ae6764ade40305a968fef9341b41de5022",
@@ -38455,25 +38455,25 @@
       "uploadedAt": "2026-12-05T23:16:30.944Z"
     },
     "audio/visual_sheets/crime_punishment/l20_takeaway.mp3": {
-      "sha256": "279bad41175f944b38e59d032255395f5454466f02d6d930f13a01c105b53c97",
-      "md5": "5e362e3de27ab7a339187282a3a52d51",
-      "bytes": 91148,
-      "mtimeMs": 1795968318066,
-      "uploadedAt": "2026-11-30T09:24:20.500Z"
+      "sha256": "83a4e57621a6ca1115cb696ee77eaee43a68a2bd455ad7ce3132fe4f2adc2741",
+      "md5": "337eef6a5f34d5a88c05d8001e2e071a",
+      "bytes": 80972,
+      "mtimeMs": 1796513727518,
+      "uploadedAt": "2026-12-05T23:38:20.437Z"
     },
     "audio/visual_sheets/crime_punishment/l20_s5.mp3": {
-      "sha256": "44572147ed3c11a234b5b64b7286d175f05397dd7054672aa30afdc9cdef4632",
-      "md5": "14baeac9ad938a051599c02fa114f795",
-      "bytes": 93356,
-      "mtimeMs": 1795968317512,
-      "uploadedAt": "2026-11-30T09:24:20.521Z"
+      "sha256": "863766f971d15182cda85c595c5e7d606c609f08ff286a6e309a52763a2e5ffd",
+      "md5": "47ac960b4433f11666aa963137f74f3e",
+      "bytes": 54764,
+      "mtimeMs": 1796513725776,
+      "uploadedAt": "2026-12-05T23:38:20.443Z"
     },
     "audio/visual_sheets/crime_punishment/l20_s6.mp3": {
-      "sha256": "e52f92eae848875a298162818ece43f493e23a800b544a8ea31a877a88759a82",
-      "md5": "bafece07c6e957b41c7c676d20a1eaf1",
-      "bytes": 53900,
-      "mtimeMs": 1795968317768,
-      "uploadedAt": "2026-11-30T09:24:20.525Z"
+      "sha256": "83f0b8af3055fe83f1157af9b3408b12233f3de1f8c8ddb75a483f6d7c84b711",
+      "md5": "b10650566285ccb63a21203267f15e8a",
+      "bytes": 54668,
+      "mtimeMs": 1796513726713,
+      "uploadedAt": "2026-12-05T23:38:20.404Z"
     },
     "audio/visual_sheets/edexcel_medicine/l01_s2.mp3": {
       "sha256": "ba4faa3c5e60d683d84063be4cdcdce788cebafb0800f9e15e6bb2b08826f578",
@@ -50397,18 +50397,18 @@
       "uploadedAt": "2026-11-30T09:24:32.306Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l01_s4.mp3": {
-      "sha256": "673ce50bd2b4491af5d5cd1bf0ef674c6782f5d60511775238f0c641c8ab4fb1",
-      "md5": "b536ee2d4541f3513458aebf1b7ec3a4",
-      "bytes": 82508,
-      "mtimeMs": 1795123853761,
-      "uploadedAt": "2026-11-30T09:24:32.310Z"
+      "sha256": "88ae4cec284356297f0c60df3a31b199864f29eb523c47be0dac8eb17d50b489",
+      "md5": "f8cf721eb6daf9d640dc6e07071fe8ad",
+      "bytes": 75980,
+      "mtimeMs": 1796514628383,
+      "uploadedAt": "2026-12-06T00:31:08.410Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l01_s5.mp3": {
-      "sha256": "1447ce6dd5b261b5afeb64c30845da51c99e797c2b5e5fe4c7b1da3f01ea9cb4",
-      "md5": "204ecb265d6da329ced3e1197c2c4b88",
-      "bytes": 77228,
-      "mtimeMs": 1795123854361,
-      "uploadedAt": "2026-11-30T09:24:32.315Z"
+      "sha256": "2136a17316996efd4dd5002fddfd2e10da5a23def94bd29c8b100f3189ba3e73",
+      "md5": "d17bcaf2118df19cd06592dbd1734110",
+      "bytes": 72620,
+      "mtimeMs": 1796514629812,
+      "uploadedAt": "2026-12-06T00:31:08.712Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_s2.mp3": {
       "sha256": "921584097f87ef8074f2615cd81d5c2fedea13b342964e042b64274ee14a6868",
@@ -50418,18 +50418,18 @@
       "uploadedAt": "2026-11-30T09:24:32.326Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l01_s3.mp3": {
-      "sha256": "3f681610c09aee4d14a648ebddd2a70c72710c97f1e90c2658010a42dea84467",
-      "md5": "c38b84da37f66d98dff57ad41b111462",
-      "bytes": 76172,
-      "mtimeMs": 1795123853234,
-      "uploadedAt": "2026-11-30T09:24:32.334Z"
+      "sha256": "8babfc5dc2ec1aea4b2e1b815e9e1373a13ec6c276328a53ae0b5a08c3091a17",
+      "md5": "3d7ecef0ba8d31c6afbffc504b44f6e4",
+      "bytes": 68588,
+      "mtimeMs": 1796514627616,
+      "uploadedAt": "2026-12-06T00:31:08.539Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_s3.mp3": {
-      "sha256": "c8fbbbbfb6e0ba831870697b297ce4d83590e5ed01a267f5420e1f973d85d352",
-      "md5": "a9930abae77143be1b15565f261f9710",
-      "bytes": 79628,
-      "mtimeMs": 1795123858190,
-      "uploadedAt": "2026-11-30T09:24:32.347Z"
+      "sha256": "a2900112ffa1d44b15f2dd967cb209f0601cee1b7902fe853d27b74479fac5bc",
+      "md5": "014d28e95f347918bc5e8c61ca729f17",
+      "bytes": 73868,
+      "mtimeMs": 1796514631977,
+      "uploadedAt": "2026-12-06T00:31:08.727Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_s1.mp3": {
       "sha256": "7205355003f934bb1054f13a6801e9e0cdea67a5f300b28869fa2c77fa4881a7",
@@ -50446,32 +50446,32 @@
       "uploadedAt": "2026-11-30T09:24:32.355Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_s4.mp3": {
-      "sha256": "587395b0e14c07b06e0bdf73023300455536d0cf52359776aff8fc56d54c303c",
-      "md5": "03b48dfb243d32e6a15249221c05e49d",
-      "bytes": 75020,
-      "mtimeMs": 1795550353355,
-      "uploadedAt": "2026-11-30T09:24:32.358Z"
+      "sha256": "cf1d890b17c1d7cf91a7c998badc15b24c2616b09704c9249ca65bd77ae42033",
+      "md5": "ca2a0948e7c4256190b38cdce7598e1f",
+      "bytes": 69548,
+      "mtimeMs": 1796514632878,
+      "uploadedAt": "2026-12-06T00:31:08.668Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_s3.mp3": {
-      "sha256": "c5063e7553e4d4f66b56f58fcde2bb0dff62f04983a9a572fc9984406307b1e7",
-      "md5": "6a81f3f14e5b01ff211c2476a7a70f97",
-      "bytes": 66188,
-      "mtimeMs": 1795550354606,
-      "uploadedAt": "2026-11-30T09:24:32.365Z"
+      "sha256": "e0558793ba982113e3ed8a62810b98d647ada01f76f5bd44ea999f16d0a4ffb0",
+      "md5": "431a644cb6418407a8dd2b8ae397c3f1",
+      "bytes": 64652,
+      "mtimeMs": 1796514639286,
+      "uploadedAt": "2026-12-06T00:31:08.727Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_s6.mp3": {
-      "sha256": "330b38ecd21431e4f301a894afa70628e7a812f37b20d2a60ee47c41852efe7c",
-      "md5": "dcf1405b8d547aa04a5233fa63f9e092",
-      "bytes": 71660,
-      "mtimeMs": 1795550353780,
-      "uploadedAt": "2026-11-30T09:24:32.368Z"
+      "sha256": "25be053eda92ecc08b3faa88de97d1f25cd624536158e3dde434bd2fd31abd7a",
+      "md5": "2c7053a25d9c7f3821590768b7880521",
+      "bytes": 65804,
+      "mtimeMs": 1796514634676,
+      "uploadedAt": "2026-12-06T00:31:08.602Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_s1.mp3": {
-      "sha256": "558817b8f43e483c676ae4daae7ed8a26b673aff98000a728e9c57d6c8d53bcb",
-      "md5": "3aa19156340365356b9fb6a769393e05",
-      "bytes": 77708,
-      "mtimeMs": 1795123863585,
-      "uploadedAt": "2026-11-30T09:24:32.375Z"
+      "sha256": "8ca3759b6a7acfb61627d785107056814133c5d964474b8c6557355608d060fb",
+      "md5": "3c4e6efa7ab0ae1e6d9b8f7a313e2afa",
+      "bytes": 69932,
+      "mtimeMs": 1796514636218,
+      "uploadedAt": "2026-12-06T00:31:08.678Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_takeaway.mp3": {
       "sha256": "511718732237ad4b02444d47c3e36c09fd489f74d0342939391a165757fdff68",
@@ -50481,46 +50481,46 @@
       "uploadedAt": "2026-11-30T09:24:32.379Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_s2.mp3": {
-      "sha256": "0127a61176f6b49f4f4c564badfd1c852b19d9294facf8df89c9d81914d93239",
-      "md5": "852f8496d4a3a9d63bf5d3c2d866eaed",
-      "bytes": 72428,
-      "mtimeMs": 1795550354208,
-      "uploadedAt": "2026-11-30T09:24:32.385Z"
+      "sha256": "ec1e35b2b122be30c72e6f10e20358da8e56994b74ea55ba1ad9edc0fcf909e6",
+      "md5": "96f69973fd90d75a9a68812e9c772700",
+      "bytes": 70604,
+      "mtimeMs": 1796514637600,
+      "uploadedAt": "2026-12-06T00:31:08.678Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l01_s6.mp3": {
-      "sha256": "5e6c774034180b8464cb42dba07ee728bf4b6d15730362dcfc9edb9251bef63a",
-      "md5": "d7863ae4ac8149e45b6da1a6a32160d1",
-      "bytes": 78092,
-      "mtimeMs": 1795123854822,
-      "uploadedAt": "2026-11-30T09:24:32.389Z"
+      "sha256": "1ced3d9f7a2261f8f17bb303b0885aaa4aa268025b4a151d2ce717127e8e81bd",
+      "md5": "1ce0c0c3b5c04546d5dbb7dae5e2727c",
+      "bytes": 70220,
+      "mtimeMs": 1796514631252,
+      "uploadedAt": "2026-12-06T00:31:08.678Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_s5.mp3": {
-      "sha256": "3bad9414ae88cd63e0df7a094441fbeac680afc11072dd66a0b62a97419c9d83",
-      "md5": "114c12b54f951cbe49d8118ce7a6b9df",
-      "bytes": 77708,
-      "mtimeMs": 1795123861505,
-      "uploadedAt": "2026-11-30T09:24:32.400Z"
+      "sha256": "12612703aced9269702b621787b78c19aea0ea6c48c1efc2ff210dd6d9f9364b",
+      "md5": "f5cabd30635d27cf18f411e7ce1ee723",
+      "bytes": 77420,
+      "mtimeMs": 1796514633723,
+      "uploadedAt": "2026-12-06T00:31:09.197Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_s4.mp3": {
-      "sha256": "c682852b1557b9e766748d3a1e0d5519c5bf46db065d80af86e44bc1774ef893",
-      "md5": "1df1a2b66ec54072b00930041ba80533",
-      "bytes": 71468,
-      "mtimeMs": 1795123845521,
-      "uploadedAt": "2026-11-30T09:24:32.403Z"
+      "sha256": "06409bbb7b037f1057fb5371d2ef752dd8edfa3887f4b74beebe6c1dedb1a91f",
+      "md5": "899692c5bf52d2adecc2db3e6ee3ce70",
+      "bytes": 62828,
+      "mtimeMs": 1796514641099,
+      "uploadedAt": "2026-12-06T00:31:08.744Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l01_s2.mp3": {
-      "sha256": "081e028abab66cafbcd2e58f14cb9e33a16052238840407b396fa63ba4760320",
-      "md5": "02a8e7252555d4cf33f5756fa99ce639",
-      "bytes": 69740,
-      "mtimeMs": 1795550352927,
-      "uploadedAt": "2026-11-30T09:24:32.406Z"
+      "sha256": "6e167e24fefca79732db9ef466184117920e2c60eea96b0eb788bf2d9bbb895a",
+      "md5": "e849b9f69272a54135168ef03dc60515",
+      "bytes": 66380,
+      "mtimeMs": 1796514625752,
+      "uploadedAt": "2026-12-06T00:31:08.414Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_s5.mp3": {
-      "sha256": "949bba8f7ba82a730fca65f915d2695d51731b2e72ef2da4b905ddd9b10af3e9",
-      "md5": "5738a71dee4b859b82e60ac09af16d1e",
-      "bytes": 82508,
-      "mtimeMs": 1795123845886,
-      "uploadedAt": "2026-11-30T09:24:32.408Z"
+      "sha256": "d238ab4b6807a996f8b9e67712d8ef98e48ae74f1bf03d1e250b9ff1d354e919",
+      "md5": "c8777152a59e0458a115412f5237c930",
+      "bytes": 73388,
+      "mtimeMs": 1796514642703,
+      "uploadedAt": "2026-12-06T00:31:08.758Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_takeaway.mp3": {
       "sha256": "c9be30a2c89199cbf120c1be7cd04099abaa5510c26dcc810ec619dcf0ae8e0b",
@@ -50530,11 +50530,11 @@
       "uploadedAt": "2026-11-30T09:24:32.411Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l03_s6.mp3": {
-      "sha256": "d3ce2af376fca4e969c2a184e4fd2a32b844da229b0f9e3d8abf31bfc34b663b",
-      "md5": "bc84ebc459ac8303ab9d46112e96b525",
-      "bytes": 72812,
-      "mtimeMs": 1795123846241,
-      "uploadedAt": "2026-11-30T09:24:32.413Z"
+      "sha256": "643d98914cc6fdd980424a230d08c9be1e3009e46ea615149c65e4ddacc2bf65",
+      "md5": "38cc3ee2195e8b097f9cbd18a08f17e3",
+      "bytes": 74348,
+      "mtimeMs": 1796514644026,
+      "uploadedAt": "2026-12-06T00:31:08.798Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_s3.mp3": {
       "sha256": "0d5793fb7ecc16a14ce98c09822c65fec2a0a31bbcd5fc691b042fb48376aeb5",
@@ -74741,6 +74741,111 @@
       "bytes": 135884,
       "mtimeMs": 1796512561960,
       "uploadedAt": "2026-12-05T23:16:30.899Z"
+    },
+    "audio/sources/crime_punishment/lesson_4_4_sE.mp3": {
+      "sha256": "abb8d059c57ff86cabf28abcc45625d312ec0a76e866ba1266bc7e4577256bf2",
+      "md5": "3e6bed92ef91aef96c68c6453b79b5c4",
+      "bytes": 108236,
+      "mtimeMs": 1796513870027,
+      "uploadedAt": "2026-12-05T23:38:18.805Z"
+    },
+    "audio/sources/crime_punishment/lesson_5_4_ep2_sB.mp3": {
+      "sha256": "85327c05e58f0deba76e44a656443e263c14b7b2bbe8146a78a2527584423fa0",
+      "md5": "44d5edb8c62410d77abc966131d26735",
+      "bytes": 116972,
+      "mtimeMs": 1796513871096,
+      "uploadedAt": "2026-12-05T23:38:18.867Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l03_cinema.mp3": {
+      "sha256": "f8b3b674b10b4d680533aa649e54c299144415ee59fb46f32aa839430376f444",
+      "md5": "15dd6c134fec31d3c0cfd6290620b30d",
+      "bytes": 1498796,
+      "mtimeMs": 1796516993673,
+      "uploadedAt": "2026-12-06T00:31:08.381Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l02_cinema.mp3": {
+      "sha256": "3ad7be587e52ae9c279e62c5ebf6ff9f332d6a378f7de61c39dbab84b989662a",
+      "md5": "56fc474c6d91015d6a205f74696b524e",
+      "bytes": 1489580,
+      "mtimeMs": 1796516987620,
+      "uploadedAt": "2026-12-06T00:31:08.391Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l04_cinema.mp3": {
+      "sha256": "8de52f6be05065ce6245fe7d255a6cc4a644860155f7b2f2183b35d5243ed683",
+      "md5": "8d7a07d40833a846ea72006968e8724f",
+      "bytes": 1535468,
+      "mtimeMs": 1796516998901,
+      "uploadedAt": "2026-12-06T00:31:08.402Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l12_cinema.mp3": {
+      "sha256": "fe0e7a976f4e067d06fe4afac6cdbbe1c59e4c87998759d6d7a9d67a8ad5d554",
+      "md5": "f75e9e7cd9178a4249b4de2282517131",
+      "bytes": 1503980,
+      "mtimeMs": 1796517051760,
+      "uploadedAt": "2026-12-06T00:31:08.406Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l07_cinema.mp3": {
+      "sha256": "ea93ab525d920bc188047fe4dfa43514c103b491b506137937f9c1cf15c4c54b",
+      "md5": "77fb233bdfbf9565f641eee9650a2be5",
+      "bytes": 1541996,
+      "mtimeMs": 1796517013157,
+      "uploadedAt": "2026-12-06T00:31:08.470Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l13_cinema.mp3": {
+      "sha256": "3f9d919e6bc94549ca2ceee439612ea434819d734732db5755b18a22ffa8ef3d",
+      "md5": "9bd92bb1877627b81da3601d759787b3",
+      "bytes": 1556588,
+      "mtimeMs": 1796517060698,
+      "uploadedAt": "2026-12-06T00:31:08.505Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l06_cinema.mp3": {
+      "sha256": "5d46349413bc9319bdb0a161bb106c462555ce9ed0f31d0aa66b32a7138a5cbe",
+      "md5": "9a7702664fccfef29c1fda7bcaf78f26",
+      "bytes": 1479980,
+      "mtimeMs": 1796517008314,
+      "uploadedAt": "2026-12-06T00:31:08.606Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l05_cinema.mp3": {
+      "sha256": "32725e7fbbae12effdf9f77b4d3030af825006d5ab2094816d479e6ef4a8ede7",
+      "md5": "6a7af70a9da17103d389ad61c7dc872c",
+      "bytes": 1386860,
+      "mtimeMs": 1796517593096,
+      "uploadedAt": "2026-12-06T00:39:55.094Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l09_cinema.mp3": {
+      "sha256": "6f7ee5433add7b2c47428c0c0b564320aeb2780a0cbb3c067c2c29a483bc4271",
+      "md5": "a5b75c802e8c941638713cce72bcb530",
+      "bytes": 1513388,
+      "mtimeMs": 1796517025450,
+      "uploadedAt": "2026-12-06T00:31:08.798Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l08_cinema.mp3": {
+      "sha256": "604c4c10f719c87a2b827d92ee3089353031721855e48cc65f51ffc4f2fba7ec",
+      "md5": "378886af5c078d5a3ee25b66622fe4b3",
+      "bytes": 1516268,
+      "mtimeMs": 1796517019516,
+      "uploadedAt": "2026-12-06T00:31:08.841Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l10_cinema.mp3": {
+      "sha256": "7b6aa16e5bd801180dc309231bff3123293d5dfbec92aecf544b8ef2e9fa5b46",
+      "md5": "3f55614e43c34f15e1a1c9e3148c3dfd",
+      "bytes": 1527596,
+      "mtimeMs": 1796517034983,
+      "uploadedAt": "2026-12-06T00:31:08.929Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l01_cinema.mp3": {
+      "sha256": "21d5614be0152a9e99ef61bb618922330be1569d3d47efb8f2212592eb0d364c",
+      "md5": "a65b9af245c626e6e6405ac9ea8f839e",
+      "bytes": 1504172,
+      "mtimeMs": 1796516981453,
+      "uploadedAt": "2026-12-06T00:31:09.099Z"
+    },
+    "audio/visual_sheets/aqa_elizabethan_england/l11_cinema.mp3": {
+      "sha256": "2e8deb9d98a64290fe064b10204ecb292f8357b1cb23b0089ed02ee1ec1484a9",
+      "md5": "080754cad02ccd6ce5cf30dc89e61922",
+      "bytes": 1497068,
+      "mtimeMs": 1796517044850,
+      "uploadedAt": "2026-12-06T00:31:09.557Z"
     }
   }
 }

@@ -440,7 +440,7 @@
         "Stage 3 (8 Aug 1588): The Battle of Gravelines — English Bronze Culverins Fired 3x Faster",
         "Stage 4 (Aug–Sept 1588): Gales & Irish Shipwrecks — 25+ Ships Wrecked; Barely 67 of 130 Returned",
         "Stage 5 (18 Aug 1588): Tilbury Speech & Pride — “God Blew and They Were Scattered” Royal Medal",
-        "⚡ Outcome (1588–1604): Protestant Sea Power Secured — 1588 English Victory Secured Protestant Sea Power"
+        "⚡ Outcome (Aug 1588): Protestant Sea Power Secured — 1588 English Victory Secured Protestant Sea Power"
       ]
     },
     {
@@ -1719,7 +1719,7 @@
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_16_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933): 1933 Boycott & Sterilisation — Apr 1933 Boycott & Bans • Jul 1933 Sterilisation Law",
-        "Stage 2 (1933–1935): Persecution of Minorities — Slavs & Gypsies Targeted • Gay Men Jailed",
+        "Stage 2 (1933–1935): Persecution of Minorities — Slavs & Roma/Sinti Targeted • Gay Men Jailed",
         "Stage 3 (Sep 1935): The 1935 Nuremberg Laws — Sep 1935: Citizenship Lost & Marriage Banned",
         "Stage 4 (9–10 Nov 1938): Kristallnacht State Terror — 1,000+ Synagogues Burned • 30,000 Arrested",
         "Stage 5 (1938–1939): 1bn Fine & Forced Flight — 1bn Mark Fine • Over Half of Jews Flee Reich",
@@ -6163,7 +6163,6 @@
       "title": "How Did Anglo-Saxon Communities & Kings Keep the Peace Before 1066? (c1000 – 1066)",
       "topic": "Key Topic 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/anglo_saxon_law_code_manuscript.jpg",
@@ -6184,7 +6183,6 @@
       "title": "How Far Did the Norman Conquest Transform Crime & Punishment? (1066 – c1150)",
       "topic": "Key Topic 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
@@ -6205,7 +6203,6 @@
       "title": "How Did Royal Government Centralise Justice in Later Medieval England? (1154 – 1500)",
       "topic": "Key Topic 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
@@ -6226,7 +6223,6 @@
       "title": "How Did the Early 13th-Century Church Reshape Crime & Punishment? (1170 – 1219)",
       "topic": "Key Topic 1.4: Case Study — The Medieval Church, Sanctuary, Clergy & Ending Ordeal",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
@@ -6247,7 +6243,6 @@
       "title": "Why Did Heresy & Treason Surge in Early Modern England? (c1500 – 1671)",
       "topic": "Key Topic 2.1: Heresy, Treason & the Tudor Religious Rollercoaster",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
@@ -6268,7 +6263,6 @@
       "title": "Why Was Vagabondage Criminalised & How Were Towns Policed? (1495 – 1700)",
       "topic": "Key Topic 2.2: New Definitions of Crime, Corporal Punishment, Poor Laws & Law Enforcement",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/tudor_vagrant_whipped_woodcut.jpg",
@@ -6289,7 +6283,6 @@
       "title": "How Did 1605 Treason, Transportation & the Bloody Code Shape Punishment? (1605 – 1700)",
       "topic": "Key Topic 2.3: Gunpowder Plotters (1605), Transportation & Start of Bloody Code",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
@@ -6310,7 +6303,6 @@
       "title": "Why Were the 1645–47 Witch-Hunts So Intense & How Were Convicts Punished? (1542 – 1700)",
       "topic": "Case Study: Matthew Hopkins & the East Anglian Witch-Hunts (1645–47)",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
@@ -6331,7 +6323,6 @@
       "title": "Why Did Highwaymen, Smugglers & Poachers Boom — and Decline? (c1700 – 1840)",
       "topic": "Key Topic 3.1: Crimes Against the Person, Property & Authority — Highwaymen, Poaching & Smuggling",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
@@ -6352,7 +6343,6 @@
       "title": "How Did Changing Attitudes Reshape Crime in 1736 & 1834–36? (1736 – 1839)",
       "topic": "Changing Definitions of Crime Exemplified in Ending Witchcraft & Treatment of the Tolpuddle Martyrs",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg",
@@ -6373,7 +6363,6 @@
       "title": "How Did Britain Build Professional Police Forces & the CID? (1749 – 1885)",
       "topic": "Authorities & Local Communities in Law Enforcement: Fieldings, Peel’s Met & Rise of CID",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
@@ -6394,7 +6383,6 @@
       "title": "Why Did Prisons Triumph & How Did Pentonville’s Separate System Work? (1777 – 1877)",
       "topic": "Changing Views on the Purpose of Punishment & the Separate System in Operation at Pentonville",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
@@ -6415,7 +6403,6 @@
       "title": "How Did Technology & Social Attitudes Redefine Crime in Modern Britain? (c1900 – Present)",
       "topic": "Key Topic 4.1: Modern Theft, Smuggling, Terrorism and Changing Definitions of Crime",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
@@ -6436,7 +6423,6 @@
       "title": "How Did Science, Specialisation & Prevention Transform Modern Policing? (1901 – Present)",
       "topic": "Key Topic 4.2: Modern Policing — Neighbourhood Watch, Specialisation, Science & DNA",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_police_box_london.jpg",
@@ -6457,7 +6443,6 @@
       "title": "How Did Wartime Conscience & Rehabilitation Reshape Modern Punishment? (1902 – Present)",
       "topic": "Key Topic 4.3: Conscientious Objectors, Open Prisons, Young Offenders & Non-Custodial",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
@@ -6478,7 +6463,6 @@
       "title": "How Significant Was the Derek Bentley Case for Ending the Death Penalty? (1908 – 1998)",
       "topic": "Key Topic 4.4: The Derek Bentley Case & Abolition of the Death Penalty",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
@@ -6499,7 +6483,6 @@
       "title": "How Did Housing, Workhouses & Poverty Shape Crime in Whitechapel? (c1870 – c1900)",
       "topic": "Local context of Whitechapel: problems of housing, overcrowding, the Peabody Estate, workhouses & links between environment and crime",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
@@ -6520,7 +6503,6 @@
       "title": "Why Did Casual Work, Lodging Houses & Migration Spark Tensions? (c1870 – c1900)",
       "topic": "Inhabitants of Whitechapel: lack of employment opportunities, lodging houses, pubs & Irish and 1880s Jewish migration",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
@@ -6541,7 +6523,6 @@
       "title": "Why Was Whitechapel So Difficult for H Division to Police? (1877 – 1890)",
       "topic": "National context of the Metropolitan Police, CID, Home Secretary & Sir Charles Warren; H Division beat constables, rookeries & policing problems",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_sir_charles_warren_portrait.jpg",
@@ -6562,7 +6543,6 @@
       "title": "Why Did 1888 Policing Fail — and How Do Historians Use Whitechapel Sources? (1888 – 1900)",
       "topic": "Investigative policing in Whitechapel, Met vs City cooperation, Ripper media, Vigilance Committee & local and national archival sources",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_frederick_abberline_portrait.jpg",
@@ -6741,7 +6721,7 @@
         "Stage 1 (1538–Oct 1539): 1538 Scare & the Cleves Treaty — June 1538 Nice Truce • Oct 1539 Cleves Treaty",
         "Stage 2 (May–Nov 1539): Conservative Act of Six Articles — June 1539 Six Articles • 2 Reform Bishops Resign",
         "Stage 3 (Jan–July 1540): Rochester & the Cleves Fiasco — 1 Jan Rochester Fiasco • 6 Jan Unconsummated Wedding",
-        "Stage 4 (Spring–10 June 1540): Duke of Norfolk & Catherine Howard — April Earl of Essex • 10 June Arrested at Council",
+        "Stage 4 (Spring–10 June 1540): Norfolk’s Faction & Heresy Plot — April Earl of Essex • 10 June Arrested at Council",
         "Stage 5 (June–28 July 1540): Cromwell’s Execution & Regret — 9 July Cleves Annulled • 28 July Executed",
         "Stage 6 (Exam Link • KT 2.4): KT 2.4 Exam Link — Paper 2 Option B3 • 4m + 16m"
       ]
@@ -7247,7 +7227,7 @@
         "Stage 1 (1958–1964): Claudia Jones & Her 1958 Gazette — March 1958 West Indian Gazette Launched (15,000 Circulation)",
         "Stage 2 (1959–1970+): Birth of Notting Hill Carnival — 30 Jan 1959 St Pancras Hall → Sept 1966 W11 Streets",
         "Stage 3 (1968–1970): Black Panthers & Mangrove Raids — 12 Police Raids (0 Drugs Found) → 9 Aug 1970 March (150 Protesters)",
-        "Stage 4 (Oct–Dec 1970): Trial of the Mangrove Nine (1970) — 16 Dec 1970: All 9 Cleared of Riot • First Judicial Racism Finding",
+        "Stage 4 (Oct–Dec 1971): Trial of the Mangrove Nine (1970) — 16 Dec 1970: All 9 Cleared of Riot • First Judicial Racism Finding",
         "Stage 5 (KT 5.2 Method): Local & National W11 Archives — Cross-Check Local W11 Voices With TNA HO/MEPO & Census",
         "Stage 6 (Exam Link • KT 5.1 & 5.2): KT 5.1 & 5.2 Exam Link — Paper 1 Section A • Q1 (4m) + Q2a (8m) + Q2b (4m)"
       ]
@@ -7765,11 +7745,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_1",
+      "slug": "aqa_health_people_l01_visual_story_sheet",
       "title": "Supernatural & Natural Beliefs: Hippocrates, Galen, Four Humours & Medieval Doctors (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l01_banner_galen_illuminated.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1000–1500): Supernatural Beliefs & Astrology — Sin, Prayer & 12 Zodiac Signs",
@@ -7783,11 +7765,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_2",
+      "slug": "aqa_health_people_l02_visual_story_sheet",
       "title": "Medieval Surgery, Barber-Surgeons, John of Arderne & Islamic Medicine (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l02_banner_medieval_surgery.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (c850–1200): Islamic Medicine: Rhazes & Avicenna — 1 Million Words • Canon of Medicine",
@@ -7801,11 +7785,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_3",
+      "slug": "aqa_health_people_l03_visual_story_sheet",
       "title": "Medieval Public Health: Monasteries vs Towns & the Christian Church (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1000–1500): Christianity: Help or Hindrance? — 1,100+ Hospitals • Strict Orthodoxy",
@@ -7819,29 +7805,33 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_4",
+      "slug": "aqa_health_people_l04_visual_story_sheet",
       "title": "The Black Death in Britain (1348–1350): Beliefs, Treatments & Consequences (1348–1350)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l04_banner_black_death_1348.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (Jun 1348–1350): Arrival & Symptoms (1348) — Jun 1348 • Melcombe Regis, Dorset",
         "Stage 2 (1348–1349): Causes: God, Planets & Miasma — God, Planets, Miasma & Humours",
         "Stage 3 (1348–1349): Flagellants, Prayer & Penance — 1349 • Public Whipping & Fasting",
         "Stage 4 (1348–1349): Posies, Buboes & Quarantine — Herbal Posies • 40-Day Quarantine",
-        "Stage 5 (1349–1381): Social & Public Health Impact — 30–40% Dead • Wages Rose • 1381 Revolt",
+        "Stage 5 (1349–1381): Social & Public Health Impact — around 40% Dead • Wages Rose • 1381 Revolt",
         "Stage 6 (AQA 8145/2A/A • KT 1.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
       ]
     },
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_5",
+      "slug": "aqa_health_people_l05_visual_story_sheet",
       "title": "Challenging Galen: Vesalius, Ambroise Paré & William Harvey’s Circulation of Blood (c1500–1660)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l05_banner_vesalius_dissection.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1450–1660): Print, Method & Royal Society — 1440s Press • 1660 Royal Society",
@@ -7855,11 +7845,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_6",
+      "slug": "aqa_health_people_l06_visual_story_sheet",
       "title": "Dealing with Disease: Great Plague of 1665, Quackery & Voluntary Hospitals (Thomas Coram) (c1500–1760)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l06_banner_great_plague_1665.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1500–1750): New Remedies & Thomas Sydenham — Cinchona Bark • \"English Hippocrates\"",
@@ -7873,11 +7865,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_7",
+      "slug": "aqa_health_people_l07_visual_story_sheet",
       "title": "Scientific Surgery & Enlightenment Practice: John Hunter & Changing Medical Training (c1745–c1800)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l07_banner_barber_surgeons.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
         "Stage 1 (1745–1800): Rising Status of Surgeons (1745) — 1745 Split • 1800 Royal College",
@@ -7891,11 +7885,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_8",
+      "slug": "aqa_health_people_l08_visual_story_sheet",
       "title": "Prevention of Disease: Edward Jenner, Smallpox Vaccination & Public Opposition (1717–1871)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l08_banner_jenner_vaccination.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (1717–1790): Smallpox & Montagu’s Inoculation — 30% Fatality • 1721 London Trial",
@@ -7909,11 +7905,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_9",
+      "slug": "aqa_health_people_l09_visual_story_sheet",
       "title": "Fighting Pain & Infection: James Simpson (Chloroform), Joseph Lister & Aseptic Surgery (c1800–c1900)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1800–1846): Pain, Blood & Early Anaesthetics — 1799 Laughing Gas • 1846 Ether",
@@ -7927,11 +7925,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_10",
+      "slug": "aqa_health_people_l10_visual_story_sheet",
       "title": "The Germ Theory Revolution: Louis Pasteur, Robert Koch, Paul Ehrlich & Magic Bullets (1861–1909)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (1857–1861): Pasteur’s Germ Theory (1861) — 1861 • Smashed Spontaneous Generation",
@@ -7945,11 +7945,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_11",
+      "slug": "aqa_health_people_l11_visual_story_sheet",
       "title": "Industrial Towns, Cholera & John Snow’s Broad Street Pump (1854) (c1800–1854)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l11_banner_monster_soup_thames.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
         "Stage 1 (1800–1850): Overcrowding & Back-to-Back Slums — Manchester Labourer Life Expectancy ~17",
@@ -7963,11 +7965,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_12",
+      "slug": "aqa_health_people_l12_visual_story_sheet",
       "title": "Public Health Reform: The Great Stink, Joseph Bazalgette & the 1875 Public Health Act (1858–1900)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (Summer 1858): The Great Stink of London (1858) — Summer 1858 • £3m Passed in 18 Days",
@@ -7981,11 +7985,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_13",
+      "slug": "aqa_health_people_l13_visual_story_sheet",
       "title": "Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin & Antibiotic Resistance (1928–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l13_banner_penicillin_production.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
         "Stage 1 (Sep 1928): Fleming’s Chance Discovery (1928) — 1928 London • Ignored for 10 Years",
@@ -7999,11 +8005,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_14",
+      "slug": "aqa_health_people_l14_visual_story_sheet",
       "title": "Impact of War & Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA & Keyhole Surgery (1900–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l14_banner_ww1_operating_theatre.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_14_visual_story.html",
       "keyPoints": [
         "Stage 1 (1914–1918): WWI: X-Rays, Blood & Shell Shock — 1917 Cambrai Blood Bank • Mobile X-Rays",
@@ -8017,11 +8025,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_15",
+      "slug": "aqa_health_people_l15_visual_story_sheet",
       "title": "Welfare State Origins: Booth & Rowntree, Liberal Social Reforms (1906–11) & Beveridge Report (1942) (1889–1945)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_15_visual_story.html",
       "keyPoints": [
         "Stage 1 (1889–1902): Booth, Rowntree & Boer War Crisis — 30% London • 28% York • 40% Unfit Recruits",
@@ -8035,11 +8045,13 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_16",
+      "slug": "aqa_health_people_l16_visual_story_sheet",
       "title": "Creation of the NHS (1948), Modern Public Health Debates & Weighing AQA’s 7 Factors (1948–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_health_people/l16_banner_nhs_hospital_ward.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_16_visual_story.html",
       "keyPoints": [
         "Stage 1 (1945–1948): Bevan, BMA Opposition & NHS (1948) — 5 July 1948 • 2,600+ Hospitals Nationalised",
@@ -8059,6 +8071,7 @@
       "title": "Elizabeth I’s Background, Royal Court, Patronage & Key Ministers (c1568–1590s)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
@@ -8066,10 +8079,10 @@
       "keyPoints": [
         "Stage 1 (1533–1568): Background & Character — 6 Languages • Tower Survivor (1554)",
         "Stage 2 (1558–1603): Court, Patronage & Progresses — Whitehall, Hampton Court & Summer Progresses",
-        "Stage 3 (1558–1598): William Cecil (Lord Burghley) & — 40 Years Service • Burghley & Hatton",
+        "Stage 3 (1558–1598): Burghley & Christopher Hatton — 40 Years Service • Burghley & Hatton",
         "Stage 4 (1568–1590): Francis Walsingham & Robert Dudley — 50+ European Spies • Leicester’s Favour",
         "Stage 5 (1568–1590s): Controlled Balance Among Ministers — Divide & Rule • Final Royal Vote",
-        "Exam Link (c1568–1590s): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (c1568–1590s): Big Judgement: Personal Command — Patronage • Balance • Royal Veto"
       ]
     },
     {
@@ -8079,17 +8092,18 @@
       "title": "The Privy Council, Parliament & Local Government (c1568–1601)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1558–1603): The Privy Council’s Role & Daily — 12–19 Councillors • Met Almost Daily",
-        "Stage 2 (1559–1601): Elizabeth & Parliament: Taxation & — 13 Sessions in 44 Years • War Subsidies",
-        "Stage 3 (1566–1593): Clashes Over Freedom of Speech & — 1576 & 1593 • Wentworth Imprisoned",
+        "Stage 1 (1558–1603): Privy Council & Daily Rule — 12–19 Councillors • Met Almost Daily",
+        "Stage 2 (1559–1601): Parliament, Taxes & Law — 13 Sessions in 44 Years • War Subsidies",
+        "Stage 3 (1566–1593): Free Speech & Royal Prerogative — 1576 & 1593 • Wentworth Imprisoned",
         "Stage 4 (1597–1601): 1597–1601 Monopolies Crisis — Salt, Soap & Vinegar • 1601 Retreat",
         "Stage 5 (1558–1603): Lords Lieutenant & County JPs — Unpaid County Elites • Militias & Courts",
-        "Exam Link (c1568–1601): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (c1568–1601): Big Judgement: Crown & Commons — Cooperation • Prerogative • Shires"
       ]
     },
     {
@@ -8099,17 +8113,18 @@
       "title": "Difficulties of a Female Ruler: Marriage, Suitors & Propaganda (c1558–1592)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1558–1566): The Difficulties of a Female Ruler & — 1562 Smallpox Scare • No Named Heir",
-        "Stage 2 (1559–1575): Early Suitors: Philip II of Spain & — 1559 Philip Offer • 1560 Amy Robsart",
-        "Stage 3 (1578–1581): The French Courtship: Francis, Duke — 1578–81 • Last Serious Suitor",
+        "Stage 1 (1558–1566): Female Rule & Succession Fear — 1562 Smallpox Scare • No Named Heir",
+        "Stage 2 (1559–1575): Suitors: Philip II & Dudley — 1559 Philip Offer • 1560 Amy Robsart",
+        "Stage 3 (1578–1581): French Match: Duke of Anjou — 1578–81 • Last Serious Suitor",
         "Stage 4 (1575–1603): The Virgin Queen & Royal Propaganda — 17 Nov Accession Day • Portrait Control",
-        "Stage 5 (1558–1592): Turning Marriage Diplomacy into — 23 Years of Suitors • Sovereign Crown",
-        "Exam Link (c1558–1592): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Stage 5 (1558–1592): Marriage Diplomacy as Leverage — 23 Years of Suitors • Sovereign Crown",
+        "Verdict (c1558–1592): Big Judgement: Virgin Queen — Diplomacy • Gloriana • Succession"
       ]
     },
     {
@@ -8119,17 +8134,18 @@
       "title": "Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule (1590–1603)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1588–1598): Declining Prestige & Loss of the Old — 1594–97 Famine • War Costs Soar",
-        "Stage 2 (1591–1599): Factional Rivalry: Robert Cecil vs — Cecil (Desk Control) vs Essex (War Glory)",
-        "Stage 3 (1599–1600): Disaster in Ireland & Loss of Sweet — 1599 Irish Truce • Sweet Wines Lost",
+        "Stage 1 (1588–1598): 1590s Strain & Old Guard Lost — 1594–97 Famine • War Costs Soar",
+        "Stage 2 (1591–1599): Rivalry: Robert Cecil vs Essex — Cecil (Desk Control) vs Essex (War Glory)",
+        "Stage 3 (1599–1600): Ireland Disaster & Lost Patent — 1599 Irish Truce • Sweet Wines Lost",
         "Stage 4 (Feb 1601): Essex’s Rebellion (February 1601) — 8 Feb 1601 • Zero Citizens Joined",
-        "Stage 5 (Nov 1601–1603): The Golden Speech & Strength of Late — 30 Nov 1601 • Peaceable 1603 Transition",
-        "Exam Link (1590–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Stage 5 (Nov 1601–1603): 1601 Golden Speech & Authority — 30 Nov 1601 • Peaceable 1603 Transition",
+        "Verdict (1590–1603): Big Judgement: Late Authority — 1601 Coup Failed • Peaceful 1603"
       ]
     },
     {
@@ -8139,6 +8155,7 @@
       "title": "A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding (c1568–1603)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
@@ -8149,7 +8166,7 @@
         "Stage 3 (1570–1597): Smythson & Hardwick Hall — 1590–1597 • “More Glass Than Wall”",
         "Stage 4 (1560s–1603): Grammar Schools & Universities — 72+ New Schools • Latin & Law",
         "Stage 5 (1590s–1603): Golden Age: Myth vs Reality — Culture vs Hardship • 1590s Crisis",
-        "Exam Link (c1568–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (c1568–1603): Big Judgement: Golden Age? — Gentry Boom vs Labouring Hardship"
       ]
     },
     {
@@ -8159,6 +8176,7 @@
       "title": "Culture, Pastimes & the Elizabethan Theatre (1576–1603)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
@@ -8169,7 +8187,7 @@
         "Stage 3 (1587–1603): Inside the Globe Playhouse — 1d Groundlings • 3,000 Capacity",
         "Stage 4 (1588–1603): Shakespeare & Acting Patrons — 1572 Licensing • 38+ Plays",
         "Stage 5 (1574–1603): Court Backing vs Puritan Critics — Privy Council vs City & Puritans",
-        "Exam Link (1576–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1576–1603): Big Judgement: Stage Triumph — Crown Shield • Shared Culture"
       ]
     },
     {
@@ -8179,6 +8197,7 @@
       "title": "Poverty, Attitudes to the Poor & the 1601 Poor Law (1563–1601)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
@@ -8189,7 +8208,7 @@
         "Stage 3 (1567–1598): Vagabondage & Harman’s Fear — 1572 Whip & Ear-Boring • Deserving vs Idle",
         "Stage 4 (1570–1599): Norwich, Ipswich & Charity — Norwich 1570 • Local Poor Taxes",
         "Stage 5 (1597–1601): The 1601 Elizabethan Poor Law — 1601 Act • 4 Categories • Lasted to 1834",
-        "Exam Link (1563–1601): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1563–1601): Big Judgement: Welfare Shift — Local Pioneers → 1601 National Law"
       ]
     },
     {
@@ -8199,6 +8218,7 @@
       "title": "English Sailors: Hawkins, Drake, Raleigh & Global Trade (1562–1600)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
@@ -8209,7 +8229,7 @@
         "Stage 3 (1577–1580): Drake Circumnavigates 1577–80 — 1577–80 Voyage • 4,700% Profit",
         "Stage 4 (1584–1590): Raleigh & Lost Roanoke — 1585 & 1587 • “CROATOAN” Mystery",
         "Stage 5 (1555–1600): 1600 East India Company — 1555 Muscovy • 1600 East India Co.",
-        "Exam Link (1562–1600): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1562–1600): Big Judgement: Ocean Power — Trade, Plunder & Enslavement"
       ]
     },
     {
@@ -8219,6 +8239,7 @@
       "title": "Religious Matters: The Middle Way, Jesuits & Catholic Threat (1559–1588)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
@@ -8229,7 +8250,7 @@
         "Stage 3 (1570): 1570 Papal Bull Excommunication — 1570 Bull • Obedience Torn",
         "Stage 4 (1574–1585): Douai Priests & Edmund Campion — 1574 Douai • 1580 Jesuits",
         "Stage 5 (1581–1603): £20 Fines & Divided Loyalties — £20/Month Fine • <2% Recusants",
-        "Exam Link (1559–1588): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1559–1588): Big Judgement: Catholic Threat — Middle Way → Strict Recusancy Laws"
       ]
     },
     {
@@ -8239,6 +8260,7 @@
       "title": "The Puritan Challenge: Grindal, Whitgift & Limits of Dissent (1563–1603)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
@@ -8249,7 +8271,7 @@
         "Stage 3 (1576–1583): Grindal & 1576 Prophesyings — 1576–77 • Archbishop Suspended",
         "Stage 4 (1583–1593): Whitgift & 1583 Three Articles — 1583 Three Articles • ~300 Suspended",
         "Stage 5 (1588–1603): Separatists & Puritan Limits — Divided Ranks • 1593 Sedition Act",
-        "Exam Link (1563–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1563–1603): Big Judgement: Puritan Limits — Bishops Kept • Loyal Critics"
       ]
     },
     {
@@ -8259,6 +8281,7 @@
       "title": "Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution (1568–1587)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
@@ -8269,7 +8292,7 @@
         "Stage 3 (1583–1585): 1583 Throckmorton & 1584 Bond — 1583 Plot • 1584 Bond of Association",
         "Stage 4 (1586): Beer Barrels & Babington 1586 — Beer Barrels • Decoded July 1586",
         "Stage 5 (1586–1587): Fotheringhay 1587 & Impact — 8 Feb 1587 • End of Domestic Plots",
-        "Exam Link (1568–1587): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1568–1587): Big Judgement: 19-Year Dilemma — Plots Ended • Sparked 1588 War"
       ]
     },
     {
@@ -8279,6 +8302,7 @@
       "title": "Conflict with Spain & the Spanish Armada (1585–1588) (1585–1588)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
@@ -8289,27 +8313,28 @@
         "Stage 3 (July–7 Aug 1588): Crescent & Calais Fireships — 29 July–7 Aug • 8 Fireships",
         "Stage 4 (8 Aug–Sept 1588): Gravelines, Tilbury & Storms — 8 Aug Gravelines • ~60 Ships Lost",
         "Stage 5 (1588–1604): Why England Won 1588 — Tactics + Tech + Storms • 1588 Pride",
-        "Exam Link (1585–1588): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+        "Verdict (1585–1588): Big Judgement: Armada Victory — Tactics • Tech • Spanish Errors • Gales"
       ]
     },
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_13",
       "slug": "aqa_elizabethan_england_l13_visual_story_sheet",
-      "title": "Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses (2027–2029 Exam Sites)",
+      "title": "Historic Environments: Armada, Kenilworth & Burghley’s Almshouses (1563–1603)",
       "topic": "Part 4 (KT4): The Historic Environment of Elizabethan England",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
-        "Stage 1 (2027–2029 Sites): 5 Historic Environment Lenses — 16 Marks • 10% of Total GCSE",
-        "Stage 2 (2027 Site · July–Sept 1588): 2027: The Spanish Armada — 2027 Exam • Channel to Ireland",
-        "Stage 3 (2028 Site · 1563–1575): 2028: Kenilworth Castle — 2028 Exam • 19-Day Progress (1575)",
-        "Stage 4 (2029 Site · 1597–1603): 2029: Burghley’s Almshouses — 2029 Exam • 12 Bedesmen (1597)",
-        "Stage 5 (Exam Mastery): Q4 16-Mark Mastery & Studio — Level 4 Target • 3+ Balanced Factors",
-        "Exam Link (2027–2029 Exam Sites): AQA Paper 2B Q4 Site Mastery — 2027 · 2028 · 2029 Sites"
+        "Stage 1 (2027–2029 Sites): 5 Historic Environment Lenses — Location • Function • Layout • People • Culture",
+        "Stage 2 (July–Sept 1588): The Spanish Armada Corridor — Channel Ports • Flemish Shoals • Gales",
+        "Stage 3 (1563–1575): Kenilworth Castle, Warwickshire — Leicester’s Building • 19-Day Progress",
+        "Stage 4 (1597–1603): Burghley’s Almshouses, Stamford — River Welland • 13 Deserving Men",
+        "Stage 5 (1563–1603): Weighing Physical Site Evidence — Site Proof • Multi-Causal Judgement",
+        "Verdict (1563–1603): Big Judgement: Stone & Sea — Warfare • Patronage • Civic Duty"
       ]
     }
   ],
@@ -8436,7 +8461,7 @@
         "Stage 2 (May–Jul 1954): Dien Bien Phu & the 1954 Geneva — May–Jul 1954 • Split at 17th Parallel",
         "Stage 3 (1955–1960): Diem’s Dictatorship & Rise of — 1956–1960 • Diem & NLF Vietcong",
         "Stage 4 (1955–1963): Growing US Involvement — 900 → 16,300 US Advisers (1960–63)",
-        "Stage 5 (1961–1968): Why Guerrilla War Trapped US Power — 1954–1963+ • Guerrillas Trap Containment",
+        "Stage 5 (1961–1963): Why Guerrilla War Trapped US Power — 1954–1963 • Guerrillas Trap Containment",
         "Stage 6 (AQA 8145/1B/C • KT 2.2): KT 2.2 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
       ]
     },
@@ -8623,7 +8648,7 @@
       "thumbUrl": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
       "interactiveUrl": "/units/aqa_america_opportunity/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1919–1920): 18th Amendment & Volstead Act — 18th Amendment • >0.5% Alcohol Banned",
+        "Stage 1 (1920): 18th Amendment & Volstead Act — 18th Amendment • >0.5% Alcohol Banned",
         "Stage 2 (1920–1929): Speakeasies, Bootleggers & Moonshine — 32,000 NYC Speakeasies • Rum-Runners",
         "Stage 3 (1920–1929): Weak Enforcement & Police Bribery — 1 in 12 Agents Fired for Bribery",
         "Stage 4 (1925–1931): Al Capone & Organised Gangsterism — $60m Yearly Liquor Take • 7 Slain (1929)",
@@ -8644,11 +8669,11 @@
       "thumbUrl": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
       "interactiveUrl": "/units/aqa_america_opportunity/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1919–1921): The Red Scare & Palmer Raids — 4m Strikers (1919) • 6,000 Arrested",
+        "Stage 1 (1920–1921): The Red Scare & Palmer Raids — 4m Strikers (1919) • 6,000 Arrested",
         "Stage 2 (1921–1924): 1921 & 1924 Immigration Quotas — 1921 (3% 1910) → 1924 (2% 1890) • 150k Cap",
         "Stage 3 (1920–1927): The Trial of Sacco and Vanzetti — 107 Alibi Witnesses • Executed Aug 1927",
         "Stage 4 (1920–1929): Jim Crow, Lynching & Great Migration — 400+ Lynchings (1920s) • 1.5m Moved North",
-        "Stage 5 (1915–1929): Revival of the Ku Klux Klan — 5m Members (1925) • Collapsed After Scandal",
+        "Stage 5 (1920–1929): Revival of the Ku Klux Klan — 5m Members (1925) • Collapsed After Scandal",
         "Stage 6 (AQA 8145/1A/D • KT 1.4): KT 1.4 Exam Link — AQA 1A • Q1–Q3 Interps (16m) + Q4–Q6 Knowledge (24m)"
       ]
     },
@@ -9345,7 +9370,7 @@
         "Stage 2 (18–19 October 1216): John’s Death & Retreat from the Wa — 18–19 Oct 1216 • Aged 49 at Newark",
         "Stage 3 (28 October 1216): Hastily Crowning Young Henry III a — 28 October 1216 • Age 9 Crowned",
         "Stage 4 (Oct–Nov 1216): William Marshal as Protector & the — Age ~70 • November 1216 Magna Carta Reissue",
-        "Stage 5 (Nov 1216–1217): Crushing the Invasion & Restoring — Lincoln Defended • French Invasion Ended",
+        "Stage 5 (Nov–Dec 1216): Crushing the Invasion & Restoring — Lincoln Defended • French Invasion Ended",
         "Stage 6 (Exam Link • KT 3.4): KT 3.4 Exam Link — Paper 2 Option B2 • 4m + 16m"
       ]
     }
@@ -9696,7 +9721,6 @@
       "title": "Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500? (c1250–c1500)",
       "topic": "Era 1 (c1250–c1500): Medieval Warfare and English Society",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l01_banner_medieval_army.jpg",
@@ -9717,7 +9741,6 @@
       "title": "How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians? (c1250–c1500)",
       "topic": "Era 1 (c1250–c1500): Medieval Warfare and English Society",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l02_banner_medieval_siege_town.jpg",
@@ -9738,7 +9761,6 @@
       "title": "Why did Edward I’s English army defeat William Wallace at Falkirk in 1298? (22 July 1298)",
       "topic": "Era 1 (c1250–c1500): Medieval Warfare and English Society",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l03_banner_falkirk_campaign.jpg",
@@ -9759,7 +9781,6 @@
       "title": "How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415? (25 October 1415)",
       "topic": "Era 1 (c1250–c1500): Medieval Warfare and English Society",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
@@ -9780,7 +9801,6 @@
       "title": "How far did early modern weaponry and a standing army transform English warfare by 1700? (c1500–c1700)",
       "topic": "Era 2 (c1500–c1700): Warfare and English Society in the Early Modern Period",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l05_banner_de_gheyn_musketeer.jpg",
@@ -9801,7 +9821,6 @@
       "title": "Why was the New Model Army created, and how did it change recruitment and training? (c1500–c1700)",
       "topic": "Era 2 (c1500–c1700): Warfare and English Society in the Early Modern Period",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l06_banner_new_model_army.jpg",
@@ -9822,7 +9841,6 @@
       "title": "Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars? (c1500–c1700)",
       "topic": "Era 2 (c1500–c1700): Warfare and English Society in the Early Modern Period",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l07_banner_colchester_siege.jpg",
@@ -9843,7 +9861,6 @@
       "title": "Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645? (14 June 1645)",
       "topic": "Era 2 (c1500–c1700): Warfare and English Society in the Early Modern Period",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l08_banner_naseby_sprigge.jpg",
@@ -9864,7 +9881,6 @@
       "title": "How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900? (c1700–c1900)",
       "topic": "Era 3 (c1700–c1900): Warfare in the Eighteenth and Nineteenth Centuries",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l09_banner_woolwich_arsenal.jpg",
@@ -9885,7 +9901,6 @@
       "title": "How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes? (c1700–c1900)",
       "topic": "Era 3 (c1700–c1900): Warfare in the Eighteenth and Nineteenth Centuries",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l10_banner_fenton_van_1855.jpg",
@@ -9906,7 +9921,6 @@
       "title": "Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815? (18 June 1815)",
       "topic": "Era 3 (c1700–c1900): Warfare in the Eighteenth and Nineteenth Centuries",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l11_banner_waterloo_sadler.jpg",
@@ -9927,7 +9941,6 @@
       "title": "Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade? (25 October 1854)",
       "topic": "Era 3 (c1700–c1900): Warfare in the Eighteenth and Nineteenth Centuries",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l12_banner_light_brigade.jpg",
@@ -9948,7 +9961,6 @@
       "title": "How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare? (c1900–present)",
       "topic": "Era 4 (c1900–present): Warfare and British Society in the Modern Era",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l13_banner_mark_iv_tank.jpg",
@@ -9969,7 +9981,6 @@
       "title": "Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life? (c1900–present)",
       "topic": "Era 4 (c1900–present): Warfare and British Society in the Modern Era",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l14_banner_conscription_1916.jpg",
@@ -9990,7 +10001,6 @@
       "title": "Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame? (July–Nov 1916)",
       "topic": "Era 4 (c1900–present): Warfare and British Society in the Modern Era",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l15_banner_somme_sunken_lane.jpg",
@@ -10011,7 +10021,6 @@
       "title": "How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation? (March–May 2003+)",
       "topic": "Era 4 (c1900–present): Warfare and British Society in the Modern Era",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l16_banner_iraq_war_2003.jpg",
@@ -10032,7 +10041,6 @@
       "title": "Why was London a prime target in 1939, and how well did Britain prepare citizens? (1939–1940)",
       "topic": "Historic Environment (Section A): London and the Second World War, 1939–45",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l17_banner_london_evacuation_1939.jpg",
@@ -10053,7 +10061,6 @@
       "title": "How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)? (1940–1945)",
       "topic": "Historic Environment (Section A): London and the Second World War, 1939–45",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l18_banner_black_saturday_docks.jpg",
@@ -10074,7 +10081,6 @@
       "title": "How did Londoners shelter, and what changed after South Hallsville and Bethnal Green? (1940–1943)",
       "topic": "Historic Environment (Section A): London and the Second World War, 1939–45",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l19_banner_tube_shelter_1940.jpg",
@@ -10095,7 +10101,6 @@
       "title": "How far did London carry on work and leisure normally, and was morale really fragile? (1939–1945)",
       "topic": "Historic Environment (Section A): London and the Second World War, 1939–45",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l20_banner_balham_bus_crater.jpg",
@@ -10116,7 +10121,6 @@
       "title": "How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response? (1940–1945)",
       "topic": "Historic Environment (Section A): London and the Second World War, 1939–45",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l21_banner_royal_family_east_end.jpg",
@@ -10137,7 +10141,6 @@
       "title": "What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London? (1939–1945)",
       "topic": "Historic Environment (Section A): London and the Second World War, 1939–45",
       "type": "visual_story_sheet",
-      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/warfare_british_society/l22_banner_staged_milkman_1940.jpg",
