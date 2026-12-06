@@ -754,7 +754,10 @@ const bootHistoryHubApp = async () => {
       normView === 'evidence_audit' ||
       normView === 'catch-the-ai' ||
       normView === 'historians-cut' ||
-      normView === 'historians_cut'
+      normView === 'historians_cut' ||
+      normView === 'cross-archive' ||
+      normView === 'cross_archive' ||
+      normView === 'cross-archive-explorer'
     ) {
       normView = 'research-labs';
       normUnit = null;
@@ -1032,7 +1035,11 @@ const bootHistoryHubApp = async () => {
       urlParams.get('lab') ||
       (initialRawView === 'historians-cut' || initialRawView === 'historians_cut'
         ? 'historians-cut'
-        : '');
+        : initialRawView === 'cross-archive' ||
+            initialRawView === 'cross_archive' ||
+            initialRawView === 'cross-archive-explorer'
+          ? 'cross-archive'
+          : '');
     const rawCase = (urlParams.get('case') || '').trim();
     await switchView('research-labs', null, true, {
       lab: rawLab,

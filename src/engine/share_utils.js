@@ -79,9 +79,18 @@ export function buildPublicShareUrl({
 
 export function normalizeResearchLabSlug(rawLab = '') {
   const s = String(rawLab || '').trim().toLowerCase();
-  return s === 'hcut' || s === 'historians-cut' || s === 'historians_cut'
-    ? 'historians-cut'
-    : 'evidence-audit';
+  if (s === 'hcut' || s === 'historians-cut' || s === 'historians_cut') {
+    return 'historians-cut';
+  }
+  if (
+    s === 'xarch' ||
+    s === 'cross-archive' ||
+    s === 'cross_archive' ||
+    s === 'cross-archive-explorer'
+  ) {
+    return 'cross-archive';
+  }
+  return 'evidence-audit';
 }
 
 export function buildResearchLabShareUrl(lab = 'evidence-audit', caseId = '') {
@@ -257,7 +266,12 @@ export function shareResearchLabCase({
   btnEl = null,
 } = {}) {
   const normLab = normalizeResearchLabSlug(lab);
-  const labTitle = normLab === 'historians-cut' ? "The Historian's Cut" : 'Evidence Audit';
+  const labTitle =
+    normLab === 'historians-cut'
+      ? "The Historian's Cut"
+      : normLab === 'cross-archive'
+        ? 'Cross-Archive Explorer'
+        : 'Evidence Audit';
   const url = buildResearchLabShareUrl(normLab, caseId);
   const shareTitle = title
     ? `${title} — ${labTitle} | The History Revision Hub`

@@ -7,6 +7,7 @@
  */
 
 import './research_labs_gallery.css';
+import { getAssetUrl } from './engine/assets.js';
 import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
@@ -14,8 +15,66 @@ import { shareResearchLabCase } from './engine/share_utils.js';
 
 const CAI_STORAGE_PREFIX = 'hh_cai_completed_v1_';
 const HCUT_STORAGE_PREFIX = 'hh_hcut_completed_v1_';
+const XARCH_STORAGE_PREFIX = 'hh_xarch_explored_v1_';
+const XARCH_PAGE_SIZE = 24;
+const SOLEMN_UNITS = new Set([
+  'the_shoah',
+  'great_war_part2',
+  'cme_new',
+  'australia',
+  'american_west',
+]);
 let casesCachePromise = null;
 let hcutCachePromise = null;
+let xarchModulePromise = null;
+
+function getXarchModule() {
+  if (!xarchModulePromise) {
+    xarchModulePromise = import('./cross_archive_modal.js');
+  }
+  return xarchModulePromise;
+}
+
+function getXarchExploredCountLocal() {
+  try {
+    if (typeof localStorage === 'undefined') return 0;
+    const uniquePairs = new Set();
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (!key || !key.startsWith(XARCH_STORAGE_PREFIX)) continue;
+      const anchorUid = key.slice(XARCH_STORAGE_PREFIX.length);
+      try {
+        const parsed = JSON.parse(localStorage.getItem(key) || '{}');
+        const pairs = Array.isArray(parsed?.pairs) ? parsed.pairs : [];
+        if (pairs.length === 0) {
+          uniquePairs.add(anchorUid);
+        } else {
+          for (const targetUid of pairs) {
+            uniquePairs.add([anchorUid, targetUid].sort().join('<>'));
+          }
+        }
+      } catch (_) {}
+    }
+    return uniquePairs.size;
+  } catch (_) {
+    return 0;
+  }
+}
+
+function isXarchSourceExploredLocal(uid) {
+  try {
+    if (typeof localStorage === 'undefined' || !uid) return false;
+    return Boolean(localStorage.getItem(`${XARCH_STORAGE_PREFIX}${uid}`));
+  } catch (_) {
+    return false;
+  }
+}
+
+function cleanXarchTitle(raw) {
+  return String(raw || '')
+    .replace(/^(?:Source|Reference\s+Map|Map|Diagram)\s+[A-G]\s*[:\-–—]?\s*/i, '')
+    .trim();
+}
 
 function escHtml(str) {
   return String(str ?? '')
@@ -134,16 +193,24 @@ export async function renderResearchLabsGallery(options = {}) {
 
   const matchedHcut = requestedCaseId ? allHcutCases.find((c) => c.id === requestedCaseId) : null;
   const matchedAudit = requestedCaseId ? allCases.find((c) => c.id === requestedCaseId) : null;
+  const isXarchDeepLink =
+    requestedLabRaw === 'cross-archive' ||
+    requestedLabRaw === 'cross_archive' ||
+    requestedLabRaw === 'xarch' ||
+    requestedLabRaw === 'cross-archive-explorer' ||
+    (!matchedHcut && !matchedAudit && requestedCaseId.includes('::'));
 
-  const initialLab = matchedHcut
-    ? 'hcut'
-    : matchedAudit
-      ? 'audit'
-      : requestedLabRaw === 'historians-cut' ||
-          requestedLabRaw === 'historians_cut' ||
-          requestedLabRaw === 'hcut'
-        ? 'hcut'
-        : 'audit';
+  const initialLab = isXarchDeepLink
+    ? 'xarch'
+    : matchedHcut
+      ? 'hcut'
+      : matchedAudit
+        ? 'audit'
+        : requestedLabRaw === 'historians-cut' ||
+            requestedLabRaw === 'historians_cut' ||
+            requestedLabRaw === 'hcut'
+          ? 'hcut'
+          : 'audit';
   const filterState = {
     activeLab: initialLab,
     stage: String(options.stage || 'all').toUpperCase() === 'KS3'
@@ -152,49 +219,286 @@ export async function renderResearchLabsGallery(options = {}) {
         ? 'GCSE'
         : 'ALL',
     unitId: options.unitId || 'ALL',
+    theme: 'ALL',
+    voice: 'ALL',
     query: '',
+    xarchLimit: XARCH_PAGE_SIZE,
+    xarchData: null,
+    xarchLoading: false,
+    xarchError: null,
+  };
+
+  let xarchFetchRequested = false;
+  const ensureXarchLoaded = () => {
+    if (filterState.xarchData || filterState.xarchLoading || xarchFetchRequested) return;
+    xarchFetchRequested = true;
+    filterState.xarchLoading = true;
+    filterState.xarchError = null;
+    getXarchModule()
+      .then((mod) => mod.fetchCrossArchiveIndex())
+      .then((data) => {
+        filterState.xarchData = data;
+        filterState.xarchLoading = false;
+        filterState.xarchError = null;
+        if (filterState.activeLab === 'xarch') renderView();
+      })
+      .catch((err) => {
+        console.error('[ResearchLabs] Failed to load Cross-Archive index:', err);
+        filterState.xarchLoading = false;
+        filterState.xarchError = err?.message || 'Unable to load Cross-Archive index';
+        xarchFetchRequested = false;
+        if (filterState.activeLab === 'xarch') renderView();
+      });
   };
 
   const renderView = () => {
     const isHcutTab = filterState.activeLab === 'hcut';
+    const isXarchTab = filterState.activeLab === 'xarch';
+    if (isXarchTab && !filterState.xarchData && !filterState.xarchLoading && !filterState.xarchError) {
+      ensureXarchLoaded();
+    }
+
     const auditCompletedCount = allCases.filter((c) => Boolean(getCompletionRecord(c.id, CAI_STORAGE_PREFIX))).length;
     const hcutCompletedCount = allHcutCases.filter((c) => Boolean(getCompletionRecord(c.id, HCUT_STORAGE_PREFIX))).length;
+    const xarchExploredCount = getXarchExploredCountLocal();
+    const xarchSources = filterState.xarchData?.sources || [];
+    const xarchTax = filterState.xarchData?.voiceTaxonomy || {};
+    const xarchUnitsMeta = filterState.xarchData?.units || {};
 
-    const activePool = isHcutTab ? allHcutCases : allCases;
-    const ks3Count = activePool.filter((c) => String(c.keyStage || '').toUpperCase() === 'KS3').length;
-    const gcseCount = activePool.filter((c) => String(c.keyStage || '').toUpperCase() === 'GCSE').length;
+    const activePool = isXarchTab ? xarchSources : isHcutTab ? allHcutCases : allCases;
+    const ks3Count = activePool.filter((c) => String(c.keyStage || c.ks || '').toUpperCase() === 'KS3').length;
+    const gcseCount = activePool.filter((c) => String(c.keyStage || c.ks || '').toUpperCase() === 'GCSE').length;
 
     // Build unique units list respecting stage filter
     const stagePool = activePool.filter((c) => {
       if (filterState.stage === 'ALL') return true;
-      return String(c.keyStage || '').toUpperCase() === filterState.stage;
+      return String(c.keyStage || c.ks || '').toUpperCase() === filterState.stage;
     });
 
     const unitMap = new Map();
     for (const c of stagePool) {
-      if (!unitMap.has(c.unitId)) {
-        unitMap.set(c.unitId, {
-          unitId: c.unitId,
-          label: c.unitLabel || c.unitId,
+      const uid = isXarchTab ? c.u : c.unitId;
+      const uLabel = isXarchTab ? c.ut || c.u : c.unitLabel || c.unitId;
+      if (!unitMap.has(uid)) {
+        unitMap.set(uid, {
+          unitId: uid,
+          label: uLabel,
           count: 0,
         });
       }
-      unitMap.get(c.unitId).count += 1;
+      unitMap.get(uid).count += 1;
     }
     const unitOptions = Array.from(unitMap.values()).sort((a, b) => a.label.localeCompare(b.label));
     if (filterState.unitId !== 'ALL' && !unitMap.has(filterState.unitId)) {
       filterState.unitId = 'ALL';
     }
 
+    // Theme & Voice dropdown options for Tab 3
+    const themeMap = new Map();
+    const voiceMap = new Map();
+    if (isXarchTab) {
+      for (const s of stagePool) {
+        if (filterState.unitId !== 'ALL' && s.u !== filterState.unitId) continue;
+        for (const t of s.th || []) {
+          themeMap.set(t, (themeMap.get(t) || 0) + 1);
+        }
+        if (s.vc) {
+          voiceMap.set(s.vc, (voiceMap.get(s.vc) || 0) + 1);
+        }
+      }
+      if (filterState.theme !== 'ALL' && !themeMap.has(filterState.theme)) {
+        filterState.theme = 'ALL';
+      }
+      if (filterState.voice !== 'ALL' && !voiceMap.has(filterState.voice)) {
+        filterState.voice = 'ALL';
+      }
+    }
+    const themeOptions = Array.from(themeMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+    const voiceOptions = Array.from(voiceMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+
     const q = filterState.query.trim().toLowerCase();
     const filtered = stagePool.filter((c) => {
+      if (isXarchTab) {
+        if (filterState.unitId !== 'ALL' && c.u !== filterState.unitId) return false;
+        if (filterState.theme !== 'ALL' && !(c.th || []).includes(filterState.theme)) return false;
+        if (filterState.voice !== 'ALL' && c.vc !== filterState.voice) return false;
+        if (!q) return true;
+        const hay = `${c.t || ''} ${c.sn || ''} ${c.ut || ''} ${c.lt || ''} ${(c.th || []).join(' ')}`.toLowerCase();
+        return hay.includes(q);
+      }
       if (filterState.unitId !== 'ALL' && c.unitId !== filterState.unitId) return false;
       if (!q) return true;
       const hay = `${c.title || ''} ${c.unitLabel || ''} ${c.lessonLabel || ''} ${c.examLink || ''} ${c.viewA?.heading || ''} ${c.viewB?.heading || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
-    const cardsHtml = isHcutTab
+    const visibleXarchSlice = isXarchTab ? filtered.slice(0, filterState.xarchLimit) : [];
+
+    let xarchVoiceBarHtml = '';
+    if (isXarchTab && filtered.length > 0) {
+      let authCnt = 0;
+      let mediaCnt = 0;
+      let belowCnt = 0;
+      for (const s of filtered) {
+        if (s.vg === 'authority') authCnt++;
+        else if (s.vg === 'from_below') belowCnt++;
+        else mediaCnt++;
+      }
+      const tot = filtered.length || 1;
+      const authPct = Math.round((authCnt / tot) * 100);
+      const mediaPct = Math.round((mediaCnt / tot) * 100);
+      const belowPct = Math.max(0, 100 - authPct - mediaPct);
+      const unitNote =
+        filterState.unitId !== 'ALL' && xarchUnitsMeta[filterState.unitId]?.note
+          ? xarchUnitsMeta[filterState.unitId].note
+          : `Showing ${filtered.length} sources: ${authPct}% from governments, laws, or elites; ${mediaPct}% maps, posters, or artefacts; and ${belowPct}% ordinary eyewitnesses or dissenters.`;
+      xarchVoiceBarHtml = `
+        <section class="hh-rlab-voice-bar-card" aria-label="Archive Voice Balance">
+          <div class="hh-rlab-voice-bar-head">
+            <span class="hh-rlab-voice-bar-title">
+              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+              Archive Voice Balance ("Who Spoke?")
+            </span>
+            <div class="hh-rlab-voice-bar-stats">
+              <span><span class="hh-rlab-voice-dot" style="background:#1e3a8a;"></span>Authority &amp; Law: ${authPct}%</span>
+              <span><span class="hh-rlab-voice-dot" style="background:#0f766e;"></span>Maps &amp; Media: ${mediaPct}%</span>
+              <span><span class="hh-rlab-voice-dot" style="background:#047857;"></span>Ordinary &amp; Dissent: ${belowPct}%</span>
+            </div>
+          </div>
+          <div class="hh-rlab-voice-bar" role="img" aria-label="${authPct}% Authority, ${mediaPct}% Maps and Media, ${belowPct}% Ordinary and Dissent">
+            <span style="width:${authPct}%;background:#1e3a8a;"></span>
+            <span style="width:${mediaPct}%;background:#0f766e;"></span>
+            <span style="width:${belowPct}%;background:#047857;"></span>
+          </div>
+          <p class="hh-rlab-voice-bar-note">${escHtml(unitNote)}</p>
+        </section>
+      `;
+    }
+
+    const cardsHtml = isXarchTab
+      ? filterState.xarchLoading
+        ? `
+          <div class="hh-rlab-loading">
+            <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+            <h3>Loading Cross-Archive Explorer…</h3>
+            <p>Preparing 2,056 primary sources across 37 KS3 &amp; GCSE courses.</p>
+          </div>
+        `
+        : filterState.xarchError
+          ? `
+            <div class="hh-rlab-empty">
+              <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+              <h3>Unable to load Cross-Archive Explorer</h3>
+              <p>${escHtml(filterState.xarchError)}</p>
+              <button type="button" class="hh-rlab-btn-primary" data-rlab-retry-xarch>
+                Retry Loading Archive
+              </button>
+            </div>
+          `
+          : visibleXarchSlice.length
+            ? visibleXarchSlice
+                .map((s) => {
+                  const isSolemn = SOLEMN_UNITS.has(s.u);
+                  const explored = isXarchSourceExploredLocal(s.uid);
+                  const stageTag = String(s.ks || 'KS3').toUpperCase();
+                  const vInfo = xarchTax[s.vc] || {
+                    short: s.vc || 'Source',
+                    label: s.vc || 'Source',
+                    color: '#334155',
+                    bg: '#f1f5f9',
+                    icon: 'fa-layer-group',
+                  };
+                  const imgUrl = s.img ? getAssetUrl(s.img, s.u) : '';
+                  const xmCount = Array.isArray(s.xm) ? s.xm.length : 0;
+                  const smCount = Array.isArray(s.sm) ? s.sm.length : 0;
+                  const titleClean = cleanXarchTitle(s.t) || s.t;
+                  const themesHtml = (s.th || [])
+                    .slice(0, 2)
+                    .map((t) => `<span class="hh-rlab-theme-pill">${escHtml(t)}</span>`)
+                    .join('');
+                  return `
+                    <article class="hh-rlab-card is-xarch ${isSolemn ? 'is-solemn' : ''} ${explored ? 'is-completed' : ''}">
+                      <div class="hh-rlab-card-top">
+                        <div class="hh-rlab-card-badges">
+                          <span class="hh-rlab-stage-pill ${stageTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(stageTag)}</span>
+                          <span class="hh-rlab-voice-pill" style="background:${escHtml(vInfo.bg)};color:${escHtml(vInfo.color)};">
+                            <i class="fa-solid ${escHtml(vInfo.icon)}" aria-hidden="true"></i>
+                            ${escHtml(vInfo.short || vInfo.label)}
+                          </span>
+                        </div>
+                        ${
+                          explored
+                            ? `<span class="hh-rlab-done-pill" title="Explored in Cross-Archive">
+                                 <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                                 Explored
+                               </span>`
+                            : ''
+                        }
+                      </div>
+
+                      <h3 class="hh-rlab-card-title">${escHtml(titleClean)}</h3>
+
+                      <p class="hh-rlab-card-lesson">
+                        <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                        ${escHtml(s.ut)} · L${Number(s.li) + 1} Source ${escHtml(s.ltr)}
+                      </p>
+
+                      ${
+                        imgUrl
+                          ? `<div class="hh-rlab-xarch-thumb-wrap">
+                               <img src="${escHtml(imgUrl)}" alt="" class="hh-rlab-xarch-thumb" loading="lazy" />
+                             </div>`
+                          : ''
+                      }
+
+                      ${s.sn ? `<p class="hh-rlab-xarch-snippet">${escHtml(s.sn)}</p>` : ''}
+
+                      ${themesHtml ? `<div class="hh-rlab-theme-row">${themesHtml}</div>` : ''}
+
+                      <div class="hh-rlab-card-footer">
+                        <span class="hh-rlab-card-meta">
+                          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                          ${xmCount} Across · ${smCount} Same Unit
+                        </span>
+                        <div class="hh-rlab-card-actions">
+                          <button
+                            type="button"
+                            class="hh-rlab-share-btn"
+                            data-icon-only="1"
+                            data-rlab-share-lab="cross-archive"
+                            data-rlab-share-case="${escHtml(s.uid)}"
+                            data-rlab-share-title="${escHtml(titleClean)}"
+                            title="Copy direct link to this comparison"
+                            aria-label="Copy direct link to ${escHtml(titleClean)}"
+                          >
+                            <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+                          </button>
+                          <button
+                            type="button"
+                            class="hh-rlab-launch-btn"
+                            data-rlab-launch-xarch="${escHtml(s.uid)}"
+                            data-rlab-unit="${escHtml(s.u)}"
+                          >
+                            Compare Across History
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                          </button>
+                        </div>
+                      </div>
+                    </article>
+                  `;
+                })
+                .join('')
+            : `
+              <div class="hh-rlab-empty">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <h3>No Cross-Archive sources match your filter</h3>
+                <p>Try clearing your search, theme, or voice filter.</p>
+                <button type="button" class="hh-rlab-btn-secondary" data-rlab-clear-filters>
+                  Reset Filters
+                </button>
+              </div>
+            `
+      : isHcutTab
       ? filtered.length
         ? filtered
             .map((c) => {
@@ -372,16 +676,44 @@ export async function renderResearchLabsGallery(options = {}) {
           </div>
         `;
 
-    const heroTitle = isHcutTab ? "The Historian's Cut" : 'Evidence Audit';
-    const heroSubtitle = isHcutTab
-      ? `Reverse-engineer why two historians using the <strong>exact same archive</strong> still write different accounts. Sort what each historian puts front and centre, pinpoint the root of their disagreement, and test your verdict against counter-evidence.`
-      : `Put AI-generated history on trial against primary sources. Cross-check every claim against real archival evidence — decide whether each claim is <strong>Supported</strong>, <strong>Contradicted</strong>, <strong>Overstated</strong>, or <strong>Beyond the Archive</strong>, and cite the exact sources that prove your verdict.`;
-    const heroProgress = isHcutTab
-      ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
-      : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
+    const heroTitle = isXarchTab
+      ? 'Cross-Archive Explorer'
+      : isHcutTab
+        ? "The Historian's Cut"
+        : 'Evidence Audit';
+    const heroSubtitle = isXarchTab
+      ? `Trace recurring historical themes across centuries and eras. Pick any primary source from <strong>37 KS3 &amp; GCSE courses</strong> to compare its closest AI-matched echoes across history, track change over time, and audit whose voices are preserved — or missing — from the archive.`
+      : isHcutTab
+        ? `Reverse-engineer why two historians using the <strong>exact same archive</strong> still write different accounts. Sort what each historian puts front and centre, pinpoint the root of their disagreement, and test your verdict against counter-evidence.`
+        : `Put AI-generated history on trial against primary sources. Cross-check every claim against real archival evidence — decide whether each claim is <strong>Supported</strong>, <strong>Contradicted</strong>, <strong>Overstated</strong>, or <strong>Beyond the Archive</strong>, and cite the exact sources that prove your verdict.`;
+    const heroProgress = isXarchTab
+      ? `${xarchExploredCount} Cross-Era Pair${xarchExploredCount === 1 ? '' : 's'} Explored`
+      : isHcutTab
+        ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
+        : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
 
-    const hcutIntroBanner = isHcutTab
+    const introBanner = isXarchTab
       ? `
+        <div class="hh-rlab-xarch-intro">
+          <div class="hh-rlab-xarch-intro-text">
+            <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            <div>
+              <strong>How Cross-Archive Explorer works:</strong>
+              Pick any source below (or jump straight into a surprise pairing) to open a side-by-side comparison of its top 6 echoes across other eras, track change over time within the same course, and inspect the "Who Spoke?" voice balance.
+            </div>
+          </div>
+          ${
+            filtered.length > 0
+              ? `<button type="button" class="hh-rlab-surprise-btn" data-rlab-xarch-surprise>
+                   <i class="fa-solid fa-shuffle" aria-hidden="true"></i>
+                   Surprise Me: Random Cross-Era Pair
+                 </button>`
+              : ''
+          }
+        </div>
+      `
+      : isHcutTab
+        ? `
         <div class="hh-rlab-hcut-intro">
           <i class="fa-solid fa-scissors" aria-hidden="true"></i>
           <div>
@@ -392,11 +724,24 @@ export async function renderResearchLabsGallery(options = {}) {
           </div>
         </div>
       `
-      : '';
+        : '';
+
+    const xarchPoolBadge = filterState.xarchData ? xarchSources.length.toLocaleString() : '2,056';
+    const loadMoreHtml =
+      isXarchTab && filtered.length > visibleXarchSlice.length
+        ? `
+          <div class="hh-rlab-load-more-wrap">
+            <span class="hh-rlab-load-more-info">Showing ${visibleXarchSlice.length} of ${filtered.length} matching sources</span>
+            <button type="button" class="hh-rlab-btn-secondary" data-rlab-xarch-more>
+              Load ${Math.min(XARCH_PAGE_SIZE, filtered.length - visibleXarchSlice.length)} More Sources
+            </button>
+          </div>
+        `
+        : '';
 
     container.innerHTML = `
       <section class="hh-rlab-page" aria-labelledby="hh-rlab-hero-title">
-        <header class="hh-rlab-hero">
+        <header class="hh-rlab-hero ${isXarchTab ? 'is-xarch' : ''}">
           <div class="hh-rlab-hero-inner">
             <div class="hh-rlab-kicker-row">
               <span class="hh-rlab-kicker">
@@ -421,8 +766,8 @@ export async function renderResearchLabsGallery(options = {}) {
           <button
             type="button"
             role="tab"
-            class="hh-rlab-lab-tab ${!isHcutTab ? 'is-active' : ''}"
-            aria-selected="${!isHcutTab}"
+            class="hh-rlab-lab-tab ${!isHcutTab && !isXarchTab ? 'is-active' : ''}"
+            aria-selected="${!isHcutTab && !isXarchTab}"
             data-rlab-tab="audit"
           >
             <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
@@ -440,14 +785,25 @@ export async function renderResearchLabsGallery(options = {}) {
             <span>The Historian's Cut</span>
             <span class="hh-rlab-lab-badge is-pilot">Pilot · ${allHcutCases.length}</span>
           </button>
+          <button
+            type="button"
+            role="tab"
+            class="hh-rlab-lab-tab ${isXarchTab ? 'is-active' : ''}"
+            aria-selected="${isXarchTab}"
+            data-rlab-tab="xarch"
+          >
+            <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            <span>Cross-Archive Explorer</span>
+            <span class="hh-rlab-lab-badge">${xarchPoolBadge}</span>
+          </button>
         </div>
 
-        ${hcutIntroBanner}
+        ${introBanner}
 
         <div class="hh-rlab-controls" role="region" aria-label="Filter Research Labs">
           <div class="hh-rlab-stage-tabs" role="group" aria-label="Filter by Key Stage">
             <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'ALL' ? 'is-active' : ''}" data-rlab-stage="ALL">
-              All Labs <span class="hh-rlab-count">${activePool.length}</span>
+              ${isXarchTab ? 'All Sources' : 'All Labs'} <span class="hh-rlab-count">${activePool.length}</span>
             </button>
             <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'KS3' ? 'is-active' : ''}" data-rlab-stage="KS3">
               KS3 <span class="hh-rlab-count">${ks3Count}</span>
@@ -468,6 +824,29 @@ export async function renderResearchLabsGallery(options = {}) {
                 .join('')}
             </select>
 
+            ${
+              isXarchTab
+                ? `<select class="hh-rlab-select" data-rlab-theme-select aria-label="Filter by Historical Theme">
+                     <option value="ALL">All Themes (${themeOptions.length})</option>
+                     ${themeOptions
+                       .map(
+                         ([themeName, cnt]) =>
+                           `<option value="${escHtml(themeName)}" ${filterState.theme === themeName ? 'selected' : ''}>${escHtml(themeName)} (${cnt})</option>`,
+                       )
+                       .join('')}
+                   </select>
+                   <select class="hh-rlab-select" data-rlab-voice-select aria-label="Filter by Archive Voice">
+                     <option value="ALL">All Voices (${voiceOptions.length})</option>
+                     ${voiceOptions
+                       .map(([vKey, cnt]) => {
+                         const lbl = xarchTax[vKey]?.label || vKey;
+                         return `<option value="${escHtml(vKey)}" ${filterState.voice === vKey ? 'selected' : ''}>${escHtml(lbl)} (${cnt})</option>`;
+                       })
+                       .join('')}
+                   </select>`
+                : ''
+            }
+
             <div class="hh-rlab-search-wrap">
               <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
               <input
@@ -475,34 +854,49 @@ export async function renderResearchLabsGallery(options = {}) {
                 class="hh-rlab-search"
                 data-rlab-search
                 value="${escHtml(filterState.query)}"
-                placeholder="Search topic, enquiry, or unit…"
+                placeholder="${isXarchTab ? 'Search source, theme, or unit…' : 'Search topic, enquiry, or unit…'}"
                 aria-label="Search Research Lab cases"
               />
             </div>
           </div>
         </div>
 
+        ${xarchVoiceBarHtml}
+
         <div class="hh-rlab-grid">
           ${cardsHtml}
         </div>
+
+        ${loadMoreHtml}
       </section>
     `;
 
     // Bind events
     container.querySelectorAll('[data-rlab-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const nextLab = btn.dataset.rlabTab === 'hcut' ? 'hcut' : 'audit';
+        const rawTab = btn.dataset.rlabTab;
+        const nextLab = rawTab === 'hcut' ? 'hcut' : rawTab === 'xarch' ? 'xarch' : 'audit';
         if (nextLab !== filterState.activeLab) {
           filterState.activeLab = nextLab;
           filterState.unitId = 'ALL';
           filterState.stage = 'ALL';
+          filterState.theme = 'ALL';
+          filterState.voice = 'ALL';
           filterState.query = '';
-          const labSlug = nextLab === 'hcut' ? 'historians-cut' : 'evidence-audit';
+          filterState.xarchLimit = XARCH_PAGE_SIZE;
+          const labSlug =
+            nextLab === 'hcut'
+              ? 'historians-cut'
+              : nextLab === 'xarch'
+                ? 'cross-archive'
+                : 'evidence-audit';
           if (typeof document !== 'undefined') {
             document.title =
               nextLab === 'hcut'
                 ? "Research Labs — The Historian's Cut | The History Revision Hub"
-                : 'Research Labs — Evidence Audit | The History Revision Hub';
+                : nextLab === 'xarch'
+                  ? 'Research Labs — Cross-Archive Explorer | The History Revision Hub'
+                  : 'Research Labs — Evidence Audit | The History Revision Hub';
           }
           if (typeof window !== 'undefined' && window.history?.replaceState) {
             try {
@@ -524,6 +918,7 @@ export async function renderResearchLabsGallery(options = {}) {
     container.querySelectorAll('[data-rlab-stage]').forEach((btn) => {
       btn.addEventListener('click', () => {
         filterState.stage = btn.dataset.rlabStage || 'ALL';
+        filterState.xarchLimit = XARCH_PAGE_SIZE;
         renderView();
       });
     });
@@ -532,6 +927,25 @@ export async function renderResearchLabsGallery(options = {}) {
     if (unitSelect) {
       unitSelect.addEventListener('change', () => {
         filterState.unitId = unitSelect.value || 'ALL';
+        filterState.xarchLimit = XARCH_PAGE_SIZE;
+        renderView();
+      });
+    }
+
+    const themeSelect = container.querySelector('[data-rlab-theme-select]');
+    if (themeSelect) {
+      themeSelect.addEventListener('change', () => {
+        filterState.theme = themeSelect.value || 'ALL';
+        filterState.xarchLimit = XARCH_PAGE_SIZE;
+        renderView();
+      });
+    }
+
+    const voiceSelect = container.querySelector('[data-rlab-voice-select]');
+    if (voiceSelect) {
+      voiceSelect.addEventListener('change', () => {
+        filterState.voice = voiceSelect.value || 'ALL';
+        filterState.xarchLimit = XARCH_PAGE_SIZE;
         renderView();
       });
     }
@@ -540,6 +954,7 @@ export async function renderResearchLabsGallery(options = {}) {
     if (searchInput) {
       searchInput.addEventListener('input', (e) => {
         filterState.query = e.target.value || '';
+        filterState.xarchLimit = XARCH_PAGE_SIZE;
         const pos = e.target.selectionStart ?? filterState.query.length;
         renderView();
         const nextInput = container.querySelector('[data-rlab-search]');
@@ -557,8 +972,45 @@ export async function renderResearchLabsGallery(options = {}) {
       clearBtn.addEventListener('click', () => {
         filterState.stage = 'ALL';
         filterState.unitId = 'ALL';
+        filterState.theme = 'ALL';
+        filterState.voice = 'ALL';
         filterState.query = '';
+        filterState.xarchLimit = XARCH_PAGE_SIZE;
         renderView();
+      });
+    }
+
+    const retryXarchBtn = container.querySelector('[data-rlab-retry-xarch]');
+    if (retryXarchBtn) {
+      retryXarchBtn.addEventListener('click', () => {
+        filterState.xarchError = null;
+        xarchFetchRequested = false;
+        ensureXarchLoaded();
+        renderView();
+      });
+    }
+
+    const moreBtn = container.querySelector('[data-rlab-xarch-more]');
+    if (moreBtn) {
+      moreBtn.addEventListener('click', () => {
+        filterState.xarchLimit += XARCH_PAGE_SIZE;
+        renderView();
+      });
+    }
+
+    const surpriseBtn = container.querySelector('[data-rlab-xarch-surprise]');
+    if (surpriseBtn && filtered.length > 0) {
+      surpriseBtn.addEventListener('click', async () => {
+        const visualPreferred = filtered.filter((s) => s.img && Array.isArray(s.xm) && s.xm.length > 0);
+        const pool = visualPreferred.length > 0 ? visualPreferred : filtered;
+        const picked = pool[Math.floor(Math.random() * pool.length)];
+        if (!picked) return;
+        const { openCrossArchiveExplorer } = await getXarchModule();
+        await openCrossArchiveExplorer(picked.uid, { unitId: picked.u });
+        const dlg = document.getElementById('hh-cross-archive-dialog');
+        if (dlg) {
+          dlg.addEventListener('close', () => renderView(), { once: true });
+        }
       });
     }
 
@@ -610,12 +1062,41 @@ export async function renderResearchLabsGallery(options = {}) {
         }
       });
     });
+
+    container.querySelectorAll('[data-rlab-launch-xarch]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const sourceUid = btn.dataset.rlabLaunchXarch;
+        const unitId = btn.dataset.rlabUnit || '';
+        const { openCrossArchiveExplorer } = await getXarchModule();
+        await openCrossArchiveExplorer(sourceUid, { unitId });
+        const dlg = document.getElementById('hh-cross-archive-dialog');
+        if (dlg) {
+          dlg.addEventListener(
+            'close',
+            () => {
+              renderView();
+            },
+            { once: true },
+          );
+        }
+      });
+    });
   };
 
   renderView();
 
   if (requestedCaseId) {
-    if (filterState.activeLab === 'hcut') {
+    if (filterState.activeLab === 'xarch') {
+      const { openCrossArchiveExplorer } = await getXarchModule();
+      await openCrossArchiveExplorer(requestedCaseId, {
+        unitId: requestedCaseId.split('::')[0] || '',
+        fromUrlBoot: true,
+      });
+      const dlg = document.getElementById('hh-cross-archive-dialog');
+      if (dlg) {
+        dlg.addEventListener('close', () => renderView(), { once: true });
+      }
+    } else if (filterState.activeLab === 'hcut') {
       const { openHistoriansCutCase } = await import('./historians_cut_modal.js');
       await openHistoriansCutCase(requestedCaseId, {
         unitId: matchedHcut?.unitId || '',

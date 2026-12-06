@@ -1369,7 +1369,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'evidence_audit' ||
     rawView === 'catch-the-ai' ||
     rawView === 'historians-cut' ||
-    rawView === 'historians_cut'
+    rawView === 'historians_cut' ||
+    rawView === 'cross-archive' ||
+    rawView === 'cross_archive' ||
+    rawView === 'cross-archive-explorer'
   ) {
     viewName = 'research-labs';
     param = null;
@@ -1906,12 +1909,18 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
       if (viewName === 'research-labs') {
         if (options?.lab) {
+          const rawLabLower = String(options.lab).toLowerCase();
           const normLab =
-            String(options.lab).toLowerCase() === 'hcut' ||
-            String(options.lab).toLowerCase() === 'historians-cut' ||
-            String(options.lab).toLowerCase() === 'historians_cut'
+            rawLabLower === 'hcut' ||
+            rawLabLower === 'historians-cut' ||
+            rawLabLower === 'historians_cut'
               ? 'historians-cut'
-              : 'evidence-audit';
+              : rawLabLower === 'xarch' ||
+                  rawLabLower === 'cross-archive' ||
+                  rawLabLower === 'cross_archive' ||
+                  rawLabLower === 'cross-archive-explorer'
+                ? 'cross-archive'
+                : 'evidence-audit';
           url.searchParams.set('lab', normLab);
         } else {
           url.searchParams.delete('lab');

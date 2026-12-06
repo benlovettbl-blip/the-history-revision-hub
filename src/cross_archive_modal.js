@@ -1,0 +1,1125 @@
+/**
+ * Lazy-Loaded Research Lab: "Cross-Archive Multimodal Explorer"
+ * ("Find Similar Across History" & Missing-Voices Audit)
+ *
+ * Dynamically imported ONLY when a pupil or teacher clicks
+ * "Find Similar Across History" inside a lesson source drawer,
+ * switches to Tab 3 in Research Labs, or opens a cross-archive deep link.
+ * Uses native `<dialog closedby="any">` top-layer semantics with Safari light-dismiss fallback.
+ */
+
+import './cross_archive_modal.css';
+import { getAssetUrl } from './engine/assets.js';
+import { isUnitAllowedForSchool } from './engine/school_config.js';
+import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
+import { shareResearchLabCase } from './engine/share_utils.js';
+
+const STORAGE_PREFIX = 'hh_xarch_explored_v1_';
+const SOLEMN_UNITS = new Set([
+  'the_shoah',
+  'great_war_part2',
+  'cme_new',
+  'australia',
+  'american_west',
+]);
+
+let indexCachePromise = null;
+const unitDataCache = new Map();
+let dialogEl = null;
+let zoomDialogEl = null;
+let lightDismissBound = false;
+let zoomLightDismissBound = false;
+let activeRestoreContext = null;
+
+function escHtml(val) {
+  return String(val ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function isAllowedCrossArchiveSource(src) {
+  if (!src || !src.uid || !src.u) return false;
+  if (String(src.u).startsWith('ks2_') || String(src.ks || '').toUpperCase() === 'KS2') {
+    return false;
+  }
+  return isUnitAllowedForSchool(src.u);
+}
+
+export async function fetchCrossArchiveIndex() {
+  if (!indexCachePromise) {
+    indexCachePromise = fetch('/data/cross_archive_index.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} loading Cross-Archive Explorer index`);
+        return res.json();
+      })
+      .then((raw) => {
+        const sources = (Array.isArray(raw?.sources) ? raw.sources : []).filter(
+          isAllowedCrossArchiveSource,
+        );
+        const byUid = new Map();
+        for (const s of sources) {
+          byUid.set(s.uid, s);
+        }
+        return {
+          raw,
+          byUid,
+          sources,
+          voiceTaxonomy: raw?.voice_taxonomy || {},
+          units: raw?.units || {},
+          lessonVoiceStats: raw?.lesson_voice_stats || {},
+          meta: raw?.meta || {},
+        };
+      })
+      .catch((err) => {
+        indexCachePromise = null;
+        throw err;
+      });
+  }
+  return indexCachePromise;
+}
+
+export function getSourceExploredRecord(uid) {
+  try {
+    if (typeof localStorage === 'undefined' || !uid) return null;
+    const raw = localStorage.getItem(`${STORAGE_PREFIX}${uid}`);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed && Array.isArray(parsed.pairs)) return parsed;
+  } catch (_) {}
+  return null;
+}
+
+export function isSourceExplored(uid) {
+  return Boolean(getSourceExploredRecord(uid));
+}
+
+export function getExploredCrossArchiveCount() {
+  try {
+    if (typeof localStorage === 'undefined') return 0;
+    const uniquePairs = new Set();
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (!key || !key.startsWith(STORAGE_PREFIX)) continue;
+      const anchorUid = key.slice(STORAGE_PREFIX.length);
+      try {
+        const parsed = JSON.parse(localStorage.getItem(key) || '{}');
+        const pairs = Array.isArray(parsed?.pairs) ? parsed.pairs : [];
+        if (pairs.length === 0) {
+          uniquePairs.add(anchorUid);
+        } else {
+          for (const targetUid of pairs) {
+            const ordered = [anchorUid, targetUid].sort().join('<>');
+            uniquePairs.add(ordered);
+          }
+        }
+      } catch (_) {}
+    }
+    return uniquePairs.size;
+  } catch (_) {
+    return 0;
+  }
+}
+
+function recordExploredPair(anchorUid, targetUid, lensKey) {
+  try {
+    if (typeof localStorage === 'undefined' || !anchorUid || !targetUid) return;
+    const key = `${STORAGE_PREFIX}${anchorUid}`;
+    const existing = getSourceExploredRecord(anchorUid) || { pairs: [] };
+    const pairsSet = new Set(Array.isArray(existing.pairs) ? existing.pairs : []);
+    pairsSet.add(targetUid);
+    localStorage.setItem(
+      key,
+      JSON.stringify({
+        pairs: Array.from(pairsSet),
+        lastPairUid: targetUid,
+        lastLens: lensKey || '',
+        updatedAt: Date.now(),
+      }),
+    );
+  } catch (_) {}
+}
+
+async function loadUnitJson(unitId) {
+  if (!unitId) return null;
+  if (
+    typeof window !== 'undefined' &&
+    window.UNIT_DATA &&
+    (window.currentUnitId === unitId || window.UNIT_DATA.id === unitId)
+  ) {
+    return window.UNIT_DATA;
+  }
+  if (unitDataCache.has(unitId)) return unitDataCache.get(unitId);
+  try {
+    const res = await fetch(`/data/${encodeURIComponent(unitId)}.json`);
+    if (!res.ok) return null;
+    const json = await res.json();
+    unitDataCache.set(unitId, json);
+    return json;
+  } catch (_) {
+    return null;
+  }
+}
+
+function findSourceInUnitData(unitData, lessonIndex, letter) {
+  if (!unitData || !Array.isArray(unitData.lessons)) return null;
+  const lesson = unitData.lessons[Number(lessonIndex)];
+  if (!lesson) return null;
+  const upper = String(letter || '').toUpperCase();
+  const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
+  const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
+
+  let match = sources.find(
+    (s) =>
+      (s.letter && String(s.letter).toUpperCase() === upper) ||
+      (s.title && new RegExp(`^Source\\s+${upper}\\b`, 'i').test(s.title)),
+  );
+  if (!match) {
+    const idx = letters.indexOf(upper);
+    if (idx >= 0 && sources[idx]) match = sources[idx];
+  }
+  if (!match) return null;
+  return {
+    text: match.text || match.content || match.extract || '',
+    caption: match.caption || match.image_caption || match.context || '',
+    citation: match.citation || match.provenance || match.attribution || '',
+    image: match.image || match.src || match.source || match.image_url || '',
+  };
+}
+
+function bindLightDismissFallback(dlg, stateFlagSetter) {
+  const outside = (e, d) => {
+    const r = d.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  let pressedOutside = false;
+  dlg.addEventListener('pointerdown', (e) => {
+    pressedOutside = outside(e, dlg);
+  });
+  dlg.addEventListener('pointerup', (e) => {
+    if (pressedOutside && outside(e, dlg)) {
+      if (stateFlagSetter) stateFlagSetter();
+      dlg.close();
+    }
+    pressedOutside = false;
+  });
+}
+
+function getOrCreateDialog() {
+  if (dialogEl && document.body.contains(dialogEl)) return dialogEl;
+  const dlg = document.createElement('dialog');
+  dlg.id = 'hh-cross-archive-dialog';
+  dlg.className = 'hh-xarch-dialog';
+  dlg.setAttribute('closedby', 'any');
+  dlg.setAttribute('aria-labelledby', 'hh-xarch-modal-title');
+  document.body.appendChild(dlg);
+  dialogEl = dlg;
+
+  if (!lightDismissBound && !('closedBy' in HTMLDialogElement.prototype)) {
+    lightDismissBound = true;
+    bindLightDismissFallback(dlg);
+  }
+
+  dlg.addEventListener('close', () => {
+    dlg.returnValue = '';
+    const ctx = activeRestoreContext;
+    activeRestoreContext = null;
+    if (!ctx) return;
+
+    if (ctx.prevTitle && typeof document !== 'undefined') {
+      document.title = ctx.prevTitle;
+    }
+
+    const pushed = Boolean(window.__hhResearchLabPushedHistory);
+    window.__hhResearchLabPushedHistory = false;
+
+    if (!ctx.fromPopstate && !ctx.skipHistoryRestore && !ctx.fromLesson) {
+      try {
+        if (pushed && window.history?.back) {
+          window.__hhSuppressPopstateOnce = true;
+          window.history.back();
+        } else if (window.history?.replaceState) {
+          const cleanUrl = new URL(window.location.href);
+          if (cleanUrl.searchParams.has('case')) {
+            cleanUrl.searchParams.delete('case');
+            window.history.replaceState(
+              { ...(window.history.state || {}) },
+              '',
+              cleanUrl.pathname + cleanUrl.search + cleanUrl.hash,
+            );
+          }
+        }
+      } catch (_) {}
+    }
+  });
+
+  return dlg;
+}
+
+function openNestedImageZoom(srcUrl, captionText) {
+  if (!srcUrl || typeof document === 'undefined') return;
+  const parentDlg = getOrCreateDialog();
+  if (!zoomDialogEl || !parentDlg.contains(zoomDialogEl)) {
+    zoomDialogEl = document.createElement('dialog');
+    zoomDialogEl.className = 'hh-xarch-zoom-dialog';
+    zoomDialogEl.setAttribute('closedby', 'any');
+    zoomDialogEl.setAttribute('aria-label', 'Zoomed archival source image');
+    parentDlg.appendChild(zoomDialogEl);
+    if (!zoomLightDismissBound && !('closedBy' in HTMLDialogElement.prototype)) {
+      zoomLightDismissBound = true;
+      bindLightDismissFallback(zoomDialogEl);
+    }
+    zoomDialogEl.addEventListener('close', () => {
+      zoomDialogEl.returnValue = '';
+    });
+  }
+  zoomDialogEl.innerHTML = `
+    <div class="hh-xarch-zoom-bar">
+      <p class="hh-xarch-zoom-caption">${escHtml(captionText || 'Archival Source Plate')}</p>
+      <button type="button" class="hh-xarch-close-btn" data-xarch-zoom-close aria-label="Close zoomed image">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="hh-xarch-zoom-stage">
+      <img src="${escHtml(srcUrl)}" alt="${escHtml(captionText || 'Archival Source')}" />
+    </div>
+  `;
+  const closeZoomBtn = zoomDialogEl.querySelector('[data-xarch-zoom-close]');
+  if (closeZoomBtn) {
+    closeZoomBtn.onclick = () => zoomDialogEl.close();
+  }
+  if (!zoomDialogEl.open) {
+    zoomDialogEl.showModal();
+  }
+  if (closeZoomBtn) closeZoomBtn.focus();
+}
+
+export function closeCrossArchiveModal({ fromPopstate = false, skipHistoryRestore = false } = {}) {
+  const dlg = dialogEl;
+  if (!dlg || !dlg.open) return;
+  if (activeRestoreContext) {
+    if (fromPopstate) activeRestoreContext.fromPopstate = true;
+    if (skipHistoryRestore) activeRestoreContext.skipHistoryRestore = true;
+  }
+  dlg.close();
+}
+
+if (typeof window !== 'undefined') {
+  window.__hhCloseCrossArchiveModal = closeCrossArchiveModal;
+}
+
+function cleanSourceTitle(raw) {
+  return String(raw || '')
+    .replace(/^(?:Source|Reference\s+Map|Map|Diagram)\s+[A-G]\s*[:\-–—]?\s*/i, '')
+    .trim();
+}
+
+function resolveMatchList(pairs, indexData) {
+  if (!Array.isArray(pairs)) return [];
+  const out = [];
+  for (const item of pairs) {
+    if (!Array.isArray(item) || !item[0]) continue;
+    const target = indexData.byUid.get(item[0]);
+    if (!target || !isAllowedCrossArchiveSource(target)) continue;
+    out.push({ source: target, score: Number(item[1] || 0) });
+  }
+  return out;
+}
+
+function buildVoiceBadgeHtml(voiceKey, taxonomy) {
+  const info = taxonomy?.[voiceKey] || {
+    label: voiceKey || 'Archive Source',
+    short: voiceKey || 'Source',
+    color: '#334155',
+    bg: '#f1f5f9',
+    icon: 'fa-layer-group',
+  };
+  return `
+    <span class="hh-xarch-voice-pill" style="background:${escHtml(info.bg)};color:${escHtml(info.color)};">
+      <i class="fa-solid ${escHtml(info.icon)}" aria-hidden="true"></i>
+      ${escHtml(info.label)}
+    </span>
+  `;
+}
+
+function buildConnectionFeedback({ anchor, echo, echoScore, lensKey, indexData }) {
+  const tax = indexData.voiceTaxonomy || {};
+  const anchorVoice = tax[anchor.vc] || { label: anchor.vc, group: anchor.vg };
+  const echoVoice = tax[echo.vc] || { label: echo.vc, group: echo.vg };
+  const sharedThemes = (anchor.th || []).filter((t) => (echo.th || []).includes(t));
+  const themeLine = sharedThemes.length
+    ? `Both records share the theme${sharedThemes.length > 1 ? 's' : ''} <strong>${sharedThemes.map(escHtml).join(' &amp; ')}</strong>`
+    : `Together these records connect <strong>${escHtml((anchor.th || ['Historical Change'])[0])}</strong> with <strong>${escHtml((echo.th || ['Historical Change'])[0])}</strong>`;
+  const pct = Math.round(echoScore * 100);
+  const sameUnit = anchor.u === echo.u;
+  const sameVoiceGroup = anchor.vg === echo.vg;
+
+  let headline = '';
+  let explanation = '';
+  let discussion = '';
+
+  if (lensKey === 'continuity') {
+    headline = `Shared Pattern Across ${sameUnit ? 'Time in This Course' : 'Eras'} (${pct}% Match)`;
+    explanation = `${themeLine}. Even across different contexts (${escHtml(anchor.ut)} vs ${escHtml(echo.ut)}), both sources show recurring human or political pressures — compare what stayed familiar in how people reacted or how power operated.`;
+    discussion = `Class Discussion: What specific detail in "${escHtml(cleanSourceTitle(echo.t))}" feels most familiar to "${escHtml(cleanSourceTitle(anchor.t))}"?`;
+  } else if (lensKey === 'change') {
+    headline = `Turning Point & Shift in Scale (${pct}% Match)`;
+    explanation = `${themeLine}, yet the historical setting shifted sharply between <em>${escHtml(anchor.lt)}</em> and <em>${escHtml(echo.lt)}</em>. Look at the tools, laws, or beliefs available in each era — what changed in how events played out?`;
+    discussion = `Class Discussion: Which single change between these two moments made the biggest difference to the outcome?`;
+  } else if (lensKey === 'voice_shift') {
+    headline = sameVoiceGroup
+      ? `Same Archival Lens (${escHtml(anchorVoice.label)} vs ${escHtml(echoVoice.label)})`
+      : `Contrasting Perspectives: ${escHtml(anchorVoice.label)} vs ${escHtml(echoVoice.label)}`;
+    explanation = sameVoiceGroup
+      ? `Notice that BOTH sources sit in the same "${escHtml(anchor.vg === 'authority' ? 'Authority / State' : anchor.vg === 'from_below' ? 'Ordinary / Resistance' : 'Visual / Cartographic')}" layer of the archive! Ask who is still missing from this pairing.`
+      : `${escHtml(anchor.ut)} speaks here through <strong>${escHtml(anchorVoice.label)}</strong>, while ${escHtml(echo.ut)} speaks through <strong>${escHtml(echoVoice.label)}</strong>. Comparing an official record against an eyewitness or visual artefact exposes what the other leaves out.`;
+    discussion = `Class Discussion: Whose voice is loudest in this pairing, and whose perspective would you add to balance the shelf?`;
+  } else {
+    headline = `Authority, Pressure & Everyday Experience (${pct}% Match)`;
+    explanation = `${themeLine}. Putting ${escHtml(anchorVoice.label)} evidence alongside ${escHtml(echoVoice.label)} evidence lets you test how decisions made at the top collided with — or were resisted by — people living through them.`;
+    discussion = `Class Discussion: Does the second source support, complicate, or challenge the impression left by the first?`;
+  }
+
+  return { headline, explanation, discussion };
+}
+
+function buildVoiceStatsBlockHtml(title, metaLabel, statsObj, taxonomy) {
+  if (!statsObj || !statsObj.total) return '';
+  const c = statsObj.counts || {};
+  const total = Number(statsObj.total) || 1;
+  const auth = (c.government_law || 0) + (c.official_elite || 0);
+  const media = (c.propaganda_satire || 0) + (c.map_data || 0);
+  const below = (c.ordinary_eyewitness || 0) + (c.dissent_resistance || 0);
+  const authPct = Math.round((auth / total) * 100);
+  const mediaPct = Math.round((media / total) * 100);
+  const belowPct = Math.max(0, 100 - authPct - mediaPct);
+
+  const taxItems = Object.entries(taxonomy || {})
+    .map(([key, info]) => {
+      const n = Number(c[key] || 0);
+      return `
+        <div class="hh-xarch-tax-item">
+          <div class="hh-xarch-tax-top">
+            <span class="hh-xarch-voice-pill" style="background:${escHtml(info.bg)};color:${escHtml(info.color)};">
+              <i class="fa-solid ${escHtml(info.icon)}" aria-hidden="true"></i>
+              ${escHtml(info.label)}
+            </span>
+            <span class="hh-xarch-tax-count">${n} / ${total}</span>
+          </div>
+          <p class="hh-xarch-tax-desc">${escHtml(info.desc || '')}</p>
+        </div>
+      `;
+    })
+    .join('');
+
+  return `
+    <div class="hh-xarch-voice-block">
+      <div class="hh-xarch-voice-block-head">
+        <span class="hh-xarch-voice-block-title">${escHtml(title)}</span>
+        <span class="hh-xarch-voice-block-meta">${escHtml(metaLabel)} · ${total} Sources</span>
+      </div>
+      <div class="hh-xarch-stacked-bar" role="img" aria-label="Archive balance: ${authPct}% Authority, ${mediaPct}% Maps and Media, ${belowPct}% Ordinary and Resistance">
+        <span class="hh-xarch-seg-auth" style="width:${authPct}%"></span>
+        <span class="hh-xarch-seg-media" style="width:${mediaPct}%"></span>
+        <span class="hh-xarch-seg-below" style="width:${belowPct}%"></span>
+      </div>
+      <div class="hh-xarch-bar-legend">
+        <span class="hh-xarch-legend-item"><span class="hh-xarch-dot" style="background:#1e3a8a"></span>Authority &amp; Law: ${authPct}%</span>
+        <span class="hh-xarch-legend-item"><span class="hh-xarch-dot" style="background:#0f766e"></span>Maps, Posters &amp; Objects: ${mediaPct}%</span>
+        <span class="hh-xarch-legend-item"><span class="hh-xarch-dot" style="background:#047857"></span>Ordinary &amp; Resistance: ${belowPct}%</span>
+      </div>
+      ${statsObj.note ? `<p class="hh-xarch-voice-note">${escHtml(statsObj.note)}</p>` : ''}
+      ${taxItems ? `<div class="hh-xarch-tax-grid" style="margin-top:10px;">${taxItems}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, hydrated, taxonomy, isAnchor }) {
+  const imgPath = hydrated?.image || src.img || '';
+  const imgUrl = imgPath ? getAssetUrl(imgPath, src.u) : '';
+  const fullText = hydrated?.text || '';
+  const captionText = hydrated?.caption || src.sn || '';
+  const citationText = hydrated?.citation || '';
+  const ksTag = String(src.ks || 'KS3').toUpperCase();
+  const titleClean = cleanSourceTitle(src.t) || src.t;
+
+  const themesHtml = (src.th || [])
+    .map((th) => {
+      const shared = sharedThemes?.has(th);
+      return `<span class="hh-xarch-theme-tag ${shared ? 'is-shared' : ''}">${shared ? '★ ' : ''}${escHtml(th)}</span>`;
+    })
+    .join('');
+
+  return `
+    <article class="hh-xarch-source-card ${roleClass}">
+      <div class="hh-xarch-card-top">
+        <span class="hh-xarch-role-tag">${escHtml(roleLabel)}</span>
+        ${
+          typeof score === 'number' && score > 0
+            ? `<span class="hh-xarch-score-pill">${Math.round(score * 100)}% Thematic Match</span>`
+            : `<span class="hh-xarch-meta-pill" style="background:#f1f5f9;color:#334155;">Lesson ${Number(src.li) + 1} · Source ${escHtml(src.ltr)}</span>`
+        }
+      </div>
+
+      <div class="hh-xarch-meta-badges">
+        <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
+        ${buildVoiceBadgeHtml(src.vc, taxonomy)}
+      </div>
+
+      <div>
+        <p class="hh-xarch-unit-title">${escHtml(src.ut)}</p>
+        <p class="hh-xarch-lesson-title">${escHtml(src.lt)} (Source ${escHtml(src.ltr)})</p>
+      </div>
+
+      <h3 class="hh-xarch-source-heading">${escHtml(titleClean)}</h3>
+
+      ${
+        imgUrl
+          ? `<div class="hh-xarch-source-img-wrap">
+               <img src="${escHtml(imgUrl)}" alt="${escHtml(titleClean)}" class="hh-xarch-source-img" data-xarch-zoom-src="${escHtml(imgUrl)}" data-xarch-zoom-caption="${escHtml(captionText || titleClean)}" loading="lazy" />
+             </div>`
+          : ''
+      }
+
+      ${
+        fullText
+          ? `<blockquote class="hh-xarch-source-text">${escHtml(fullText)}</blockquote>`
+          : ''
+      }
+
+      ${captionText ? `<p class="hh-xarch-source-caption">${escHtml(captionText)}</p>` : ''}
+      ${citationText ? `<p class="hh-xarch-source-citation">${escHtml(citationText)}</p>` : ''}
+
+      ${themesHtml ? `<div class="hh-xarch-theme-row">${themesHtml}</div>` : ''}
+
+      <div class="hh-xarch-card-actions">
+        ${
+          !isAnchor
+            ? `<button type="button" class="hh-xarch-mini-btn is-pivot" data-xarch-pivot="${escHtml(src.uid)}">
+                 <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                 Explore From This Source
+               </button>`
+            : ''
+        }
+        <button type="button" class="hh-xarch-mini-btn" data-xarch-open-lesson="${escHtml(src.u)}" data-xarch-lesson-index="${Number(src.li)}">
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          Open in Lesson
+        </button>
+      </div>
+    </article>
+  `;
+}
+
+function buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData }) {
+  const sharedThemes = new Set(
+    echo ? (anchor.th || []).filter((t) => (echo.th || []).includes(t)) : [],
+  );
+  const anchorHydrated = hydratedMap.get(anchor.uid) || null;
+  const echoHydrated = echo ? hydratedMap.get(echo.uid) || null : null;
+
+  return `
+    ${renderSourceCardHtml(anchor, {
+      roleLabel: 'Anchor Source',
+      roleClass: 'is-anchor',
+      score: null,
+      sharedThemes,
+      hydrated: anchorHydrated,
+      taxonomy: indexData.voiceTaxonomy,
+      isAnchor: true,
+    })}
+    ${
+      echo
+        ? renderSourceCardHtml(echo, {
+            roleLabel:
+              state.mode === 'over_time'
+                ? 'Change-Over-Time Echo'
+                : 'Cross-History Echo',
+            roleClass: 'is-echo',
+            score: state.selectedScore,
+            sharedThemes,
+            hydrated: echoHydrated,
+            taxonomy: indexData.voiceTaxonomy,
+            isAnchor: false,
+          })
+        : `<div class="hh-xarch-empty-matches">Select a matched source on the right to compare side by side.</div>`
+    }
+  `;
+}
+
+function renderModal({ indexData, state, hydratedMap }) {
+  const dlg = getOrCreateDialog();
+  const prevLeftScroll = dlg.querySelector('.hh-xarch-left-pane')?.scrollTop ?? 0;
+  const prevMatchesScroll = dlg.querySelector('.hh-xarch-matches-pane')?.scrollTop ?? 0;
+
+  const anchor = state.anchor;
+  const isSolemn = SOLEMN_UNITS.has(anchor.u) || (state.selectedEcho && SOLEMN_UNITS.has(state.selectedEcho.u));
+  dlg.classList.toggle('is-solemn', isSolemn);
+
+  const crossMatches = resolveMatchList(anchor.xm, indexData);
+  const sameUnitMatches = resolveMatchList(anchor.sm, indexData);
+  const activeMatches = state.mode === 'over_time' ? sameUnitMatches : crossMatches;
+
+  if (
+    !state.selectedEcho ||
+    !activeMatches.some((m) => m.source.uid === state.selectedEcho.uid)
+  ) {
+    state.selectedEcho = activeMatches[0]?.source || null;
+    state.selectedScore = activeMatches[0]?.score || 0;
+  } else {
+    const foundMatch = activeMatches.find((m) => m.source.uid === state.selectedEcho.uid);
+    state.selectedScore = foundMatch?.score || 0;
+  }
+
+  const echo = state.selectedEcho;
+  const exploredTotal = getExploredCrossArchiveCount();
+  const anchorTitleClean = cleanSourceTitle(anchor.t) || anchor.t;
+
+  const lensOptions = [
+    {
+      key: 'continuity',
+      title: 'Shared Pattern / Continuity',
+      desc: 'Recurring pressures, methods, or reactions across eras',
+    },
+    {
+      key: 'change',
+      title: 'Turning Point / Change',
+      desc: 'Same theme, but shifted tools, scale, or ideas',
+    },
+    {
+      key: 'voice_shift',
+      title: 'Different Voices / Lenses',
+      desc: 'Authority vs ordinary eyewitness or resistance',
+    },
+    {
+      key: 'power_control',
+      title: 'State Power vs Everyday Life',
+      desc: 'How rule from above met lived experience',
+    },
+  ];
+
+  const feedback =
+    state.selectedLens && echo
+      ? buildConnectionFeedback({
+          anchor,
+          echo,
+          echoScore: state.selectedScore,
+          lensKey: state.selectedLens,
+          indexData,
+        })
+      : null;
+
+  const compareLeftHtml =
+    state.mode === 'voices'
+      ? `
+        <section class="hh-xarch-voices-card" aria-label="Who Spoke Archive Audit">
+          <div>
+            <h2>Who Spoke in This Archive?</h2>
+            <p class="hh-xarch-voice-note">
+              Every historical shelf is shaped by who left records behind. Compare the balance of voices in this exact lesson against the whole unit — and against your matched comparison unit.
+            </p>
+          </div>
+          ${buildVoiceStatsBlockHtml(
+            `This Lesson (Lesson ${Number(anchor.li) + 1})`,
+            anchor.lt,
+            indexData.lessonVoiceStats[`${anchor.u}::${anchor.li}`],
+            indexData.voiceTaxonomy,
+          )}
+          ${buildVoiceStatsBlockHtml(
+            `Whole Course Archive: ${anchor.ut}`,
+            anchor.ks,
+            indexData.units[anchor.u],
+            indexData.voiceTaxonomy,
+          )}
+          ${
+            echo && echo.u !== anchor.u && indexData.units[echo.u]
+              ? buildVoiceStatsBlockHtml(
+                  `Matched Course Archive: ${echo.ut}`,
+                  echo.ks,
+                  indexData.units[echo.u],
+                  indexData.voiceTaxonomy,
+                )
+              : ''
+          }
+        </section>
+      `
+      : `
+        <div class="hh-xarch-compare-grid">
+          ${buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData })}
+        </div>
+
+        ${
+          echo
+            ? `<section class="hh-xarch-lab-card" aria-label="Spot the Historical Connection">
+                 <div class="hh-xarch-lab-head">
+                   <h2>
+                     <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+                     Spot the Connection Across Time
+                   </h2>
+                   <p>Choose the historical lens that best explains why these two records echo each other:</p>
+                 </div>
+                 <div class="hh-xarch-lens-grid" role="group" aria-label="Connection lenses">
+                   ${lensOptions
+                     .map(
+                       (opt) => `
+                         <button
+                           type="button"
+                           class="hh-xarch-lens-btn"
+                           data-xarch-lens="${escHtml(opt.key)}"
+                           aria-pressed="${state.selectedLens === opt.key ? 'true' : 'false'}"
+                         >
+                           <span class="hh-xarch-lens-title">${escHtml(opt.title)}</span>
+                           <span class="hh-xarch-lens-desc">${escHtml(opt.desc)}</span>
+                         </button>
+                       `,
+                     )
+                     .join('')}
+                 </div>
+                 ${
+                   feedback
+                     ? `<div class="hh-xarch-feedback-box">
+                          <div class="hh-xarch-feedback-head">
+                            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                            ${escHtml(feedback.headline)}
+                          </div>
+                          <p>${feedback.explanation}</p>
+                          <div class="hh-xarch-discuss-box">${feedback.discussion}</div>
+                        </div>`
+                     : ''
+                 }
+               </section>`
+            : ''
+        }
+      `;
+
+  const matchesListHtml = activeMatches.length
+    ? activeMatches
+        .map(({ source: m, score }) => {
+          const isSelected = echo && m.uid === echo.uid;
+          const mImgUrl = m.img ? getAssetUrl(m.img, m.u) : '';
+          const vInfo = indexData.voiceTaxonomy?.[m.vc] || {
+            short: m.vc,
+            color: '#334155',
+            bg: '#f1f5f9',
+            icon: 'fa-layer-group',
+          };
+          const ksTag = String(m.ks || 'KS3').toUpperCase();
+          return `
+            <button
+              type="button"
+              class="hh-xarch-match-card ${isSelected ? 'is-selected' : ''}"
+              data-xarch-select-match="${escHtml(m.uid)}"
+              aria-pressed="${isSelected ? 'true' : 'false'}"
+            >
+              ${
+                mImgUrl
+                  ? `<img src="${escHtml(mImgUrl)}" alt="" class="hh-xarch-match-thumb" loading="lazy" />`
+                  : ''
+              }
+              <div class="hh-xarch-match-body">
+                <div class="hh-xarch-match-top">
+                  <span class="hh-xarch-score-pill">${Math.round(score * 100)}% Match</span>
+                  <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
+                  <span class="hh-xarch-voice-pill" style="background:${escHtml(vInfo.bg)};color:${escHtml(vInfo.color)};">
+                    <i class="fa-solid ${escHtml(vInfo.icon)}" aria-hidden="true"></i>
+                    ${escHtml(vInfo.short || vInfo.label)}
+                  </span>
+                </div>
+                <p class="hh-xarch-match-title">${escHtml(cleanSourceTitle(m.t) || m.t)}</p>
+                <p class="hh-xarch-match-unit">${escHtml(m.ut)} · Lesson ${Number(m.li) + 1} · Source ${escHtml(m.ltr)}</p>
+                <p class="hh-xarch-match-snippet">${escHtml(m.sn || '')}</p>
+              </div>
+            </button>
+          `;
+        })
+        .join('')
+    : `<div class="hh-xarch-empty-matches">No ${state.mode === 'over_time' ? 'same-unit change-over-time' : 'cross-era'} matches are available under your current course settings.</div>`;
+
+  dlg.innerHTML = `
+    <header class="hh-xarch-header">
+      <div class="hh-xarch-header-main">
+        <div class="hh-xarch-kicker-row">
+          <span class="hh-xarch-badge">
+            <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            Research Lab · Cross-Archive Explorer
+          </span>
+          <span class="hh-xarch-meta-pill">${escHtml(anchor.ut)}</span>
+          <span class="hh-xarch-meta-pill">Lesson ${Number(anchor.li) + 1} · Source ${escHtml(anchor.ltr)}</span>
+        </div>
+        <h1 id="hh-xarch-modal-title" class="hh-xarch-title">${escHtml(anchorTitleClean)}</h1>
+      </div>
+      <div class="hh-xarch-header-actions">
+        ${
+          state.historyStack.length > 0
+            ? `<button type="button" class="hh-xarch-header-btn" data-xarch-back title="Return to previous anchor source">
+                 <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                 <span>Previous Source</span>
+               </button>`
+            : ''
+        }
+        <button type="button" class="hh-xarch-header-btn" data-xarch-random title="Jump to a random cross-era source">
+          <i class="fa-solid fa-shuffle" aria-hidden="true"></i>
+          <span>Random Pair</span>
+        </button>
+        <button type="button" class="hh-xarch-header-btn" data-xarch-share title="Copy direct link to this Cross-Archive comparison" aria-label="Share direct link to this Cross-Archive comparison">
+          <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+          <span>Share</span>
+        </button>
+        <button type="button" class="hh-xarch-close-btn" data-xarch-close aria-label="Close Cross-Archive Explorer">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="hh-xarch-toolbar">
+      <div class="hh-xarch-mode-group" role="tablist" aria-label="Cross-Archive exploration mode">
+        <button type="button" role="tab" class="hh-xarch-mode-btn ${state.mode === 'across' ? 'is-active' : ''}" aria-selected="${state.mode === 'across'}" data-xarch-mode="across">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+          Across History
+          <span class="hh-xarch-mode-count">${crossMatches.length}</span>
+        </button>
+        <button type="button" role="tab" class="hh-xarch-mode-btn ${state.mode === 'over_time' ? 'is-active' : ''}" aria-selected="${state.mode === 'over_time'}" data-xarch-mode="over_time">
+          <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+          Change Over Time
+          <span class="hh-xarch-mode-count">${sameUnitMatches.length}</span>
+        </button>
+        <button type="button" role="tab" class="hh-xarch-mode-btn ${state.mode === 'voices' ? 'is-active' : ''}" aria-selected="${state.mode === 'voices'}" data-xarch-mode="voices">
+          <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+          Missing Voices
+        </button>
+      </div>
+
+      <div class="hh-xarch-toolbar-right">
+        <span class="hh-xarch-progress-pill" title="Pairs compared in this browser">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          ${exploredTotal} Pair${exploredTotal === 1 ? '' : 's'} Explored
+        </span>
+        <button type="button" class="hh-xarch-btn hh-xarch-btn-ghost" data-xarch-open-lesson="${escHtml(anchor.u)}" data-xarch-lesson-index="${Number(anchor.li)}">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+          Open Anchor Lesson
+        </button>
+      </div>
+    </div>
+
+    <div class="hh-xarch-mobile-tabs" role="tablist" aria-label="Explorer panels">
+      <button type="button" role="tab" class="hh-xarch-mobile-tab ${state.mobilePane === 'compare' ? 'active' : ''}" aria-selected="${state.mobilePane === 'compare'}" data-xarch-mobile-tab="compare">
+        1. ${state.mode === 'voices' ? 'Voice Balance' : 'Side-by-Side Compare'}
+      </button>
+      <button type="button" role="tab" class="hh-xarch-mobile-tab ${state.mobilePane === 'matches' ? 'active' : ''}" aria-selected="${state.mobilePane === 'matches'}" data-xarch-mobile-tab="matches">
+        2. Matches (${activeMatches.length})
+      </button>
+    </div>
+
+    <div class="hh-xarch-workspace" data-mobile-pane="${escHtml(state.mobilePane)}">
+      <section class="hh-xarch-pane hh-xarch-left-pane" aria-label="Side-by-Side Source Comparison">
+        ${compareLeftHtml}
+      </section>
+
+      <aside class="hh-xarch-pane hh-xarch-matches-pane" aria-label="Matched Historical Sources">
+        <div class="hh-xarch-pane-head">
+          <h2 class="hh-xarch-pane-title">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            ${state.mode === 'over_time' ? 'Change Over Time (Same Course)' : 'Similar Across History'}
+          </h2>
+          <span class="hh-xarch-pane-sub">${activeMatches.length} ranked matches</span>
+        </div>
+        <div class="hh-xarch-match-list">
+          ${matchesListHtml}
+        </div>
+      </aside>
+    </div>
+  `;
+
+  dlg.onclick = (e) => {
+    if (e.target.closest('[data-xarch-close]')) {
+      dlg.close();
+      return;
+    }
+
+    const shareBtn = e.target.closest('[data-xarch-share]');
+    if (shareBtn) {
+      shareResearchLabCase({
+        lab: 'cross-archive',
+        caseId: anchor.uid,
+        title: anchorTitleClean,
+        btnEl: shareBtn,
+      });
+      return;
+    }
+
+    const modeBtn = e.target.closest('[data-xarch-mode]');
+    if (modeBtn) {
+      const nextMode = modeBtn.dataset.xarchMode || 'across';
+      if (nextMode !== state.mode) {
+        state.mode = nextMode;
+        state.selectedLens = '';
+        if (nextMode === 'voices') state.mobilePane = 'compare';
+        renderModal({ indexData, state, hydratedMap });
+        hydrateVisiblePair({ state, hydratedMap, indexData });
+      }
+      return;
+    }
+
+    const mobileTab = e.target.closest('[data-xarch-mobile-tab]');
+    if (mobileTab) {
+      state.mobilePane = mobileTab.dataset.xarchMobileTab || 'compare';
+      renderModal({ indexData, state, hydratedMap });
+      return;
+    }
+
+    const matchBtn = e.target.closest('[data-xarch-select-match]');
+    if (matchBtn) {
+      const nextUid = matchBtn.dataset.xarchSelectMatch;
+      const picked = activeMatches.find((m) => m.source.uid === nextUid);
+      if (picked) {
+        state.selectedEcho = picked.source;
+        state.selectedScore = picked.score;
+        state.selectedLens = '';
+        state.mobilePane = 'compare';
+        if (state.mode === 'voices') state.mode = 'across';
+        renderModal({ indexData, state, hydratedMap });
+        hydrateVisiblePair({ state, hydratedMap, indexData });
+      }
+      return;
+    }
+
+    const lensBtn = e.target.closest('[data-xarch-lens]');
+    if (lensBtn && echo) {
+      const key = lensBtn.dataset.xarchLens;
+      state.selectedLens = key;
+      recordExploredPair(anchor.uid, echo.uid, key);
+      renderModal({ indexData, state, hydratedMap });
+      const fb = dlg.querySelector('.hh-xarch-feedback-box');
+      if (fb) fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+
+    const pivotBtn = e.target.closest('[data-xarch-pivot]');
+    if (pivotBtn) {
+      const targetUid = pivotBtn.dataset.xarchPivot;
+      const nextAnchor = indexData.byUid.get(targetUid);
+      if (nextAnchor) {
+        state.historyStack.push(anchor.uid);
+        state.anchor = nextAnchor;
+        state.selectedEcho = null;
+        state.selectedScore = 0;
+        state.selectedLens = '';
+        state.mode = 'across';
+        state.mobilePane = 'compare';
+        syncModalUrlAndTitle(nextAnchor, state.fromLesson, true);
+        renderModal({ indexData, state, hydratedMap });
+        hydrateVisiblePair({ state, hydratedMap, indexData });
+      }
+      return;
+    }
+
+    if (e.target.closest('[data-xarch-back]') && state.historyStack.length > 0) {
+      const prevUid = state.historyStack.pop();
+      const prevAnchor = indexData.byUid.get(prevUid);
+      if (prevAnchor) {
+        state.anchor = prevAnchor;
+        state.selectedEcho = null;
+        state.selectedScore = 0;
+        state.selectedLens = '';
+        state.mobilePane = 'compare';
+        syncModalUrlAndTitle(prevAnchor, state.fromLesson, true);
+        renderModal({ indexData, state, hydratedMap });
+        hydrateVisiblePair({ state, hydratedMap, indexData });
+      }
+      return;
+    }
+
+    if (e.target.closest('[data-xarch-random]')) {
+      const pool = indexData.sources.filter((s) => s.uid !== anchor.uid && Array.isArray(s.xm) && s.xm.length > 0);
+      if (pool.length > 0) {
+        const picked = pool[Math.floor(Math.random() * pool.length)];
+        state.historyStack.push(anchor.uid);
+        state.anchor = picked;
+        state.selectedEcho = null;
+        state.selectedScore = 0;
+        state.selectedLens = '';
+        state.mode = 'across';
+        state.mobilePane = 'compare';
+        syncModalUrlAndTitle(picked, state.fromLesson, true);
+        renderModal({ indexData, state, hydratedMap });
+        hydrateVisiblePair({ state, hydratedMap, indexData });
+      }
+      return;
+    }
+
+    const lessonBtn = e.target.closest('[data-xarch-open-lesson]');
+    if (lessonBtn) {
+      const targetUnit = lessonBtn.dataset.xarchOpenLesson;
+      const targetLi = Number(lessonBtn.dataset.xarchLessonIndex || 0);
+      if (targetUnit && typeof window.switchView === 'function') {
+        closeCrossArchiveModal({ skipHistoryRestore: true });
+        window.switchView('lessons', targetUnit, false, { lessonIndex: targetLi });
+      }
+      return;
+    }
+
+    const zoomImg = e.target.closest('[data-xarch-zoom-src]');
+    if (zoomImg) {
+      openNestedImageZoom(
+        zoomImg.dataset.xarchZoomSrc,
+        zoomImg.dataset.xarchZoomCaption || '',
+      );
+    }
+  };
+
+  const nextLeft = dlg.querySelector('.hh-xarch-left-pane');
+  if (nextLeft && prevLeftScroll > 0) nextLeft.scrollTop = prevLeftScroll;
+  const nextMatches = dlg.querySelector('.hh-xarch-matches-pane');
+  if (nextMatches && prevMatchesScroll > 0) nextMatches.scrollTop = prevMatchesScroll;
+}
+
+function syncModalUrlAndTitle(anchor, fromLesson, replaceOnly = false) {
+  if (!anchor) return;
+  const titleClean = cleanSourceTitle(anchor.t) || anchor.t;
+  if (typeof document !== 'undefined') {
+    document.title = `${titleClean} — Cross-Archive Explorer | The History Revision Hub`;
+  }
+  if (fromLesson || typeof window === 'undefined' || !window.history) return;
+  try {
+    const nextUrl = new URL('/', window.location.origin);
+    nextUrl.searchParams.set('view', 'research-labs');
+    nextUrl.searchParams.set('lab', 'cross-archive');
+    nextUrl.searchParams.set('case', anchor.uid);
+    const currentUrl = new URL(window.location.href);
+    const alreadySame =
+      currentUrl.searchParams.get('view') === 'research-labs' &&
+      currentUrl.searchParams.get('case') === anchor.uid;
+    const historyState = {
+      ...(window.history.state || {}),
+      hhNav: true,
+      hhModal: true,
+      view: 'research-labs',
+      opts: { lab: 'cross-archive', caseId: anchor.uid },
+    };
+    const nextHref = nextUrl.pathname + nextUrl.search + nextUrl.hash;
+    if (replaceOnly) {
+      window.history.replaceState(historyState, '', nextHref);
+    } else if (!alreadySame && typeof window.history.pushState === 'function') {
+      window.history.pushState(historyState, '', nextHref);
+      window.__hhResearchLabPushedHistory = true;
+    }
+  } catch (_) {}
+}
+
+async function hydrateSourceEntry(src, hydratedMap) {
+  if (!src || hydratedMap.has(src.uid)) return false;
+  const unitData = await loadUnitJson(src.u);
+  const found = findSourceInUnitData(unitData, src.li, src.ltr);
+  if (found) {
+    hydratedMap.set(src.uid, found);
+    return true;
+  }
+  hydratedMap.set(src.uid, { text: '', caption: src.sn || '', citation: '', image: src.img || '' });
+  return false;
+}
+
+async function hydrateVisiblePair({ state, hydratedMap, indexData }) {
+  const expectedAnchorUid = state.anchor?.uid;
+  const expectedEchoUid = state.selectedEcho?.uid;
+  const targets = [state.anchor, state.selectedEcho].filter(Boolean);
+  const results = await Promise.all(targets.map((s) => hydrateSourceEntry(s, hydratedMap)));
+  if (
+    results.some(Boolean) &&
+    dialogEl?.open &&
+    state.mode !== 'voices' &&
+    state.anchor?.uid === expectedAnchorUid &&
+    state.selectedEcho?.uid === expectedEchoUid
+  ) {
+    const grid = dialogEl.querySelector('.hh-xarch-compare-grid');
+    if (grid) {
+      grid.innerHTML = buildCompareGridHtml({
+        anchor: state.anchor,
+        echo: state.selectedEcho,
+        state,
+        hydratedMap,
+        indexData,
+      });
+    }
+  }
+}
+
+export async function openCrossArchiveExplorer(
+  sourceUid = '',
+  { unitId = '', fromLesson = false, fromUrlBoot = false, replaceHistory = false } = {},
+) {
+  if (!isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits())) {
+    return;
+  }
+
+  const dlg = getOrCreateDialog();
+  if (!activeRestoreContext) {
+    activeRestoreContext = {
+      prevTitle: typeof document !== 'undefined' ? document.title : '',
+      fromPopstate: false,
+      skipHistoryRestore: false,
+      fromLesson: Boolean(fromLesson),
+    };
+  }
+
+  dlg.classList.remove('is-solemn');
+  dlg.innerHTML = `
+    <div class="hh-xarch-loading">
+      <i class="fa-solid fa-spinner fa-spin" style="font-size:1.5rem;margin-bottom:10px;display:block;color:#0369a1;"></i>
+      Loading Cross-Archive Explorer &amp; 2,056 primary sources…
+    </div>
+  `;
+  if (!dlg.open) {
+    dlg.showModal();
+  }
+
+  try {
+    const indexData = await fetchCrossArchiveIndex();
+    const requested = String(sourceUid || '').trim();
+    const anchor =
+      (requested && indexData.byUid.get(requested)) ||
+      (unitId && indexData.sources.find((s) => s.u === unitId)) ||
+      indexData.sources[0];
+
+    if (!anchor) {
+      dlg.innerHTML = `
+        <div class="hh-xarch-error">
+          <p><strong>No Cross-Archive sources are available for your current course configuration.</strong></p>
+          <button type="button" class="hh-xarch-btn hh-xarch-btn-primary" data-xarch-close>Close</button>
+        </div>
+      `;
+      const btn = dlg.querySelector('[data-xarch-close]');
+      if (btn) btn.onclick = () => dlg.close();
+      return;
+    }
+
+    syncModalUrlAndTitle(anchor, fromLesson, fromUrlBoot || replaceHistory);
+
+    const hydratedMap = new Map();
+    const state = {
+      anchor,
+      selectedEcho: null,
+      selectedScore: 0,
+      selectedLens: '',
+      mode: 'across',
+      mobilePane: 'compare',
+      historyStack: [],
+      fromLesson: Boolean(fromLesson),
+    };
+
+    renderModal({ indexData, state, hydratedMap });
+    hydrateVisiblePair({ state, hydratedMap, indexData });
+
+    const closeBtn = dlg.querySelector('[data-xarch-close]');
+    if (closeBtn) closeBtn.focus();
+  } catch (err) {
+    console.error('[CrossArchive] Failed to open explorer:', err);
+    dlg.innerHTML = `
+      <div class="hh-xarch-error">
+        <p><strong>Unable to load Cross-Archive Explorer.</strong> Please try again.</p>
+        <button type="button" class="hh-xarch-btn hh-xarch-btn-primary" onclick="this.closest('dialog').close()">Close</button>
+      </div>
+    `;
+  }
+}

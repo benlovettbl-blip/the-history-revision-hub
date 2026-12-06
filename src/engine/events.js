@@ -412,6 +412,18 @@ export function initEventDelegation() {
         break;
       }
 
+      case 'open-cross-archive': {
+        const srcTarget = e.target.closest('[data-source-uid]') || target;
+        const sourceUid = srcTarget?.dataset?.sourceUid || '';
+        const unitId = srcTarget?.dataset?.unitId || window.currentUnitId || '';
+        if (sourceUid) {
+          import('../cross_archive_modal.js')
+            .then((mod) => mod.openCrossArchiveExplorer(sourceUid, { unitId, fromLesson: true }))
+            .catch((err) => console.error('Failed to load Cross-Archive Explorer:', err));
+        }
+        break;
+      }
+
       case 'open-extension-sheet': {
         const extTarget = e.target.closest('[data-extension-slug]') || target;
         const slug = extTarget?.dataset?.extensionSlug;

@@ -1424,6 +1424,18 @@ export function closeAnyOpenMobileModalOrDrawer() {
     return { closed: true, hadHistoryEntry };
   }
 
+  // 0d. Research Labs: Cross-Archive Explorer <dialog>
+  const xarchDialog = document.getElementById('hh-cross-archive-dialog');
+  if (xarchDialog && xarchDialog.open) {
+    const hadHistoryEntry = Boolean(window.__hhResearchLabPushedHistory);
+    if (typeof window.__hhCloseCrossArchiveModal === 'function') {
+      window.__hhCloseCrossArchiveModal({ fromPopstate: true });
+    } else {
+      xarchDialog.close();
+    }
+    return { closed: true, hadHistoryEntry };
+  }
+
   // 1. Pin Units or Backup Modal
   const pinModal = document.getElementById('hh-pin-units-modal');
   if (pinModal) {
