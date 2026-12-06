@@ -17,6 +17,7 @@
 - **Approved Post-Freeze Rebuild:** 5 → 7 lesson expansion (`Option A`, blueprint in `.agents/monarchy_religion_power_7_lesson_blueprint.md`) with 4 Elizabeth lessons pre-teaching GCSE `eee` KT1–KT3 + 2 Stuart lessons, Counsell prose, Studio TTS, Textbook, `20p` Workbook, and `8p` Retrieval Companion.
 
 ## ✅ Latest Completed Work (Dec 2026)
+- **Games Hub Upgrade (Phases 1–3):** Pruned low-value games and shipped Full-Viewport Game Theatre (`timeline`, `detective`, `connections`, `sprint` + `siege` flagship), featuring Timeline Blitz 2.0 (BC/BCE parser & horizontal track), Archive Detective 2.0 (source microscope + bonus check), Connections Wall 2.0 (conceptual + enquiry 4×4 walls + live definitions drawer), and 60s Boss Sprint 2.0 (Examiner Gauntlet fuse bar & 2×2 arena).
 - **Home Dashboard & Navigation Cleanup (Waves 1–4, `4f80e8924`):** Dual-state Home Dashboard with GCSE → KS3 → KS2 catalog priority, 2-tier filter, desktop right rail, inline pin, KS2 safeguards, 3-drill Quick Warm-Ups, Display & Access popover, 3-group sidebar, and full-screen *Catch the AI* Historical Claim Audit modal across 159 lesson banners.
 - **Standalone GCSE Units Shipped (100% Digital, Print, Studio Audio & R2 Sync):**
   - `richard_and_john` (`1HI0/B2`, 12L, `26` PDFs, `43` Source Tours, `12` Cinema Quick Stories)

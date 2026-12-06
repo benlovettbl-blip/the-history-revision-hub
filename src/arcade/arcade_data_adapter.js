@@ -72,11 +72,14 @@ export function extractCoreKeyword(rawTerm, stripLeadingArticle = true) {
   if (withoutParen.length >= 2) {
     t = withoutParen;
   }
-  // Remove surrounding quotes
-  t = t.replace(/^["']+|["']+$/g, '').trim();
+  // Remove surrounding or unmatched stray quotes
+  t = t.replace(/^["'“”‘’]+|["'“”‘’]+$/g, '').trim();
   if (stripLeadingArticle) {
     t = t.replace(/^(?:The|A|An)\s+/i, '').trim();
+    t = t.replace(/^["'“”‘’]+|["'“”‘’]+$/g, '').trim();
   }
+  const dq = (t.match(/"/g) || []).length;
+  if (dq % 2 === 1) t = t.replace(/"/g, '').trim();
   return t;
 }
 
@@ -599,9 +602,10 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     });
 
   // =========================================================
-  // CONNECTIONS WALL POOL (PURE VOCAB ACROSS 4 SPACED ENQUIRIES)
+  // CONNECTIONS WALL POOL (CONCEPTUAL CROSS-UNIT + SPACED ENQUIRY WALLS)
   // =========================================================
-  const connectionsBoards = buildCleanConnectionsBoards(allLessons);
+  const keyIndividuals = unitData?.key_individuals || unitData?.key_figures || [];
+  const connectionsBoards = buildCleanConnectionsBoards(allLessons, unitWideVocab, unitId, keyIndividuals);
 
   // =========================================================
   // 60s BOSS SPRINT & SIEGE DEFENSE POOL (SNAPPY <= 95 CHAR OPTIONS + 3 TIERS)
@@ -884,96 +888,362 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
   };
 }
 
-function buildCleanConnectionsBoards(allLessons) {
-  const boards = [];
-  const palette = [
-    { color: '#f59e0b', bg: 'rgba(245, 158, 11, 0.16)', border: '#f59e0b' },
-    { color: '#10b981', bg: 'rgba(16, 185, 129, 0.16)', border: '#10b981' },
-    { color: '#3b82f6', bg: 'rgba(59, 130, 246, 0.16)', border: '#3b82f6' },
-    { color: '#a855f7', bg: 'rgba(168, 85, 247, 0.16)', border: '#a855f7' },
+function extractSolvedDefinition(rawDef) {
+  const clean = stripCleanText(rawDef || '');
+  if (!clean) return '';
+  const protectedStr = clean
+    .replace(/(\d)\.(\d)/g, '$1_DOT_$2')
+    .replace(/\b(c|ca|Dr|Prof|St|Mr|Mrs|Gen|Lt|Col|Capt|Sgt|No|Nr|Cmd|Vol|e\.g|i\.e|vs)\.\s+/gi, '$1_DOT_ ')
+    .replace(/\b([A-Z])\.\s+/g, '$1_DOT_ ');
+  const match = protectedStr.match(/^([^.!?]+[.!?])/);
+  let sent = match ? match[1].replace(/_DOT_/g, '.').trim() : clean;
+  if (sent.length > 160) {
+    sent = `${sent.slice(0, 157).replace(/\s+\S*$/, '').trim()}…`;
+  }
+  return sent;
+}
+
+function buildCleanConnectionsBoards(allLessons, unitWideVocab = [], unitId = 'unit', keyIndividuals = []) {
+  const TIERS = [
+    { tier: 1, tierLabel: 'Straightforward', color: '#fbbf24', bg: 'rgba(245, 158, 11, 0.16)', border: '#f59e0b' },
+    { tier: 2, tierLabel: 'Thematic', color: '#34d399', bg: 'rgba(16, 185, 129, 0.16)', border: '#10b981' },
+    { tier: 3, tierLabel: 'Analytical', color: '#60a5fa', bg: 'rgba(59, 130, 246, 0.16)', border: '#3b82f6' },
+    { tier: 4, tierLabel: 'Synoptic', color: '#c084fc', bg: 'rgba(168, 85, 247, 0.16)', border: '#a855f7' },
   ];
 
+  const getSigWords = (text) =>
+    String(text || '')
+      .toLowerCase()
+      .split(/[\s\-–—/(),]+/)
+      .filter((w) => w.length >= 6);
+
+  // ---------------------------------------------------------
+  // FLAVOUR A: CONCEPTUAL CROSS-UNIT BOARDS
+  // ---------------------------------------------------------
+  const conceptualBoards = [];
+  const CATEGORY_META = {
+    person: {
+      title: 'Key Historical Figures',
+      threadSummary: 'All four are key individuals who shaped events across this unit.',
+    },
+    law_treaty: {
+      title: 'Laws, Treaties & Decrees',
+      threadSummary: 'All four are official laws, treaties, charters, or settlements.',
+    },
+    group_org: {
+      title: 'Groups, Forces & Institutions',
+      threadSummary: 'All four are armies, movements, councils, or organisations.',
+    },
+    event_place: {
+      title: 'Pivotal Events & Places',
+      threadSummary: 'All four are turning-point crises, battles, or key locations.',
+    },
+    concept: {
+      title: 'Core Historical Concepts',
+      threadSummary: 'All four are foundational ideas, policies, or historical systems.',
+    },
+  };
+
+  const catBuckets = {
+    person: [],
+    law_treaty: [],
+    group_org: [],
+    event_place: [],
+    concept: [],
+  };
+  const seenCatTerms = new Set();
+
+  const classifyConceptualTile = (term, def = '') => {
+    const t = String(term || '').trim();
+    const d = String(def || '').trim();
+    if (
+      /\b(?:act|treaty|law|charter|bill|code|edict|decree|statute|agreement|pact|declaration|petition|amendment|settlement|concordat|constitution|plan)\b/i.test(
+        t,
+      )
+    ) {
+      return 'law_treaty';
+    }
+    if (
+      /\b(?:army|forces|battalion|party|league|union|parliament|council|court|movement|church|order|society|company|committee|police|gestapo|regiment|squadron|fleet|alliance|coalition|organisation|organization|ministry|corps|brigade|division|government|senate|cabinet|nato|cominform|comecon|excomm|nhs|national health service|solidarity|gang of)\b/i.test(
+        t,
+      ) ||
+      (/^(?:the |a |an )?(?:[\w'’\-]+\s+){0,3}(?:army|party|league|union|parliament|council|court|movement|church|order|society|company|committee|police|alliance|coalition|organisation|organization|ministry|corps|government|senate|cabinet|service)\b/i.test(
+        d,
+      ) &&
+        !/\btraction|lever|pulley|weight\b/i.test(t + ' ' + d))
+    ) {
+      return 'group_org';
+    }
+    if (
+      /\b(?:battle|war|revolt|rebellion|uprising|crisis|massacre|siege|raid|putsch|night|incident|affair|conference|congress|summit|hospital|trench|camp|ghetto|prison|castle|palace|city|wall|airlift|blockade|cenotaph|commonwealth)\b/i.test(
+        t,
+      ) ||
+      /^(?:the |a |an )?(?:[\w'’\-]+\s+){0,3}(?:battle|war|revolt|rebellion|uprising|crisis|massacre|siege|putsch|conference|congress|summit|camp|ghetto|hospital|palace|city|site|operation)\b(?!\s+policy)/i.test(
+        d,
+      )
+    ) {
+      return 'event_place';
+    }
+    if (
+      /\b(?:doctrine|theory|principle|concept|policy|ideology|system|speech|programme|program|manifesto|strategy|method|rationing|conscription|blackout|miasma|vaccination|inoculation|discrimination|bystander|eurocommunism|glasnost|perestroika|transactions|berliner|hyperinflation|containment|traction)\b/i.test(
+        t,
+      )
+    ) {
+      return 'concept';
+    }
+    // Never classify possessives ("President Kennedy's speech...") or physics/abstract phrases as people
+    if (/^(?:the |a |an )?[A-Z][\w.'’\-\s]+(?:'|’)s\b/.test(d)) {
+      return 'concept';
+    }
+    const baseCat = classifyVocabCategory(t, d);
+    if (
+      baseCat === 'person' &&
+      /\b(?:speech|report|book|diary|letter|manifesto|woman|warden|coupon|lice|depot|berliner)\b/i.test(t)
+    ) {
+      return 'concept';
+    }
+    return baseCat === 'person' ? 'person' : 'concept';
+  };
+
+  (unitWideVocab || []).forEach((v) => {
+    const cleanT = extractCoreKeyword(v.coreTerm || v.term || '', false);
+    const low = cleanT.toLowerCase();
+    if (!cleanT || cleanT.length < 2 || cleanT.length > 32 || seenCatTerms.has(low)) return;
+    seenCatTerms.add(low);
+    const cat = classifyConceptualTile(cleanT, v.definition);
+    if (!catBuckets[cat]) return;
+    catBuckets[cat].push({
+      term: cleanT,
+      definition: extractSolvedDefinition(v.definition),
+      lessonIdx: typeof v.lessonIdx === 'number' ? v.lessonIdx : null,
+      lessonTitle: v.lessonTitle || '',
+    });
+  });
+
+  (keyIndividuals || []).forEach((kf) => {
+    const rawName = extractCoreKeyword(kf?.name || '', false);
+    if (!rawName || rawName.length < 3 || rawName.length > 32) return;
+    const words = rawName.split(/\s+/);
+    if ((/&|\band\b/i.test(rawName)) && words.length > 3) return;
+    const low = rawName.toLowerCase();
+    if (seenCatTerms.has(low)) return;
+
+    const eType = String(kf?.entity_type || 'person').toLowerCase();
+    const rawDef =
+      kf?.role ||
+      kf?.bio ||
+      kf?.significance ||
+      (Array.isArray(kf?.achievements) ? kf.achievements[0] : kf?.achievements) ||
+      '';
+    const def = extractSolvedDefinition(rawDef);
+
+    if (/group|org|institution|movement|party|force|council/i.test(eType)) {
+      seenCatTerms.add(low);
+      catBuckets.group_org.push({
+        term: rawName,
+        definition: def,
+        lessonIdx: null,
+        lessonTitle: '',
+      });
+    } else if (
+      eType === 'person' &&
+      !/\b(?:act|treaty|law|charter|battle|war|crisis|putsch|revolt|agreement|pact|declaration)\b/i.test(rawName)
+    ) {
+      seenCatTerms.add(low);
+      catBuckets.person.push({
+        term: rawName,
+        definition: def,
+        lessonIdx: null,
+        lessonTitle: '',
+      });
+    }
+  });
+
+  const buildConceptualBoard = (preferredOrder, excludedTermsSet) => {
+    const validCats = preferredOrder.filter((c) => (catBuckets[c] || []).length >= 4);
+    if (validCats.length < 4) return null;
+
+    const usedTileStrings = new Set();
+    const usedWords = new Set();
+    const chosenGroups = [];
+
+    for (const catKey of validCats) {
+      if (chosenGroups.length === 4) break;
+      const freshFirst = shuffleList(
+        catBuckets[catKey].filter((item) => !excludedTermsSet.has(item.term.toLowerCase())),
+      );
+      const fallbackPool = shuffleList(
+        catBuckets[catKey].filter((item) => excludedTermsSet.has(item.term.toLowerCase())),
+      );
+      const candidates = [...freshFirst, ...fallbackPool];
+      const picked = [];
+
+      for (const item of candidates) {
+        const low = item.term.toLowerCase();
+        if (usedTileStrings.has(low)) continue;
+        const sigWords = getSigWords(low);
+        if (sigWords.some((w) => usedWords.has(w))) continue;
+        if (picked.some((p) => getSigWords(p.term).some((w) => sigWords.includes(w)))) continue;
+
+        picked.push(item);
+        if (picked.length === 4) break;
+      }
+
+      if (picked.length === 4) {
+        picked.forEach((p) => {
+          const low = p.term.toLowerCase();
+          usedTileStrings.add(low);
+          getSigWords(low).forEach((w) => usedWords.add(w));
+        });
+        const meta = CATEGORY_META[catKey];
+        chosenGroups.push({
+          title: meta.title,
+          items: picked.map((p) => p.term),
+          itemsDetail: picked,
+          threadSummary: meta.threadSummary,
+          boardType: 'conceptual',
+          lessonIdx: null,
+        });
+      }
+    }
+
+    if (chosenGroups.length !== 4) return null;
+    chosenGroups.forEach((g) => g.items.forEach((t) => excludedTermsSet.add(t.toLowerCase())));
+    return chosenGroups.map((g, idx) => ({
+      ...g,
+      ...TIERS[idx],
+      id: generateQuestionId(unitId, `cw_con_${g.title}`, g.items.join('|')),
+    }));
+  };
+
+  const preferredPrimary = ['person', 'law_treaty', 'group_org', 'event_place', 'concept'];
+  const richestCats = Object.keys(catBuckets).sort((a, b) => catBuckets[b].length - catBuckets[a].length);
+  const conceptualUsedTerms = new Set();
+
+  const conBoard1 = buildConceptualBoard(
+    preferredPrimary.filter((c) => catBuckets[c].length >= 4).length >= 4 ? preferredPrimary : richestCats,
+    conceptualUsedTerms,
+  );
+  if (conBoard1) {
+    conceptualBoards.push(conBoard1);
+    const conBoard2 = buildConceptualBoard(richestCats, conceptualUsedTerms);
+    if (conBoard2) conceptualBoards.push(conBoard2);
+  }
+
+  // ---------------------------------------------------------
+  // FLAVOUR B: SPACED ENQUIRY BOARDS
+  // ---------------------------------------------------------
+  const enquiryBoards = [];
   const lessonBuckets = [];
+
   allLessons.forEach((l, idx) => {
     const lTitle = cleanLessonTitle(l.title, idx);
-    const terms = [];
+    const items = [];
+    const seenTerms = new Set();
 
-    // Primary: authentic lesson.vocab terms (clean, recognisable historical concepts)
+    // Primary: authentic lesson.vocab terms (clean, recognisable historical concepts + definitions)
     (l.vocab || []).forEach((v) => {
       const cleanT = extractCoreKeyword(v.term || v.word || '', false);
-      if (cleanT.length >= 2 && cleanT.length <= 32 && !terms.includes(cleanT)) {
-        terms.push(cleanT);
+      const low = cleanT.toLowerCase();
+      if (cleanT.length >= 2 && cleanT.length <= 32 && !seenTerms.has(low)) {
+        seenTerms.add(low);
+        items.push({
+          term: cleanT,
+          definition: extractSolvedDefinition(v.definition || v.def || ''),
+          lessonIdx: idx,
+          lessonTitle: lTitle,
+        });
       }
     });
 
-    // Fallback only if a lesson has < 4 vocab items: pull named `workbook_stages.words[].term` (never Anchor dates or bullets)
-    if (terms.length < 4) {
+    // Fallback only if a lesson has < 4 vocab items: pull named `workbook_stages.words[].term`
+    if (items.length < 4) {
       (l.workbook_stages || []).forEach((ws) => {
         (ws.words || []).forEach((w) => {
           const cleanW = extractCoreKeyword(w.term || '', false);
-          if (cleanW.length >= 3 && cleanW.length <= 30 && !terms.includes(cleanW)) {
-            terms.push(cleanW);
+          const low = cleanW.toLowerCase();
+          if (cleanW.length >= 3 && cleanW.length <= 30 && !seenTerms.has(low)) {
+            seenTerms.add(low);
+            items.push({
+              term: cleanW,
+              definition: extractSolvedDefinition(w.def || w.definition || ''),
+              lessonIdx: idx,
+              lessonTitle: lTitle,
+            });
           }
         });
       });
     }
 
-    if (terms.length >= 4) {
-      lessonBuckets.push({ title: lTitle, pool: terms, lessonIdx: idx });
+    if (items.length >= 4) {
+      lessonBuckets.push({ title: lTitle, pool: items, lessonIdx: idx });
     }
   });
 
-  if (lessonBuckets.length < 4) return boards;
-
-  // Pick well-spaced lessons across the unit so adjacent overlapping topics aren't mixed on the same wall
-  for (let bIdx = 0; bIdx < 6; bIdx++) {
-    const step = Math.max(1, Math.floor(lessonBuckets.length / 4));
-    const orderedCandidates = [];
-    for (let k = 0; k < lessonBuckets.length; k++) {
-      orderedCandidates.push(lessonBuckets[(bIdx + k * step) % lessonBuckets.length]);
-    }
-
-    const usedTileStrings = new Set();
-    const usedWords = new Set();
-    const usedLessonIndices = new Set();
-    const groups = [];
-
-    for (const lb of orderedCandidates) {
-      if (usedLessonIndices.has(lb.lessonIdx)) continue;
-      const uniqueItems = shuffleList(lb.pool)
-        .filter((item) => {
-          const low = item.toLowerCase();
-          if (usedTileStrings.has(low)) return false;
-          // Prevent confusing cross-group word collisions (e.g. "Anton Drexler" in two groups)
-          const sigWords = low.split(/\s+/).filter((w) => w.length >= 6);
-          if (sigWords.some((w) => usedWords.has(w))) return false;
-          return true;
-        })
-        .slice(0, 4);
-
-      if (uniqueItems.length === 4) {
-        usedLessonIndices.add(lb.lessonIdx);
-        uniqueItems.forEach((item) => {
-          const low = item.toLowerCase();
-          usedTileStrings.add(low);
-          low
-            .split(/\s+/)
-            .filter((w) => w.length >= 6)
-            .forEach((w) => usedWords.add(w));
-        });
-        groups.push({
-          title: lb.title,
-          items: uniqueItems,
-        });
-        if (groups.length === 4) break;
+  if (lessonBuckets.length >= 4) {
+    // Pick well-spaced lessons across the unit so adjacent overlapping topics aren't mixed on the same wall
+    for (let bIdx = 0; bIdx < 5; bIdx++) {
+      const step = Math.max(1, Math.floor(lessonBuckets.length / 4));
+      const orderedCandidates = [];
+      for (let k = 0; k < lessonBuckets.length; k++) {
+        orderedCandidates.push(lessonBuckets[(bIdx + k * step) % lessonBuckets.length]);
       }
-    }
 
-    if (groups.length === 4) {
-      boards.push(groups.map((g, idx) => ({ ...g, ...palette[idx] })));
+      const usedTileStrings = new Set();
+      const usedWords = new Set();
+      const usedLessonIndices = new Set();
+      const groups = [];
+
+      for (const lb of orderedCandidates) {
+        if (usedLessonIndices.has(lb.lessonIdx)) continue;
+        const uniqueItems = shuffleList(lb.pool)
+          .filter((item) => {
+            const low = item.term.toLowerCase();
+            if (usedTileStrings.has(low)) return false;
+            const sigWords = getSigWords(low);
+            if (sigWords.some((w) => usedWords.has(w))) return false;
+            return true;
+          })
+          .slice(0, 4);
+
+        if (uniqueItems.length === 4) {
+          usedLessonIndices.add(lb.lessonIdx);
+          uniqueItems.forEach((item) => {
+            const low = item.term.toLowerCase();
+            usedTileStrings.add(low);
+            getSigWords(low).forEach((w) => usedWords.add(w));
+          });
+          groups.push({
+            title: lb.title,
+            items: uniqueItems.map((i) => i.term),
+            itemsDetail: uniqueItems,
+            threadSummary: `All four specification terms connect to ${lb.title}.`,
+            boardType: 'enquiry',
+            lessonIdx: lb.lessonIdx,
+          });
+          if (groups.length === 4) break;
+        }
+      }
+
+      if (groups.length === 4) {
+        enquiryBoards.push(
+          groups.map((g, idx) => ({
+            ...g,
+            ...TIERS[idx],
+            id: generateQuestionId(unitId, `cw_enq_${g.title}`, g.items.join('|')),
+          })),
+        );
+      }
     }
   }
 
+  // Interleave Conceptual and Spaced Enquiry boards so Board #1 leads with Conceptual when available
+  const boards = [];
+  const maxLen = Math.max(conceptualBoards.length, enquiryBoards.length);
+  for (let i = 0; i < maxLen; i++) {
+    if (conceptualBoards[i]) boards.push(conceptualBoards[i]);
+    if (enquiryBoards[i]) boards.push(enquiryBoards[i]);
+  }
   return boards;
 }
 

@@ -234,10 +234,10 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '🧩',
     icon: 'fa-table-cells-large',
     title: 'Connections Wall',
-    subtitle: '4×4 Historical Grid',
-    skillLabel: 'Thematic Links',
+    subtitle: '4×4 Concept & Enquiry Grid',
+    skillLabel: 'Synoptic Links',
     accent: '#9333ea',
-    desc: 'Group 16 clues into 4 hidden historical categories across spaced unit enquiries.',
+    desc: 'Group 16 clues into 4 tiered categories, unlock full historical definitions live, and review missed threads.',
     countFn: (p) => `${p.connectionsBoards.length} Walls`,
     mount: mountConnectionsWall,
   },
@@ -246,10 +246,10 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '⚡',
     icon: 'fa-bolt',
     title: '60s Boss Sprint',
-    subtitle: 'Beat the Examiner',
+    subtitle: 'Examiner Gauntlet',
     skillLabel: 'Rapid Recall',
     accent: '#2563eb',
-    desc: '60-second retrieval sprint with +4s streak bonuses and a Top 5 missed-question debrief.',
+    desc: 'Race the sweeping fuse bar against 4 escalating Examiner Boss tiers with +4s streak overdrive and a Top-5 debrief.',
     countFn: (p) => `${p.sprintPool.length} Questions`,
     mount: mountBossSprint,
   },
@@ -316,18 +316,18 @@ function getArcadeGameMeta(g, isKs2 = false) {
     return {
       ...g,
       title: '90s Clock Challenge',
-      subtitle: 'Beat the Clock!',
+      subtitle: 'Rank-Up Time Challenge',
       skillLabel: 'Beat the Clock',
-      desc: '90-second quiz challenge! Every 3 right in a row adds +5s bonus time.',
+      desc: '90-second quiz sprint! Every 3 right in a row adds +5s bonus time and every 5 hits promotes your Historian Rank.',
       countFn: (p) => `${p.sprintPool.length} Questions`,
     };
   }
   if (g.id === 'connections') {
     return {
       ...g,
-      subtitle: '4×4 Topic Match',
+      subtitle: '4×4 Topic Match & Clues',
       skillLabel: 'Topic Match',
-      desc: 'Spot the 4 hidden groups of 4 connected history clues across this topic.',
+      desc: 'Spot 4 hidden groups of connected history clues and unlock their full meanings in your guide.',
     };
   }
   if (g.id === 'detective') {
