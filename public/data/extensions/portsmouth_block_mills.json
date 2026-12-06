@@ -9,28 +9,28 @@
   "readingMinutes": 5,
   "title": "The Portsmouth Block Mills (1803): How Hampshire Built the World’s First Assembly Line",
   "subtitle": "More than a century before Henry Ford’s Model T, 45 steam-driven machines in Portsmouth Royal Dockyard mass-produced the rigging of Nelson’s fleet.",
-  "mysteryHook": "A single Royal Navy warship like HMS Victory needed over 1,400 wooden pulley blocks just to haul its sails and cannons. During the Napoleonic Wars, the Admiralty needed 100,000 blocks every year—and private hand-carvers could not keep up. Right on the Hampshire coast inside Portsmouth Royal Dockyard, French refugee engineer Marc Isambard Brunel built a secret steam-powered factory that changed world manufacturing forever.",
+  "mysteryHook": "One Royal Navy warship like HMS Victory needed over 1,400 wooden pulley blocks just to haul its sails and cannons. During the Napoleonic Wars, the Navy needed 100,000 blocks every year—and hand-carvers could not keep up. Inside Portsmouth Royal Dockyard, French refugee engineer Marc Isambard Brunel built a secret steam-powered factory that changed world manufacturing forever.",
   "pipelineHeading": "Global Timber to Hampshire Steam — Three-Stage Supply Chain",
   "supplyChainNodes": [
     {
       "step": "Stage 1",
       "location": "Jamaica & English Woods",
       "title": "Imperial Hardwoods & Elm",
-      "detail": "Outer block shells used tough English elm, while inner pulley wheels demanded lignum vitae—a rock-hard, self-lubricating tropical timber shipped from the Caribbean.",
-      "globalLink": "Caribbean trade networks supplied wood dense enough to survive Atlantic gales without splitting."
+      "detail": "Outer pulley shells used tough English elm. Inner pulley wheels needed lignum vitae—a rock-hard, oily tropical wood shipped from the Caribbean.",
+      "globalLink": "Caribbean trade networks supplied timber tough enough to survive Atlantic gales without splitting."
     },
     {
       "step": "Stage 2",
       "location": "Portsmouth Royal Dockyard",
       "title": "45 Interlocking Steam Machines",
-      "detail": "Backed by Naval Inspector Samuel Bentham, Marc Brunel and master toolmaker Henry Maudslay built 45 all-metal saws, mortising chisels, and lathes driven by a central steam engine.",
-      "globalLink": "Every machine performed one specialised step—the world’s first continuous mass-production line."
+      "detail": "Backed by Navy official Samuel Bentham, Marc Brunel and master toolmaker Henry Maudslay built 45 all-metal saws, drills, and lathes driven by one steam engine.",
+      "globalLink": "Each machine did one exact job in sequence—the world’s first continuous mass-production line."
     },
     {
       "step": "Stage 3",
       "location": "Trafalgar & Global Sea Lanes",
       "title": "130,000 Identical Pulley Blocks",
-      "detail": "By 1808, the Block Mills turned out 130,000 interchangeable blocks a year. Warships refitted in days instead of weeks, sustaining Britain’s global naval blockade.",
+      "detail": "By 1808, the Block Mills turned out 130,000 identical, ready-to-fit blocks every year. Warships repaired rigging in days instead of weeks.",
       "globalLink": "Standardised Hampshire engineering quietly powered Royal Navy dominance across four oceans."
     }
   ],
@@ -38,25 +38,25 @@
     "heading": "100 Years Before Henry Ford — Measuring the Revolution",
     "beforeLabel": "Hand-Carving (Pre-1803)",
     "beforeStat": "110 Skilled Men",
-    "beforeNote": "Master blockmakers carved each pulley slowly by hand in private workshops; sizes varied and parts rarely matched.",
+    "beforeNote": "Master blockmakers carved each pulley slowly by hand. Sizes varied and broken parts rarely fitted another ship.",
     "afterLabel": "Portsmouth Block Mills (1808)",
-    "afterStat": "10 Semi-Skilled Workers",
-    "afterNote": "Ten operators tending 45 steam-powered iron machines matched the output of 110 skilled craftsmen—saving the Admiralty £17,000 a year.",
-    "takeaway": "Visitors from across Europe toured Portsmouth’s Block Mills in awe; some of Brunel’s original machines stayed in working Navy service until 1965."
+    "afterStat": "10 Factory Workers",
+    "afterNote": "Ten workers running 45 steam-powered iron machines matched 110 skilled craftsmen—saving the Navy £17,000 a year.",
+    "takeaway": "Visitors from across Europe toured Portsmouth’s Block Mills in amazement. Some of Brunel’s 1803 machines stayed in Navy service until 1965."
   },
   "localTrace": {
     "siteName": "The Block Mills (Building 1/171), HM Naval Base Portsmouth",
     "location": "Portsmouth, Hampshire (Grade I Listed Building)",
-    "whatSurvives": "The red-brick 1803 factory building still stands inside Portsmouth Naval Base, just yards from HMS Victory and HMS Warrior. Several original Maudslay-Brunel machines survive in the Science Museum and Portsmouth Historic Dockyard collections.",
+    "whatSurvives": "The red-brick 1803 factory still stands inside Portsmouth Naval Base, just yards from HMS Victory and HMS Warrior. Several original Maudslay-Brunel machines survive in the Science Museum and Portsmouth Historic Dockyard.",
     "archiveNote": "National Museum of the Royal Navy & Historic England List Entry 1272039"
   },
   "verdictPrompt": {
     "heading": "Spot the Global Trace on Your Doorstep",
-    "question": "Textbooks often credit Henry Ford (1913) or Manchester cotton mills with inventing modern mass production. Why does Portsmouth’s 1803 Block Mill challenge that story—and what does it show about war and empire?",
+    "question": "Textbooks often say Henry Ford (1913) or Manchester cotton mills invented modern mass production. Why does Portsmouth’s 1803 Block Mill challenge that story—and what does it show about war and empire?",
     "starterStems": [
       "Portsmouth’s Block Mills prove mass production began earlier because...",
-      "The link between Jamaican lignum vitae and Hampshire steam engines shows...",
-      "State naval war spending accelerated industry by..."
+      "The link between Jamaican hardwood and Hampshire steam engines shows...",
+      "Royal Navy wartime spending sped up factory invention by..."
     ]
   },
   "furtherCuriosity": [
@@ -69,7 +69,7 @@
     {
       "title": "Brunel & Maudslay Block-Making Machinery",
       "archiveOrMuseum": "Science Museum Group Collection, London",
-      "note": "Inspect surviving 1803 metal mortising and shaping machines built for Portsmouth Dockyard.",
+      "note": "Inspect surviving 1803 metal wood-shaping machines built for Portsmouth Dockyard.",
       "url": "https://collection.sciencemuseumgroup.org.uk/"
     }
   ],

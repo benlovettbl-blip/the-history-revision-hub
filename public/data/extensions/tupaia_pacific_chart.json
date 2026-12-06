@@ -5,23 +5,23 @@
   "keyStage": "KS3",
   "keyStageLabel": "Key Stage 3 Extension Reading",
   "format": "object_biography",
-  "badge": "Cartographic Object Biography • 1769",
+  "badge": "Map & Object Biography • 1769",
   "readingMinutes": 5,
   "title": "Tupaia’s 1769 Chart: Reading 2,000 Miles of Pacific Without a Compass",
-  "subtitle": "How a single ink map drawn aboard HMS Endeavour reveals the clash between European grid cartography and Polynesian wayfinding.",
-  "mysteryHook": "When British sailors looked at Tupaia’s hand-drawn map of the South Pacific in 1769, they were baffled. North seemed spun sideways, distances looked stretched, and more than seventy islands sat scattered across blank paper. For two centuries, European scholars assumed Tupaia had simply misunderstood Western maps—until modern researchers realised they had been reading the chart upside down.",
+  "subtitle": "How one ink map drawn aboard HMS Endeavour reveals the clash between European grid maps and Polynesian star navigation.",
+  "mysteryHook": "When British sailors looked at Tupaia’s hand-drawn map of the South Pacific in 1769, they were baffled. North seemed spun sideways, distances looked stretched, and over seventy islands floated across blank paper. For two centuries, European experts assumed Tupaia simply misunderstood Western maps. Then modern researchers realised Europeans had been reading his chart the wrong way round.",
   "objectProfile": {
     "museumRef": "British Library (Add MS 21593 C)",
     "date": "c. 1769–1770 (copy by Joseph Banks / James Cook)",
-    "medium": "Pen, ink, and grey wash on European laid paper",
-    "provenanceTrail": "Drawn aboard HMS Endeavour in the South Pacific → copied for Joseph Banks → preserved in the British Library, London"
+    "medium": "Pen, ink, and grey wash on European paper",
+    "provenanceTrail": "Drawn aboard HMS Endeavour in the South Pacific → copied for Joseph Banks → kept in the British Library, London"
   },
-  "anatomyHeading": "Anatomy of the Chart — Four Ways to Read One Artefact",
+  "anatomyHeading": "Anatomy of the Chart — Four Ways to Read One Object",
   "anatomyCallouts": [
     {
       "code": "Clue 01",
-      "label": "Centre Point: Tahiti & Ra’iatea, Not Greenwich",
-      "detail": "European charts anchored the world to longitude lines measured from London. Tupaia placed Tahiti and sacred Ra’iatea at the heart of his chart, fanning out voyaging routes like spokes from home."
+      "label": "Centre Point: Tahiti & Ra’iatea, Not London",
+      "detail": "European maps locked the world onto grid lines measured from London. Tupaia placed Tahiti and sacred Ra’iatea in the middle, fanning voyaging routes out like spokes from home."
     },
     {
       "code": "Clue 02",
@@ -31,55 +31,55 @@
     {
       "code": "Clue 03",
       "label": "74 Drawn Islands — Over 130 Named",
-      "detail": "Without a single book, sextant, or magnetic compass, Tupaia dictated over 130 islands spanning 2,000+ miles from the Marquesas to Fiji, drawing 74 directly onto Endeavour’s paper."
+      "detail": "Without a single book, brass instrument, or magnetic compass, Tupaia named over 130 islands across 2,000 miles from the Marquesas to Fiji. He drew 74 directly onto Endeavour’s paper."
     },
     {
       "code": "Clue 04",
       "label": "Two Hands on One Sheet of Paper",
-      "detail": "Tupaia’s original pencil draft is lost; the surviving British Library copy was traced by Cook and botanist Joseph Banks. Historians must separate Tupaia’s spoken bearings from European ink labels."
+      "detail": "Tupaia’s first pencil draft is lost. The surviving British Library copy was traced by Cook and botanist Joseph Banks, so historians must separate Tupaia’s spoken routes from European ink labels."
     }
   ],
   "clashHeading": "Two Knowledge Systems Colliding on One Page",
   "knowledgeClash": [
     {
-      "roleLabel": "European Cartography",
+      "roleLabel": "European Mapmaking",
       "heading": "Bird’s-Eye Grid & Magnetic Compass",
       "paragraphs": [
-        "Eighteenth-century Royal Navy officers viewed the ocean from above, locking coastlines onto flat latitude and longitude squares measured by brass instruments and ship logs.",
-        "Because Cook expected every island to sit at fixed compass angles from one rigid North, Tupaia’s curved voyaging chains looked ‘inaccurate’ to London mapmakers."
+        "Royal Navy officers pictured the ocean from high above. They locked coastlines onto flat north–south and east–west squares using brass instruments and ship logbooks.",
+        "Because Cook expected every island to sit at fixed compass angles from one rigid North, Tupaia’s curved island chains looked ‘wrong’ to London mapmakers."
       ]
     },
     {
-      "roleLabel": "Polynesian Wayfinding",
+      "roleLabel": "Polynesian Star Navigation",
       "heading": "Canoe-Eye Star Paths & Ocean Swells",
       "paragraphs": [
-        "Master Arioi navigators like Tupaia learned mental maps from the deck of a double-hulled canoe. They steered by rising and setting star paths, deep ocean swell patterns, cloud reflections, and seabirds.",
-        "In 2019, researchers Lars Eckstein and Anja Schwarz showed Tupaia’s chart actually plots sequential canoe bearings—making it a brilliant translation between two worlds."
+        "Master priest-navigators like Tupaia learned mental maps from the deck of a double-hulled canoe. They steered by rising and setting stars, ocean wave patterns, cloud reflections, and seabirds.",
+        "In 2019, researchers Lars Eckstein and Anja Schwarz proved Tupaia’s chart actually maps step-by-step canoe directions from island to island—a brilliant bridge between two worlds."
       ]
     }
   ],
   "verdictPrompt": {
-    "heading": "Rewrite the Museum Placard (30–40 Words)",
-    "question": "Imagine the British Library asked you to write a fair 3-sentence gallery label beside Tupaia’s 1769 Chart so visitors never dismiss it as a ‘flawed’ map. What must your label explain?",
+    "heading": "Rewrite the Museum Label (30–40 Words)",
+    "question": "Imagine the British Library asked you to write a fair 3-sentence museum label beside Tupaia’s 1769 Chart so visitors never dismiss it as a ‘wrong’ map. What must your label explain?",
     "starterStems": [
       "Drawn aboard HMS Endeavour in 1769, this chart is not a flawed European map because...",
       "To read Tupaia’s islands fairly, visitors must picture...",
-      "The surviving ink copy also reminds historians that..."
+      "Because the surviving ink copy was traced by Cook and Banks, historians also remember that..."
     ]
   },
   "furtherCuriosity": [
     {
       "title": "Tupaia’s Chart of the Society Islands (Add MS 21593 C)",
       "archiveOrMuseum": "British Library, London",
-      "note": "The surviving ink-and-wash copy preserved among Joseph Banks’s Endeavour papers.",
+      "note": "The surviving ink-and-wash copy kept among Joseph Banks’s Endeavour papers.",
       "url": ""
     },
     {
-      "title": "Endeavour Voyage Botanical & Pacific Collections",
-      "archiveOrMuseum": "Natural History Museum & National Maritime Museum",
+      "title": "Captain Cook & Tupaia — Pacific Navigation Story",
+      "archiveOrMuseum": "Royal Museums Greenwich, London",
       "note": "Explore how Pacific navigators and artists shaped European scientific voyages.",
       "url": "https://www.rmg.co.uk/stories/topics/captain-cook-tupaia"
     }
   ],
-  "provenanceNote": "Grounded in British Library Add MS 21593 C and modern Polynesian wayfinding scholarship (Eckstein & Schwarz, 2019)"
+  "provenanceNote": "Grounded in British Library Add MS 21593 C and modern Polynesian navigation research (Eckstein & Schwarz, 2019)"
 }

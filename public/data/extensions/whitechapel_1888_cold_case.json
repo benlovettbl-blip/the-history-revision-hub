@@ -5,11 +5,11 @@
   "keyStage": "GCSE",
   "keyStageLabel": "GCSE Extension Reading • Edexcel Paper 1",
   "format": "forensic_casefile",
-  "badge": "Forensic Cold Case • MEPO 3/140–142",
+  "badge": "Forensic Cold Case • MEPO 3 CID Files",
   "readingMinutes": 6,
   "title": "Cold Case 1888: Testing the Whitechapel Letters & the Goulston Street Clue",
   "subtitle": "How Scotland Yard files separate Victorian press hoaxes from genuine 1888 crime-scene evidence.",
-  "mysteryHook": "Between September and November 1888, hundreds of taunting letters flooded London police stations and newspapers, all claiming to be from the Whitechapel killer. Yet inside The National Archives (MEPO 3/140–142), detectives quietly dismissed almost every one as a hoax—while arguing furiously over a single chalk sentence wiped off a tenement doorway at 5:30 a.m.",
+  "mysteryHook": "Between September and November 1888, hundreds of taunting letters flooded London police stations and newspapers, all claiming to be from the Whitechapel killer. Yet inside Metropolitan Police CID files (MEPO 3/140–142), detectives quietly dismissed almost every one as a hoax—while arguing furiously over a single chalk sentence wiped off a doorway at 5:30 a.m.",
   "exhibitsHeading": "Scotland Yard Evidence Desk — Three Contested 1888 Exhibits",
   "evidenceExhibits": [
     {
@@ -17,8 +17,8 @@
       "date": "25 Sept 1888",
       "title": "The Red-Ink ‘Dear Boss’ Letter",
       "quoteOrExtract": "“I am down on whores and I shant quit ripping them till I do get buckled... Yours truly, Jack the Ripper.”",
-      "custodyCheck": "Sent to the Central News Agency—not police—and forwarded to Scotland Yard on 29 September. Police released facsimiles on 3 October hoping someone would recognise the handwriting.",
-      "forensicClue": "Most historians and later CID chief Sir Melville Macnaghten suspected an enterprising journalist forged it to sell papers. Its publication triggered 300+ copycat hoaxes that swamped H Division.",
+      "custodyCheck": "Sent to a news agency—not the police—and passed to Scotland Yard on 29 September. Police printed copies on 3 October hoping someone would recognise the handwriting.",
+      "forensicClue": "Later CID chief Sir Melville Macnaghten and most modern historians suspected a journalist forged it to sell papers. Printing it sparked 300+ copycat hoaxes that swamped H Division.",
       "verdictTag": "Verdict: Likely Press Hoax (Coined the Name)"
     },
     {
@@ -26,42 +26,42 @@
       "date": "16 Oct 1888",
       "title": "The ‘From Hell’ Box to George Lusk",
       "quoteOrExtract": "“From hell / Mr Lusk / Sor / I send you half the Kidne I took from one woman prasarved it for you...”",
-      "custodyCheck": "Posted in a small cardboard box directly to Vigilance Committee chairman George Lusk in Mile End, containing half a human kidney preserved in wine-spirit.",
-      "forensicClue": "Police surgeon Dr Thomas Openshaw noted the kidney showed signs of Bright’s disease (consistent with Catherine Eddowes), though 1888 had no DNA or blood-typing—medical students could also steal anatomical specimens.",
+      "custodyCheck": "Posted directly to Vigilance Committee leader George Lusk in Mile End, holding half a human kidney preserved in wine-spirit.",
+      "forensicClue": "Surgeon Dr Thomas Openshaw noted signs of Bright’s disease (a kidney illness matching victim Catherine Eddowes). Yet 1888 had no DNA or blood-typing, and medical students could steal hospital specimens.",
       "verdictTag": "Verdict: Unproven — Highest Genuine Suspicion"
     },
     {
       "code": "Exhibit C",
       "date": "30 Sept 1888",
       "title": "The Goulston Street Chalk Writing",
-      "quoteOrExtract": "“The Juwes are the men That Will not be Blamed for nothing.” (Written above a bloodied scrap of Eddowes’s apron.)",
-      "custodyCheck": "Found at 2:55 a.m. in Met territory minutes after Eddowes’s murder in City of London jurisdiction. At 5:30 a.m., Commissioner Sir Charles Warren personally ordered it washed off before dawn.",
-      "forensicClue": "City Police detectives wanted it photographed first; Warren feared sunrise riots against Whitechapel’s Jewish community. Worse, Met and City officers recorded slightly different spellings from memory.",
-      "verdictTag": "Verdict: Real Scene — Destroyed Before Photo"
+      "quoteOrExtract": "“The Juwes are the men That Will not be Blamed for nothing.” (Written above a bloodied piece of Eddowes’s apron.)",
+      "custodyCheck": "Found at 2:55 a.m. in Met Police streets minutes after Eddowes’s murder inside City Police borders. At 5:30 a.m., Commissioner Sir Charles Warren ordered it washed off before dawn.",
+      "forensicClue": "City detectives wanted a photograph first, while Warren feared sunrise riots against Whitechapel’s Jewish community. Worse, Met and City officers wrote down slightly different spellings from memory.",
+      "verdictTag": "Verdict: Real Scene — Wiped Before Photo"
     }
   ],
   "forensicDebrief": {
     "eyebrow": "Archival Assessment",
-    "heading": "Why 1888 Detectives Hit a Forensic & Institutional Brick Wall",
+    "heading": "Why 1888 Detectives Hit a Forensic & Policing Brick Wall",
     "paragraphs": [
-      "Cross-checking MEPO 3 CID files against City of London Police records shows that catching the killer was crippled by two overlapping limits. Scientifically, 1888 detectives lacked fingerprinting (adopted by the Met in 1901), human blood-typing (1900–01), and reliable night photography. Institutionally, the border between Metropolitan and City jurisdictions—plus press frenzy over ‘Dear Boss’—turned vital clues into noise.",
-      "For Paper 1 Section A (Q2a & Q2b), these exhibits show why historians never take sensational Victorian newspapers at face value: provenance, chain of custody, and follow-up cross-referencing in MEPO 3 and HO 144 files separate genuine policing constraints from tabloid myth."
+      "Comparing Met CID files against City of London Police records shows detectives faced two huge limits. Scientifically, 1888 police had no fingerprinting (adopted by the Met in 1901), no human blood-typing (1900–01), and no reliable night flash photography. Organisationally, rival Met and City boundaries—plus press frenzy over ‘Dear Boss’—buried real clues in noise.",
+      "For Paper 1 Section A (Q2a & Q2b), these exhibits show why historians never trust sensational Victorian newspapers alone: checking where a source came from and cross-checking it against MEPO 3 CID files separates real policing limits from tabloid myth."
     ]
   },
   "verdictPrompt": {
     "heading": "Lead Detective’s Case Note (Optional)",
-    "question": "If you were advising Home Secretary Henry Matthews in November 1888, which single barrier—missing forensic science, press hoaxes, or Met–City rivalry—did most damage to the Whitechapel investigation?",
+    "question": "If you were advising Home Secretary Henry Matthews in November 1888, which single barrier—missing forensic science, press hoaxes, or Met–City rivalry—did most damage to the Whitechapel inquiry?",
     "starterStems": [
       "Comparing Exhibits A, B, and C suggests the biggest handicap in 1888 was...",
-      "Sir Charles Warren’s decision at Goulston Street was understandable yet damaging because...",
-      "To verify whether the ‘From Hell’ letter was real, an 1888 historian would cross-check..."
+      "Sir Charles Warren’s order at Goulston Street was understandable yet damaging because...",
+      "To check whether the ‘From Hell’ letter was real, an 1888 historian would cross-check..."
     ]
   },
   "furtherCuriosity": [
     {
       "title": "Jack the Ripper / Whitechapel Murders Files (MEPO 3/140–142)",
       "archiveOrMuseum": "The National Archives, Kew",
-      "note": "Explore original Metropolitan Police CID correspondence, handbills, and inquest summaries from 1888.",
+      "note": "Explore original Metropolitan Police CID letters, handbills, and inquest summaries from 1888.",
       "url": "https://www.nationalarchives.gov.uk/education/resources/jack-the-ripper/"
     },
     {

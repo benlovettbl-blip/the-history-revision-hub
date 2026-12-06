@@ -11,36 +11,36 @@
   "readingMinutes": 4,
   "title": "History Detective: Whose Ghost Ship Lay Beneath Sutton Hoo Mound 1?",
   "subtitle": "No body and no nameplate survived inside the 27-metre Suffolk ship—so how did archaeologists work out who was buried there?",
-  "mysteryHook": "In summer 1939, landowner Edith Pretty and self-taught archaeologist Basil Brown dug into a grassy mound at Sutton Hoo in Suffolk. They uncovered the outline of a giant 27-metre wooden ship packed with gold, garnets, and silver—but not a single bone or written name! Become a History Detective and test four real treasures to decide if this was the grave of King Raedwald of East Anglia.",
+  "mysteryHook": "In summer 1939, landowner Edith Pretty and archaeologist Basil Brown dug into a grassy mound at Sutton Hoo in Suffolk. They found the outline of a giant 27-metre ship packed with gold and silver. Yet not one bone or written name survived! Test four real treasures to decide if this was King Raedwald’s grave.",
   "cluesHeading": "Four Real Objects Found Inside the Ghost Ship",
   "clueCards": [
     {
       "clueNum": "Clue 1",
       "originTag": "East Anglia & Sweden",
       "title": "The Iron-and-Bronze Helmet",
-      "whatWasFound": "Covered in tinned bronze panels showing dancing warriors, with a gilded dragon swooping over the eyebrows and moustache.",
-      "detectiveHint": "Only a supreme Anglo-Saxon war-leader or Bretwalda (overlord) could own armour this grand—matching styles from Sweden."
+      "whatWasFound": "Shiny bronze panels show dancing warriors, with a golden dragon swooping over the eyebrows and moustache.",
+      "detectiveHint": "Only a supreme Anglo-Saxon war-leader or great king (overlord) could own armour this grand—matching styles from Sweden."
     },
     {
       "clueNum": "Clue 2",
-      "originTag": "Byzantine Empire (Eastern Med)",
+      "originTag": "Eastern Mediterranean",
       "title": "Two Silver Spoons: ‘Saulos’ & ‘Paulos’",
-      "whatWasFound": "A matching pair of gleaming silver spoons engraved in Greek letters with the names Saulos and Paulos—the biblical story of Saul converting to Paul.",
-      "detectiveHint": "Bede wrote that King Raedwald was baptised a Christian yet kept both a Christian altar and a pagan altar in his temple!"
+      "whatWasFound": "A matching pair of gleaming silver spoons has Greek writing: Saulos and Paulos—the Bible story of Saul becoming Paul.",
+      "detectiveHint": "Monk Bede wrote that King Raedwald was baptised a Christian, yet kept both a Christian altar and a pagan altar!"
     },
     {
       "clueNum": "Clue 3",
       "originTag": "India, Sri Lanka & Kent",
       "title": "Gold-and-Garnet Shoulder Clasps",
-      "whatWasFound": "Curved solid gold clasps inlaid with hundreds of tiny cut red garnets and blue glass check patterns, showing interlocking wild boars.",
-      "detectiveHint": "The red garnets travelled thousands of miles from India and Sri Lanka—proving Anglo-Saxon kings traded across the whole known world."
+      "whatWasFound": "Curved solid gold clasps are packed with tiny red garnet gems and blue glass patterns, showing two linked wild boars.",
+      "detectiveHint": "Those red gems travelled thousands of miles from India and Sri Lanka. Anglo-Saxon kings traded right across the world!"
     },
     {
       "clueNum": "Clue 4",
-      "originTag": "Frankish Kingdoms (Modern France)",
+      "originTag": "Frankish Kingdoms (France)",
       "title": "37 Gold Coins in a Purse",
-      "whatWasFound": "A royal leather purse lid held 37 Frankish gold coins minted by different rulers across France, plus three blank gold coins.",
-      "detectiveHint": "The newest coin gives archaeologists a vital date clue: the ship could not have been buried earlier than about AD 610–625—right when King Raedwald died (c. AD 624)."
+      "whatWasFound": "A royal leather purse lid held 37 gold coins made by different rulers in France, plus three blank gold coins.",
+      "detectiveHint": "The newest coin gives a vital date clue. The ship was buried around AD 625—right when King Raedwald died!"
     }
   ],
   "tickChecklist": {
@@ -55,7 +55,7 @@
   "verdictPrompt": {
     "eyebrow": "Your Detective Conclusion",
     "heading": "Case Closed—or Still a Mystery?",
-    "question": "Why do most archaeologists think Mound 1 belonged to King Raedwald—and why can we never be 100% certain?",
+    "question": "Why do most archaeologists think Mound 1 belonged to King Raedwald—and why can we never be 100% sure?",
     "printLines": 3,
     "starterStems": [
       "The strongest clue pointing to King Raedwald is...",
@@ -67,7 +67,7 @@
     {
       "title": "Sutton Hoo Ship Burial Treasures (Room 41)",
       "archiveOrMuseum": "The British Museum, London",
-      "note": "See the real Sutton Hoo helmet, purse lid, shoulder clasps, and Byzantine silver spoons up close.",
+      "note": "See the real Sutton Hoo helmet, purse lid, shoulder clasps, and silver spoons up close.",
       "url": "https://www.britishmuseum.org/collection/galleries/sutton-hoo-and-europe"
     },
     {
@@ -77,5 +77,5 @@
       "url": "https://www.nationaltrust.org.uk/visit/suffolk/sutton-hoo"
     }
   ],
-  "provenanceNote": "Grounded in British Museum Room 41 artefacts (1939 excavation) and Bede’s Ecclesiastical History (AD 731)"
+  "provenanceNote": "Grounded in British Museum Room 41 artefacts (1939 dig) and Bede’s History of England (AD 731)"
 }
