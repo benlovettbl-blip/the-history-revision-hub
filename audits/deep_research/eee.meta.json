@@ -1,0 +1,73 @@
+{
+  "unitId": "eee",
+  "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+  "code": "B4",
+  "subtitle": "Option B4: Early Elizabethan England, 1558–88",
+  "agent": "deep-research-preview-04-2026",
+  "interactionId": "v1_ChdvNXdVYTZld00taXlrZFVQcmRtNGdBURIXbzV3VWE2ZXdNLWl5a2RVUHJkbTRnQVE",
+  "completedAt": "2026-12-05T23:30:47.372Z",
+  "durationSeconds": 516,
+  "reportChars": 53271,
+  "reportWords": 6234,
+  "usage": {
+    "total_tokens": 368699,
+    "total_input_tokens": 233534,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 232442
+      },
+      {
+        "modality": "image",
+        "tokens": 1092
+      }
+    ],
+    "total_cached_tokens": 19602,
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 19602
+      }
+    ],
+    "total_output_tokens": 30505,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 30505
+      }
+    ],
+    "total_tool_use_tokens": 72463,
+    "total_thought_tokens": 32197,
+    "grounding_tool_count": [
+      {
+        "type": "google_search",
+        "count": 25
+      }
+    ],
+    "initial_input_tokens": 233534
+  },
+  "estimatedCostUsd": {
+    "lowUsd": 1.33,
+    "highUsd": 1.8
+  },
+  "stepSummary": {
+    "totalSteps": 4,
+    "stepTypes": {
+      "user_input": 1,
+      "thought": 1,
+      "model_output": 2
+    },
+    "googleSearchQueries": 25
+  },
+  "prompt": "Act as a senior Pearson Edexcel GCSE History (9–1, specification 1HI0) examiner and curriculum auditor.\n\nProduce a detailed, specification-aligned audit brief for Pearson Edexcel 1HI0 (Paper 2 (British Depth), Option B4: Early Elizabethan England, 1558–88) (based on the latest official exam-board specification and recent 2024–2026 examiner reports).\n\nIMPORTANT SOURCE RULE: Do NOT cite or rely on historyrevisionhub.co.uk. Rely strictly on official exam-board specifications, mark schemes, examiner reports (2024–2026), and independent academic or subject-association sources.\n\nProvide:\n1. Mandatory specification checklist: Every key topic, sub-bullet, named individual, event, statute/treaty, prescribed source (if OCR Ancient History), case study, and date explicitly required by the exam board for the entire option—flagging any minor wording, terminology, or content updates from the latest specification issue (including 2025/2026/2027 Historic Environment sites if AQA Paper 2B).\n2. Examiner report red flags (2024–2026): the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on Paper 2 British Depth Study Option B4 (specifically describe two features, explain why, and 16-mark judgement essays including the 2024 three-aspects mark scheme update — confirming there are NO SPaG marks on Paper 2).\n3. Exact question stems and mark schemes: Confirm every current Paper 2 (British Depth) Option B4 question stem, exact mark allocation, AO weighting, mark-scheme caps/ceilings (e.g. 2024 Edexcel three-aspects cap, AQA level ceilings, OCR source-evaluation requirements), and exact SPaG allocation so I can verify my practice questions and mark schemes match 100%.\n4. High-risk AI hallucination traps: Specific areas where generic revision notes often drift outside this exact specification (mixing up details with AQA Elizabethan England c1568–1603 (Edexcel B4 strictly covers 1558–1588 only — NO Essex Rebellion, NO 1601 Poor Law, NO Golden Age theatre after 1588, NO AQA Historic Environment site)).\n\nFormat the output cleanly with clear headings per time period and section, plus compact quick-reference tables, so I can use it directly as an audit checklist against an existing revision website.",
+  "topLevelKeys": [
+    "id",
+    "status",
+    "usage",
+    "created",
+    "updated",
+    "steps",
+    "object",
+    "agent"
+  ]
+}

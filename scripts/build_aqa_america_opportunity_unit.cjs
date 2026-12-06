@@ -119,7 +119,7 @@ const KEY_INDIVIDUALS = [
     achievements: [
       'Italian shoemaker and fish peddler arrested during the 1920 Red Scare panic over a Massachusetts factory payroll robbery and murder.',
       'Put on trial before openly biased Judge Webster Thayer, who focused heavily on their Italian origins, draft dodging, and anarchist politics despite weak ballistics.',
-      'Executed in the electric chair in August 1927 despite global protests, later formally exonerated by Massachusetts Governor Michael Dukakis in 1977.',
+      'Executed in the electric chair in August 1927 despite global protests, leaving enduring international protests against anti-immigrant prejudice in 1920s American courts.',
     ],
     significance:
       'Became enduring international symbols of anti-immigrant prejudice and Red Scare hysteria inside 1920s American courts.',
@@ -473,7 +473,7 @@ function buildExamPracticeBlock(rawLesson) {
         tier_4m: {
           title: '4/4 Grade 9 Exam ★',
           score: '4 / 4 Marks',
-          level: 'Level 2 Top (AQA 4/4 Benchmark)',
+          level: 'Point-Marked Full Marks (4 / 4)',
           badge: 'Printed Workbook WAGOLL',
           text: ep.q1.tier_l4,
           verdict: 'Level 2 Top (4/4) — Sharp, direct comparison of what Interpretations A and B argue (content only).',
@@ -541,7 +541,7 @@ function buildExamPracticeBlock(rawLesson) {
       question: `Q3. ${ep.q3.question}`,
       interpretations: interpArray,
       prompt: 'Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.',
-      examiner_tip: 'AQA Paper 1A Q3 rewards Own Contextual Knowledge ONLY (target 240–280 words): evaluate strengths/limits of BOTH A and B without provenance guesswork.',
+      examiner_tip: 'AQA Paper 1A Q3 rewards Own Contextual Knowledge ONLY (omitting outside knowledge caps at Level 2, max 4/8; zero provenance marks). Evaluate strengths/limits of BOTH A and B.',
       model: ep.q3.tier_l4,
       scaffolding: [
         'Test Interpretation A’s claims against specific historical facts (strengths & omissions).',
@@ -555,6 +555,13 @@ function buildExamPracticeBlock(rawLesson) {
           level: 'Level 1 (Basic Comments)',
           text: `<p>${ep.q3.tier_l1}</p>`,
           verdict: 'Level 1 (2/8) — Asserts agreement/disagreement without detailed contextual testing of both interpretations.',
+        },
+        tier_4m: {
+          title: '4/8 One Interpretation / L2 Cap',
+          score: '4 / 8 Marks',
+          level: 'Level 2 Cap (Max 4/8 Without Balanced Knowledge)',
+          text: `<p>${ep.q3.tier_l1} However, only one interpretation is tested against accurate contextual knowledge rather than evaluating both Interpretation A and Interpretation B rigorously.</p>`,
+          verdict: 'Level 2 Cap (4/8) — Only tests one interpretation with own knowledge or omits contextual testing (capped at max 4/8).',
         },
         tier_5m: {
           title: '5/8 Developed Knowledge',
@@ -597,14 +604,14 @@ function buildExamPracticeBlock(rawLesson) {
         tier_2m: {
           title: '2/4 Basic Identification',
           score: '2 / 4 Marks',
-          level: 'Level 1 (Simple Points Only)',
+          level: 'Point-Marked (2 / 4 Marks)',
           text: `<p>${ep.q4.feature1_model.split('.')[0]}. ${ep.q4.feature2_model.split('.')[0]}.</p>`,
           verdict: 'Level 1 (2/4) — Identifies two valid points without specific supporting detail.',
         },
         tier_3m: {
           title: '3/4 One Developed + One Basic',
           score: '3 / 4 Marks',
-          level: 'Level 2 (Partial Development)',
+          level: 'Point-Marked (3 / 4 Marks)',
           text: `<p>${ep.q4.feature1_model}</p><p>${ep.q4.feature2_model.split('.')[0]}.</p>`,
           verdict: 'Level 2 (3/4) — Strong first point with facts; add specific historical detail to the second point for 4/4.',
         },
@@ -632,7 +639,7 @@ function buildExamPracticeBlock(rawLesson) {
       workbook_badge: wbBadge,
       question: `Q5. ${ep.q5.question}`,
       prompt: 'Explain two or more developed ways lives changed, showing Level 4 complexity across contrasting social groups or over time.',
-      examiner_tip: 'AQA Paper 1A Q5 Level 4 (target 200–245 words) expects rich specific detail PLUS variation between urban/rural, rich/poor, race, or gender groups.',
+      examiner_tip: 'AQA Paper 1A Q5 rewards EFFECTS ("in what ways affected")—explaining causes alone earns zero credit! Contrast urban/rural, rich/poor, race, or gender groups for Level 4.',
       model: ep.q5.tier_l4,
       scaffolding: [
         'Paragraph 1: Developed change or impact for one major group with exact evidence.',
@@ -678,8 +685,8 @@ function buildExamPracticeBlock(rawLesson) {
       question: `Q6. ${ep.q6.question}`,
       stimulus: ep.q6.bullets || [],
       bullet_points: ep.q6.bullets || [],
-      prompt: 'Strictly address ONLY the two bullet points printed in the question (never introduce a 3rd external factor). Weigh them against each other in your conclusion.',
-      examiner_tip: 'AQA Paper 1A Q6 carries 12 marks and 0 SPaG marks (target 310–375 words): allocate three tight paragraphs—Bullet 1, Bullet 2, and Comparative Verdict.',
+      prompt: 'Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.',
+      examiner_tip: 'AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict.',
       model: ep.q6.tier_l4,
       scaffolding: [
         `Paragraph 1: Explain "${(ep.q6.bullets || ['Bullet 1'])[0]}" with precise dates and outcomes.`,
@@ -697,7 +704,7 @@ function buildExamPracticeBlock(rawLesson) {
         tier_6m: {
           title: '6/12 One-Sided / Partial',
           score: '6 / 12 Marks',
-          level: 'Level 2–3 (Developing Explanation)',
+          level: 'Level 2 Cap / Partial (Max 6/12 If One-Sided)',
           text: `<p>${ep.q6.tier_l2}</p>`,
           verdict: 'Level 2–3 (6/12) — Explains key evidence; substantiate BOTH printed bullets and weigh their link in a decisive conclusion.',
         },

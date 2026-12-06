@@ -2877,7 +2877,7 @@
     "lesson_4_3": [
       {
         "stage": 1,
-        "prose_hash": "3e3d7c238c",
+        "prose_hash": "ccb95858d6",
         "question_hash": "47f31db5b0",
         "passage": [
           {
@@ -2914,7 +2914,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939...",
-        "prose_fp": "591ba52a"
+        "prose_fp": "a1f94c3d"
       },
       {
         "stage": 2,

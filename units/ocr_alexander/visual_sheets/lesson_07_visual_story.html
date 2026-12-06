@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Key Topic 3.1: Pursuits of Darius and Bessus, Parmenio and Murder of Cleitus (330–328 BC) | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,6 +153,128 @@
       flex-shrink: 0; display: flex; align-items: center; justify-content: center;
     }
     .card-visual.light-matte { background: #f8fafc; padding: 3px; }
+    .card-visual.caviglioli-visual { background: #f8fafc; padding: 0; height: 122px; border-bottom: 1px solid #e2e8f0; }
+    .caviglioli-svg { width: 100%; height: 100%; display: block; }
+    .caviglioli-svg g { opacity: 1 !important; }
+    .action-btn.focus-mode-btn {
+      background: #4f46e5; border-color: #818cf8; color: #eef2ff;
+    }
+    .action-btn.focus-mode-btn.is-active {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a;
+    }
+    #focus-nav-bar {
+      display: none; align-items: center; justify-content: space-between; gap: 14px;
+      background: #0f172a; color: #f8fafc; border-radius: 10px; padding: 10px 16px;
+      margin-top: auto; flex-shrink: 0; border: 1.5px solid #334155;
+    }
+    .focus-nav-btn {
+      background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px;
+      padding: 7px 14px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease;
+    }
+    .focus-nav-btn:hover:not(:disabled) { background: #334155; border-color: #94a3b8; }
+    .focus-nav-btn.primary { background: #0284c7; border-color: #38bdf8; color: #ffffff; }
+    .focus-nav-btn.primary:hover:not(:disabled) { background: #0369a1; }
+    .focus-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .focus-dots { display: flex; align-items: center; gap: 8px; }
+    .focus-dot {
+      height: 26px; min-width: 26px; padding: 0 8px; border-radius: 999px;
+      border: 1.5px solid #475569; background: #1e293b; color: #cbd5e1;
+      font-size: 11px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+    }
+    .focus-dot.is-current {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a; transform: scale(1.06);
+    }
+    .focus-bridge-banner {
+      display: none; align-items: center; justify-content: center; gap: 8px;
+      background: #fef3c7; border: 1.5px solid #f59e0b; color: #92400e;
+      border-radius: 999px; padding: 4px 14px; font-size: 12px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.05em; margin: 0 auto 8px; width: fit-content;
+    }
+    body.qs-focus-mode .story-rows {
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      flex: 1; gap: 6px;
+    }
+    body.qs-focus-mode .story-row {
+      display: contents;
+    }
+    body.qs-focus-mode .arrow-col,
+    body.qs-focus-mode .row-turn-connector,
+    body.qs-focus-mode .bottom-strip,
+    body.qs-focus-mode .story-card:not(.focus-current) {
+      display: none !important;
+    }
+    body.qs-focus-mode .story-card.focus-current {
+      width: 760px; max-width: 100%; border-width: 2.5px; border-top-width: 7px;
+      border-radius: 14px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+      cursor: default;
+    }
+    body.qs-focus-mode .story-card.focus-current .card-top { padding: 12px 18px 10px; gap: 6px; }
+    body.qs-focus-mode .story-card.focus-current .step-badge { height: 24px; padding: 0 10px; font-size: 11.5px; }
+    body.qs-focus-mode .story-card.focus-current .step-date { font-size: 12px; padding: 3px 11px; }
+    body.qs-focus-mode .story-card.focus-current .card-speak-btn { width: 28px; height: 28px; font-size: 14px; }
+    body.qs-focus-mode .story-card.focus-current .step-heading { font-size: 21px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual { height: 248px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual.caviglioli-visual { height: 262px; }
+    body.qs-focus-mode .story-card.focus-current .stat-strip { font-size: 13px; padding: 6px 18px; }
+    body.qs-focus-mode .story-card.focus-current .card-body { padding: 16px 20px 18px; }
+    body.qs-focus-mode .story-card.focus-current .story-text { font-size: 17.5px; line-height: 1.5; }
+    body.qs-focus-mode #focus-nav-bar { display: flex; }
+    body.qs-focus-mode .focus-bridge-banner.is-visible { display: inline-flex; }
+    @media print {
+      #focus-nav-bar, .focus-bridge-banner { display: none !important; }
+      body.qs-focus-mode .story-rows { display: flex !important; flex-direction: column !important; align-items: stretch !important; }
+      body.qs-focus-mode .story-row { display: grid !important; }
+      body.qs-focus-mode .arrow-col,
+      body.qs-focus-mode .row-turn-connector,
+      body.qs-focus-mode .bottom-strip,
+      body.qs-focus-mode .story-card { display: flex !important; }
+      body.qs-test-me-active .qs-blank:not(.qs-revealed) {
+        background: #ffffff !important;
+        border: none !important;
+        border-bottom: 1.5px solid #0f172a !important;
+        border-radius: 0 !important;
+        color: #475569 !important;
+        padding: 0 7px !important;
+      }
+      body.qs-test-me-active .caviglioli-svg .svg-recall:not(.qs-revealed) {
+        filter: none !important;
+        opacity: 0.12 !important;
+      }
+    }
+    .action-btn.test-me-btn {
+      background: #065f46; border-color: #10b981; color: #ecfdf5;
+    }
+    .action-btn.test-me-btn.is-active {
+      background: #10b981; border-color: #6ee7b7; color: #052e16;
+    }
+    body.qs-test-me-active .qs-blank {
+      color: #92400e !important;
+      background: #fef3c7 !important;
+      border: 1.5px dashed #d97706 !important;
+      border-radius: 4px;
+      padding: 0 5px !important;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer !important;
+      user-select: none;
+      transition: all 0.16s ease;
+    }
+    body.qs-test-me-active .qs-blank.qs-revealed {
+      color: #065f46 !important;
+      background: #d1fae5 !important;
+      border: 1.5px solid #10b981 !important;
+      letter-spacing: normal;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall {
+      filter: blur(4.2px);
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
+      filter: none;
+      fill: #065f46 !important;
+    }
     .card-visual .bg-blur {
       position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
       object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
@@ -243,24 +366,31 @@
         <div class="eyebrow-row">
           <span class="pill-kt">Key Topic 3.1</span>
           <span class="pill-dates">330–328 BC</span>
-          <span class="eyebrow-brand">1-Page Visual Story Sheet • Tap Any Stage to Listen</span>
+          <span class="eyebrow-brand">1-Page Quick Story • Tap Any Stage to Listen</span>
         </div>
         <h1 class="sheet-title" style="font-size:17.2px;">Pursuits of Darius and Bessus, Parmenio and Murder of Cleitus (330–328 BC)</h1>
       </div>
-      <div class="header-actions no-print">
-        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()">
-          <span id="read-icon">🎙️</span> <span id="read-label">Listen to Story</span>
+      <div class="header-actions no-print" style="flex-shrink:0; gap:6px;">
+        <button type="button" class="action-btn focus-mode-btn" id="btn-focus-mode" onclick="toggleFocusMode()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Zoom into one stage at a time — calm focus view for pupils or whiteboard">
+          <span id="focus-mode-icon">🎬</span> <span id="focus-mode-label">Step-by-Step</span>
+        </button>
+        <button type="button" class="action-btn test-me-btn" id="btn-test-me" onclick="toggleQuickStoryTestMe()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Hide 2 key terms per card with first-letter cues — tap to check your memory">
+          <span id="test-me-icon">🧠</span> <span id="test-me-label">Test Me</span>
+        </button>
+        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          <span id="read-icon">🎙️</span> <span id="read-label">Listen</span>
         </button>
         <button type="button" class="action-btn stop-btn" id="btn-stop-aloud" onclick="stopAllAudio()" title="Stop Narration">
           ⏹️
         </button>
-        <button type="button" class="action-btn" onclick="window.print()">
-          🖨️ Print 1-Page A4
+        <button type="button" class="action-btn" onclick="window.print()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          🖨️ Print A4
         </button>
       </div>
     </header>
 
     <section class="story-rows" aria-label="Three lesson stages and final outcome">
+      <div class="focus-bridge-banner no-print" id="focus-bridge-banner"></div>
       <style>
         .story-row { grid-template-columns: 1fr 90px 1fr; }
         .card-visual { height: 132px; }
@@ -341,12 +471,34 @@
             </div>
             <h2 class="step-heading">Killing of Cleitus at Maracanda</h2>
           </div>
-          <div class="card-visual">
-            <img class="archival-landscape" src="/images/ocr_ancient/alexander_cover_mosaic.jpg" alt="Killing of Cleitus at Maracanda" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>Crossing the Oxus and Capturing Bessus</span>
+          <div class="card-visual caviglioli-visual">
+            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Banquet quarrel escalating to Cleitus' killing at Maracanda">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <rect x="8" y="6" width="304" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+      <text x="160" y="17.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#92400e" letter-spacing="0.6">328 BC • MARACANDA BANQUET QUARREL</text>
+      <g>
+            <rect x="10" y="28" width="84" height="74" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <circle cx="52" cy="44" r="9.5" fill="#0f172a"/>
+            <text x="52" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">1</text>
+            <text class="" x="52" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Dionysus Snub</text>
+            <text class="" x="52" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Sacrifices to</text>
+            <text x="52" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Dioscuri instead</text>
+          </g><path d="M 97 64 H 113 M 108 59 L 114 64 L 108 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
+            <rect x="118" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+            <circle cx="160" cy="44" r="9.5" fill="#334155"/>
+            <text x="160" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">2</text>
+            <text class="" x="160" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Court Flattery</text>
+            <text class="svg-recall" x="160" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Mock Philip II</text>
+            <text x="160" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">&amp; slain troops</text>
+          </g><path d="M 205 64 H 221 M 216 59 L 222 64 L 216 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
+            <rect x="226" y="28" width="84" height="74" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+            <circle cx="268" cy="44" r="9.5" fill="#1e3a8a"/>
+            <text x="268" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">3</text>
+            <text class="svg-recall" x="268" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Granicus Taunt</text>
+            <text class="" x="268" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Cleitus raises</text>
+            <text x="268" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">saving right arm</text>
+          </g>
+    </svg>
           </div>
           <div class="card-body">
             <p class="story-text">At Maracanda, after omitting Dionysus for the Dioscuri, flatterers belittled Philip II and mocked ambushed Macedonians until drunken Cleitus raised the right arm that saved Alexander at Granicus.</p>
@@ -367,12 +519,25 @@
             </div>
             <h2 class="step-heading">Killing Cleitus &amp; Three-Day Grief</h2>
           </div>
-          <div class="card-visual">
-            <img class="archival-landscape" src="/images/ocr_ancient/alex_ai_khanoum_bactria.jpg" alt="Killing Cleitus &amp; Three-Day Grief" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>Flattery and Resentment at Maracanda</span>
+          <div class="card-visual caviglioli-visual">
+            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three days of fasting grief after killing Cleitus">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <g transform="translate(60, 56)">
+        <circle r="34" fill="#ffffff" stroke="#e2e8f0" stroke-width="10"/>
+        <circle r="34" fill="none" stroke="#dc2626" stroke-width="10" stroke-dasharray="160.2 213.6" stroke-linecap="round" transform="rotate(-90)"/>
+        <text class="svg-recall" x="0" y="2" text-anchor="middle" font-family="Inter,sans-serif" font-size="13.5" font-weight="900" fill="#0f172a">3 DAYS</text>
+        <text x="0" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="7.4" font-weight="800" fill="#dc2626">FASTING</text>
+      </g>
+      <rect x="116" y="10" width="194" height="39" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+      <text x="125" y="24" font-family="Inter,sans-serif" font-size="8.4" font-weight="900" fill="#b91c1c">SPEAR MURDER (328 BC)</text>
+      <text x="125" y="38" font-family="Inter,sans-serif" font-size="8.6" font-weight="700" fill="#334155">Kills Cleitus quoting Euripides</text>
+
+      <path d="M 213 51 V 61 M 208 57 L 213 62 L 218 57" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="116" y="64" width="194" height="39" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+      <text x="125" y="78" font-family="Inter,sans-serif" font-size="8.4" font-weight="900" fill="#15803d">ANAXARCHUS' PLEA</text>
+      <text x="125" y="92" font-family="Inter,sans-serif" font-size="8.6" font-weight="700" fill="#0f172a">Claims kings stand above the law</text>
+    </svg>
           </div>
           <div class="card-body">
             <p class="story-text">When Cleitus returned reciting Euripides, the murder of Cleitus with a guard’s spear plunged Alexander into three days of suicidal fasting (Plutarch 50–51; Arrian 4.8–9) until Anaxarchus placed kings above law.</p>
@@ -380,6 +545,14 @@
         </article>
       </div>
     </section>
+
+    <nav id="focus-nav-bar" class="no-print" aria-label="Step-by-Step stage navigation">
+      <button type="button" class="focus-nav-btn" id="focus-btn-prev" onclick="stepFocusStage(-1)">← Previous</button>
+      <div class="focus-dots" id="focus-dots">
+        <button type="button" class="focus-dot is-current" data-focus-idx="0" onclick="setFocusStage(0)">1</button><button type="button" class="focus-dot" data-focus-idx="1" onclick="setFocusStage(1)">2</button><button type="button" class="focus-dot" data-focus-idx="2" onclick="setFocusStage(2)">3</button><button type="button" class="focus-dot" data-focus-idx="3" onclick="setFocusStage(3)">⚡</button>
+      </div>
+      <button type="button" class="focus-nav-btn primary" id="focus-btn-next" onclick="stepFocusStage(1)">Next Stage →</button>
+    </nav>
 
     <section class="bottom-strip">
       <div class="takeaway-box" id="takeaway-box" onclick="jumpToStage(4)">
@@ -423,16 +596,17 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/ocr_alexander/l07_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/ocr_alexander/l07_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ocr_alexander/l07_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
-      { src: '/audio/visual_sheets/ocr_alexander/l07_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ocr_alexander/l07_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ocr_alexander/l07_s1.mp3', text: "The pursuits of Darius and Bessus saw Alexander bury murdered Darius royally before crossing the Hindu Kush and Oxus to execute Bessus.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ocr_alexander/l07_s2.mp3', text: "Alexander’s relationships with companions darkened when he executed Philotas for treason and assassinated elderly Parmenio without trial.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ocr_alexander/l07_s3.mp3', text: "At Maracanda Cleitus furiously defended Philip’s generation against flatterers and reminded Alexander who saved him at the Granicus.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
+      { src: '/audio/visual_sheets/ocr_alexander/l07_s4.mp3', text: "After the drunken murder of Cleitus with a guard’s spear, Alexander wept fasting for three days until Anaxarchus flattered him above the law.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ocr_alexander/l07_takeaway.mp3', text: "During the pursuits of Darius and Bessus across Iran and Bactria (330–329 BC), Alexander’s relationships with companions fractured violently—first executing Philotas and assassinating veteran Parmenio at Ecbatana, then culminating in the drunken murder of Cleitus at Maracanda in 328 BC (Plutarch 50–51; Arrian 4.8–9).", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -475,6 +649,9 @@
       clearVisualHighlights();
       const step = AUDIO_STEPS[idx];
       if (!step) return;
+      if (qsFocusMode && idx < FOCUS_COUNT) {
+        setFocusStage(idx);
+      }
       const cardEl = document.getElementById(step.cardId);
       const cardBtns = document.querySelectorAll('.card-speak-btn');
       if (idx < cardBtns.length) cardBtns[idx].classList.add('playing');
@@ -491,29 +668,64 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      const isLocalHost =
+        typeof location !== 'undefined' &&
+        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src =
+        !isLocalHost && String(step.src || '').startsWith('/audio/')
+          ? 'https://media.historyrevisionhub.co.uk' + step.src
+          : step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -521,7 +733,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -529,22 +742,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();
@@ -552,6 +769,20 @@
     }
 
     window.addEventListener('keydown', (e) => {
+      if (qsFocusMode) {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepFocusStage(1);
+          return;
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepFocusStage(-1);
+          return;
+        } else if (e.key === 'Escape') {
+          toggleFocusMode(false);
+          return;
+        }
+      }
       if (mode === 'idle') return;
       if (e.key === ' ') {
         e.preventDefault();
@@ -564,6 +795,144 @@
         playStepAt(Math.max(0, currentStepIdx - 1), true);
       }
     });
+
+    const FOCUS_BRIDGES = ["Rising Tension","Turning Point","Decisive Outcome"];
+    const FOCUS_COUNT = 4;
+    let qsFocusMode = false;
+    let qsFocusIdx = 0;
+
+    function setFocusStage(idx) {
+      qsFocusIdx = Math.max(0, Math.min(FOCUS_COUNT - 1, idx));
+      document.querySelectorAll('.story-card').forEach((card, i) => {
+        card.classList.toggle('focus-current', i === qsFocusIdx);
+      });
+      document.querySelectorAll('.focus-dot').forEach((dot, i) => {
+        dot.classList.toggle('is-current', i === qsFocusIdx);
+      });
+      const prevBtn = document.getElementById('focus-btn-prev');
+      const nextBtn = document.getElementById('focus-btn-next');
+      if (prevBtn) prevBtn.disabled = qsFocusIdx === 0;
+      if (nextBtn) {
+        nextBtn.disabled = qsFocusIdx >= FOCUS_COUNT - 1;
+        nextBtn.textContent = qsFocusIdx >= FOCUS_COUNT - 1 ? 'Story Complete ✓' : 'Next Stage →';
+      }
+      const banner = document.getElementById('focus-bridge-banner');
+      if (banner) {
+        if (qsFocusIdx > 0 && FOCUS_BRIDGES[qsFocusIdx - 1]) {
+          banner.textContent = '↳ Because of previous stage: ' + FOCUS_BRIDGES[qsFocusIdx - 1];
+          banner.classList.add('is-visible');
+        } else {
+          banner.classList.remove('is-visible');
+        }
+      }
+    }
+
+    function stepFocusStage(delta) {
+      const next = Math.max(0, Math.min(FOCUS_COUNT - 1, qsFocusIdx + delta));
+      setFocusStage(next);
+      if (mode === 'playing') {
+        playStepAt(next, true);
+      }
+    }
+
+    function toggleFocusMode(forceState) {
+      qsFocusMode = typeof forceState === 'boolean' ? forceState : !qsFocusMode;
+      document.body.classList.toggle('qs-focus-mode', qsFocusMode);
+      const btn = document.getElementById('btn-focus-mode');
+      const lbl = document.getElementById('focus-mode-label');
+      if (btn) btn.classList.toggle('is-active', qsFocusMode);
+      if (lbl) lbl.textContent = qsFocusMode ? 'Show All 6' : 'Step-by-Step';
+      if (qsFocusMode) {
+        setFocusStage(Math.min(currentStepIdx, FOCUS_COUNT - 1));
+      }
+    }
+    window.toggleFocusMode = toggleFocusMode;
+    window.setFocusStage = setFocusStage;
+    window.stepFocusStage = stepFocusStage;
+
+    let qsTestMeActive = false;
+    function makeFirstLetterCue(str) {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+      const words = String(str || '').trim().split(/\s+/).filter(Boolean);
+      return words
+        .map((w) => {
+          const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+          if (!m) return w;
+          const [, pre, core, post] = m;
+          if (KEEP.has(core.toLowerCase()) || core.length <= 2 && !/^\d+$/.test(core)) return w;
+          if (/^\d/.test(core)) {
+            const pct = core.endsWith('%') ? '%' : '';
+            if (core.length === 1) return pre + '?' + post;
+            return pre + core[0] + '••' + pct + post;
+          }
+          return pre + core[0] + '•••' + post;
+        })
+        .join(' ');
+    }
+    function setQuickStoryTestMe(enabled) {
+      qsTestMeActive = Boolean(enabled);
+      document.body.classList.toggle('qs-test-me-active', qsTestMeActive);
+      const btn = document.getElementById('btn-test-me');
+      const lbl = document.getElementById('test-me-label');
+      const ico = document.getElementById('test-me-icon');
+      if (btn) btn.classList.toggle('is-active', qsTestMeActive);
+      if (lbl) lbl.textContent = qsTestMeActive ? 'Show All' : 'Test Me';
+      if (ico) ico.textContent = qsTestMeActive ? '👁️' : '🧠';
+
+      document.querySelectorAll('.story-card').forEach((card) => {
+        const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
+        const maskedAnswers = [];
+        terms.forEach((el, idx) => {
+          if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
+          if (qsTestMeActive && idx < 2) {
+            el.classList.add('qs-blank');
+            el.classList.remove('qs-revealed');
+            el.textContent = makeFirstLetterCue(el.dataset.qsOrig);
+            const cleanAns = el.dataset.qsOrig.replace(/[^A-Za-z0-9\s]/g, '').trim().toLowerCase();
+            if (cleanAns.length >= 4) maskedAnswers.push(cleanAns);
+          } else {
+            el.classList.remove('qs-blank', 'qs-revealed');
+            el.textContent = el.dataset.qsOrig;
+          }
+        });
+        // Auto-prevent SVG giveaways: if any visible SVG text repeats a masked prose answer, blur it too
+        card.querySelectorAll('.caviglioli-svg text').forEach((tEl) => {
+          if (qsTestMeActive && maskedAnswers.length > 0 && !tEl.classList.contains('svg-recall')) {
+            const txt = String(tEl.textContent || '').replace(/[^A-Za-z0-9\s]/g, '').toLowerCase();
+            if (maskedAnswers.some((ans) => txt.includes(ans))) {
+              tEl.classList.add('svg-recall', 'svg-auto-recall');
+            }
+          } else if (!qsTestMeActive && tEl.classList.contains('svg-auto-recall')) {
+            tEl.classList.remove('svg-recall', 'svg-auto-recall', 'qs-revealed');
+          }
+        });
+      });
+      if (!qsTestMeActive) {
+        document.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
+      }
+    }
+    function toggleQuickStoryTestMe() {
+      setQuickStoryTestMe(!qsTestMeActive);
+    }
+    window.setQuickStoryTestMe = setQuickStoryTestMe;
+
+    document.addEventListener('click', (ev) => {
+      if (!qsTestMeActive) return;
+      const blank = ev.target.closest('.qs-blank');
+      if (blank) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        const nowRevealed = blank.classList.toggle('qs-revealed');
+        blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeFirstLetterCue(blank.dataset.qsOrig);
+        return;
+      }
+      const svgRec = ev.target.closest('.svg-recall');
+      if (svgRec) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        svgRec.classList.toggle('qs-revealed');
+      }
+    }, true);
 
     window.addEventListener('beforeunload', stopAllAudio);
   </script>

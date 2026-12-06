@@ -9,7 +9,7 @@
  *  - Q01: How useful is Source A to a historian studying...? (8m — AO3 Content + Provenance + Own Knowledge)
  *  - Q02: Explain the significance of [X] in the development of medicine in Britain. (8m — AO1/AO2 Short + Long-term)
  *  - Q03: Explain two ways in which [X] and [Y] were similar / different. (8m — AO1/AO2 Wider Context)
- *  - Q04: Has [Named Factor] been the main factor in...? (16m + 4 SPaG = 20m — Named + 2+ other AQA factors across 3+ eras)
+ *  - Q04: Has [Named Factor] been the main factor in...? (16m + 4 SPaG = 20m — Named + 2+ other AQA factors across 2+ eras)
  *
  * Mandatory Non-Endorsement Notice printed on EVERY cover, page footer, and mark scheme:
  *   "Independent Practice Paper • Not endorsed by AQA"
@@ -112,9 +112,9 @@ const MOCK_PAPERS = [
     },
     q3: {
       tag: 'Part 1.4 vs Part 2.2: Black Death (1348) vs Great Plague (1665)',
-      stem: 'Explain two ways in which responses to the Black Death (1348–1350) and the Great Plague of London (1665) were different.',
+      stem: 'Compare responses to the Black Death (1348–1350) and the Great Plague of London (1665). In what ways were they similar?',
       model:
-        '<p>One major difference between responses to the 1348 Black Death and the 1665 Great Plague of London lay in the <strong>scale and strictness of local government enforcement</strong>. In 1348–1350, England had no permanent local sanitary bureaucracy: while ports attempted early forty-day ship quarantine and King Edward III issued a 1349 writ ordering London’s Mayor to clear street filth, enforcement remained patchy and collapsed quickly once mortality eased. By contrast, in the far more organised civic context of seventeenth-century London, the <strong>Lord Mayor’s Orders (1665)</strong> imposed systematic municipal control. Parishes employed elderly female "searchers" to inspect corpses and compile weekly printed <em>Bills of Mortality</em>, nailed infected houses shut for forty days under armed watchmen with foot-tall red crosses on doors, banned theatres, fairs, and daytime funerals, and ordered daily street sweeping—even if culling 40,000 dogs and 200,000 cats unwittingly aided plague rats.</p><p>A second clear difference lay in the <strong>balance between extreme religious penance and organised civic medicine</strong>. In deeply Catholic medieval Britain (1348–49), terrified populations responded prominently through public supernatural penance, including bands of self-whipping <em>flagellants</em> marching between towns, barefoot relic processions, and tall votive candles. By 1665—following the Reformation, Gutenberg’s printing press, and the rise of London apothecaries—public flagellants had vanished; instead, civic authorities hired dedicated <strong>plague doctors</strong> wearing waxed leather coats and herb-stuffed beak masks, citizens read printed broadsides and bought commercial tobacco or quack remedies, and Samuel Pepys recorded rational parish mortality tables—even though the true microbial cause remained unknown until 1894.</p>',
+        '<p>One striking similarity between responses to the 1348 Black Death and the 1665 Great Plague of London lay in the <strong>shared belief in miasma and supernatural punishment as causes</strong>. Without knowledge of <em>Yersinia pestis</em> bacteria or flea vectors, people in both 1348 and 1665 explained catastrophic mortality as God’s judgement on human sin alongside toxic, bad-smelling air (<strong>miasma</strong>). Consequently, communities in both centuries attended fast days and church prayers while trying to purify corrupted air through bonfires, fragrant herbs, nosegays, and carrying sweet-smelling posies—failing completely in both eras to stop rat-borne transmission.</p><p>A second fundamental similarity lay in <strong>quarantine and civic street-clearing regulations</strong>. During 1348–50, port towns enforced quarantine delays while King Edward III ordered London’s Mayor to remove street dung and offal. By 1665, London’s Lord Mayor enforced tougher forty-day household lock-ups with watchmen and street sweeping, yet both periods still relied on isolating victims rather than medical cures—turning fear into panic as sufferers in both epidemics died rapidly without effective treatment.</p>',
     },
     q4: {
       tag: 'AQA 7-Factor Synoptic Essay: War',
@@ -128,7 +128,7 @@ const MOCK_PAPERS = [
     paperId: 'aqa_health_people_mock_2_paper',
     msId: 'aqa_health_people_mock_2_markscheme',
     seriesLabel: 'Hub Summative Mock Paper 2',
-    subtitle: 'Industrial Slums & Cholera (1852), Joseph Lister (1865), 1848 vs 1875 Health Acts & Science & Technology',
+    subtitle: 'Industrial Slums & Cholera (1852), Joseph Lister (1865), Medieval vs 19th-C Public Health & Science',
     sourceA: {
       label: 'Source A',
       title: '“A Court for King Cholera” — Punch Magazine Engraving (John Leech, 25 September 1852)',
@@ -150,10 +150,10 @@ const MOCK_PAPERS = [
         '<p>Joseph Lister’s work was a decisive turning point in British surgery because it conquered post-operative wound infection—transforming James Simpson’s painless operations from a deadly hazard into life-saving medical care. In the short term, Lister solved the tragic paradox of the 1850s–1860s "Black Period of Surgery." Although chloroform (1847) ended surgical agony, deeper operations performed with unwashed hands and blood-stiffened coats caused hospital gangrene deaths to soar. Reading Louis Pasteur’s 1861 Germ Theory in Glasgow, Lister realised airborne microbes rotted wounds just as they soured beer. Testing sewage-clearing <strong>carbolic acid</strong> on eleven-year-old Jamie Greenlees’s crushed leg in August 1865, and introducing carbolic hand-washing, sterile catgut ligatures, and a brass carbolic mist spray, Lister slashed amputation mortality at Glasgow Royal Infirmary from 46% to 15% by 1867. Even so, his immediate adoption was slowed across the 1870s by fierce British opposition: carbolic mist burned and cracked surgeons’ hands, stung eyes, and relied on Germ Theory many senior doctors still doubted.</p><p>In the longer term, however, Lister’s antiseptic principle revolutionised operating rooms permanently. Once Robert Koch confirmed specific wound-sepsis bacteria in 1878, opposition crumbled and Lister’s chemical sprays evolved into germ-free <strong>aseptic operating theatres</strong> by 1900—combining Ernst von Bergmann’s steam autoclaves (1886), white-tiled washable rooms, boiled gowns, masks, and William Halsted’s rubber gloves (1889). By conquering infection alongside pain, Lister unlocked safe twentieth-century abdominal, chest, heart-transplant, and keyhole surgery.</p>',
     },
     q3: {
-      tag: 'Part 3.3 vs Part 3.4: 1848 Public Health Act vs 1875 Public Health Act',
-      stem: 'Explain two ways in which the 1848 Public Health Act and the 1875 Public Health Act were different.',
+      tag: 'Part 1.3 vs Part 3.3: Medieval Public Health vs Industrial Public Health (pre-1875)',
+      stem: 'Compare public health in medieval towns and early nineteenth-century industrial towns before 1875. In what ways were they similar?',
       model:
-        '<p>One decisive difference between the 1848 and 1875 Public Health Acts lay in <strong>voluntary permission versus strict legal compulsion</strong>. Passed hurriedly during the 1848 cholera panic in the political context of Victorian <em>laissez-faire</em>, the 1848 Public Health Act allowed local towns to set up Local Boards of Health and raise rates—yet left action strictly <em>voluntary</em> unless death rates exceeded 23 per 1,000. As a result, rate-hating councillors and slum landlords (the "Dirty Party") simply ignored reform, forcing Parliament to sack Edwin Chadwick and abolish the Central Board of Health in 1854. By contrast, following the 1858 Great Stink and Joseph Bazalgette’s London sewer triumph, Prime Minister Benjamin Disraeli’s <strong>1875 Public Health Act</strong> used the binding legal word <em>"shall"</em>: every town council across Britain was legally forced to supply clean piped water, underground sewers, street lighting, rubbish collection, public toilets, and a paid Medical Officer of Health.</p><p>A second fundamental difference lay in the <strong>scientific and democratic context</strong> underpinning each law. In 1848, only wealthy property-owners could vote and even Chadwick still blamed bad smells (miasma), letting opponents dismiss clean-water spending as expensive "nanny-state" interference. By 1875, two revolutions had transformed Britain: Louis Pasteur’s <strong>1861 Germ Theory</strong> had proved sewage-fouled water carried lethal microbes, and the <strong>1867 Reform Act</strong> had granted the vote to over one million urban working-class men—forcing Conservative and Liberal parties to compete for working-class votes by delivering compulsory sanitary reform, backed by the 1875 Artisans’ Dwellings and Food and Drugs Acts.</p>',
+        '<p>One major similarity between medieval towns and industrial British cities before 1875 lay in the <strong>combination of severe overcrowding, open sewage, and contaminated drinking water</strong>. Inside walled medieval cities like London and York, citizens dumped household slop and butchers’ offal beside shallow wells and polluted streams. Nearly five centuries later, industrial boomtowns like Manchester and Soho packed rural migrants into damp back-to-back tenements where thirty houses shared one overflowing privy next to communal water pumps—leaving labourers’ life expectancy around seventeen years and fuelling lethal cholera outbreaks in 1831–54.</p><p>A second clear similarity lay in <strong>government hesitation and misplaced trust in miasma before scientific consensus</strong>. Medieval town councils issued temporary ordinances such as the 1388 Statute of Cambridge that crumbled without local tax enforcement, just as early Victorian MPs clung to <em>laissez-faire</em> and kept the 1848 Public Health Act voluntary—sacking Edwin Chadwick in 1854. Because neither medieval aldermen nor Chadwick before Pasteur’s 1861 Germ Theory understood waterborne microbes, effective compulsory sanitation was repeatedly delayed in both eras.</p>',
     },
     q4: {
       tag: 'AQA 7-Factor Synoptic Essay: Science & Technology',
@@ -457,7 +457,7 @@ function buildMockQuestionBookletHtml(mock) {
       <div>&#9633; <strong>Q01 (8m):</strong> Did I evaluate Content, Provenance (strictly at its exact date), and Own Knowledge for Source A—without lazily dismissing cartoons?</div>
       <div>&#9633; <strong>Q02 (8m):</strong> Did I explain BOTH short-term impact at the time AND long-term significance across later centuries?</div>
       <div>&#9633; <strong>Q03 (8m):</strong> Did I develop two explicit comparisons grounded in the wider historical context of both periods?</div>
-      <div>&#9633; <strong>Q04 (16m + 4 SPaG):</strong> Did I weigh the named factor against 2+ other AQA factors across 3+ eras, link how factors interacted, reach a sustained verdict, and spell terms (<em>Galen, Vesalius, vaccination, anaesthesia, carbolic, laissez-faire, penicillin, Beveridge</em>) accurately?</div>
+      <div>&#9633; <strong>Q04 (16m + 4 SPaG):</strong> Did I weigh the named factor against 2+ other AQA factors across 2+ eras, link how factors interacted, reach a sustained verdict, and spell terms (<em>Galen, Vesalius, vaccination, anaesthesia, carbolic, laissez-faire, penicillin, Beveridge</em>) accurately?</div>
     </div>`,
     false,
   )}
@@ -502,28 +502,28 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="card">
     <div class="q-head"><span class="q-title">Question 01 &bull; Source A Utility (${esc(mock.sourceA.title)})</span><span class="marks">8 Marks (AO3)</span></div>
     <div class="stem">${esc(mock.q1.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Simple evaluation of content or provenance. <strong>Level 3 (5–6m):</strong> Developed evaluation combining content, provenance, and contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex evaluation of content, exact-date provenance (nature/origin/purpose), and contextual knowledge reaching a reasoned utility judgement (~230–275w).</div>
+    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic surface description or simple assertion. <strong>Level 2 (3–4m):</strong> Simple evaluation of content or provenance. <strong>Level 3 (5–6m):</strong> Developed evaluation combining content, provenance, and contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex evaluation of content, exact-date provenance (nature/origin/purpose), and contextual knowledge reaching a reasoned utility judgement (~230–275w).</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q1.model}</div>
   </div>
 
   <div class="card">
     <div class="q-head"><span class="q-title">Question 02 &bull; Explain Significance (${esc(mock.q2.tag)})</span><span class="marks">8 Marks (AO1/AO2)</span></div>
     <div class="stem">${esc(mock.q2.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Simple explanation of one aspect of significance. <strong>Level 3 (5–6m):</strong> Developed explanation covering two+ aspects of significance with specific evidence. <strong>Level 4 (7–8m):</strong> Complex explanation analysing how significance changed over time (short-term impact/limits AND long-term legacy across centuries, ~240–280w).</div>
+    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic biographical recall without analysing significance. <strong>Level 2 (3–4m):</strong> Simple explanation of one aspect of significance. <strong>Level 3 (5–6m):</strong> Developed explanation covering two+ aspects of significance with specific evidence. <strong>Level 4 (7–8m):</strong> Complex explanation analysing how significance changed over time (short-term impact/limits AND long-term legacy across centuries, ~240–280w).</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q2.model}</div>
   </div>
 
   <div class="card">
     <div class="q-head"><span class="q-title">Question 03 &bull; Compare Two Periods (${esc(mock.q3.tag)})</span><span class="marks">8 Marks (AO1/AO2)</span></div>
     <div class="stem">${esc(mock.q3.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Simple comparison identifying one similarity/difference. <strong>Level 3 (5–6m):</strong> Developed explanation of two explicit comparisons with factual detail. <strong>Level 4 (7–8m):</strong> Complex explanation of two thematic comparisons anchored in the broader historical context of both eras (~230–270w).</div>
+    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of one surface similarity/difference. <strong>Level 2 (3–4m):</strong> Simple comparison identifying one similarity/difference. <strong>Level 3 (5–6m):</strong> Developed explanation of two explicit comparisons with factual detail. <strong>Level 4 (7–8m):</strong> Complex explanation of two thematic comparisons anchored in the broader historical context of both eras (~230–270w).</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q3.model}</div>
   </div>
 
   <div class="card">
     <div class="q-head"><span class="q-title">Question 04 &bull; 7-Factor Evaluation Essay (${esc(mock.q4.tag)})</span><span class="marks">16 Marks + 4 SPaG</span></div>
     <div class="stem">${esc(mock.q4.stem)}</div>
-    <div class="ladder"><strong>Level 2 (5–8m):</strong> Explains named factor clearly. <strong>Level 3 (9–12m):</strong> Developed evaluation of named factor plus 1–2 other AQA factors across eras. <strong>Level 4 (13–16m):</strong> Complex evaluation of named factor + 2+ other AQA factors across 3+ eras, explicit interaction links between factors, and a sustained overall judgement (~460–560w).<br><strong>SPaG (0–4 Marks):</strong> Threshold (1m): reasonable accuracy; Intermediate (2–3m): considerable accuracy; <strong>High Performance (4m): consistent spelling, punctuation, grammar, and precise medical terminology throughout.</strong></div>
+    <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple, general narrative on medical progress. <strong>Level 2 (5–8m):</strong> Explains named factor clearly. <strong>Level 3 (9–12m):</strong> Developed evaluation of named factor plus alternative AQA factor(s) across eras. <strong>Level 4 (13–16m):</strong> Complex evaluation of named factor + alternative AQA factor(s) across 2+ chronological eras, explicit interaction links between factors, and a sustained overall judgement (~460–560w).<br><strong>SPaG (0–4 Marks):</strong> Threshold (1m): reasonable accuracy; Intermediate (2–3m): considerable accuracy; <strong>High Performance (4m): consistent spelling, punctuation, grammar, and precise medical terminology throughout.</strong></div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div>${mock.q4.model}</div>
   </div>
 

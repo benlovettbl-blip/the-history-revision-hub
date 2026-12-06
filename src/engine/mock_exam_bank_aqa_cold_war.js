@@ -47,7 +47,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_2": [
@@ -89,7 +90,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_3": [
@@ -114,7 +116,7 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "score": "5 / 20 Marks",
             "level": "Level 1 (General Statements + 1 SPaG)",
             "text": "<p>I agree because the Truman Doctrine promised money and weapons to stop communism in Greece and Turkey. However, Stalin hated the Marshall Plan as dollar imperialism and started Cominform and Comecon.</p>",
-            "verdict": "Level 1 — Simple points; develop the named factor and 2+ other factors with precise 1945–72 dates and links."
+            "verdict": "Level 1 — Simple points; develop the named factor and alternative factor(s) in depth with precise 1945–72 dates and links."
           },
           "tier_12m": {
             "title": "13/20 Balanced Multi-Factor",
@@ -133,7 +135,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
     "lesson_4": [
@@ -175,7 +178,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_5": [
@@ -217,7 +221,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_6": [
@@ -242,7 +247,7 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "score": "5 / 20 Marks",
             "level": "Level 1 (General Statements + 1 SPaG)",
             "text": "<p>I agree partly because Diem cancelled the 1956 elections and hurt Buddhist peasants, causing the Vietcong. However, France lost at Dien Bien Phu in 1954 and Eisenhower and Kennedy believed in the Domino Theory.</p>",
-            "verdict": "Level 1 — Simple points; develop the named factor and 2+ other factors with precise 1945–72 dates and links."
+            "verdict": "Level 1 — Simple points; develop the named factor and alternative factor(s) in depth with precise 1945–72 dates and links."
           },
           "tier_12m": {
             "title": "13/20 Balanced Multi-Factor",
@@ -261,7 +266,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
     "lesson_7": [
@@ -303,7 +309,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_8": [
@@ -345,7 +352,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_9": [
@@ -370,7 +378,7 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "score": "5 / 20 Marks",
             "level": "Level 1 (General Statements + 1 SPaG)",
             "text": "<p>I agree mostly because 2.7 million East Germans left through Berlin by 1961, including doctors and engineers. However, Khrushchev also wanted to look tough at Vienna against Kennedy and keep West Berlin from embarrassing communism.</p>",
-            "verdict": "Level 1 — Simple points; develop the named factor and 2+ other factors with precise 1945–72 dates and links."
+            "verdict": "Level 1 — Simple points; develop the named factor and alternative factor(s) in depth with precise 1945–72 dates and links."
           },
           "tier_12m": {
             "title": "13/20 Balanced Multi-Factor",
@@ -389,7 +397,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
     "lesson_10": [
@@ -431,7 +440,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
     "lesson_11": [
@@ -456,7 +466,7 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "score": "5 / 20 Marks",
             "level": "Level 1 (General Statements + 1 SPaG)",
             "text": "<p>It damaged the USSR because Romania and China condemned Brezhnev and Western communists split from Moscow. However, it stopped democracy spreading in Eastern Europe and kept Czechoslovakia in the Warsaw Pact.</p>",
-            "verdict": "Level 1 — Simple points; develop the named factor and 2+ other factors with precise 1945–72 dates and links."
+            "verdict": "Level 1 — Simple points; develop the named factor and alternative factor(s) in depth with precise 1945–72 dates and links."
           },
           "tier_12m": {
             "title": "13/20 Balanced Multi-Factor",
@@ -475,7 +485,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
     "lesson_12": [
@@ -517,7 +528,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ]
   }

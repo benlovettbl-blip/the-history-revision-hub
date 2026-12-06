@@ -1,0 +1,55 @@
+{
+  "completedAt": "2026-12-06T00:39:24.173Z",
+  "batchDurationSeconds": 2041,
+  "completedCount": 4,
+  "skippedCount": 20,
+  "failedCount": 0,
+  "totalSearches": 139,
+  "estimatedTotalCostUsd": {
+    "lowUsd": 6.19,
+    "highUsd": 8.58
+  },
+  "failedUnits": [],
+  "units": [
+    {
+      "unitId": "aqa_health_people",
+      "words": 4067,
+      "durationSeconds": 487,
+      "searches": 33,
+      "estimatedCostUsd": {
+        "lowUsd": 1.5,
+        "highUsd": 2.09
+      }
+    },
+    {
+      "unitId": "aqa_elizabethan_england",
+      "words": 5217,
+      "durationSeconds": 518,
+      "searches": 39,
+      "estimatedCostUsd": {
+        "lowUsd": 1.7,
+        "highUsd": 2.36
+      }
+    },
+    {
+      "unitId": "aqa_america_opportunity",
+      "words": 4351,
+      "durationSeconds": 486,
+      "searches": 32,
+      "estimatedCostUsd": {
+        "lowUsd": 1.41,
+        "highUsd": 1.93
+      }
+    },
+    {
+      "unitId": "aqa_norman_england",
+      "words": 4482,
+      "durationSeconds": 550,
+      "searches": 35,
+      "estimatedCostUsd": {
+        "lowUsd": 1.58,
+        "highUsd": 2.2
+      }
+    }
+  ]
+}

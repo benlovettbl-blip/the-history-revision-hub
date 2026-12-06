@@ -3,7 +3,7 @@
  * Unseen Additional Practice Question Bank across Lessons 1–12.
  *
  * Strictly calibrated to:
- *  - Paper 2 Booklet B British Depth Tariffs: Q4(a) 4m, Q4(b) 12m, Q4(c) 16m (0 SPaG)
+ *  - Paper 2 Booklet B British Depth Tariffs (2025+): Q1(a)/(b) 2×2m, Q2 12m, Q3/Q4 16m (0 SPaG; 2024 3-Aspects Rule)
  *  - Zero question duplication with data/henry_viii_ministers.json or Printed Pupil Workbooks
  *  - Full 3-level model_tiers across extended essays
  */
@@ -13,7 +13,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_1_extra_q4a",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "4-Mark Two Features",
@@ -48,7 +48,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_2_extra_q4b",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "12-Mark Explain Why",
@@ -70,9 +70,9 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B3 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, demanding the Amicable Grant without Parliamentary approval provoked fierce constitutional anger across the propertied classes. Demanding up to one-sixth of lay goods and one-third of clerical wealth within just ten weeks looked illegal when taxpayers were still owed £260,000 from Wolsey’s unreturned 1522 forced loans. Second, acute hardship in East Anglia’s cloth industry turned refusal into open protest when Suffolk clothiers warned they would have to lay off spinners and weavers, prompting 4,000 unarmed workers to gather at Lavenham.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -93,7 +93,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_3_extra_q4c",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "16-Mark Evaluative Essay",
@@ -115,11 +115,11 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B3 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>On one hand, October 1518’s Treaty of London delivered concrete diplomatic and financial gains at minimal cost. Hijacking Pope Leo X’s crusade truce, Wolsey brought twenty European states to sign bilateral collective-security pacts in London, returned loss-making Tournai to France for 600,000 crowns, and betrothed Princess Mary to the Dauphin. On the other hand, June 1520’s Field of the Cloth of Gold successfully projected English Renaissance magnificence to 6,000 onlookers near Calais, yet cost £15,000 and produced zero diplomatic treaty because Henry met Charles V privately before and after.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Accurate knowledge on two aspects; under 2024+ mark schemes fewer than 3 aspects caps essays at 11/16 (Level 3) with zero Level 4 access."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -138,7 +138,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_4_extra_q4a",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "4-Mark Two Features",
@@ -173,7 +173,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_5_extra_q4a",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "4-Mark Two Features",
@@ -208,7 +208,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_6_extra_q4b",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "12-Mark Explain Why",
@@ -230,9 +230,9 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B3 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, giving birth to Prince Edward at Hampton Court on 12 October 1537 fulfilled Henry’s twenty-eight-year quest for a male heir. Because both Catherine of Aragon and Anne Boleyn were already dead when Henry married Jane on 30 May 1536, nobody in England or Catholic Europe could question Prince Edward’s legitimacy. Second, Jane calmed bitter court divisions under her motto ‘Bound to obey and serve’ and gently persuaded Henry to welcome reconciled twenty-year-old Lady Mary back to court.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -253,7 +253,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_7_extra_q4c",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "16-Mark Evaluative Essay",
@@ -275,11 +275,11 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B3 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>On one hand, reshaping the unwieldy 50-man Royal Council into a compact ~20-member Privy Council transformed daily central executive government. Staffed by professional lay administrators and lawyers rather than honorary prelates, and equipped by 1540 with its own clerk and formal minute book, the Privy Council proved so effective that Henry never needed another single Chief Minister after executing Cromwell. On the other hand, Cromwell’s management of seven sessions of the Reformation Parliament (1529–36) passed 137 statutes, making King-in-Parliament supreme over religion, succession, and property.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Accurate knowledge on two aspects; under 2024+ mark schemes fewer than 3 aspects caps essays at 11/16 (Level 3) with zero Level 4 access."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -298,7 +298,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_8_extra_q4b",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "12-Mark Explain Why",
@@ -320,9 +320,9 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B3 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, acute diplomatic isolation after the June 1538 Truce of Nice made a foreign alliance urgent. When Catholic superpowers Francis I and Charles V signed a ten-year peace and Pope Paul III published Henry’s excommunication in December 1538 calling for a crusade, Duke William of Cleves offered strategic Rhineland territory bordering Charles V’s Netherlands. Second, Cromwell praised Anne’s gentle character while court artist Hans Holbein painted a flattering summer 1539 portrait at Düren that satisfied Henry.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -343,7 +343,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_9_extra_q4a",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "4-Mark Two Features",
@@ -378,7 +378,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_10_extra_q4b",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "12-Mark Explain Why",
@@ -400,9 +400,9 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B3 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, Cromwell’s ruthless enforcement machinery deterred open resistance among elites and clergy. Requiring the 1534 Oath of Succession alongside November 1534’s spoken-word Treason Act—and executing revered figures like Elizabeth Barton (1534), London Carthusian monks, Cardinal John Fisher, and former Chancellor Sir Thomas More (1535)—cowed all twenty-five remaining English bishops into conformity. Second, ordinary villagers’ Sunday worship stayed comfortingly familiar in 1534–35, keeping Latin Mass, seven sacraments, confession, and local priests intact.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -423,7 +423,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_11_extra_q4c",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "16-Mark Evaluative Essay",
@@ -445,11 +445,11 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B3 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>On one hand, Henry VIII and the Crown gained the biggest immediate financial windfall between 1536 and 1540. Through the Court of Augmentations, melted gold/silver plate, lead roofs, and rents more than doubled annual royal income above £250,000 and yielded ~£1.3 million by 1547, funding Channel coastal castles like Deal and Walmer. On the other hand, wealthy county gentry—alongside nobles and royal lawyers—secured the deepest lasting benefit by buying ex-monastic manors such as Lacock Abbey when Henry sold off Crown capital for 1540s wars.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Accurate knowledge on two aspects; under 2024+ mark schemes fewer than 3 aspects caps essays at 11/16 (Level 3) with zero Level 4 access."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -468,7 +468,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
       {
         "id": "h8m_lesson_12_extra_q4b",
         "mockId": "h8m_b3_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B3 Practice Station",
         "paperCode": "Option B3 (1HI0/B3)",
         "type": "12-Mark Explain Why",
@@ -490,9 +490,9 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B3 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, Robert Aske’s conservative ideology and naive trust in Henry VIII threw away an overwhelming four-to-one military advantage. Swearing in the Pilgrim Oath only to remove ‘evil councillors’ like Cromwell rather than fight their anointed King, Aske halted 30,000+ armed men at Doncaster and disbanded them on 6 December 1536 in return for verbal promises. Second, the Duke of Norfolk cleverly stalled for winter time, and when Sir Francis Bigod launched a 1,000-man rising in January 1537, Henry tore up the Doncaster pardon and Norfolk executed ~178 rebels under martial law.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },

@@ -632,18 +632,18 @@ const CME_BOOKLETS = {
         {
           boxNum: 8,
           date: 'OCT 1973',
-          title: 'Yom Kippur War & OPEC Oil Crisis',
+          title: 'Yom Kippur War & OAPEC Oil Crisis',
           kt: 'KT 2.5',
           leftCue: '6 Oct Surprise & Airlifts',
-          rightCue: 'OPEC Embargo & UN Res 338',
+          rightCue: 'OAPEC Embargo & UN Res 338',
           teacherLeft:
             '6 Oct 1973 (Yom Kippur): Egypt breached the Bar-Lev Line with water cannon while Syria attacked Golan; US Operation Nickel Grass matched Soviet airlifts, enabling Sharon to encircle Egypt’s Third Army.',
           teacherRight:
-            '17 Oct 1973: OPEC cut oil output and embargoed the USA, quadrupling oil prices; brief US nuclear alert (DEFCON 3) and Soviet pressure forced UN Resolution 338 ceasefire and direct peace talks.',
+            '17 Oct 1973: OAPEC cut oil output and embargoed the USA, quadrupling oil prices; brief US nuclear alert (DEFCON 3) and Soviet pressure forced UN Resolution 338 ceasefire and direct peace talks.',
           teacherKey: [
             '6 Oct 1973: Coordinated Egyptian-Syrian surprise assault breached the Bar-Lev Line and threatened Golan.',
             'US Operation Nickel Grass and Sharon’s Suez counter-crossing encircled Egypt’s Third Army, sparking superpower nuclear alert.',
-            'OPEC’s 17 Oct oil embargo quadrupled oil prices and UN Resolution 338 (22 Oct) opened US-led diplomacy.',
+            'OAPEC’s 17 Oct oil embargo quadrupled oil prices and UN Resolution 338 (22 Oct) opened US-led diplomacy.',
           ],
         },
       ],
@@ -952,7 +952,7 @@ const CME_BOOKLETS = {
           {
             step: 5,
             date: 'Oct 1973–1974',
-            questionHeading: 'How did the OPEC oil embargo and Resolution 338 shatter the 1967 stalemate?',
+            questionHeading: 'How did the OAPEC oil embargo and Resolution 338 shatter the 1967 stalemate?',
           },
         ],
         vocabBank: [
@@ -964,15 +964,15 @@ const CME_BOOKLETS = {
           'Operation Nickel Grass',
           'Ariel Sharon',
           'Third Army',
-          'OPEC',
+          'OAPEC',
           'UN Resolution 338',
         ],
         q1: {
           question: 'Explain one consequence of the Yom Kippur War (1973). [4 marks]',
           modelAnswer:
-            'One consequence of the Yom Kippur War (October 1973) was the shattering of the myth of Israeli military invulnerability, creating the conditions for US-led peace talks. Because Egyptian troops breached the Bar-Lev Line and Syrian tanks broke into the Golan Heights while inflicting heavy Israeli losses, Anwar Sadat restored Arab pride even after Israel counter-crossed the Suez Canal. Combined with OPEC’s oil embargo and UN Resolution 338, this shock forced Israel and the USA into serious negotiations.',
+            'One consequence of the Yom Kippur War (October 1973) was the shattering of the myth of Israeli military invulnerability, creating the conditions for US-led peace talks. Because Egyptian troops breached the Bar-Lev Line and Syrian tanks broke into the Golan Heights while inflicting heavy Israeli losses, Anwar Sadat restored Arab pride even after Israel counter-crossed the Suez Canal. Combined with OAPEC’s oil embargo and UN Resolution 338, this shock forced Israel and the USA into serious negotiations.',
           wagoll:
-            'One consequence of the Yom Kippur War (October 1973) was the shattering of the myth of Israeli military invulnerability, creating the conditions for US-led peace talks. Because Egyptian troops breached the Bar-Lev Line and Syrian tanks broke into the Golan Heights while inflicting heavy Israeli losses, Anwar Sadat restored Arab pride even after Israel counter-crossed the Suez Canal. Combined with OPEC’s oil embargo and UN Resolution 338, this shock forced Israel and the USA into serious negotiations.',
+            'One consequence of the Yom Kippur War (October 1973) was the shattering of the myth of Israeli military invulnerability, creating the conditions for US-led peace talks. Because Egyptian troops breached the Bar-Lev Line and Syrian tanks broke into the Golan Heights while inflicting heavy Israeli losses, Anwar Sadat restored Arab pride even after Israel counter-crossed the Suez Canal. Combined with OAPEC’s oil embargo and UN Resolution 338, this shock forced Israel and the USA into serious negotiations.',
         },
         extended: {
           type: 'narrative_8',
@@ -980,9 +980,9 @@ const CME_BOOKLETS = {
           stem: 'Write a narrative account analysing Egyptian relations with Israel, the USA and the USSR in the years 1969–73. [8 marks]',
           stimulus: ['The War of Attrition (1969–70)', 'The Yom Kippur War (October 1973)'],
           modelAnswer:
-            'In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.\n\nAfter Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.\n\nOn 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.',
+            'In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.\n\nAfter Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.\n\nOn 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OAPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.',
           wagoll:
-            'In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.\n\nAfter Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.\n\nOn 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.',
+            'In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.\n\nAfter Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.\n\nOn 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OAPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.',
         },
       },
     ],
@@ -992,15 +992,15 @@ const CME_BOOKLETS = {
       timeMinutes: 25,
       q1: {
         stemA: 'Explain one consequence of the PFLP airplane hijacks of 1970. [4 marks]',
-        stemB: 'Explain one consequence of the OPEC oil embargo during the Yom Kippur War (1973). [4 marks]',
+        stemB: 'Explain one consequence of the OAPEC oil embargo during the Yom Kippur War (1973). [4 marks]',
         consequence1Model:
           'One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.',
         consequence2Model:
-          'One consequence of the October 1973 OPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
+          'One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
         wagoll1:
           'One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.',
         wagoll2:
-          'One consequence of the October 1973 OPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
+          'One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
       },
       extended: {
         type: 'importance_8',
@@ -1582,7 +1582,7 @@ const CME_BOOKLETS = {
       ],
       "drill1": {
         "question": "Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]",
-        "wagoll": "One major consequence of the 1973–74 OPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975."
+        "wagoll": "One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975."
       },
       "drill2": {
         "question": "Explain one consequence of the 1982 Israeli invasion of Lebanon. [4 marks]",

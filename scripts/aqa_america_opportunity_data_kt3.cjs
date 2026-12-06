@@ -329,7 +329,7 @@ const KT3_LESSONS = [
           'A second feature was mass-built suburbs like Levittown, where assembly-line building created seventeen thousand affordable homes for white veterans—though restrictive covenants excluded Black buyers.',
       },
       q5: {
-        question: 'In what ways were the lives of Americans affected by post-war affluence and the Second Red Scare between 1945 and 1960? [8 marks]',
+        question: 'In what ways were the lives of Americans affected by post-war affluence and the Second Red Scare between 1945 and 1960? Explain your answer. [8 marks]',
         tier_l1:
           'Americans got richer and bought TVs, cars, and Levittown homes, and teenagers danced to rock ’n’ roll. Meanwhile, McCarthy accused people of being Communists and HUAC made blacklists.',
         tier_l2:
@@ -489,10 +489,10 @@ const KT3_LESSONS = [
         caption: 'Greyhound bus firebombed by a racist mob near Anniston, Alabama in May 1961 during the Freedom Rides, exposing violent resistance to federal law (Public Domain).',
         vss_stat: '70,000 Sit-In Students • 1961 Bus Attacks',
         vss_html:
-          'Disciplined youth <strong>Sit-Ins</strong> and dangerous <strong>Freedom Rides</strong> forced segregationist violence onto national front pages.',
+          'Disciplined youth <strong>Sit-Ins</strong> and Diane Nash’s brave <strong>Freedom Rides</strong> forced segregationist violence onto national front pages.',
         paragraphs: [
           '<span class="para-ref">[3.1]</span> Impatient with slow courtrooms, Black college students seized the initiative in February 1960. In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee. White thugs poured ketchup on their heads and stubbed out cigarettes, yet they never hit back. Rapidly, seventy thousand students joined <strong>Sit-Ins</strong> across southern states, integrating counters in over a hundred cities via SNCC.',
-          '<span class="para-ref">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob slashed tyres, firebombed their bus, and beat escaping riders. Shamed internationally, Attorney General Robert Kennedy ordered federal marshals to guard riders and integrate interstate terminals.',
+          '<span class="para-ref">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob firebombed a bus, yet student organiser Diane Nash led replacements onward until Robert Kennedy sent federal marshals.',
         ],
       },
       {
@@ -1092,7 +1092,7 @@ const KT3_LESSONS = [
       { stage: 3, q: 'What cultural slogan reflected growing pride in Afro hair, African dress, and Black history?', options: ['"Black is Beautiful"', '"Rugged Individualism"', '"Share Our Wealth"', '"Double V"'], a: '"Black is Beautiful"', explanation: 'Cultural pride reshaped university curricula, fashion, and music nationwide.' },
       { stage: 4, q: 'Who co-founded the Black Panther Party in Oakland, California in October 1966?', options: ['Huey Newton and Bobby Seale', 'Martin Luther King Jr. and Rosa Parks', 'Thurgood Marshall and John Lewis', 'Tommie Smith and John Carlos'], a: 'Huey Newton and Bobby Seale', explanation: 'They formed the Black Panther Party to monitor Oakland police brutality.' },
       { stage: 4, q: 'Which practical community "survival programme" did the Black Panthers famously run for poor city families?', options: ['Free hot breakfasts for twenty thousand children plus neighbourhood health clinics', 'Cheap Levittown mortgage loans', 'Hollywood cinema tickets', 'TVA rural dams'], a: 'Free hot breakfasts for twenty thousand children plus neighbourhood health clinics', explanation: 'Community services built grassroots respect alongside armed patrol headlines.' },
-      { stage: 4, q: 'How did FBI director Hoover try to destroy the Black Panthers by 1969?', options: ['Covert COINTELPRO spying and violent police raids', 'Hired Huey Newton to lead police training', 'Funded Panther breakfast kitchens', 'Asked Congress to drop surveillance'], a: 'Covert COINTELPRO spying and violent police raids', explanation: 'Raids killing leaders like Fred Hampton shattered the party leadership.' },
+      { stage: 4, q: 'How did FBI director J. Edgar Hoover try to destroy the Black Panthers by 1969?', options: ['Covert COINTELPRO spying and violent police raids', 'Hired Huey Newton to lead police training', 'Funded Panther breakfast kitchens', 'Asked Congress to drop surveillance'], a: 'Covert COINTELPRO spying and violent police raids', explanation: 'Raids killing leaders like Fred Hampton shattered the party leadership.' },
       { stage: 4, q: 'Why did Black Panthers carry lawbooks and loaded shotguns on Oakland streets?', options: ['Patrol police cars and halt street brutality', 'Planned an immediate war against Canada', 'Police invited them as deputy sheriffs', 'Sold weapons at lunch counters'], a: 'Patrol police cars and halt street brutality', explanation: 'Californian open-carry laws allowed Panthers to monitor police arrests legally.' },
       { stage: 5, q: 'Why did Tommie Smith and John Carlos stand barefoot raising black-gloved fists in 1968?', options: ['For Black poverty and raised fists', 'Because their running shoes broke in the final', 'To celebrate Levittown mortgages', 'In protest against Australian rules'], a: 'For Black poverty and raised fists', explanation: 'Their silent Mexico podium protest beamed Black Power worldwide.' },
       { stage: 5, q: 'How did white Australian silver medallist Peter Norman show solidarity at the 1968 Mexico Olympics?', options: ['Wore an Olympic Project for Human Rights badge on the podium beside Smith and Carlos', 'Walked off the stadium track', 'Reported them to FBI agents', 'Refused his silver medal'], a: 'Wore an Olympic Project for Human Rights badge on the podium beside Smith and Carlos', explanation: 'Norman backed their protest and later endured sporting ostracism in Australia too.' },
@@ -1108,7 +1108,7 @@ const KT3_LESSONS = [
           'A second difference was goals and leadership: Stokely Carmichael urged Black Power independence—expelling white organisers from SNCC to control Black politics, businesses, and pride—rather than multiracial integration.',
       },
       q5: {
-        question: 'In what ways were the lives of African Americans affected by the rise of Black Power and urban unrest between 1965 and 1970? [8 marks]',
+        question: 'In what ways were the lives of African Americans affected by the rise of Black Power and urban unrest between 1965 and 1970? Explain your answer. [8 marks]',
         tier_l1:
           'Riots burned parts of Watts and Detroit so people got hurt and lost shops. Also the Black Panthers fed children free breakfasts and athletes protested at the 1968 Olympics.',
         tier_l2:
@@ -1316,7 +1316,7 @@ const KT3_LESSONS = [
         caption: 'Marchers in 1972 demanding ratification of the Equal Rights Amendment, which passed Congress smoothly before conservative opponents blocked final state approval (CC BY-SA 4.0).',
         vss_stat: '1972 ERA & Title IX • 1973 Roe v. Wade',
         vss_html:
-          'Even as conservative resistance stalled the <strong>Equal Rights Amendment</strong>, the 1973 <strong>Roe v. Wade</strong> ruling marked a watershed for the <strong>women’s movement</strong>.',
+          'Even as Phyllis Schlafly and STOP ERA stalled the <strong>Equal Rights Amendment</strong>, Title IX and 1973’s <strong>Roe v. Wade</strong> advanced the <strong>Women’s Liberation Movement</strong>.',
         paragraphs: [
           '<span class="para-ref">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> reshaped law and campuses. Fifty thousand marched down Fifth Avenue in August 1970, and 1972’s Title IX barred sex bias in universities. Congress also passed the <strong>Equal Rights Amendment</strong> (ERA). Yet Phyllis Schlafly’s STOP ERA campaign warned it threatened family protections, leaving it three states short.',
           '<span class="para-ref">[5.2]</span> Reproductive rights brought an equally decisive battle in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to protect early-pregnancy abortion. Between 1920’s flappers and 1973’s courtrooms, women and minorities expanded legal freedom dramatically, yet wage gaps and fierce debates meant equality stayed unfinished.',
@@ -1329,7 +1329,7 @@ const KT3_LESSONS = [
         title: 'JFK Signing the Equal Pay Act (10 June 1963)',
         type: 'image',
         image: '/images/aqa_america_opportunity/l12_src_a_equal_pay_act_1963.jpg',
-        image_alt: 'President John F. Kennedy surrounded by Esther Peterson and female labor union leaders while signing the 1963 Equal Pay Act at the White House',
+        image_alt: 'President John F. Kennedy surrounded by Esther Peterson and female trade union leaders while signing the 1963 Equal Pay Act at the White House',
         caption: 'President Kennedy signing the Equal Pay Act on 10 June 1963 beside Women’s Bureau director Esther Peterson; though a breakthrough, managers and professionals remained exempt (JFK Library, Public Domain).',
         provenance: 'White House photograph by Abbie Rowe of President Kennedy signing the Equal Pay Act, 10 June 1963.',
         question_badge: 'Achievement & Limits',

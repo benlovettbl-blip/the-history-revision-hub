@@ -3,7 +3,7 @@
  * Unseen Additional Practice Question Bank across Lessons 1–12.
  *
  * Strictly calibrated to:
- *  - Paper 2 Booklet B British Depth Tariffs: Q4(a) 4m, Q4(b) 12m, Q4(c) 16m (0 SPaG)
+ *  - Paper 2 Booklet B British Depth Tariffs (2025+): Q1(a)/(b) 2×2m, Q2 12m, Q3/Q4 16m (0 SPaG; 2024 3-Aspects Rule)
  *  - Zero question duplication with data/anglo_saxon_norman.json or Printed Pupil Workbooks
  *  - Full 3-level model_tiers across extended essays
  */
@@ -13,7 +13,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_1_extra_q4a",
         "mockId": "asn_b1_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "4-Mark Two Features",
@@ -48,7 +48,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_2_extra_q4a",
         "mockId": "asn_b1_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "4-Mark Two Features",
@@ -83,7 +83,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_3_extra_q4c",
         "mockId": "asn_b1_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "16-Mark Evaluative Essay",
@@ -105,11 +105,11 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B1 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>William’s meticulous preparations and papal diplomacy gave him a formidable invasion force. Securing Pope Alexander II’s consecrated papal banner turned the campaign into a holy enterprise that recruited knights from Brittany and Flanders, while building 700 transport ships and pre-cut castle kits let him land 2,000 warhorses cleanly at Pevensey. However, Harald Hardrada’s northern invasion at Gate Fulford and Stamford Bridge on 20–25 September was equally vital because it pulled Harold 250 miles north and mauled English housecarls just as Channel winds shifted south.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects caps essays at 11/16 (Level 3) with no Level 4."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -128,7 +128,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_4_extra_q4b",
         "mockId": "asn_b1_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "12-Mark Explain Why",
@@ -150,9 +150,9 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B1 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, William’s destructive circuit via Dover, Canterbury, Winchester, and Wallingford cut London off from supplies and cash. Securing the Dover-to-Channel lifeline and seizing the royal treasury at Winchester starved London’s defenders while scorched-earth burning broke noble morale. Second, surviving English leadership inside London was deeply divided because King Harold, Gyrth, and Leofwine had all perished at Hastings, leaving untried teenager Edgar Aethling unable to command wavering Earls Edwin and Morcar.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -173,7 +173,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_5_extra_q4a",
         "mockId": "asn_b1_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "4-Mark Two Features",
@@ -208,7 +208,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_6_extra_q4b",
         "mockId": "asn_b1_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "12-Mark Explain Why",
@@ -230,9 +230,9 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B1 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, heavy geld taxation and harsh rule by Regents Odo of Bayeux and William FitzOsbern in 1067 provoked widespread popular anger. Exeter defied William in early 1068 over fealty and taxes, while unpaid castle labour and looting garrisons—such as Robert Cumin’s 700 troops in Durham in January 1069—sparked violent uprisings. Second, steady loss of land and status drove English nobles into revolt: Edwin and Morcar saw Mercia trimmed and Edwin’s royal marriage blocked in 1068, while dispossessed Lincolnshire thegn Hereward the Wake returned in 1070 to find his Bourne estates seized.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -253,7 +253,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_7_extra_q4c",
         "mockId": "asn_b1_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "16-Mark Evaluative Essay",
@@ -275,11 +275,11 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B1 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>The Harrying of the North permanently eliminated William’s deadliest regional threat. By burning crops, livestock, tools, and seed-corn between the Humber and Tees in winter 1069–70, William starved tens of thousands and left 60% of Yorkshire uncultivated waste in 1086, denying future Danish fleets or Edgar Aethling a northern supply base. However, nationwide changes in landownership mattered across every shire: dispossessing over 4,000 Saxon thegns left under 5% of land in English hands by 1086, transferring estates to ~190 loyal Norman tenants-in-chief.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects caps essays at 11/16 (Level 3) with no Level 4."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -298,7 +298,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_8_extra_q4b",
         "mockId": "asn_b1_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "12-Mark Explain Why",
@@ -320,9 +320,9 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B1 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, second-generation grievances over shrunken estates and royal sheriffs angered both Norman earls. Roger de Breteuil inherited less land than his famous father William FitzOsbern and resented royal sheriffs interfering in Herefordshire, while Ralph de Gael inherited a trimmed East Anglian earldom and defied William’s ban on marrying Roger’s sister Emma at Exning. Second, William’s prolonged absence in Normandy since 1073 tempted the plotters to strike, believing Waltheof’s Anglo-Saxon name and Prince Cnut’s 200 promised Danish warships would overwhelm Regent Lanfranc.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -343,7 +343,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_9_extra_q4c",
         "mockId": "asn_b1_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "16-Mark Evaluative Essay",
@@ -365,11 +365,11 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B1 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>At local and tax levels, William shrewdly preserved Anglo-Saxon machinery. Forty shires, monthly hundred courts, ten-man tithings, and the hue and cry policed villages unchanged, while William retained England’s unique hide-based geld tax, uniform royal silver mints (striking PAXS pennies), and fast royal writs. Yet fundamental Norman changes transformed who held power and how land worked: conditional feudal landholding bound ~190 tenants-in-chief and 5,000 knights, giant earldoms gave way to a 20% royal demesne, and ambitious Norman baron-sheriffs like Picot and Urse ruled counties unchecked.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects caps essays at 11/16 (Level 3) with no Level 4."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -388,7 +388,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_10_extra_q4a",
         "mockId": "asn_b1_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "4-Mark Two Features",
@@ -423,7 +423,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_11_extra_q4a",
         "mockId": "asn_b1_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "4-Mark Two Features",
@@ -458,7 +458,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
       {
         "id": "asn_lesson_12_extra_q4b",
         "mockId": "asn_b1_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B1 Practice Station",
         "paperCode": "Option B1 (1HI0/B1)",
         "type": "12-Mark Explain Why",
@@ -480,9 +480,9 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B1 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, William’s September 1087 deathbed decision to split ancestral Normandy (under Robert Curthose) from conquered England (under William Rufus) created an impossible loyalty dilemma for cross-Channel barons. Six of England’s ten wealthiest magnates owned estates on both sides of the Channel and feared forfeiting half their lands if the rival brothers fought—preferring easy-going Robert over stern Rufus. Second, releasing ambitious Bishop Odo of Bayeux from Rouen prison gave discontented barons a ruthless organiser who fortified Pevensey and Rochester in Easter 1088 to reclaim his lost power from Lanfranc.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },

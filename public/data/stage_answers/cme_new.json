@@ -2020,18 +2020,20 @@
       },
       {
         "stage": 5,
+        "prose_hash": "a3276abcc6",
+        "question_hash": "3e96b1c657",
         "passage": [
           {
-            "hint": "OPEC oil weapon",
-            "bullet": "On 17 October 1973, Arab OPEC ministers cut output and embargoed Israel’s Western backers → quadrupled world oil prices"
+            "hint": "17 October 1973",
+            "bullet": "17 October 1973 → the date Arab oil ministers in Kuwait voted to implement production cuts and an embargo against Western nations supporting Israel"
           },
           {
-            "hint": "Western economic shock",
-            "bullet": "Fuel shortages, petrol queues, and sharp inflation hit America and Europe → gave Arab capitals huge diplomatic leverage in Washington"
+            "hint": "$12 per barrel",
+            "bullet": "$12 per barrel → the quadruple increase in world petroleum prices that plunged Western economies into unprecedented stagflation and energy panic"
           },
           {
-            "hint": "UN Resolution 338",
-            "bullet": "On 22 October, Resolution 338 demanded a ceasefire and direct talks based on 242 → heavy casualties pushed both sides to negotiate"
+            "hint": "Resolution 338",
+            "bullet": "Resolution 338 → the United Nations Security Council resolution adopted on 22 October 1973 calling for an immediate ceasefire and implementation of Resolution 242"
           }
         ],
         "context": [
@@ -2046,22 +2048,20 @@
         ],
         "stems": [
           {
-            "badge": "OIL EMBARGO",
-            "stem": "On 17 October 1973, Arab ____________ ministers cut oil output and quadrupled prices, causing ____________ across Western economies."
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
           },
           {
-            "badge": "UN RESOLUTION 338",
-            "stem": "Passed on 22 October, ____________ demanded an immediate ceasefire and direct peace talks built on ____________."
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
           },
           {
-            "badge": "PATH TO NEGOTIATION",
-            "stem": "Heavy Israeli casualties shattered the myth of ____________ and gave ____________ the confidence to negotiate as an equal."
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
           }
         ],
-        "watch_out": "Resolution 338 in 1973 did not replace Resolution 242—it ordered a Yom Kippur ceasefire and demanded direct talks to put 242 into practice.",
-        "prose_hash": "86fec8970c",
-        "prose_fp": "35f3e0ec",
-        "question_hash": "57c28300b9"
+        "watch_out": "Link facts directly to the question: The oil shock forced the US government to lead intense diplomatic negotiations to prevent future wars...",
+        "prose_fp": "5c175e6d"
       }
     ],
     "lesson_9": [
@@ -2934,8 +2934,8 @@
           }
         ],
         "watch_out": "Do not reverse Areas A and C in exams. Area A gave Palestinians full control in towns, whereas Area C left 60 percent under Israeli control.",
-        "prose_hash": "68e21cf63b",
-        "prose_fp": "d9fb7546",
+        "prose_hash": "77e8c2130f",
+        "prose_fp": "04691d14",
         "question_hash": "f7307f9276"
       },
       {

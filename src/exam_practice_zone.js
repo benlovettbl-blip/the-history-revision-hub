@@ -170,9 +170,9 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     }
     return `<strong>16-Mark (+4 SPaG) AQA Extended Essay Strip (8145 Paper 1B Q4 / Paper 2A Q4):</strong>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Named Factor [5 Marks]:</strong> Evaluate the named factor in the statement with rich contextual proof.</li>
-  <li><strong>Two Other Factors [7 Marks]:</strong> Analyse two alternative factors (across 3+ eras on Health &amp; the People) and explain links.</li>
-  <li><strong>Sustained Verdict (+4 SPaG) [4 Marks]:</strong> Deliver a decisive judgement with accurate spelling, punctuation, and terminology.</li>
+  <li><strong>Named Factor (AO1 + AO2):</strong> Evaluate the named factor in the statement with rich contextual proof.</li>
+  <li><strong>Alternative Factor(s):</strong> Analyse alternative factor(s) in depth (across 2+ eras on Health &amp; the People) and explain causal links (no fixed 3-factor quota).</li>
+  <li><strong>Sustained Verdict + Separate SPaG (0–4 Marks):</strong> Deliver a decisive judgement with accurate spelling, punctuation, and specialist terminology.</li>
 </ul>`;
   }
 
@@ -493,13 +493,13 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
     return Math.max(3, Math.round(marks * 1.5));
   }
 
-  // OCR J198 GCSE Ancient History (Period Studies 65m & Depth Studies 40m)
+  // OCR J198 GCSE Ancient History (Period Studies 65m & Depth Studies 55m)
   if (normUnit.startsWith('ocr_')) {
     if (marks <= 5) return 5;
     if (marks === 6) return 7;
-    if (marks === 10) return 11;
-    if (marks === 15) return 16;
-    if (marks >= 20) return normUnit === 'ocr_alexander' || normUnit === 'ocr_cleopatra' ? 22 : 25;
+    if (marks === 10) return normUnit === 'ocr_alexander' || normUnit === 'ocr_cleopatra' ? 12 : 12;
+    if (marks === 15) return 17;
+    if (marks >= 20) return normUnit === 'ocr_alexander' || normUnit === 'ocr_cleopatra' ? 26 : 25;
   }
 
   // Fallback: ~1.5 mins per mark

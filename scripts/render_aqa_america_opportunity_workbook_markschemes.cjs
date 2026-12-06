@@ -48,7 +48,7 @@ function getAqaRubric(taskCode) {
     return '<strong>AQA Paper 1A Q2 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple provenance comment. <strong>Level 2 (3–4m): Developed explanation linking author background, date, status, audience, or purpose of BOTH interpretations directly to why their views differ.</strong>';
   }
   if (taskCode.includes('Q3')) {
-    return '<strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong>';
+    return '<strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Basic comment without proof. Level 2 (3–4m): One interpretation evaluated OR omits outside contextual knowledge (max 4/8 ceiling). Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong>';
   }
   if (taskCode.includes('Q4')) {
     return '<strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong>';
@@ -56,7 +56,7 @@ function getAqaRubric(taskCode) {
   if (taskCode.includes('Q5')) {
     return '<strong>AQA Paper 1A Q5 Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple explanation of one change. Level 3 (5–6m): Developed explanation of multiple changes. <strong>Level 4 (7–8m): Complex explanation of how different groups or periods were affected across time with precise knowledge.</strong>';
   }
-  return '<strong>AQA Paper 1A Q6 Two-Bullet Tariff (12 Marks — AO1/AO2; 0 SPaG):</strong> Level 2 (4–6m): Explains one bullet clearly. Level 3 (7–9m): Developed explanation of BOTH printed bullets. <strong>Level 4 (10–12m): Complex analysis of BOTH printed bullets, explicit interaction links, and decisive sustained verdict (0 SPaG; never add a 3rd factor).</strong>';
+  return '<strong>AQA Paper 1A Q6 Two-Bullet Tariff (12 Marks — AO1/AO2; 0 SPaG):</strong> Level 1 (1–3m): Basic statements. Level 2 (4–6m): Explains one printed bullet (max 6/12 ceiling if second bullet ignored). Level 3 (7–9m): Developed explanation of BOTH printed bullets. <strong>Level 4 (10–12m): Complex analysis of BOTH printed bullets, explicit interaction links, and decisive sustained verdict (0 SPaG).</strong>';
 }
 
 function renderLessonSection(l) {
@@ -89,7 +89,7 @@ function renderLessonSection(l) {
         <div class="stem-line">${esc(l.task1.stem)}</div>
         <div class="clue-box">${getAqaRubric(l.task1.codeLabel)}</div>
         <div class="model-box">
-          <div class="wagoll-label">Level 4 / Full-Mark Model Answer (${l.task1.marks} / ${l.task1.marks} Marks):</div>
+          <div class="wagoll-label">Full-Mark / Top-Band Model Answer (${l.task1.marks} / ${l.task1.marks} Marks):</div>
           ${formatProseHtml(l.task1.wagoll)}
         </div>
       </div>

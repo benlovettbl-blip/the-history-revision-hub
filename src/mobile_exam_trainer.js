@@ -900,10 +900,11 @@ function renderStimulusBlockHTML(q) {
     ? `📜 View ${q.sources.map((s) => s.label).join(' & ')} (${q.sources.length})`
     : `📌 Exam Prompt Points (${q.stimulusBullets.length})`;
 
+  const isAqaBullets = String(q.unitId || '').startsWith('aqa_') || String(q.type || '').startsWith('aqa_') || String(q.family || '').startsWith('aqa_');
   const bulletsHtml = hasBullets
     ? `
       <div>
-        <div style="font-size:0.75rem;font-weight:800;margin-bottom:4px;opacity:0.85;">You may use the following in your answer:</div>
+        <div style="font-size:0.75rem;font-weight:800;margin-bottom:4px;opacity:0.85;">${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : 'You may use the following in your answer:'}</div>
         <ul class="met-stimulus-bullets">
           ${q.stimulusBullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}
         </ul>

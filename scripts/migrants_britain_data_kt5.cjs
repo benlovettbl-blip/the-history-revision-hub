@@ -2383,15 +2383,15 @@ const KT5_LESSONS = [
       },
       {
         stage: 4,
-        date: 'Oct–Dec 1970',
-        title: 'The Trial of the ‘Mangrove Nine’ at the Old Bailey (1970)',
+        date: 'Oct–Dec 1971',
+        title: 'The Trial of the ‘Mangrove Nine’ at the Old Bailey (1971)',
         tag: '⚖️ THE ‘MANGROVE NINE’ OLD BAILEY TRIAL',
         actor: 'The Mangrove Nine (Howe, Jones-LeCointe, Crichlow, Beese & Co-Defendants)',
-        trigger: '55-Day Old Bailey Riot Trial (Oct–Dec 1970), turning prosecution into a trial of police racism.',
+        trigger: '55-Day Old Bailey Riot Trial (Oct–Dec 1971), turning prosecution into a trial of police racism.',
         desc: 'Mangrove Nine • self-representation • Black jurors demand • first judicial admission',
         connective:
           'Won acquittal for all nine on incitement to riot and forced the first judicial acknowledgement of racial hatred inside London policing.',
-        question: 'Why was the 1970 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?',
+        question: 'Why was the 1971 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?',
         level_4:
           'Charged with incitement to riot after a magistrate threw out the charge only for the Director of Public Prosecutions to reinstate it, the ‘Mangrove Nine’—with Darcus Howe and Altheia Jones-LeCointe defending themselves and demanding Black jurors under Magna Carta—exposed police fabrication across 55 days at the Old Bailey, winning acquittal on riot for all nine and forcing Judge Edward Clarke’s historic admission of ‘racial hatred on both sides’.',
         concept_widget: {
@@ -2449,7 +2449,7 @@ const KT5_LESSONS = [
             },
             {
               tab_label: '4. Historic Verdict',
-              title: '16 December 1970 Acquittals & Judge Clarke’s Words',
+              title: '16 December 1971 Acquittals & Judge Clarke’s Words',
               dates: 'First Judicial Recognition of Police Racial Hatred',
               badge: 'Landmark Win',
               color: '#047857',
@@ -2470,7 +2470,7 @@ const KT5_LESSONS = [
           'During the 55-day Old Bailey trial of the <strong>Mangrove Nine</strong>, Darcus Howe and Altheia Jones-LeCointe cross-examined officers directly, winning riot acquittals for all nine and Judge Clarke’s historic admission of police racial hatred.',
         paragraphs: [
           '<span class="para-ref">[4.1]</span> Arrested and charged with incitement to riot—reinstated by the Director of Public Prosecutions even after a local magistrate dismissed it—Frank Crichlow, Darcus Howe, Altheia Jones-LeCointe, Barbara Beese, Rhodan Gordon, Godfrey Millett, Rupert Boyce, Anthony Innis, and Rothwell Kentish became the <strong>Mangrove Nine</strong>. Inside the Old Bailey in October 1970, defendants challenged sixty-three jurors to seat two Black Londoners, while Howe and Jones-LeCointe acted as their own barristers alongside radical counsel Ian Macdonald.',
-          '<span class="para-ref">[4.2]</span> Across fifty-five dramatic days, Howe and Jones-LeCointe cross-examined PC Pulley face-to-face, exposing colluding police witnesses and twelve fruitless raids. On 16 December 1970 the jury acquitted all nine of incitement to riot—clearing five, including Crichlow, Howe, Jones-LeCointe, and Beese, of every charge. Summing up, Judge Edward Clarke stated the trial had regrettably shown ‘evidence of racial hatred on both sides’—the very first judicial acknowledgement of racial prejudice inside British policing.',
+          '<span class="para-ref">[4.2]</span> Across fifty-five dramatic days, Howe and Jones-LeCointe cross-examined PC Pulley face-to-face, exposing colluding police witnesses and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot—clearing five, including Crichlow, Howe, Jones-LeCointe, and Beese, of every charge. Summing up, Judge Edward Clarke stated the trial had regrettably shown ‘evidence of racial hatred on both sides’—the very first judicial acknowledgement of racial prejudice inside British policing.',
         ],
       },
       {
@@ -2593,12 +2593,12 @@ const KT5_LESSONS = [
       },
       {
         letter: 'B',
-        title: 'Source B: Black Panther Movement Leaflet Mobilising Support Outside the Old Bailey (Autumn 1970)',
+        title: 'Source B: Black Panther Movement Leaflet Mobilising Support Outside the Old Bailey (Autumn 1971)',
         type: 'Community Campaign Flyer',
         provenance:
           'Printed Black Panther Movement solidarity flyer preserved in The National Archives, Kew (CRIM 1/5261 / HO 325, OGL v3.0).',
         provenance_clue:
-          'Authentic primary campaign leaflet produced by the British Black Panthers during the October–December 1970 trial—highly valuable for activist aims and anti-harassment grievances, while partisan and persuasive in purpose.',
+          'Authentic primary campaign leaflet produced by the British Black Panthers during the October–December 1971 trial—highly valuable for activist aims and anti-harassment grievances, while partisan and persuasive in purpose.',
         image: '/images/migrants_britain/l20_src_b_mangrove_nine_tna_flyer.jpg',
         image_alt:
           'Original printed 1970 Black Panther Movement campaign leaflet calling supporters to rally in defence of the Mangrove Nine against police harassment',
@@ -2636,10 +2636,10 @@ const KT5_LESSONS = [
       },
       {
         letter: 'D',
-        title: 'Source D: Confidential Home Office / Metropolitan Police Assessment After Judge Clarke’s Summing-Up (December 1970)',
+        title: 'Source D: Confidential Home Office / Metropolitan Police Assessment After Judge Clarke’s Summing-Up (December 1971)',
         type: 'Confidential Government Record',
         provenance:
-          'Confidential Home Office / Metropolitan Police memorandum regarding Judge Edward Clarke QC’s summing-up in the Mangrove Nine trial, December 1970 (The National Archives, HO 325 / MEPO 31, OGL v3.0).',
+          'Confidential Home Office / Metropolitan Police memorandum regarding Judge Edward Clarke QC’s summing-up in the Mangrove Nine trial, December 1971 (The National Archives, HO 325 / MEPO 31, OGL v3.0).',
         provenance_clue:
           'Private internal Whitehall/Scotland Yard correspondence never meant for public eyes—proving how deeply Judge Clarke’s admission of police racial hatred rattled senior officials.',
         quote:
@@ -2791,7 +2791,7 @@ const KT5_LESSONS = [
         options: [
           'Indoors at St Pancras Town Hall on 30 January 1959',
           'Outdoors along Brick Lane in August 1948',
-          'Inside the Old Bailey in December 1970',
+          'Inside the Old Bailey in December 1971',
           'At Kensal Green Cemetery in June 1959',
         ],
         a: 'Indoors at St Pancras Town Hall on 30 January 1959',
@@ -2902,7 +2902,7 @@ const KT5_LESSONS = [
       },
       {
         stage: 4,
-        q: 'What verdicts did the Old Bailey jury return on 16 December 1970 in the `Mangrove Nine` trial?',
+        q: 'What verdicts did the Old Bailey jury return on 16 December 1971 in the `Mangrove Nine` trial?',
         options: [
           'All nine defendants were acquitted of incitement to riot (with five, including Crichlow, Howe, Jones-LeCointe, and Beese, cleared of every single charge)',
           'All nine were convicted of riot and jailed for four years',
@@ -2979,7 +2979,7 @@ const KT5_LESSONS = [
         a_topic: 'Claudia Jones and the 1959 Caribbean Carnival',
         a_answer:
           'One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.',
-        b_topic: 'the trial of the ‘Mangrove Nine’ (1970)',
+        b_topic: 'the trial of the ‘Mangrove Nine’ (1971)',
         b_answer:
           'One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.',
       },
@@ -2994,7 +2994,7 @@ const KT5_LESSONS = [
         },
         sourceB: {
           title:
-            'Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1970).',
+            'Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1971).',
           provenance: 'Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).',
           text: 'Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.',
         },
@@ -3003,9 +3003,9 @@ const KT5_LESSONS = [
         tier_2m:
           '<p>Source A is useful because it is a real 1970 photo showing protesters with Black Panther signs surrounded by lots of uniformed police officers. Source B is useful because it says twelve searches found no drugs, all nine were cleared of riot, and Judge Clarke admitted racial hatred on both sides.</p>',
         tier_5m:
-          '<p>Source A is useful for studying Black activism and policing in Notting Hill because its 9 August 1970 photograph shows British Black Panther banners on a peaceful street march surrounded by heavy police lines. From my own knowledge, over 500 police officers policed just 150 marchers defending Frank Crichlow’s Mangrove Restaurant, and because this photo comes from the Old Bailey trial file (CRIM 1/5261) it is authentic visual evidence.</p><p>Source B is even more useful because it is a confidential December 1970 Home Office/Scotland Yard memo admitting twelve raids on 8 All Saints Road found zero drugs, all nine defendants (including Darcus Howe and Altheia Jones-LeCointe) were acquitted of riot, and Judge Clarke made the first judicial admission of police racial hatred.</p>',
+          '<p>Source A is useful for studying Black activism and policing in Notting Hill because its 9 August 1970 photograph shows British Black Panther banners on a peaceful street march surrounded by heavy police lines. From my own knowledge, over 500 police officers policed just 150 marchers defending Frank Crichlow’s Mangrove Restaurant, and because this photo comes from the Old Bailey trial file (CRIM 1/5261) it is authentic visual evidence.</p><p>Source B is even more useful because it is a confidential December 1971 Home Office/Scotland Yard memo admitting twelve raids on 8 All Saints Road found zero drugs, all nine defendants (including Darcus Howe and Altheia Jones-LeCointe) were acquitted of riot, and Judge Clarke made the first judicial admission of police racial hatred.</p>',
         tier_8m:
-          '<p><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p><p><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1970. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>',
+          '<p><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p><p><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1971. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>',
       },
       q2b: {
         sourceLabel: 'Source B',

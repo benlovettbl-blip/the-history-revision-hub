@@ -86,7 +86,7 @@ function loadUnitData() {
 
 const MILESTONE_SPINE = [
   { date: 'Jan 1066', title: 'Death of Edward the Confessor & Coronation of Harold II', desc: 'Childless King Edward dies on 5 January; the Witan elects experienced Earl Harold Godwinson rather than young Edgar Ætheling, sparking rival claims.' },
-  { date: 'Sep 1066', title: 'Battles of Fulford Gate & Stamford Bridge in Yorkshire', desc: 'Harald Hardrada and Tostig crush Edwin and Morcar at Fulford before Harold II marches north 185 miles to destroy the Viking host at Stamford Bridge.' },
+  { date: 'Sep 1066', title: 'Battles of Fulford Gate & Stamford Bridge in Yorkshire', desc: 'Harald Hardrada and Tostig crush Edwin and Morcar at Fulford before Harold II marches north 190 miles to destroy the Viking host at Stamford Bridge.' },
   { date: '14 Oct 1066', title: 'Battle of Hastings: Norman Combined Arms Break the Shieldwall', desc: 'Marching south exhausted, Harold’s housecarls hold Senlac Ridge for hours until Norman archers, cavalry, feigned retreats, and Harold’s death seal victory.' },
   { date: 'Dec 1066', title: 'Submission at Berkhamsted & Coronation at Westminster', desc: 'After terrorising south-east shires and isolating London, William accepts English noble submission and is crowned king on Christmas Day.' },
   { date: '1067–1070', title: 'Motte-and-Bailey Castles, Exeter Siege & the Harrying of the North', desc: 'Facing rebellions across the West, North, and Fenland Ely, William secures towns with castles and ravages Yorkshire crops and villages in winter 1069–70.' },

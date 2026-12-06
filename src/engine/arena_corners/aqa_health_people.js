@@ -186,8 +186,8 @@ export const AQA_HEALTH_PEOPLE_CORNERS = {
         "badgeBg": "#dbeafe",
         "label": "CATASTROPHIC MORTALITY",
         "title": "Catastrophic Mortality",
-        "detail": "Losing 30–40% of the population emptied whole villages and left deep trauma across generations.",
-        "starter": "&ldquo;Our corner (Catastrophic Mortality) mattered most because losing 30–40% of the population emptied whole villages and left deep trauma across generations.&rdquo;"
+        "detail": "Losing around 40% of the population emptied whole villages and left deep trauma across generations.",
+        "starter": "&ldquo;Our corner (Catastrophic Mortality) mattered most because losing around 40% of the population emptied whole villages and left deep trauma across generations.&rdquo;"
       },
       {
         "corner": "Corner 3",

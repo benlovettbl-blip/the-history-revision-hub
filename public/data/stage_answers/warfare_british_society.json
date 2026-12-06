@@ -2466,8 +2466,8 @@
           }
         ],
         "watch_out": "Keep examples inside 1899–1902 and link Boer War directly to the question focus",
-        "prose_hash": "8a2b46cff1",
-        "prose_fp": "350bb601",
+        "prose_hash": "c89b602b39",
+        "prose_fp": "6430dea7",
         "question_hash": "b990a12321"
       }
     ],
@@ -3405,8 +3405,8 @@
           }
         ],
         "watch_out": "Keep examples inside 1914–1990 and link fear of nuclear war directly to the question focus",
-        "prose_hash": "a59dd5aecb",
-        "prose_fp": "5740370b",
+        "prose_hash": "6fc9a0d885",
+        "prose_fp": "c3a1de87",
         "question_hash": "fca8ccf539"
       },
       {
@@ -3454,8 +3454,8 @@
           }
         ],
         "watch_out": "Keep examples inside 1914–present and link influence of war reporting directly to the question focus",
-        "prose_hash": "791aea439c",
-        "prose_fp": "0bcebee3",
+        "prose_hash": "72c6df8955",
+        "prose_fp": "3ad28ac0",
         "question_hash": "c83944f4c1"
       }
     ],
@@ -3505,8 +3505,8 @@
           }
         ],
         "watch_out": "Keep examples inside 1914–June 1916 and link Western Front directly to the question focus",
-        "prose_hash": "51ec304409",
-        "prose_fp": "68ee20b1",
+        "prose_hash": "1710e5204a",
+        "prose_fp": "59e7abb1",
         "question_hash": "8854c21530"
       },
       {
@@ -5387,22 +5387,12 @@
       },
       {
         "stage": 5,
+        "prose_hash": "067296d397",
+        "question_hash": "75b1498df4",
         "passage": [
           {
-            "hint": "evaluating strengths & limitations",
-            "bullet": "evaluating strengths & limitations → Four-Step Q2 Chain & Dual-Source Utility, locking 16/16 marks cleanly"
-          },
-          {
-            "hint": "targeted follow-up questions",
-            "bullet": "targeted follow-up questions → Locking 16/16 marks in Section A pairs dual-source utility with airtight follow-ups"
-          },
-          {
-            "hint": "selecting archival sources",
-            "bullet": "selecting archival sources → Every Q2a paragraph weaves Source Content + accurate London historical context + Provenance strengths"
-          },
-          {
-            "hint": "Key point 4",
-            "bullet": "Key point 4 → Turns archival knowledge into crystal-clear Content-Context-Provenance paragraphs and airtight 4-row"
+            "hint": "Key point 1",
+            "bullet": "Every Q2a paragraph weaves Source Content + accurate London historical context + Provenance strengths and limits linked to the enquiry"
           }
         ],
         "context": [
@@ -5417,22 +5407,20 @@
         ],
         "stems": [
           {
-            "badge": "CONTRASTING FORCE",
-            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Once ____________ occurred, ____________ rapidly"
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
           },
           {
-            "badge": "SIGNIFICANCE",
-            "stem": "This proved decisive for ____________ by ensuring"
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
           }
         ],
-        "watch_out": "Keep examples inside 16-Mark Mastery and link evaluating strengths & limitations directly to the question focus",
-        "prose_hash": "3875225f86",
-        "prose_fp": "f40b3d29",
-        "question_hash": "75b1498df4"
+        "watch_out": "Link facts directly to the question: Turns archival knowledge into crystal-clear Content-Context-Provenance paragraphs and airtight 4-row follow-ups.",
+        "prose_fp": "baa60b6b"
       }
     ]
   }

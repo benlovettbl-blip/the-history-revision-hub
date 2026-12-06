@@ -87,7 +87,7 @@ const KT2_LESSONS = [
         },
         vss_stat: '10% Cash Down • 1.5m Speculators',
         vss_html:
-          'Rampant <strong>speculation</strong> and buying shares on borrowed margin credit masked unsold goods, setting up the <strong>1929 Wall Street Crash</strong>.',
+          'Rampant <strong>speculation</strong> and buying "on the margin" masked agricultural overproduction and unsold goods before the <strong>1929 Wall Street Crash</strong>.',
         paragraphs: [
           '<span class="para-ref">[1.1]</span> Beneath the glitter of 1929 lay dangerous financial <strong>speculation</strong>. Over one and a half million Americans chased easy fortunes on New York’s Wall Street stock market, driving share values four times higher between 1924 and 1929. Rather than saving gradually, small investors embraced "buying on the margin", paying just ten per cent cash down and borrowing the remaining ninety per cent from brokers.',
           '<span class="para-ref">[1.2]</span> This credit pyramid rested on fragile foundations. Because forty-two per cent of households lived below the poverty line, families stopped buying new cars and radios once wealthier homes were full. Warehouses overflowed while high US tariffs blocked exports to Europe. Even as industrial production dipped in summer 1929, banks kept lending recklessly for share purchases before the <strong>Wall Street Crash</strong>.',
@@ -715,7 +715,7 @@ const KT2_LESSONS = [
           'A second way was the 1935 Works Progress Administration (WPA), which employed over eight million men and women building schools, roads, airports, and federal arts projects.',
       },
       q5: {
-        question: 'In what ways were the lives of Americans affected by FDR’s Alphabet Agencies between 1933 and 1938? [8 marks]',
+        question: 'In what ways were the lives of Americans affected by FDR’s Alphabet Agencies between 1933 and 1938? Explain your answer. [8 marks]',
         tier_l1:
           'The CCC gave young men jobs planting trees, the WPA built schools and roads, and the TVA brought electricity to poor farms in the South.',
         tier_l2:
@@ -1108,7 +1108,7 @@ const KT2_LESSONS = [
           'For Indigenous Americans, John Collier’s 1934 "Indian Reorganization Act" ended forced reservation land sell-offs and created seventy-five thousand CCC jobs, though reservation poverty persisted.',
       },
       q5: {
-        question: 'In what ways were the lives of different groups of Americans affected by opposition to and limits within the New Deal? [8 marks]',
+        question: 'In what ways were the lives of different groups of Americans affected by opposition to and limits within the New Deal? Explain your answer. [8 marks]',
         tier_l1:
           'The Supreme Court stopped the NRA and AAA, leaving farmers without early help. Also African Americans missed out on Social Security pensions and southern CCC camps were segregated.',
         tier_l2:
@@ -1492,7 +1492,7 @@ const KT2_LESSONS = [
           'For African Americans, over one million migrated for defence work after Executive Order 8802 or served in units like the Tuskegee Airmen, inspiring the Double V civil rights movement.',
       },
       q5: {
-        question: 'In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? [8 marks]',
+        question: 'In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? Explain your answer. [8 marks]',
         tier_l1:
           'In the 1930s, people went to the cinema, listened to the radio, and danced to swing music to forget the Depression. Then WWII gave everybody factory jobs.',
         tier_l2:

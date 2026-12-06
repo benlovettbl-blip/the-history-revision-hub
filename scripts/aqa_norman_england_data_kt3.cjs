@@ -545,7 +545,7 @@ const KT3_LESSONS = [
         },
         paragraphs: [
           '<span class="para-ref">[4.1]</span> Keeping order across huge English sees required tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Following Lanfranc’s reforms, every bishop split his diocese into regional archdeaconries supervised by trusted Norman archdeacons, subdivided further into smaller rural deaneries. Archdeacons toured parishes yearly inspecting altars, books, clerical behaviour, and Church court fines.',
-          '<span class="para-ref">[4.2]</span> At ground level, village <strong>parish priests</strong> experienced far more continuity than lofty cathedral bishops. Appointed by the local manor lord and paid humbly from glebe strips and tithe shares, most remained native-born Englishmen sharing peasant hardships. Still, over two thousand wooden village churches gained sturdy stone chancels and carved Norman doorways.',
+          '<span class="para-ref">[4.2]</span> At ground level, village <strong>parish priests</strong> worked in the everyday world as <strong>secular clergy</strong>, unlike monks living by abbey vows as <strong>regular clergy</strong>. Appointed by the local manor lord and paid humbly from glebe strips and tithes, most remained native-born Englishmen sharing peasant hardships. Over two thousand village churches gained sturdy stone chancels and carved doorways.',
         ],
       },
       {
@@ -824,7 +824,7 @@ const KT3_LESSONS = [
           'Under <strong>William II</strong> (<strong>William Rufus</strong>), clerk <strong>Ranulf Flambard</strong> drove harsh <strong>royal exploitation</strong> of <strong>Church vacancies</strong> for cash.',
         paragraphs: [
           '<span class="para-ref">[2.1]</span> Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.',
-          '<span class="para-ref">[2.2]</span> Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Royal bailiffs stripped manor profits and taxed tenants directly into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.',
+          '<span class="para-ref">[2.2]</span> Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Even in 1088, Rufus dragged rebel Bishop William of St Calais before a king’s secular court—rejecting clerical immunity long before Anselm arrived. Meanwhile royal bailiffs stripped manor profits into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.',
         ],
       },
       {

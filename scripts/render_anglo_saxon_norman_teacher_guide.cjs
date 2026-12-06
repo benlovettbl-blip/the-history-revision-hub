@@ -115,7 +115,7 @@ async function main() {
     curriculumFocus:
       'Pearson Edexcel GCSE (9–1) History Paper 2 Booklet B Option B1: Anglo-Saxon and Norman England, c1060–88 (KT1 Conquest 1060–66; KT2 Securing the Kingdom 1066–87; KT3 Norman England 1066–88).',
     disciplinaryThreads:
-      'Paper 2 Booklet B Tariffs: Q4(a) Describe Two Features (4m, 2×2m), Q4(b) Explain Why (12m + own knowledge), and Q4(c)(i)/(ii) Evaluative Essay (16m, choice of two, zero SPaG).',
+      'Paper 2 Booklet B Tariffs: Q1(a)/(b) Describe One Feature (2×2m), Q2 Explain Why (12m, max 8/12 if <3 aspects), and Q3/Q4 Evaluative Essay (16m, max 11/16 if <3 aspects; 0 SPaG) (16m, choice of two, zero SPaG).',
     summaryFallback:
       'Provides walk-in lesson cribs across all 12 canonical enquiries from Edward the Confessor’s shire-and-writ kingdom and the 1066 battles of Gate Fulford, Stamford Bridge, and Hastings to castles, rebellions, the Harrying of the North, conditional feudalism, Lanfranc’s Romanesque Church, Domesday Book, and the 1088 rebellion.',
     safeguardingDefault:

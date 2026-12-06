@@ -3,19 +3,19 @@
   "voiceKey": "male_historian",
   "clips": {
     "l01_s1": {
-      "hash": "81adbea25ef879e1",
-      "bytes": 123212,
-      "updatedAt": "2026-11-21T11:58:20.465Z"
+      "hash": "559387fdfee9dad9",
+      "bytes": 72716,
+      "updatedAt": "2026-12-06T01:19:15.365Z"
     },
     "l01_s2": {
-      "hash": "6562469d48530cf1",
-      "bytes": 86780,
-      "updatedAt": "2026-11-21T11:58:20.472Z"
+      "hash": "b87f15b4ffc9d6f5",
+      "bytes": 56492,
+      "updatedAt": "2026-12-06T01:20:03.927Z"
     },
     "l01_s3": {
-      "hash": "a7334fdcdb3a7147",
-      "bytes": 88940,
-      "updatedAt": "2026-11-21T11:58:20.472Z"
+      "hash": "570a91452193d30b",
+      "bytes": 56972,
+      "updatedAt": "2026-12-06T01:20:06.976Z"
     },
     "l01_s4": {
       "hash": "e9f3a5230ee456c0",

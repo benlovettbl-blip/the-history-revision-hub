@@ -455,6 +455,20 @@
       "voiceKey": "female_historian",
       "badge": "Living Archive · Primary Record",
       "updatedAt": "2026-11-30T00:04:27.648Z"
+    },
+    "lesson_4_4_sE": {
+      "hash": "873d0ce6849031c1",
+      "bytes": 108236,
+      "voiceKey": "male_historian",
+      "badge": "Sydney Silverman MP Moving the S…",
+      "updatedAt": "2026-12-05T23:37:50.049Z"
+    },
+    "lesson_5_4_ep2_sB": {
+      "hash": "89ed2d8b890e0b46",
+      "bytes": 116972,
+      "voiceKey": "male_historian",
+      "badge": "Extract from the Red-Ink \"Dear B…",
+      "updatedAt": "2026-12-05T23:37:51.155Z"
     }
   }
 }

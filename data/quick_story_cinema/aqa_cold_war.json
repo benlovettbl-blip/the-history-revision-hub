@@ -1547,7 +1547,7 @@
             {
               "kicker": "GERMANY SPLIT",
               "title": "Permanent Partition",
-              "sub": "No peace treaty; two **rival Germanys** till 1990",
+              "sub": "No peace treaty; two **rival Germanys** for decades",
               "stat": "FRG vs GDR",
               "tone": "gold"
             },
@@ -2356,7 +2356,7 @@
         {
           "type": "pair",
           "badge": "Guerrilla War",
-          "date": "1960–1965",
+          "date": "1960–1963",
           "top": {
             "kicker": "HO CHI MINH TRAIL",
             "title": "Vietcong Tunnel Fighters",
@@ -2374,7 +2374,7 @@
         {
           "type": "pair",
           "badge": "Air Mobility",
-          "date": "1964–1968",
+          "date": "1961–1963",
           "top": {
             "kicker": "GULF OF TONKIN (1964)",
             "title": "Johnson Sent Ground Troops",
@@ -2410,7 +2410,7 @@
         {
           "type": "strip3",
           "badge": "Three Rungs of Escalation",
-          "date": "1954–1968",
+          "date": "1954–1963",
           "rows": [
             {
               "kicker": "1954 · GENEVA",
@@ -2425,7 +2425,7 @@
               "tone": "red"
             },
             {
-              "kicker": "1964+ · ESCALATION",
+              "kicker": "1961–63 · BUILD-UP",
               "title": "Combat Troops & Backlash",
               "sub": "Helicopter war bred **anti-war opposition** at home",
               "tone": "blue"
@@ -2436,7 +2436,7 @@
           "type": "verdict3",
           "variant": "thematic_change",
           "badge": "Historical Verdict",
-          "date": "1954–1968",
+          "date": "1954–1963",
           "cards": [
             {
               "kicker": "MISREADING ASIA",
@@ -2612,7 +2612,7 @@
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/aqa_cold_war/l06_b2_geneva_conference_1954.jpg",
           "caption": "Geneva partition, Vietcong guerrilla resistance, and US helicopter escalation show step-by-step entrapment.",
-          "sourceTag": "COMPARISON · 1954–1968",
+          "sourceTag": "COMPARISON · 1954–1963",
           "sourceMeta": "Geneva, tunnels & helicopter war",
           "compareImages": [
             {
@@ -2669,8 +2669,8 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/aqa_cold_war/l06_banner_dien_bien_phu_1954.jpg",
-          "caption": "By 1968, Vietnam’s endless stalemate forced US leaders to rethink confrontation with China and Russia.",
-          "sourceTag": "1968 CONSEQUENCES",
+          "caption": "By November 1963, Diem’s fall and entrenched guerrilla resistance left over 16,300 US advisers deeply entangled in Vietnam.",
+          "sourceTag": "BY LATE 1963",
           "sourceMeta": "Path toward superpower talks",
           "graphicIdx": 8,
           "scale": 1,

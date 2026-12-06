@@ -755,16 +755,16 @@
                     "lessonIndex": 3,
                     "stageIndex": 4,
                     "searchTerm": "Peasants’ Revolt of 1381",
-                    "gloss": "Loss of 30–40% of Britain’s population shattering feudal control and prompting clean-up orders. Shook England’s social order and sparked temporary royal clean-up rules, yet left Galenic medical theory completely intact.",
+                    "gloss": "Loss of around 40% of Britain’s population shattering feudal control and prompting clean-up orders. Shook England’s social order and sparked temporary royal clean-up rules, yet left Galenic medical theory completely intact.",
                     "children": [
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "30–40% population loss: Loss of 30–40% of",
+                        "label": "around 40% population loss: Loss of around",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Peasants’ Revolt of 1381",
-                        "gloss": "30–40% population loss: Loss of 30–40% of"
+                        "gloss": "around 40% population loss: Loss of around"
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",

@@ -194,8 +194,8 @@
           }
         ],
         "watch_out": "Stay inside 1509–1514 and link character directly to the question without drifting past 1540",
-        "prose_hash": "19f32928f6",
-        "prose_fp": "a46298f8",
+        "prose_hash": "2dc5421869",
+        "prose_fp": "81b8b67e",
         "question_hash": "72c6b52d45"
       },
       {
@@ -1682,22 +1682,12 @@
       },
       {
         "stage": 5,
+        "prose_hash": "dc2f762087",
+        "question_hash": "4685645eca",
         "passage": [
           {
-            "hint": "Privy Council",
-            "bullet": "Privy Council → 1540 Survival of Cromwell’s Institutions After His Execution"
-          },
-          {
-            "hint": "extent of change",
-            "bullet": "extent of change → Assessing Cromwell’s legacy divides historians between two clear perspectives"
-          },
-          {
-            "hint": "bureaucratic state vs personal",
-            "bullet": "bureaucratic state vs personal → Under the Traditional View, Cromwell masterminded a constitutional revolution in Tudor government"
-          },
-          {
-            "hint": "Key point 4",
-            "bullet": "Key point 4 → Proved Cromwell’s departments could run England without a single Chief Minister—even while court faction still ruled Henry"
+            "hint": "Key point 1",
+            "bullet": "Under the Traditional View, Cromwell masterminded a constitutional revolution in Tudor government"
           }
         ],
         "context": [
@@ -1712,22 +1702,20 @@
         ],
         "stems": [
           {
-            "badge": "CONTRASTING FORCE",
-            "stem": "Whereas ____________ relied on ____________, ____________ instead"
-          },
-          {
             "badge": "TURNING POINT",
-            "stem": "Once ____________ occurred, ____________ rapidly"
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
           },
           {
-            "badge": "SIGNIFICANCE",
-            "stem": "This proved decisive for ____________ by ensuring"
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
           }
         ],
-        "watch_out": "Stay inside 1534–1540 and link Privy Council directly to the question without drifting past 1540",
-        "prose_hash": "79ac886376",
-        "prose_fp": "8438597e",
-        "question_hash": "4685645eca"
+        "watch_out": "Link facts directly to the question: Proved Cromwell’s departments could run England without a single Chief Minister—even while court faction still ruled Henry.",
+        "prose_fp": "d03a32ba"
       }
     ],
     "lesson_8": [
@@ -1880,22 +1868,12 @@
       },
       {
         "stage": 4,
+        "prose_hash": "7d3f421a1d",
+        "question_hash": "c3f7e0bf06",
         "passage": [
           {
-            "hint": "Thomas Howard, Duke of",
-            "bullet": "Thomas Howard, Duke of → Sudden Arrest at the Privy Council Table, tearing off Cromwell’s Garter"
-          },
-          {
-            "hint": "Catherine Howard",
-            "bullet": "Catherine Howard → Sensing Henry’s resentment, sixty-six-year-old Thomas Howard, Duke of Norfolk replayed the 1529 Boleyn strategy with lethal skill"
-          },
-          {
-            "hint": "1540",
-            "bullet": "1540 → Placing his lively teenage niece Catherine Howard inside Anne’s household, Norfolk and Gardiner hosted quiet riverside suppers"
-          },
-          {
-            "hint": "10 June 1540",
-            "bullet": "10 June 1540 → Repeated the exact 1529 Boleyn playbook—dangling Norfolk’s lively teenage niece before Henry while framing Cromwell for heresy and"
+            "hint": "Key point 1",
+            "bullet": "Exploiting the Cleves crisis and Henry’s conservative sympathy after the 1539 Act of Six Articles, Norfolk and Gardiner orchestrated quiet court suppers to undermine Cromwell"
           }
         ],
         "context": [
@@ -1910,22 +1888,20 @@
         ],
         "stems": [
           {
-            "badge": "TRIGGER",
-            "stem": "Triggered by ____________, ____________ confronted"
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
           },
           {
-            "badge": "DECISIVE ACTION",
-            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
           },
           {
-            "badge": "LONG-TERM LEGACY",
-            "stem": "Over time, ____________ reshaped Tudor England by"
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
           }
         ],
-        "watch_out": "Stay inside Spring–10 June 1540 and link Thomas Howard, Duke of directly to the question without drifting past 1540",
-        "prose_hash": "08236e3480",
-        "prose_fp": "115dda15",
-        "question_hash": "c3f7e0bf06"
+        "watch_out": "Link facts directly to the question: Repeated Norfolk’s 1529 court-faction strategy—weaponising the Cleves collapse and Calais heresy accusations to bring down Cromwell.",
+        "prose_fp": "05cd786c"
       },
       {
         "stage": 5,
@@ -1972,8 +1948,8 @@
           }
         ],
         "watch_out": "Stay inside June–28 July 1540 and link fall directly to the question without drifting past 1540",
-        "prose_hash": "fbffe1b278",
-        "prose_fp": "3c408434",
+        "prose_hash": "29a7677518",
+        "prose_fp": "e2925de7",
         "question_hash": "8af90440ac"
       }
     ],
@@ -2664,8 +2640,8 @@
           }
         ],
         "watch_out": "Stay inside 1536–1540s and link who benefited directly to the question without drifting past 1540",
-        "prose_hash": "868082144f",
-        "prose_fp": "89a8e829",
+        "prose_hash": "4299c6cb82",
+        "prose_fp": "c80ed9d3",
         "question_hash": "0c6b5d195e"
       },
       {

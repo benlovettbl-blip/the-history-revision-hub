@@ -1058,21 +1058,30 @@ async function runBatchTtsJobs(apiKey, voiceId, persona, jobs) {
       batchResult.response?.inlinedResponses ||
       [];
 
-    responses.forEach((entry, idx) => {
+    for (let idx = 0; idx < responses.length; idx++) {
+      const entry = responses[idx];
       const job = chunk[idx];
-      if (!job) return;
+      if (!job) continue;
       const b64 = entry?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)
         ?.inlineData?.data;
+      let bytes = 0;
       if (!b64) {
-        throw new Error(`Missing inlineData audio in batch response for ${job.label}`);
+        console.warn(`   ⚠️  Missing inlineData in batch for ${job.label}; retrying via realtime TTS...`);
+        bytes = await synthesizeStudioMp3(apiKey, voiceId, persona.style, job.text, job.outMp3Path, 'gemini-3.8-flash-tts');
+        job.onComplete(bytes);
+        completedTotal++;
+        console.log(
+          `   [${completedTotal}/${jobs.length}] ✓ ${job.label} (${Math.round(bytes / 1024)} KB · realtime-fallback)`,
+        );
+        continue;
       }
-      const bytes = encodeWavBufferToMp3(Buffer.from(b64, 'base64'), job.outMp3Path, job.text);
+      bytes = encodeWavBufferToMp3(Buffer.from(b64, 'base64'), job.outMp3Path, job.text);
       job.onComplete(bytes);
       completedTotal++;
       console.log(
         `   [${completedTotal}/${jobs.length}] ✓ ${job.label} (${Math.round(bytes / 1024)} KB · batch-50%-off)`,
       );
-    });
+    }
   }
 
   async function batchWorker(workerIdx) {
@@ -1088,35 +1097,48 @@ async function runBatchTtsJobs(apiKey, voiceId, persona, jobs) {
   await Promise.all(Array.from({ length: workerCount }, (_, i) => batchWorker(i)));
 }
 
-async function runDualLaneQueue(apiKey, voiceId, persona, jobs) {
+async function runDualLaneQueue(apiKey, voiceId, persona, jobs, { realtime = false } = {}) {
   if (jobs.length === 0) return;
 
-  // Bulk synthesis (>= 4 clips): use Gemini Batch API directly (50% cheaper & bypasses 100-RPD limit!)
-  if (jobs.length >= 4) {
+  // Bulk synthesis (>= 4 clips) unless --realtime forced: use Gemini Batch API (50% cheaper & bypasses 100-RPD limit!)
+  if (!realtime && jobs.length >= 4) {
     await runBatchTtsJobs(apiKey, voiceId, persona, jobs);
     return;
   }
 
-  // Small delta edit (1–3 clips): try fast synchronous synthesis first, auto-falling back to Batch on 429!
+  // Realtime mode or small delta edit (1–3 clips): synchronous synthesis with polite 429 retry
   const fallbackBatchJobs = [];
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
-    try {
-      const bytes = await synthesizeStudioMp3(
-        apiKey,
-        voiceId,
-        persona.style,
-        job.text,
-        job.outMp3Path,
-        'gemini-3.8-flash-lite-tts',
-      );
-      job.onComplete(bytes);
-      console.log(`   [${i + 1}/${jobs.length}] ✓ ${job.label} (${Math.round(bytes / 1024)} KB · realtime)`);
-    } catch (err) {
-      console.warn(`   🔄 Real-time quota full for ${job.label}; routing to Batch API...`);
-      fallbackBatchJobs.push(...jobs.slice(i));
-      break;
+    let done = false;
+    for (let attempt = 0; attempt < (realtime ? 3 : 1); attempt++) {
+      try {
+        const bytes = await synthesizeStudioMp3(
+          apiKey,
+          voiceId,
+          persona.style,
+          job.text,
+          job.outMp3Path,
+          'gemini-3.8-flash-lite-tts',
+        );
+        job.onComplete(bytes);
+        console.log(`   [${i + 1}/${jobs.length}] ✓ ${job.label} (${Math.round(bytes / 1024)} KB · realtime)`);
+        done = true;
+        break;
+      } catch (err) {
+        if (realtime && attempt < 2 && /429|rate|quota|503|timeout/i.test(String(err.message || err))) {
+          const waitMs = 15000 * (attempt + 1);
+          console.warn(`   ⏳ Realtime TTS backoff (${Math.round(waitMs / 1000)}s) for ${job.label}...`);
+          await new Promise((r) => setTimeout(r, waitMs));
+          continue;
+        }
+        if (realtime) throw err;
+        console.warn(`   🔄 Real-time quota full for ${job.label}; routing to Batch API...`);
+        fallbackBatchJobs.push(...jobs.slice(i));
+        break;
+      }
     }
+    if (!done && !realtime) break;
   }
 
   if (fallbackBatchJobs.length > 0) {
@@ -1151,7 +1173,7 @@ function saveHashManifest(manifestPath, data) {
   }
 }
 
-async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, skipTts = false } = {}) {
+async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, skipTts = false, realtime = false } = {}) {
   const unitJsonPath = path.join(ROOT, 'data', `${unitId}.json`);
   if (!fs.existsSync(unitJsonPath)) {
     console.log(`⏭️  [Studio Media Engine] No data/${unitId}.json found — skipping.`);
@@ -1430,7 +1452,7 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
   }
 
   const voiceId = await ensureHouseVoiceId(apiKey, persona.key);
-  await runDualLaneQueue(apiKey, voiceId, persona, ttsJobs);
+  await runDualLaneQueue(apiKey, voiceId, persona, ttsJobs, { realtime });
 
   if (hasLessonAudio) {
     const alignedCount = buildUnitLessonTimingsJson(ROOT, unitId);
@@ -1478,6 +1500,7 @@ async function main() {
     initAudio: args.includes('--init-audio'),
     forceAudio: args.includes('--force-audio'),
     skipTts: args.includes('--skip-tts'),
+    realtime: args.includes('--realtime'),
   };
   const skipR2 = args.includes('--skip-r2') || opts.skipTts;
 

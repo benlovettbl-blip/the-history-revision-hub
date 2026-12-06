@@ -62,7 +62,7 @@ const RAW_LESSON_VOCAB_10 = {
   4: ['Putney', 'Taunton MP', 'Reformation Parliament', 'Supplication', 'Submission of Clergy', 'Restraint of Appeals', 'Imperial kingship', 'Thomas Cranmer', 'Principal Secretary', 'Vicegerent'],
   5: ['Jan 1536 Miscarriage', 'Mark Smeaton', 'Privy Chamber purge', '19 May 1536', 'Jane Seymour', '2nd Succession Act', 'Lady Mary', 'Prince Edward', 'Edward Seymour', 'Whitehall Mural'],
   6: ['First Fruits & Tenths', 'Valor Ecclesiasticus', 'Court of Augmentations', 'Sir Richard Rich', 'Court of Wards', 'Privy Council', 'Laws in Wales Act', 'Liberties Act', 'Council of the North', 'Statute law'],
-  7: ['Truce of Nice', 'Duchy of Cleves', 'Hans Holbein', 'Act of Six Articles', 'Transubstantiation', 'Rochester 1540', 'Duke of Norfolk', 'Stephen Gardiner', 'Catherine Howard', 'Act of Attainder'],
+  7: ['Truce of Nice', 'Duchy of Cleves', 'Hans Holbein', 'Act of Six Articles', 'Transubstantiation', 'Rochester 1540', 'Duke of Norfolk', 'Stephen Gardiner', 'Norfolk and Gardiner', 'Act of Attainder'],
   8: ['Defender of the Faith', 'Martin Luther', 'Anticlericalism', 'Richard Hunne', 'Collectanea', 'Annates', 'Act of Succession', 'Act of Supremacy', 'Oath of Succession', 'Treason Act 1534'],
   9: ['Elizabeth Barton', 'Bishop John Fisher', 'Sir Thomas More', 'Margaret Roper', 'Carthusian monks', 'Thomas Cranmer', 'Ten Articles 1536', 'Royal Injunctions', 'Becket’s Shrine', 'Great Bible 1539'],
   10: ['Purgatory', 'Alms & hospitality', 'Sanctuary', '1535 Visitations', 'Layton & Legh', 'Compendium', 'Lesser Houses <£200', '2nd Dissolution Act', 'Lacock Abbey', 'Vagabondage'],
@@ -91,18 +91,16 @@ function adaptEeeCoverHtmlToB3(rawHtml) {
   return rawHtml
     .replace(/Early Elizabethan England,\s*1558[–-]88/g, 'Henry VIII and his Ministers, 1509–40')
     .replace(/Option B4 \(1HI0\/B4\)/g, 'Option B3 (1HI0/B3)')
-    .replace(/Q1 &bull; Two Features/g, 'Q4(a) &bull; Two Features')
     .replace(/Two separate 2-mark features \(1a &amp; 1b\)\./g, 'Two separate 2-mark features (Feature 1 &amp; Feature 2).')
-    .replace(/Q2 &bull; Explain Why/g, 'Q4(b) &bull; Explain Why')
     .replace(/Q3 \/ Q4 &bull; How Far Agree/g, 'Q4(c) &bull; How Far Agree')
     .replace(/Choose Q3 OR Q4 \(zero SPaG\)\./g, 'Choose (c)(i) OR (c)(ii) (zero SPaG).')
     .replace(
       /Q1<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/2\)<\/span>/g,
-      'Q4(a)<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>',
+      'Q1(a)/(b)<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>',
     )
     .replace(
       /Q2 \/ Q3<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/12&bull;16\)<\/span>/g,
-      'Q4(b)/(c)<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;16)</span>',
+      'Q2 / Q3<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;16)</span>',
     )
     .replace(/>Q1 Feat</g, '>Q4a Feat<')
     .replace(/unit=eee/g, 'unit=henry_viii_ministers');
@@ -148,7 +146,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           marks: 16,
           extType: 'Q3',
           extLabel: 'Q4c Agree',
-          tariff: 'Question 4(c) &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)',
+          tariff: 'Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [16 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -158,7 +156,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           marks: 12,
           extType: 'Q2',
           extLabel: 'Q4b Why',
-          tariff: 'Question 4(b) &bull; Explain Why (18 mins)',
+          tariff: 'Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -251,7 +249,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was prosecuting 264 wealthy landowners—including peers, bishops, and knights—in Chancery and Star Chamber and ordering illegal hedges pulled down, which won praise from poor villagers yet earned bitter gentry hostility.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why Cardinal Wolsey fell from power in October 1529. [12 marks]',
         stimulus: ['the failure of the divorce proceedings at Blackfriars (1529)', 'the influence of Anne Boleyn and court nobles'],
         wagoll: 'First, the collapse of the Blackfriars legatine court in July 1529 shattered Wolsey’s sole remaining justification for holding supreme power. For two years Wolsey had assured Henry VIII that papal diplomacy would annul his marriage to Catherine of Aragon; once Catherine appealed to Rome, Campeggio adjourned Blackfriars on 30 July for summer recess, and Charles V-dominated Pope Clement VII recalled the suit to Rome, Henry realised Papal Legate Wolsey could never deliver the divorce.\n\nSecond, Anne Boleyn and her aristocratic allies—her father Viscount Rochford and uncles/allies the Dukes of Norfolk and Suffolk—exploited Henry’s fury to poison his trust in Wolsey. Keeping Wolsey away from Henry during the autumn 1529 progress at Grafton, the Boleyn faction whispered that Cardinal Wolsey secretly valued papal authority above his King’s marriage, while nobles eagerly revenged fifteen years of Star Chamber humiliations, enclosure prosecutions, and the 1526 Eltham purge.\n\nFinally, beyond the prompts, Wolsey’s humiliating foreign and domestic isolation—culminating in the August 1529 Treaty of Cambrai and memories of the 1525 Amicable Grant—left him without a single defender. When France and Charles V made peace behind England’s back at Cambrai in August 1529, Wolsey’s pro-French strategy lay in ruins alongside his domestic unpopularity, prompting Henry to indict him under Praemunire in October 1529.',
@@ -302,7 +300,7 @@ const KT_METADATA = {
         { boxNum: 5, date: '1534–1540', title: 'Finance & Bureaucratic Courts', kt: 'KT 2.3', leftCue: 'First Fruits & 1535 Valor Survey', rightCue: 'Court of Augmentations & Wards', teacherLeft: 'Redirected £40,000/yr in First Fruits & Tenths and valued £160,000+ monastic income in six months.', teacherRight: 'Created salaried, audited state courts—Augmentations (1536 under Rich) and Wards (1540)—doubling Crown income.' },
         { boxNum: 6, date: '1536–1540', title: 'Privy Council, Wales & Statute Law', kt: 'KT 2.3', leftCue: '~20-Man Privy Council & Liberties', rightCue: '137 Acts in 7 Parliament Sessions', teacherLeft: 'Streamlined 50-man Council into a 20-man minuted Privy Council; united Wales (1536) and reorganised York Council.', teacherRight: 'Managed Commons debates and preambles so King-in-Parliament statute law became England’s supreme authority.' },
         { boxNum: 7, date: '1538–JAN 1540', title: 'Truce of Nice, Six Articles & Cleves', kt: 'KT 2.4', leftCue: '1538 Scare vs 1539 Six Articles', rightCue: '1 Jan 1540 Rochester Humiliation', teacherLeft: 'Franco-Imperial peace pushed Cromwell toward Cleves even as orthodox Henry passed the Catholic Six Articles.', teacherRight: 'Disguised Henry startled Anne at Rochester (‘I like her not!’), leaving the 6 Jan wedding unconsummated.' },
-        { boxNum: 8, date: 'JUN–28 JUL 1540', title: 'Norfolk’s Coup & Tower Hill', kt: 'KT 2.4', leftCue: 'Catherine Howard & Calais Heresy', rightCue: 'Attainder, 28 Jul Death & Regret', teacherLeft: 'Norfolk and Gardiner promoted teenage niece Catherine Howard and accused Cromwell of shielding Calais heretics.', teacherRight: 'Arrested 10 June and attainted without trial, Cromwell died on 28 July (Henry’s 5th wedding day), soon mourned.' },
+        { boxNum: 8, date: 'JUN–28 JUL 1540', title: 'Norfolk’s Coup & Tower Hill', kt: 'KT 2.4', leftCue: 'Conservative Coup & Calais Heresy', rightCue: 'Attainder, 28 Jul Death & Regret', teacherLeft: 'Norfolk and Gardiner promoted teenage niece Norfolk and Gardiner and accused Cromwell of shielding Calais heretics.', teacherRight: 'Arrested 10 June and attainted without trial, Cromwell died on 28 July (Henry’s 5th wedding day), soon mourned.' },
       ],
     },
     workout: {
@@ -323,7 +321,7 @@ const KT_METADATA = {
         { cause: '1. Anne Boleyn becomes pregnant and marries Henry VIII secretly in January 1533', prompt: 'Explain how Cromwell used Parliamentary statute law to solve the deadline by May 1533:', answer: 'Cromwell piloted the March 1533 Act in Restraint of Appeals banning Rome appeals so Cranmer annulled Catherine’s union at Dunstable.' },
         { cause: '2. Catherine of Aragon dies (7 Jan 1536) and Anne miscarries a male foetus (29 Jan 1536)', prompt: 'Explain why Cromwell also had political motives of his own to move against Anne in April–May 1536:', answer: 'Anne clashed with Cromwell over spending abbey funds on charity and foreign policy, making him frame her first to avoid Wolsey’s fate.' },
         { cause: '3. Dissolved monastic lands more than double annual royal income after April 1536', prompt: 'Explain why Cromwell established new bureaucratic revenue courts outside the King’s Chamber:', answer: 'Informal one-man household accounts could not cope, so salaried auditors in the Court of Augmentations managed estates permanently.' },
-        { cause: '4. Charles V and Francis I resume quarrelling in spring 1540 while Henry detests Anne of Cleves', prompt: 'Explain how the Duke of Norfolk and Stephen Gardiner exploited this opening in June 1540:', answer: 'With Cleves diplomatically redundant, Norfolk dangled Catherine Howard and accused Cromwell of Calais heresy, triggering his arrest.' },
+        { cause: '4. Charles V and Francis I resume quarrelling in spring 1540 while Henry detests Anne of Cleves', prompt: 'Explain how the Duke of Norfolk and Stephen Gardiner exploited this opening in June 1540:', answer: 'With Cleves diplomatically redundant, Norfolk dangled Norfolk and Gardiner and accused Cromwell of Calais heresy, triggering his arrest.' },
       ],
       titleRight: 'Paper 2 Option B3 Feature Drills (KT2 Exam Readiness)',
       drill1: {
@@ -343,10 +341,10 @@ const KT_METADATA = {
         wagoll2: 'A second feature was hands-on Commons management: sitting personally as an MP, drafting persuasive preambles (such as the 1533 ‘empire’ preamble), guiding committees, printing propaganda, and monitoring by-elections.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why Thomas Cromwell fell from power in summer 1540. [12 marks]',
-        stimulus: ['the failure of Henry VIII’s marriage to Anne of Cleves', 'the Duke of Norfolk, Catherine Howard, and religious divisions'],
-        wagoll: 'First, the humiliating collapse of the Anne of Cleves marriage shattered Henry VIII’s personal confidence in Cromwell’s judgement. Having promoted the October 1539 Cleves match using Holbein’s portrait after the 1538 Truce of Nice, Cromwell took the blame when disguised forty-eight-year-old Henry startled Anne at Rochester on New Year’s Day 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to fall out again by spring, making the German alliance pointless—Henry resented Cromwell deeply.\n\nSecond, conservative rivals led by the Duke of Norfolk and Bishop Stephen Gardiner weaponised both a new teenage bride and fierce religious divisions since the June 1539 Act of Six Articles. Repeating the 1529 Boleyn strategy, Norfolk placed his lively teenage niece Catherine Howard at court suppers where aging Henry fell infatuated, while Gardiner fed orthodox Catholic Henry dossiers accusing Vicegerent Cromwell of secretly shielding Sacramentarian heretics in Calais who denied transubstantiation.\n\nFinally, beyond the prompts, Henry’s autocratic suspicion and urgent desire for a swift annulment to wed Catherine Howard sealed Cromwell’s fate via Parliamentary Attainder. Convinced by Norfolk on 10 June 1540 that Cromwell was stalling the Cleves divorce to impose Lutheranism, Henry condemned him unheard by Attainder, kept him alive in the Tower solely to write non-consummation testimony (annulled 9 July), and beheaded him on 28 July—his fifth wedding day.',
+        stimulus: ['the failure of Henry VIII’s marriage to Anne of Cleves', 'the Duke of Norfolk, Bishop Gardiner, and religious divisions'],
+        wagoll: 'First, the humiliating collapse of the Anne of Cleves marriage shattered Henry VIII’s personal confidence in Cromwell’s judgement. Having promoted the October 1539 Cleves match using Holbein’s portrait after the 1538 Truce of Nice, Cromwell took the blame when disguised forty-eight-year-old Henry startled Anne at Rochester on New Year’s Day 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to fall out again by spring, making the German alliance pointless—Henry resented Cromwell deeply.\n\nSecond, conservative rivals led by the Duke of Norfolk and Bishop Stephen Gardiner weaponised both a new teenage bride and fierce religious divisions since the June 1539 Act of Six Articles. Repeating the 1529 Boleyn strategy, Norfolk placed his lively teenage niece Norfolk and Gardiner at court suppers where aging Henry fell infatuated, while Gardiner fed orthodox Catholic Henry dossiers accusing Vicegerent Cromwell of secretly shielding Sacramentarian heretics in Calais who denied transubstantiation.\n\nFinally, beyond the prompts, Henry’s autocratic suspicion and urgent desire for a swift annulment to wed Norfolk and Gardiner sealed Cromwell’s fate via Parliamentary Attainder. Convinced by Norfolk on 10 June 1540 that Cromwell was stalling the Cleves divorce to impose Lutheranism, Henry condemned him unheard by Attainder, kept him alive in the Tower solely to write non-consummation testimony (annulled 9 July), and beheaded him on 28 July—his fifth wedding day.',
       },
     },
   },
@@ -435,7 +433,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was transferring full papal powers of Church visitation, clerical discipline, doctrinal reform, and punishing heresy permanently from the downgraded ‘Bishop of Rome’ to the English Crown.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why the Pilgrimage of Grace failed in 1536–37. [12 marks]',
         stimulus: ['the role of the Duke of Norfolk at Doncaster', 'Robert Aske’s leadership and Bigod’s rising (January 1537)'],
         wagoll: 'First, the Duke of Norfolk’s calculating duplicity at Doncaster in November–December 1536 saved an outnumbered Crown without risking battle. Facing over 30,000 armed Pilgrims with barely 8,000 hasty troops along the River Don, Norfolk obeyed Henry’s secret instructions to play for time—receiving the Twenty-Four Pontefract Articles politely and promising a full royal pardon, an untouched pause on monasteries, and a free Parliament at York until winter cold and royal pledges persuaded the invincible rebel host to go home.\n\nSecond, Chief Captain Robert Aske’s conservative royalist ideology and Sir Francis Bigod’s premature January 1537 rising fatally disarmed and split the movement. Because Aske’s Pilgrim Oath swore loyalty to Henry’s person and blamed only ‘evil councillors’ like Cromwell, Aske refused to march south on undefended London in October, trusted Henry’s Christmas flattery at Whitehall, and even helped suppress suspicious knight Sir Francis Bigod’s 1,000-man attacks on Hull and Scarborough in January 1537—which handed Henry the legal excuse to tear up the Doncaster pardon.\n\nFinally, beyond the prompts, lack of coordination with Lincolnshire and total refusal of southern nobles and gentry to rebel isolated the North. Lincolnshire’s 10,000 rebels had already collapsed by 18 October before Yorkshire marched, while loyal southern peers enabled Henry to send reinforced Norfolk north under martial law in spring 1537 to execute ~178 rebels, hanging Aske in chains at York.',
@@ -538,7 +536,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">2. Counter-Factors</strong>
-            <span>Weigh two rival factors (include own knowledge beyond bullets; cap 8/16)</span>
+            <span>Include a 3rd aspect of own knowledge (2024+ cap: 11/16 if &lt;3 aspects)</span>
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">3. Criteria Verdict</strong>
@@ -639,7 +637,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
           <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">
-            Question 4(a) &bull; Describe Two Features (5 mins &bull; 2 &times; 2m)
+            Question 1(a) &amp; 1(b) &bull; Describe Features (5 mins &bull; 2 &times; 2m)
           </strong>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">
             Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4

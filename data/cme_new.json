@@ -61,7 +61,7 @@
       "mark_scheme_url": "cme_mock_radar_mark_scheme.html",
       "paper_reference": "1HI0/22 (Paper 2)",
       "total_marks": 32,
-      "time_minutes": 50
+      "time_minutes": 55
     },
     {
       "id": "cme_workbook_minimock_kt1",
@@ -2868,7 +2868,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the bombing of the King David Hotel (1946). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus on British government and public shock at the 91 deaths in Jerusalem and growing pressure to hand the Mandate to the UN.",
+            "examiner_tip": "Focus on British government and public shock at the 91 deaths in Jerusalem and growing pressure to hand the Mandate to the UN. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the bombing of the King David Hotel on 22 July 1946 was the collapse of British domestic support for keeping the Mandate, pushing Britain toward handing Palestine to the United Nations. Because Menachem Begin’s Irgun killed 91 military, civil, and Arab staff at British headquarters, public and parliamentary outrage mounted, directly compelling Prime Minister Clement Attlee’s cabinet to refer the Palestine problem to the UN in February 1947.",
             "model_tiers": {
               "tier_1m": {
@@ -2921,7 +2921,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of UN Resolution 181 (November 1947). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Do NOT describe the causes of UNSCOP—focus strictly on what UN Resolution 181 led to (Arab rejection, Jewish acceptance, and immediate civil war in Palestine).",
+            "examiner_tip": "Do NOT describe the causes of UNSCOP—focus strictly on what UN Resolution 181 led to (Arab rejection, Jewish acceptance, and immediate civil war in Palestine). Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of UN Resolution 181 on 29 November 1947 was immediate communal civil war that culminated in the declaration of Israel and the 1948–49 Arab–Israeli War. Because the Jewish Agency accepted the UN partition plan while the Arab Higher Committee rejected losing over half of Palestine, bitter fighting erupted across mixed cities and culminated on 14–15 May 1948 in Israel’s proclamation of statehood and invasion by five Arab armies.",
             "model_tiers": {
               "tier_1m": {
@@ -3028,7 +3028,8 @@
                 "UN Resolution 181 (Nov 1947)"
               ]
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -4596,7 +4597,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the refugee status of Palestinian Arabs following the 1948–49 war. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Cite the displacement of over 700,000 Palestinians into overcrowded UNRWA camps across Gaza, the West Bank, Jordan, Syria, and Lebanon with no right of return.",
+            "examiner_tip": "Cite the displacement of over 700,000 Palestinians into overcrowded UNRWA camps across Gaza, the West Bank, Jordan, Syria, and Lebanon with no right of return. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the refugee status of over 700,000 Palestinian Arabs after the 1948–49 war was an escalating cycle of cross-border fedayeen raids and severe Israeli reprisals. Trapped in destitute UNRWA camps in Egyptian-held Gaza and the Jordanian West Bank after Israel barred repatriation, displaced youths launched armed guerrilla incursions across the Green Line, directly provoking major IDF retaliatory strikes such as the February 1955 Gaza raid.",
             "model_tiers": {
               "tier_1m": {
@@ -4649,7 +4650,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the Israeli Law of Return (1950). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Do NOT confuse Israel's Law of Return (1950, granting citizenship to Jewish immigrants) with the Palestinian refugees' demanded right of return.",
+            "examiner_tip": "Do NOT confuse Israel's Law of Return (1950, granting citizenship to Jewish immigrants) with the Palestinian refugees' demanded right of return. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the 1950 Law of Return was a rapid demographic surge that strengthened Israel’s military defence. By granting every Jewish immigrant automatic citizenship, Israel doubled its population to over 1.4 million by 1952 through European survivors and airlifts from Iraq and Yemen, providing vital recruits for compulsory IDF service.",
             "model_tiers": {
               "tier_1m": {
@@ -4729,7 +4730,7 @@
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, the crisis began when...",
@@ -4766,7 +4767,8 @@
               "The creation of Israel (May 1948)",
               "Arab invasion and armistice agreements"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -6806,7 +6808,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the Israeli attack on Gaza in February 1955. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus on Egypt's response: Nasser's humiliation over 38 dead Egyptian soldiers in Gaza and his decision to sign the September 1955 Czech arms deal.",
+            "examiner_tip": "Focus on Egypt's response: Nasser's humiliation over 38 dead Egyptian soldiers in Gaza and his decision to sign the September 1955 Czech arms deal. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Israeli attack on Gaza on 28 February 1955 was Egypt’s decisive pivot toward Soviet weaponry. After Operation Black Arrow killed 38 Egyptian soldiers and exposed Cairo’s military weakness, President Nasser bypassed Western arms conditions by signing the September 1955 Czech arms deal for 200 Soviet MiG-15 jets and 300 tanks.",
             "model_tiers": {
               "tier_1m": {
@@ -6859,7 +6861,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the 1956 Suez Crisis for Britain and France as global powers. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Keep your focus strictly on Britain and France in 1956—show how US financial pressure forced an Anglo-French withdrawal and ended their status as independent Middle East superpowers.",
+            "examiner_tip": "Keep your focus strictly on Britain and France in 1956—show how US financial pressure forced an Anglo-French withdrawal and ended their status as independent Middle East superpowers. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the 1956 Suez Crisis was the end of Britain and France’s status as independent global powers. When US President Eisenhower threatened to block IMF loans and collapse the British pound, London and Paris accepted a humiliating 6 November ceasefire, proving European empires could not act militarily without American approval.",
             "model_tiers": {
               "tier_1m": {
@@ -6943,7 +6945,7 @@
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, the crisis began when...",
@@ -6976,7 +6978,8 @@
               "Nasser’s nationalisation of the Suez Canal (July 1956)",
               "Israeli attack on Sinai (October 1956)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -8540,7 +8543,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of Israel’s raid on Samu in November 1966. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus on November 1966 (not 1964): show how Israel's raid on Samu in the Jordanian West Bank sparked riots against King Hussein and pushed Jordan toward Nasser's military alliance.",
+            "examiner_tip": "Focus on November 1966 (not 1964): show how Israel's raid on Samu in the Jordanian West Bank sparked riots against King Hussein and pushed Jordan toward Nasser's military alliance. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of Israel’s raid on Samu on 13 November 1966 was violent West Bank unrest that pushed moderate King Hussein into Egypt’s military camp ahead of the Six-Day War. After 4,000 IDF troops flattened over 100 houses and killed 15 Jordanian soldiers, furious Palestinian riots destabilised Hussein’s monarchy and pressured him into signing the 30 May 1967 Joint Defence Pact with President Nasser.",
             "model_tiers": {
               "tier_1m": {
@@ -8647,7 +8650,8 @@
                 "7 April 1967 Aerial Clash"
               ]
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -9633,6 +9637,10 @@
           {
             "misconception": "Confusing the territories won in 1948–49 with the territories occupied in June 1967.",
             "correction": "GCSE Exam Tip: Memorise the four territories captured in June 1967—Sinai and Gaza (from Egypt), the West Bank and East Jerusalem (from Jordan), and the Golan Heights (from Syria)."
+          },
+          {
+            "misconception": "Confusing Israel’s 1956 Sinai capture/withdrawal with the 1967 Six-Day War conquest.",
+            "correction": "In 1956 (Suez), Israel withdrew from Sinai under US/UN pressure; in June 1967, Israel recaptured Sinai alongside Gaza, the West Bank, East Jerusalem, and the Golan Heights."
           }
         ],
         "send_adaptation": "Use the 13–22 May 1967 Straits of Tiran Concept Diagram and Visual Story Sheet with Studio Audio to slow down the three-week diplomatic countdown before the six days of fighting. Have learners map Stages 1–2 (May crisis) and Stages 3–5 (Air strike, Sinai/Jerusalem, Golan) onto the Workbook Verso Spine.",
@@ -10242,7 +10250,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the events of 7 April 1967. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Cite Israel shooting down six Syrian MiG-21 jets on 7 April 1967 and explain how this triggered the May 1967 Soviet warning and Nasser's escalation in Sinai.",
+            "examiner_tip": "Cite Israel shooting down six Syrian MiG-21 jets on 7 April 1967 and explain how this triggered the May 1967 Soviet warning and Nasser's escalation in Sinai. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the 7 April 1967 air battle was Soviet diplomatic alarm that triggered the May 1967 crisis. After Israeli Mirage jets downed six Syrian MiG-21s and buzzed Damascus, Moscow feared for its Syrian ally and passed a false warning to Cairo on 13 May alleging Israeli brigades were massing to invade Syria.",
             "model_tiers": {
               "tier_1m": {
@@ -10295,7 +10303,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the outbreak of the Six-Day War (1967). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Do NOT confuse the Six-Day War (June 1967) with the Yom Kippur War (October 1973)—focus on Israel's capture of Sinai, Gaza, East Jerusalem, the West Bank, and the Golan Heights.",
+            "examiner_tip": "Do NOT confuse the Six-Day War (June 1967) with the Yom Kippur War (October 1973)—focus on Israel's capture of Sinai, Gaza, East Jerusalem, the West Bank, and the Golan Heights. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the outbreak of the Six-Day War in June 1967 was a decisive Israeli victory that tripled the territory under Israel’s control. After Operation Focus destroyed over 300 Egyptian aircraft on the ground on 5 June, IDF forces rapidly captured the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem, and Golan Heights.",
             "model_tiers": {
               "tier_1m": {
@@ -10375,7 +10383,7 @@
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, the crisis began when...",
@@ -10412,7 +10420,8 @@
               "The closure of the Straits of Tiran (22 May 1967)",
               "Israel’s pre-emptive air strike (5 June 1967)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -11451,6 +11460,10 @@
           {
             "misconception": "Treating all post-1967 Israeli settlements as identical in motive.",
             "correction": "Labour's Yigal Allon Plan proposed strategic farming settlements in the Jordan Valley as military security buffers while offering to return densely populated West Bank towns, whereas religious-nationalist settlers (later Gush Emunim) claimed Judea and Samaria as an ancestral biblical homeland."
+          },
+          {
+            "misconception": "Confusing UN Resolution 242 (1967) with UN Resolution 338 (1973).",
+            "correction": "UN Resolution 242 (November 1967) set the \"land for peace\" framework after the Six-Day War; UN Resolution 338 (October 1973) ended the Yom Kippur War and called for direct talks implementing 242."
           }
         ],
         "send_adaptation": "Display the Aftermath of June 1967 Concept Diagram alongside the Visual Story Sheet so learners visually contrast Arab 'Three Noes' (Khartoum), UN 'Land for Peace' (242), and Israeli security buffers (Allon Plan & Bar-Lev Line). Pair Studio Audio with the Workbook Verso Spine to lock in two distinct 4-mark consequences.",
@@ -12050,7 +12063,7 @@
                 "Consequently, this led to..."
               ]
             },
-            "examiner_tip": "Focus on the post-June 1967 closure of the Suez Canal, fortification of the Bar-Lev Line, and Egypt's War of Attrition along the canal.",
+            "examiner_tip": "Focus on the post-June 1967 closure of the Suez Canal, fortification of the Bar-Lev Line, and Egypt's War of Attrition along the canal. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "inWorkbook": true
           },
           {
@@ -12113,7 +12126,8 @@
                 "Allon Plan & Settlements"
               ]
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -13715,7 +13729,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the expulsion of the PLO from Jordan (1970). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus on what happened AFTER King Hussein expelled the PLO from Jordan in 1970–71: the PLO relocated its headquarters to southern Lebanon ('Fatahland') and formed the covert Black September group.",
+            "examiner_tip": "Focus on what happened AFTER King Hussein expelled the PLO from Jordan in 1970–71: the PLO relocated its headquarters to southern Lebanon ('Fatahland') and formed the covert Black September group. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of King Hussein’s expulsion of the PLO from Jordan in 1970–71 was the relocation of Palestinian guerrilla forces to Lebanon, shifting conflict onto Israel’s northern border. Establishing bases in Beirut and southern Lebanese refugee camps, PLO fighters launched cross-border raids into Galilee that directly provoked Israeli reprisals, including the 1978 Operation Litani and the 1982 invasion of Lebanon.",
             "model_tiers": {
               "tier_1m": {
@@ -13822,7 +13836,8 @@
                 "Operation Wrath of God"
               ]
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -14834,6 +14849,10 @@
           {
             "misconception": "Confusing OPEC as a whole with the Arab oil producers (OAPEC) who imposed the October 1973 oil embargo.",
             "correction": "Arab oil ministers led by Saudi Arabia cut output and embargoed oil exports specifically to states supporting Israel (such as the USA and the Netherlands) on 17 October 1973, quadrupling world oil prices and compelling Washington to prioritise Middle East peace talks."
+          },
+          {
+            "misconception": "Confusing UN Resolution 338 (1973) with UN Resolution 242 (1967).",
+            "correction": "UN Resolution 338 (22 Oct 1973) ended the Yom Kippur War by reaffirming Resolution 242 (Nov 1967) and demanding immediate negotiations."
           }
         ],
         "send_adaptation": "Project the War of Attrition Concept Diagram alongside the Visual Story Sheet and Source A's Suez cross-section so learners literally see the Bar-Lev sand rampart vs Egypt's SAM missile umbrella and water cannon. Play Studio Audio and complete the Workbook Verso Spine to link 1971 deadlock -> 6 Oct 1973 crossing -> US airlift & Oil Embargo.",
@@ -15249,7 +15268,7 @@
           "act": 5,
           "act_title": "Stage 5: The Arab Oil Embargo & Ceasefire — How did the OPEC oil embargo and Resolution 338 shatter the 1967 stalemate?",
           "theme_heading": "The Arab Oil Embargo & Ceasefire",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OAPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>",
           "sources": [
             {
               "id": "cme_l9_source_e",
@@ -15279,7 +15298,7 @@
           "image_alt": "Egyptian and Israeli military delegations negotiating inside a UN tent at Kilometre 101 on the Cairo–Suez road in November 1973",
           "caption": "Egyptian Major General Mohamed Abdel Ghani el-Gamasy and Israeli Major General Aharon Yariv negotiating face-to-face inside a UN peacekeeping tent at Kilometre 101 on the Cairo–Suez highway following the UN Resolution 338 ceasefire.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OAPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>"
         }
       ],
       "sources": [
@@ -15449,7 +15468,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the Yom Kippur War (1973). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Do NOT write about the causes of the war—focus on a consequence AFTER October 1973, such as shattering the myth of Israeli invincibility, the OPEC oil embargo, or US-led peace talks under UN Resolution 338.",
+            "examiner_tip": "Do NOT write about the causes of the war—focus on a consequence AFTER October 1973, such as shattering the myth of Israeli invincibility, the OAPEC Arab oil embargo, or US-led peace talks under UN Resolution 338. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Yom Kippur War in October 1973 was the shattering of Israeli military invincibility, which broke the post-1967 diplomatic deadlock and unlocked peace talks. Because Egyptian forces breached the Bar-Lev Line and inflicted over 2,500 Israeli deaths, Anwar Sadat restored Arab pride while Israel accepted negotiated security buffers through Henry Kissinger’s 1974–75 Sinai I and II shuttle diplomacy.",
             "model_tiers": {
               "tier_1m": {
@@ -15536,7 +15555,7 @@
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, the crisis began when...",
@@ -15569,7 +15588,8 @@
               "The War of Attrition (1969–70)",
               "The Yom Kippur War (October 1973)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -15638,15 +15658,15 @@
             "step": 5,
             "date": "Oct 1973–1974",
             "title": "The Arab Oil Embargo & Ceasefire",
-            "actor": "Arab Oil Producers (OPEC) & The UN",
+            "actor": "Arab Oil Producers (OAPEC) & The UN",
             "tag": "The Oil Weapon",
             "trigger": "Arab oil-producing nations cut oil production and embargo crude oil exports to the USA and the Netherlands; the UN enforces a ceasefire.",
             "because": "Arab nations wanted to punish Western supporters of Israel and force the West to pressure Israel into returning captured Arab territories.",
             "therefore": "Quadrupled world oil prices, triggered global fuel shortages, and convinced the USA that resolving the Middle East conflict was an urgent priority.",
             "connective": "The oil shock forced the US government to lead intense diplomatic negotiations to prevent future wars...",
             "exam_link": "Q1 Consequence: The oil crisis made Middle Eastern peace an urgent priority for US foreign policy, leading directly to Kissinger’s shuttle diplomacy.",
-            "question": "How did the OPEC oil embargo and Resolution 338 push rivals toward talks?",
-            "prose_hash": "7c57e48f8f"
+            "question": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
+            "prose_hash": "598235241f"
           }
         ]
       },
@@ -16141,8 +16161,8 @@
         {
           "step": 5,
           "date": "Oct 1973–1974",
-          "heading": "How did the OPEC oil embargo and Resolution 338 push rivals toward talks?",
-          "focus_clue": "How did the OPEC oil embargo and Resolution 338 shatter the 1967 stalemate?",
+          "heading": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
+          "focus_clue": "How did the OAPEC oil embargo and Resolution 338 shatter the 1967 stalemate?",
           "words": [
             {
               "term": "17 October 1973",
@@ -16174,9 +16194,9 @@
           ],
           "title": "The Arab Oil Embargo & Ceasefire",
           "dates": "Oct 1973–1974",
-          "question": "How did the OPEC oil embargo and Resolution 338 push rivals toward talks?",
-          "questionHeading": "How did the OPEC oil embargo and Resolution 338 push rivals toward talks?",
-          "prose_hash": "7c57e48f8f"
+          "question": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
+          "questionHeading": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
+          "prose_hash": "598235241f"
         }
       ],
       "slug": "kt2.5-yom-kippur-war",
@@ -16844,6 +16864,10 @@
           {
             "misconception": "Overlooking Egyptian economic distress as a key domestic cause of Sadat's November 1977 Knesset visit.",
             "correction": "Alongside diplomatic impatience with stalled Geneva talks, Egypt's crippling military debt and the January 1977 Cairo 'bread riots' convinced Sadat he urgently needed peace, reopened Suez revenues, and American economic aid."
+          },
+          {
+            "misconception": "Confusing Henry Kissinger’s 1974–75 shuttle diplomacy with Jimmy Carter’s 1978 Camp David mediation.",
+            "correction": "Kissinger brokered the 1974–75 Sinai I/II and Golan disengagement agreements; President Jimmy Carter hosted Sadat and Begin at Camp David in September 1978."
           }
         ],
         "send_adaptation": "Pair the Price of Separate Peace Concept Diagram with the Visual Story Sheet and Studio Audio so learners split the outcomes of 1978–79 into two clear columns on the Workbook Verso Spine: 'Gains for Egypt, Israel & USA' vs 'Unresolved Palestinian Issue & Arab Backlash'.",
@@ -17572,7 +17596,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the Treaty of Washington (1979). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus strictly on consequences of the March 1979 Treaty of Washington itself (full Israeli withdrawal from Sinai, Egypt's suspension from the Arab League, or Sadat's 1981 assassination)—not earlier 1974–78 talks.",
+            "examiner_tip": "Focus strictly on consequences of the March 1979 Treaty of Washington itself (full Israeli withdrawal from Sinai, Egypt's suspension from the Arab League, or Sadat's 1981 assassination)—not earlier 1974–78 talks. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Treaty of Washington on 26 March 1979 was Egypt’s immediate diplomatic isolation and boycott across the Arab world. Condemning Anwar Sadat for signing a separate peace that betrayed Palestinian statehood, the Arab League suspended Egypt’s membership, imposed economic sanctions, and relocated its headquarters from Cairo to Tunis.",
             "model_tiers": {
               "tier_1m": {
@@ -17679,7 +17703,8 @@
                 "Arab League Suspension & 1981 Assassination"
               ]
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -19212,7 +19237,17 @@
               "detail": "Model and write the 4m Consequence (1974 UN speech) and 8m Importance (1982 Lebanon invasion) responses."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Confusing the 1978 Camp David Accords with the 2000 Camp David Summit (outside 1945–95).",
+            "correction": "Edexcel Option P5 tests ONLY the September 1978 Camp David Accords (Sadat, Begin, Carter) leading to the 1979 Egypt-Israel Peace Treaty—never cite the 2000 summit."
+          },
+          {
+            "misconception": "Writing a narrative account (Q2) in the first person as a diary or letter.",
+            "correction": "Q2 requires third-person historical prose with causal connectives—never write in the first person."
+          }
+        ]
       },
       "pair_share": {
         "prompt": "On balance, did Operation Peace for Galilee (1982) strengthen or weaken Israel’s security?",
@@ -19295,7 +19330,7 @@
             "provenance_tag": "Unexamined Spec Target",
             "question": "1. Explain one consequence of Arafat’s speech to the UN (1974). [4 marks]",
             "prompt": "State one clear consequence -> support with specific detail from October–November 1974 -> explain why this changed the PLO’s international standing.",
-            "examiner_tip": "Focus on how Arafat’s November 1974 address led to UN observer status, giving Palestinians a recognised global voice.",
+            "examiner_tip": "Focus on how Arafat’s November 1974 address led to UN observer status, giving Palestinians a recognised global voice. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One major consequence of Yasser Arafat’s November 1974 speech to the UN General Assembly was that the PLO gained official UN observer status and international recognition. Following the Arab League’s decision to name the PLO sole representative of Palestinians, Arafat’s \"olive branch and gun\" address gave Palestinians a permanent voice in world diplomacy rather than being treated merely as refugees.",
             "model_tiers": {
               "tier_1m": {
@@ -19328,7 +19363,7 @@
             "provenance_tag": "★ High-Yield Forecast",
             "question": "3. Explain the importance of Israel’s invasion of Lebanon (1982) for international attitudes towards the Palestinian issue. [8 marks]",
             "prompt": "Write two developed paragraphs explaining HOW and WHY the 1982 invasion changed world opinion (1: Bombardment & siege of Beirut; 2: Sabra & Shatila massacres and global sympathy).",
-            "examiner_tip": "Keep every paragraph tied to INTERNATIONAL ATTITUDES—do not just narrate Operation Peace for Galilee.",
+            "examiner_tip": "Keep every paragraph tied to INTERNATIONAL ATTITUDES—do not just narrate Operation Peace for Galilee. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Israel’s June 1982 invasion of Lebanon was highly important for international attitudes because the scale of Operation Peace for Galilee and the two-month siege of West Beirut damaged Israel’s image abroad. Cutting off food, water, and electricity while bombing a crowded capital to expel the PLO killed thousands of civilians, prompting sharp criticism even from Western allies including the USA. Consequently, Israel’s 1982 invasion of Lebanon eroded uncritical Western support for Israel and shifted international attitudes towards acknowledging the human cost of the Palestinian issue.\n\nFurthermore, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops surrounded the camps and allowed Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Nightly television coverage horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution. As a result, the aftermath of the Lebanon invasion transformed international attitudes towards the Palestinian issue, generating unprecedented global sympathy for stateless Palestinians.",
             "model_tiers": {
               "tier_2m": {
@@ -20678,7 +20713,17 @@
               "detail": "Write the 4m Consequence (Arafat 1988 speech) and 8m Importance (First Intifada 1987–93) answers."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Confusing the First Intifada (1987–93) with the Second Intifada (2000–05, outside spec).",
+            "correction": "Edexcel P5 stops in 1995: the First Intifada (1987–93) involved mass strikes, boycotts, and stone-throwing protests against Israeli occupation—never import 2000–05 Second Intifada events."
+          },
+          {
+            "misconception": "Confusing UN Resolution 242 with 1978 Camp David or 1993 Oslo.",
+            "correction": "Keep 1967 (Res 242), 1978 (Camp David), 1987 (First Intifada), and 1993–95 (Oslo I & II) strictly in chronological order."
+          }
+        ]
       },
       "pair_share": {
         "prompt": "Which did more to advance the Palestinian cause by 1989: grassroots stone-throwing and boycotts in Gaza, or Arafat’s 1988 UN speech in Geneva?",
@@ -20755,7 +20800,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Immediate consequence (in this lesson): show how Arafat's December 1988 Geneva UN speech accepting Israel's right to exist and Resolution 242 led the USA to lift its diplomatic ban and open official talks with the PLO (and won recognition from over 80 countries). Spaced-Retrieval Tip: once you study KT 3.4 (Madrid & Oslo), you can also link this breakthrough forward to Palestinian participation in the 1991–93 peace talks.",
+            "examiner_tip": "Immediate consequence (in this lesson): show how Arafat's December 1988 Geneva UN speech accepting Israel's right to exist and Resolution 242 led the USA to lift its diplomatic ban and open official talks with the PLO (and won recognition from over 80 countries). Spaced-Retrieval Tip: once you study KT 3.4 (Madrid & Oslo), you can also link this breakthrough forward to Palestinian participation in the 1991–93 peace talks. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of Yasser Arafat’s December 1988 UN speech in Geneva was the end of America’s 13-year diplomatic boycott of the PLO, unlocking Palestinian participation in peace negotiations. By explicitly renouncing terrorism and accepting UN Resolutions 242 and 338, Arafat met Washington’s 1975 preconditions, prompting President Reagan to open official US–PLO talks and paving the way toward the 1993 Oslo Accords.",
             "model_tiers": {
               "tier_1m": {
@@ -20861,7 +20906,8 @@
                 "US–PLO Official Talks & Two-State Solution"
               ]
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
           }
         ]
       },
@@ -21716,7 +21762,7 @@
             "connective": "Territorial compromises provoked violent anger from extremists on both fringes...",
             "exam_link": "Q1 Consequence: Secured Israel’s eastern frontier with Jordan and established the three administrative zones in the West Bank.",
             "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-            "prose_hash": "7abf437296"
+            "prose_hash": "61d1fb47c1"
           },
           {
             "step": 5,
@@ -21831,11 +21877,11 @@
                 "x": 76.1,
                 "y": 36.5,
                 "color": "#dc2626",
-                "label": "Areas B (22%) & C (60%)",
+                "label": "Areas B (24%) & C (73%)",
                 "badge": "Joint & Israeli Control",
                 "date": "Sept 1995",
-                "title": "Areas B (22%) & C (60%): Settlements, Bypass Roads & Jordan Valley",
-                "details": "Around the Area A cities, Area B (22%) combined Palestinian civil administration with Israeli security control, while Area C (60%) stayed under full Israeli civil and military rule—covering all Israeli settlements, military zones, bypass roads, and the strategic Jordan Valley.",
+                "title": "Areas B (24%) & C (73%): Settlements, Bypass Roads & Jordan Valley",
+                "details": "Around the Area A cities, Area B (24%) combined Palestinian civil administration with Israeli security control, while Area C (73%) stayed under full Israeli civil and military rule—covering all Israeli settlements, military zones, bypass roads, and the strategic Jordan Valley.",
                 "hinge": "How did Israeli checkpoints, bypass roads, and rapid settlement growth across Area C erode Palestinian support for the Oslo peace process?"
               },
               {
@@ -21971,7 +22017,7 @@
           "act": 4,
           "act_title": "Stage 4: Israel-Jordan Peace Treaty & Oslo II — What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "theme_heading": "Israel-Jordan Peace Treaty & Oslo II",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left 60% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
           "sources": [
             {
               "id": "cme_l12_source_d",
@@ -22024,7 +22070,7 @@
           "image": "/images/cme_plate_israel_jordan_treaty_1994.jpg",
           "image_alt": "King Hussein of Jordan, US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin at the signing of the Israel–Jordan Peace Treaty in October 1994",
           "caption": "Jordan’s King Hussein (left), US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin wave at the Arava border crossing on 26 October 1994 after signing the formal Israel–Jordan Peace Treaty—making Jordan the second Arab state after Egypt to normalise relations with Israel.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left 60% of the West Bank—including Jewish settlements—under full Israeli control.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>"
         },
         {
           "title": "Extremist Violence & The Assassination of Rabin",
@@ -22281,8 +22327,8 @@
         },
         {
           "stage": 4,
-          "question": "Which Oslo II zone left 60% of the West Bank, including Jewish settlements, under full Israeli control?",
-          "q": "Which Oslo II zone left 60% of the West Bank, including Jewish settlements, under full Israeli control?",
+          "question": "Which Oslo II zone left 73% of the West Bank, including Jewish settlements, under full Israeli control?",
+          "q": "Which Oslo II zone left 73% of the West Bank, including Jewish settlements, under full Israeli control?",
           "options": [
             "Area A",
             "Area B",
@@ -22291,7 +22337,7 @@
           ],
           "answer": "Area C",
           "a": "Area C",
-          "explanation": "Under the September 1995 Oslo II Accord, Area C covered 60% of the West Bank—including settlements and main roads—under Israeli control."
+          "explanation": "Under the September 1995 Oslo II Accord, Area C covered 73% of the West Bank—including settlements and main roads—under Israeli control."
         },
         {
           "stage": 5,
@@ -22371,7 +22417,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the setting up of the Palestinian National Authority in 1994. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus on 1994 Palestinian self-rule over civil affairs and policing in Gaza and Jericho under the PNA, while major final-status issues remained unresolved.",
+            "examiner_tip": "Focus on 1994 Palestinian self-rule over civil affairs and policing in Gaza and Jericho under the PNA, while major final-status issues remained unresolved. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of setting up the Palestinian National Authority in May 1994 was the first Palestinian self-government inside the occupied territories. Following Israeli troop withdrawals from Gaza and Jericho under Oslo I, Yasser Arafat returned from exile in Tunis to direct Palestinian civil administration, taxation, and internal policing.",
             "model_tiers": {
               "tier_1m": {
@@ -22424,7 +22470,7 @@
             "marks": 4,
             "question": "1. Explain one consequence of the assassination of Yitzhak Rabin on 4 November 1995. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Remember that Prime Minister Yitzhak Rabin was assassinated by an Israeli extremist (Yigal Amir), not a Palestinian militant; keep your consequence strictly within 1995 by explaining how Rabin's murder polarised Israeli society and stalled Oslo II momentum.",
+            "examiner_tip": "Remember that Prime Minister Yitzhak Rabin was assassinated by an Israeli extremist (Yigal Amir), not a Palestinian militant; keep your consequence strictly within 1995 by explaining how Rabin's murder polarised Israeli society and stalled Oslo II momentum. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Jewish extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments.",
             "model_tiers": {
               "tier_1m": {
@@ -22482,7 +22528,7 @@
               "Oslo II (1995)"
             ],
             "prompt": "Use the structure strip and causal connectives below to structure your response.",
-            "examiner_tip": "Narrative accounts must link phases causally: show how the 1993 Oslo I breakthrough triggered extremist violence on both sides (Hebron massacre, Hamas bus bombings) alongside Oslo II and Rabin's assassination.",
+            "examiner_tip": "Narrative accounts must link phases causally: show how the 1993 Oslo I breakthrough triggered extremist violence on both sides (Hebron massacre, Hamas bus bombings) alongside Oslo II and Rabin's assassination. Note: Paper 2 awards 0 SPaG marks.",
             "model": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.<br><br>Implementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (60% under full Israeli control, including settlements and roads).<br><br>However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.",
             "model_tiers": {
               "tier_2m": {
@@ -22509,7 +22555,7 @@
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, the crisis began when...",
@@ -23084,7 +23130,7 @@
           "pathway": "Israeli Perspective",
           "teacher_guidance": "Traces Yitzhak Rabin's evolution from 1967 IDF Chief of Staff to Nobel Peace Prize laureate, culminating in fierce domestic right-wing protests against Oslo II and his assassination by Israeli extremist Yigal Amir at a Tel Aviv peace rally on 4 November 1995. Recommended Watch Window: 05:30–11:30 • Lesson Phase: Plenary / Turning Point Evaluation.",
           "viewing_task": "<ol><li><strong>[02:00] Recall:</strong> Why did Yitzhak Rabin's background as the victorious 1967 IDF Chief of Staff give him unique political credibility among Israeli voters to sign the Oslo Accords?</li><li><strong>[06:45] Explain:</strong> Explain why Oslo II (September 1995) provoked intense fury among religious-nationalist settlers and right-wing demonstrators inside Israel.</li><li><strong>[09:45] Challenge:</strong> Assess the historical impact of Rabin's assassination on 4 November 1995: did Yigal Amir succeed in halting the Oslo peace process?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Known throughout Israel as 'Mr Security', Rabin could persuade centrist Israelis that territorial compromise with the PLO was a calculated strategic necessity rather than weakness.</li><li><strong>Explain:</strong> Handing West Bank cities (Area A) to armed Palestinian Authority police—at the exact moment Hamas and Islamic Jihad were bombing Israeli buses—was denounced by hardliners as a betrayal of biblical land and citizen safety.</li><li><strong>Challenge:</strong> Rabin's murder removed the one Israeli leader capable of holding a pro-Oslo coalition together during security crises; following a wave of 1996 suicide bombings, Benjamin Netanyahu defeated Shimon Peres, sharply slowing Oslo's momentum.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Known throughout Israel as 'Mr Security', Rabin could persuade centrist Israelis that territorial compromise with the PLO was a calculated strategic necessity rather than weakness.</li><li><strong>Explain:</strong> Handing West Bank cities (Area A) to armed Palestinian Authority police—at the exact moment Hamas and Islamic Jihad were bombing Israeli buses—was denounced by hardliners as a betrayal of biblical land and citizen safety.</li><li><strong>Challenge:</strong> Rabin's murder removed the one Israeli leader capable of holding a pro-Oslo coalition together during security crises; following Rabin’s death, right-wing opposition strengthened in 1996 (outside the 1945–95 Edexcel exam window), slowing Oslo’s momentum.</li></ol>"
         },
         {
           "type": "youtube",
@@ -23202,7 +23248,7 @@
           "dates": "1994–Sept 1995",
           "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "questionHeading": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-          "prose_hash": "7abf437296"
+          "prose_hash": "61d1fb47c1"
         },
         {
           "step": 5,
@@ -23375,10 +23421,10 @@
             "mode": "split-bar",
             "splitConfig": {
               "barTitle": "Oslo II West Bank Zones",
-              "leftWidth": 38,
+              "leftWidth": 27,
               "leftLabel": "Areas A & B",
-              "rightWidth": 62,
-              "rightLabel": "Area C (60%+ IDF)",
+              "rightWidth": 73,
+              "rightLabel": "Area C (73% IDF)",
               "bullets": [
                 "<strong>Oct 1994:</strong> Israel-Jordan Peace Treaty",
                 "<strong>Areas A &amp; B:</strong> PNA civil rule towns",
@@ -23386,8 +23432,8 @@
               ]
             },
             "stat": "Jordan Signs Full Peace (1994) • West Bank Divided",
-            "html": "Jordan’s <strong>King Hussein</strong> and Rabin signed the <strong>1994 Israel-Jordan peace treaty</strong>. In September 1995, <strong>Oslo II</strong> split the West Bank into <strong>Areas A, B, and C</strong>, leaving Israel holding 60%.",
-            "spoken": "Jordan made peace and Oslo Two divided the West Bank. <short pause> Jordan’s King Hussein and Rabin signed the 1994 Israel-Jordan peace treaty. In September 1995, Oslo II split the West Bank into Areas A, B, and C, leaving Israel holding 60%.",
+            "html": "Jordan’s <strong>King Hussein</strong> and Rabin signed the <strong>1994 Israel-Jordan peace treaty</strong>. In September 1995, <strong>Oslo II</strong> split the West Bank into <strong>Areas A, B, and C</strong>, leaving Israel holding 73%.",
+            "spoken": "Jordan made peace and Oslo Two divided the West Bank. <short pause> Jordan’s King Hussein and Rabin signed the 1994 Israel-Jordan peace treaty. In September 1995, Oslo II split the West Bank into Areas A, B, and C, leaving Israel holding 73%.",
             "paired_prose_hash": "7abf437296",
             "connective": "Jordan made peace and Oslo Two divided the West Bank."
           },
@@ -25866,7 +25912,7 @@
     {
       "entity_type": "person",
       "name": "Benjamin Netanyahu",
-      "role": "Leader of Likud Opposition (1993–96) & Prime Minister (from 1996)",
+      "role": "Leader of Likud Opposition (1993–95; PM from 1996, post-spec)",
       "lifespan": "1949 – Present",
       "origins": "Born in Tel Aviv in 1949—the son of Revisionist Zionist historian Benzion Netanyahu—and shaped profoundly by the death of his older brother Yonatan leading the 1976 Entebbe hostage rescue, he framed Palestinian concessions as a mortal threat to Israeli security.",
       "achievements": [

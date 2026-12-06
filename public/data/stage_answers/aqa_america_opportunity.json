@@ -207,7 +207,7 @@
           },
           {
             "hint": "poverty line",
-            "bullet": "poverty line → <p class=\"prose-p\">By 1929, glaring <strong>inequalities of wealth</strong> split the United States into two separate nations"
+            "bullet": "poverty line → <p class=\"prose-p\">By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> split the United States into"
           },
           {
             "hint": "regional divide",
@@ -243,8 +243,8 @@
           }
         ],
         "watch_out": "Stay inside 1920–1929 and tie inequalities of wealth directly to the question with precise American facts",
-        "prose_hash": "5a88e65452",
-        "prose_fp": "8c6f1573",
+        "prose_hash": "0e0f33ef03",
+        "prose_fp": "f8105c75",
         "question_hash": "5112756104"
       }
     ],
@@ -523,7 +523,7 @@
           },
           {
             "hint": "AQA Paper 1A KT 1.3",
-            "bullet": "Anchor specific names and dates from 1919–1920 for full AO1 and AO2 marks"
+            "bullet": "Anchor specific names and dates from 1920 for full AO1 and AO2 marks"
           }
         ],
         "stems": [
@@ -540,7 +540,7 @@
             "stem": "For working families, ____________ meant that"
           }
         ],
-        "watch_out": "Stay inside 1919–1920 and tie Prohibition directly to the question with precise American facts",
+        "watch_out": "Stay inside 1920 and tie Prohibition directly to the question with precise American facts",
         "prose_hash": "c7534265c6",
         "prose_fp": "f8a1b719",
         "question_hash": "61e8b0f1ad"
@@ -770,7 +770,7 @@
           },
           {
             "hint": "AQA Paper 1A KT 1.4",
-            "bullet": "Anchor specific names and dates from 1919–1921 for full AO1 and AO2 marks"
+            "bullet": "Anchor specific names and dates from 1920–1921 for full AO1 and AO2 marks"
           }
         ],
         "stems": [
@@ -787,7 +787,7 @@
             "stem": "Ultimately, ____________ mattered most when explaining"
           }
         ],
-        "watch_out": "Stay inside 1919–1921 and tie Red Scare directly to the question with precise American facts",
+        "watch_out": "Stay inside 1920–1921 and tie Red Scare directly to the question with precise American facts",
         "prose_hash": "e1e738624f",
         "prose_fp": "a6c8462b",
         "question_hash": "9cebd40e2e"
@@ -935,8 +935,8 @@
           }
         ],
         "watch_out": "Stay inside 1920–1929 and tie racial tension directly to the question with precise American facts",
-        "prose_hash": "ff7c3e3eb0",
-        "prose_fp": "5503064d",
+        "prose_hash": "a4a79425dc",
+        "prose_fp": "f1ac4901",
         "question_hash": "e3864bfc40"
       },
       {
@@ -966,7 +966,7 @@
           },
           {
             "hint": "AQA Paper 1A KT 1.4",
-            "bullet": "Anchor specific names and dates from 1915–1929 for full AO1 and AO2 marks"
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
           }
         ],
         "stems": [
@@ -983,7 +983,7 @@
             "stem": "Ultimately, ____________ mattered most when explaining"
           }
         ],
-        "watch_out": "Stay inside 1915–1929 and tie Ku Klux Klan directly to the question with precise American facts",
+        "watch_out": "Stay inside 1920–1929 and tie Ku Klux Klan directly to the question with precise American facts",
         "prose_hash": "8797471321",
         "prose_fp": "4364183e",
         "question_hash": "dbe714e0d9"
@@ -2368,8 +2368,8 @@
           }
         ],
         "watch_out": "Stay inside 1960–1962 and tie Sit-Ins directly to the question with precise American facts",
-        "prose_hash": "2562de0669",
-        "prose_fp": "d175ced0",
+        "prose_hash": "d5e7e05841",
+        "prose_fp": "4aefe4ba",
         "question_hash": "0e9d8a2f8f"
       },
       {

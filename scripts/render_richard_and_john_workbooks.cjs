@@ -11,7 +11,7 @@
  *  - Multi-perspective archival Front Covers + Lora >= 9.2pt overview + full B2 Specification PLC + Paper 2B exam guide
  *  - Pure #000000 monochrome interior (Pages 2–15)
  *  - Cornell 16mm margin + borderless open 8.5mm ruled lines Versos (Stage 1 worked Cornell shorthand on KT1 p.2 ONLY)
- *  - Topic-led Rectos: lesson.recto_graphic analytical organiser + Q4(a) [4m] + Q4(b) [12m] / Q4(c) [16m, 0 SPaG] + open 8.5mm lines
+ *  - Topic-led Rectos: lesson.recto_graphic analytical organiser + Q1(a)/(b) [2×2m] + Q2 [12m] / Q3–4 [16m, 0 SPaG] + open 8.5mm lines
  *  - Centrefold Master Timeline Mind-Map Canvas (pp. 8–9), Consolidation Workout (pp. 12–13), Closed-Book Mini-Mock (pp. 14–15)
  *  - Page 16 Outside Back Cover & Expanded Assessment Record modeled directly on renderWfBackCover
  */
@@ -121,8 +121,8 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           type: 'evaluative_16',
           marks: 16,
           extType: 'Q4c',
-          extLabel: 'Q4(c) Essay',
-          tariff: 'Question 4(c) &bull; How Far Do You Agree? (25 mins &bull; 0 SPaG)',
+          extLabel: 'Q3 Essay',
+          tariff: 'Question 3 &bull; How Far Do You Agree? (25 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [16 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -131,8 +131,8 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           type: 'explain_12',
           marks: 12,
           extType: 'Q4b',
-          extLabel: 'Q4(b) Why',
-          tariff: 'Question 4(b) &bull; Explain Why (18 mins)',
+          extLabel: 'Q2 Why',
+          tariff: 'Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -310,7 +310,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why Hubert Walter was successful in governing England during Richard I’s absence, 1193–98. [12 marks]',
         stimulus: ['experience in law, Church, and royal administration', 'reforms to local policing and taxation'],
         wagoll: 'First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.\n\nSecond, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.\n\nFinally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.',
@@ -487,7 +487,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why King Richard I failed to recapture Jerusalem during the Third Crusade (1191–92). [12 marks]',
         stimulus: ['Saladin’s scorched-earth tactics and leadership', 'divisions among the crusader leaders and fear of losing Jerusalem after departure'],
         wagoll: 'First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.\n\nSecond, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.\n\nFinally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.',
@@ -521,7 +521,7 @@ const KT_METADATA = {
         'Why did King John’s surrender of his kingdom as a papal fief in 1213 fail to protect him from armed baronial rebellion just two years later?',
     },
     centrefold: {
-      subtitle: 'KEY TOPIC 3 MASTER TIMELINE (1205–1217)',
+      subtitle: 'KEY TOPIC 3 MASTER TIMELINE (1205–1216)',
       titleLeft: 'Papal Interdict, Excommunication, De Braose & Bouvines',
       titleRight: 'Magna Carta, First Barons’ War, John’s Death & Regency Victory',
       qrUrl: `${HUB_BASE}/?view=lessons&unit=richard_and_john`,
@@ -664,7 +664,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why English barons rebelled against King John in 1215. [12 marks]',
         stimulus: ['King John’s financial exactions and scutage', 'defeat at the Battle of Bouvines (1214)'],
         wagoll: 'First, John’s relentless financial exactions drained baronial estates year after year without restoring their lost French lands. Charging eleven scutages—nearly every year—alongside crushing 7,000-to-10,000-mark inheritance reliefs, forest fines, and the 1207 thirteenth drove peers into Jewish and Crown debt, leaving barons angry that John bled them dry solely to enrich mercenary Poitevin favourites.\n\nSecond, John’s humiliating failure to regain Normandy at the Battle of Bouvines in July 1214 shattered his last shred of military credibility. Having spent nearly 200,000 marks wrung from England on German and Flemish allies, John fled back empty-handed from Poitou as Philip II crushed Otto IV’s coalition—prompting northerners to refuse John’s fresh 1214 Poitou scutage outright.\n\nFinally, beyond the stimulus prompts, John’s arbitrary cruelty and distrust convinced barons he could never be bound by unwritten feudal custom. Seizing noble children as hostages and starving Maud de Braose and her son at Windsor in 1210 made peers fear for their lives, pushing rebel Robert FitzWalter’s ‘Army of God’ to march on London in May 1215 once peaceful talks failed.',
@@ -919,7 +919,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">2. Counter-Factors</strong>
-            <span>Weigh two rival factors + own knowledge beyond bullets (cap 8/16)</span>
+            <span>Weigh two rival factors + own knowledge beyond bullets (cap 11/16 if &lt;3 aspects)</span>
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">3. Criteria Verdict</strong>
@@ -1033,7 +1033,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       <div style="border-top: 1.2px solid #000000; border-bottom: 0.8px dashed #000000; padding: 2.5px 2px 2px 2px; margin-bottom: 1px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
           <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">
-            Question 4(a) &bull; Describe Two Features (5 mins &bull; 2 &times; 2m)
+            Question 1(a) &amp; 1(b) &bull; Describe Features (5 mins &bull; 2 &times; 2m)
           </strong>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">
             Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4

@@ -12,7 +12,7 @@
     "total_marks": 52,
     "duration_minutes": 90,
     "weighting": "30% of total GCSE",
-    "overview": "Section A tests source inference (4m) and causation (12m). Section B tests historical interpretations and contemporary source utility (36m) plus 4 marks for SPaG."
+    "overview": "Section A tests source inference (4m) and causation (12m). Section B tests contemporary source utility (8m) and historical interpretations (4m + 4m + 16m + 4 marks SPaG = 36m; 52 marks total in 90 minutes)."
   },
   "stats": {
     "sectionsCount": 4,
@@ -54,7 +54,7 @@
           "number": 4,
           "title": "4. Opposition to the civil rights movement",
           "points": [
-            "The Ku Klux Klan & violence (incl. the murder of Emmet Till in 1955)",
+            "The Ku Klux Klan & violence (incl. the murder of Emmett Till in 1955)",
             "Opposition to desegregation in the South (incl. the ‘Dixiecrats’ & founding White Citizens’ Councils)"
           ]
         }

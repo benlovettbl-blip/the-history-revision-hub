@@ -48,7 +48,7 @@ async function main() {
     curriculumFocus:
       'Pearson Edexcel GCSE (9–1) History Paper 2 Booklet B Option B2: The reigns of King Richard I and King John, 1189–1216 (KT1 Life & Government 1189–1216; KT2 Involvements Overseas 1189–1204; KT3 King John’s Downfall 1205–16).',
     disciplinaryThreads:
-      'Paper 2 Booklet B Tariffs: Q4(a) Describe Two Features (4m, 2×2m), Q4(b) Explain Why (12m + own knowledge), and Q4(c)(i)/(ii) Evaluative Essay (16m, choice of two, zero SPaG).',
+      'Paper 2 Booklet B Tariffs: Q1(a)/(b) Describe One Feature (2×2m), Q2 Explain Why (12m, max 8/12 if <3 aspects), and Q3/Q4 Evaluative Essay (16m, max 11/16 if <3 aspects; 0 SPaG)',
     summaryFallback:
       'Provides walk-in lesson cribs across all 12 canonical enquiries from medieval feudalism, Angevin kingship, sheriffs, towns, and antisemitic pogroms to the Third Crusade, Richard’s 150,000-mark ransom, Chateau Gaillard and the loss of Normandy, the Papal Interdict, Bouvines, Magna Carta at Runnymede, the First Barons’ War, and William Marshal’s 1216–17 regency victory.',
     safeguardingDefault:

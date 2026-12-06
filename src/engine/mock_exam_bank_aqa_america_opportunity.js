@@ -17,6 +17,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): Point-marked (2 × 2m)—identify two distinct points backed by dates, laws, or figures.",
         "questionText": "Describe two Republican economic policies used to encourage business growth during the 1920s.",
         "stimulus": [],
         "sourceExtract": "",
@@ -25,7 +26,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
-            "level": "Level 1 (Simple Identification)",
+            "level": "Point-Marked (2 / 4 Marks)",
             "text": "<p>One policy was passing steep protective tariffs such as the 1922 Fordney-McCumber Tariff, taxing European imports so American factories faced less foreign rivalry.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
@@ -52,6 +53,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_in_what_ways_8",
         "marks": 8,
         "targetMins": 10,
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): Focus strictly on EFFECTS/IMPACTS (\"in what ways affected\", not causes) across contrasting social groups for Level 4.",
         "questionText": "In what ways were the lives of American women affected by social and economic changes in the 1920s?",
         "stimulus": [],
         "sourceExtract": "",
@@ -94,6 +96,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): Point-marked (2 × 2m)—identify two distinct points backed by dates, laws, or figures.",
         "questionText": "Describe two ways in which organised crime gangs profited from Prohibition between 1920 and 1933.",
         "stimulus": [],
         "sourceExtract": "",
@@ -102,7 +105,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
-            "level": "Level 1 (Simple Identification)",
+            "level": "Point-Marked (2 / 4 Marks)",
             "text": "<p>One way was running illegal bootlegging and city speakeasies; Al Capone’s Chicago gang earned roughly $60 million annually supplying smuggled Canadian whisky and illegal beer.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
@@ -129,6 +132,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_in_what_ways_8",
         "marks": 8,
         "targetMins": 10,
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): Focus strictly on EFFECTS/IMPACTS (\"in what ways affected\", not causes) across contrasting social groups for Level 4.",
         "questionText": "In what ways were immigrants and minority communities affected by prejudice in 1920s America?",
         "stimulus": [],
         "sourceExtract": "",
@@ -171,6 +175,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): Point-marked (2 × 2m)—identify two distinct points backed by dates, laws, or figures.",
         "questionText": "Describe two ways in which ordinary city workers or farmers suffered during the Great Depression (1929–1932).",
         "stimulus": [],
         "sourceExtract": "",
@@ -179,7 +184,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
-            "level": "Level 1 (Simple Identification)",
+            "level": "Point-Marked (2 / 4 Marks)",
             "text": "<p>For urban workers, over five thousand bank failures wiped out nine million savings accounts and drove thirteen million out of work, forcing evicted families into scrap-wood Hoovervilles and charity breadlines.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
@@ -206,6 +211,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_in_what_ways_8",
         "marks": 8,
         "targetMins": 10,
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): Focus strictly on EFFECTS/IMPACTS (\"in what ways affected\", not causes) across contrasting social groups for Level 4.",
         "questionText": "In what ways did FDR’s First and Second New Deal change the lives of Americans between 1933 and 1938?",
         "stimulus": [],
         "sourceExtract": "",
@@ -248,6 +254,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): Point-marked (2 × 2m)—identify two distinct points backed by dates, laws, or figures.",
         "questionText": "Describe two groups or individuals who opposed FDR’s New Deal between 1934 and 1937.",
         "stimulus": [],
         "sourceExtract": "",
@@ -256,7 +263,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
-            "level": "Level 1 (Simple Identification)",
+            "level": "Point-Marked (2 / 4 Marks)",
             "text": "<p>From the political left, Louisiana Senator Huey Long’s Share Our Wealth movement rallied over four million followers behind taxing millionaires to fund basic family homes, radios, and incomes.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
@@ -283,6 +290,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_two_bullets_12",
         "marks": 12,
         "targetMins": 15,
+        "examiner_tip": "AQA Paper 1A Q6 (12m • 15 mins • 0 SPaG): Substantiate BOTH printed bullets in depth (ignoring either caps at Level 2, max 6/12), link them, and deliver a verdict.",
         "questionText": "Which of the following groups saw greater lasting change during the Second World War (1941–1945): • American women on the home front • African Americans in factories and the armed forces? Explain your answer with reference to both bullet points.",
         "stimulus": [
           "American women on the home front",
@@ -301,7 +309,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_6m": {
             "title": "6/12 Developed Bullets",
             "score": "6 / 12 Marks",
-            "level": "Level 2–3 (Both Bullets Explained)",
+            "level": "Level 2 Cap / Partial (Max 6/12 If One-Sided)",
             "text": "<p>American women entered wartime work in massive numbers as six million \"Rosie the Riveter\" welders and 350,000 service auxiliaries proved capable in heavy industry—though paid 60% of male wages and laid off in 1945. Meanwhile, A. Philip Randolph’s 1941 march threat won Executive Order 8802, lifting Black NAACP ranks to half a million alongside the Tuskegee Airmen and Double V movement.</p>",
             "verdict": "Level 2–3 (6/12) — Accurate knowledge on both bullets; link both explicitly and justify which mattered more."
           },
@@ -328,6 +336,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): Point-marked (2 × 2m)—identify two distinct points backed by dates, laws, or figures.",
         "questionText": "Describe two ways in which teenagers shaped popular culture in 1950s America.",
         "stimulus": [],
         "sourceExtract": "",
@@ -336,7 +345,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
-            "level": "Level 1 (Simple Identification)",
+            "level": "Point-Marked (2 / 4 Marks)",
             "text": "<p>First, staying in high school longer with around $10 billion in combined spending money let teenagers pack drive-in cinemas, burger bars, and milk bars independent of parents.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
@@ -363,6 +372,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_in_what_ways_8",
         "marks": 8,
         "targetMins": 10,
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): Focus strictly on EFFECTS/IMPACTS (\"in what ways affected\", not causes) across contrasting social groups for Level 4.",
         "questionText": "In what ways did the Civil Rights Movement challenge segregation between 1954 and 1965?",
         "stimulus": [],
         "sourceExtract": "",
@@ -405,6 +415,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): Point-marked (2 × 2m)—identify two distinct points backed by dates, laws, or figures.",
         "questionText": "Describe two key findings or actions associated with the Black Panther Party (1966–1970).",
         "stimulus": [],
         "sourceExtract": "",
@@ -413,7 +424,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
-            "level": "Level 1 (Simple Identification)",
+            "level": "Point-Marked (2 / 4 Marks)",
             "text": "<p>First, Oakland co-founders Huey Newton and Bobby Seale carried lawbooks and open shotguns to trail police cars and deter brutality while publishing a Ten-Point Programme for jobs and housing.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
@@ -440,6 +451,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
         "type": "aqa_two_bullets_12",
         "marks": 12,
         "targetMins": 15,
+        "examiner_tip": "AQA Paper 1A Q6 (12m • 15 mins • 0 SPaG): Substantiate BOTH printed bullets in depth (ignoring either caps at Level 2, max 6/12), link them, and deliver a verdict.",
         "questionText": "Which of the following did more to expand opportunity in America (1960–1973): • LBJ’s Great Society welfare and healthcare laws (1964–1968) • the second-wave women’s movement and court rulings (1963–1973)? Explain your answer with reference to both bullet points.",
         "stimulus": [
           "LBJ’s Great Society welfare and healthcare laws (1964–1968)",
@@ -458,7 +470,7 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
           "tier_6m": {
             "title": "6/12 Developed Bullets",
             "score": "6 / 12 Marks",
-            "level": "Level 2–3 (Both Bullets Explained)",
+            "level": "Level 2 Cap / Partial (Max 6/12 If One-Sided)",
             "text": "<p>Lyndon Johnson’s Great Society transformed economic security through 1964’s War on Poverty, Head Start classrooms, $1bn school grants, 1965 Medicare for over-65s, and Medicaid for poor families—halving poverty from 22% to 12% by 1973. Meanwhile, Betty Friedan, NOW’s 40,000 activists, the 1963 Equal Pay Act, 1972 Title IX university equality, and 1973’s Roe v. Wade transformed women’s careers and bodily autonomy.</p>",
             "verdict": "Level 2–3 (6/12) — Accurate knowledge on both bullets; link both explicitly and justify which mattered more."
           },

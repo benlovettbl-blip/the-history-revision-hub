@@ -113,7 +113,7 @@
           "dotCount": 3,
           "card": {
             "title": "Tractors & Lost European Markets",
-            "sub": "Tariffs sparked retaliation; 600,000 farmers lost land in 1924",
+            "sub": "Tariffs sparked retaliation; 600,000 farmers lost land across the 1920s",
             "tone": "red"
           }
         },
@@ -431,7 +431,7 @@
             "City supermarkets stopped selling bread and meat"
           ],
           "ans": 0,
-          "fb": "Overproduction with tractors met collapsing European exports after retaliatory tariffs, forcing 600,000 farmers off their land in 1924 alone."
+          "fb": "Overproduction with tractors met collapsing European exports after retaliatory tariffs, forcing 600,000 farmers off their land across the 1920s."
         },
         {
           "q": "3. Which factor concealed weak consumer demand near the end of the 1920s?",
@@ -1038,7 +1038,7 @@
             },
             {
               "kicker": "CRIME",
-              "title": "Empowered Syndicates",
+              "title": "Empowered Crime Gangs",
               "sub": "Prohibition handed ruthless gangs **vast untaxed wealth**",
               "stat": "$60M+/YR",
               "tone": "red"
@@ -1074,7 +1074,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Watch beer cascading down a New York storm drain, as America’s attempt to ban alcohol handed huge fortunes to criminal syndicates.",
+          "text": "Watch beer cascading down a New York storm drain, as America’s attempt to ban alcohol handed huge fortunes to criminal gangs.",
           "ttsText": "Watch beer cascading down a New York storm drain, as America’s attempt to ban alcohol handed huge fortunes to criminal syndicates."
         },
         {
@@ -1211,7 +1211,7 @@
           "image": "/images/aqa_america_opportunity/l03_b2_speakeasy_or_rumrunner.jpg",
           "caption": "From disguised fruit-jar crates to Chicago gang murder and joyful 1933 legalisation.",
           "sourceTag": "Triad · Thirteen Years",
-          "sourceMeta": "Enforcement vs Syndicate Power",
+          "sourceMeta": "Enforcement vs Organised Crime",
           "graphicIdx": 6,
           "scale": 1.12,
           "originX": 50,
@@ -1405,7 +1405,7 @@
           "badge": "Segregated South",
           "date": "JIM CROW",
           "top": {
-            "kicker": "LEGAL APARTHEID",
+            "kicker": "LEGAL SEGREGATION",
             "title": "Separate Schools, Buses & Poll Taxes",
             "sub": "Literacy tests stripped Black voting rights",
             "tone": "red"

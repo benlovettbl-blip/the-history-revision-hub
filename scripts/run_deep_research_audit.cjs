@@ -88,7 +88,7 @@ function buildAuditPrompt(unitId, regEntry, specJson) {
   let redFlagFocus = 'the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on this option';
   let hallucinationExamples = 'wrong dates, non-specification case studies, or mixing up details with other exam boards';
 
-  if (board.includes('Edexcel') && paper === 'Paper 1') {
+  if (board.includes('Edexcel') && paper.startsWith('Paper 1')) {
     examinerRole = 'senior Pearson Edexcel GCSE History (9–1, specification 1HI0) examiner and curriculum auditor';
     redFlagFocus = `the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on Paper 1 Option ${code} (specifically Section A two features, source utility, and following up a source, and Section B similarity/difference, explain why, and 16+4 SPaG judgement essays including the 2024 three-aspects mark scheme update)`;
     if (unitId === 'crime_punishment') {
@@ -100,7 +100,7 @@ function buildAuditPrompt(unitId, regEntry, specJson) {
     } else if (unitId === 'migrants_britain') {
       hallucinationExamples = 'mixing up details with OCR Migrants to Britain or AQA Migration, Empires and the People, wrong dates, non-Edexcel case studies, or inaccurate Notting Hill c1948–c1970 Historic Environment details (e.g. Mangrove Nine, Claudia Jones, Kelso Cochrane, Portobello Road, Rachmanism)';
     }
-  } else if (board.includes('Edexcel') && paper === 'Paper 2') {
+  } else if (board.includes('Edexcel') && paper.startsWith('Paper 2')) {
     examinerRole = 'senior Pearson Edexcel GCSE History (9–1, specification 1HI0) examiner and curriculum auditor';
     if (code.startsWith('P')) {
       redFlagFocus = `the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on Paper 2 Period Study Option ${code} (specifically consequence questions, analytical narrative accounts, and importance questions, plus any 2024–2026 mark scheme or terminology updates — confirming there are NO SPaG marks on Paper 2)`;
@@ -123,7 +123,7 @@ function buildAuditPrompt(unitId, regEntry, specJson) {
         hallucinationExamples = 'drifting outside 1189–1216, conflating Third Crusade / Acre / Arsuf / Jaffa / Normandy loss / Interdict / Magna Carta 1215 / First Barons War details, or citing post-1216 Henry III reissues';
       }
     }
-  } else if (board.includes('Edexcel') && paper === 'Paper 3') {
+  } else if (board.includes('Edexcel') && paper.startsWith('Paper 3')) {
     examinerRole = 'senior Pearson Edexcel GCSE History (9–1, specification 1HI0) examiner and curriculum auditor';
     redFlagFocus = `the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on Paper 3 Modern Depth Study Option ${code} (specifically Q1 inference, Q2 explain why, Q3a source utility, Q3b main difference between interpretations, Q3c why interpretations differ, and Q3d 16+4 SPaG judgement on how far you agree with Interpretation 2)`;
     if (unitId === 'weimar_nazi_germany') {
@@ -224,4 +224,265 @@ function summarizeSteps(interaction) {
   const searchCount = Array.isArray(interaction.usage?.grounding_tool_count)
     ? interaction.usage.grounding_tool_count.reduce((sum, g) => sum + (g.count || 0), 0)
     : 0;
-  re
+  return {
+    totalSteps: Array.isArray(interaction.steps) ? interaction.steps.length : 0,
+    stepTypes: counts,
+    googleSearchQueries: searchCount,
+  };
+}
+
+function estimateCostUsd(usage) {
+  if (!usage) return null;
+  const totalInput = usage.total_input_tokens || 0;
+  const cached = usage.total_cached_tokens || 0;
+  const toolUse = usage.total_tool_use_tokens || 0;
+  const uncachedInput = Math.max(0, totalInput - cached) + toolUse;
+  const outputAndThought = (usage.total_output_tokens || 0) + (usage.total_thought_tokens || 0);
+  const lowUsd = (uncachedInput * 2 + cached * 0.2 + outputAndThought * 12) / 1e6;
+  const highUsd = (uncachedInput * 3 + cached * 0.15 + outputAndThought * 15) / 1e6;
+  return { lowUsd: Number(lowUsd.toFixed(2)), highUsd: Number(highUsd.toFixed(2)) };
+}
+
+async function apiRequest(url, method, apiKey, body, attempt = 1) {
+  const headers = {
+    'Api-Revision': API_REVISION,
+    'x-goog-api-key': apiKey,
+  };
+  const init = { method, headers };
+  if (body !== undefined) {
+    headers['Content-Type'] = 'application/json';
+    init.body = JSON.stringify(body);
+  }
+  try {
+    const res = await fetch(url, init);
+    const text = await res.text();
+    let json = null;
+    try {
+      json = JSON.parse(text);
+    } catch {
+      // leave raw
+    }
+    if (!res.ok) {
+      if ((res.status === 429 || res.status >= 500) && attempt < 5) {
+        const delayMs = Math.min(60000, 5000 * Math.pow(2, attempt - 1));
+        console.warn(`[RETRY] HTTP ${res.status} on ${method} ${url} (attempt ${attempt}/5), waiting ${delayMs / 1000}s...`);
+        await new Promise((r) => setTimeout(r, delayMs));
+        return apiRequest(url, method, apiKey, body, attempt + 1);
+      }
+      const err = new Error(`HTTP ${res.status} ${res.statusText}: ${text.slice(0, 600)}`);
+      err.status = res.status;
+      err.body = json || text;
+      throw err;
+    }
+    return json;
+  } catch (err) {
+    if (!err.status && attempt < 5) {
+      const delayMs = Math.min(60000, 5000 * Math.pow(2, attempt - 1));
+      console.warn(`[RETRY] Network error (${err.message}) on ${method} ${url} (attempt ${attempt}/5), waiting ${delayMs / 1000}s...`);
+      await new Promise((r) => setTimeout(r, delayMs));
+      return apiRequest(url, method, apiKey, body, attempt + 1);
+    }
+    throw err;
+  }
+}
+
+async function runUnitAudit(unitId, regEntry, opts, apiKey) {
+  const mdPath = path.join(OUT_DIR, `${unitId}.md`);
+  const metaPath = path.join(OUT_DIR, `${unitId}.meta.json`);
+
+  if (!opts.force && !opts.dryRun && fs.existsSync(mdPath)) {
+    console.log(`[SKIP] ${unitId} already audited at ${path.relative(ROOT, mdPath)} (use --force to re-run)`);
+    return { unitId, skipped: true };
+  }
+
+  let specJson = null;
+  if (regEntry.specFile) {
+    const sp = path.join(SPECS_DIR, regEntry.specFile);
+    if (fs.existsSync(sp)) {
+      specJson = JSON.parse(fs.readFileSync(sp, 'utf8'));
+    }
+  }
+
+  const prompt = buildAuditPrompt(unitId, regEntry, specJson);
+
+  if (opts.dryRun) {
+    console.log(`\n========== DRY RUN PROMPT: ${unitId} ==========\n${prompt}\n===============================================\n`);
+    return { unitId, dryRun: true };
+  }
+
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  const startedAt = Date.now();
+  let interactionId = opts.resumeId;
+
+  if (!interactionId) {
+    console.log(`[START] ${unitId} -> agent=${opts.agent} (background=true)`);
+    const created = await apiRequest(API_BASE, 'POST', apiKey, {
+      input: prompt,
+      agent: opts.agent,
+      background: true,
+    });
+    interactionId = created.id;
+    console.log(`[CREATED] ${unitId} interaction_id=${interactionId} status=${created.status}`);
+  } else {
+    console.log(`[RESUME] ${unitId} interaction_id=${interactionId}`);
+  }
+
+  let latest = null;
+  let lastLogSec = -999;
+  while (true) {
+    const elapsedSec = Math.round((Date.now() - startedAt) / 1000);
+    latest = await apiRequest(`${API_BASE}/${encodeURIComponent(interactionId)}`, 'GET', apiKey);
+    const status = latest.status;
+    const stepCount = Array.isArray(latest.steps) ? latest.steps.length : 0;
+    if (status !== 'in_progress' || elapsedSec - lastLogSec >= 60) {
+      console.log(`[POLL] ${unitId} t=${elapsedSec}s status=${status} steps=${stepCount}`);
+      lastLogSec = elapsedSec;
+    }
+
+    if (status === 'completed') break;
+    if (['failed', 'cancelled', 'incomplete', 'budget_exceeded'].includes(status)) {
+      fs.writeFileSync(metaPath, JSON.stringify(latest, null, 2), 'utf8');
+      throw new Error(`Interaction ${interactionId} ended with status=${status}: ${JSON.stringify(latest.errors || latest.error || {})}`);
+    }
+    if (Date.now() - startedAt > MAX_WAIT_MS) {
+      throw new Error(`Timed out waiting for ${interactionId} after ${MAX_WAIT_MS / 60000} minutes (resume with --resume ${interactionId})`);
+    }
+    await new Promise((r) => setTimeout(r, POLL_INTERVAL_MS));
+  }
+
+  const durationSec = Math.round((Date.now() - startedAt) / 1000);
+  const reportText = extractReportText(latest);
+  const stepSummary = summarizeSteps(latest);
+  const usage = latest.usage || null;
+  const costEst = estimateCostUsd(usage);
+
+  const header = [
+    `<!-- Deep Research Audit Metadata`,
+    `unit_id: ${unitId}`,
+    `agent: ${opts.agent}`,
+    `interaction_id: ${interactionId}`,
+    `completed_at: ${new Date().toISOString()}`,
+    `duration_seconds: ${durationSec}`,
+    `usage: ${JSON.stringify(usage)}`,
+    `estimated_cost_usd: ${JSON.stringify(costEst)}`,
+    `steps: ${JSON.stringify(stepSummary)}`,
+    `-->`,
+    '',
+  ].join('\n');
+
+  fs.writeFileSync(mdPath, header + reportText, 'utf8');
+
+  const metaObj = {
+    unitId,
+    examBoard: regEntry.examBoard,
+    code: regEntry.code,
+    subtitle: specJson?.subtitle || null,
+    agent: opts.agent,
+    interactionId,
+    completedAt: new Date().toISOString(),
+    durationSeconds: durationSec,
+    reportChars: reportText.length,
+    reportWords: reportText.trim() ? reportText.trim().split(/\s+/).length : 0,
+    usage,
+    estimatedCostUsd: costEst,
+    stepSummary,
+    prompt,
+    topLevelKeys: Object.keys(latest),
+  };
+  fs.writeFileSync(metaPath, JSON.stringify(metaObj, null, 2), 'utf8');
+
+  console.log(`[DONE] ${unitId} | ${metaObj.reportWords}w | ${durationSec}s | searches=${stepSummary.googleSearchQueries} | est=$${costEst?.lowUsd}-$${costEst?.highUsd}`);
+  return metaObj;
+}
+
+async function main() {
+  const opts = parseArgs(process.argv);
+  const registry = JSON.parse(fs.readFileSync(REGISTRY_PATH, 'utf8')).units;
+
+  let targetUnits = opts.units;
+  if (opts.all) {
+    targetUnits = Object.entries(registry)
+      .filter(([id, entry]) => !entry.futureOption && !opts.exclude.has(id))
+      .map(([id]) => id);
+  } else {
+    targetUnits = targetUnits.filter((id) => !opts.exclude.has(id));
+  }
+
+  if (targetUnits.length === 0) {
+    console.error('Usage: node scripts/run_deep_research_audit.cjs --unit <unit_id> | --units a,b | --all [--exclude u1,u2] [--concurrency N] [--dry-run] [--force]');
+    process.exit(2);
+  }
+
+  for (const u of targetUnits) {
+    if (!registry[u]) {
+      console.error(`Unknown unit "${u}" — not found in ${path.relative(ROOT, REGISTRY_PATH)}`);
+      process.exit(2);
+    }
+  }
+
+  const apiKey = loadEnvKey();
+  if (!opts.dryRun && !apiKey) {
+    console.error('Missing GEMINI_API_KEY in environment or .env.local');
+    process.exit(3);
+  }
+
+  console.log(`=== Deep Research Batch: ${targetUnits.length} units (concurrency=${opts.concurrency}, agent=${opts.agent}) ===`);
+  console.log(`Units: ${targetUnits.join(', ')}\n`);
+
+  const batchStartedAt = Date.now();
+  const queue = [...targetUnits];
+  const results = [];
+  const workers = Array.from({ length: Math.min(opts.concurrency, queue.length) }, async (_, idx) => {
+    if (!opts.dryRun && idx > 0) await new Promise((r) => setTimeout(r, idx * 3000));
+    while (queue.length > 0) {
+      const unitId = queue.shift();
+      try {
+        const res = await runUnitAudit(unitId, registry[unitId], opts, apiKey);
+        results.push(res);
+      } catch (err) {
+        console.error(`[ERROR] ${unitId}: ${err.message}`);
+        results.push({ unitId, error: err.message });
+      }
+    }
+  });
+  await Promise.all(workers);
+
+  if (!opts.dryRun) {
+    const completed = results.filter((r) => !r.error && !r.skipped);
+    const skipped = results.filter((r) => r.skipped);
+    const failed = results.filter((r) => r.error);
+    const totalLowUsd = completed.reduce((s, r) => s + (r.estimatedCostUsd?.lowUsd || 0), 0);
+    const totalHighUsd = completed.reduce((s, r) => s + (r.estimatedCostUsd?.highUsd || 0), 0);
+    const totalSearches = completed.reduce((s, r) => s + (r.stepSummary?.googleSearchQueries || 0), 0);
+    const summary = {
+      completedAt: new Date().toISOString(),
+      batchDurationSeconds: Math.round((Date.now() - batchStartedAt) / 1000),
+      completedCount: completed.length,
+      skippedCount: skipped.length,
+      failedCount: failed.length,
+      totalSearches,
+      estimatedTotalCostUsd: {
+        lowUsd: Number(totalLowUsd.toFixed(2)),
+        highUsd: Number(totalHighUsd.toFixed(2)),
+      },
+      failedUnits: failed.map((f) => ({ unitId: f.unitId, error: f.error })),
+      units: completed.map((c) => ({
+        unitId: c.unitId,
+        words: c.reportWords,
+        durationSeconds: c.durationSeconds,
+        searches: c.stepSummary?.googleSearchQueries || 0,
+        estimatedCostUsd: c.estimatedCostUsd,
+      })),
+    };
+    fs.mkdirSync(OUT_DIR, { recursive: true });
+    fs.writeFileSync(path.join(OUT_DIR, '_batch_summary.json'), JSON.stringify(summary, null, 2), 'utf8');
+    console.log('\n=== BATCH SUMMARY ===');
+    console.log(JSON.stringify(summary, null, 2));
+    if (failed.length > 0) process.exit(1);
+  }
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

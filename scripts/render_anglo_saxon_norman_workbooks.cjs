@@ -88,20 +88,16 @@ function adaptEeeCoverHtmlToB1(rawHtml) {
   return rawHtml
     .replace(/Early Elizabethan England,\s*1558[–-]88/g, 'Anglo-Saxon and Norman England, c1060–88')
     .replace(/Option B4 \(1HI0\/B4\)/g, 'Option B1 (1HI0/B1)')
-    .replace(/Q1 &bull; Two Features/g, 'Q4(a) &bull; Two Features')
-    .replace(/Two separate 2-mark features \(1a &amp; 1b\)\./g, 'Two separate 2-mark features (Feature 1 &amp; Feature 2).')
-    .replace(/Q2 &bull; Explain Why/g, 'Q4(b) &bull; Explain Why')
     .replace(/Q3 \/ Q4 &bull; How Far Agree/g, 'Q4(c) &bull; How Far Agree')
-    .replace(/Choose Q3 OR Q4 \(zero SPaG\)\./g, 'Choose (c)(i) OR (c)(ii) (zero SPaG).')
     .replace(
       /Q1<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/2\)<\/span>/g,
-      'Q4(a)<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>',
+      'Q1(a)/(b)<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>',
     )
     .replace(
       /Q2 \/ Q3<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/12&bull;16\)<\/span>/g,
-      'Q4(b)/(c)<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;16)</span>',
+      'Q2 / Q3<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;16)</span>',
     )
-    .replace(/>Q1 Feat</g, '>Q4a Feat<')
+    .replace(/>Q1 Feat</g, '>Q1 Feat<')
     .replace(/unit=eee/g, 'unit=anglo_saxon_norman');
 }
 
@@ -144,8 +140,8 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           type: 'evaluative_16',
           marks: 16,
           extType: 'Q3',
-          extLabel: 'Q4c Agree',
-          tariff: 'Question 4(c) &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)',
+          extLabel: 'Q3 Agree',
+          tariff: 'Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [16 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -154,8 +150,8 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           type: 'explain_12',
           marks: 12,
           extType: 'Q2',
-          extLabel: 'Q4b Why',
-          tariff: 'Question 4(b) &bull; Explain Why (18 mins)',
+          extLabel: 'Q2 Why',
+          tariff: 'Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -248,7 +244,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature of the Witan was its constitutional power to elect and legitimise a new monarch when a king died. Because succession was not strictly automatic by birth alone, the Witan chose proven warrior Earl Harold Godwinson on 5–6 January 1066 ahead of young Edgar Aethling.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why William of Normandy won the Battle of Hastings on 14 October 1066. [12 marks]',
         stimulus: ['Norman tactics and feigned retreats', 'Harold’s leadership decisions'],
         wagoll: 'First, Duke William’s superior combined-arms army and disciplined afternoon feigned retreats broke a shield wall that frontal charges could not pierce. Unlike Harold’s all-infantry force fighting exclusively on foot, William deployed archers, heavy footmen, and ~2,000 stirruped knights flexibly. After halting morning panic on his Breton wing by lifting his helmet to show his face and cutting down isolated English pursuers, William ordered two deliberate afternoon feigned retreats that lured housecarls and fyrdmen off Senlac ridge onto open ground while high-angled arrows struck defenders around Harold.\n\nSecond, Harold’s strategic exhaustion and hasty command decisions left his army depleted before combat began. Forced to fight Gate Fulford (20 September) and march 185 miles in five days to win Stamford Bridge (25 September), Harold rushed back down from London and provoked battle on 14 October without waiting for northern levies or full southern fyrd reinforcements—leaving gaps filled by undisciplined militias who broke formation down the slope.\n\nFinally, William’s meticulous pre-battle preparation, pre-cut castles, and papal banner contrasted with catastrophic English command losses late in the day. Landing unopposed at Pevensey while winds finally turned, William rested his well-fed troops behind fortifications and raided Harold’s Wessex estates to force an impulsive march; once Gyrth, Leofwine, and Harold himself fell beneath their banners at dusk, leaderless English survivors fled.',
@@ -371,7 +367,7 @@ const KT_METADATA = {
       clues: [
         'Red rubricated shire headings and tenant-in-chief lists placing the King’s demesne manors first in every county.',
         'Records three dates (1066 under King Edward, when granted, and 1086) exposing the 95% shift in elite ownership.',
-        'Counts villeins, bordars, slaves, plough-teams, mills, and cash values down to the last ox and pig.',
+        'Counts villeins, bordars, enslaved people, plough-teams, mills, and cash values down to the last ox and pig.',
       ],
       hingeQuestion: 'Did Norman rule transform every layer of English life between 1066 and 1088, or mainly replace the elite at the top?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=anglo_saxon_norman&lesson=lesson_9`,
@@ -535,7 +531,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">2. Counter-Factors</strong>
-            <span>Weigh two rival factors (include own knowledge beyond bullets; cap 8/16)</span>
+            <span>Include a 3rd aspect of own knowledge (2024+ cap: 11/16 if &lt;3 aspects)</span>
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">3. Criteria Verdict</strong>
@@ -557,7 +553,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">Paragraph 3 &bull; Own Knowledge</strong>
-            <span>Third independent factor beyond the 2 stimulus bullets (capped at 8/12 without)</span>
+            <span>Third independent aspect beyond the 2 bullets (2024+ cap: 8/12 if &lt;3 aspects)</span>
           </div>
         </div>
         <div style="padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.2pt; color: #000000; line-height: 1.15;">
@@ -636,7 +632,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
           <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">
-            Question 4(a) &bull; Describe Two Features (5 mins &bull; 2 &times; 2m)
+            Question 1(a) &amp; 1(b) &bull; Describe One Feature (5 mins &bull; 2 &times; 2m)
           </strong>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">
             Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4

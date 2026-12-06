@@ -188,7 +188,7 @@ async function buildHastingsPhase1() {
       <rect x="0" y="0" width="355" height="112" rx="8" fill="rgba(255,255,255,0.96)" stroke="#0f172a" stroke-width="1.6"/>
       <text x="14" y="21" class="leg-hdr">Phase 1 Campaign Key (Sept – 13 Oct 1066)</text>
       <line x1="14" y1="42" x2="48" y2="42" stroke="#1d4ed8" stroke-width="3.0" marker-end="url(#arr_blue_has1)"/>
-      <text x="58" y="46" class="leg-item">Harold’s forced march north &amp; south (~300 miles)</text>
+      <text x="58" y="46" class="leg-item">Harold’s forced march (~190 mi N &amp; ~250 mi S)</text>
       <line x1="14" y1="67" x2="48" y2="67" stroke="#b91c1c" stroke-width="3.2" marker-end="url(#arr_red_has1)"/>
       <text x="58" y="71" class="leg-item">Duke William’s Channel crossing (28 Sept 1066)</text>
       <circle cx="31" cy="92" r="6" fill="#b45309" stroke="#fff" stroke-width="1.5"/>

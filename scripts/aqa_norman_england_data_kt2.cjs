@@ -959,7 +959,7 @@ const KT2_LESSONS = [
         vss_html:
           'In <strong>rural England</strong>, farming, <strong>food</strong>, and <strong>housing</strong> showed deep <strong>continuity</strong>, while rents, status, and northern devastation marked harsh <strong>change</strong>.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> Looking across <strong>rural England</strong> to c1100, historians balance steady <strong>continuity and change</strong> carefully. Imagine an Anglo-Saxon ploughman falling asleep in 1060 and waking in 1095 inside a peaceful Hampshire or Cambridgeshire hamlet. He would still recognise open strips, ox teams, barley bread, vegetable pottage, smoky wattle-and-daub cottages, and familiar English speech.',
+          '<span class="para-ref">[5.1]</span> Looking across <strong>rural England</strong> to c1100, historians balance steady <strong>continuity and change</strong> carefully. Imagine an Anglo-Saxon ploughman falling asleep in 1066 and waking in 1095 inside a peaceful Hampshire or Cambridgeshire hamlet. He would still recognise open strips, ox teams, barley bread, vegetable pottage, smoky wattle-and-daub cottages, and familiar English speech.',
           '<span class="para-ref">[5.2]</span> Yet waking up would bring bitter shocks too. Above the manor stood a French-speaking bailiff or stone tower demanding extra labour, mill tolls, and steeper rents. Outside lay royal Forest bounds guarded by harsh penalties, while Yorkshire valleys still carried the scar of 1069 devastation. Tools stayed English, yet freedom had shrunk.',
         ],
       },
@@ -999,7 +999,7 @@ const KT2_LESSONS = [
         context:
           'Local timber, hazel wattle, clay daub, and reed thatch remained cheap, practical building materials across rural manors.',
         discussion_prompt:
-          'Why did peasant housing change far less between 1060 and 1100 than noble castles or cathedrals?',
+          'Why did peasant housing change far less between 1066 and 1100 than noble castles or cathedrals?',
       },
       {
         letter: 'C',
@@ -1092,7 +1092,7 @@ const KT2_LESSONS = [
       { stage: 4, q: 'What extra fee did Norman lords force villagers to pay when grinding corn or baking bread?', options: ['Mill and bread-oven fees', 'Papal banner taxes', 'Scutage fees', 'Shipbuilding levies'], a: 'Mill and bread-oven fees', explanation: 'Lords monopolised local mills and ovens to extract extra grain and cash.' },
       { stage: 4, q: 'Roughly what proportion of Yorkshire remained recorded as "waste" in 1086?', options: ['Around one-third', 'Two per cent', 'Ninety-nine per cent', 'None at all'], a: 'Around one-third', explanation: 'The 1069–70 Harrying left scarred northern valleys uncultivated sixteen years later.' },
       { stage: 4, q: 'Besides Yorkshire, which other rural districts suffered sharp local devastation?', options: ['1066 march routes, Welsh Marches, and New Forest clearances', 'Only coastal Scotland', 'Cornwall mines only', 'Isle of Wight towns'], a: '1066 march routes, Welsh Marches, and New Forest clearances', explanation: 'Armies, border raids, and deer reserves hit unlucky shires fiercely.' },
-      { stage: 5, q: 'Which parts of rural village life showed greatest continuity between 1060 and 1100?', options: ['Open strips, ox teams, barley bread, and cottages', 'Language of royal courts and barons', 'Forest law hunting rights', 'Free ceorl status'], a: 'Open strips, ox teams, barley bread, and cottages', explanation: 'Everyday farming methods, diet, and mud huts barely changed.' },
+      { stage: 5, q: 'Which parts of rural village life showed greatest continuity between 1066 and 1100?', options: ['Open strips, ox teams, barley bread, and cottages', 'Language of royal courts and barons', 'Forest law hunting rights', 'Free ceorl status'], a: 'Open strips, ox teams, barley bread, and cottages', explanation: 'Everyday farming methods, diet, and mud huts barely changed.' },
       { stage: 5, q: 'What visible change loomed over many Norman villages compared with Edward’s reign?', options: ['French-speaking bailiff, stone tower, and steeper rents', 'Brick factories and railways', 'Protestant schools', 'Free hunting parks for all'], a: 'French-speaking bailiff, stone tower, and steeper rents', explanation: 'New French lords extracted steeper dues backed by nearby fortifications.' },
       { stage: 5, q: 'What increased steadily for surviving villagers where estates escaped war damage?', options: ['Extra labour, mill tolls, and steeper rents', 'Values fell to zero everywhere', 'Taxes were abolished completely', 'Villagers kept all harvest gold'], a: 'Extra labour, mill tolls, and steeper rents', explanation: 'Domesday reveals lords squeezing higher profits out of intact southern manors.' },
       { stage: 5, q: 'Why do historians stress comparing regions carefully when judging rural change?', options: ['Peaceful Hampshire hamlets contrasted with scarred Yorkshire valleys', 'Every county stayed identical', 'Only towns existed in 1086', 'Peasants moved entirely into priories'], a: 'Peaceful Hampshire hamlets contrasted with scarred Yorkshire valleys', explanation: 'Regional contrast between untouched manors and harried Yorkshire is essential.' },
@@ -1187,7 +1187,7 @@ const KT2_LESSONS = [
           '<strong>Norman towns</strong> bounced back from early castle clearances to boom around garrisons, cathedrals, and twin French-and-English boroughs.',
         paragraphs: [
           '<span class="para-ref">[1.1]</span> Before 1066, only about five per cent of England’s people lived inside walled trading burhs like London, Winchester, Lincoln, and York. At first, Norman conquest bruised towns badly: building castles cleared hundreds of timber houses, and towns like Oxford and York suffered war damage. Yet by the 1080s and 1090s, <strong>Norman towns</strong> entered rapid growth.',
-          '<span class="para-ref">[1.2]</span> Iron peace at home and busy stone building sites drew thousands of carpenters, masons, bakers, and weavers toward castle walls and cathedrals. Lords deliberately planted brand-new trading boroughs beside fortress gates—creating separate French quarters alongside old English streets in Norwich, Nottingham, Hereford, and Northampton, while London swelled past fifteen thousand citizens.',
+          '<span class="para-ref">[1.2]</span> Iron peace at home and busy stone building sites drew thousands of carpenters, masons, bakers, and weavers toward castle walls and cathedrals. Lords deliberately founded 21 new towns beside fortress gates, creating separate French quarters alongside English streets in Norwich, Nottingham, and Hereford, while London swelled past fifteen thousand.',
         ],
       },
       {

@@ -9,6 +9,7 @@
     "lesson_1": {
       "curriculum_link": "1.1 Medieval medicine: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness (Four Humours, miasma, astrology, God). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
+      "discussion_guidance": "Medieval doctors prescribed bloodletting with lancets, leeches, or heated cups, purging with emetics and laxative clysters, and complex herbal mixtures like theriac to force excess humours out.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -17,6 +18,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Blurring natural (Four Humours) and supernatural (God, prayer, astrology) causes and cures in medieval medicine.",
+          "correction": "Contrast physical humoral treatments (bloodletting, purging) with spiritual/astrological practices (Zodiac charts, pilgrimages)."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -33,6 +38,7 @@
     "lesson_2": {
       "curriculum_link": "1.2 Medieval surgery & Islamic medicine: Nature and importance of Islamic medicine and surgery (Rhazes, Avicenna, Abulcasis); Surgery in medieval times: ideas and techniques (barber-surgeons, John of Arderne, cauterisation, wound men); Role of apothecaries, wise women, and herbal remedies. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
+      "discussion_guidance": "Apothecaries mixed affordable herbal remedies and spices in town shops, while village wise women and midwives delivered babies and treated everyday ailments using effective plants like honey, willow bark, and garlic.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -41,6 +47,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Overestimating medieval surgical capabilities or assuming pre-1100 England lacked herbal tradition.",
+          "correction": "Emphasise shock, haemorrhage, and sepsis barriers alongside early English manuals like Bald’s Leechbook (c950–1000) and John of Arderne’s 50%+ survival rate."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -57,6 +67,7 @@
     "lesson_3": {
       "curriculum_link": "1.3 Public health & Christianity: Contribution of Christianity to medical progress and hospitals; Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems; Limits of medieval town councils and king’s ordinances on street cleanliness. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why were medieval monasteries so much cleaner than medieval English towns?",
+      "discussion_guidance": "Although town councils issued fines and king’s ordinances like the 1388 Statute of Cambridge banned dumping dung in rivers, low tax income, few officials, and ignorance of germs meant streets stayed filthy.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -81,6 +92,7 @@
     "lesson_4": {
       "curriculum_link": "1.4 The Black Death in Britain, 1348–1349: Beliefs about causes of the Black Death (God, planets, miasma, humours); Treatments, prevention attempts (flagellants, quarantine, herbal posies), and social/public health impact. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why were medieval Britons powerless to stop the Black Death, and how did it change society?",
+      "discussion_guidance": "Killing around 40% of Britain’s population caused severe labour shortages, higher peasant wages, the 1351 Statute of Labourers, the 1381 Peasants’ Revolt, and temporary royal clean-up laws—yet medical beliefs barely changed.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -105,6 +117,7 @@
     "lesson_5": {
       "curriculum_link": "2.1 The impact of the Renaissance on Britain: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey; Role of the printing press, Royal Society, and scientific method in spreading ideas. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
+      "discussion_guidance": "Conservative physicians mocked Harvey and patients left him, doctors still lacked germ theory or anaesthetics and kept prescribing bloodletting, and capillaries remained unseen until Malpighi’s microscope in 1661.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -129,6 +142,7 @@
     "lesson_6": {
       "curriculum_link": "2.2 Dealing with disease & hospitals: Traditional and new methods of treatments; quackery and patent medicines; The Great Plague of London (1665): beliefs about causes, plague doctors, and Lord Mayor’s orders; Founding of voluntary hospitals (e.g. Guy’s, Foundling Hospital). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
+      "discussion_guidance": "Funded by wealthy donors, voluntary hospitals like Guy’s (1724) and Thomas Coram’s Foundling Hospital (1741) replaced closed monastic hospices, employed doctors to cure the sick, and became teaching centres.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -137,6 +151,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor c1500–1760 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Writing Q3 comparisons as two chronological paragraphs rather than thematic similarities across 1348 and 1665, or ignoring 18th-century hospital shifts.",
+          "correction": "Compare causes (miasma), civic orders, and cures side-by-side, and note how 18th-century voluntary hospitals began shifting from medieval care toward cure."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -153,6 +171,7 @@
     "lesson_7": {
       "curriculum_link": "2.3 Growth of hospitals and John Hunter: Changes to the training and status of surgeons and physicians; Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
+      "discussion_guidance": "Without anaesthetics or germ theory, operations remained agonisingly fast races against shock and infection, while male colleges excluded women and man-midwives pushed traditional female midwives aside.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -177,6 +196,7 @@
     "lesson_8": {
       "curriculum_link": "2.4 Prevention of disease: Smallpox inoculation (Lady Mary Wortley Montagu) and Edward Jenner’s 1796 cowpox vaccination; Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?",
+      "discussion_guidance": "The 1853 compulsory Vaccination Act made infant vaccination mandatory for the first time, breaking laissez-faire; despite Anti-Vaccination League protests, stricter 1871 enforcement slashed UK deaths and launched global eradication (1980).",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -185,6 +205,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor 1717–1871 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Confusing smallpox inoculation with Jenner’s cowpox vaccination or treating Gillray’s 1802 cow-sprouting cartoon literally on Q1.",
+          "correction": "Teach Gillray as Anti-Vaccine Society satire reflecting fears of injecting animal matter, decades before Pasteur proved why immunity worked."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -201,6 +225,7 @@
     "lesson_9": {
       "curriculum_link": "3.2 A revolution in surgery: Anaesthetics: James Simpson and chloroform (1847), Hannah Greener, Queen Victoria, and John Snow’s inhaler; Antiseptics and aseptic surgery: Joseph Lister (carbolic acid, 1865), opposition to Lister, and aseptic operating theatres. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?",
+      "discussion_guidance": "Building on Lister, German and American pioneers developed aseptic operating theatres using steam autoclaves (1886), boiled gowns, masks, and Halsted’s rubber gloves (1889) to keep germs out completely, while Elizabeth Garrett Anderson broke barriers for women doctors.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -209,6 +234,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor c1800–c1900 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Confusing anaesthetics (pain relief: chloroform 1847) with antiseptics (germ control: carbolic acid 1865) and the \"Black Period of Surgery\".",
+          "correction": "Explain why painless chloroform initially allowed deeper, longer cuts with unwashed hands—spiking post-operative gangrene until Lister applied Pasteur’s Germ Theory."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -225,6 +254,7 @@
     "lesson_10": {
       "curriculum_link": "3.1 The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory (1861) and its challenge to spontaneous generation and miasma; Robert Koch’s microbe hunting (anthrax, TB, cholera), Paul Ehrlich’s magic bullets, and British vaccines. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why was the discovery of Germ Theory the greatest intellectual turning point in the history of medicine?",
+      "discussion_guidance": "Germ Theory overturned 2,000 years of humours and miasma, proved why Lister’s surgery and Snow’s clean water worked, and launched vaccines and Salvarsan 606—yet doctors still lacked safe antibiotics for most everyday bacterial infections until the 1930s–1940s.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -233,6 +263,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor 1861–1909 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Chronological blurring—claiming Edward Jenner or Florence Nightingale discovered germs or knew Germ Theory.",
+          "correction": "Anchor Germ Theory strictly to Louis Pasteur (1861) and Robert Koch’s microbe staining (1876–83), 65+ years after Jenner’s 1796 vaccine."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -249,6 +283,7 @@
     "lesson_11": {
       "curriculum_link": "3.3 Industrial cities, cholera, and Edwin Chadwick: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes; Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "Why did Victorian governments resist cleaning industrial slums even after Chadwick and John Snow proved the danger?",
+      "discussion_guidance": "Mapping Soho deaths around the Broad Street pump and spotting unaffected brewery and workhouse staff, John Snow removed the handle, found a leaking cesspit beside the well, and ran his Grand Experiment—yet doctors stuck to miasma until Germ Theory.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -257,6 +292,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor c1800–1854 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Treating Edwin Chadwick and Dr John Snow as agreeing on causes of cholera or confusing the permissive 1848 Act with the 1875 Act.",
+          "correction": "Contrast Chadwick’s miasma view and the voluntary 1848 Act with Snow’s waterborne Broad Street pump proof (1854) and Bazalgette/1875 compulsion."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -273,6 +312,7 @@
     "lesson_12": {
       "curriculum_link": "3.4 The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act: The Great Stink (1858) and Joseph Bazalgette’s London sewer network; The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?",
+      "discussion_guidance": "The 1875 Act marked the end of laissez-faire because Parliament accepted a permanent legal duty to regulate housing, water, food, and sewers—slashing typhoid and cholera deaths and opening the path to 1906–11 Liberal Reforms.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -281,6 +321,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor 1858–1900 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Mixing up medicine/surgery breakthroughs (e.g. penicillin or plastic surgery) into Q4 essays specifically asking about Public Health.",
+          "correction": "Warn pupils that citing penicillin or Gillies/McIndoe inside a Q4 Public Health essay scores 0 marks for those paragraphs; skip long zero-mark intros too."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -297,6 +341,7 @@
     "lesson_13": {
       "curriculum_link": "4.1 Modern treatment of disease: Discovery and development of penicillin: Alexander Fleming (1928), Howard Florey, Ernst Chain, and US wartime mass production; Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?",
+      "discussion_guidance": "Over-prescribing and unfinished pill courses bred antibiotic resistance such as MRSA superbugs, while fears of chemical side-effects and stress led many Britons to try alternative treatments like acupuncture and herbalism alongside NHS care.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -321,6 +366,7 @@
     "lesson_14": {
       "curriculum_link": "4.2 The impact of war and technology on surgery and health: First and Second World Wars: plastic surgery (Harold Gillies, Archibald McIndoe), blood transfusions, X-rays, and shell shock; Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How did two world wars and modern technology transform diagnosis, surgery, and human survival?",
+      "discussion_guidance": "Following Christiaan Barnard’s 1967 heart transplant and 1980s anti-rejection drugs like cyclosporine, kidney, liver, and heart transplants became routine, while keyhole and robotic surgery cut through tiny incisions to slash infection and recovery times.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -345,6 +391,7 @@
     "lesson_15": {
       "curriculum_link": "4.3 Liberal Social Reforms and the Beveridge Report: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms (1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance); Impact of the Second World War, the 1942 Beveridge Report (Five Giants), and changing expectations of state welfare. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How did poverty surveys and two world wars shift Britain from laissez-faire to the Welfare State?",
+      "discussion_guidance": "Sir William Beveridge’s 1942 Report sold 600,000 copies by declaring war on Five Giants—Want, Disease, Ignorance, Squalor, and Idleness—proposing cradle-to-the-grave social security and a free National Health Service for all.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
@@ -353,6 +400,10 @@
         {
           "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
           "correction": "Anchor 1889–1945 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        },
+        {
+          "misconception": "Describing Winston Churchill literally in the 1942 Beveridge cartoon on Q1 rather than analysing wartime welfare demand and political motive.",
+          "correction": "Model Q1 attribution and wartime context: Britain’s public demanded post-war security against the Five Giants after Blitz solidarity."
         }
       ],
       "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
@@ -369,6 +420,7 @@
     "lesson_16": {
       "curriculum_link": "4.4 The NHS and modern public health challenges: Creation of the National Health Service (1948) under Aneurin Bevan and opposition from the BMA; Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns (smoking, obesity, epidemics); Weighing AQA’s 7 Factors (War, Superstition & Religion, Chance, Government, Communication, Science & Technology, Role of the Individual). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
       "discussion_question": "How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
+      "discussion_guidance": "No single factor worked alone: Science & Technology unlocked core breakthroughs (Germ Theory, DNA), Individuals pioneered them (Jenner, Lister, Bevan), Communication spread them, War and Chance accelerated them, Religion shifted from dominant to limited, and Government scaled them nationwide.",
       "misconceptions": [
         {
           "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",

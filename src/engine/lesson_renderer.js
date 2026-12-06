@@ -63,6 +63,13 @@ import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
 import { isVivaEnabledForSchool } from './school_config.js';
 import './viva_studio.js';
+import {
+  getExtensionsForLessonSync,
+  matchExtensionForBlock,
+  renderInlineExtensionPillHTML,
+  renderEndOfLessonStretchSlotHTML,
+  hydrateLessonExtensionSlots,
+} from '../extension_registry.js';
 
 function escSpineHtml(v) {
   return String(v ?? '')
@@ -2521,6 +2528,8 @@ export function renderLesson(lesson) {
     let renderedKeyIndividual = false;
     let renderedOralHinge = false;
     let visualPlateCounter = 0;
+    const renderedInlineExtSlugs = new Set();
+    const cachedLessonExts = !isTrip && !isKs2 ? getExtensionsForLessonSync(unitId, currentIndex) : [];
 
     const escHtmlSafe = (v) =>
       String(v || '')
@@ -5881,11 +5890,23 @@ export function renderLesson(lesson) {
             </div>
           `
           : '';
+      const matchedBlockExt =
+        cachedLessonExts.length > 0 ? matchExtensionForBlock(cachedLessonExts, block) : null;
+      let inlineExtCalloutHtml = '';
+      if (matchedBlockExt && !renderedInlineExtSlugs.has(matchedBlockExt.slug)) {
+        renderedInlineExtSlugs.add(matchedBlockExt.slug);
+        inlineExtCalloutHtml = `
+            <div class="hh-ext-inline-callout no-print">
+              ${renderInlineExtensionPillHTML(matchedBlockExt, 'block')}
+            </div>
+          `;
+      }
       const narrativeChunkHtml = `
               <div id="para-${index + 1}" class="narrative-chunk ${hasSideMedia ? '' : 'standalone-narrative-chunk'}${hasHookOrSlideCol ? ' stage-hook-narrative-chunk' : ''}" style="${chunkFrameStyle} transition: background-color 0.25s ease, box-shadow 0.25s ease;">
                 ${isHeaderUnified ? stageEyebrowHtml : headerBlockHtml}
                 <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 82ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
                 ${cameoBlockCalloutHtml}
+                ${inlineExtCalloutHtml}
               </div>
       `;
 
@@ -10417,7 +10438,9 @@ export function renderLesson(lesson) {
         if (q.model_tiers) {
           const tiers = q.model_tiers;
           const tierKeys = Object.keys(tiers);
-          const defaultKey = tiers.tier_16m
+          const defaultKey = tiers.tier_20m
+            ? 'tier_20m'
+            : tiers.tier_16m
             ? 'tier_16m'
             : tiers.tier_12m
             ? 'tier_12m'
@@ -10641,17 +10664,18 @@ export function renderLesson(lesson) {
 
         let bulletHtml = '';
         if (bulletItems) {
+          const isAqaBullets = String(unitId || '').startsWith('aqa_') || String(q.type || '').startsWith('aqa_');
           bulletHtml = `
             <div class="edexcel-stimulus-bullet-box" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 4px solid #1e3a8a; border-radius: 6px; padding: 10px 14px; margin: 6px 0 12px 0;">
               <div style="font-size: 0.8rem; font-weight: 700; color: #1e3a8a; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.45px;">
-                <i class="fa-solid fa-list-check" style="margin-right: 5px;"></i> You may use the following in your answer:
+                <i class="fa-solid fa-list-check" style="margin-right: 5px;"></i> ${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : 'You may use the following in your answer:'}
               </div>
               <ul style="margin: 0; padding-left: 22px; font-size: 0.92rem; color: #0f172a; font-weight: 600; line-height: 1.5;">
                 ${bulletItems.map((b) => `<li>${b}</li>`).join('')}
               </ul>
-              <div style="font-size: 0.8rem; color: #475569; font-weight: 600; margin-top: 5px; font-style: italic;">
+              ${isAqaBullets ? '' : `<div style="font-size: 0.8rem; color: #475569; font-weight: 600; margin-top: 5px; font-style: italic;">
                 You must also use information of your own.
-              </div>
+              </div>`}
             </div>
           `;
         }
@@ -11839,6 +11863,11 @@ export function renderLesson(lesson) {
   // Further Reading Cover-Card Row ('Further reading: two narratives')
   html += renderFurtherReadingShelfHTML(lesson, getAssetUrl);
 
+  // Sidecar "Go Deeper" Extension Sheet Stretch Bar (zero unit JSON bloat, zero KS2 leak)
+  if (!isTrip && !isKs2) {
+    html += renderEndOfLessonStretchSlotHTML(unitId, currentIndex);
+  }
+
   // Note: Exit Ticket is now unified directly into the Consolidate Station terminal above.
 
   // Previous / Next Lesson Navigation Buttons
@@ -11915,6 +11944,9 @@ export function renderLesson(lesson) {
   try {
     initConsolidateStation(lesson);
     initLessonExamPractice(unitId, lesson);
+    if (!isTrip && !isKs2) {
+      hydrateLessonExtensionSlots(contentArea, unitId, currentIndex);
+    }
     initLaptopModeForLesson({
       container: document.getElementById('content-area') || document,
       unitData: activeUnit,

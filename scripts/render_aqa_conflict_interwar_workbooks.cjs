@@ -375,14 +375,14 @@ function renderFrontCover() {
       if (row.partHeader) {
         return `
       <tr style="background: #eef2ff; border-bottom: 1px solid #94a3b8;">
-        <td colspan="3" style="padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.3px;">
+        <td colspan="3" style="padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.2px;">
           ${esc(row.partHeader)}
         </td>
       </tr>`;
       }
       return `
       <tr style="border-bottom: 0.8px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 2.2px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15; color: #0f172a; border-right: 1px solid #cbd5e1;">
+        <td style="padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.12; color: #0f172a; border-right: 1px solid #cbd5e1;">
           <strong style="color: #1e3a5f;">Part ${row.code}</strong> &bull; ${esc(row.title)} <span style="color: #64748b; font-weight: 600;">(${row.pp})</span>
         </td>
         <td style="width: 13mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1;">
@@ -399,53 +399,53 @@ function renderFrontCover() {
     ['Q1 &bull; Source Analysis', '4m', '#0369a1', '#e0f2fe', 'Explain how Source A supports or opposes a view using source detail + own knowledge.'],
     ['Q2 &bull; Utility of B &amp; C', '12m', '#0f766e', '#ccfbf1', 'Evaluate Content + Provenance + Own Knowledge on BOTH sources + combined verdict.'],
     ['Q3 &bull; Write an Account', '8m', '#b45309', '#fef3c7', 'Write a sequenced 2–3 phase causal explanation showing how an international crisis escalated.'],
-    ['Q4 &bull; Statement Essay', '16m + 4 SPaG', '#991b1b', '#fee2e2', 'Weigh the named factor vs 2+ other factors, explain interactions &amp; sustain a clear verdict.'],
+    ['Q4 &bull; Statement Essay', '16m + 4 SPaG', '#991b1b', '#fee2e2', 'Weigh named factor vs alternative factor(s), explain interactions &amp; sustain a clear verdict.'],
   ]
     .map(
       ([title, m, col, bg, desc]) => `
       <div style="border: 1.1px solid #0f172a; border-top: 2.5px solid ${col}; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
         <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1.5px;">
-          <strong style="font-size: 6.3pt; color: #0f172a; text-transform: uppercase;">${title}</strong>
-          <span style="font-size: 5.7pt; font-weight: 900; background: ${bg}; color: ${col}; padding: 0.5px 4px; border-radius: 2px; white-space: nowrap;">${m}</span>
+          <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">${title}</strong>
+          <span style="font-size: 7.5pt; font-weight: 900; background: ${bg}; color: ${col}; padding: 0.5px 4px; border-radius: 2px; white-space: nowrap;">${m}</span>
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; color: #334155; line-height: 1.16;">${desc}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.14;">${desc}</div>
       </div>`,
     )
     .join('');
 
   return `
-  <div class="page page-container front-cover-page" id="page-1" style="padding: 5mm 7mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4.5px;">
+  <div class="page page-container front-cover-page" id="page-1" style="padding: 4mm 6.5mm; background: #ffffff;">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 3px;">
       <!-- 1. Department & Exam Board Masthead -->
-      <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2.5px solid #1e3a5f; padding-bottom: 3px; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.5px;">
+      <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2.5px solid #1e3a5f; padding-bottom: 2px; flex-shrink: 0;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.4px;">
           <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
           AQA GCSE (9–1) History &bull; Paper 1B (8145/1B/B)
         </div>
       </div>
 
       <!-- 2. Main Hero Title & Pupil Identity Bar -->
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 7px 11px; flex-shrink: 0;">
+      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 5px 10px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
           <div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px; color: #fcd34d; margin-bottom: 2px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #fcd34d; margin-bottom: 1px;">
               WIDER WORLD DEPTH STUDY PUPIL WORKBOOK (32 PAGES &bull; ALL 12 ENQUIRIES)
             </div>
-            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 17.6pt; font-weight: 900; margin: 0 0 2px 0; line-height: 1.08; color: #ffffff;">
+            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 16.5pt; font-weight: 900; margin: 0 0 1px 0; line-height: 1.06; color: #ffffff;">
               Conflict and Tension: The Inter-War Years, 1918–1939
             </h1>
             <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #e2e8f0; font-weight: 500;">
               Peacemaking &amp; Versailles &bull; The League of Nations &bull; Hitler’s Foreign Policy, Appeasement &amp; Road to WWII
             </div>
           </div>
-          <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 3px; border-radius: 3px; flex-shrink: 0;">
-            <div style="width: 14mm; height: 14mm;">${hubQr}</div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 4.9pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
+          <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px; flex-shrink: 0;">
+            <div style="width: 13mm; height: 13mm;">${hubQr}</div>
+            <span style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
           </div>
         </div>
-        <div style="display: grid; grid-template-columns: 1.4fr 0.9fr 0.7fr; gap: 8px; margin-top: 6px; padding-top: 5px; border-top: 1px solid rgba(255,255,255,0.28); font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 700;">
+        <div style="display: grid; grid-template-columns: 1.4fr 0.9fr 0.7fr; gap: 8px; margin-top: 4px; padding-top: 4px; border-top: 1px solid rgba(255,255,255,0.28); font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700;">
           <div style="display: flex; align-items: baseline; gap: 5px;"><span>Name:</span><span class="line" style="flex: 1; border-bottom: 1.2px solid #ffffff; height: 10px; display: inline-block;"></span></div>
           <div style="display: flex; align-items: baseline; gap: 5px;"><span>Class:</span><span class="line" style="flex: 1; border-bottom: 1.2px solid #ffffff; height: 10px; display: inline-block;"></span></div>
           <div style="display: flex; align-items: baseline; gap: 5px;"><span>Target:</span><span class="line" style="flex: 1; border-bottom: 1.2px solid #ffffff; height: 10px; display: inline-block;"></span></div>
@@ -453,29 +453,29 @@ function renderFrontCover() {
       </div>
 
       <!-- 3. Balanced Documentary Cover Feature -->
-      <div style="display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 8px; border: 1.4px solid #0f172a; border-radius: 4px; padding: 6px; background: #f8fafc; flex-shrink: 0;">
+      <div style="display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 7px; border: 1.4px solid #0f172a; border-radius: 4px; padding: 5px; background: #f8fafc; flex-shrink: 0;">
         <div style="display: flex; flex-direction: column;">
-          <div style="height: 55mm; background: #0f172a; border-radius: 3px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+          <div style="height: 44mm; background: #0f172a; border-radius: 3px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
             <img src="${coverB64}" alt="Allied and German delegates packed inside the Hall of Mirrors at the Palace of Versailles on 28 June 1919" style="width: 100%; height: 100%; object-fit: cover; object-position: center 45%;">
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 5.7pt; color: #334155; margin-top: 2.5px; line-height: 1.18;">
-            <strong>Archival Plate:</strong> Signing of the Treaty of Versailles inside the Hall of Mirrors (28 June 1919, Public Domain) — delegates crowding to witness the disputed peace.
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; margin-top: 2px; line-height: 1.14;">
+            <strong>Archival Plate:</strong> Signing of the Treaty of Versailles inside the Hall of Mirrors (28 June 1919, Public Domain).
           </div>
         </div>
         <div style="display: flex; flex-direction: column; justify-content: space-between; font-family: 'Inter', sans-serif;">
           <div>
-            <div style="font-size: 6.4pt; font-weight: 900; text-transform: uppercase; color: #b45309; letter-spacing: 0.4px; margin-bottom: 2px;">
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b45309; letter-spacing: 0.3px; margin-bottom: 1.5px;">
               Primary Evidence Pre-Flight &bull; 3 Details to Spot
             </div>
-            <ul style="margin: 0 0 4px 0; padding-left: 13px; font-size: 6.5pt; line-height: 1.25; color: #0f172a;">
-              <li style="margin-bottom: 2px;">Hundreds of Allied diplomats, journalists, and soldiers standing on benches to watch German representatives sign in the exact hall where the German Empire was proclaimed in 1871.</li>
-              <li style="margin-bottom: 2px;">German delegates were excluded from negotiations and given fifteen days to sign or face renewed invasion — sparking instant fury over a “Diktat”.</li>
-              <li>Behind the solemn ceremony lay bitter disagreements among the Big Three over security, reparations, and Woodrow Wilson’s new League of Nations.</li>
+            <ul style="margin: 0 0 3px 0; padding-left: 13px; font-size: 7.5pt; line-height: 1.18; color: #0f172a;">
+              <li style="margin-bottom: 1.5px;">Hundreds of Allied diplomats and journalists watching German delegates sign in the Hall of Mirrors (site of Germany’s 1871 proclamation).</li>
+              <li style="margin-bottom: 1.5px;">German delegates were excluded from talks and given fifteen days to sign or face invasion — sparking fury over a “Diktat”.</li>
+              <li>Behind the ceremony lay sharp clashes among the Big Three over security, reparations, and Wilson’s League of Nations.</li>
             </ul>
           </div>
-          <div style="border: 1.2px solid #1e3a5f; border-left: 3.5px solid #b45309; background: #ffffff; border-radius: 3px; padding: 4px 6px;">
-            <div style="font-size: 6.0pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 1px;">Class Discussion Prompt</div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.4pt; font-weight: 700; font-style: italic; color: #0f172a; line-height: 1.22;">
+          <div style="border: 1.2px solid #1e3a5f; border-left: 3.5px solid #b45309; background: #ffffff; border-radius: 3px; padding: 3px 6px;">
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 1px;">Class Discussion Prompt</div>
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.6pt; font-weight: 700; font-style: italic; color: #0f172a; line-height: 1.18;">
               Why did the peacemaking hopes of June 1919 collapse into another global war just twenty years later?
             </div>
           </div>
@@ -484,16 +484,16 @@ function renderFrontCover() {
 
       <!-- 4. Personal Learning Checklist (Full 12 Enquiries of AQA 8145/1B/B) -->
       <div style="border: 1.3px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #1e3a5f; color: #ffffff; padding: 2.5px 7px; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
+        <div style="background: #1e3a5f; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
           <span>AQA GCSE 8145/1B/B Personal Learning Checklist (1918–1939)</span>
           <span>Tick as You Master Each Enquiry</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; flex: 1;">
           <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Specification Part &amp; Mandatory Enquiry</th>
-              <th style="padding: 2px; text-align: center; border-right: 1px solid #cbd5e1; width: 13mm;">Taught</th>
-              <th style="padding: 2px; text-align: center; width: 13mm;">Revised</th>
+            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f172a;">
+              <th style="padding: 1.5px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Specification Part &amp; Mandatory Enquiry</th>
+              <th style="padding: 1.5px; text-align: center; border-right: 1px solid #cbd5e1; width: 14mm;">Taught</th>
+              <th style="padding: 1.5px; text-align: center; width: 15mm;">Revised</th>
             </tr>
           </thead>
           <tbody>${plcRowsHtml}</tbody>
@@ -502,7 +502,7 @@ function renderFrontCover() {
 
       <!-- 5. 4-Cell AQA Paper 1 Section B (40 + 4 SPaG = 44 Marks • 60 Mins) Exam Guide Strip -->
       <div style="flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 2px; display: flex; justify-content: space-between;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 1.5px; display: flex; justify-content: space-between;">
           <span>AQA Paper 1 Section B (8145/1B/B) Exam Question Tariffs</span>
           <span>Total: 40 Marks + 4 SPaG = 44 Marks &bull; 60 Minutes</span>
         </div>
@@ -1100,85 +1100,85 @@ function renderBackCover(lessons) {
       const t2Cell = `${l.task2.codeLabel}: ___/${l.task2.marks}`;
       return `
       <tr style="border-bottom: 0.9px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 900; color: #1e3a5f; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.code}</td>
-        <td style="padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(l.subTitle)}</td>
-        <td style="padding: 3px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 700; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.pages}</td>
-        <td style="padding: 3px 4px; font-family: 'Inter', sans-serif; font-size: 5.9pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t1Cell}</td>
-        <td style="padding: 3px 4px; font-family: 'Inter', sans-serif; font-size: 5.9pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t2Cell}</td>
-        <td style="padding: 3px 4px; text-align: center; width: 12mm;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
+        <td style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #1e3a5f; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.code}</td>
+        <td style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(l.subTitle)}</td>
+        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.pages}</td>
+        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t1Cell}</td>
+        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t2Cell}</td>
+        <td style="padding: 2px 4px; text-align: center; width: 12mm;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
       </tr>`;
     })
     .join('');
 
   return `
-  <div class="page page-container back-cover-page" id="page-32" style="padding: 5mm 7mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 6px;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 7px 11px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
+  <div class="page page-container back-cover-page" id="page-32" style="padding: 4.5mm 6.5mm; background: #ffffff;">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4.5px;">
+      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 6px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
         <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; color: #fcd34d; text-transform: uppercase; letter-spacing: 0.6px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #fcd34d; text-transform: uppercase; letter-spacing: 0.5px;">
             PROGRESS TRACKER &amp; ASSESSMENT RECORD &bull; AQA 8145/1B/B
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.5pt; font-weight: 900; margin: 1px 0 0 0; color: #ffffff;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13pt; font-weight: 900; margin: 1px 0 0 0; color: #ffffff;">
             Conflict and Tension, 1918–1939: Course Mastery Log
           </h2>
         </div>
         <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px;">
-          <div style="width: 13.5mm; height: 13.5mm;">${hubQr}</div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 4.8pt; font-weight: 900; color: #0f172a; text-transform: uppercase;">Revision Hub</span>
+          <div style="width: 13mm; height: 13mm;">${hubQr}</div>
+          <span style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase;">Revision Hub</span>
         </div>
       </div>
 
       <div style="border: 1.4px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #1e3a5f; color: #ffffff; padding: 3px 7px; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between;">
+        <div style="background: #1e3a5f; color: #ffffff; padding: 2.5px 7px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between;">
           <span>All 12 Enquiries + Consolidation Workout &amp; Closed-Book Mini-Mock</span>
           <span>Record Marks &amp; Tick Green-Pen DIRT</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; flex: 1;">
           <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 5.9pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2.5px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Unit</th>
-              <th style="padding: 2.5px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Enquiry Title</th>
-              <th style="padding: 2.5px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Pages</th>
-              <th style="padding: 2.5px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 1</th>
-              <th style="padding: 2.5px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 2</th>
-              <th style="padding: 2.5px 4px; text-align: center;">DIRT</th>
+            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f172a;">
+              <th style="padding: 2px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Unit</th>
+              <th style="padding: 2px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Enquiry Title</th>
+              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Pages</th>
+              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 1</th>
+              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 2</th>
+              <th style="padding: 2px 4px; text-align: center;">DIRT</th>
             </tr>
           </thead>
           <tbody>
             ${rowsHtml}
             <tr style="border-bottom: 0.9px solid #cbd5e1; background: #f8fafc;">
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Workout</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 800; color: #0f172a; border-right: 1px solid #cbd5e1;">Master Chronology, Causation &amp; Q1 Visual / Q3 Drills</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 700; text-align: center; border-right: 1px solid #cbd5e1;">pp. 28–29</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 28: ___/14</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 29: ___/16</td>
-              <td style="padding: 3.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
+              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Workout</td>
+              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f172a; border-right: 1px solid #cbd5e1;">Master Chronology, Causation &amp; Q1 Visual / Q3 Drills</td>
+              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-align: center; border-right: 1px solid #cbd5e1;">pp. 28–29</td>
+              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 28: ___/14</td>
+              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 29: ___/16</td>
+              <td style="padding: 2.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
             </tr>
             <tr style="background: #fef3c7;">
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 900; color: #92400e; border-right: 1px solid #cbd5e1;">Mini-Mock</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Closed-Book AQA Paper 1B Mini-Mock (Q1 + Q3 + Q4)</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">pp. 30–31</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q1+Q3: ___/12</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q4: ___/20</td>
-              <td style="padding: 3.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
+              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #92400e; border-right: 1px solid #cbd5e1;">Mini-Mock</td>
+              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Closed-Book AQA Paper 1B Mini-Mock (Q1 + Q3 + Q4)</td>
+              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">pp. 30–31</td>
+              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q1+Q3: ___/12</td>
+              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q4: ___/20</td>
+              <td style="padding: 2.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <div style="border: 1.3px solid #1e3a5f; border-radius: 4px; padding: 6px 9px; background: #f8fafc; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 3px;">
+      <div style="border: 1.3px solid #1e3a5f; border-radius: 4px; padding: 5px 8px; background: #f8fafc; flex-shrink: 0;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 2px;">
           Exam-Hall Golden Rules for AQA Paper 1 Section B (8145/1B/B &bull; 60 Minutes &bull; 40 + 4 SPaG Marks)
         </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-family: 'Inter', sans-serif; font-size: 6.3pt; color: #0f172a; line-height: 1.28;">
-          <div><strong>1. Cartoon Discipline (Q1 &amp; Q2):</strong> Never dismiss political cartoons as “just funny”. Decode visual symbols and judge every source strictly at its publication date.</div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.22;">
+          <div><strong>1. Cartoon Discipline (Q1 &amp; Q2):</strong> Never dismiss cartoons as “just funny”. Decode visual symbols and judge every source at its exact publication date.</div>
           <div><strong>2. Q2 Utility Formula (12m):</strong> Cover Content + Provenance + Own Knowledge on BOTH Sources B and C, then finish with a clear comparative verdict.</div>
-          <div><strong>3. Q3 Account &amp; Q4 Essay (8m / 16+4):</strong> For Q3 explain 2–3 linked causal phases; for Q4 weigh 3+ factors, link them, and earn full 4/4 SPaG using precise diplomatic terms.</div>
+          <div><strong>3. Q3 Account &amp; Q4 Essay (8m / 16+4):</strong> For Q3 explain 2–3 linked causal phases; for Q4 weigh alternative factor(s), link them, and earn 4/4 SPaG with precise terms.</div>
           <div><strong>4. Digital Revision Companion:</strong> Scan the QR code for interactive Living Timelines, 5-Ring Mind Map, Quick Story Sheets, and 3&times; 44-mark Mocks.</div>
         </div>
       </div>
 
-      <div data-department-name="The History Department" style="text-align: center; font-family: 'Inter', sans-serif; font-size: 6.4pt; color: #475569; flex-shrink: 0;">
+      <div data-department-name="The History Department" style="text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #475569; flex-shrink: 0;">
         <strong style="color: #0f172a;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</strong> (historyrevisionhub.co.uk) &bull; Independent Classroom Publication
       </div>
 

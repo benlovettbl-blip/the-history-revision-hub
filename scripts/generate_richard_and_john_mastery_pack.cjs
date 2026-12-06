@@ -6,9 +6,9 @@
  * Complete Course Mastery Exam Pack (`richard_and_john_mastery_pack_FULL.pdf`).
  *
  * Strictly calibrated to Paper 2 Booklet B British Depth Tariffs (32 Marks Total, 0 SPaG):
- * - Q4(a): Describe two features of... (4 marks: 2 × 2m)
- * - Q4(b): Explain why... (12 marks + 2 stimulus bullets + own knowledge)
- * - Q4(c)(i) / Q4(c)(ii): "[Statement]." How far do you agree? (16 marks, choice of two, 0 SPaG)
+ * - Q1(a) & Q1(b): Describe one feature of... (2 × 2m)
+ * - Q2: Explain why... (12 marks + 2 stimulus bullets + own knowledge)
+ * - Q3 / Q4: "[Statement]." How far do you agree? (16 marks, choice of two, 0 SPaG)
  *
  * Strictly grounded in taught `richard_and_john` specification content.
  */
@@ -170,8 +170,8 @@ const MOCK_PAPERS = [
     },
     q4c2: {
       tag: 'Key Topic 3.4: 1216 Succession & William Marshal',
-      stem: '‘William Marshal’s Bristol reissue of Magna Carta was the main reason England rejected Prince Louis’s invasion in 1216–17.’ How far do you agree? Explain your answer.',
-      stimulus: ['reissuing Magna Carta in November 1216 for nine-year-old Henry III', 'King John’s death and royalist victories at Lincoln and Sandwich (1217)'],
+      stem: '‘William Marshal’s Bristol reissue of Magna Carta was the main reason England rejected Prince Louis’s invasion by late 1216.’ How far do you agree? Explain your answer.',
+      stimulus: ['reissuing Magna Carta in November 1216 for nine-year-old Henry III', 'King John’s death and Papal Legate Guala’s crusader rally'],
       model:
         'Reissuing Magna Carta at Bristol in November 1216 gave William Marshal the crucial political weapon that fractured Prince Louis’s baronial alliance, though that conciliation only became decisive alongside King John’s death in October 1216 and royalist military victories at Lincoln and Sandwich in 1217.<br><br>Powerful evidence demonstrates the political genius of Marshal’s Bristol Charter. Crowned hastily at Gloucester Abbey on 28 October 1216 with his mother’s gold circlet, young Henry III inherited a kingdom half-occupied by French Prince Louis and rebel English lords. Serving as veteran "Rector" (Protector) alongside Papal Legate Guala, Marshal reissued Magna Carta on 12 November 1216—dropping controversial Clause 61 yet guaranteeing traditional baronial liberties—which removed rebels’ remaining moral excuse to obey a foreign Capetian prince.<br><br>Equally essential, however, was King John’s unexpected death at Newark Castle on 18–19 October 1216 after losing his baggage train crossing the Wash. English barons had invited Louis largely out of deep personal hatred and terror of John’s cruelty; once an innocent nine-year-old child wore the crown, French arrogance inside Louis’s camp looked far more threatening than loyal English regents.<br><br>Finally, from my own knowledge, sharp steel settled the civil war in summer 1217 where parchment left diehard rebels stubborn. Castellan Nicola de la Haye held Lincoln Castle heroically until seventy-year-old William Marshal stormed Lincoln’s streets in the May 1217 "Fair of Lincoln", before Hubert de Burgh’s ships crippled Eustace the Monk’s French supply fleet off Sandwich in August 1217—forcing Louis to abandon England under the Treaty of Lambeth. Overall, John’s death opened the door and Lincoln/Sandwich sealed victory, yet Marshal’s Bristol Charter was pivotal in peeling English barons back to Henry III.',
     },
@@ -361,14 +361,14 @@ function buildMockQuestionBookletHtml(mock) {
             <li>Use <strong>black</strong> ink or ball-point pen.</li>
             <li><strong>Fill in the boxes</strong> at the top of this page with your name, centre number and candidate number.</li>
             <li>There are two booklets in Paper 2. <strong>This is booklet B2.</strong></li>
-            <li>Answer <strong>Questions 4(a) and 4(b)</strong>, and <strong>EITHER</strong> Question <strong>4(c)(i) OR 4(c)(ii)</strong>.</li>
+            <li>Answer <strong>Questions 1(a), 1(b) and 2</strong>, and <strong>EITHER</strong> Question <strong>3 OR Question 4</strong>.</li>
             <li>Answer the questions in the spaces provided &mdash; <em>there may be more space than you need.</em></li>
           </ul>
         </div>
         <div style="margin-bottom: 6px;">
           <strong>Information</strong>
           <ul style="margin: 2px 0 0 0; padding-left: 18px;">
-            <li>The total mark for this booklet is <strong>32</strong> (4(a) = 4 marks, 4(b) = 12 marks, 4(c) = 16 marks; zero SPaG marks).</li>
+            <li>The total mark for this booklet is <strong>32</strong> (1(a) = 2m, 1(b) = 2m, Q2 = 12m, Q3/4 = 16m; zero SPaG marks).</li>
             <li>The marks for <strong>each</strong> question are shown in brackets &mdash; <em>use this as a guide as to how much time to spend on each question.</em></li>
           </ul>
         </div>
@@ -398,7 +398,7 @@ function buildMockQuestionBookletHtml(mock) {
     `
     <div style="text-align: center; margin-bottom: 12px;">
       <div style="font-size: 12pt; font-weight: 800; margin-bottom: 3px;">The reigns of King Richard I and King John, 1189&ndash;1216</div>
-      <div style="font-size: 9.5pt; font-weight: 700;">Answer Questions 4(a) and 4(b). Then answer EITHER Question 4(c)(i) OR Question 4(c)(ii).</div>
+      <div style="font-size: 9.5pt; font-weight: 700;">Answer Questions 1(a), 1(b) and 2. Then answer EITHER Question 3 OR Question 4.</div>
     </div>
     <div>
       <div style="display: flex; align-items: flex-start; justify-content: space-between; font-weight: 700; font-size: 10pt; margin-bottom: 12px;">
@@ -410,7 +410,7 @@ function buildMockQuestionBookletHtml(mock) {
       <div style="font-weight: 700; font-size: 9.5pt; margin: 14px 0 4px 0;">Feature 2</div>
       ${renderRuledLines(8)}
       <div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 14px;">
-        (Total for Question 4(a) = 4 marks)
+        (Total for Question 1 = 4 marks)
       </div>
     </div>`,
     false,
@@ -436,11 +436,11 @@ function buildMockQuestionBookletHtml(mock) {
     true,
   )}
 
-  ${renderInteriorPage(4, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(b) continued)</div>${renderRuledLines(25)}`, false)}
+  ${renderInteriorPage(4, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 2 continued)</div>${renderRuledLines(25)}`, false)}
 
   ${renderInteriorPage(
     5,
-    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(b) continued)</div>${renderRuledLines(23)}<div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 10px;">(Total for Question 4(b) = 12 marks)</div>`,
+    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 2 continued)</div>${renderRuledLines(23)}<div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 10px;">(Total for Question 2 = 12 marks)</div>`,
     true,
   )}
 
@@ -493,24 +493,24 @@ function buildMockQuestionBookletHtml(mock) {
       </div>
       <div style="display: flex; gap: 28px; align-items: center; margin-bottom: 12px; font-size: 9.5pt; font-weight: 800;">
         <div style="display: flex; align-items: center; gap: 8px;"><span>Chosen question number:</span></div>
-        <div style="display: flex; align-items: center; gap: 6px;"><span>4(c)(i)</span><div style="width: 16px; height: 16px; border: 1.5px solid #000;"></div></div>
-        <div style="display: flex; align-items: center; gap: 6px;"><span>4(c)(ii)</span><div style="width: 16px; height: 16px; border: 1.5px solid #000;"></div></div>
+        <div style="display: flex; align-items: center; gap: 6px;"><span>Question 3</span><div style="width: 16px; height: 16px; border: 1.5px solid #000;"></div></div>
+        <div style="display: flex; align-items: center; gap: 6px;"><span>Question 4</span><div style="width: 16px; height: 16px; border: 1.5px solid #000;"></div></div>
       </div>
       ${renderRuledLines(22)}
     </div>`,
     true,
   )}
 
-  ${renderInteriorPage(8, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>${renderRuledLines(25)}`, false)}
-  ${renderInteriorPage(9, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>${renderRuledLines(25)}`, true)}
-  ${renderInteriorPage(10, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>${renderRuledLines(25)}`, false)}
+  ${renderInteriorPage(8, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>${renderRuledLines(25)}`, false)}
+  ${renderInteriorPage(9, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>${renderRuledLines(25)}`, true)}
+  ${renderInteriorPage(10, `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>${renderRuledLines(25)}`, false)}
 
   ${renderInteriorPage(
     11,
     `
-    <div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>
+    <div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>
     ${renderRuledLines(19)}
-    <div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 10px;">(Total for Question 4(c) = 16 marks)</div>
+    <div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 10px;">(Total for Question 3 / 4 = 16 marks)</div>
     <div style="text-align: center; font-weight: 900; font-size: 11pt; letter-spacing: 0.5px; margin-top: 14px; border-top: 2px solid #000; padding-top: 10px;">
       TOTAL FOR BOOKLET B2 = 32 MARKS<br>
       <span style="font-size: 8.5pt; font-weight: 700; color: #52525b;">END OF PAPER 2 BOOKLET B2</span>
@@ -560,7 +560,7 @@ function buildMockMarkSchemeHtml(mock) {
 
   <div class="q-card">
     <div class="radar-tag">${esc(mock.q4a.tag)}</div>
-    <div class="q-title">4(a) ${esc(mock.q4a.stem)} [4 Marks]</div>
+    <div class="q-title">1(a)/(b) ${esc(mock.q4a.stem)} [4 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
     <div class="model-box">
       <strong>Feature 1 (2 / 2 Marks):</strong><br>${mock.q4a.f1}<br><br>
@@ -570,7 +570,7 @@ function buildMockMarkSchemeHtml(mock) {
 
   <div class="q-card">
     <div class="radar-tag">${esc(mock.q4b.tag)}</div>
-    <div class="q-title">4(b) ${esc(mock.q4b.stem)} [12 Marks]</div>
+    <div class="q-title">2 ${esc(mock.q4b.stem)} [12 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
     <table class="level-table">
       <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
@@ -586,8 +586,8 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <div class="q-card">
-    <div class="radar-tag">${esc(mock.q4c1.tag)} &bull; Choice (c)(i) [16 Marks &mdash; Zero SPaG]</div>
-    <div class="q-title">4(c)(i) ${esc(mock.q4c1.stem)} [16 Marks]</div>
+    <div class="radar-tag">${esc(mock.q4c1.tag)} &bull; Question 3 [16 Marks &mdash; Zero SPaG]</div>
+    <div class="q-title">Question 3 ${esc(mock.q4c1.stem)} [16 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
     <table class="level-table">
       <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
@@ -603,8 +603,8 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <div class="q-card">
-    <div class="radar-tag">${esc(mock.q4c2.tag)} &bull; Choice (c)(ii) [16 Marks &mdash; Zero SPaG]</div>
-    <div class="q-title">4(c)(ii) ${esc(mock.q4c2.stem)} [16 Marks]</div>
+    <div class="radar-tag">${esc(mock.q4c2.tag)} &bull; Question 4 [16 Marks &mdash; Zero SPaG]</div>
+    <div class="q-title">Question 4 ${esc(mock.q4c2.stem)} [16 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1&ndash;4 tariff above (0 SPaG marks).</div>
     <div class="model-box">
       <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 16 / 16 Marks):</strong><br>

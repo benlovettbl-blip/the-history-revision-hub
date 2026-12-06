@@ -26,7 +26,7 @@ module.exports = {
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
-      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? [8 marks]',
+      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]',
       target: 'AO3 [8 marks]: Evaluate Content, Context (Trotsky’s MRC, Red Guards, Provisional Government failures, April Theses), and Provenance.',
       promptB: 'Evaluate Source B (Content & Provenance on armed Red Guard factory organisation & MRC readiness):',
       promptC: 'Evaluate Source C (Content & Provenance on Lenin’s leadership, slogans, & Provisional Government weaknesses):',
@@ -101,7 +101,7 @@ module.exports = {
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
-      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? [8 marks]',
+      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]',
       target: 'AO3 [8 marks]: Evaluate Content, Context (War Communism, Red Army/Trotsky propaganda, White disunity, peasant alienation, foreign intervention), and Provenance.',
       promptB: 'Evaluate Source B (Content & Provenance on Bolshevik ideological unity, industrial backing, & propaganda reach):',
       promptC: 'Evaluate Source C (Content & Provenance on White divisions, peasant alienation, & piecemeal Allied intervention):',
@@ -176,7 +176,7 @@ module.exports = {
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
-      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the nature and methods of Stalin’s purges in the 1930s? [8 marks]',
+      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]',
       target: 'AO3 [8 marks]: Evaluate Content, Context (NKVD Yezhovschina, Article 54, Show Trials, Bukharin, mass arrest quotas), and Provenance.',
       promptB: 'Evaluate Source B (Content & Provenance on secret NKVD troika bureaucracy, summary death warrants, & terror beyond Moscow elites):',
       promptC: 'Evaluate Source C (Content & Provenance on public Show Trials, forced absurd confessions, & atmosphere of fear):',
@@ -251,7 +251,7 @@ module.exports = {
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
-      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the impact of Stalin’s Five-Year Plans in the years 1928–41? [8 marks]',
+      stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]',
       target: 'AO3 [8 marks]: Evaluate Content, Context (Gosplan heavy industry, Magnitogorsk/Dnieproges, Stakhanovites, Gulag forced labour, urban overcrowding & rationing), and Provenance.',
       promptB: 'Evaluate Source B (Content & Provenance on mega-projects, electrification, & official Soviet pride):',
       promptC: 'Evaluate Source C (Content & Provenance on chaos, harsh conditions, falsified figures, & human suffering):',
@@ -274,7 +274,7 @@ module.exports = {
       target: 'AO4 [4 marks]: Historic economic & military transformation into second industrial superpower vs waste, inefficiency, consumer neglect, and human cost.',
       stems: 'The main difference is that Interpretation 1 argues the Five-Year Plans were a dramatic industrial and defensive success, whereas Interpretation 2 emphasises chaotic waste, poor quality, neglected living standards, and brutal human exploitation.',
       model:
-        'The main difference between the two interpretations is over whether the Five-Year Plans represented a triumph of modernisation or an inefficient and destructive ordeal. Interpretation 1 concludes that Stalin’s plans rapidly turned the USSR into the world’s second industrial superpower capable of surviving invasion in 1941. By contrast, Interpretation 2 contends that impossible Gosplan targets caused hoarding, shoddy goods, collapsed real wages, and reliance on deadly Gulag slave labour.',
+        'The main difference between the two interpretations is over whether the Five-Year Plans represented a triumph of modernisation or an inefficient and destructive ordeal. Interpretation 1 concludes that Stalin’s plans rapidly turned the USSR into the world’s second industrial superpower capable of surviving invasion in 1941. By contrast, Interpretation 2 contends that impossible Gosplan targets caused hoarding, shoddy goods, collapsed real wages, and reliance on deadly Gulag forced labour.',
     },
     q3c: {
       tariff: 'Question 3(c): Why Views Differ [4 marks &bull; 5 mins]',

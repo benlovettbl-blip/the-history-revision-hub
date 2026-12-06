@@ -115,7 +115,7 @@ async function main() {
     curriculumFocus:
       'Pearson Edexcel GCSE (9–1) History Paper 2 Booklet B Option B3: Henry VIII and his Ministers, 1509–40 (KT1 Henry VIII & Wolsey 1509–29; KT2 Henry VIII & Cromwell 1529–40; KT3 The Reformation & its Impact 1529–40).',
     disciplinaryThreads:
-      'Paper 2 Booklet B Tariffs: Q4(a) Describe Two Features (4m, 2×2m), Q4(b) Explain Why (12m + own knowledge), and Q4(c)(i)/(ii) Evaluative Essay (16m, choice of two, zero SPaG).',
+      'Paper 2 Booklet B Tariffs: Q1(a)/(b) Describe One Feature (2×2m), Q2 Explain Why (12m, max 8/12 if <3 aspects), and Q3/Q4 Evaluative Essay (16m, max 11/16 if <3 aspects; 0 SPaG)',
     summaryFallback:
       'Provides walk-in lesson cribs across all 12 canonical enquiries from young Henry VIII’s accession, Cardinal Wolsey’s Star Chamber and Amicable Grant, Cloth of Gold, and Blackfriars to Thomas Cromwell’s statutory Break with Rome, Anne Boleyn, Jane Seymour, Privy Council reforms, 800 monastery dissolutions, the 1536 Pilgrimage of Grace, and Cromwell’s 1540 execution.',
     safeguardingDefault:

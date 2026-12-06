@@ -73,7 +73,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_8m": {
             "title": "8/16 Stimulus-Bound Balance",
             "score": "8 / 16 Marks (+2–3 SPaG)",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>Royal finance clearly pulled important migrant financiers: William I invited Rouen Jews around 1070 because Christians could not charge interest, and Edward I and Edward III relied on Lombard families like the Riccardi and Bardi for £100,000 war and castle loans. However, trade and the wool industry drew far larger numbers of artisans and merchants, such as Flemish weavers under Edward III’s 1331–37 protections and German Hanseatic traders at the London Steelyard.</p>",
             "verdict": "Level 2 (8/16) — Sound knowledge on both bullets, needing independent own knowledge and sustained criteria."
           },
@@ -118,7 +118,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, religious prejudice and noble debt fuelled anti-Jewish violence and expulsion: false blood-libel rumours and crusade fervour sparked the March 1190 York massacre of 150 Jews, while Edward I’s 1275 Statute of Jewry and 1290 Expulsion appeased indebted knights once Lombard credit existed. Second, economic jealousy from London guilds sparked attacks on European craftsmen and merchants, including murdering 40–60 Flemings during the 1381 Peasants’ Revolt and attacking the Hanseatic Steelyard in 1493.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -198,7 +198,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, England’s emergence as a Protestant nation after Henry VIII and Elizabeth I made it a refuge from Catholic persecution: the Duke of Alba’s 1567 crackdown in Flanders, the 1572 St Bartholomew’s Day Massacre, and Louis XIV’s 1685 Revocation drove thousands of Dutch, Walloon, and Huguenot weavers to England. Second, royal charters for the East India Company (1600) and Royal African Company (1660/72) connected London and Plymouth to Asia and West Africa, bringing Indian ayahs, lascars, and Africans.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -278,7 +278,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, their specialist textile and market-gardening skills revived two struggling Kentish towns: in silted-up Sandwich (from 1561) they wove top-priced bays and says and grew commercial celery and carrots, while in post-pilgrimage Canterbury (from 1575) 800 Walloon looms wove silk and employed over 1,000 poor English spinners. Second, royal charters and Stranger Churches—in St Clement’s and Canterbury Cathedral’s Western Crypt—let elders fund their own poor relief so they never burdened English ratepayers.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -359,7 +359,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_8m": {
             "title": "8/16 Stimulus-Bound Balance",
             "score": "8 / 16 Marks (+2–3 SPaG)",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>Industrial jobs in cotton mills, coal valleys, docks, and railway construction powerfully pulled migrants to Manchester, Glasgow, Liverpool, and Cardiff, aided by cheap steamships and imperial Suez shipping routes. Yet violent push factors and Britain’s civil liberties were equally decisive: over 300,000 Irish fled starvation in Liverpool in 1847 alone during An Gorta Mór, 120,000+ Ashkenazi Jews fled post-1881 Russian pogroms, and 1848 political exiles like Karl Marx sought open-border asylum.</p>",
             "verdict": "Level 2 (8/16) — Sound knowledge on both bullets, needing independent own knowledge and sustained criteria."
           },
@@ -404,7 +404,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, migrants spearheaded democratic and anti-colonial politics: formerly enslaved writers Olaudah Equiano (1789) and Ignatius Sancho rallied abolitionism, Irish MP Feargus O’Connor and Black tailor William Cuffay led 1848 Chartism, Karl Marx wrote socialist texts in Soho, and Dadabhai Naoroji won election as first Asian MP in 1892. Second, migrants transformed everyday British dining and arts through Sake Dean Mahomed’s 1810 curry house, East End fish and chips (c1860), Charles Hallé’s 1858 Manchester orchestra, and Mary Seacole’s 1857 memoir.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -484,7 +484,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, acute housing pressure and workshop misunderstandings in Whitechapel and Stepney caused friction: railway and warehouse demolitions shrank cottage stock while landlords charged upfront ‘key-money’, and Sunday garment shifts after the Saturday Sabbath annoyed some neighbours. Second, Stepney Tory MP Major William Evans-Gordon and the 1901 British Brothers’ League organised packed Mile End rallies (‘England for the English’) and a 45,000-signature petition that forced the 1902–03 Royal Commission and 1905 Aliens Act.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -530,7 +530,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_8m": {
             "title": "8/16 Stimulus-Bound Balance",
             "score": "8 / 16 Marks (+2–3 SPaG)",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>Parliamentary laws directly controlled who could enter Britain: the 1905 Aliens Act started port checks, the 1947 Polish Resettlement Act and 1948 British Nationality Act enabled wartime and Windrush settlement, and the 1962, 1968, 1971, and 1981 Acts curbed non-white Commonwealth entry before 2004 EU access and 2021 Brexit visas. Yet laws themselves responded to deeper drivers—especially the two World Wars (250,000 Belgians, Kindertransport, 160,000 Poles) and post-1945 shortages of 1m+ workers in the NHS, transport, and textile mills.</p>",
             "verdict": "Level 2 (8/16) — Sound knowledge on both bullets, needing independent own knowledge and sustained criteria."
           },
@@ -575,7 +575,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, post-war public services could not have functioned without overseas recruitment: launched in July 1948 short of 50,000 nurses, the NHS trained tens of thousands of Irish and Caribbean nurses and relied on South Asian doctors for over 30% of hospital posts by the 1970s, while London Transport recruited 4,500+ staff directly in Barbados from 1956. Second, migrants sustained manufacturing and retail—Irish navvies built motorways, South Asian night shifts kept northern textile mills open, East African Asians revitalised high streets like Leicester’s Golden Mile, and post-2004 EU workers staffed farming and logistics.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -655,7 +655,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           "tier_6m": {
             "title": "6/12 Stimulus-Bound",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2 (Descriptive / Limited Breadth)",
             "text": "<p>First, Idi Amin’s August 1972 90-day expulsion forced 27,000 UK-passport-holding Ugandan Asians to Britain, and Leicester City Council’s 15 September Uganda Argus warning advert backfired by alerting families to Leicester’s existing Highfields Asian community. Second, arriving as educated ‘twice migrants’ with fluent English and Kampala retail experience, families pooled night-shift wages to buy decaying Belgrave terraces, transforming Belgrave Road into the booming ‘Golden Mile’ and founding knitwear firms.</p>",
             "verdict": "Level 2 (6/12) — Accurate detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor."
           },

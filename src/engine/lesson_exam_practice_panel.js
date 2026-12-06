@@ -73,16 +73,16 @@ export function getCanonicalGcsePaperCode(unitId) {
     case 'aqa_norman_england':
       return 'AQA Paper 2B (8145/2B/A)';
     default:
-      return 'Pearson Edexcel GCSE (9–1)';
+      return String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : 'Pearson Edexcel GCSE (9–1)';
   }
 }
 
-export function getRecommendedExamMins(marks) {
+export function getRecommendedExamMins(marks, unitId = '') {
   const m = parseInt(marks, 10) || 4;
   if (m <= 2) return 3;
   if (m <= 4) return 5;
-  if (m <= 8) return 12;
-  if (m <= 12) return 18;
+  if (m <= 8) return String(unitId || '').startsWith('aqa_') ? 10 : 12;
+  if (m <= 12) return String(unitId || '').startsWith('aqa_') ? 15 : 18;
   return 25;
 }
 
@@ -141,9 +141,13 @@ function classifyQuestionFamily(qText = '', qType = '', marks = 0) {
   if (combined.includes('infer')) return 'inference';
   if (combined.includes('follow up') || combined.includes('follow_up')) return 'followup';
   if (combined.includes('how useful') || combined.includes('utility')) return 'utility';
-  if (combined.includes('main difference') || combined.includes('3(b)') || combined.includes('interp_diff')) return 'interp_diff';
-  if (combined.includes('one reason why interpretations') || combined.includes('3(c)') || combined.includes('interp_why')) return 'interp_why';
+  if (combined.includes('aqa_interp_diff_4') || combined.includes('main difference') || combined.includes('3(b)') || combined.includes('interp_diff')) return 'interp_diff';
+  if (combined.includes('aqa_interp_why_4') || combined.includes('one reason why interpretations') || combined.includes('3(c)') || combined.includes('interp_why')) return 'interp_why';
+  if (combined.includes('aqa_interp_convincing_8') || combined.includes('aqa_interpretation_8')) return 'aqa_interp_convincing_8';
   if (combined.includes('agree with interpretation') || combined.includes('3(d)')) return 'interp_verdict';
+  if (combined.includes('aqa_describe_4')) return 'aqa_describe_4';
+  if (combined.includes('aqa_in_what_ways_8')) return 'aqa_in_what_ways_8';
+  if (combined.includes('aqa_two_bullets_12')) return 'aqa_two_bullets_12';
   if (combined.includes('narrative account') || combined.includes('narrative')) return 'narrative';
   if (combined.includes('importance of') || combined.includes('importance')) return 'importance';
   if (combined.includes('consequence')) return 'consequence';
@@ -162,6 +166,7 @@ const SOURCE_OR_INTERP_FAMILIES = new Set([
   'interp_diff',
   'interp_why',
   'interp_verdict',
+  'aqa_interp_convincing_8',
 ]);
 
 function normalizeForStimulusMatch(str) {
@@ -589,7 +594,7 @@ export function initLessonExamPractice(unitId, lesson) {
       window.closeExamCardProjector();
     }
 
-    const targetMins = parseInt(q.targetMins, 10) || getRecommendedExamMins(q.marks);
+    const targetMins = parseInt(q.targetMins, 10) || getRecommendedExamMins(q.marks, unitId);
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
@@ -635,17 +640,18 @@ export function initLessonExamPractice(unitId, lesson) {
           })
           .join('');
       } else {
+        const isAqaBullets = String(unitId || '').startsWith('aqa_') || String(q.type || '').startsWith('aqa_');
         stimulusHtml = `
           <div style="background: #f8fafc; border: 2px solid #cbd5e1; border-left: 6px solid #1e3a8a; border-radius: 10px; padding: 14px 20px; margin: 14px 0;">
             <div style="font-weight: 700; font-size: 1.02rem; color: #1e3a8a; margin-bottom: 6px;">
-              You may use the following in your answer:
+              ${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : 'You may use the following in your answer:'}
             </div>
             <ul style="margin: 0 0 8px 24px; padding: 0; font-size: 1.12rem; line-height: 1.5; color: #0f172a;">
               ${q.stimulus.map((s) => `<li><strong>${s}</strong></li>`).join('')}
             </ul>
-            <div style="font-weight: 600; font-size: 0.96rem; color: #475569; font-style: italic;">
+            ${isAqaBullets ? '' : `<div style="font-weight: 600; font-size: 0.96rem; color: #475569; font-style: italic;">
               You must also use information of your own.
-            </div>
+            </div>`}
           </div>
         `;
       }

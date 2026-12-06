@@ -38,7 +38,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
     "lesson_2": [
@@ -80,7 +81,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
     "lesson_3": [
@@ -115,7 +117,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
     "lesson_4": [
@@ -157,7 +160,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
     "lesson_5": [
@@ -192,7 +196,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
     "lesson_6": [
@@ -234,7 +239,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
     "lesson_7": [
@@ -269,7 +275,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
     "lesson_8": [
@@ -314,7 +321,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q6 (12m • 15 mins • 0 SPaG): stick strictly to BOTH printed bullets—evaluate each in depth, show how they interacted, and give a decisive verdict."
       }
     ],
     "lesson_9": [
@@ -349,7 +357,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
     "lesson_10": [
@@ -391,7 +400,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
     "lesson_11": [
@@ -426,7 +436,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
     "lesson_12": [
@@ -468,7 +479,8 @@ export const MOCK_BANK_AQA_GERMANY = {
           }
         },
         "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ]
   }

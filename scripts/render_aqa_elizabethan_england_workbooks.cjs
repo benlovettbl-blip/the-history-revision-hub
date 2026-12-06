@@ -147,9 +147,9 @@ const CENTREFOLD_DATA = {
     { code: '2.2', date: '1576–1603', title: 'Elizabethan Theatre & Pastimes', leftCue: '1576 Theatre, 1599 Globe & Shakespeare', rightCue: '1d admission & royal backing beat critics' },
   ],
   rightNodes: [
-    { code: '2.3', date: '1558–1601', title: 'Poverty & 1601 Poor Law', leftCue: 'Population rise, harvests & enclosure', rightCue: 'Norwich model & national 1601 parish tax' },
+    { code: '2.3', date: '1568–1601', title: 'Poverty & 1601 Poor Law', leftCue: 'Population rise, harvests & enclosure', rightCue: 'Norwich model & national 1601 parish tax' },
     { code: '2.4', date: '1562–1600', title: 'Hawkins, Drake, Raleigh & Trade', leftCue: 'Slave voyages, Golden Hind & astrolabe', rightCue: 'Roanoke failure & 1600 East India Co.' },
-    { code: '3.1', date: '1559–1593', title: 'Middle Way & Catholic Threat', leftCue: '1569 Rising, 1570 Bull & Campion', rightCue: 'Recusancy fines & priest treason laws' },
+    { code: '3.1', date: '1568–1593', title: 'Middle Way & Catholic Threat', leftCue: '1569 Rising, 1570 Bull & Campion', rightCue: 'Recusancy fines & priest treason laws' },
     { code: '3.2', date: '1559–1603', title: 'Grindal, Whitgift & Puritans', leftCue: 'Vestments clash & Grindal suspended', rightCue: 'Whitgift’s 3 Articles isolate radicals' },
     { code: '3.3', date: '1568–1587', title: 'Mary, Queen of Scots & Plots', leftCue: 'Ridolfi, Throckmorton & Babington', rightCue: 'Walsingham’s trap & 1587 execution' },
     { code: '3.4', date: '1585–1588', title: 'Spain & the 1588 Armada', leftCue: 'Nonsuch, Cadiz raid & crescent fleet', rightCue: 'Calais fireships, Gravelines & gales' },
@@ -164,7 +164,7 @@ const WORKOUT_DATA = {
     { letter: 'D', event: 'Robert Devereux, Earl of Essex leads a failed rebellion in London and is executed', year: 'Feb 1601' },
     { letter: 'E', event: 'Pope Pius V issues the Papal Bull Regnans in Excelsis excommunicating Elizabeth I', year: 'Feb 1570' },
     { letter: 'F', event: 'Parliament passes the national Elizabethan Poor Law categorising impotent, able-bodied & idle poor', year: '1601' },
-    { letter: 'G', event: 'Norwich’s Earls of Northumberland & Westmorland lead the Catholic Northern Rebellion at Durham', year: 'Nov 1569' },
+    { letter: 'G', event: 'The Northern Earls of Northumberland & Westmorland lead the Catholic Northern Rebellion at Durham', year: 'Nov 1569' },
     { letter: 'H', event: 'English fireships scatter the Spanish Armada off Calais before the Battle of Gravelines', year: 'Aug 1588' },
     { letter: 'I', event: 'Archbishop John Whitgift enforces his strict Three Articles against Puritan clergymen', year: '1583' },
     { letter: 'J', event: 'Queen Elizabeth I grants a royal charter to the English East India Company for Asian spice trade', year: 'Dec 1600' },
@@ -752,7 +752,7 @@ function renderWorkoutSpread() {
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900;">Score: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 14</span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.14;">
-          Sequencing Elizabeth’s Reign (1558&ndash;1603) &amp; Causal Turning Points
+          Sequencing Elizabeth’s Reign (c1568&ndash;1603) &amp; Causal Turning Points
         </h2>
       </div>
       <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 5px; flex-shrink: 0;">

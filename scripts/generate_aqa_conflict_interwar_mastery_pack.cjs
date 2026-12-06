@@ -515,7 +515,7 @@ function buildMockQuestionBookletHtml(mock) {
       <div>&#9633; <strong>Q01 (4m):</strong> Did I decode specific visual/textual details in Source A AND connect them to my own contextual knowledge?</div>
       <div>&#9633; <strong>Q02 (12m):</strong> Did I evaluate Content + Provenance + Own Knowledge for BOTH Source B and Source C without criticising them for later events?</div>
       <div>&#9633; <strong>Q03 (8m):</strong> Did I trace 2–3 logically sequenced causal phases showing how the event escalated into a wider international crisis?</div>
-      <div>&#9633; <strong>Q04 (16m + 4 SPaG):</strong> Did I evaluate the named factor plus 2+ other factors, explain how they interacted, sustain a clear judgement, and spell specialist terms (<em>Versailles, Anschluss, Appeasement, Manchuria, Abyssinia, Lebensraum</em>) accurately?</div>
+      <div>&#9633; <strong>Q04 (16m + 4 SPaG):</strong> Did I evaluate the named factor alongside alternative factor(s), explain how they interacted, sustain a clear judgement, and spell specialist terms (<em>Versailles, Anschluss, Appeasement, Manchuria, Abyssinia, Lebensraum</em>) accurately?</div>
     </div>`,
     false,
   )}
@@ -567,21 +567,21 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="card">
     <div class="q-head"><span class="q-title">Question 02 &bull; How Useful Are Sources B and C?</span><span class="marks">12 Marks (AO3)</span></div>
     <div class="stem">${esc(mock.q2.stem)}</div>
-    <div class="ladder"><strong>Level 2 (4–6m):</strong> Simple analysis of content/provenance of one or both sources. <strong>Level 3 (7–9m):</strong> Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH Sources B and C (Content + Provenance + Own Knowledge) reaching a sustained comparative utility judgement—never penalising a source anachronistically for events after its date.</div>
+    <div class="ladder"><strong>Level 1 (1–3m):</strong> Basic comment or paraphrase on one or both sources. <strong>Level 2 (4–6m):</strong> Simple analysis of content/provenance of one or both sources. <strong>Level 3 (7–9m):</strong> Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH Sources B and C (Content + Provenance + Own Knowledge) reaching a sustained comparative utility judgement—never penalising a source anachronistically for events after its date.</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div>${mock.q2.model}</div>
   </div>
 
   <div class="card">
     <div class="q-head"><span class="q-title">Question 03 &bull; Write an Account (${esc(mock.q3.tag)})</span><span class="marks">8 Marks (AO1/AO2)</span></div>
     <div class="stem">${esc(mock.q3.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Simple sequenced narrative of the event. <strong>Level 3 (5–6m):</strong> Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m):</strong> Complex, logically sequenced causal analysis across 2–3 phases explicitly showing how and why the event escalated into a wider international crisis.</div>
+    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic outline of isolated facts. <strong>Level 2 (3–4m):</strong> Simple sequenced narrative of the event. <strong>Level 3 (5–6m):</strong> Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m):</strong> Complex, logically sequenced causal analysis across 2–3 phases explicitly showing how and why the event escalated into a wider international crisis.</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q3.model}</div>
   </div>
 
   <div class="card">
     <div class="q-head"><span class="q-title">Question 04 &bull; Statement Evaluation Essay (${esc(mock.q4.tag)})</span><span class="marks">16 Marks + 4 SPaG</span></div>
     <div class="stem">${esc(mock.q4.stem)}</div>
-    <div class="ladder"><strong>Level 2 (5–8m):</strong> Explains one factor clearly. <strong>Level 3 (9–12m):</strong> Developed explanation of named factor plus at least one other factor. <strong>Level 4 (13–16m):</strong> Complex evaluation of the named factor and 2+ other factors, explicit interaction links between factors, and a sustained overall judgement.<br><strong>SPaG (0–4 Marks):</strong> Threshold (1m): reasonable accuracy; Intermediate (2–3m): considerable accuracy &amp; good range of terms; <strong>High Performance (4m): consistent spelling, punctuation, grammar, and effective specialist diplomatic terminology throughout.</strong></div>
+    <div class="ladder"><strong>Level 1 (1–4m):</strong> Basic points on the topic with limited focus. <strong>Level 2 (5–8m):</strong> Explains one factor clearly. <strong>Level 3 (9–12m):</strong> Developed explanation of named factor plus at least one other factor. <strong>Level 4 (13–16m):</strong> Complex evaluation of the named factor and alternative factor(s) in depth, explicit interaction links between factors, and a sustained overall judgement.<br><strong>SPaG (0–4 Marks):</strong> Threshold (1m): reasonable accuracy; Intermediate (2–3m): considerable accuracy &amp; good range of terms; <strong>High Performance (4m): consistent spelling, punctuation, grammar, and effective specialist diplomatic terminology throughout.</strong></div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div>${mock.q4.model}</div>
   </div>
 

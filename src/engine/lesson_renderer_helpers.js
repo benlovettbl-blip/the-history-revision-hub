@@ -8183,13 +8183,13 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
         title: 'AQA 4-Mark ‘Why Might Authors Differ?’ Structure Strip (Paper 1A Q2)',
         badge: '4 marks • 5 mins • Provenance ONLY',
         rows: [
-          ['P1', '<strong>Author &amp; Context of Interpretation A [2m]:</strong> Explain how Author A’s background, date, audience, or purpose shaped their view.'],
-          ['P2', '<strong>Contrast with Author B’s Provenance [2m]:</strong> Contrast directly with Author B’s different position, time period, or motive to explain why their accounts diverge.'],
+          ['P1', '<strong>Author &amp; Context of Interpretation A:</strong> Explain how Author A’s background, date, audience, or purpose shaped their view.'],
+          ['P2', '<strong>Contrast with Author B’s Provenance:</strong> Contrast directly with Author B’s different position, time period, or motive to explain why their accounts diverge (Level 2: 3–4m).'],
         ],
         tip: 'Focus strictly on PROVENANCE (who wrote each extract, when, and why). Do not simply repeat what they say from Q1.',
       };
     }
-    if (qType.includes('aqa_interp_convincing_8')) {
+    if (qType.includes('aqa_interp_convincing_8') || qType.includes('aqa_interpretation_8')) {
       const isPaper2B = String(unitId || '').includes('elizabethan') || String(unitId || '').includes('norman');
       return {
         title: isPaper2B
@@ -8198,13 +8198,13 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
         badge: '8 marks • 10 mins • Own Knowledge (AO4)',
         rows: isPaper2B
           ? [
-              ['C1', '<strong>Convincing Claims [3–4m]:</strong> Pick 2 specific claims in Interpretation A and test them against precise own contextual knowledge that confirms them.'],
-              ['C2', '<strong>Limits &amp; Overall Verdict [3–4m]:</strong> Explain what Interpretation A exaggerates or omits using own knowledge, then finish with a clear judgement on how convincing it is overall.'],
+              ['C1', '<strong>Convincing Claims:</strong> Pick specific claims in Interpretation A and test them against precise own contextual knowledge that confirms them.'],
+              ['C2', '<strong>Limits &amp; Overall Verdict:</strong> Explain what Interpretation A exaggerates or omits using own knowledge, then finish with a clear judgement on how convincing it is overall (Level 4: 7–8m).'],
             ]
           : [
-              ['A', '<strong>Test Interpretation A [3m]:</strong> Measure specific claims in Interpretation A against accurate own contextual knowledge (what it gets right and what it leaves out).'],
-              ['B', '<strong>Test Interpretation B [3m]:</strong> Measure Interpretation B against precise own knowledge in the same way.'],
-              ['V', '<strong>Decisive Verdict [2m]:</strong> State clearly which interpretation is more convincing overall and explain why.'],
+              ['A', '<strong>Test Interpretation A:</strong> Measure specific claims in Interpretation A against accurate own contextual knowledge (what it gets right and what it leaves out).'],
+              ['B', '<strong>Test Interpretation B:</strong> Measure Interpretation B against precise own knowledge in the same way (omitting own knowledge caps at Level 2, max 4/8).'],
+              ['V', '<strong>Decisive Verdict:</strong> State clearly which interpretation is more convincing overall and explain why (Level 4: 7–8m).'],
             ],
         tip: 'Test historical accuracy using OWN CONTEXTUAL KNOWLEDGE — zero marks for author provenance or bias on this question!',
       };
@@ -8223,25 +8223,25 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
     if (qType.includes('aqa_in_what_ways_8')) {
       return {
         title: 'AQA 8-Mark ‘In What Ways Were Lives Affected?’ Structure Strip (Paper 1A Q5)',
-        badge: '8 marks • 10 mins • Complexity (AO1+AO2)',
+        badge: '8 marks (LoR) • 10 mins • Complexity (AO1+AO2)',
         rows: [
-          ['G1', '<strong>Impact / Group 1 [3m]:</strong> Explain one major way lives changed (or one social group’s experience) backed by concrete historical evidence.'],
-          ['G2', '<strong>Impact / Group 2 [3m]:</strong> Explain a second distinct impact or a contrasting group (e.g. workers vs middle classes, or urban vs rural).'],
-          ['L4', '<strong>Level 4 Complexity Link [2m]:</strong> Show how impact changed over time (early vs late) or affected different groups in opposite ways.'],
+          ['G1', '<strong>Effect / Group 1:</strong> Explain one major way lives changed (impact/consequence, NOT just causes!) backed by concrete historical evidence.'],
+          ['G2', '<strong>Effect / Group 2:</strong> Explain a second distinct effect or a contrasting group (e.g. workers vs middle classes, or urban vs rural).'],
+          ['L4', '<strong>Level 4 Complexity Link (7–8m):</strong> Show how impact changed over time (early vs late) or affected contrasting social groups differently.'],
         ],
-        tip: 'Level 4 (7–8m) rewards COMPLEXITY: explicitly compare contrasting social groups or show how impact shifted across time.',
+        tip: 'Answer strictly on EFFECTS/IMPACTS ("in what ways affected", zero marks for causes alone); Level 4 (7–8m) rewards comparing contrasting groups or change across time.',
       };
     }
     if (qType.includes('aqa_two_bullets_12')) {
       return {
         title: 'AQA 12-Mark Two-Bullet Essay Structure Strip (Paper 1A Q6 • 0 SPaG)',
-        badge: '12 marks • 15 mins • Both Bullets + Verdict',
+        badge: '12 marks (LoR) • 15 mins • Both Bullets + Verdict',
         rows: [
-          ['B1', '<strong>Bullet Point 1 [4m]:</strong> Explain how the first printed bullet point caused the outcome using precise dates, events, and causal links.'],
-          ['B2', '<strong>Bullet Point 2 [4m]:</strong> Analyse the second printed bullet point in equal depth with concrete contextual knowledge.'],
-          ['V', '<strong>Interaction &amp; Verdict [4m]:</strong> Explain how the two bullets interacted and deliver a decisive judgement on which was more important.'],
+          ['B1', '<strong>Bullet Point 1:</strong> Explain how the first printed bullet point shaped the outcome using precise dates, events, and causal links.'],
+          ['B2', '<strong>Bullet Point 2:</strong> Analyse the second printed bullet point in equal depth (omitting either bullet caps at Level 2, max 6/12).'],
+          ['V', '<strong>Interaction &amp; Verdict (Level 4: 10–12m):</strong> Explain how the two bullets interacted and deliver a sustained comparative judgement (0 SPaG).'],
         ],
-        tip: 'Stick strictly to the TWO printed bullet points — never waste time inventing a third unprinted factor on Paper 1A Q6 (0 SPaG marks).',
+        tip: 'Substantiate BOTH printed bullet points in depth (ignoring one caps at max 6/12) and link them cleanly for Level 4 (10–12m, 0 SPaG).',
       };
     }
     if (qType.includes('aqa_source_know_4')) {
@@ -8261,11 +8261,11 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
         title: is12
           ? 'AQA 12-Mark Two-Source Utility Structure Strip (Paper 1B Q2)'
           : 'AQA 8-Mark Source Utility Structure Strip (Paper 2A Q1)',
-        badge: is12 ? '12 marks • 15 mins • Sources B & C' : '8 marks • 10 mins • Source A',
+        badge: is12 ? '12 marks • 15 mins • Sources B & C (LoR: L1 1–3, L2 4–6, L3 7–9, L4 10–12)' : '8 marks • 10 mins • Source A',
         rows: is12
           ? [
-              ['B', '<strong>Source B (Content + Provenance + Context) [5–6m]:</strong> Evaluate what Source B reveals, check against own knowledge, and judge author, date, and purpose.'],
-              ['C', '<strong>Source C + Combined Verdict [5–6m]:</strong> Repeat for Source C, then finish with a brief comparative judgement on both sources together.'],
+              ['B', '<strong>Source B (Content + Provenance + Context):</strong> Evaluate what Source B reveals, check against own knowledge, and judge author, date, and purpose (omitting provenance caps answers at Level 2: 4–6m).'],
+              ['C', '<strong>Source C + Combined Verdict:</strong> Evaluate Source C in depth, then deliver a sustained comparative judgement on both sources together to reach Level 4 (10–12m).'],
             ]
           : [
               ['C', '<strong>Content + Own Knowledge [4m]:</strong> Explain what Source A shows and verify it against your contextual knowledge.'],
@@ -8290,7 +8290,7 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
       const label = qType.includes('significance')
         ? 'AQA 8-Mark Significance Structure Strip (Paper 2A Q2)'
         : qType.includes('compare')
-          ? 'AQA 8-Mark Similarity / Difference Structure Strip (Paper 2A Q3)'
+          ? 'AQA 8-Mark Similarity Structure Strip (Paper 2A Q3)'
           : 'AQA 8-Mark ‘Explain What Was Important’ Structure Strip (Paper 2B Q2)';
       return {
         title: label,
@@ -8316,13 +8316,13 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
     }
     return {
       title: 'AQA 16-Mark (+4 SPaG) Extended Essay Structure Strip (Paper 1B Q4 / Paper 2A Q4)',
-      badge: '16 marks + 4 SPaG • 24 mins',
+      badge: '16 marks (LoR) + 4 SPaG • 25 mins',
       rows: [
-        ['F1', '<strong>Named Factor [5m]:</strong> Evaluate the factor named in the statement with rich factual evidence and direct links to the question.'],
-        ['F2', '<strong>Two Alternative Factors [7m]:</strong> Analyse two other major factors (spanning 3+ eras on Health &amp; the People) and explain how factors interacted.'],
-        ['V', '<strong>Sustained Judgement (+4 SPaG) [4m]:</strong> Deliver a decisive, well-written conclusion weighing the main factor overall.'],
+        ['F1', '<strong>Named Factor (AO1 + AO2):</strong> Evaluate the factor named in the statement with rich factual evidence and direct causal links to the question.'],
+        ['F2', '<strong>Alternative Factor(s) &amp; Links:</strong> Analyse alternative factor(s) in depth (no fixed 3-factor quota; span 2+ chronological eras on Health &amp; the People) and explain interactions.'],
+        ['V', '<strong>Sustained Judgement (+ 4 SPaG Separate):</strong> Deliver a decisive overall judgement across the whole essay, marked separately for up to 4 SPaG marks.'],
       ],
-      tip: 'Write with accurate spelling, punctuation, and specialist historical vocabulary to secure all +4 SPaG bonus marks!',
+      tip: 'Score Level 4 (13–16m) through sustained evaluation and links between factors, plus up to 4 separate SPaG marks for accurate specialist terminology!',
     };
   })();
 

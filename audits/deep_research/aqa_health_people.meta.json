@@ -1,0 +1,73 @@
+{
+  "unitId": "aqa_health_people",
+  "examBoard": "AQA GCSE (9-1) History (8145)",
+  "code": "8145/2A/A",
+  "subtitle": "Option 2A/A: Britain: Health and the people: c1000 to the present day",
+  "agent": "deep-research-preview-04-2026",
+  "interactionId": "v1_Chd3NllVYS1QM0RJbjV2ZElQcXFPNXNBOBIXdzZZVWEtUDNESW41dmRJUHFxTzVzQTg",
+  "completedAt": "2026-12-06T00:13:30.276Z",
+  "durationSeconds": 487,
+  "reportChars": 41535,
+  "reportWords": 4067,
+  "usage": {
+    "total_tokens": 508190,
+    "total_input_tokens": 376878,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1064
+      },
+      {
+        "modality": "text",
+        "tokens": 375814
+      }
+    ],
+    "total_cached_tokens": 24013,
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 24013
+      }
+    ],
+    "total_output_tokens": 27843,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 27843
+      }
+    ],
+    "total_tool_use_tokens": 78158,
+    "total_thought_tokens": 25311,
+    "grounding_tool_count": [
+      {
+        "type": "google_search",
+        "count": 33
+      }
+    ],
+    "initial_input_tokens": 376878
+  },
+  "estimatedCostUsd": {
+    "lowUsd": 1.5,
+    "highUsd": 2.09
+  },
+  "stepSummary": {
+    "totalSteps": 4,
+    "stepTypes": {
+      "user_input": 1,
+      "thought": 1,
+      "model_output": 2
+    },
+    "googleSearchQueries": 33
+  },
+  "prompt": "Act as a senior AQA GCSE History (9–1, specification 8145) examiner and curriculum auditor.\n\nProduce a detailed, specification-aligned audit brief for AQA GCSE (9-1) History (8145) (8145/2A/A: Option 2A/A: Britain: Health and the people: c1000 to the present day) (based on the latest official exam-board specification and recent 2024–2026 examiner reports).\n\nIMPORTANT SOURCE RULE: Do NOT cite or rely on historyrevisionhub.co.uk. Rely strictly on official exam-board specifications, mark schemes, examiner reports (2024–2026), and independent academic or subject-association sources.\n\nProvide:\n1. Mandatory specification checklist: Every key topic, sub-bullet, named individual, event, statute/treaty, prescribed source (if OCR Ancient History), case study, and date explicitly required by the exam board for the entire option—flagging any minor wording, terminology, or content updates from the latest specification issue (including 2025/2026/2027 Historic Environment sites if AQA Paper 2B).\n2. Examiner report red flags (2024–2026): the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on AQA 8145/2A/A across every exact AQA question stem for this paper (including interpretations, source utility, account/narrative, explain/significance, and factor/judgement essays plus SPaG and Historic Environment where applicable).\n3. Exact question stems and mark schemes: Confirm every current 8145/2A/A question stem, exact mark allocation, AO weighting, mark-scheme caps/ceilings (e.g. 2024 Edexcel three-aspects cap, AQA level ceilings, OCR source-evaluation requirements), and exact SPaG allocation so I can verify my practice questions and mark schemes match 100%.\n4. High-risk AI hallucination traps: Specific areas where generic revision notes often drift outside this exact specification (mixing up details with Edexcel Paper 1 Medicine c1250–present (AQA 2A/A starts at c1000, has NO Western Front Historic Environment, and tests 8-mark significance, 8-mark similarity/comparison, 8-mark source utility, and 16+4 SPaG factor essay)).\n\nFormat the output cleanly with clear headings per time period and section, plus compact quick-reference tables, so I can use it directly as an audit checklist against an existing revision website.",
+  "topLevelKeys": [
+    "id",
+    "status",
+    "usage",
+    "created",
+    "updated",
+    "steps",
+    "object",
+    "agent"
+  ]
+}

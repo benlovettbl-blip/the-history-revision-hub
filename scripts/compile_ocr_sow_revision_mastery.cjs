@@ -858,14 +858,14 @@ function buildMasteryPackHtml(meta) {
 
   // Assemble 3 distinct full 5-question OCR Section Mock Papers pulling across KT1–KT4
   const mockDefs = [
-    { id: 'A', label: 'Mock Paper A (Foundation & Expansion Focus)', indices: [0, 1, 3, 4, 2] },
-    { id: 'B', label: 'Mock Paper B (Crisis, Reform & Turning Points)', indices: [5, 6, 7, 4, 8] },
-    { id: 'C', label: 'Mock Paper C (Full-Course Synoptic Simulation)', indices: [9, 10, 11, 7, 11] },
+    { id: 'A', label: 'Mock Paper A (Foundation & Expansion Focus)', indices: [0, 1, 3, 3, 2] },
+    { id: 'B', label: 'Mock Paper B (Crisis, Reform & Turning Points)', indices: [5, 6, 7, 7, 8] },
+    { id: 'C', label: 'Mock Paper C (Full-Course Synoptic Simulation)', indices: [9, 10, 11, 11, 6] },
   ];
 
   const isPeriod = meta.studyType === 'period';
-  const totalMarks = isPeriod ? '60 Marks (incl. 5 SPaG)' : '45 Marks (0 SPaG)';
-  const timeAllowed = isPeriod ? '65 Minutes' : '50 Minutes';
+  const totalMarks = isPeriod ? '65 Marks (60 + 5 SPaG)' : '45 Marks (0 SPaG)';
+  const timeAllowed = isPeriod ? '65 Minutes' : '55 Minutes';
 
   const page1 = `
   <div class="mp-page" data-page="1">
@@ -888,9 +888,9 @@ function buildMasteryPackHtml(meta) {
       <table class="mp-table">
         <thead><tr><th>Section</th><th>Pages</th><th>Assessment Focus</th><th>Score</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight:800;">Timed Mock Paper A + WAGOLL Key</td><td>pp. 2–7</td><td>Complete 5-Question OCR Section Paper + Full Level-5 Model Answers</td><td>/ ${isPeriod ? 60 : 45}</td></tr>
-          <tr><td style="font-weight:800;">Timed Mock Paper B + WAGOLL Key</td><td>pp. 8–13</td><td>Complete 5-Question OCR Section Paper + Full Level-5 Model Answers</td><td>/ ${isPeriod ? 60 : 45}</td></tr>
-          <tr><td style="font-weight:800;">Timed Mock Paper C + WAGOLL Key</td><td>pp. 14–19</td><td>Complete Synoptic OCR Section Paper + Full Level-5 Model Answers</td><td>/ ${isPeriod ? 60 : 45}</td></tr>
+          <tr><td style="font-weight:800;">Timed Mock Paper A + WAGOLL Key</td><td>pp. 2–7</td><td>Complete 5-Question OCR Section Paper + Full Level-5 Model Answers</td><td>/ ${isPeriod ? 65 : 45}</td></tr>
+          <tr><td style="font-weight:800;">Timed Mock Paper B + WAGOLL Key</td><td>pp. 8–13</td><td>Complete 5-Question OCR Section Paper + Full Level-5 Model Answers</td><td>/ ${isPeriod ? 65 : 45}</td></tr>
+          <tr><td style="font-weight:800;">Timed Mock Paper C + WAGOLL Key</td><td>pp. 14–19</td><td>Complete Synoptic OCR Section Paper + Full Level-5 Model Answers</td><td>/ ${isPeriod ? 65 : 45}</td></tr>
           <tr><td style="font-weight:800;">High-Tariff Essay Anthology (KT1–KT4)</td><td>pp. 20–23</td><td>Four Extra 20-Mark Evaluative Essays with Green-Quoted WAGOLLs</td><td>4 Essays</td></tr>
           <tr><td style="font-weight:800;">Diagnostic Radar &amp; Action Plan</td><td>Page 24</td><td>AO1 / AO2 / AO3 Breakdown &amp; Personal Pre-Exam Priorities</td><td>Completed &#9633;</td></tr>
         </tbody>
@@ -921,14 +921,14 @@ function buildMasteryPackHtml(meta) {
       return `
         <div style="border:1.2px solid #0f172a;border-radius:4px;padding:6px 9px;background:#ffffff;">
           <div style="display:flex;justify-content:space-between;font-size:7.4pt;font-weight:900;color:${meta.accent};margin-bottom:2px;">
-            <span>${esc(q.q_number)}</span><span>[${q.marks} Marks]</span>
+            <span>${esc(q.q_number)}</span><span>[${q.marks} Marks${isPeriod && q.marks >= 20 ? " + 5 SPaG" : ""}]</span>
           </div>
           ${
             src
               ? `<div style="background:#f8fafc;border-left:3px solid ${meta.accentMid};padding:4px 7px;margin:3px 0;font-size:6.8pt;line-height:1.26;">
                   <div style="font-weight:800;">${esc(src.title)}</div>
                   ${src.provenance ? `<div style="font-style:italic;color:#475569;font-size:6.3pt;">${esc(src.provenance)}</div>` : ''}
-                  <div style="font-family:Georgia,serif;margin-top:2px;">&ldquo;${esc(stripTags(src.content || '').slice(0, 470))}&rdquo;</div>
+                  <div style="font-family:Georgia,serif;margin-top:2px;">&ldquo;${esc((() => { const t = stripTags(src.content || src.caption || src.title || '').trim(); if (t.length <= 720) return t; const cut = t.slice(0, 720); return cut.slice(0, cut.lastIndexOf(' ')) + '...'; })())}&rdquo;</div>
                 </div>`
               : ''
           }
@@ -939,7 +939,7 @@ function buildMasteryPackHtml(meta) {
     const renderWagollCard = (q) => `
       <div style="border:1.2px solid #cbd5e1;border-left:4px solid #059669;border-radius:4px;padding:6px 9px;background:#ffffff;flex:1;display:flex;flex-direction:column;justify-content:center;">
         <div style="display:flex;justify-content:space-between;font-size:7.2pt;font-weight:900;color:#065f46;margin-bottom:2px;">
-          <span>${esc(q.q_number)} &bull; Level-5 WAGOLL</span><span>${q.marks} / ${q.marks} Marks</span>
+          <span>${esc(q.q_number)} &bull; ${q.marks >= 20 ? "Level-5 WAGOLL" : "Full-Mark Model"}</span><span>${q.marks} / ${q.marks} Marks</span>
         </div>
         <div style="font-size:6.8pt;font-weight:700;color:#0f172a;margin-bottom:3px;">${esc(q.question.replace(/\n/g, ' '))}</div>
         ${q.examiner_tip ? `<div style="font-size:6.3pt;color:#047857;background:#f0fdf4;padding:2px 6px;border-radius:2px;margin-bottom:3px;"><strong>Examiner Tip:</strong> ${esc(q.examiner_tip)}</div>` : ''}
@@ -1041,9 +1041,9 @@ function buildMasteryPackHtml(meta) {
     <table class="mp-table">
       <thead><tr><th>Mock Paper</th><th>Date Sat</th><th>Recall &amp; Outline</th><th>Source / Passage</th><th>20m Essay</th><th>Total</th></tr></thead>
       <tbody>
-        <tr><td style="font-weight:800;">Mock Paper A</td><td></td><td></td><td></td><td></td><td style="font-weight:800;">/ ${isPeriod ? 60 : 45}</td></tr>
-        <tr><td style="font-weight:800;">Mock Paper B</td><td></td><td></td><td></td><td></td><td style="font-weight:800;">/ ${isPeriod ? 60 : 45}</td></tr>
-        <tr><td style="font-weight:800;">Mock Paper C</td><td></td><td></td><td></td><td></td><td style="font-weight:800;">/ ${isPeriod ? 60 : 45}</td></tr>
+        <tr><td style="font-weight:800;">Mock Paper A</td><td></td><td></td><td></td><td></td><td style="font-weight:800;">/ ${isPeriod ? 65 : 45}</td></tr>
+        <tr><td style="font-weight:800;">Mock Paper B</td><td></td><td></td><td></td><td></td><td style="font-weight:800;">/ ${isPeriod ? 65 : 45}</td></tr>
+        <tr><td style="font-weight:800;">Mock Paper C</td><td></td><td></td><td></td><td></td><td style="font-weight:800;">/ ${isPeriod ? 65 : 45}</td></tr>
       </tbody>
     </table>
     <div style="border:1.3px solid #cbd5e1;border-radius:4px;padding:10px 12px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">

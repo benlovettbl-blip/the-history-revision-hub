@@ -781,10 +781,10 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'pers_q5',
-        qNum: 'Q5* (Pick 1 of 2)',
+        qNum: 'Q5* (Compulsory Essay)',
         marksLabel: '20m + 5 SPaG · 25 mins',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Pick 1 essay! Pure AO1 + AO2 balanced argument across 3 paragraphs + sustained verdict + accurate classical spellings.',
+        formula: 'Pure AO1 + AO2 balanced argument across 3 paragraphs + sustained verdict + accurate classical spellings.',
         families: ['ocr_period_essay'],
       },
     ],
@@ -835,10 +835,10 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'alex_q20',
-        qNum: 'Q20* (Pick 1 of 2)',
+        qNum: 'Q20* (Set-Source Essay)',
         marksLabel: '20m (10m AO3!) · 26 mins',
         stem: '‘Statement.’ How far do you agree? You must use ancient sources you have studied.',
-        formula: 'Pick 1 essay! Deploy 2–3 Prescribed Set Sources (literary + coin/artefact) with provenance evaluation + balanced verdict.',
+        formula: 'Deploy 2–3 Prescribed Set Sources (literary + coin/artefact) with provenance evaluation + balanced verdict.',
         families: ['ocr_depth_essay'],
       },
     ],
@@ -889,10 +889,10 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'rome_q5',
-        qNum: 'Q5* (Pick 1 of 2)',
+        qNum: 'Q5* (Compulsory Multi-Era)',
         marksLabel: '20m + 5 SPaG · 25 mins',
         stem: '‘Statement.’ How far do you agree? (Span >= 2 eras!)',
-        formula: 'Pick 1 essay! Compare at least TWO eras across 753–440 BC + sustained verdict + accurate Roman SPaG.',
+        formula: 'Compare at least TWO eras across 753–440 BC + sustained verdict + accurate Roman SPaG.',
         families: ['ocr_period_essay'],
       },
     ],
@@ -943,10 +943,10 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'cleo_q15',
-        qNum: 'Q15* (Pick 1 of 2)',
+        qNum: 'Q15* (Set-Source Essay)',
         marksLabel: '20m (10m AO3!) · 26 mins',
         stem: '‘Statement.’ How far do you agree? You must use ancient sources you have studied.',
-        formula: 'Pick 1 essay! Contrast Roman literary set texts against Egyptian/Antonian coinage + balanced verdict.',
+        formula: 'Contrast Roman literary set texts against Egyptian/Antonian coinage + balanced verdict.',
         families: ['ocr_depth_essay'],
       },
     ],
@@ -961,7 +961,7 @@ const PAPER_BLUEPRINTS = {
     pairedUnitId: 'aqa_conflict_interwar',
     pairedLabel: 'Flip to Conflict & Tension 1918–39 (Sec B) ↗',
     choiceAlert:
-      'Q6 Two-Bullet Rule: Substantiate BOTH printed bullet points in depth, explain how they link, and reach a decisive verdict — never invent a 3rd factor!',
+      'Q6 Two-Bullet Rule: Substantiate BOTH printed bullet points in depth (ignoring either caps at Level 2, max 6/12), explain how they interacted, and reach a decisive verdict.',
     slots: [
       {
         id: 'aqag_q1',
@@ -1023,7 +1023,7 @@ const PAPER_BLUEPRINTS = {
     pairedUnitId: 'aqa_conflict_interwar',
     pairedLabel: 'Flip to Conflict & Tension 1918–39 (Sec B) ↗',
     choiceAlert:
-      'Q6 Two-Bullet Rule: Substantiate BOTH printed bullet points in depth, explain how they link, and reach a decisive verdict — never invent a 3rd factor!',
+      'Q6 Two-Bullet Rule: Substantiate BOTH printed bullet points in depth (ignoring either caps at Level 2, max 6/12), explain how they interacted, and reach a decisive verdict.',
     slots: [
       {
         id: 'aqaa_q1',
@@ -1046,7 +1046,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3 (Interp A & B)',
         marksLabel: '8m · 10 mins',
         stem: 'Which interpretation gives the more convincing opinion about…?',
-        formula: 'Test BOTH A & B against own contextual knowledge + clear final judgement (no provenance needed).',
+        formula: 'Test BOTH A & B against own contextual knowledge + clear final judgement (no provenance; omitting own knowledge caps at Level 2, max 4/8).',
         families: ['aqa_interp_convincing_8'],
       },
       {
@@ -1054,7 +1054,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4',
         marksLabel: '4m · 5 mins',
         stem: 'Describe two problems / features / consequences…',
-        formula: '2 clear points × 2 marks each with specific dates, laws, or names.',
+        formula: '2 clear points × 2 marks each (point-marked) with specific dates, laws, or names.',
         families: ['aqa_describe_4', 'features'],
       },
       {
@@ -1062,7 +1062,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q5',
         marksLabel: '8m · 10 mins',
         stem: 'In what ways were the lives of Americans affected by…?',
-        formula: '2–3 developed paragraphs explaining impacts across contrasting social groups or over time.',
+        formula: '2–3 developed paragraphs explaining EFFECTS/IMPACTS (not just causes!) across contrasting social groups or over time.',
         families: ['aqa_in_what_ways_8'],
       },
       {
@@ -1070,7 +1070,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q6 (2 Bullets)',
         marksLabel: '12m · 15 mins',
         stem: 'Which of the following was the more important reason why / way in which…?',
-        formula: 'Analyse BOTH bullet points in depth + explain links + decisive verdict (never add a 3rd factor).',
+        formula: 'Analyse BOTH bullet points in depth (omitting one caps at Level 2, max 6/12) + explain links + decisive verdict.',
         families: ['aqa_two_bullets_12'],
       },
     ],
@@ -1114,7 +1114,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4 (+4 SPaG)',
         marksLabel: '16m + 4 SPaG · 22 mins',
         stem: '‘Statement.’ How far do you agree with this statement?',
-        formula: 'Named factor + 2 other factors + links + sustained Level 4 verdict (+SPaG).',
+        formula: 'Named factor + alternative factor(s) in depth + interaction links + sustained Level 4 verdict (+4 SPaG separate).',
         families: ['aqa_essay_16_spag', 'judgement'],
       },
     ],
@@ -1158,7 +1158,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4 (+4 SPaG)',
         marksLabel: '16m + 4 SPaG · 24 mins',
         stem: '‘Statement.’ How far do you agree with this statement?',
-        formula: 'Named factor + 2 other factors + links + sustained Level 4 verdict (+SPaG).',
+        formula: 'Named factor + alternative factor(s) in depth + interaction links + sustained Level 4 verdict (+4 SPaG separate).',
         families: ['aqa_essay_16_spag', 'judgement'],
       },
     ],
@@ -1169,7 +1169,7 @@ const PAPER_BLUEPRINTS = {
     duration: '60 Mins (of 2h Paper)',
     marks: '44 Marks (inc. 4 SPaG on Q4 · 25% of GCSE)',
     sittingAlert:
-      'Combined Paper (AQA 8145/2 · 2h total): Sit alongside Paper 2 Section B (British Depth Study). Q4 spans 3+ eras and carries +4 SPaG marks!',
+      'Combined Paper (AQA 8145/2 · 2h total): Sit alongside Paper 2 Section B (British Depth Study). Q4 spans 2+ eras and carries +4 SPaG marks!',
     pairedUnitId: 'aqa_elizabethan_england',
     pairedLabel: 'Flip to Elizabethan England (Sec B) ↗',
     slots: [
@@ -1193,7 +1193,7 @@ const PAPER_BLUEPRINTS = {
         id: 'aqah_q3',
         qNum: 'Q3',
         marksLabel: '8m · 10 mins',
-        stem: 'Explain two ways in which [Topic X] and [Topic Y] were similar / different.',
+        stem: 'Compare [Topic X] and [Topic Y]. In what ways are they similar?',
         formula: '2 explained cross-period comparisons with named evidence from both eras.',
         families: ['aqa_compare_8', 'similarity'],
       },
@@ -1202,7 +1202,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4 (+4 SPaG)',
         marksLabel: '16m + 4 SPaG · 25 mins',
         stem: 'Has [factor] been the main factor in the development of medicine since c1000?',
-        formula: 'Named factor + 2 other AQA factors across 3+ eras (Medieval→Modern) + verdict.',
+        formula: 'Named factor + alternative AQA factor(s) evaluated in depth across 2+ eras + verdict.',
         families: ['aqa_factors_16_spag', 'judgement'],
       },
     ],

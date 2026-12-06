@@ -294,6 +294,7 @@ const CURATED_MILESTONES = [
   },
   {
     era: 'kt2', stream: 'society_law', date: '1070–c1100', shortDate: 'Towns & Law',
+    shortTitle: 'Norman Towns, Guilds & Trade',
     title: 'Norman Towns, Guilds, Rouen Jewish Credit & Bilingual England',
     specTag: 'Part 2.4 • Towns & Language',
     factorTags: ['Burgage Tenure', 'Wool Trade', 'French & Latin'],
@@ -343,7 +344,7 @@ const CURATED_MILESTONES = [
   },
   {
     era: 'kt3', stream: 'church_monasticism', date: '1070–c1100', shortDate: '1070–1100',
-    shortTitle: 'Cathedrals, Stone & Latin Schools',
+    shortTitle: 'Cathedrals & Latin Schools',
     title: 'Romanesque Cathedrals, Parish Chancels & Latin Education',
     specTag: 'Part 3.2 • Cathedrals & Learning',
     factorTags: ['Romanesque Arches', 'Durham 1093', 'Latin Grammar'],
@@ -477,7 +478,7 @@ const CURATED_MILESTONES = [
   },
   {
     era: 'kt4', stream: 'historic_env', date: '2029 Site · c1090–1100', shortDate: '2029 Front',
-    shortTitle: '2029 HE: West Front & Prior’s Hall',
+    shortTitle: '2029 HE: West Front & Cloister',
     title: '2029 Castle Acre Priory: Barnack West Front, Cloister & Prior’s Lodging',
     specTag: 'Part 4 · 2029 Architecture & Faith',
     factorTags: ['Barnack Stone', 'Blind Arcading', 'Prior’s Lodging'],
@@ -1195,7 +1196,7 @@ const STANDOFF_DEBATES = [
   {
     prompt: 'Did the Domesday Book Represent Mainly Administrative Genius or Conqueror Extortion?',
     left: { name: 'Historian A: Administrative Mastery', title: '13,418 Settlements in 8 Months', points: ['Seven commissioner circuits audited England village by village under oath with unrivalled statistical precision.', 'Combined with the 1086 Oath of Salisbury, it settled disputed feudal titles on permanent legal parchment.'] },
-    right: { name: 'Historian B: Fiscal & Legal Oppression', title: 'Danegeld Squeezes & "Final Judgement"', points: ['Triggered by 1085 mercenary bills, Domesday immediately uncovered under-taxed manors for stiffer geld demands.', 'English subjects called it "Domesday" because dispossessed thegns and humbled ceorls had zero legal appeal.'] },
+    right: { name: 'Historian B: Tax & Legal Oppression', title: 'Danegeld Squeezes & "Final Judgement"', points: ['Triggered by 1085 mercenary bills, Domesday immediately uncovered under-taxed manors for stiffer geld demands.', 'English subjects called it "Domesday" because dispossessed thegns and humbled ceorls had zero legal appeal.'] },
   },
   {
     prompt: 'Did Rural Village Life (c1066–c1100) Experience Deeper Continuity or Disruptive Change?',
@@ -1264,7 +1265,7 @@ const UNSEEN_MOCK_BANK = [
     lessonId: 'lesson_1_2', canonId: 'lesson_2', qCode: 'Q3', type: 'aqa_account_8', marks: 8, targetMins: 10,
     questionText: 'Write an account of the ways in which King Harold II’s victory at Stamford Bridge affected the Battle of Hastings.',
     l1: 'Harold beat Hardrada at Stamford Bridge on 25 September 1066. Then William landed at Pevensey so Harold marched back fast and lost at Hastings.',
-    l2: 'Winning Stamford Bridge (25 September 1066) forced Harold to march 190 miles north and south at brutal speed while suffering heavy housecarl losses. When Duke William landed unopposed at Pevensey on 28 September and burned Sussex estates, exhausted English survivors rushed into Hastings without Edwin and Morcar’s fresh northern troops.',
+    l2: 'Winning Stamford Bridge (25 September 1066) forced Harold to march 190 miles north and 250 miles south at brutal speed while suffering heavy housecarl losses. When Duke William landed unopposed at Pevensey on 28 September and burned Sussex estates, exhausted English survivors rushed into Hastings without Edwin and Morcar’s fresh northern troops.',
     l4: '<p>Harold II’s stunning victory at Stamford Bridge on 25 September 1066 directly undermined England’s ability to resist Duke William nineteen days later. Having released the southern fyrd on 8 September for lack of food, Harold marched roughly 190 miles in four days to ambush Harald Hardrada beside the Derwent. Although killing Hardrada and Tostig shattered Viking invasions forever, fierce hand-to-hand axe fighting killed irreplaceable chainmailed housecarls and left survivors physically drained.</p><p>Consequently, when shifting southerly winds delivered William’s fleet onto undefended Pevensey Bay on 28 September, Harold rushed swiftly south through London while his earls Edwin and Morcar lingered recovering in York. Goaded by Norman ravaging around his Sussex estates, Harold arrayed an understrength, exhausted army atop Senlac Ridge without archers or fresh northern levies—leaving late afternoon shieldwall gaps wide enough for Norman cavalry to exploit.</p>',
   },
   {

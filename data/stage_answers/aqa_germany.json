@@ -200,22 +200,12 @@
       },
       {
         "stage": 5,
+        "prose_hash": "6437b170ee",
+        "question_hash": "a5086bbfda",
         "passage": [
           {
-            "hint": "Navy Laws",
-            "bullet": "Navy Laws → Five Navy Laws, funding a huge High Seas Fleet and debts"
-          },
-          {
-            "hint": "Admiral Tirpitz",
-            "bullet": "Admiral Tirpitz → The centrepiece of Weltpolitik was naval expansion driven by Grand Admiral Alfred von Tirpitz"
-          },
-          {
-            "hint": "High Seas Fleet",
-            "bullet": "High Seas Fleet → Between 1898 and 1912, Tirpitz persuaded the Reichstag to pass five Navy Laws authorising dozens of battleships, cruisers"
-          },
-          {
-            "hint": "tax crisis",
-            "bullet": "tax crisis → Sparked an expensive Dreadnought race with Britain and plunged Imperial Germany into deep debt by 1914"
+            "hint": "Key point 1",
+            "bullet": "Beginning with the First Navy Law and Second Navy Law, Grand Admiral Alfred von Tirpitz passed five laws by 1912 building modern battleships"
           }
         ],
         "context": [
@@ -230,22 +220,20 @@
         ],
         "stems": [
           {
-            "badge": "STRATEGIC DILEMMA",
-            "stem": "Faced with ____________, ____________ chose to"
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of tirpitz & the navy laws was ____________, which led to..."
           },
           {
-            "badge": "COMBINED FACTORS",
-            "stem": "Combining ____________ with ____________ enabled"
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
           },
           {
-            "badge": "OVERALL VERDICT",
-            "stem": "Ultimately, ____________ mattered most when explaining"
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
           }
         ],
-        "watch_out": "Stay inside 1898–1912 and link Navy Laws directly to the question with precise facts",
-        "prose_hash": "a914f1d86a",
-        "prose_fp": "d2e4f89e",
-        "question_hash": "a5086bbfda"
+        "watch_out": "Link facts directly to the question: Sparked an expensive Dreadnought race with Britain and plunged Imperial Germany into deep debt by 1914.",
+        "prose_fp": "e455e937"
       }
     ],
     "lesson_2": [
@@ -2023,8 +2011,8 @@
           }
         ],
         "watch_out": "Stay inside 1933–1936 and link Nazi economic policies directly to the question with precise facts",
-        "prose_hash": "c10d2e6c51",
-        "prose_fp": "504fa3ae",
+        "prose_hash": "41fa7cc0a1",
+        "prose_fp": "b39c3475",
         "question_hash": "347e29a783"
       },
       {
@@ -2121,8 +2109,8 @@
           }
         ],
         "watch_out": "Stay inside 1933–1939 and link German Labour Front directly to the question with precise facts",
-        "prose_hash": "ba6e551a74",
-        "prose_fp": "48dc51e5",
+        "prose_hash": "611380c9cf",
+        "prose_fp": "08ea86ae",
         "question_hash": "8883e6fb8a"
       },
       {
@@ -2270,8 +2258,8 @@
           }
         ],
         "watch_out": "Stay inside 1933–1939 and link family directly to the question with precise facts",
-        "prose_hash": "63737cb385",
-        "prose_fp": "03d9c06f",
+        "prose_hash": "5abba77796",
+        "prose_fp": "176ef865",
         "question_hash": "2aa8bc256e"
       },
       {
@@ -2764,8 +2752,8 @@
           }
         ],
         "watch_out": "Stay inside 1933–1945 and link police state directly to the question with precise facts",
-        "prose_hash": "f5c23a31f0",
-        "prose_fp": "d4d00ea1",
+        "prose_hash": "34786ecadb",
+        "prose_fp": "7826f327",
         "question_hash": "ae6a13e613"
       },
       {

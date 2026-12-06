@@ -46,7 +46,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_2": [
@@ -88,7 +89,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_3": [
@@ -130,7 +132,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_4": [
@@ -172,7 +175,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_5": [
@@ -214,7 +218,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_6": [
@@ -256,7 +261,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_7": [
@@ -298,7 +304,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_8": [
@@ -340,7 +347,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_9": [
@@ -382,7 +390,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_10": [
@@ -424,7 +433,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
     "lesson_11": [
@@ -449,7 +459,7 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "score": "4 / 20 Marks",
             "level": "Level 1 (General Statements)",
             "text": "<p>Leaving out the USSR at Munich made Stalin distrust Britain and France, leading to the Nazi-Soviet Pact. However, Munich also betrayed Czechoslovakia and made Hitler think Britain was weak.</p>",
-            "verdict": "Level 1 — Simple points; develop the named factor and 2+ other factors with precise dates and links."
+            "verdict": "Level 1 — Simple points; develop the named factor and alternative factor(s) in depth with precise dates and links."
           },
           "tier_12m": {
             "title": "12/20 Balanced Multi-Factor",
@@ -468,7 +478,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): weigh the named factor against alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain one verdict."
       }
     ],
     "lesson_12": [
@@ -510,7 +521,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
           }
         },
         "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ]
   }

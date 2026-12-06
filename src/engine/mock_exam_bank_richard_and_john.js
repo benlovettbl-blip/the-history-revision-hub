@@ -3,7 +3,7 @@
  * Unseen Additional Practice Question Bank across Lessons 1–12.
  *
  * Strictly calibrated to:
- *  - Paper 2 Booklet B British Depth Tariffs: Q4(a) 4m, Q4(b) 12m, Q4(c) 16m (0 SPaG)
+ *  - Paper 2 Booklet B British Depth Tariffs (2025+): Q1(a)/(b) 2×2m, Q2 12m, Q3/Q4 16m (0 SPaG; 2024 3-Aspects Rule)
  *  - Zero question duplication with data/richard_and_john.json or Printed Pupil Workbooks
  *  - Full 3-level model_tiers across extended essays
  */
@@ -13,7 +13,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_1_extra_q4a",
         "mockId": "rj_b2_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "4-Mark Two Features",
@@ -48,7 +48,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_2_extra_q4b",
         "mockId": "rj_b2_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "12-Mark Explain Why",
@@ -70,9 +70,9 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B2 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, primogeniture norms gave twelve-year-old Prince Arthur—son of John’s late elder brother Geoffrey—strong support across Anjou, Maine, and Touraine alongside Philip II. Second, whereas Eleanor swiftly toured England to crown eldest surviving son Richard unopposed in 1189, in 1199 Eleanor and Hubert Walter had to bargain hard with wary English barons at Northampton.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -93,7 +93,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_3_extra_q4c",
         "mockId": "rj_b2_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "16-Mark Evaluative Essay",
@@ -115,11 +115,11 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B2 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>On one hand, Hubert Walter (and later Geoffrey fitz Peter) made absentee rule under Richard look extraordinarily steady: Pipe Rolls, itinerant judges, 1194 Archae Jewish registers, and coroners operated efficiently despite William Longchamp’s 1191 slip. On the other hand, John’s presence after 1204 expanded Chancery Rolls and brought personal royal justice to shire towns, yet alienated great earls by charging brutal fines and destroying political buffers.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Accurate knowledge on two aspects; under 2024+ mark schemes fewer than 3 aspects caps essays at 11/16 (Level 3) with zero Level 4 access."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -138,7 +138,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_4_extra_q4a",
         "mockId": "rj_b2_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "4-Mark Two Features",
@@ -173,7 +173,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_5_extra_q4b",
         "mockId": "rj_b2_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "12-Mark Explain Why",
@@ -195,9 +195,9 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B2 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, Richard’s strict Chinon naval ordinances deterred mutiny and theft across three-thousand-mile sea crossings by tying murderers to victims’ corpses and shaving, tarring, and feathering thieves. Second, warrior-monks of the Knights Templar and Hospitaller Orders guarded crusader treasure from London’s Temple Church to Acre, advised on Syrian coasts, and brought seasoned heavy cavalry.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -218,7 +218,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_6_extra_q4c",
         "mockId": "rj_b2_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "16-Mark Evaluative Essay",
@@ -240,11 +240,11 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B2 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>On one hand, the bitter clash between Richard and Philip II fractured crusader manpower badly: angered by Richard jilting sister Alice, seizing Cyprus alone, and backing Guy of Lusignan, sickly Philip returned home in July 1191 while French allies later argued fiercely at Beit Nuba. On the other hand, brutal practical realities defeated Jerusalem’s capture even more decisively: freezing storms, Saladin’s scorched earth and poisoned cisterns, vulnerable coastal supply lines, and Templar warnings that departing pilgrims could never hold an inland city.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Accurate knowledge on two aspects; under 2024+ mark schemes fewer than 3 aspects caps essays at 11/16 (Level 3) with zero Level 4 access."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -263,7 +263,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_7_extra_q4a",
         "mockId": "rj_b2_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "4-Mark Two Features",
@@ -298,7 +298,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_8_extra_q4c",
         "mockId": "rj_b2_practice",
-        "qCode": "4(c)",
+        "qCode": "3",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "16-Mark Evaluative Essay",
@@ -320,11 +320,11 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (4/16) — Recognises both sides in everyday language; add precise B2 evidence and judgement criteria."
           },
           "tier_8m": {
-            "title": "8/16 Stimulus-Bound Balance",
+            "title": "8/16 Two-Aspect Mid-Band",
             "score": "8 / 16 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>On one hand, King John’s botched 1203 Seine relief raid—where tide delays stranded William Marshal while French forces smashed John’s 70 supply boats—and John’s stunning flight back to England in December 1203 abandoned Constable Roger de Lacy to slow starvation. On the other hand, Philip II deployed patient, overwhelming siegecraft: draining river stakes, building bridges, sapping walls, and sending climbers up an unguarded chapel latrine chute on 6 March 1204.</p>",
-            "verdict": "Level 2 (8/16) — Accurate knowledge on both bullets, needing independent own knowledge and sustained criteria."
+            "verdict": "Level 2 (8/16) — Accurate knowledge on two aspects; under 2024+ mark schemes fewer than 3 aspects caps essays at 11/16 (Level 3) with zero Level 4 access."
           },
           "tier_16m": {
             "title": "16/16 Grade 9 Exam ★",
@@ -343,7 +343,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_9_extra_q4b",
         "mockId": "rj_b2_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "12-Mark Explain Why",
@@ -365,9 +365,9 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B2 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, shutting parish churches under the March 1208 Interdict struck devout ordinary people deeply: church bells fell silent, regular Mass and weddings ceased, and corpses were laid silently in unconsecrated ditches without prayers. Second, John turned Rome’s penalty inside out financially by ordering sheriffs to confiscate vacant bishoprics and abbey harvests, gathering ~£100,000 that let him fight Wales and Ireland until 1212.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -388,7 +388,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_10_extra_q4a",
         "mockId": "rj_b2_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "4-Mark Two Features",
@@ -423,7 +423,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_11_extra_q4b",
         "mockId": "rj_b2_practice",
-        "qCode": "4(b)",
+        "qCode": "2",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "12-Mark Explain Why",
@@ -445,9 +445,9 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 1 (3/12) — Valid general points; add precise B2 evidence and causal (\"this meant that...\") links."
           },
           "tier_6m": {
-            "title": "6/12 Stimulus-Bound",
+            "title": "6/12 Two-Aspect Mid-Band",
             "score": "6 / 12 Marks",
-            "level": "Level 2 (Stimulus Cap)",
+            "level": "Level 2–3 (<3 Aspects Rule)",
             "text": "<p>First, John’s autumn 1215 siege engineering proved ruthless at Rochester: digging beneath the keep’s south-east corner and setting forty fat bacon pigs ablaze toppled the square corner turret on 30 November. Second, John’s merciless winter ravaging across northern England terrified barons into offering England’s crown to France’s Prince Louis, who slipped past storm-scattered royal ships in May 1216 and occupied London and Winchester.</p>",
             "verdict": "Level 2 (6/12) — Sound detail on both stimulus bullets; note stimulus-only answers are capped at 8/12 without a third independent factor."
           },
@@ -468,7 +468,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
       {
         "id": "rj_lesson_12_extra_q4a",
         "mockId": "rj_b2_practice",
-        "qCode": "4(a)",
+        "qCode": "1(a)/(b)",
         "mockTitle": "Edexcel-Style Option B2 Practice Station",
         "paperCode": "Option B2 (1HI0/B2)",
         "type": "4-Mark Two Features",

@@ -27,7 +27,7 @@
         "lessonIndex": 0,
         "stageIndex": 0,
         "searchTerm": "boom",
-        "gloss": "Part one: American people and the ‘Boom’, 1920–1929 — The 1920s economic ‘boom’: benefits and inequalities: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth; Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways | Roaring Twenties culture and the changing lives of women: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality | Prohibition and organised crime: Prohibition 18th Amendment and Volstead Act: moral, religious, and wartime reasons for banning alcohol; Speakeasies, bootleggers, Al Capone, the St Valentine’s Day Massacre, corruption, and why Prohibition failed 21st Amendment | A divided society: immigration, Red Scare, and racial tension: Immigration restrictions Emergency Quota Act 1921 and National Origins Act 1924, the Red Scare, and Sacco and Vanzetti; Racial tension: Jim Crow laws, segregation, lynching, the Great Migration, and the revival of the Ku Klux Klan",
+        "gloss": "Part one: American people and the ‘Boom’, 1920–1929 — The 1920s economic ‘boom’: benefits and inequalities: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth; Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways; Hire purchase consumer credit, agricultural overproduction, and uneven prosperity of the boom | Roaring Twenties culture and the changing lives of women: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality; African-American culture and the Harlem Renaissance | Prohibition and organised crime: Prohibition 18th Amendment and Volstead Act: moral, religious, and wartime reasons for banning alcohol; Speakeasies, bootleggers, Al Capone, the St Valentine’s Day Massacre, corruption, and why Prohibition failed 21st Amendment | A divided society: immigration, Red Scare, and racial tension: Immigration restrictions Emergency Quota Act 1921 and National Origins Act 1924, the Red Scare, and Sacco and Vanzetti; Racial tension: Jim Crow laws, segregation, lynching, the Great Migration, and the revival of the Ku Klux Klan",
         "children": [
           {
             "id": "kt1_1",
@@ -39,7 +39,7 @@
             "stageIndex": 0,
             "searchTerm": "Economic boom",
             "q2Chain": "Henry Ford, Mass Produc… → Consumerism, Advertisin… → Republican Policies & t…",
-            "gloss": "The 1920s economic ‘boom’: benefits and inequalities: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth; Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways",
+            "gloss": "The 1920s economic ‘boom’: benefits and inequalities: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth; Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways; Hire purchase consumer credit, agricultural overproduction, and uneven prosperity of the boom",
             "children": [
               {
                 "id": "kt1_1_s1",
@@ -227,7 +227,7 @@
             "stageIndex": 0,
             "searchTerm": "Popular culture",
             "q2Chain": "The Jazz Age, Cinema &… → Radio, Spectator Sport… → The Vote & New Jobs for…",
-            "gloss": "Roaring Twenties culture and the changing lives of women: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality",
+            "gloss": "Roaring Twenties culture and the changing lives of women: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality; African-American culture and the Harlem Renaissance",
             "children": [
               {
                 "id": "kt1_2_s1",
@@ -309,7 +309,7 @@
                 "lessonIndex": 1,
                 "stageIndex": 2,
                 "searchTerm": "Popular culture",
-                "gloss": "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s. Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—tripling divorce rates by 1929. While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery.",
+                "gloss": "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s. Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—doubling divorce rates compared with 1914. While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery.",
                 "children": [
                   {
                     "id": "kt1_2_s2_c1",
@@ -421,7 +421,7 @@
                 "id": "kt1_3_s1",
                 "tier": 3,
                 "label": "The 18th Amendment, Volstead Act & Reas…",
-                "dateChip": "1919–1920",
+                "dateChip": "1920",
                 "lessonIndex": 2,
                 "stageIndex": 0,
                 "searchTerm": "Prohibition",
@@ -609,7 +609,7 @@
                 "id": "kt1_4_s1",
                 "tier": 3,
                 "label": "The Red Scare & Palmer Raids & Closing…",
-                "dateChip": "1919–1921",
+                "dateChip": "1920–1921",
                 "lessonIndex": 3,
                 "stageIndex": 0,
                 "searchTerm": "Red Scare",
@@ -794,7 +794,7 @@
         "lessonIndex": 4,
         "stageIndex": 0,
         "searchTerm": "New Deal",
-        "gloss": "Part two: Bust — Americans’ experiences of the Depression and New Deal, 1929–1945 — The Wall Street Crash and the Great Depression: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932; Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election | Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal Wagner Act and Social Security Act; Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA | Effectiveness and opposition to the New Deal: Effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans; Critics and opposition: Huey Long ‘Share Our Wealth’, Father Coughlin, Republicans, business leaders, and the Supreme Court | Popular culture in the 1930s and the impact of the Second World War: Popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio; Impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans ‘Double V’",
+        "gloss": "Part two: Bust — Americans’ experiences of the Depression and New Deal, 1929–1945 — The Wall Street Crash and the Great Depression: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932; Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election; Buying 'on the margin', agricultural overproduction, bank failures, and 1933 mass unemployment | Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal Wagner Act and Social Security Act; Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA | Effectiveness and opposition to the New Deal: Effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans; Critics and opposition: Huey Long ‘Share Our Wealth’, Father Coughlin, Republicans, business leaders, and the Supreme Court | Popular culture in the 1930s and the impact of the Second World War: Popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio; Impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans ‘Double V’",
         "children": [
           {
             "id": "kt2_1",
@@ -806,7 +806,7 @@
             "stageIndex": 0,
             "searchTerm": "Wall Street Crash",
             "q2Chain": "Speculation, Margin Deb… → Black Tuesday, Bank Fai… → Breadlines, Hooverville…",
-            "gloss": "The Wall Street Crash and the Great Depression: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932; Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election",
+            "gloss": "The Wall Street Crash and the Great Depression: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932; Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election; Buying 'on the margin', agricultural overproduction, bank failures, and 1933 mass unemployment",
             "children": [
               {
                 "id": "kt2_1_s1",
@@ -1561,7 +1561,7 @@
         "lessonIndex": 8,
         "stageIndex": 0,
         "searchTerm": "Civil Rights",
-        "gloss": "Part three: Post-war America, 1945–1973 — Post-war affluence, teenage culture, and McCarthyism: Post-war economic boom, consumer society, suburbs Levittown, the ‘American Dream’, and teenage culture; McCarthyism and the Second Red Scare: fear of Communism, HUAC, Alger Hiss, the Rosenbergs, and Senator Joseph McCarthy | The Civil Rights Movement, 1954–1965: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965 | Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the Nation of Islam Black Muslims, and criticism of non-violence; Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots Watts and the Kerner Report | A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973",
+        "gloss": "Part three: Post-war America, 1945–1973 — Post-war affluence, teenage culture, and McCarthyism: Post-war economic boom, consumer society, suburbs Levittown, the ‘American Dream’, and teenage culture; McCarthyism and the Second Red Scare: fear of Communism, HUAC, Alger Hiss, the Rosenbergs, and Senator Joseph McCarthy | The Civil Rights Movement, 1954–1965: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965; Freedom Rides CORE and Diane Nash and assassination of Martin Luther King Jr. 1968 | Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the Nation of Islam Black Muslims, and criticism of non-violence; Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots Watts and the Kerner Report | A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973; Women's Liberation Movement, Title IX 1972, Phyllis Schlafly, and STOP ERA",
         "children": [
           {
             "id": "kt3_1",
@@ -1761,7 +1761,7 @@
             "stageIndex": 0,
             "searchTerm": "Brown v. Board of Education",
             "q2Chain": "Brown v. Board of Educa… → Montgomery Bus Boycott… → Direct Action Escalates…",
-            "gloss": "The Civil Rights Movement, 1954–1965: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965",
+            "gloss": "The Civil Rights Movement, 1954–1965: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965; Freedom Rides CORE and Diane Nash and assassination of Martin Luther King Jr. 1968",
             "children": [
               {
                 "id": "kt3_2_s1",
@@ -2137,7 +2137,7 @@
             "stageIndex": 0,
             "searchTerm": "New Frontier",
             "q2Chain": "John F. Kennedy’s ‘New… → Lyndon B. Johnson’s ‘Gr… → Head Start, Education &…",
-            "gloss": "A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973",
+            "gloss": "A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973; Women's Liberation Movement, Title IX 1972, Phyllis Schlafly, and STOP ERA",
             "children": [
               {
                 "id": "kt3_4_s1",

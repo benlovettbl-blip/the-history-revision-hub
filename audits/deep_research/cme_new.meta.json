@@ -1,0 +1,73 @@
+{
+  "unitId": "cme_new",
+  "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+  "code": "P5",
+  "subtitle": "Option P5: Conflict in the Middle East, 1945–95",
+  "agent": "deep-research-preview-04-2026",
+  "interactionId": "v1_ChducHdVYTRDd0FaV3d2ZElQMThyZThBTRIXbnB3VWE0Q3dBWld3dmRJUDE4cmU4QU0",
+  "completedAt": "2026-12-05T23:31:30.226Z",
+  "durationSeconds": 565,
+  "reportChars": 49258,
+  "reportWords": 4934,
+  "usage": {
+    "total_tokens": 568043,
+    "total_input_tokens": 411785,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 410705
+      },
+      {
+        "modality": "image",
+        "tokens": 1080
+      }
+    ],
+    "total_cached_tokens": 28627,
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 28627
+      }
+    ],
+    "total_output_tokens": 29928,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 29928
+      }
+    ],
+    "total_tool_use_tokens": 95276,
+    "total_thought_tokens": 31054,
+    "grounding_tool_count": [
+      {
+        "type": "google_search",
+        "count": 42
+      }
+    ],
+    "initial_input_tokens": 411785
+  },
+  "estimatedCostUsd": {
+    "lowUsd": 1.69,
+    "highUsd": 2.35
+  },
+  "stepSummary": {
+    "totalSteps": 4,
+    "stepTypes": {
+      "user_input": 1,
+      "thought": 1,
+      "model_output": 2
+    },
+    "googleSearchQueries": 42
+  },
+  "prompt": "Act as a senior Pearson Edexcel GCSE History (9–1, specification 1HI0) examiner and curriculum auditor.\n\nProduce a detailed, specification-aligned audit brief for Pearson Edexcel 1HI0 (Paper 2 (Period Study), Option P5: Conflict in the Middle East, 1945–95) (based on the latest official exam-board specification and recent 2024–2026 examiner reports).\n\nIMPORTANT SOURCE RULE: Do NOT cite or rely on historyrevisionhub.co.uk. Rely strictly on official exam-board specifications, mark schemes, examiner reports (2024–2026), and independent academic or subject-association sources.\n\nProvide:\n1. Mandatory specification checklist: Every key topic, sub-bullet, named individual, event, statute/treaty, prescribed source (if OCR Ancient History), case study, and date explicitly required by the exam board for the entire option—flagging any minor wording, terminology, or content updates from the latest specification issue (including 2025/2026/2027 Historic Environment sites if AQA Paper 2B).\n2. Examiner report red flags (2024–2026): the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on Paper 2 Period Study Option P5 (specifically consequence questions, analytical narrative accounts, and importance questions, plus any 2024–2026 mark scheme or terminology updates — confirming there are NO SPaG marks on Paper 2).\n3. Exact question stems and mark schemes: Confirm every current Paper 2 (Period Study) Option P5 question stem, exact mark allocation, AO weighting, mark-scheme caps/ceilings (e.g. 2024 Edexcel three-aspects cap, AQA level ceilings, OCR source-evaluation requirements), and exact SPaG allocation so I can verify my practice questions and mark schemes match 100%.\n4. High-risk AI hallucination traps: Specific areas where generic revision notes often drift outside this exact specification (mixing up dates or events outside 1945–1995 (e.g. drifting into post-1995 Second Intifada or 2000s events outside Edexcel P5), conflating UN Partition 1947/War of 1948–49/Suez 1956/Six-Day War 1967/Yom Kippur 1973/Camp David 1978–79/Lebanon 1982/First Intifada 1987/Oslo Accords 1993–95).\n\nFormat the output cleanly with clear headings per time period and section, plus compact quick-reference tables, so I can use it directly as an audit checklist against an existing revision website.",
+  "topLevelKeys": [
+    "id",
+    "status",
+    "usage",
+    "created",
+    "updated",
+    "steps",
+    "object",
+    "agent"
+  ]
+}

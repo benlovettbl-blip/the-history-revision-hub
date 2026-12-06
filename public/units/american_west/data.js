@@ -957,7 +957,7 @@ export default {
       "vocab": [
         {
           "term": "Indigenous peoples of the Plains",
-          "definition": "Diverse Native American nations—including the Lakota Sioux, Cheyenne, Crow, Arapaho, and Comanche—who lived across the Great Plains.",
+          "definition": "Diverse Indigenous nations—including the Lakota Sioux, Cheyenne, Crow, Arapaho, and Comanche—who lived across the Great Plains.",
           "phonetic": "in-DIJ-uh-nus PEE-pulz ov thuh PLAYNZ",
           "pronunciation": "in-DIJ-uh-nus PEE-pulz ov thuh PLAYNZ"
         },
@@ -1034,9 +1034,9 @@ export default {
             "explanation": "Steam railroads later linked the eastern USA to the Pacific coast and cut across Plains hunting grounds."
           },
           {
-            "question": "What system of forced unfree labour divided the southern US states from the northern states before 1861?",
-            "answer": "Plantation enslavement of African Americans",
-            "explanation": "Disputes over whether western territories would allow slavery helped trigger the 1861–65 American Civil War."
+            "question": "Why did early 19th-century US maps label the treeless Great Plains the \"Great American Desert\"?",
+            "answer": "Scarce rainfall, deep tough prairie grass, and lack of timber convinced eastern settlers it could not be farmed",
+            "explanation": "Until railways, steel ploughs, and wind pumps arrived, settlers viewed the Plains as an obstacle rather than farmland."
           },
           {
             "question": "What word describes a community that moves seasonally from place to place rather than living in one fixed town?",
@@ -1100,8 +1100,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which phrase is used in the updated Edexcel specification for Native American nations of the grasslands?",
-          "q": "Which phrase is used in the updated Edexcel specification for Native American nations of the grasslands?",
+          "question": "Which phrase is used in the updated Edexcel specification for Indigenous nations of the grasslands?",
+          "q": "Which phrase is used in the updated Edexcel specification for Indigenous nations of the grasslands?",
           "options": [
             "Indigenous peoples of the Plains",
             "Eastern woodland colonists",
@@ -1349,7 +1349,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the reliance of Indigenous peoples of the Plains on the buffalo. [4 marks]",
             "prompt": "State one clear consequence -> support with specific detail (tipi, travois, seasonal hunts) -> explain how this shaped Plains life.",
-            "examiner_tip": "Develop ONE focused consequence thoroughly—such as nomadic band mobility using the tipi and travois—and link it explicitly to following the migrating herds.",
+            "examiner_tip": "Develop ONE focused consequence thoroughly—such as nomadic band mobility using the tipi and travois—and link it explicitly to following the migrating herds. Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of relying on the buffalo was that most Indigenous peoples of the Plains adopted a highly mobile nomadic lifestyle organised around small bands. Because vast buffalo herds migrated seasonally across the grasslands, bands of thirty to fifty families used buffalo-hide tipis that women could dismantle in ten minutes and convert into horse-drawn pole travois. Consequently, whole communities could travel swiftly across extreme Plains climates without building permanent towns or fenced farms.",
             "model_tiers": {
               "tier_1m": {
@@ -1374,7 +1374,8 @@ export default {
                 "text": "One consequence of relying on the buffalo was that most Indigenous peoples of the Plains adopted a highly mobile nomadic lifestyle organised around small bands. Because vast buffalo herds migrated seasonally across the grasslands, bands of thirty to fifty families used buffalo-hide tipis that women could dismantle in ten minutes and convert into horse-drawn pole travois. Consequently, whole communities could travel swiftly across extreme Plains climates without building permanent towns or fenced farms.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Precise factual knowledge (30–50 family bands, 10-minute tipi, travois) explicitly linked to nomadic adaptation."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -1384,7 +1385,7 @@ export default {
             "workbook_badge": "Printed Workbook Recto Task",
             "question": "3. Explain the importance of Indigenous beliefs about land and nature for relations with white settlers. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs showing WHY beliefs about land and nature mattered for relations with white settlers: (1) Rejection of private land sales, fences & ploughing, and (2) Defence of sacred sites like Pahá Sápa (the Black Hills) & zero-waste buffalo stewardship.",
-            "examiner_tip": "Do not merely describe Wakan Tanka or the Sun Dance—every paragraph must link those beliefs directly to why friction and conflict arose with white settlers and US officials.",
+            "examiner_tip": "Do not merely describe Wakan Tanka or the Sun Dance—every paragraph must link those beliefs directly to why friction and conflict arose with white settlers and US officials. June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, Indigenous beliefs about land and nature were important for relations with white settlers because they made private land ownership and treaty cessions fundamentally incompatible. Revering Wakan Tanka (the Great Spirit) and viewing Mother Earth as a sacred circle to which humans belonged, Lakota and Cheyenne bands believed no individual or chief had the right to fence, plough, or sell soil for profit. Consequently, when white migrants demanded 160-acre fenced farms and Washington expected signed treaties to extinguish Indigenous title permanently, mutual incomprehension permanently strained relations between Indigenous nations and white settlers.<br><br>Second, these spiritual beliefs were also important because white resource extraction desecrated sacred landscapes and spiritual balance, turning economic competition into armed resistance. Sites such as Pahá Sápa (the Black Hills) were revered by the Lakota as the sacred heart of creation, while hunters left the buffalo heart on the plain to renew the herd rather than slaughtering animals wastefully. Therefore, when white prospectors tore open the Black Hills for gold and commercial hide-hunters slaughtered millions of buffalo, Indigenous warriors fought fiercely to defend their sacred homeland, locking relations with white settlers into bitter armed conflict.",
             "model_tiers": {
               "tier_2m": {
@@ -1436,7 +1437,8 @@ export default {
                 "Buffalo Heart",
                 "Council Elders & Chiefs"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -1535,12 +1537,12 @@ export default {
         "hinge_guidance": "Look for three linked insights: (1) consensus bands and independent warrior societies meant no single \"head chief\" could police every warrior under US treaties; (2) seasonal buffalo migration clashed with fenced trails and farms; and (3) viewing Mother Earth and Pahá Sápa as sacred meant land could never be legitimately sold.",
         "misconceptions": [
           {
-            "misconception": "Treating all Indigenous peoples of the Plains as a single uniform \"tribe\" under one supreme king.",
-            "correction": "The Great Plains held distinct nations (Lakota, Cheyenne, Crow, Arapaho, Comanche, Pawnee) who often spoke different languages, competed for hunting grounds, and governed through consensus bands rather than monarchs."
+            "misconception": "Describing buffalo hunting or tipi features instead of analysing direct consequences (Q1) or importance for relations/survival (Q3).",
+            "correction": "On Q1, always focus on aftermath/result (\"This led directly to...\"). Use Pearson’s term \"Indigenous peoples of the Plains\"."
           },
           {
-            "misconception": "Assuming Plains warriors fought carelessly or valued dying in battle.",
-            "correction": "Because a small 40-family band could not afford to lose its hunters, counting coup—touching a live armed enemy and escaping unharmed—earned far higher prestige than killing or dying."
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use the Tatanka 4-tab dossier and Sacred Stewardship vs Private Property slider alongside the 6-card Visual Story Sheet. Pre-teach phonetic cards for Wakan Tanka, Pahá Sápa, and Travois before shared reading.",
@@ -2739,7 +2741,7 @@ export default {
             "inWorkbook": false,
             "question": "1(a). Explain one consequence of the California Gold Rush (1849). [4 marks]",
             "prompt": "State one consequence -> add precise 1849–55 evidence -> explain its impact on California or Plains trails.",
-            "examiner_tip": "Focus on demographic transformation and 1850 statehood OR heightened strain on Plains grass/buffalo along overland trails.",
+            "examiner_tip": "Focus on demographic transformation and 1850 statehood OR heightened strain on Plains grass/buffalo along overland trails. Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the California Gold Rush of 1849 was a dramatic population boom that fast-tracked California into US statehood by 1850. Triggered by James Marshall’s January 1848 discovery at Sutter’s Mill, around 100,000 Forty-Niners arrived in 1849 from eastern states, China, Latin America, and Europe, pushing the non-Indigenous population to 300,000 by 1855. Consequently, California bypassed lengthy territorial status to enter the Union and turned transcontinental wagon trails into busy highways.",
             "model_tiers": {
               "tier_1m": {
@@ -2763,7 +2765,8 @@ export default {
                 "text": "One consequence of the California Gold Rush of 1849 was a dramatic population boom that fast-tracked California into US statehood by 1850. Triggered by James Marshall’s January 1848 discovery at Sutter’s Mill, around 100,000 Forty-Niners arrived in 1849 from eastern states, China, Latin America, and Europe, pushing the non-Indigenous population to 300,000 by 1855. Consequently, California bypassed lengthy territorial status to enter the Union and turned transcontinental wagon trails into busy highways.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Substantiated and fully explained consequence."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -2777,7 +2780,7 @@ export default {
               "The Great Salt Lake Valley"
             ],
             "prompt": "Write 3 chronological paragraphs (Beginning -> Middle -> Outcome) linked by causal connectives (\"Consequently\", \"This preparation enabled\"), bringing in own knowledge BEYOND the two stimulus points (Nauvoo 1844, Brigham Young, Pioneer Band, communal irrigation).",
-            "examiner_tip": "Edexcel caps answers that only use the two stimulus bullets! Open with persecution at Nauvoo and Brigham Young’s decision to leave the USA, link to Winter Quarters and the 1847 Pioneer Band, and finish with communal land and irrigation at Salt Lake.",
+            "examiner_tip": "Open with persecution at Nauvoo and Brigham Young’s decision to leave the USA, link to Winter Quarters and the 1847 Pioneer Band, and finish with communal land and irrigation at Salt Lake. Write third-person analytical links (never a first-person diary entry); Paper 2 carries 0 SPaG marks. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap Q2 at 5/8 (Level 2).",
             "model": "The Mormon migration began because escalating eastern persecution convinced new church leader Brigham Young that safety lay outside US territory. Following violent hostility toward Mormon communal economics and polygamy—culminating in an Illinois mob murdering founder Joseph Smith at Nauvoo in 1844—Young resolved to lead thousands of believers west across the Rockies to the isolated Great Salt Lake Valley in Mexican territory.<br><br>To prevent disaster on the 2,000-kilometre trek, Young paused at Winter Quarters in Nebraska during 1846–47 to impose strict organisation. He divided families into disciplined wagon companies under captains of ten, fifty, and a hundred, enforcing daily routines and hygiene. This careful preparation enabled Young’s advance Pioneer Band in spring 1847 to chart the Mormon Trail north of the Platte River, build ferries, log water sources, and plant crops so following wagon trains crossed safely.<br><br>Consequently, when the Mormons reached the arid Great Salt Lake Valley from July 1847, unified church authority overcame severe desert conditions that defeated individual pioneers. Young abolished private water ownership, organised communal irrigation ditches fed by mountain streams, distributed farm plots by family size, and soon established the Perpetual Emigrating Fund, securing a permanent self-sufficient homeland in Utah.",
             "model_tiers": {
               "tier_2m": {
@@ -2804,7 +2807,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Beginning (Trigger) -> Middle (Mechanism) -> Outcome • 8m",
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (Max 5/8 if <3 Aspects; 0 SPaG)",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "The Mormon migration began in 1846 because escalating persecution at Nauvoo convinced Brigham Young...",
@@ -2830,7 +2833,8 @@ export default {
                 "Communal Irrigation Ditches",
                 "Perpetual Emigrating Fund"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -2929,12 +2933,12 @@ export default {
         "hinge_guidance": "Individual families lacked capital, timber, and water rights; Brigham Young used unified religious obedience to dig communal mountain-fed irrigation channels, ration land according to family need, and fund skilled artisans via the Perpetual Emigrating Fund.",
         "misconceptions": [
           {
-            "misconception": "Writing that gold was discovered in 1849 rather than January 1848.",
-            "correction": "James Marshall found gold at Sutter’s Mill in January 1848; news took months to reach the East and abroad, so the mass migration wave of 100,000 prospectors arrived in 1849 (\"Forty-Niners\")."
+            "misconception": "Writing Q2 analytical narratives as first-person pioneer diary entries, or relying on the old pre-2024 Q2 stimulus-only cap.",
+            "correction": "Keep Q2 strictly third-person chronological analysis linking cause -> event -> outcome. June 2024+ Three-Aspects Rule caps 8-mark items at 5/8 (Level 2) if <3 aspects are covered."
           },
           {
-            "misconception": "Thinking early Oregon Trail pioneers stopped to build farms on the central Great Plains in the 1840s.",
-            "correction": "Before the 1862 Homestead and Pacific Railroad Acts, pioneers viewed the Plains as an arid, treeless barrier to cross as fast as possible toward Oregon or California."
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Anchor the 3-step Q2 Narrative Spine visually (1. Nauvoo Persecution -> 2. Winter Quarters Discipline -> 3. Salt Lake Irrigation) before extended writing.",
@@ -4176,7 +4180,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of rapid population growth in early California mining towns. [4 marks]",
             "prompt": "State one consequence (claim jumping, saloon violence, or anti-Chinese attacks) -> give specific 1849–52 detail -> explain what this led to.",
-            "examiner_tip": "Link the sudden influx of armed young men with no federal courts directly to violent claim jumping or racist scapegoating.",
+            "examiner_tip": "Link the sudden influx of armed young men with no federal courts directly to violent claim jumping or racist scapegoating. Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of rapid population growth in early California mining towns was an explosion of violent claim jumping and saloon shootings that overwhelmed official law enforcement. As 100,000 Forty-Niners poured into isolated camps with only one US Marshal and three federal judges covering the entire territory, armed young men competed fiercely for dwindling surface creek gold. Consequently, miners took justice into their own hands by setting up improvised miners’ courts and scapegoating Chinese and Mexican prospectors.",
             "model_tiers": {
               "tier_1m": {
@@ -4201,7 +4205,8 @@ export default {
                 "text": "One consequence of rapid population growth in early California mining towns was an explosion of violent claim jumping and saloon shootings that overwhelmed official law enforcement. As 100,000 Forty-Niners poured into isolated camps with only one US Marshal and three federal judges covering the entire territory, armed young men competed fiercely for dwindling surface creek gold. Consequently, miners took justice into their own hands by setting up improvised miners’ courts and scapegoating Chinese and Mexican prospectors.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Clear cause-to-consequence chain backed by precise territorial policing detail."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "4 marks",
@@ -4210,7 +4215,7 @@ export default {
             "inWorkbook": true,
             "question": "1(b). Explain one consequence of the setting up of Vigilance Committees in the 1850s. [4 marks]",
             "prompt": "State one consequence (breaking the Sydney Ducks gang OR undermining legal due process/lynching minorities) -> add San Francisco 1851/1856 detail -> explain the wider impact.",
-            "examiner_tip": "Make sure Q1(b) analyses the IMPACT of Vigilance Committees rather than repeating why San Francisco was lawless in the first place!",
+            "examiner_tip": "Make sure Q1(b) analyses the IMPACT of Vigilance Committees rather than repeating why San Francisco was lawless in the first place! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of setting up Vigilance Committees in San Francisco in 1851 and 1856 was that citizen mob rule undermined legal due process and spread across western mining territories. Operating from fortified Fort Gunnybags with 6,000 armed volunteers in 1856, merchant vigilantes defied California’s state courts to hang eight suspects publicly and banish rivals without right of appeal. While this broke gangs like the Sydney Ducks, it established a dangerous frontier precedent copied in Montana where suspects—especially Mexican and Chinese miners—were lynched outside the law.",
             "model_tiers": {
               "tier_1m": {
@@ -4235,7 +4240,8 @@ export default {
                 "text": "One consequence of setting up Vigilance Committees in San Francisco in 1851 and 1856 was that citizen mob rule undermined legal due process and spread across western mining territories. Operating from fortified Fort Gunnybags with 6,000 armed volunteers in 1856, merchant vigilantes defied California’s state courts to hang eight suspects publicly and banish rivals without right of appeal. While this broke gangs like the Sydney Ducks, it established a dangerous frontier precedent copied in Montana where suspects—especially Mexican and Chinese miners—were lynched outside the law.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Balanced, substantiated explanation of legal and regional consequences."
               }
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -4334,8 +4340,12 @@ export default {
         "hinge_guidance": "Strong GCSE answers hold both halves together: merchant committees published rules and curbed the Sydney Ducks when municipal courts were corrupt, yet hanging suspects without legal appeal violated the US Constitution and normalised lynching across western territories.",
         "misconceptions": [
           {
-            "misconception": "Confusing miners’ courts with Vigilance Committees.",
-            "correction": "Miners’ courts were open camp assemblies created where NO official courts existed yet (mainly to settle claim boundaries and camp theft); Vigilance Committees were armed citizen movements organised IN DEFIANCE of existing town courts they judged corrupt or weak."
+            "misconception": "Confusing why towns became lawless in Q1(a)/(b) with the specific consequences of Vigilance Committees.",
+            "correction": "Trace the knock-on result (instant hangings, driving out gangs, inspiring civic demand for US Marshals) rather than retelling Gold Rush causes."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Separate the three law-enforcement tiers visually: (1) Official (1 US Marshal, 3 Judges, County Sheriff), (2) Camp Self-Rule (Miners’ Court), and (3) Extralegal Force (Vigilance Committee).",
@@ -5523,14 +5533,14 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Indian Appropriations Act (1851). [4 marks]",
             "prompt": "State one consequence -> support with $100,000 / Indian Territory & Minnesota detail -> explain how this reshaped Indigenous life.",
-            "examiner_tip": "Do NOT confuse the February 1851 Indian Appropriations Act ($100,000 funding reservations in Indian Territory/Minnesota) with the September 1851 Fort Laramie Treaty!",
+            "examiner_tip": "Do NOT confuse the February 1851 Indian Appropriations Act ($100,000 funding reservations in Indian Territory/Minnesota) with the September 1851 Fort Laramie Treaty! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the Indian Appropriations Act of February 1851 was the formal creation of government-funded reservations that eroded Indigenous self-sufficiency. By voting $100,000 to concentrate displaced nations in Indian Territory and Minnesota onto restricted, bounded tracts of land, Congress cut bands off from wide-ranging buffalo hunts. Consequently, Indigenous families were pressured to assimilate into Euro-American farming and became increasingly dependent on federal agency food rations to survive.",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Simple Statement",
                 "score": "1 / 4 Marks",
                 "level": "Level 1",
-                "text": "One consequence of the 1851 Indian Appropriations Act was that Native Americans were moved onto reservations.",
+                "text": "One consequence of the 1851 Indian Appropriations Act was that Indigenous peoples of the Plains were moved onto reservations.",
                 "verdict": "AO1 (1 mark) • AO2 (0 marks). Valid basic point needing specific funding/regional detail and explanation of impact."
               },
               "tier_2m": {
@@ -5548,7 +5558,8 @@ export default {
                 "text": "One consequence of the Indian Appropriations Act of February 1851 was the formal creation of government-funded reservations that eroded Indigenous self-sufficiency. By voting $100,000 to concentrate displaced nations in Indian Territory and Minnesota onto restricted, bounded tracts of land, Congress cut bands off from wide-ranging buffalo hunts. Consequently, Indigenous families were pressured to assimilate into Euro-American farming and became increasingly dependent on federal agency food rations to survive.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Clear distinction from Fort Laramie and full causal explanation."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -5558,7 +5569,7 @@ export default {
             "workbook_badge": "Printed Workbook Recto Task",
             "question": "3. Explain the importance of the first Fort Laramie Treaty (1851) for the ways of life of Indigenous peoples of the Plains. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs showing WHY the 1851 Fort Laramie Treaty mattered for Indigenous ways of life: (1) Mapping fixed borders + allowing army forts/migrant roads, and (2) Introducing annuity dependency & setting up future conflict via \"head chiefs\" and broken promises.",
-            "examiner_tip": "Keep your focus squarely on the second half of the question: how 1851 changed INDIGENOUS WAYS OF LIFE (loss of unfettered territory, army forts, annuities, undermined council consensus).",
+            "examiner_tip": "Keep your focus squarely on the second half of the question: how 1851 changed INDIGENOUS WAYS OF LIFE (loss of unfettered territory, army forts, annuities, undermined council consensus). June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the first Fort Laramie Treaty of September 1851 was important for the ways of life of Indigenous peoples of the Plains because it ended the unceded freedom of the 1834 Permanent Indian Frontier by mapping fixed borders and permitting US military posts. By guaranteeing safe passage for Oregon Trail migrants and allowing Washington to build roads and army forts inside Plains homelands, signatories accepted permanent white corridors cutting across buffalo migration routes. Furthermore, drawing rigid territorial boundaries for each nation on US maps clashed with nomadic hunting and later allowed Washington to negotiate away Indigenous land piece by piece. Therefore, the 1851 Fort Laramie Treaty fundamentally disrupted the ways of life of Plains peoples by restricting nomadic hunting within fixed US-drawn borders.<br><br>Second, the 1851 treaty was also important because it introduced economic dependency on federal annuities while sowing the seeds of armed conflict. Promising $50,000 a year in food and farming goods—which the US Senate unilaterally slashed from fifty years to ten—began shifting bands from buffalo self-sufficiency toward reliance on corruptible government agencies. Simultaneously, forcing nations to name a single \"head chief\" like Conquering Bear ignored consensus band leadership and independent warrior societies, guaranteeing accusations of treaty-breaking when young warriors raided or 100,000 Pike’s Peak prospectors invaded Cheyenne land in 1858–59. Consequently, the treaty weakened both the economic independence and traditional consensus governance at the heart of Plains ways of life.",
             "model_tiers": {
               "tier_2m": {
@@ -5609,7 +5620,8 @@ export default {
                 "Appointed \"Head Chiefs\"",
                 "1858–59 Pike’s Peak Gold Rush"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -5708,8 +5720,12 @@ export default {
         "hinge_guidance": "1851 established all three mechanisms of later dispossession: (1) Congress funded bounded reservations (Feb Appropriations Act), (2) Fort Laramie mapped fixed tribal boundaries and permitted army forts inside the Plains, and (3) $50,000 annuities began replacing buffalo self-sufficiency with government ration dependency.",
         "misconceptions": [
           {
-            "misconception": "Mixing up the first Fort Laramie Treaty (1851) with the second Fort Laramie Treaty (1868) or the Indian Appropriations Act (1851).",
-            "correction": "Feb 1851 Appropriations Act = $100,000 funding reservations in Indian Territory/Minnesota; Sept 1851 1st Fort Laramie = safe Oregon Trail passage, forts/roads, mapped Plains territories, $50k annuities; 1868 2nd Fort Laramie = ended Red Cloud’s War, closed Bozeman Trail forts, created Great Sioux Reservation."
+            "misconception": "Confusing the 1851 First Fort Laramie Treaty (annuities/safe passage) with the 1868 Second Fort Laramie Treaty (Great Sioux Reservation).",
+            "correction": "Anchor 1851 to defined tribal territories + $50,000 annuities vs 1868 closure of the Bozeman Trail."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use a side-by-side T-chart contrasting Feb 1851 Appropriations Act ($100k, Reservations) vs Sept 1851 Fort Laramie Treaty (Safe Passage, Forts, Mapped Borders, $50k Annuities).",
@@ -6018,8 +6034,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.",
             "<span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm. Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm. Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm. Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm, Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm, Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Interactive Problem-Solution Matrix",
@@ -6260,7 +6276,7 @@ export default {
             }
           ],
           "model_sentence": "Families built turf <strong>sod houses</strong> and claimed 160 extra acres under the <strong>Timber Culture Act (1873)</strong> by planting <strong>40 acres of trees</strong>.",
-          "prose_hash": "96735daae4"
+          "prose_hash": "1dfdfe1c41"
         },
         {
           "step": 4,
@@ -6358,7 +6374,7 @@ export default {
             "connective": "Factory inventions carried west by train provided the decisive breakthrough...",
             "exam_link": "Q1 Consequence: Expanded farm sizes to 320 acres despite poor tree survival in dry western counties.",
             "question": "How did homesteaders adapt housing and use the 1873 Timber Culture Act?",
-            "prose_hash": "96735daae4"
+            "prose_hash": "1dfdfe1c41"
           },
           {
             "step": 4,
@@ -6898,7 +6914,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Timber Culture Act (1873). [4 marks]",
             "prompt": "State one consequence (doubling viable farm sizes to 320 acres OR widespread drought failure/speculator fraud) -> give 160 acres / 40 acres of trees detail -> explain the outcome.",
-            "examiner_tip": "Cite the exact numbers: 160 extra free acres in return for planting 40 acres of trees (later reduced to 10).",
+            "examiner_tip": "Cite the exact numbers: 160 extra free acres in return for planting 40 acres of trees (later reduced to 10). Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the Timber Culture Act of 1873 was that thousands of Plains homesteaders were able to double their landholdings to a more viable 320 acres. Because 160 dry acres under the 1862 Homestead Act proved too small in low-rainfall Kansas and Nebraska, Congress granted an additional 160 free acres to farmers who planted 40 acres of trees as windbreaks. Although drought killed millions of saplings and speculators abused claims, larger 320-acre farms helped families survive using dry farming and winter wheat.",
             "model_tiers": {
               "tier_1m": {
@@ -6923,7 +6939,8 @@ export default {
                 "text": "One consequence of the Timber Culture Act of 1873 was that thousands of Plains homesteaders were able to double their landholdings to a more viable 320 acres. Because 160 dry acres under the 1862 Homestead Act proved too small in low-rainfall Kansas and Nebraska, Congress granted an additional 160 free acres to farmers who planted 40 acres of trees as windbreaks. Although drought killed millions of saplings and speculators abused claims, larger 320-acre farms helped families survive using dry farming and winter wheat.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Fully substantiated and balanced consequence."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -6933,7 +6950,7 @@ export default {
             "workbook_badge": "Printed Workbook Recto Task",
             "question": "3. Explain the importance of the Pacific Railroad Act (1862) and the First Transcontinental Railroad (1869) for the settlement of the West. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs showing WHY railroads were important for western settlement: (1) Selling 200m acres on credit, overseas recruitment & cutting migration from 5 months to 1 week, and (2) Economic/technological lifeline bringing in windmills, steel ploughs & barbed wire while shipping grain/cattle east.",
-            "examiner_tip": "Do NOT write about how Chinese and Irish crews built the track unless you link it directly to SETTLEMENT OF THE WEST—focus on land-grant sales, faster migration, machinery supply, and market access!",
+            "examiner_tip": "Do NOT write about how Chinese and Irish crews built the track unless you link it directly to SETTLEMENT OF THE WEST—focus on land-grant sales, faster migration, machinery supply, and market access! June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the Pacific Railroad Act (1862) and completion of the First Transcontinental Railroad at Promontory Summit in 1869 were important for the settlement of the West because railroad land sales and rapid transport drew hundreds of thousands of migrants onto the Great Plains. Granted 200 million acres of federal land alongside the tracks, companies like the Union Pacific opened land bureaus across Britain, Germany, and Scandinavia offering ten-year credit loans while cutting travel time from a hazardous five-month wagon trek to less than a week. Consequently, federal railroad grants and rapid rail transit directly accelerated the settlement of the West, drawing more Plains families to railroad plots near depots than to isolated free homesteads.<br><br>Second, the expanding railroad network was also important for western settlement because it provided the industrial and commercial lifeline that made treeless Plains farming economically viable. Trains hauled eastern timber, steel sod-buster ploughs, Halladay wind-powered water pumps, and Joseph Glidden’s barbed wire directly out to Kansas and Nebraska farmers so they could overcome tough sod, deep groundwater, and lack of wood. Simultaneously, railroads carried Turkey Red wheat and western cattle back to booming Chicago and eastern markets, turning subsistence prairie plots into profitable commercial farms. Thus, the First Transcontinental Railroad proved decisive for the permanent settlement of the West by linking prairie farms to national markets and turning subsistence homesteads into viable enterprises.",
             "model_tiers": {
               "tier_2m": {
@@ -6984,7 +7001,8 @@ export default {
                 "Glidden Barbed Wire (1874)",
                 "Chicago Grain Markets"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -7083,8 +7101,12 @@ export default {
         "hinge_guidance": "Almost certainly not: without railroads to haul in windmills, steel ploughs, timber, and barbed wire—and carry Turkey Red wheat out to Chicago—isolated 160-acre sod farms could neither fence crops nor earn cash.",
         "misconceptions": [
           {
-            "misconception": "Thinking all Plains land was given away free under the Homestead Act.",
-            "correction": "More settlers bought land from railroad companies (who received 200m acres in federal grants) or states than proved up free Homestead plots, because land near a train station was worth paying for."
+            "misconception": "Spending Q3 essay paragraphs on railway construction gangs instead of linking rail & Homestead Acts to Plains settlement.",
+            "correction": "Always answer the second half of Q3 (\"for the settlement of the West\"): cheap land sales, steel ploughs, windmills, barbed wire, and grain markets."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use the 3-tab Problem -> Solution Matrix so learners pair each KT 1 obstacle (Sod, Drought, No Wood) directly with its KT 2 fix (Steel Plough, Windmill/Dry Farming, Barbed Wire/Sod House).",
@@ -7483,8 +7505,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> During the heyday of the **long drive** from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Around a quarter of trail riders were **Black cowboys** like **Nat Love** working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.",
             "<span class=\"para-ref\">[4.2]</span> As northern open-range ranches expanded, the changing role of the cowboy shifted from trail drover to year-round **ranch hand** living in Spartan bunkhouses where gambling and drinking were banned. Fewer winter hands rode lonely boundary **line-camps** freeing cattle from snowdrifts, rounded up calves for spring **branding**, harvested winter hay. Meanwhile, later mended miles of barbed wire."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the heyday of the **long drive** from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Around a quarter of trail riders were **Black cowboys** like Nat Love working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As northern open-range ranches expanded, the changing role of the cowboy shifted from trail drover to year-round **ranch hand** living in Spartan bunkhouses where gambling and drinking were banned. Fewer winter hands rode lonely boundary **line-camps** freeing cattle from snowdrifts, rounded up calves for spring **branding**, harvested winter hay. Meanwhile, later mended miles of barbed wire.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the heyday of the **long drive** from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Around a quarter of trail riders were **Black cowboys** like Nat Love working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As northern open-range ranches expanded, the changing role of the cowboy shifted from trail drover to year-round **ranch hand** living in Spartan bunkhouses where gambling and drinking were banned. Fewer winter hands rode lonely boundary **line-camps** freeing cattle from snowdrifts, rounded up calves for spring **branding**, harvested winter hay. Meanwhile, later mended miles of barbed wire.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the heyday of the **long drive** from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Cowboys relied on tough saddle <strong>horses</strong> (<em>remudas</em>) to swim rivers and cut calves. Around a quarter of trail riders were **Black cowboys** like Nat Love working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As northern open-range ranches expanded, the changing role of the cowboy shifted from trail drover to year-round **ranch hand** living in Spartan bunkhouses where gambling and drinking were banned. Fewer winter hands rode lonely boundary **line-camps** freeing cattle from snowdrifts, rounded up calves for spring **branding**, harvested winter hay. Meanwhile, later mended miles of barbed wire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the heyday of the **long drive** from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Cowboys relied on tough saddle <strong>horses</strong> (<em>remudas</em>) to swim rivers and cut calves. Around a quarter of trail riders were **Black cowboys** like Nat Love working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As northern open-range ranches expanded, the changing role of the cowboy shifted from trail drover to year-round **ranch hand** living in Spartan bunkhouses where gambling and drinking were banned. Fewer winter hands rode lonely boundary **line-camps** freeing cattle from snowdrifts, rounded up calves for spring **branding**, harvested winter hay. Meanwhile, later mended miles of barbed wire.</p>",
           "image": "/images/american_west/l06_p2_chuckwagon_historic_camp.jpg",
           "image_alt": "Erwin E. Smith archival photograph of Texas cowboys eating a meal beside the open back of a wooden chuckwagon on the range",
           "caption": "Texas cowboys eating beside a range chuckwagon (photographed by Erwin E. Smith, Library of Congress, LCCN 2005676953); Goodnight’s 1866 chuckwagon served as kitchen and camp hub."
@@ -7661,7 +7683,7 @@ export default {
             }
           ],
           "model_sentence": "Diverse trail crews—including <strong>Black cowboys</strong> like <strong>Nat Love</strong> who braved <strong>stampedes</strong> on long drives—gradually became sober bunkhouse <strong>ranch hand</strong> workers riding boundary lines and branding.",
-          "prose_hash": "97487356f6"
+          "prose_hash": "b5abd39c49"
         },
         {
           "step": 5,
@@ -7747,7 +7769,7 @@ export default {
             "connective": "Meanwhile, expanding homesteads and ranches collided over Plains water and grass...",
             "exam_link": "Q1 Consequence: Contrasts trail-drive hazards with disciplined ranch-hand routines.",
             "question": "How did cowboys’ work change as open-range ranches replaced long drives?",
-            "prose_hash": "97487356f6"
+            "prose_hash": "b5abd39c49"
           },
           {
             "step": 5,
@@ -8284,7 +8306,7 @@ export default {
               "Open-range ranching on the Plains"
             ],
             "prompt": "Write 3 causally linked chronological paragraphs: (1) 1865–66 5m Texas Longhorns ($4 vs $40), Texas fever & Goodnight-Loving Trail (1866), (2) 1867 Joseph McCoy’s Abilene railhead + Chisholm Trail, and (3) John Iliff’s Colorado open-range ranching, Hereford crossbreeding & refrigerated railcars.",
-            "examiner_tip": "Bring in strong own knowledge before and after the stimulus points—especially the 1866 Texas fever quarantine blockade in Missouri and Goodnight-Loving (1866), then link Abilene directly to Iliff’s northern open range!",
+            "examiner_tip": "Bring in strong own knowledge before and after the stimulus points—especially the 1866 Texas fever quarantine blockade in Missouri and Goodnight-Loving (1866), then link Abilene directly to Iliff’s northern open range! Write third-person analytical links (never a first-person diary entry); Paper 2 carries 0 SPaG marks. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap Q2 at 5/8 (Level 2).",
             "model": "The post-Civil War growth of the cattle industry began in 1865–66 because Texas ranchers sought ways around northern quarantine barriers to reach lucrative city markets. Although five million unbranded Texas Longhorns worth just $4 in Texas fetched $40 in Chicago, armed Missouri farmers and quarantine laws blocked 1866 drives to Sedalia due to lethal tick-borne Texas fever. Forced to find alternative outlets, Charles Goodnight and Oliver Loving blazed the Goodnight-Loving Trail west in 1866 using the newly invented chuckwagon to sell beef directly to New Mexico army forts and reservations.<br><br>This search for quarantine-free rail access directly inspired Joseph McCoy in 1867 to establish the first cow town at Abilene, Kansas. Spotting that the Kansas Pacific Railroad ran west of settled Kansas farm counties, McCoy built stockyards for 3,000 head and advertised south along the Chisholm Trail. Consequently, over 1.5 million Texas cattle were shipped east from Abilene to Chicago meatpackers between 1867 and 1872, unleashing a nationwide \"Beef Bonanza\".<br><br>As buffalo herds were cleared from northern grasslands and railroads spread, John Iliff transformed the boom from seasonal trail driving into permanent open-range ranching on the Great Plains. Grazing 26,000 cattle year-round along Colorado’s South Platte River and crossbreeding hardy Longhorns with meatier Herefords, Iliff supplied miners, rail crews, and reservations directly—attracting wealthy eastern and Scottish cattle barons aided by 1870s refrigerated railcars.",
             "model_tiers": {
               "tier_2m": {
@@ -8311,7 +8333,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Beginning (1865–66 Fever) -> Middle (1867 Abilene) -> Outcome (Iliff Open Range) • 8m",
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (Max 5/8 if <3 Aspects; 0 SPaG)",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "The growth of the cattle industry began in 1865–66 when Texas ranchers sought to bypass Texas fever quarantines...",
@@ -8337,7 +8359,8 @@ export default {
                 "Hereford Crossbreeding",
                 "Refrigerated Railcars"
               ]
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -8346,7 +8369,7 @@ export default {
             "inWorkbook": false,
             "question": "3. Explain the importance of Joseph McCoy for the development of the cattle industry. [8 marks]",
             "prompt": "Write two PEEL paragraphs: (1) Bypassing Texas fever quarantine via Abilene stockyards & Chisholm Trail marketing, and (2) Proving massive rail-to-Chicago beef profitability (\"Beef Bonanza\") that attracted eastern/foreign capital and inspired Dodge City.",
-            "examiner_tip": "Focus specifically on what McCoy unlocked—connecting isolated southern cattle supply to northern railroad and meatpacking demand.",
+            "examiner_tip": "Focus specifically on what McCoy unlocked—connecting isolated southern cattle supply to northern railroad and meatpacking demand. June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, Joseph McCoy was important for the development of the cattle industry because his creation of Abilene in 1867 solved the Texas fever quarantine deadlock blocking southern cattle from northern railroads. By building stockyards for 3,000 head, loading chutes, and the Drovers Hotel on the Kansas Pacific Railroad west of settled Kansas farms—and sending agents south to map the Chisholm Trail—McCoy gave Texas ranchers a safe, reliable railhead. Over 1.5 million cattle passed through Abilene by 1872. Therefore, McCoy was pivotal for the development of the cattle industry because Abilene bypassed quarantine barriers and opened lucrative northern rail markets to Texas cattlemen.<br><br>Second, McCoy was also important because Abilene proved the immense profitability of rail-shipped western beef, transforming ranching into a major capitalist industry. Seeing steers bought for $4 in Texas sell for $40 in Chicago drew millions of dollars in eastern and British investment (\"Beef Bonanza\"), spurred rival Kansas cow towns such as Ellsworth and Dodge City, and accelerated Chicago’s refrigerated meatpacking boom. As a result, McCoy’s enterprise transformed the development of the cattle industry from regional Texas herding into a nationwide commercial boom.",
             "model_tiers": {
               "tier_2m": {
@@ -8370,7 +8393,8 @@ export default {
                 "text": "First, Joseph McCoy was important for the development of the cattle industry because his creation of Abilene in 1867 solved the Texas fever quarantine deadlock blocking southern cattle from northern railroads. By building stockyards for 3,000 head, loading chutes, and the Drovers Hotel on the Kansas Pacific Railroad west of settled Kansas farms—and sending agents south to map the Chisholm Trail—McCoy gave Texas ranchers a safe, reliable railhead. Over 1.5 million cattle passed through Abilene by 1872. Therefore, McCoy was pivotal for the development of the cattle industry because Abilene bypassed quarantine barriers and opened lucrative northern rail markets to Texas cattlemen.<br><br>Second, McCoy was also important because Abilene proved the immense profitability of rail-shipped western beef, transforming ranching into a major capitalist industry. Seeing steers bought for $4 in Texas sell for $40 in Chicago drew millions of dollars in eastern and British investment (\"Beef Bonanza\"), spurred rival Kansas cow towns such as Ellsworth and Dodge City, and accelerated Chicago’s refrigerated meatpacking boom. As a result, McCoy’s enterprise transformed the development of the cattle industry from regional Texas herding into a nationwide commercial boom.",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct analytical paragraphs."
               }
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -8469,8 +8493,12 @@ export default {
         "hinge_guidance": "Guide pupils to synthesise both: railroads, Chicago demand, and cleared Plains grass created the economic opportunity, while McCoy (Abilene railhead), Goodnight (western army/reservation trail), and Iliff (open-range breeding) unlocked the specific bottlenecks.",
         "misconceptions": [
           {
-            "misconception": "Confusing Joseph McCoy, Charles Goodnight, and John Iliff.",
-            "correction": "Memory hook: Goodnight = 1866 Goodnight-Loving Trail west to Fort Sumner + Chuckwagon; McCoy = 1867 Abilene railhead on Kansas Pacific + Chisholm Trail; Iliff = Colorado open-range ranching + Hereford crossbreeding."
+            "misconception": "Treating Long Drives as static instead of showing how Goodnight, McCoy, and Iliff shifted ranching north onto the Plains.",
+            "correction": "Keep Q2 narrative strictly third-person causal sequence; include cowboy horse teams, quarantine lines, and the 1867 Abilene (~1.5 million cattle) pivot."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use the 3-tab Cattle Pioneers Dossier so pupils anchor one distinct geographical achievement per individual before tackling the 8-mark narrative.",
@@ -9740,7 +9768,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the growth of cow towns such as Abilene in the years 1867–72. [4 marks]",
             "prompt": "State one consequence (seasonal cowboy gun violence -> municipal gun-control ordinances & hiring Smith/Hickok, OR 1872 voter ban pushing drives west to Dodge City) -> add specific detail -> explain.",
-            "examiner_tip": "Anchor your answer in specific Abilene evidence: 1870 gun-control ordinances, Marshal Thomas Smith, or Wild Bill Hickok (1871) leading to the 1872 cattle-drive ban.",
+            "examiner_tip": "Anchor your answer in specific Abilene evidence: 1870 gun-control ordinances, Marshal Thomas Smith, or Wild Bill Hickok (1871) leading to the 1872 cattle-drive ban. Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the growth of cow towns such as Abilene between 1867 and 1872 was acute seasonal saloon violence that forced town councils to pioneer strict gun-control ordinances. Every autumn thousands of armed, newly paid Texas cowboys flooded Abilene’s saloons, prompting Mayor Joseph McCoy to ban carrying firearms inside town limits and hire marshals Thomas \"Bear River\" Smith (1870) and Wild Bill Hickok (1871). Ultimately, Hickok’s fatal saloon shootout convinced taxpaying residents and surrounding homesteaders to ban Texas cattle drives from Abilene altogether in 1872.",
             "model_tiers": {
               "tier_1m": {
@@ -9765,7 +9793,8 @@ export default {
                 "text": "One consequence of the growth of cow towns such as Abilene between 1867 and 1872 was acute seasonal saloon violence that forced town councils to pioneer strict gun-control ordinances. Every autumn thousands of armed, newly paid Texas cowboys flooded Abilene’s saloons, prompting Mayor Joseph McCoy to ban carrying firearms inside town limits and hire marshals Thomas \"Bear River\" Smith (1870) and Wild Bill Hickok (1871). Ultimately, Hickok’s fatal saloon shootout convinced taxpaying residents and surrounding homesteaders to ban Texas cattle drives from Abilene altogether in 1872.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Crisp cause -> policing response -> 1872 outcome."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "4 marks",
@@ -9774,7 +9803,7 @@ export default {
             "inWorkbook": true,
             "question": "1(b). Explain one consequence of increases in federal government influence on law and order in the West by 1876. [4 marks]",
             "prompt": "State one consequence (closing outlaw sanctuaries in unorganised territories like Indian Territory) -> cite Judge Parker at Fort Smith & 200 US Deputy Marshals including Bass Reeves (1875) -> explain impact.",
-            "examiner_tip": "Judge Isaac Parker + US Deputy Marshal Bass Reeves (3,000+ arrests across Indian Territory from 1875) is gold-standard evidence for \"increases in federal government influence\"!",
+            "examiner_tip": "Judge Isaac Parker + US Deputy Marshal Bass Reeves (3,000+ arrests across Indian Territory from 1875) is gold-standard evidence for \"increases in federal government influence\"! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of increases in federal government influence by 1876 was the closing of vast outlaw sanctuaries inside unorganised territories where local state sheriffs held no jurisdiction. From 1875, Federal Judge Isaac Parker at Fort Smith commissioned 200 US Deputy Marshals—including formerly enslaved officer Bass Reeves, who spoke five Indigenous languages—to execute federal warrants across Indian Territory. Consequently, over 3,000 fugitives were arrested and brought before federal courts rather than escaping justice across state borders.",
             "model_tiers": {
               "tier_1m": {
@@ -9799,7 +9828,8 @@ export default {
                 "text": "One consequence of increases in federal government influence by 1876 was the closing of vast outlaw sanctuaries inside unorganised territories where local state sheriffs held no jurisdiction. From 1875, Federal Judge Isaac Parker at Fort Smith commissioned 200 US Deputy Marshals—including formerly enslaved officer Bass Reeves, who spoke five Indigenous languages—to execute federal warrants across Indian Territory. Consequently, over 3,000 fugitives were arrested and brought before federal courts rather than escaping justice across state borders.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Directly addresses the specification phrase with rich historical precision."
               }
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -9898,8 +9928,12 @@ export default {
         "hinge_guidance": "Celebrity gunfighters attracted young Texas challengers eager to test their reputation, drank/gambled in partisan saloons, and relied on lethal force (as when Hickok killed his own deputy), whereas Smith enforced weapon checkpoints impartially and Bass Reeves used disguises, languages, and federal warrants.",
         "misconceptions": [
           {
-            "misconception": "Thinking Wild West cow towns allowed unrestricted gun-carrying down Main Street.",
-            "correction": "Abilene (1870), Wichita, Dodge City (\"Dead Line\"), and later Tombstone (1881) all enacted strict municipal gun-control ordinances—in fact, enforcing Tombstone’s gun ban triggered the OK Corral shootout!"
+            "misconception": "Describing Wyatt Earp or Billy the Kid stories in Q1 instead of evaluating federal law-enforcement consequences.",
+            "correction": "Tie cow towns (Abilene gun bans), Dodge City, and Judge Isaac Parker’s court directly to how federal authority grew across the West."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use the 4-tab Law-Officer Comparison Deck so pupils compare Smith, Hickok, Pinkertons, and Bass Reeves side-by-side on one screen.",
@@ -11146,7 +11180,7 @@ export default {
               "Fetterman’s Trap (December 1866)"
             ],
             "prompt": "Write 3 causally linked chronological paragraphs: (1) 1862–66 Montana gold rush -> Bozeman Trail breaching 1851 treaty & US building Forts Phil Kearny/C.F. Smith during talks -> Red Cloud walks out, (2) Coordinated multi-nation winter siege & Crazy Horse’s decoy ambush in Fetterman’s Trap (81 killed, Dec 1866), and (3) Stalemate + alternative railroad route -> Second Fort Laramie Treaty (1868) abandoning forts & creating Great Sioux Reservation.",
-            "examiner_tip": "Go beyond the stimulus at BOTH ends: explain WHY Bozeman’s trail breached the 1851 treaty and finish with the specific terms of the 1868 Second Fort Laramie Treaty (and Sitting Bull refusing to sign)!",
+            "examiner_tip": "Go beyond the stimulus at BOTH ends: explain WHY Bozeman’s trail breached the 1851 treaty and finish with the specific terms of the 1868 Second Fort Laramie Treaty (and Sitting Bull refusing to sign)! Write third-person analytical links (never a first-person diary entry); Paper 2 carries 0 SPaG marks. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap Q2 at 5/8 (Level 2).",
             "model": "Red Cloud’s War broke out in 1866 because gold discoveries in Montana led white prospectors and the US Army to violate Lakota hunting grounds guaranteed under the 1851 Fort Laramie Treaty. After John Bozeman blazed the Bozeman Trail north from Fort Laramie across Powder River buffalo country in 1863, Washington opened talks with Oglala leader Red Cloud in summer 1866 yet simultaneously marched troops in to build Forts Phil Kearny, C. F. Smith, and Reno without consent—prompting Red Cloud to storm out and unite 3,000 Lakota, Cheyenne, and Arapaho warriors.<br><br>Instead of fighting pitched battles against fort cannon, Red Cloud sustained a disciplined siege through winter that trapped garrisons indoors and culminated in Fetterman’s Trap on 21 December 1866. Exploiting arrogant Captain William Fetterman’s boast that eighty men could ride through the Sioux Nation, young Oglala decoy leader Crazy Horse lured Fetterman’s eighty-one-man wood-cutting relief column over Lodge Trail Ridge into a waiting ambush that wiped out every soldier.<br><br>Consequently, Fetterman’s disaster shocked Washington into abandoning military conquest once transcontinental rail tracks offered an alternative western route to Montana. Under the second Fort Laramie Treaty of 1868, the US Army evacuated and burned its Bozeman Trail forts and recognised the Great Sioux Reservation—including sacred Pahá Sápa (the Black Hills)—for exclusive Sioux use, though Sitting Bull and Crazy Horse refused to sign reservation clauses.",
             "model_tiers": {
               "tier_2m": {
@@ -11173,7 +11207,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Beginning (Bozeman Breach) -> Middle (Fetterman Ambush) -> Outcome (1868 Treaty) • 8m",
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (Max 5/8 if <3 Aspects; 0 SPaG)",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "Red Cloud’s War erupted in 1866 because Montana gold discoveries led prospectors and the US Army...",
@@ -11199,7 +11233,8 @@ export default {
                 "Great Sioux Reservation",
                 "Sitting Bull Refused"
               ]
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -11208,7 +11243,7 @@ export default {
             "inWorkbook": false,
             "question": "3. Explain the importance of the Sand Creek Massacre (1864) for relations between the US government and Indigenous peoples of the Plains. [8 marks]",
             "prompt": "Write two PEEL paragraphs: (1) Destroying Cheyenne/Arapaho faith in peaceful negotiation (Black Kettle’s truce flags ignored -> Dog Soldiers retaliated across Colorado/Plains), and (2) Shocking eastern Congressional opinion into inquiries, the 1867–68 Peace Commission, and Grant’s 1869 Peace Policy.",
-            "examiner_tip": "Show BOTH sides of Sand Creek’s impact on relations: hardened Indigenous armed resistance on the Plains AND federal shift toward Peace Commissions in Washington.",
+            "examiner_tip": "Show BOTH sides of Sand Creek’s impact on relations: hardened Indigenous armed resistance on the Plains AND federal shift toward Peace Commissions in Washington. June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the Sand Creek Massacre of 29 November 1864 was important for relations between the US government and Indigenous peoples of the Plains because it shattered trust in peaceful negotiation and ignited widespread retaliatory warfare. Even though Cheyenne chief Black Kettle had camped at Big Sandy Creek under promised army protection flying a US flag and white truce flag, Colonel John Chivington’s Colorado militia slaughtered over 150 mostly women, children, and elders. Survivors fled to Dog Soldier warrior camps with proof that peace treaties offered zero safety, triggering fierce raids across Colorado stage trails. Consequently, the Sand Creek Massacre shattered diplomatic trust and poisoned relations between the US government and Plains nations, plunging the frontier into retaliatory warfare.<br><br>Second, the atrocity was also important because eyewitness testimony—such as Captain Silas Soule’s refusal to fire—horrified Congress and reshaped federal policy toward reservations. Official inquiries condemned Chivington’s massacre as a national disgrace and convinced lawmakers that frontier volunteer militias were provoking costly wars, leading Washington to establish the 1867–68 Indian Peace Commission, sign the Medicine Lodge and second Fort Laramie treaties, and launch President Grant’s 1869 Peace Policy. Thus, congressional outrage over Sand Creek temporarily redirected relations between the US government and Indigenous peoples away from militia violence towards negotiated reservation treaties.",
             "model_tiers": {
               "tier_2m": {
@@ -11232,7 +11267,8 @@ export default {
                 "text": "First, the Sand Creek Massacre of 29 November 1864 was important for relations between the US government and Indigenous peoples of the Plains because it shattered trust in peaceful negotiation and ignited widespread retaliatory warfare. Even though Cheyenne chief Black Kettle had camped at Big Sandy Creek under promised army protection flying a US flag and white truce flag, Colonel John Chivington’s Colorado militia slaughtered over 150 mostly women, children, and elders. Survivors fled to Dog Soldier warrior camps with proof that peace treaties offered zero safety, triggering fierce raids across Colorado stage trails. Consequently, the Sand Creek Massacre shattered diplomatic trust and poisoned relations between the US government and Plains nations, plunging the frontier into retaliatory warfare.<br><br>Second, the atrocity was also important because eyewitness testimony—such as Captain Silas Soule’s refusal to fire—horrified Congress and reshaped federal policy toward reservations. Official inquiries condemned Chivington’s massacre as a national disgrace and convinced lawmakers that frontier volunteer militias were provoking costly wars, leading Washington to establish the 1867–68 Indian Peace Commission, sign the Medicine Lodge and second Fort Laramie treaties, and launch President Grant’s 1869 Peace Policy. Thus, congressional outrage over Sand Creek temporarily redirected relations between the US government and Indigenous peoples away from militia violence towards negotiated reservation treaties.",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Strong dual-impact analysis."
               }
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -11331,8 +11367,12 @@ export default {
         "hinge_guidance": "In 1868 Washington conceded the Bozeman forts mainly because railroads gave miners an easier route to Montana and Congress wanted cheaper peace; once Custer confirmed gold inside the Black Hills during the 1873–74 economic slump, Washington chose gold profits over enforcing its own 1868 treaty.",
         "misconceptions": [
           {
-            "misconception": "Confusing the First Fort Laramie Treaty (1851) with the Second Fort Laramie Treaty (1868).",
-            "correction": "1851 = allowed Oregon Trail safe passage + forts + mapped territories + $50k annuities; 1868 = ended Red Cloud’s War, CLOSED Bozeman Trail forts, and created the Great Sioux Reservation in western South Dakota."
+            "misconception": "Conflating the 1864 Sand Creek Massacre (Colorado Cheyenne/Arapaho under Black Kettle) with the 1890 Wounded Knee Massacre (Dakota Lakota).",
+            "correction": "Keep 1862–68 Plains Wars distinct from 1876 Little Bighorn and 1890 Wounded Knee; always address 3+ aspects in Q2 narratives to pass 5/8."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Anchor the chronological trio visually: 1862 Minnesota (Little Crow) -> 1864 Colorado (Sand Creek) -> 1866–68 Wyoming/Montana (Red Cloud -> 1868 Treaty).",
@@ -11724,8 +11764,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called **Boomers** pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced in to stake 160-acre claims. Clashing with illegal \"Sooners\" who had sneaked across the line early.",
             "<span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the **Cherokee Outlet**. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed. Marking the official closure of the \"Indian Frontier\"."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced in to stake 160-acre claims. Clashing with illegal \"Sooners\" who had sneaked across the line early.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the Cherokee Outlet. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed. Marking the official closure of the \"Indian Frontier\".</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced in to stake 160-acre claims. Clashing with illegal \"Sooners\" who had sneaked across the line early.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the Cherokee Outlet. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed. Marking the official closure of the \"Indian Frontier\".</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced to stake 160-acre claims. Many clashed with illegal \"Sooners\" who had sneaked across the line early.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the Cherokee Outlet. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed, marking the official closure of the \"Indian Frontier\".</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced to stake 160-acre claims. Many clashed with illegal \"Sooners\" who had sneaked across the line early.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the Cherokee Outlet. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed, marking the official closure of the \"Indian Frontier\".</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Interactive Settlement Finale",
@@ -11934,7 +11974,7 @@ export default {
             }
           ],
           "model_sentence": "Following <strong>1890</strong> Census closure of the frontier, 100,000 settlers—clashing over early <strong>Sooners</strong>—raced across eight million acres of the <strong>Cherokee Outlet</strong> in the <strong>Oklahoma Land Rush of 1893</strong>.",
-          "prose_hash": "111f5913fb"
+          "prose_hash": "095fa77c30"
         }
       ],
       "causal_domino_spine": {
@@ -12008,7 +12048,7 @@ export default {
             "connective": "Squeezing smallholders and cattle barons onto closing range also ignited bitter gunfights in NM, AZ, and WY...",
             "exam_link": "Q3 Importance: Marks the symbolic and geographical end of Indigenous territorial independence.",
             "question": "How did Oklahoma land runs mark the closure of the Indian Frontier?",
-            "prose_hash": "111f5913fb"
+            "prose_hash": "095fa77c30"
           }
         ]
       },
@@ -12520,7 +12560,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Exoduster movement (1879). [4 marks]",
             "prompt": "State one consequence (permanent Black towns like Nicodemus & 43,000 Black residents in Kansas by 1880 OR severe poverty/\"Kansas Fever\" forcing Governor St. John’s relief & slowing migration by 1880) -> add specific detail -> explain.",
-            "examiner_tip": "Name Benjamin \"Pap\" Singleton, Nicodemus, or the ~40,000 migrants in 1879 to secure full AO1 marks!",
+            "examiner_tip": "Name Benjamin \"Pap\" Singleton, Nicodemus, or the ~40,000 migrants in 1879 to secure full AO1 marks! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the Exoduster movement of 1879 was the establishment of permanent, self-governing Black farming communities in Kansas despite acute initial hardship. Inspired by Benjamin \"Pap\" Singleton’s settlement at Nicodemus and fleeing Southern KKK terror and sharecropping debt, over 40,000 African Americans migrated west, lifting Kansas’s Black population to over 43,000 by 1880. Although many arrived penniless on dry uplands requiring emergency aid from Governor St. John’s Freedmen’s Relief Association, resilient families proved up independent farms and towns free from Southern plantation control.",
             "model_tiers": {
               "tier_1m": {
@@ -12545,7 +12585,8 @@ export default {
                 "text": "One consequence of the Exoduster movement of 1879 was the establishment of permanent, self-governing Black farming communities in Kansas despite acute initial hardship. Inspired by Benjamin \"Pap\" Singleton’s settlement at Nicodemus and fleeing Southern KKK terror and sharecropping debt, over 40,000 African Americans migrated west, lifting Kansas’s Black population to over 43,000 by 1880. Although many arrived penniless on dry uplands requiring emergency aid from Governor St. John’s Freedmen’s Relief Association, resilient families proved up independent farms and towns free from Southern plantation control.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Substantiated and balanced explanation."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -12555,7 +12596,7 @@ export default {
             "workbook_badge": "Printed Workbook Recto Task",
             "question": "3. Explain the importance of the winter of 1886–87 for the cattle industry. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs showing WHY the winter of 1886–87 mattered for the cattle industry: (1) Bankrupting overstocked open-range cattle barons & ending the open range, and (2) Transforming ranching methods (smaller barbed-wire pastures, Herefords/Angus, windmills, winter hay) and cowboys’ daily work.",
-            "examiner_tip": "Link -55°C blizzards (\"Great Die-Up\") directly to BOTH financial collapse of the open range AND the new closed-range scientific ranching model that replaced it!",
+            "examiner_tip": "Link -55°C blizzards (\"Great Die-Up\") directly to BOTH financial collapse of the open range AND the new closed-range scientific ranching model that replaced it! June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the freezing winter of 1886–87 was important for the cattle industry because it bankrupted speculative cattle barons and brought the era of the unfenced open range to a sudden end. Following years of reckless overstocking between 1880 and 1885 and a scorching 1886 summer drought, blizzards down to -55°C (\"the Great Die-Up\") killed between 15% and 50% of northern herds as starving steers froze against drift fences. Eastern and British investors pulled their capital out overnight, proving that leaving huge Longhorn herds unshielded on public grassland was financially unsustainable. Therefore, the winter of 1886–87 marked a decisive turning point for the cattle industry by destroying speculative open-range investment.<br><br>Second, the 1886–87 disaster was also important because it forced surviving ranchers to adopt smaller, fenced scientific ranching—permanently changing cowboys’ work. Instead of relying on massive open-range roundups, ranchers enclosed private pastures with barbed wire, pumped reliable water with all-metal windmills, grew summer hay to feed cattle indoors through winter, and selectively bred fewer, higher-value Hereford and Aberdeen Angus stock. Consequently, the 1886–87 disaster permanently reshaped the cattle industry around enclosed, fenced ranching and turned trail-driving cowboys into salaried ranch hands.",
             "model_tiers": {
               "tier_2m": {
@@ -12607,7 +12648,8 @@ export default {
                 "Hereford & Aberdeen Angus",
                 "Fence-Mending Ranch Hands"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -12706,8 +12748,12 @@ export default {
         "hinge_guidance": "Overstocking (1880–85), falling beef prices, President Cleveland’s 1885 fence-removal order, and 1886 drought had already weakened open-range ranches; the -55°C winter of 1886–87 delivered the sudden knockout blow.",
         "misconceptions": [
           {
-            "misconception": "Confusing \"Boomers\" with \"Sooners\" in the Oklahoma Land Runs.",
-            "correction": "\"Boomers\" were white campaigners who lobbied Congress legally in the 1880s to open unassigned Indian Territory land; \"Sooners\" were rule-breakers who sneaked across the line TOO SOON before the noon cannon!"
+            "misconception": "Over-focusing on southern Reconstruction politics or confusing the Great Die-Up (1886–87) with earlier trail drives.",
+            "correction": "Explain 1879 Exoduster migration (Pap Singleton, ~40,000 migrants) and 1886–87 open-range collapse concisely without wandering into post-Civil War southern constitutional history."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use the Before/After 1886–87 Slider and 3-tab Settlement Finale Deck to chunk farm tech, ranching shift, Exodusters, and Oklahoma cleanly.",
@@ -12824,8 +12870,8 @@ export default {
             "img": "/images/american_west/l09_p2_russell_smoking_cattle_1912.jpg",
             "mode": "caviglioli_svg",
             "stat": "15%–50% Herds Killed",
-            "html": "<strong>Changes in the cattle industry (incl. winter of 1886–87)</strong> saw overstocking and -55°C blizzards bankrupt barons and force <strong>the end of the open range</strong>.",
-            "spoken": "Changes in the cattle industry including the winter of 1886 to 1887 saw overstocking and minus fifty-five degree blizzards bankrupt barons and force the end of the open range.",
+            "html": "After overstocking (1880–85) and the 1886 summer drought, the <strong>-55°C winter of 1886–87</strong> wiped out <strong>15–50%</strong> of northern herds by spring <strong>1887</strong>, reshaping the cattle industry and ending the open range.",
+            "spoken": "Overstocking and the Great Die-Up of 1886 to 1887. After overstocking and the 1886 summer drought, the minus 55 degree winter of 1886 to 1887 wiped out 15 to 50 per cent of northern cattle by spring 1887, ending the open range.",
             "svgConfig": {
               "type": "flow",
               "kicker": "1886–87 • THE GREAT CATTLE DIE-UP",
@@ -13895,7 +13941,7 @@ export default {
             "inWorkbook": false,
             "question": "1(a). Explain one consequence of the gunfight at the OK Corral (1881). [4 marks]",
             "prompt": "State one consequence (escalating revenge killings & Wyatt Earp’s illegal vendetta ride discrediting the Earps as lawmen) -> add Oct 1881–82 Tombstone detail -> explain.",
-            "examiner_tip": "Focus on what happened AFTER 26 October 1881: Virgil maimed, Morgan murdered, and Wyatt crossing the line from deputy marshal into fugitive vigilante!",
+            "examiner_tip": "Focus on what happened AFTER 26 October 1881: Virgil maimed, Morgan murdered, and Wyatt crossing the line from deputy marshal into fugitive vigilante! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the gunfight at the OK Corral on 26 October 1881 was a spiral of revenge killings that destroyed the Earps’ credibility as impartial lawmen in Tombstone. Although Judge Spicer cleared Virgil, Wyatt, and Morgan Earp over shooting Billy Clanton and the McLaury brothers while enforcing Tombstone’s gun ban, Cowboy allies retaliated by maiming Virgil in December 1881 and assassinating Morgan in March 1882. Consequently, Wyatt Earp abandoned court trials altogether on an illegal vendetta ride shooting suspects dead, forcing the Earps to flee Arizona under murder warrants.",
             "model_tiers": {
               "tier_1m": {
@@ -13919,7 +13965,8 @@ export default {
                 "text": "One consequence of the gunfight at the OK Corral on 26 October 1881 was a spiral of revenge killings that destroyed the Earps’ credibility as impartial lawmen in Tombstone. Although Judge Spicer cleared Virgil, Wyatt, and Morgan Earp over shooting Billy Clanton and the McLaury brothers while enforcing Tombstone’s gun ban, Cowboy allies retaliated by maiming Virgil in December 1881 and assassinating Morgan in March 1882. Consequently, Wyatt Earp abandoned court trials altogether on an illegal vendetta ride shooting suspects dead, forcing the Earps to flee Arizona under murder warrants.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Crisp analytical consequence."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -13933,7 +13980,7 @@ export default {
               "The siege at the TA Ranch (April 1892)"
             ],
             "prompt": "Write 3 causally linked chronological paragraphs: (1) Post-1887 WSGA grievances, jury acquittals, 1889 lynching of Ella Watson & Jim Averell, and small ranchers’ rival 1892 roundup, (2) Secret Union Pacific invasion by 50 Invaders/22 Texas gunmen (70-name list) delayed all day by Nate Champion’s stand at KC Ranch, and (3) Sheriff Red Angus’s 300-man siege at TA Ranch -> US Cavalry rescue -> Cheyenne trial collapse yet end of baron power.",
-            "examiner_tip": "Nate Champion’s stand at KC Ranch (9 April 1892) is the essential causal bridge explaining WHY the Invaders got trapped at TA Ranch—make sure you link it explicitly!",
+            "examiner_tip": "Nate Champion’s stand at KC Ranch (9 April 1892) is the essential causal bridge explaining WHY the Invaders got trapped at TA Ranch—make sure you link it explicitly! Write third-person analytical links (never a first-person diary entry); Paper 2 carries 0 SPaG marks. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap Q2 at 5/8 (Level 2).",
             "model": "The Johnson County War grew out of bitter post-1887 range conflict in Wyoming as wealthy cattle barons of the Wyoming Stock Growers Association (WSGA) sought to crush small ranchers and homesteaders. Reeling from the 1886–87 winter die-up while local juries refused to convict smallholders accused of rustling, cattlemen lynched Sweetwater homesteaders Ella \"Cattle Kate\" Watson and Jim Averell without trial in July 1889 to seize their watered land. Instead of intimidating Buffalo’s small ranchers, this murder spurred them to form a rival association and announce an early spring 1892 roundup—prompting WSGA barons to raise $100,000 and hire twenty-two Texas gunmen armed with a seventy-name death list.<br><br>In April 1892, fifty WSGA \"Invaders\" rode north on a secret Union Pacific train cutting telegraph wires toward Buffalo, yet their surprise collapsed at the KC Ranch on 9 April. Stopping to surround small rancher Nate Champion and Nick Ray, the entire fifty-man force was pinned down all day while Champion wrote his famous pocket diary until the cabin was burned and he was shot dead—giving a passing rider crucial hours to gallop ahead and alert Buffalo.<br><br>Consequently, Sheriff Red Angus rapidly mobilised a 300-man citizen posse that trapped and besieged the outnumbered Invaders inside the TA Ranch. Saved from certain destruction only when Wyoming’s pro-WSGA senators persuaded President Harrison to send in the US Cavalry, the cattle barons used legal delays in Cheyenne to bankrupt Johnson County and walk free without conviction, yet nationwide outrage over Watson and Champion ended WSGA political dominance forever.",
             "model_tiers": {
               "tier_2m": {
@@ -13960,7 +14007,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Beginning (1889–92 Feud) -> Middle (KC Ranch Delay) -> Outcome (TA Siege & Trial) • 8m",
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (Max 5/8 if <3 Aspects; 0 SPaG)",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "The Johnson County War escalated after 1887 as WSGA cattle barons clashed with smallholders...",
@@ -13986,7 +14033,8 @@ export default {
                 "TA Ranch & US Cavalry",
                 "Cheyenne Trial Collapse"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -14085,8 +14133,12 @@ export default {
         "hinge_guidance": "Short-term legal victory (Cheyenne venue + bankrupting Johnson County bought freedom), but decisive long-term economic and political defeat (small ranchers gained equal roundup rights and cattle-baron vigilantism was permanently discredited).",
         "misconceptions": [
           {
-            "misconception": "Treating Wyatt Earp and Billy the Kid as simple Hollywood \"good sheriff vs bad outlaw\" archetypes.",
-            "correction": "GCSE examiners reward nuance: Billy fought a corrupt Murphy-Dolan sheriff ring, while Wyatt Earp’s partisan gunfight and 1882 vendetta ride saw a lawman commit extralegal killings."
+            "misconception": "Writing Q2 Johnson County War (1892) narratives as Western cowboy stories without causal links back to big-rancher vs smallholder tension.",
+            "correction": "Write third-person causal links (Barons’ Association -> Nate Champion at KC Ranch -> 50 Invaders trapped -> federal troops ending vigilantism)."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Anchor the 5-link Johnson County chain visually: 1. Ella Watson Lynched (1889) -> 2. Rival 1892 Roundup -> 3. Nate Champion Delays Invaders at KC Ranch -> 4. Red Angus Besieges TA Ranch (Cavalry Saves) -> 5. Cheyenne Trial Dropped.",
@@ -14552,8 +14604,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Fleeing Standing Rock in terror after Sitting Bull’s killing. Survivors joined sick Miniconjou chief **Spotted Elk** (called **Big Foot** by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection. On 28 December, Custer’s old **7th Cavalry** under Colonel James Forsyth intercepted the exhausted band of 350 men, women, and children under a white truce flag. Troops marched them to Čhaŋkpé Ópi (Wounded Knee Creek) and positioned four rapid-fire Hotchkiss cannon on surrounding hills.",
             "<span class=\"para-ref\">[5.2]</span> At dawn on 29 December during the Wounded Knee Massacre (1890), troops began disarming the camp. When deaf Lakota man **Black Coyote** held aloft a rifle he had paid heavily for, it discharged accidentally. Soldiers opened point-blank rifle and **Hotchkiss shellfire** into the tipis and down snowy ravines. Troops ended up slaughtering around **250 to 300 Lakota**—half of them women and infants—and ending armed Plains resistance forever."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fleeing Standing Rock in terror after Sitting Bull’s killing. Survivors joined sick Miniconjou chief **Spotted Elk** (called **Big Foot** by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection. On 28 December, Custer’s old **7th Cavalry** under Colonel James Forsyth intercepted the exhausted band of 350 men, women, and children under a white truce flag. Troops marched them to Čhaŋkpé Ópi (Wounded Knee Creek) and positioned four rapid-fire Hotchkiss cannon on surrounding hills.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At dawn on 29 December during the Wounded Knee Massacre (1890), troops began disarming the camp. When deaf Lakota man Black Coyote held aloft a rifle he had paid heavily for, it discharged accidentally. Soldiers opened point-blank rifle and Hotchkiss shellfire into the tipis and down snowy ravines. Troops ended up slaughtering around **250 to 300 Lakota**—half of them women and infants—and ending armed Plains resistance forever.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fleeing Standing Rock in terror after Sitting Bull’s killing. Survivors joined sick Miniconjou chief **Spotted Elk** (called **Big Foot** by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection. On 28 December, Custer’s old **7th Cavalry** under Colonel James Forsyth intercepted the exhausted band of 350 men, women, and children under a white truce flag. Troops marched them to Čhaŋkpé Ópi (Wounded Knee Creek) and positioned four rapid-fire Hotchkiss cannon on surrounding hills.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At dawn on 29 December during the Wounded Knee Massacre (1890), troops began disarming the camp. When deaf Lakota man Black Coyote held aloft a rifle he had paid heavily for, it discharged accidentally. Soldiers opened point-blank rifle and Hotchkiss shellfire into the tipis and down snowy ravines. Troops ended up slaughtering around **250 to 300 Lakota**—half of them women and infants—and ending armed Plains resistance forever.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Terrified bands fled Standing Rock after Sitting Bull’s killing. Survivors joined sick Miniconjou chief **Spotted Elk** (called **Big Foot** by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection. On 28 December, Custer’s old **7th Cavalry** under Colonel James Forsyth intercepted the exhausted band of 350 men, women, and children under a white truce flag. Troops marched them to Čhaŋkpé Ópi (Wounded Knee Creek) and positioned four rapid-fire Hotchkiss cannon on surrounding hills.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At dawn on 29 December during the Wounded Knee Massacre (1890), troops began disarming the camp. When deaf Lakota man Black Coyote held aloft a rifle he had paid heavily for, it discharged accidentally. Soldiers opened point-blank rifle and Hotchkiss shellfire into the tipis and down snowy ravines. Troops ended up slaughtering around **250 to 300 Lakota**—half of them women and infants—and ending armed Plains resistance forever.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Terrified bands fled Standing Rock after Sitting Bull’s killing. Survivors joined sick Miniconjou chief **Spotted Elk** (called **Big Foot** by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection. On 28 December, Custer’s old **7th Cavalry** under Colonel James Forsyth intercepted the exhausted band of 350 men, women, and children under a white truce flag. Troops marched them to Čhaŋkpé Ópi (Wounded Knee Creek) and positioned four rapid-fire Hotchkiss cannon on surrounding hills.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At dawn on 29 December during the Wounded Knee Massacre (1890), troops began disarming the camp. When deaf Lakota man Black Coyote held aloft a rifle he had paid heavily for, it discharged accidentally. Soldiers opened point-blank rifle and Hotchkiss shellfire into the tipis and down snowy ravines. Troops ended up slaughtering around **250 to 300 Lakota**—half of them women and infants—and ending armed Plains resistance forever.</p>",
           "image": "/images/american_west/l11_p3_wounded_knee_site_church.jpg",
           "image_alt": "Library of Congress photograph showing the Wounded Knee Massacre hillside sign and Sacred Heart church overlooking the mass grave site in South Dakota",
           "caption": "The hilltop church and mass-grave site overlooking Čhaŋkpé Ópi / Wounded Knee, South Dakota (photographed by John Vachon, Library of Congress, fsa.8c18227), where frozen victims of 29 December 1890 were buried together."
@@ -14688,7 +14740,7 @@ export default {
             }
           ],
           "model_sentence": "Surrounding <strong>Spotted Elk</strong>’s camp at <strong>Čhaŋkpé Ópi</strong> (<strong>Wounded Knee</strong>), the 7th Cavalry opened rifle and <strong>Hotchkiss cannon</strong> fire, killing <strong>250 to 300 Lakota</strong>.",
-          "prose_hash": "e1a23c1140"
+          "prose_hash": "03d8ad5afb"
         }
       ],
       "causal_domino_spine": {
@@ -14762,7 +14814,7 @@ export default {
             "connective": "Alongside military force, buffalo extermination, boarding schools, and the 1887 Dawes Act assaulted Indigenous culture itself...",
             "exam_link": "Q1 Consequence: Ended Plains armed resistance and cemented complete reservation control.",
             "question": "What happened at Wounded Knee on 29 December 1890?",
-            "prose_hash": "e1a23c1140"
+            "prose_hash": "03d8ad5afb"
           }
         ]
       },
@@ -15274,14 +15326,14 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Wounded Knee Massacre (1890). [4 marks]",
             "prompt": "State one consequence (permanent end of armed Indigenous resistance on the Plains & complete reservation confinement, OR white public/official vindication awarding 20 Medals of Honour) -> add 29 Dec 1890 detail -> explain.",
-            "examiner_tip": "Cite Spotted Elk (Big Foot), the 7th Cavalry’s Hotchkiss cannon killing ~250–300 Lakota, and link directly to ending the Ghost Dance and armed Plains resistance!",
+            "examiner_tip": "Cite Spotted Elk (Big Foot), the 7th Cavalry’s Hotchkiss cannon killing ~250–300 Lakota, and link directly to ending the Ghost Dance and armed Plains resistance! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of the Wounded Knee Massacre on 29 December 1890 was the permanent end of both the Ghost Dance movement and armed Indigenous resistance across the Great Plains. After the 7th Cavalry used rifles and rapid-fire Hotchkiss cannon to slaughter 250 to 300 men, women, and infants of Spotted Elk’s band at Čhaŋkpé Ópi, surviving Lakota bands abandoned Ghost Dancing in despair and submitted to Pine Ridge agency control. Meanwhile, Washington’s award of twenty Medals of Honour to troopers confirmed that white public opinion viewed the frontier military conquest as complete.",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Simple Statement",
                 "score": "1 / 4 Marks",
                 "level": "Level 1",
-                "text": "One consequence of the Wounded Knee Massacre in 1890 was that it ended Native American fighting on the Plains forever.",
+                "text": "One consequence of the Wounded Knee Massacre in 1890 was that it ended Indigenous fighting on the Plains forever.",
                 "verdict": "AO1 (1 mark) • AO2 (0 marks). Valid general point needing specific 29 Dec 1890 detail."
               },
               "tier_2m": {
@@ -15299,7 +15351,8 @@ export default {
                 "text": "One consequence of the Wounded Knee Massacre on 29 December 1890 was the permanent end of both the Ghost Dance movement and armed Indigenous resistance across the Great Plains. After the 7th Cavalry used rifles and rapid-fire Hotchkiss cannon to slaughter 250 to 300 men, women, and infants of Spotted Elk’s band at Čhaŋkpé Ópi, surviving Lakota bands abandoned Ghost Dancing in despair and submitted to Pine Ridge agency control. Meanwhile, Washington’s award of twenty Medals of Honour to troopers confirmed that white public opinion viewed the frontier military conquest as complete.",
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Dignified, precise, and fully explained consequence."
               }
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -15309,7 +15362,7 @@ export default {
             "workbook_badge": "Printed Workbook Recto Task",
             "question": "3. Explain the importance of the Battle of the Little Bighorn (1876) for US government policy towards Indigenous peoples of the Plains. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs showing WHY Little Bighorn mattered for US government policy: (1) Ending Peace Policy restraint -> 2,500 extra cavalry, new forts & relentless total winter warfare, and (2) Tearing up the 1868 Fort Laramie Treaty via the 1877 \"sell or starve\" seizure of Pahá Sápa (Black Hills) & military rule over reservations.",
-            "examiner_tip": "Do NOT spend a whole paragraph re-telling Custer’s tactical mistakes during the battle! Every sentence must explain how Custer’s death CHANGED US GOVERNMENT POLICY afterward.",
+            "examiner_tip": "Do NOT spend a whole paragraph re-telling Custer’s tactical mistakes during the battle! Every sentence must explain how Custer’s death CHANGED US GOVERNMENT POLICY afterward. June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the Battle of the Little Bighorn on 25 June 1876 was important for US government policy because shock at Custer’s annihilation during America’s centenary celebrations ended eastern support for peaceful negotiation and unleashed overwhelming military force. Abandoning the restraint of Grant’s 1869 Peace Policy, Congress immediately voted funds for 2,500 extra cavalrymen, constructed two permanent forts in Yellowstone buffalo country, and backed General Nelson Miles’s relentless winter campaigns. Pursued through deep snow once their large summer camp dispersed for food, Crazy Horse and Cheyenne bands were systematically forced into surrender by spring 1877. Therefore, Little Bighorn permanently hardened US government policy towards Indigenous peoples of the Plains, replacing peace diplomacy with relentless winter military campaigns.<br><br>Second, Little Bighorn was also important because Washington used public fury to tear up the 1868 second Fort Laramie Treaty and seize Indigenous homelands permanently. Ignoring Article 12’s requirement that three-quarters of adult Sioux men approve any land sale, Congress imposed a brutal \"sell or starve\" ultimatum in 1877 that withheld agency food rations until Lakota leaders surrendered sacred Pahá Sápa (the Black Hills) and unceded Powder River hunting grounds. Reservations were placed under tight military supervision, locking surviving bands into ration dependency. As a result, the battle enabled US government policy to abandon treaty protections altogether in favour of coercive land seizures and strict military control.",
             "model_tiers": {
               "tier_2m": {
@@ -15360,7 +15413,8 @@ export default {
                 "Pahá Sápa (Black Hills) Seized",
                 "Military Control of Reservations"
               ]
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -15459,8 +15513,12 @@ export default {
         "hinge_guidance": "A nomadic hunting coalition of 8,000+ people had to disperse to feed horses and families by late summer, whereas the industrial United States used railroads, telegraphs, 2,500 extra troops, winter supplies, and \"sell or starve\" ration cuts to wage continuous year-round war.",
         "misconceptions": [
           {
-            "misconception": "Writing that the Ghost Dance was a violent war dance planning attacks on white settlers.",
-            "correction": "Paiute prophet Wovoka preached strict non-violence (\"You must not hurt anybody... You must not fight\"); US agent panic and military overreaction turned a peaceful prayer movement into tragedy."
+            "misconception": "Retelling Custer’s battle tactics at Little Bighorn instead of answering Q3 (\"importance for US government policy\") or conflating 1864 Sand Creek with 1890 Wounded Knee.",
+            "correction": "Focus Q3 on Congress’s 1877 \"sell or starve\" Black Hills seizure and military winter campaigns, keeping 1890 Wounded Knee strictly separate from 1864 Sand Creek."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Separate \"Battle Events (25 June 1876)\" clearly from \"Impact on US Policy (1876–81)\" using the 3-tab Little Bighorn Deck so pupils never confuse Q2 Narrative with Q3 Policy Importance.",
@@ -15784,8 +15842,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Native Americans\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.",
             "<span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Native Americans\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Native Americans\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Indigenous peoples\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Indigenous peoples\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Interactive Destruction-of-Way-of-Life Matrix",
@@ -16059,7 +16117,7 @@ export default {
             }
           ],
           "model_sentence": "Breaking communal reservations into <strong>160 acres</strong> per family with promised <strong>US citizenship</strong>, the <strong>Dawes Act (1887)</strong> sold off <strong>\"surplus\"</strong> land—costing nations half their 138 million acres by 1900.",
-          "prose_hash": "5501988c68"
+          "prose_hash": "ab4f459e7f"
         },
         {
           "step": 5,
@@ -16145,7 +16203,7 @@ export default {
             "connective": "By 1895 the frontier was closed, yet Indigenous voices refused to be silenced...",
             "exam_link": "Q3 Importance: Landmark shift from communal reservations to individual allotment and mass land loss.",
             "question": "What did the 1887 Dawes Act aim to achieve—and what went wrong?",
-            "prose_hash": "5501988c68"
+            "prose_hash": "ab4f459e7f"
           },
           {
             "step": 5,
@@ -16572,7 +16630,7 @@ export default {
           ],
           "answer": "US citizenship",
           "a": "US citizenship",
-          "explanation": "Reformers argued individual land ownership would turn Native Americans into taxpaying US citizens."
+          "explanation": "Reformers argued individual land ownership would turn Indigenous peoples of the Plains into taxpaying US citizens."
         },
         {
           "stage": 4,
@@ -16672,7 +16730,7 @@ export default {
             "workbook_badge": "Printed Workbook Recto Task",
             "question": "3(a). Explain the importance of the extermination of the buffalo for the ways of life of Indigenous peoples of the Plains. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs showing WHY buffalo extermination mattered for Indigenous ways of life: (1) Destroying complete economic & nomadic self-sufficiency (pemmican, tipis, robes, dung fuel -> forced onto reservation rations), and (2) Destroying social roles (warrior hunt policing, women’s hide craft) & spiritual ceremonies (Sun Dance skulls, sacred circle).",
-            "examiner_tip": "Connect KT 3.4 directly back to KT 1.1! Show how wiping out southern (1875) and northern (1883) herds destroyed BOTH material survival AND spiritual/social cohesion.",
+            "examiner_tip": "Connect KT 3.4 directly back to KT 1.1! Show how wiping out southern (1875) and northern (1883) herds destroyed BOTH material survival AND spiritual/social cohesion. June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the extermination of the southern buffalo herd by 1875 and northern herd by 1883 was important for the ways of life of Indigenous peoples of the Plains because it destroyed their entire nomadic economy and forced starving bands onto government reservations. Driven by $3 factory leather belts, Sharps rifles, and railroads—and cheered by Generals Sheridan and Sherman as destroying the \"Indians’ commissary\"—hide hunters reduced ~25 million buffalo to a few hundred. Deprived overnight of pemmican winter food, waterproof tipi covers, warm robes, and dung fuel, independent bands could no longer survive off-reservation and became dependent on corrupt agency rations. Therefore, destroying the buffalo annihilated the economic foundation of Plains ways of life and left independent nations unable to survive outside reservations.<br><br>Second, wiping out the buffalo was also important because it hollowed out traditional Plains social roles and spiritual ceremonies. Without communal summer hunts, warrior societies lost their central purpose of policing the chase and winning honour, while women lost economic status earned through tanning hides and crafting tipis. Spiritually, the absence of buffalo skulls and uncut hearts severed sacred rituals such as the Sun Dance that bound bands to Wakan Tanka, leaving reservation communities vulnerable to cultural assimilation. Consequently, the extermination of the buffalo dismantled the social and spiritual ways of life of Indigenous peoples of the Plains, leaving communities exposed to forced assimilation.",
             "model_tiers": {
               "tier_2m": {
@@ -16723,7 +16781,8 @@ export default {
                 "Sun Dance Buffalo Skulls",
                 "Wakan Tanka"
               ]
-            }
+            },
+            "spag_marks": 0
           },
           {
             "tariff": "8 marks",
@@ -16732,7 +16791,7 @@ export default {
             "inWorkbook": false,
             "question": "3(b). Explain the importance of the Dawes Act (1887) for Indigenous peoples of the Plains. [8 marks]",
             "prompt": "Write two PEEL paragraphs: (1) Breaking up communal tribal nationhood & sacred land stewardship into failed 160-acre individual allotments, and (2) Stripping ~50% of remaining Indigenous land (from 138m acres in 1887) as \"surplus\" sold to white settlers (e.g. Oklahoma Land Runs).",
-            "examiner_tip": "Remember the golden statistic: 138 million acres in 1887 halved within thirteen years via \"surplus\" sales!",
+            "examiner_tip": "Remember the golden statistic: 138 million acres in 1887 halved within thirteen years via \"surplus\" sales! June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, the Dawes Act of February 1887 was important for Indigenous peoples of the Plains because it directly attacked communal tribal nationhood by forcing families onto individual 160-acre private plots. Designed as a \"Homestead Act for Native Americans\" promising US citizenship only to those who abandoned tribal allegiance, allotment undermined band mutual aid, chiefs’ authority, and spiritual beliefs that Mother Earth could never be privately owned. Because most 160-acre reservation plots were stony, arid, and lacked machinery capital, solo farming failed and deepened family poverty. Therefore, the Dawes Act proved devastating for Indigenous peoples of the Plains by dismantling communal tribal life and trapping families in poverty on arid, unviable plots.<br><br>Second, the Dawes Act was also important because its \"surplus\" land clause triggered a massive wave of legalised dispossession across the West. Once individual 160-acre and 80-acre plots had been surveyed, Washington declared all remaining reservation territory \"surplus\" open for sale to white homesteaders and railroads—most dramatically in the 1889 and 1893 Oklahoma Land Runs. Consequently, Indigenous landholdings nationwide plunged from 138 million acres in 1887 to roughly half that total by 1900. Thus, the Dawes Act severely eroded the territorial and economic survival of Indigenous peoples of the Plains across the West.",
             "model_tiers": {
               "tier_2m": {
@@ -16756,7 +16815,8 @@ export default {
                 "text": "First, the Dawes Act of February 1887 was important for Indigenous peoples of the Plains because it directly attacked communal tribal nationhood by forcing families onto individual 160-acre private plots. Designed as a \"Homestead Act for Native Americans\" promising US citizenship only to those who abandoned tribal allegiance, allotment undermined band mutual aid, chiefs’ authority, and spiritual beliefs that Mother Earth could never be privately owned. Because most 160-acre reservation plots were stony, arid, and lacked machinery capital, solo farming failed and deepened family poverty. Therefore, the Dawes Act proved devastating for Indigenous peoples of the Plains by dismantling communal tribal life and trapping families in poverty on arid, unviable plots.<br><br>Second, the Dawes Act was also important because its \"surplus\" land clause triggered a massive wave of legalised dispossession across the West. Once individual 160-acre and 80-acre plots had been surveyed, Washington declared all remaining reservation territory \"surplus\" open for sale to white homesteaders and railroads—most dramatically in the 1889 and 1893 Oklahoma Land Runs. Consequently, Indigenous landholdings nationwide plunged from 138 million acres in 1887 to roughly half that total by 1900. Thus, the Dawes Act severely eroded the territorial and economic survival of Indigenous peoples of the Plains across the West.",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Strong dual analysis of cultural breakup + territorial loss."
               }
-            }
+            },
+            "spag_marks": 0
           }
         ]
       },
@@ -16855,8 +16915,12 @@ export default {
         "hinge_guidance": "While cavalry winter campaigns forced military surrender after 1876, exterminating the buffalo by 1883 made nomadic independence physically impossible, and reservation boarding schools plus the 1887 Dawes Act broke up tribal authority, ceremonies, and half of remaining Indigenous land.",
         "misconceptions": [
           {
-            "misconception": "Confusing the Homestead Act (1862) with the Dawes Act (1887).",
-            "correction": "1862 Homestead Act = 160 acres of public land for white/immigrant/freed settlers ($10 fee, 5 yrs); 1887 Dawes Act = broke up existing INDIGENOUS communal reservations into 160-acre individual family allotments and sold \"surplus\" tribal land to white buyers."
+            "misconception": "Describing the Dawes Act (1887) or buffalo hunting without explaining their importance FOR erasing Indigenous communal survival.",
+            "correction": "On Q3, connect every paragraph explicitly to how 1871–83 hide hunting, 1883 Code/boarding schools, and the 1887 Dawes \"surplus\" sales destroyed sovereignty."
+          },
+          {
+            "misconception": "Using outdated pre-2024 Q2 stimulus-only caps (4/8) or pre-2025 Q1 (\"two consequences\") wording, or seeking SPaG marks on Paper 2.",
+            "correction": "Use 2025+ Paper 2 Booklet P format: Q1(a) 4m + Q1(b) 4m, Q2 8m, Q3 2×8m (0 SPaG). Under 2024+ mark schemes, <3 aspects caps 8-mark items at 5/8 (Level 2)."
           }
         ],
         "send_adaptation": "Use the 4-tab Destruction-of-Way-of-Life Matrix (1. Buffalo Gone, 2. Agency Police/Courts, 3. Sun Dance Ban & Carlisle, 4. 1887 Dawes Act) as a one-screen revision anchor.",

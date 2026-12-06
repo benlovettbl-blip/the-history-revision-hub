@@ -559,7 +559,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
         tier_8m: ep.q2.tier_l4,
       },
       mark_scheme:
-        'Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly.',
+        'Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.',
     });
   }
 
@@ -588,7 +588,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
         tier_8m: ep.q3.tier_l4,
       },
       mark_scheme:
-        'Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.',
+        'Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.',
     });
   }
 

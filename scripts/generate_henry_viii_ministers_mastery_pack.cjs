@@ -6,9 +6,9 @@
  * Complete Course Mastery Exam Pack (`henry_viii_ministers_mastery_pack_FULL.pdf`).
  *
  * Strictly calibrated to Paper 2 Booklet B British Depth Tariffs (32 Marks Total, 0 SPaG):
- * - Q4(a): Describe two features of... (4 marks: 2 × 2m)
- * - Q4(b): Explain why... (12 marks + 2 stimulus bullets + own knowledge)
- * - Q4(c)(i) / Q4(c)(ii): "[Statement]." How far do you agree? (16 marks, choice of two, 0 SPaG)
+ * - Q1(a) & Q1(b): Describe one feature of... (2 × 2m)
+ * - Q2: Explain why... (12 marks + 2 stimulus bullets + own knowledge)
+ * - Q3 / Q4: "[Statement]." How far do you agree? (16 marks, choice of two, 0 SPaG)
  *
  * Outputs (100% URL-matched to `data/henry_viii_ministers.json`):
  * - public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_{1..4}_paper.pdf (12/12 pages verified via pdf-parse)
@@ -109,7 +109,7 @@ const MOCK_PAPERS = [
       stem: '‘The gentry were the main group who benefited from the Dissolution of the Monasteries by 1540.’ How far do you agree? Explain your answer.',
       stimulus: ['purchases of monastic estates by gentry families', 'financial and political gains made by King Henry VIII'],
       model:
-        'In the short term up to 1540, King Henry VIII and the Tudor Crown captured the largest immediate windfall in cash, silver plate, and coastal defences, yet over the medium and long term county gentry buyers emerged as the deepest, most enduring beneficiaries because royal war sales transferred monastic land permanently into gentry hands.<br><br>Strong evidence supports viewing the gentry—alongside ambitious royal lawyers and London merchants—as the ultimate social winners. With monasteries previously holding nearly a quarter of cultivated English land, Crown leases and sales through the Court of Augmentations allowed families such as Sir William Sharington at Lacock Abbey (bought for £783 in 1540) to double county estates, convert vaulted cloisters into country manors, collect former monastic tithes, and cement local dominance as Justices of the Peace. Crucially, owning ex-monastic land gave England’s gentry a permanent financial stake against ever restoring papal Catholicism.<br><br>By contrast, between 1536 and 1540 King Henry VIII himself appeared the supreme beneficiary. Seizing over 800 houses doubled ordinary Crown revenue past £250,000 a year and yielded roughly £1.3 million by 1547. Henry melted abbey bells for cannon, funded stone Channel artillery forts at Deal and Walmer during the 1538–39 invasion scare, crushed monastic resistance to the Royal Supremacy, and gained a permanent lay majority in the House of Lords once ~30 mitred abbots vanished.<br><br>From my own knowledge, leading aristocratic peers also reaped enormous immediate rewards before selling parcels onward: Charles Brandon (Duke of Suffolk), Thomas Howard (Duke of Norfolk), Sir Richard Rich, and John Russell acquired dozens of monastic manors at favourable prices. Yet because Henry rapidly sold off two-thirds of the Crown’s newly seized estates in the 1540s to fund wars against France and Scotland—squandering permanent financial independence—local gentry families kept the land for generations. Overall, Henry won the largest immediate cash prize by 1540, but the gentry secured the lasting landed revolution.',
+        'Between 1536 and 1540, King Henry VIII and the Tudor Crown captured the largest immediate windfall in cash, silver plate, and coastal defences, yet over the medium and long term county gentry buyers emerged as the deepest, most enduring beneficiaries because royal war sales transferred monastic land permanently into gentry hands.<br><br>Strong evidence supports viewing the gentry—alongside ambitious royal lawyers and London merchants—as the ultimate social winners. With monasteries previously holding nearly a quarter of cultivated English land, Crown leases and sales through the Court of Augmentations allowed families such as Sir William Sharington at Lacock Abbey (bought for £783 in 1540) to double county estates, convert vaulted cloisters into country manors, collect former monastic tithes, and cement local dominance as Justices of the Peace. Crucially, owning ex-monastic land gave England’s gentry a permanent financial stake against ever restoring papal Catholicism.<br><br>By contrast, between 1536 and 1540 King Henry VIII himself appeared the supreme beneficiary. Seizing over 800 houses doubled ordinary Crown revenue past £250,000 a year and yielded roughly £1.3 million by 1547. Henry melted abbey bells for cannon, funded stone Channel artillery forts at Deal and Walmer during the 1538–39 invasion scare, crushed monastic resistance to the Royal Supremacy, and gained a permanent lay majority in the House of Lords once ~30 mitred abbots vanished.<br><br>From my own knowledge, leading aristocratic peers also reaped enormous immediate rewards before selling parcels onward: Charles Brandon (Duke of Suffolk), Thomas Howard (Duke of Norfolk), Sir Richard Rich, and John Russell acquired dozens of monastic manors at favourable prices. Yet because Henry rapidly sold off two-thirds of the Crown’s newly seized estates in the 1540s to fund wars against France and Scotland—squandering permanent financial independence—local gentry families kept the land for generations. Overall, Henry won the largest immediate cash prize by 1540, but the gentry secured the lasting landed revolution.',
     },
   },
   {
@@ -209,9 +209,9 @@ const MOCK_PAPERS = [
     q4c2: {
       tag: 'Key Topic 2.4: Fall of Thomas Cromwell (1540)',
       stem: '‘The Duke of Norfolk and conservative court faction were more important than the Cleves marriage in causing Thomas Cromwell’s fall in 1540.’ How far do you agree? Explain your answer.',
-      stimulus: ['the Duke of Norfolk, Bishop Gardiner, and Catherine Howard', 'Henry VIII’s reaction to Anne of Cleves (1540)'],
+      stimulus: ['the Duke of Norfolk, Bishop Gardiner, and heresy charges', 'Henry VIII’s reaction to Anne of Cleves (1540)'],
       model:
-        'The Duke of Norfolk, Bishop Stephen Gardiner, and teenage Catherine Howard engineered the lethal heresy trap and June 1540 arrest that sent Thomas Cromwell to the block, yet the humiliating collapse of the Anne of Cleves marriage was ultimately more important because Norfolk’s faction had failed to touch Cromwell until Rochester shattered Henry VIII’s trust in his Chief Minister.<br><br>Powerful evidence highlights the ruthless skill of Norfolk and court conservatives in spring–summer 1540. Having already pushed through the Catholic June 1539 Act of Six Articles, Norfolk and Gardiner hated ‘low-born’ evangelical Vicegerent Cromwell. Replaying his exact 1529 Anne Boleyn tactic, Norfolk placed his lively teenage niece Catherine Howard in court suppers at Gardiner’s palace to captivate forty-eight-year-old Henry, fed the orthodox King dossiers accusing Cromwell of shielding Sacramentarian heretics in English Calais, tore the St George medal from Cromwell’s neck on 10 June, and used an Act of Attainder to deny him a trial.<br><br>Crucially, however, conservative plotting had got nowhere while Cromwell still solved Henry’s problems—proven when Henry created Cromwell Earl of Essex as late as April 1540! What stripped away Cromwell’s royal shield was the personal and diplomatic fiasco of Anne of Cleves.<br><br>Having promoted the October 1539 Cleves alliance via Holbein’s portrait after the 1538 Truce of Nice, Cromwell bore direct blame when disguised Henry humiliated himself before startled Anne at Rochester on 1 January 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to quarrel again by spring, making the hated German alliance diplomatically useless—furious Henry wanted out to wed Catherine Howard and suspected Cromwell of dragging his feet. Tellingly, Henry kept Cromwell alive in the Tower solely to write Cleves annulment testimony (9 July) and regretted killing his ‘most faithful servant’ within months! Overall, Norfolk supplied the fatal heresy dagger and replacement bride, but the Cleves marriage unlocked the door by destroying Henry’s confidence in Cromwell first.',
+        'The Duke of Norfolk, Bishop Stephen Gardiner, and conservative religious rivals engineered the lethal heresy trap and June 1540 arrest that sent Thomas Cromwell to the block, yet the humiliating collapse of the Anne of Cleves marriage was ultimately more important because Norfolk’s faction had failed to touch Cromwell until Rochester shattered Henry VIII’s trust in his Chief Minister.<br><br>Powerful evidence highlights the ruthless skill of Norfolk and court conservatives in spring–summer 1540. Having already pushed through the Catholic June 1539 Act of Six Articles, Norfolk and Gardiner hated ‘low-born’ evangelical Vicegerent Cromwell. Replaying his exact 1529 Anne Boleyn tactic, Norfolk and Gardiner hosted conservative court suppers at Winchester Palace to turn Henry against Cromwell, fed the orthodox King dossiers accusing Cromwell of shielding Sacramentarian heretics in English Calais, tore the St George medal from Cromwell’s neck on 10 June, and used an Act of Attainder to deny him a trial.<br><br>Crucially, however, conservative plotting had got nowhere while Cromwell still solved Henry’s problems—proven when Henry created Cromwell Earl of Essex as late as April 1540! What stripped away Cromwell’s royal shield was the personal and diplomatic fiasco of Anne of Cleves.<br><br>Having promoted the October 1539 Cleves alliance via Holbein’s portrait after the 1538 Truce of Nice, Cromwell bore direct blame when disguised Henry humiliated himself before startled Anne at Rochester on 1 January 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to quarrel again by spring, making the hated German alliance diplomatically useless—furious Henry wanted out of the Cleves union and suspected Cromwell of dragging his feet. Tellingly, Henry kept Cromwell alive in the Tower solely to write Cleves annulment testimony (9 July) and regretted killing his ‘most faithful servant’ within months! Overall, Norfolk supplied the fatal heresy dagger, but the Cleves marriage unlocked the door by destroying Henry’s confidence in Cromwell first.',
     },
   },
 ];
@@ -366,14 +366,14 @@ function buildMockQuestionBookletHtml(mock) {
             <li>Use <strong>black</strong> ink or ball-point pen.</li>
             <li><strong>Fill in the boxes</strong> at the top of this page with your name, centre number and candidate number.</li>
             <li>There are two booklets in Paper 2. <strong>This is booklet B3.</strong></li>
-            <li>Answer <strong>Questions 4(a) and 4(b)</strong>, and <strong>EITHER</strong> Question <strong>4(c)(i) OR 4(c)(ii)</strong>.</li>
+            <li>Answer <strong>Questions 1(a), 1(b) and 2</strong>, and <strong>EITHER</strong> Question <strong>3 OR Question 4</strong>.</li>
             <li>Answer the questions in the spaces provided &mdash; <em>there may be more space than you need.</em></li>
           </ul>
         </div>
         <div style="margin-bottom: 6px;">
           <strong>Information</strong>
           <ul style="margin: 2px 0 0 0; padding-left: 18px;">
-            <li>The total mark for this booklet is <strong>32</strong> (4(a) = 4 marks, 4(b) = 12 marks, 4(c) = 16 marks; zero SPaG marks).</li>
+            <li>The total mark for this booklet is <strong>32</strong> (1(a) = 2m, 1(b) = 2m, Q2 = 12m, Q3/4 = 16m; zero SPaG marks).</li>
             <li>The marks for <strong>each</strong> question are shown in brackets &mdash; <em>use this as a guide as to how much time to spend on each question.</em></li>
           </ul>
         </div>
@@ -398,13 +398,13 @@ function buildMockQuestionBookletHtml(mock) {
     </div>
   </div>
 
-  <!-- Page 2: Question 4(a) Two Features (4 marks) -->
+  <!-- Page 2: Question 1(a)/(b) Two Features (4 marks) -->
   ${renderInteriorPage(
     2,
     `
     <div style="text-align: center; margin-bottom: 12px;">
       <div style="font-size: 12pt; font-weight: 800; margin-bottom: 3px;">Henry VIII and his Ministers, 1509–40</div>
-      <div style="font-size: 9.5pt; font-weight: 700;">Answer Questions 4(a) and 4(b). Then answer EITHER Question 4(c)(i) OR Question 4(c)(ii).</div>
+      <div style="font-size: 9.5pt; font-weight: 700;">Answer Questions 1(a), 1(b) and 2. Then answer EITHER Question 3 OR Question 4.</div>
     </div>
     <div>
       <div style="display: flex; align-items: flex-start; justify-content: space-between; font-weight: 700; font-size: 10pt; margin-bottom: 12px;">
@@ -416,13 +416,13 @@ function buildMockQuestionBookletHtml(mock) {
       <div style="font-weight: 700; font-size: 9.5pt; margin: 14px 0 4px 0;">Feature 2</div>
       ${renderRuledLines(8)}
       <div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 14px;">
-        (Total for Question 4(a) = 4 marks)
+        (Total for Question 1 = 4 marks)
       </div>
     </div>`,
     false,
   )}
 
-  <!-- Page 3: Question 4(b) Explain Why (12 marks) -->
+  <!-- Page 3: Question 2 Explain Why (12 marks) -->
   ${renderInteriorPage(
     3,
     `
@@ -443,32 +443,32 @@ function buildMockQuestionBookletHtml(mock) {
     true,
   )}
 
-  <!-- Page 4: Question 4(b) continued -->
+  <!-- Page 4: Question 2 continued -->
   ${renderInteriorPage(
     4,
     `
     <div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">
-      (Question 4(b) continued)
+      (Question 2 continued)
     </div>
     ${renderRuledLines(25)}`,
     false,
   )}
 
-  <!-- Page 5: Question 4(b) conclusion -->
+  <!-- Page 5: Question 2 conclusion -->
   ${renderInteriorPage(
     5,
     `
     <div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">
-      (Question 4(b) continued)
+      (Question 2 continued)
     </div>
     ${renderRuledLines(23)}
     <div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 10px;">
-      (Total for Question 4(b) = 12 marks)
+      (Total for Question 2 = 12 marks)
     </div>`,
     true,
   )}
 
-  <!-- Page 6: Question 4(c)(i) OR 4(c)(ii) Stem Choice Page -->
+  <!-- Page 6: Question Question 3 OR Question 4 Stem Choice Page -->
   ${renderInteriorPage(
     6,
     `
@@ -510,7 +510,7 @@ function buildMockQuestionBookletHtml(mock) {
     false,
   )}
 
-  <!-- Page 7: Question 4(c) Choice Box + Writing Start -->
+  <!-- Page 7: Question 3 / 4 Choice Box + Writing Start -->
   ${renderInteriorPage(
     7,
     `
@@ -523,11 +523,11 @@ function buildMockQuestionBookletHtml(mock) {
           <span>Chosen question number:</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span>4(c)(i)</span>
+          <span>Question 3</span>
           <div style="width: 16px; height: 16px; border: 1.5px solid #000;"></div>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span>4(c)(ii)</span>
+          <span>Question 4</span>
           <div style="width: 16px; height: 16px; border: 1.5px solid #000;"></div>
         </div>
       </div>
@@ -536,33 +536,33 @@ function buildMockQuestionBookletHtml(mock) {
     true,
   )}
 
-  <!-- Pages 8, 9, 10: Question 4(c) continued -->
+  <!-- Pages 8, 9, 10: Question 3 / 4 continued -->
   ${renderInteriorPage(
     8,
-    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>${renderRuledLines(25)}`,
+    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>${renderRuledLines(25)}`,
     false,
   )}
   ${renderInteriorPage(
     9,
-    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>${renderRuledLines(25)}`,
+    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>${renderRuledLines(25)}`,
     true,
   )}
   ${renderInteriorPage(
     10,
-    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 4(c) continued)</div>${renderRuledLines(25)}`,
+    `<div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">(Question 3 / Question 4 continued)</div>${renderRuledLines(25)}`,
     false,
   )}
 
-  <!-- Page 11: Question 4(c) end + Booklet Total -->
+  <!-- Page 11: Question 3 / 4 end + Booklet Total -->
   ${renderInteriorPage(
     11,
     `
     <div style="font-size: 9pt; color: #52525b; font-weight: 600; margin-bottom: 6px;">
-      (Question 4(c) continued)
+      (Question 3 / Question 4 continued)
     </div>
     ${renderRuledLines(19)}
     <div style="text-align: right; font-weight: 700; font-size: 9.5pt; margin-top: 10px;">
-      (Total for Question 4(c) = 16 marks)
+      (Total for Question 3 / 4 = 16 marks)
     </div>
     <div style="text-align: center; font-weight: 900; font-size: 11pt; letter-spacing: 0.5px; margin-top: 14px; border-top: 2px solid #000; padding-top: 10px;">
       TOTAL FOR BOOKLET B3 = 32 MARKS<br>
@@ -618,7 +618,7 @@ function buildMockMarkSchemeHtml(mock) {
 
   <div class="q-card">
     <div class="radar-tag">${esc(mock.q4a.tag)}</div>
-    <div class="q-title">4(a) ${esc(mock.q4a.stem)} [4 Marks]</div>
+    <div class="q-title">1(a)/(b) ${esc(mock.q4a.stem)} [4 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
     <div class="model-box">
       <strong>Feature 1 (2 / 2 Marks):</strong><br>${mock.q4a.f1}<br><br>
@@ -628,13 +628,13 @@ function buildMockMarkSchemeHtml(mock) {
 
   <div class="q-card">
     <div class="radar-tag">${esc(mock.q4b.tag)}</div>
-    <div class="q-title">4(b) ${esc(mock.q4b.stem)} [12 Marks]</div>
+    <div class="q-title">2 ${esc(mock.q4b.stem)} [12 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
     <table class="level-table">
       <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
       <tr><td>Level 4</td><td>10–12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B3 detail and independent own knowledge across 3 coherent aspects.</td></tr>
       <tr><td>Level 3</td><td>7–9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (max 6/12 if stimulus-only).</td></tr>
+      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (stimulus cap removed June 2024).</td></tr>
       <tr><td>Level 1</td><td>1–3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
     </table>
     <div class="model-box">
@@ -644,14 +644,14 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <div class="q-card">
-    <div class="radar-tag">${esc(mock.q4c1.tag)} &bull; Choice (c)(i) [16 Marks — Zero SPaG]</div>
-    <div class="q-title">4(c)(i) ${esc(mock.q4c1.stem)} [16 Marks]</div>
+    <div class="radar-tag">${esc(mock.q4c1.tag)} &bull; Question 3 [16 Marks — Zero SPaG]</div>
+    <div class="q-title">Question 3 ${esc(mock.q4c1.stem)} [16 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
     <table class="level-table">
       <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
       <tr><td>Level 4</td><td>13–16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B3 knowledge.</td></tr>
       <tr><td>Level 3</td><td>9–12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (stimulus-only responses capped at 8/16).</td></tr>
+      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (no Level 2 stimulus cap under 2024+ mark schemes; 11/16 Level 3 ceiling applies if &lt;3 aspects).</td></tr>
       <tr><td>Level 1</td><td>1–4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
     </table>
     <div class="model-box">
@@ -661,8 +661,8 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <div class="q-card">
-    <div class="radar-tag">${esc(mock.q4c2.tag)} &bull; Choice (c)(ii) [16 Marks — Zero SPaG]</div>
-    <div class="q-title">4(c)(ii) ${esc(mock.q4c2.stem)} [16 Marks]</div>
+    <div class="radar-tag">${esc(mock.q4c2.tag)} &bull; Question 4 [16 Marks — Zero SPaG]</div>
+    <div class="q-title">Question 4 ${esc(mock.q4c2.stem)} [16 Marks]</div>
     <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1–4 tariff above (0 SPaG marks).</div>
     <div class="model-box">
       <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>

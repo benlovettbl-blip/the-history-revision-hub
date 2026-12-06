@@ -357,7 +357,7 @@
     }
     .mat-hdr {
       background: #0f172a; color: #ffffff; padding: 8px 14px; border-radius: 8px;
-      border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between; gap: 16px;
     }
     .mat-hdr h2 { font-family: 'Lora', Georgia, serif; font-size: 17px; }
     .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
@@ -377,7 +377,7 @@
     .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 3px; }
     .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
     .m-body { padding: 8px 10px; font-size: 11.4px; line-height: 1.38; color: #1e293b; flex: 1; }
-    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0 2px; border-radius: 2px; }
+    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0; border-radius: 2px; }
     body.qs-blanks-active .qs-blank {
       background: #fef3c7 !important; color: #92400e !important; border: 1.5px dashed #d97706;
       border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer;
@@ -584,7 +584,7 @@
           <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Weimar and Nazi Germany, 1918-39 • Key Topic 4.1 • Life in Nazi Germany (1933 – 1939)</div>
           <h2>Why Did Nazi Policies Towards Women Contradict Rearmament?</h2>
         </div>
-        <div style="display:flex; gap:7px;" class="no-print">
+        <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
           <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
           <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
@@ -956,24 +956,32 @@
           .slice(0, 3)
           .map((ci) => {
             const pair = TRI_TONES[String(ci.tone || 'blue').toLowerCase()] || TRI_TONES.blue;
+            const imgStyle = [
+              ci.fit ? `object-fit:${ci.fit}` : '',
+              ci.pos ? `object-position:${ci.pos}` : '',
+            ].filter(Boolean).join(';');
             return `<div class="triptych-pane" style="border-color:${pair[0]};">
               <div class="triptych-head">
                 <span class="triptych-label" style="color:${pair[1]};">${ci.label || ''}</span>
                 ${ci.sub ? `<span class="triptych-sub">${ci.sub}</span>` : ''}
               </div>
               <div class="triptych-img-wrap">
-                <img src="${ci.src}" alt="${ci.label || ''}" />
+                <img src="${ci.src}" alt="${ci.label || ''}"${imgStyle ? ` style="${imgStyle}"` : ''} />
               </div>
             </div>`;
           })
           .join('');
         photoTriptych.classList.add('is-visible');
         photoTriptych.removeAttribute('aria-hidden');
-        photoCap.style.display = 'none';
+        const capPill = photoCap ? photoCap.closest('.photo-caption-pill') : null;
+        if (capPill) capPill.style.display = 'none';
+        else if (photoCap) photoCap.style.display = 'none';
       } else {
         photoTriptych.classList.remove('is-visible');
         photoTriptych.setAttribute('aria-hidden', 'true');
-        photoCap.style.display = '';
+        const capPill = photoCap ? photoCap.closest('.photo-caption-pill') : null;
+        if (capPill) capPill.style.display = '';
+        else if (photoCap) photoCap.style.display = '';
       }
     }
 
@@ -1048,7 +1056,7 @@
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
       const isB = beat.voiceKey === 'male_historian';
-      subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span>${chunkText}`;
+      subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
@@ -1133,8 +1141,14 @@
       }
     }
 
+    function escAttr(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
     dotsWrap.innerHTML = TOUR_DATA.beats
-      .map((b, i) => `<button type="button" class="hrh-beat-dot ${i === 0 ? 'is-active' : ''}" title="${b.label}" onclick="jumpToBeat(${i})"></button>`)
+      .map((b, i) => {
+        const lbl = escAttr(b.label || `Beat ${i + 1} of ${TOUR_DATA.beats.length}`);
+        return `<button type="button" class="hrh-beat-dot ${i === 0 ? 'is-active' : ''}" title="${lbl}" aria-label="${lbl}" onclick="jumpToBeat(${i})"></button>`;
+      })
       .join('');
     TOUR_DATA.beats.forEach((b) => {
       const im = new Image(); im.src = b.image;
@@ -1169,13 +1183,13 @@
       }
     }
 
-    function jumpToBeat(idx) {
+    function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
       audio.currentTime = b.startSec;
       lastRenderedChunk = '';
-      applyBeat(idx, b.startSec);
-      if (audio.paused) {
+      applyBeat(idx, b.startSec, opts);
+      if (audio.paused && !opts.instant) {
         audio.playbackRate = SPEEDS[speedIdx];
         audio.play().catch(() => {});
       }
@@ -1279,9 +1293,16 @@
       audio.currentTime = 0;
     }
     window.stopAllAudio = stopAllAudio;
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistration().then((r) => { if (r) r.update(); }).catch(() => {});
+    }
 
     window.addEventListener('beforeunload', stopAllAudio);
     window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const qm = document.getElementById('qc-modal');
+        if (qm && qm.classList.contains('is-open')) { closeQuickCheck(); return; }
+      }
       if (document.body.dataset.view !== 'story') return;
       if (e.key === ' ') { e.preventDefault(); startOrToggle(); }
       else if (e.key === 'ArrowRight') jumpToBeat(Math.min(TOUR_DATA.beats.length - 1, currentBeatIdx + 1));

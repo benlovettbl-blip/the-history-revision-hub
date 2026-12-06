@@ -570,7 +570,8 @@ window.UNIT_DATA = {
           "trigger": "November 1918 Armistice, ending four years of industrial slaughter across Europe.",
           "desc": "November 1918 Armistice • devastated state of Europe • famine • collapsed empires",
           "connective": "Left thirty-two victorious nations facing a shattered continent demanding security, food, and lasting peace.",
-          "prose_hash": "8769532d24"
+          "prose_hash": "8769532d24",
+          "heading": "Why did Europe’s condition in November 1918 make peacemaking so urgent?"
         },
         {
           "stage": 2,
@@ -585,7 +586,8 @@ window.UNIT_DATA = {
           "trigger": "Fourteen Points (1918), proposing self-determination and a League of Nations.",
           "desc": "Woodrow Wilson • Fourteen Points • self-determination • League of Nations",
           "connective": "Put forward an idealistic blueprint for a fair peace that clashed with European demands for revenge.",
-          "prose_hash": "3539a14cca"
+          "prose_hash": "3539a14cca",
+          "heading": "What did Woodrow Wilson hope to achieve through his Fourteen Points?"
         },
         {
           "stage": 3,
@@ -600,7 +602,8 @@ window.UNIT_DATA = {
           "trigger": "French Invasion Fear, after two German invasions in 1870 and 1914.",
           "desc": "Georges Clemenceau • French security • heavy reparations • cripple Germany",
           "connective": "Pushed relentlessly to cripple German military and economic strength so France could never be invaded again.",
-          "prose_hash": "a7e3d67da4"
+          "prose_hash": "a7e3d67da4",
+          "heading": "Why did Georges Clemenceau demand a harsh peace against Germany?"
         },
         {
           "stage": 4,
@@ -615,7 +618,8 @@ window.UNIT_DATA = {
           "trigger": "Fontainebleau Memorandum (March 1919), warning a harsh peace would spark another war.",
           "desc": "David Lloyd George • British Empire • naval supremacy • German trade recovery",
           "connective": "Caught between British voters crying \"Make Germany Pay\" and Britain’s need for a stable European trading partner.",
-          "prose_hash": "f445d97f42"
+          "prose_hash": "f445d97f42",
+          "heading": "Why did David Lloyd George seek a middle ground between Wilson and Clemenceau?"
         },
         {
           "stage": 5,
@@ -630,7 +634,8 @@ window.UNIT_DATA = {
           "trigger": "Horse-Trading Compromises, leaving every leader partly frustrated by June 1919.",
           "desc": "clashes • compromises • Rhineland compromise • League Covenant • no German seat",
           "connective": "Produced a stitched-together treaty that barred German negotiators and satisfied none of the Big Three completely.",
-          "prose_hash": "8cee669722"
+          "prose_hash": "8cee669722",
+          "heading": "How did clashes between the Big Three force painful compromises at Paris?"
         }
       ],
       "causal_domino_spine": {
@@ -1685,7 +1690,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -1794,8 +1799,8 @@ window.UNIT_DATA = {
           "question": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?",
           "questionHeading": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> On 28 June 1919—exactly five years after the assassination that triggered war—two nervous German ministers stepped inside the glittering Hall of Mirrors at Versailles. Allied leaders had chosen the room deliberately, because the German Empire had been proclaimed there after defeating France in 1871. Surrounded by silent victorious diplomats, the Germans put pen to paper.</p>\n<p><span class=\"para-ref\">[1.2]</span> Across Germany, outraged citizens immediately condemned the 440-clause settlement as a <strong>Diktat</strong>, meaning a dictated peace. German negotiators had been excluded from Paris and handed the finished text in May 1919 with only minor tweaks allowed. Facing the continued British naval blockade and the threat of immediate Allied invasion, Germany’s new government felt it had no choice but to sign.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> On 28 June 1919—exactly five years after the assassination that triggered war—two nervous German ministers stepped inside the glittering Hall of Mirrors at Versailles. Allied leaders had chosen the room deliberately, because the German Empire had been proclaimed there after defeating France in 1871. Surrounded by silent victorious diplomats, the Germans put pen to paper.</p>\n<p><span class=\"para-ref\">[1.2]</span> Across Germany, outraged citizens immediately condemned the 440-clause settlement as a <strong>Diktat</strong>, meaning a dictated peace. German negotiators had been excluded from Paris and handed the finished text in May 1919 with only minor tweaks allowed. Facing the continued British naval blockade and the threat of immediate Allied invasion, Germany’s new government felt it had no choice but to sign.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> On 28 June 1919—exactly five years after the assassination that triggered war—two nervous German ministers stepped inside the glittering Hall of Mirrors at Versailles. Allied leaders had chosen the room deliberately, because the German Empire had been proclaimed there after defeating France in 1871. Surrounded by silent victorious diplomats, the Germans put pen to paper.</p>\n<p><span class=\"para-ref\">[1.2]</span> Across Germany, outraged citizens immediately condemned the 440-clause settlement as a <strong>Diktat</strong>, meaning a dictated peace. German negotiators had been excluded from Paris and handed the finished text in May 1919 with only minor tweaks allowed. Facing the continued British naval blockade and invasion threats, Germany signed, and the Treaty formally took effect on 10 January 1920.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> On 28 June 1919—exactly five years after the assassination that triggered war—two nervous German ministers stepped inside the glittering Hall of Mirrors at Versailles. Allied leaders had chosen the room deliberately, because the German Empire had been proclaimed there after defeating France in 1871. Surrounded by silent victorious diplomats, the Germans put pen to paper.</p>\n<p><span class=\"para-ref\">[1.2]</span> Across Germany, outraged citizens immediately condemned the 440-clause settlement as a <strong>Diktat</strong>, meaning a dictated peace. German negotiators had been excluded from Paris and handed the finished text in May 1919 with only minor tweaks allowed. Facing the continued British naval blockade and invasion threats, Germany signed, and the Treaty formally took effect on 10 January 1920.</p>",
           "level_4": "Germans called Versailles a \"Diktat\" (dictated peace) because Allied leaders barred Germany from negotiations and gave German ministers days to sign all 440 clauses under threat of renewed invasion.",
           "prose_hash": "2439fb8fc9",
           "image": "/images/aqa_conflict_interwar/l02_b1_versailles_treaty_cover_1919.jpg",
@@ -1931,7 +1936,8 @@ window.UNIT_DATA = {
           "trigger": "28 June 1919 Ultimatum, forcing Germany to sign without negotiation.",
           "desc": "Diktat • Hall of Mirrors • 440 clauses • threat of renewed Allied invasion",
           "connective": "Stamped the entire treaty with bitter German resentment before a single clause took effect.",
-          "prose_hash": "2439fb8fc9"
+          "prose_hash": "13d3c7d554",
+          "heading": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?"
         },
         {
           "stage": 2,
@@ -1946,7 +1952,8 @@ window.UNIT_DATA = {
           "trigger": "Article 231 War Guilt, legally justifying £6.6 billion in reparations.",
           "desc": "Article 231 • War Guilt • £6.6 billion reparations • economic strain",
           "connective": "Pinning total moral blame onto Germany created the legal hook for staggering financial repayments.",
-          "prose_hash": "d23300878a"
+          "prose_hash": "d23300878a",
+          "heading": "How did Article 231 War Guilt link directly to £6.6 billion in reparations?"
         },
         {
           "stage": 3,
@@ -1961,7 +1968,8 @@ window.UNIT_DATA = {
           "trigger": "13% Land Loss, splitting East Prussia via the Polish Corridor.",
           "desc": "territorial losses • Alsace-Lorraine • Polish Corridor • Saar • ban on Anschluss",
           "connective": "Separated six million German speakers from Germany and stripped vital coal, iron, and farmland.",
-          "prose_hash": "94086d3287"
+          "prose_hash": "94086d3287",
+          "heading": "Which key European territories and union rights did Germany lose at Versailles?"
         },
         {
           "stage": 4,
@@ -1976,7 +1984,8 @@ window.UNIT_DATA = {
           "trigger": "100,000 Army Cap, banning conscription, tanks, submarines, and any air force.",
           "desc": "military restrictions • 100,000 army • no air force/submarines • Rhineland demilitarised",
           "connective": "Stripped Germany of the proud military tradition that had defined Prussian identity for generations.",
-          "prose_hash": "1ccdad3848"
+          "prose_hash": "1ccdad3848",
+          "heading": "How did Versailles’s military restrictions leave Germany feeling defenceless?"
         },
         {
           "stage": 5,
@@ -1991,7 +2000,8 @@ window.UNIT_DATA = {
           "trigger": "German Exclusion from the League, confirming resentment of double standards.",
           "desc": "League Covenant • Germany barred • self-determination gap • lasting grievance",
           "connective": "Embedded Germany’s grievances into the same treaty that created the new international peacekeeping order.",
-          "prose_hash": "64c7bec7d3"
+          "prose_hash": "64c7bec7d3",
+          "heading": "Why did Germans see the League clause inside Versailles as hypocritical?"
         }
       ],
       "causal_domino_spine": {
@@ -2009,7 +2019,7 @@ window.UNIT_DATA = {
             "desc": "Diktat • Hall of Mirrors • 440 clauses • threat of renewed Allied invasion",
             "connective": "Stamped the entire treaty with bitter German resentment before a single clause took effect.",
             "question": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?",
-            "prose_hash": "2439fb8fc9"
+            "prose_hash": "13d3c7d554"
           },
           {
             "step": 2,
@@ -3057,7 +3067,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -3310,7 +3320,8 @@ window.UNIT_DATA = {
           "trigger": "Dolchstoss Myth, smearing democratic ministers as \"November Criminals\".",
           "desc": "German outrage • Weimar Republic • Kapp Putsch • political assassinations",
           "connective": "Poisoned Germany’s brand-new democracy from birth and fuelled right-wing violence in the streets.",
-          "prose_hash": "a2067db8f2"
+          "prose_hash": "a2067db8f2",
+          "heading": "How did German outrage over Versailles damage the young Weimar Republic?"
         },
         {
           "stage": 2,
@@ -3325,7 +3336,8 @@ window.UNIT_DATA = {
           "trigger": "January 1923 Ruhr Occupation, when Germany fell behind on reparations.",
           "desc": "reparations crisis • French Ruhr occupation • passive resistance • hyperinflation",
           "connective": "Demonstrated how Versailles’s financial terms could push central Europe to the brink of collapse.",
-          "prose_hash": "1abbde9e22"
+          "prose_hash": "1abbde9e22",
+          "heading": "How did unpaid reparations trigger Germany’s 1923 Ruhr and hyperinflation crisis?"
         },
         {
           "stage": 3,
@@ -3340,7 +3352,8 @@ window.UNIT_DATA = {
           "trigger": "US Senate Rejection (1919–20), refusing to ratify Versailles or join the League.",
           "desc": "mixed Allied reactions • partly satisfied • partly dissatisfied • US Senate rejection",
           "connective": "Left the wartime alliance fractured, with the USA retreating into isolation and Britain questioning French harshness.",
-          "prose_hash": "fea8af8e47"
+          "prose_hash": "fea8af8e47",
+          "heading": "Why were Clemenceau, Lloyd George, and Wilson each only partly satisfied?"
         },
         {
           "stage": 4,
@@ -3355,7 +3368,8 @@ window.UNIT_DATA = {
           "trigger": "Four Sister Treaties, dismantling Germany’s defeated wartime allies.",
           "desc": "other peace treaties • Saint-Germain • Trianon • Neuilly • Sèvres",
           "connective": "Applied Versailles’s harsh template across central Europe, the Balkans, and the Middle East.",
-          "prose_hash": "072915fa41"
+          "prose_hash": "072915fa41",
+          "heading": "How did the other peace treaties punish Germany’s defeated wartime allies?"
         },
         {
           "stage": 5,
@@ -3370,7 +3384,8 @@ window.UNIT_DATA = {
           "trigger": "Patchwork Borders, leaving millions of minorities inside fragile new states.",
           "desc": "new European states • Czechoslovakia • Yugoslavia • minority tensions",
           "connective": "Created vibrant democratic hopes alongside ethnic flashpoints—like the Sudetenland—that dictators later exploited.",
-          "prose_hash": "fc631adeba"
+          "prose_hash": "fc631adeba",
+          "heading": "Why did the creation of new European states still leave dangerous tensions?"
         }
       ],
       "causal_domino_spine": {
@@ -4136,7 +4151,8 @@ window.UNIT_DATA = {
               }
             },
             "model_answer": "<p>Allied dissatisfaction was certainly a serious weakness of the 1919–1920 peace settlement because it destroyed the unity needed to enforce the treaties. None of the Big Three achieved everything they sought. In France, Marshal Foch dismissed Versailles as \"an armistice for twenty years\", and voters removed Clemenceau in January 1920 because Germany stayed united. In the United States, Senator Henry Cabot Lodge led an isolationist Senate to reject Versailles completely, stripping Europe of American economic backing and security guarantees. Meanwhile, British leaders like Lloyd George grew increasingly uncomfortable with French toughness, splitting London and Paris open during the 1923 Ruhr occupation.</p><p>However, the fierce outrage of the defeated nations—above all Germany—proved an even more explosive long-term threat. Germans across the political spectrum condemned Versailles as a humiliating Diktat built on the \"lie\" of Article 231 War Guilt. Combined with £6.6 billion reparations, a 100,000-man army cap, and the loss of 13 per cent of European land, German fury destabilised the Weimar Republic from birth. The Kapp Putsch (1920), over three hundred political assassinations, and the 1923 hyperinflation crisis demonstrated that millions of Germans would never accept 1919 borders as permanent.</p><p>A third major weakness lay in the wider sister treaties—Saint-Germain (Austria), Trianon (Hungary), Neuilly (Bulgaria), and Sèvres (Ottoman Empire). Although the settlement rightly liberated millions inside new European states such as Poland, Czechoslovakia, and Yugoslavia, tangled ethnic populations left explosive minority grievances everywhere. Trianon stripped over two-thirds of Hungary’s land and stranded three million Hungarians abroad; Saint-Germain placed over three million German speakers in Czechoslovakia’s Sudetenland; and Turkish nationalists under Mustafa Kemal violently overturned Sèvres by 1923, showing future aggressors that Paris treaties could be broken by force.</p><p>Crucially, these weaknesses fed directly into one another. Had the victorious Allies stayed united and backed by the United States, they might have peacefully revised harsh economic terms while deterring nationalist aggression. Conversely, had the treaties left Germany and Hungary less humiliated, Allied enforcement would not have been tested so relentlessly.</p><p>Overall, while Allied dissatisfaction—especially the US Senate’s withdrawal—fatally weakened the enforcement of peace, it was not the single main flaw on its own. The settlement’s deepest failure was creating a treaty harsh enough to guarantee relentless German and central European revisionism, yet leaving the victorious Allies too divided to either revise it fairly or defend it firmly.</p>",
-            "model": "<p>Allied dissatisfaction was certainly a serious weakness of the 1919–1920 peace settlement because it destroyed the unity needed to enforce the treaties. None of the Big Three achieved everything they sought. In France, Marshal Foch dismissed Versailles as \"an armistice for twenty years\", and voters removed Clemenceau in January 1920 because Germany stayed united. In the United States, Senator Henry Cabot Lodge led an isolationist Senate to reject Versailles completely, stripping Europe of American economic backing and security guarantees. Meanwhile, British leaders like Lloyd George grew increasingly uncomfortable with French toughness, splitting London and Paris open during the 1923 Ruhr occupation.</p><p>However, the fierce outrage of the defeated nations—above all Germany—proved an even more explosive long-term threat. Germans across the political spectrum condemned Versailles as a humiliating Diktat built on the \"lie\" of Article 231 War Guilt. Combined with £6.6 billion reparations, a 100,000-man army cap, and the loss of 13 per cent of European land, German fury destabilised the Weimar Republic from birth. The Kapp Putsch (1920), over three hundred political assassinations, and the 1923 hyperinflation crisis demonstrated that millions of Germans would never accept 1919 borders as permanent.</p><p>A third major weakness lay in the wider sister treaties—Saint-Germain (Austria), Trianon (Hungary), Neuilly (Bulgaria), and Sèvres (Ottoman Empire). Although the settlement rightly liberated millions inside new European states such as Poland, Czechoslovakia, and Yugoslavia, tangled ethnic populations left explosive minority grievances everywhere. Trianon stripped over two-thirds of Hungary’s land and stranded three million Hungarians abroad; Saint-Germain placed over three million German speakers in Czechoslovakia’s Sudetenland; and Turkish nationalists under Mustafa Kemal violently overturned Sèvres by 1923, showing future aggressors that Paris treaties could be broken by force.</p><p>Crucially, these weaknesses fed directly into one another. Had the victorious Allies stayed united and backed by the United States, they might have peacefully revised harsh economic terms while deterring nationalist aggression. Conversely, had the treaties left Germany and Hungary less humiliated, Allied enforcement would not have been tested so relentlessly.</p><p>Overall, while Allied dissatisfaction—especially the US Senate’s withdrawal—fatally weakened the enforcement of peace, it was not the single main flaw on its own. The settlement’s deepest failure was creating a treaty harsh enough to guarantee relentless German and central European revisionism, yet leaving the victorious Allies too divided to either revise it fairly or defend it firmly.</p>"
+            "model": "<p>Allied dissatisfaction was certainly a serious weakness of the 1919–1920 peace settlement because it destroyed the unity needed to enforce the treaties. None of the Big Three achieved everything they sought. In France, Marshal Foch dismissed Versailles as \"an armistice for twenty years\", and voters removed Clemenceau in January 1920 because Germany stayed united. In the United States, Senator Henry Cabot Lodge led an isolationist Senate to reject Versailles completely, stripping Europe of American economic backing and security guarantees. Meanwhile, British leaders like Lloyd George grew increasingly uncomfortable with French toughness, splitting London and Paris open during the 1923 Ruhr occupation.</p><p>However, the fierce outrage of the defeated nations—above all Germany—proved an even more explosive long-term threat. Germans across the political spectrum condemned Versailles as a humiliating Diktat built on the \"lie\" of Article 231 War Guilt. Combined with £6.6 billion reparations, a 100,000-man army cap, and the loss of 13 per cent of European land, German fury destabilised the Weimar Republic from birth. The Kapp Putsch (1920), over three hundred political assassinations, and the 1923 hyperinflation crisis demonstrated that millions of Germans would never accept 1919 borders as permanent.</p><p>A third major weakness lay in the wider sister treaties—Saint-Germain (Austria), Trianon (Hungary), Neuilly (Bulgaria), and Sèvres (Ottoman Empire). Although the settlement rightly liberated millions inside new European states such as Poland, Czechoslovakia, and Yugoslavia, tangled ethnic populations left explosive minority grievances everywhere. Trianon stripped over two-thirds of Hungary’s land and stranded three million Hungarians abroad; Saint-Germain placed over three million German speakers in Czechoslovakia’s Sudetenland; and Turkish nationalists under Mustafa Kemal violently overturned Sèvres by 1923, showing future aggressors that Paris treaties could be broken by force.</p><p>Crucially, these weaknesses fed directly into one another. Had the victorious Allies stayed united and backed by the United States, they might have peacefully revised harsh economic terms while deterring nationalist aggression. Conversely, had the treaties left Germany and Hungary less humiliated, Allied enforcement would not have been tested so relentlessly.</p><p>Overall, while Allied dissatisfaction—especially the US Senate’s withdrawal—fatally weakened the enforcement of peace, it was not the single main flaw on its own. The settlement’s deepest failure was creating a treaty harsh enough to guarantee relentless German and central European revisionism, yet leaving the victorious Allies too divided to either revise it fairly or defend it firmly.</p>",
+            "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG): evaluate the named factor alongside alternative factor(s) in depth—no fixed 3-factor quota—and on Q4 essays anchor mainly to Versailles and the wider settlement rather than over-detailing minor sister-treaty clauses."
           }
         ]
       },
@@ -4425,7 +4441,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -4435,7 +4451,7 @@ window.UNIT_DATA = {
             "spoken": "Fragile Borders Across Europe. By 1923, bitter disputes over reparations, Danzig, and displaced minorities left central Europe unstable and divided."
           }
         ],
-        "takeaway": "While Versailles sparked Weimar violence, the 1923 Ruhr crisis, and Allied disappointment, the sister treaties broke up Austria-Hungary and Ottoman lands—leaving millions of minorities trapped across fragile new borders.",
+        "takeaway": "While Versailles sparked Weimar violence, the 1923 Ruhr crisis, and Allied disappointment, the sister treaties broke up Austria-Hungary and Ottoman lands—leaving millions of minorities trapped across fragile new borders. Wilson were each partly satisfied and partly dissatisfied.",
         "spokenTakeaway": "While Versailles sparked Weimar violence, the 1923 Ruhr crisis, and Allied disappointment, the sister treaties broke up Austria-Hungary and Ottoman lands, leaving millions of minorities trapped across fragile new borders.",
         "vocab": [
           {
@@ -4536,7 +4552,7 @@ window.UNIT_DATA = {
           "para_ref": "[1.1–1.2]",
           "text": "<p><span class=\"para-ref\">[1.1]</span> Historians and politicians began <strong>debating</strong> whether the <strong>Treaty of Versailles</strong> was <strong>fair</strong> or <strong>workable</strong> almost before the ink dried. Its most influential early critic was British Treasury adviser John Maynard Keynes, who resigned from the Paris delegation in disgust in June 1919. Months later he published <em>The Economic Consequences of the Peace</em>, a runaway bestseller across Britain and America.</p>\n<p><span class=\"para-ref\">[1.2]</span> Keynes condemned Versailles as a vindictive \"Carthaginian peace\" designed to crush a rival permanently. He argued that stripping Germany’s coalmines, iron ore, and ships while piling on reparations would ruin trade and starve central Europe. Crucially, Keynes’s book convinced many British statesmen that Versailles was unjust, fuelling guilt that later encouraged Appeasement.</p>",
           "content": "<p><span class=\"para-ref\">[1.1]</span> Historians and politicians began <strong>debating</strong> whether the <strong>Treaty of Versailles</strong> was <strong>fair</strong> or <strong>workable</strong> almost before the ink dried. Its most influential early critic was British Treasury adviser John Maynard Keynes, who resigned from the Paris delegation in disgust in June 1919. Months later he published <em>The Economic Consequences of the Peace</em>, a runaway bestseller across Britain and America.</p>\n<p><span class=\"para-ref\">[1.2]</span> Keynes condemned Versailles as a vindictive \"Carthaginian peace\" designed to crush a rival permanently. He argued that stripping Germany’s coalmines, iron ore, and ships while piling on reparations would ruin trade and starve central Europe. Crucially, Keynes’s book convinced many British statesmen that Versailles was unjust, fuelling guilt that later encouraged Appeasement.</p>",
-          "level_4": "John Maynard Keynes resigned from the British delegation in 1919 and argued Versailles was an unworkable \"Carthaginian peace\" whose £6.6 billion reparations and land losses would bankrupt Germany and drag all Europe into crisis.",
+          "level_4": "John Maynard Keynes resigned from the British delegation in 1919 and argued Versailles was an unworkable \"Carthaginian peace\" whose massive unfixed reparations—later set at £6.6 billion in 1921— and land losses would bankrupt Germany and drag all Europe into crisis.",
           "prose_hash": "c454988fae",
           "image": "/images/aqa_conflict_interwar/ki_john_maynard_keynes.jpg",
           "image_alt": "Archival studio portrait photograph of British economist John Maynard Keynes",
@@ -4671,7 +4687,8 @@ window.UNIT_DATA = {
           "trigger": "Keynes’s 1919 Book, condemning Versailles as a \"Carthaginian Peace\".",
           "desc": "debating • John Maynard Keynes • Carthaginian peace • economic ruin",
           "connective": "Shaped British and American guilt for two decades—making later appeasement seem reasonable.",
-          "prose_hash": "c454988fae"
+          "prose_hash": "c454988fae",
+          "heading": "Why did economist John Maynard Keynes argue Versailles was unfair and unworkable?"
         },
         {
           "stage": 2,
@@ -4686,7 +4703,8 @@ window.UNIT_DATA = {
           "trigger": "Treaty of Brest-Litovsk (March 1918), proving Germany imposed far harsher terms.",
           "desc": "Treaty of Brest-Litovsk • 34% Russian population • harsher German precedent",
           "connective": "Challenged German claims of unfairness by showing how ruthlessly Germany treated defeated Russia.",
-          "prose_hash": "f3ba30b2aa"
+          "prose_hash": "f3ba30b2aa",
+          "heading": "How does Brest-Litovsk challenge claims that Versailles was uniquely harsh?"
         },
         {
           "stage": 3,
@@ -4701,7 +4719,8 @@ window.UNIT_DATA = {
           "trigger": "Extreme 1919 Urgency, forcing decisions in months amid famine and revolution.",
           "desc": "context of 1919 • starving Europe • Bolshevik fear • democratic voters",
           "connective": "Reminds historians to judge the Big Three by 1919 realities rather than 1939 hindsight.",
-          "prose_hash": "2eadd136e7"
+          "prose_hash": "2eadd136e7",
+          "heading": "Why does the context of 1919 make the peacemakers’ choices easier to understand?"
         },
         {
           "stage": 4,
@@ -4716,7 +4735,8 @@ window.UNIT_DATA = {
           "trigger": "Dawes Plan (1924) & Locarno (1925), proving peaceful revision was possible.",
           "desc": "Dawes Plan • Locarno • Young Plan • German recovery • Great Depression shock",
           "connective": "Showed Versailles did not automatically cause World War II—until the 1929 Depression shattered trust.",
-          "prose_hash": "272078bd15"
+          "prose_hash": "272078bd15",
+          "heading": "What evidence from 1924–1929 suggests Versailles was actually workable?"
         },
         {
           "stage": 5,
@@ -4731,7 +4751,8 @@ window.UNIT_DATA = {
           "trigger": "Middle-Ground Trap, uniting German resentment with unbroken German power.",
           "desc": "modern historical debate • fair vs flawed • enforcement failure • legacy",
           "connective": "Explains why Versailles left Europe balancing on a knife-edge that depended entirely on the new League of Nations.",
-          "prose_hash": "d0913ca873"
+          "prose_hash": "d0913ca873",
+          "heading": "Why do historians judge Versailles flawed yet not the only cause of war?"
         }
       ],
       "causal_domino_spine": {
@@ -5806,7 +5827,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -5816,7 +5837,7 @@ window.UNIT_DATA = {
             "spoken": "Peace Depended on the 1930s. Versailles did not make war automatic—lasting peace failed only when the Great Depression and weak 1930s enforcement cracked both pillars."
           }
         ],
-        "takeaway": "Judged in the panic of 1919, Versailles was fairer than Germany’s 1918 Brest-Litovsk treaty and proved workable during 1924–29 recovery—yet sitting awkwardly in the middle left it vulnerable when 1930s crises hit.",
+        "takeaway": "Judged in the panic of 1919, Versailles was fairer than Germany’s 1918 Brest-Litovsk treaty and proved workable during 1924–29 recovery—yet sitting awkwardly in the middle left it vulnerable when 1930s crises hit. Historians keep debating Versailles.",
         "spokenTakeaway": "Judged in the panic of 1919, Versailles was fairer than Germany’s 1918 Brest-Litovsk treaty and proved workable during 1924 to 1929 recovery—yet sitting awkwardly in the middle left it vulnerable when 1930s crises hit.",
         "vocab": [
           {
@@ -6044,7 +6065,8 @@ window.UNIT_DATA = {
           "trigger": "League Covenant (Jan 1920), pledging collective security to prevent future wars.",
           "desc": "Covenant aims • collective security • disarmament • improving living conditions • upholding Versailles",
           "connective": "Set ambitious global goals for peace and human welfare while tying the League tightly to the 1919 treaties.",
-          "prose_hash": "a1119cfc05"
+          "prose_hash": "a1119cfc05",
+          "heading": "What four core aims did the League of Nations Covenant set out in 1920?"
         },
         {
           "stage": 2,
@@ -6059,7 +6081,8 @@ window.UNIT_DATA = {
           "trigger": "Four Core Bodies, balancing democratic debate with great-power control.",
           "desc": "Assembly • Council • Permanent Court of International Justice • Secretariat",
           "connective": "Shared League work across the Assembly, Council, Permanent Court in The Hague, and Secretariat.",
-          "prose_hash": "b3e8ef515f"
+          "prose_hash": "b3e8ef515f",
+          "heading": "How did the main bodies inside the League of Nations share responsibilities?"
         },
         {
           "stage": 3,
@@ -6074,7 +6097,8 @@ window.UNIT_DATA = {
           "trigger": "Article 16 Sanctions, relying on moral shame and trade bans rather than troops.",
           "desc": "moral condemnation • economic sanctions • lack of a standing army",
           "connective": "Worked only when rival governments cared about world opinion and feared trade boycotts.",
-          "prose_hash": "74838fefa4"
+          "prose_hash": "74838fefa4",
+          "heading": "What powers could the League use to stop an aggressor, and what was missing?"
         },
         {
           "stage": 4,
@@ -6089,7 +6113,8 @@ window.UNIT_DATA = {
           "trigger": "Absence of the USA, leaving Britain and France to carry the League alone.",
           "desc": "absence of the USA • USSR • Germany • Anglo-French self-interest",
           "connective": "Drained the League of global financial muscle and painted it as a biased Anglo-French club.",
-          "prose_hash": "3c3d5e3989"
+          "prose_hash": "3c3d5e3989",
+          "heading": "Why did the absence of the USA, USSR, and Germany weaken the League from birth?"
         },
         {
           "stage": 5,
@@ -6104,7 +6129,8 @@ window.UNIT_DATA = {
           "trigger": "Unanimity Rule & Council Veto, allowing a single vote to block decisive action.",
           "desc": "structural weaknesses • unanimity rule • permanent veto • slow decisions",
           "connective": "Meant the League was built for polite peacetime debate rather than fast resistance against ruthless dictators.",
-          "prose_hash": "9f140bb071"
+          "prose_hash": "9f140bb071",
+          "heading": "How did the unanimity rule and voting structure paralyse the League?"
         }
       ],
       "causal_domino_spine": {
@@ -7157,7 +7183,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -7167,7 +7193,7 @@ window.UNIT_DATA = {
             "spoken": "High Ideals Built on Shaky Foundations. With Britain and France divided and America outside, Geneva could keep peace only when nations chose to cooperate."
           }
         ],
-        "takeaway": "Without the USA, USSR, or Germany at first, and crippled by zero standing army, annual Assembly meetings, and the unanimity veto rule, the League struggled whenever powerful nations defied Geneva.",
+        "takeaway": "Without the USA, USSR, or Germany at first, and crippled by zero standing army, annual Assembly meetings, and the unanimity veto rule, the League struggled whenever powerful nations defied Geneva. The League lacked a standing army.",
         "spokenTakeaway": "Without the USA, USSR, or Germany at first, and crippled by zero standing army, annual Assembly meetings, and the unanimity veto rule, the League struggled whenever powerful nations defied Geneva.",
         "vocab": [
           {
@@ -7403,7 +7429,8 @@ window.UNIT_DATA = {
           "trigger": "Peaceful Rulings (1921), proving small and medium nations could accept League verdicts.",
           "desc": "Aaland Islands (1921) • Upper Silesia (1921) • plebiscite • peaceful arbitration",
           "connective": "Gave early supporters real proof that calm mediation could settle tense post-war border rows.",
-          "prose_hash": "016e319273"
+          "prose_hash": "016e319273",
+          "heading": "How did the League resolve Aaland Islands and Upper Silesia in 1921?"
         },
         {
           "stage": 2,
@@ -7418,7 +7445,8 @@ window.UNIT_DATA = {
           "trigger": "Polish Occupation of Vilna (1920), ignored by France to keep a Polish ally.",
           "desc": "Vilna (1920) • Polish seizure • Anglo-French inaction • double standards",
           "connective": "Exposed right away that Britain and France would overlook aggression by a useful strategic ally.",
-          "prose_hash": "00031e1e48"
+          "prose_hash": "00031e1e48",
+          "heading": "Why did the League fail to reverse Poland’s seizure of Vilna in 1920?"
         },
         {
           "stage": 3,
@@ -7433,7 +7461,8 @@ window.UNIT_DATA = {
           "trigger": "Corfu Bombardment (1923), showing a great-power dictator could bypass the League.",
           "desc": "Corfu (1923) • Benito Mussolini • Conference of Ambassadors • 50 million lire",
           "connective": "Taught ruthless leaders a dangerous lesson: threaten force and Britain and France would cave in.",
-          "prose_hash": "412f872151"
+          "prose_hash": "412f872151",
+          "heading": "Why was the 1923 Corfu Crisis such a damaging failure for the League?"
         },
         {
           "stage": 4,
@@ -7448,7 +7477,8 @@ window.UNIT_DATA = {
           "trigger": "October 1925 Border Clash, swiftly halted by League observers and threat of sanctions.",
           "desc": "Bulgaria (1925) • swift ceasefire • sanctions threat • double standards",
           "connective": "Proved the League could halt war in days—yet only when the aggressor was a small country.",
-          "prose_hash": "e950326dbd"
+          "prose_hash": "e950326dbd",
+          "heading": "Why did the League succeed in Bulgaria in 1925, yet still face criticism?"
         },
         {
           "stage": 5,
@@ -7463,7 +7493,8 @@ window.UNIT_DATA = {
           "trigger": "Nansen Passports & Health/Slavery Campaigns, saving millions of ordinary lives.",
           "desc": "humanitarian commissions • refugees • health • slavery • ILO",
           "connective": "Delivered lasting global achievements that outlived the League’s later political collapse.",
-          "prose_hash": "268faeced4"
+          "prose_hash": "268faeced4",
+          "heading": "What did the League’s humanitarian commissions and ILO achieve?"
         }
       ],
       "causal_domino_spine": {
@@ -8538,7 +8569,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -8548,7 +8579,7 @@ window.UNIT_DATA = {
             "spoken": "Humanitarian Gains, Political Warning. By 1925, the League proved vital for world health and refugees, yet Corfu and Vilna warned bullies could bend the rules."
           }
         ],
-        "takeaway": "In the early 1920s, the League solved minor disputes like the Aaland Islands and Bulgaria and achieved lasting humanitarian gains, yet Vilna and Corfu proved great powers could still defy Geneva.",
+        "takeaway": "In the early 1920s, the League solved minor disputes like the Aaland Islands and Bulgaria and achieved lasting humanitarian gains, yet Vilna and Corfu proved great powers could still defy Geneva. Commissions also fought slavery.",
         "spokenTakeaway": "In the early 1920s, the League solved minor disputes like the Aaland Islands and Bulgaria and achieved lasting humanitarian gains, yet Vilna and Corfu proved great powers could still defy Geneva.",
         "vocab": [
           {
@@ -8784,7 +8815,8 @@ window.UNIT_DATA = {
           "trigger": "Locarno Treaties (1925), voluntarily confirming Germany’s western borders.",
           "desc": "diplomacy outside the League • Locarno Treaties 1925 • western borders • eastern silence",
           "connective": "Created warm European reconciliation while quietly leaving Germany’s eastern borders open to future challenge.",
-          "prose_hash": "3b1da77791"
+          "prose_hash": "3b1da77791",
+          "heading": "What did the 1925 Locarno Treaties achieve, and what dangerous gap remained?"
         },
         {
           "stage": 2,
@@ -8799,7 +8831,8 @@ window.UNIT_DATA = {
           "trigger": "Kellogg-Briand Pact (1928), renouncing war as national policy with zero enforcement.",
           "desc": "Kellogg-Briand Pact 1928 • 65 nations • renounced war • no enforcement",
           "connective": "Raised public hopes of permanent peace while creating no penalties if any nation broke its word.",
-          "prose_hash": "ea8ddde422"
+          "prose_hash": "ea8ddde422",
+          "heading": "Why did the 1928 Kellogg-Briand Pact prove symbolic rather than effective?"
         },
         {
           "stage": 3,
@@ -8814,7 +8847,8 @@ window.UNIT_DATA = {
           "trigger": "October 1929 Wall Street Crash, spreading mass unemployment and trade wars globally.",
           "desc": "Great Depression • US loan recalls • trade tariffs • economic nationalism",
           "connective": "Destroyed the 1920s prosperity on which international goodwill had quietly depended.",
-          "prose_hash": "9ba40ecc17"
+          "prose_hash": "9ba40ecc17",
+          "heading": "How did the 1929 Great Depression shatter international cooperation?"
         },
         {
           "stage": 4,
@@ -8829,7 +8863,8 @@ window.UNIT_DATA = {
           "trigger": "Mass Despair, propelling extremists and militarists toward conquest.",
           "desc": "aggression • Japanese silk collapse • German unemployment • territorial expansion",
           "connective": "Turned economic misery directly into violent empire-building across Asia and Europe.",
-          "prose_hash": "6e8bb05e5a"
+          "prose_hash": "6e8bb05e5a",
+          "heading": "Why did the Great Depression fuel aggression in Japan, Italy, and Germany?"
         },
         {
           "stage": 5,
@@ -8844,7 +8879,8 @@ window.UNIT_DATA = {
           "trigger": "Hitler’s October 1933 Walkout, ending the League’s last hope of disarmament.",
           "desc": "World Disarmament Conference • French fear • German equality demand • 1933 walkout",
           "connective": "Ended the Covenant’s dream of disarmament and opened the 1930s European arms race.",
-          "prose_hash": "2dcf32000e"
+          "prose_hash": "2dcf32000e",
+          "heading": "Why did the League’s 1932–1933 World Disarmament Conference end in total failure?"
         }
       ],
       "causal_domino_spine": {
@@ -9876,7 +9912,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -10122,7 +10158,8 @@ window.UNIT_DATA = {
           "trigger": "Mukden Incident (Sep 1931), staging a railway blast to seize Chinese Manchuria.",
           "desc": "Mukden Incident (1931) • Japanese invasion of Manchuria • Manchukuo • Chinese appeal",
           "connective": "Presented the League with its first major test against a permanent Council member committing barefaced conquest.",
-          "prose_hash": "84fd7a91c0"
+          "prose_hash": "84fd7a91c0",
+          "heading": "How did the 1931 Mukden Incident spark the Manchurian Crisis?"
         },
         {
           "stage": 2,
@@ -10137,7 +10174,8 @@ window.UNIT_DATA = {
           "trigger": "Lytton Report (Oct 1932), arriving a full year late with zero sanctions attached.",
           "desc": "Lytton Report (1932) • 12-month delay • Japan leaving the League (1933) • zero sanctions",
           "connective": "Proved to watching European dictators that Geneva moved slowly, refused sanctions, and could not stop conquest.",
-          "prose_hash": "bbc213f4e1"
+          "prose_hash": "bbc213f4e1",
+          "heading": "Why did the 1932 Lytton Report fail to stop Japanese aggression in Manchuria?"
         },
         {
           "stage": 3,
@@ -10152,7 +10190,8 @@ window.UNIT_DATA = {
           "trigger": "October 1935 Invasion of Abyssinia, testing the League right on Europe’s doorstep.",
           "desc": "Mussolini • invasion of Abyssinia (1935) • Haile Selassie • appeal • Suez Canal • ban oil",
           "connective": "Removed every geographic excuse Britain and France had used in distant Manchuria.",
-          "prose_hash": "aea4638a4b"
+          "prose_hash": "aea4638a4b",
+          "heading": "Why did refusing to close Suez or ban oil doom Abyssinia?"
         },
         {
           "stage": 4,
@@ -10167,7 +10206,8 @@ window.UNIT_DATA = {
           "trigger": "Hoare-Laval Pact (Dec 1935), secretly offering Mussolini two-thirds of Abyssinia.",
           "desc": "Hoare-Laval Pact (December 1935) • secret betrayal • Rome-Berlin Axis (1936)",
           "connective": "Exposed Anglo-French hypocrisy to the entire world and still drove Mussolini straight into Hitler’s camp.",
-          "prose_hash": "1bb2e47780"
+          "prose_hash": "1bb2e47780",
+          "heading": "How did the Hoare-Laval Pact destroy the League and backfire?"
         },
         {
           "stage": 5,
@@ -10182,7 +10222,8 @@ window.UNIT_DATA = {
           "trigger": "Death of Collective Security (1936), forcing nations to rearm or appease.",
           "desc": "peacekeeping body • self-interest • absence of USA • Great Depression • dictators",
           "connective": "Ended the era of collective security and cleared the road directly toward Appeasement and World War II.",
-          "prose_hash": "1d2eda255b"
+          "prose_hash": "1d2eda255b",
+          "heading": "Why did the League of Nations ultimately fail as a peacekeeping body by 1936?"
         }
       ],
       "causal_domino_spine": {
@@ -11248,7 +11289,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -11258,7 +11299,7 @@ window.UNIT_DATA = {
             "spoken": "Collective Security Dead by 1936. When Geneva dropped Italian sanctions in July 1936, small nations abandoned collective security and Hitler knew nobody would stop him."
           }
         ],
-        "takeaway": "By 1936, missing great powers, Depression fear, Anglo-French betrayal in the Hoare-Laval Pact, and ruthless aggression in Manchuria and Abyssinia killed the League as a peacekeeping body.",
+        "takeaway": "By 1936, missing great powers, Depression fear, Anglo-French betrayal in the Hoare-Laval Pact, and ruthless aggression in Manchuria and Abyssinia killed the League as a peacekeeping body. Following the Japanese invasion of Manchuria and Japan leaving the League in 1933, Britain and France refused to close the Suez Canal or ban oil despite December 1935 Hoare-Laval anger.",
         "spokenTakeaway": "By 1936, missing great powers, Depression fear, Anglo-French betrayal in the Hoare-Laval Pact, and ruthless aggression in Manchuria and Abyssinia killed the League as a peacekeeping body.",
         "vocab": [
           {
@@ -11494,7 +11535,8 @@ window.UNIT_DATA = {
           "trigger": "Four Interlocking Goals, aiming to smash Versailles and conquer eastern Europe.",
           "desc": "overturning Versailles • Lebensraum • Grossdeutschland • destroying Communism",
           "connective": "Put Nazi Germany on a direct collision course with the 1919 peace settlement and the Soviet Union.",
-          "prose_hash": "fff12bc786"
+          "prose_hash": "fff12bc786",
+          "heading": "What four core foreign policy aims drove Adolf Hitler from 1933?"
         },
         {
           "stage": 2,
@@ -11509,7 +11551,8 @@ window.UNIT_DATA = {
           "trigger": "Dollfuss Affair (July 1934), forcing Hitler to back down when Mussolini moved troops.",
           "desc": "Disarmament Conference (1933) • Dollfuss Affair (1934) • Mussolini blocks Hitler",
           "connective": "Showed Hitler that firm resistance still stopped him—while convincing him he needed Italy as an ally.",
-          "prose_hash": "c36f02ceeb"
+          "prose_hash": "c36f02ceeb",
+          "heading": "What happened in Hitler’s 1933 exit and the 1934 Dollfuss Affair?"
         },
         {
           "stage": 3,
@@ -11524,7 +11567,8 @@ window.UNIT_DATA = {
           "trigger": "90% Saar Vote & March 1935 Conscription, openly tearing up Versailles’s army cap.",
           "desc": "Saar Plebiscite (1935) • German rearmament • Luftwaffe • conscription",
           "connective": "Handed Hitler huge domestic prestige and shattered the 100,000-man Versailles ceiling in broad daylight.",
-          "prose_hash": "7b793805c7"
+          "prose_hash": "7b793805c7",
+          "heading": "How did the 1935 Saar Plebiscite and open rearmament boost Hitler’s confidence?"
         },
         {
           "stage": 4,
@@ -11539,7 +11583,8 @@ window.UNIT_DATA = {
           "trigger": "Anglo-German Naval Agreement (June 1935), letting Germany build warships legally.",
           "desc": "Anglo-German Naval Agreement (1935) • 35% Royal Navy • 45% submarines • French fury",
           "connective": "Broke the Stresa Front apart and showed Britain was willing to bypass Versailles privately.",
-          "prose_hash": "8a167c1d92"
+          "prose_hash": "8a167c1d92",
+          "heading": "Why did the June 1935 Anglo-German Naval Agreement shock France and help Hitler?"
         },
         {
           "stage": 5,
@@ -11554,7 +11599,8 @@ window.UNIT_DATA = {
           "trigger": "March 1936 Rhineland Gamble, succeeding completely due to Allied inaction.",
           "desc": "Remilitarisation of the Rhineland (March 1936) • Allied inaction • turning point",
           "connective": "Handed Hitler Germany’s western shield and convinced him Britain and France lacked the nerve to fight.",
-          "prose_hash": "73e95c3fa7"
+          "prose_hash": "73e95c3fa7",
+          "heading": "Why was the March 1936 Remilitarisation of the Rhineland a turning point?"
         }
       ],
       "causal_domino_spine": {
@@ -12594,7 +12640,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -12604,7 +12650,7 @@ window.UNIT_DATA = {
             "spoken": "Versailles Military Limits Broken. Winning the Rhineland unopposed silenced cautious German generals and convinced Hitler that Britain and France would never fight."
           }
         ],
-        "takeaway": "Step by step between 1933 and March 1936, Hitler used rearmament, the Saar plebiscite, the Anglo-German Naval Pact, and Allied inaction in the Rhineland to shred Versailles’s military limits.",
+        "takeaway": "Step by step between 1933 and March 1936, Hitler used rearmament, the Saar plebiscite, the Anglo-German Naval Pact, and Allied inaction in the Rhineland to shred Versailles’s military limits. After leaving the Disarmament Conference in 1933, Hitler staged the March 1936 remilitarisation of the Rhineland.",
         "spokenTakeaway": "Step by step between 1933 and March 1936, Hitler used rearmament, the Saar plebiscite, the Anglo-German Naval Pact, and Allied inaction in the Rhineland to shred Versailles’s military limits.",
         "vocab": [
           {
@@ -12840,7 +12886,8 @@ window.UNIT_DATA = {
           "trigger": "Bombing of Guernica (April 1937), terrifying Europe with Blitzkrieg air power.",
           "desc": "Spanish Civil War • Guernica • Condor Legion • Blitzkrieg rehearsal",
           "connective": "Gave Hitler combat practice and terrified British and French voters about future air raids.",
-          "prose_hash": "88c2947029"
+          "prose_hash": "88c2947029",
+          "heading": "Why was Hitler’s intervention in Spain and Guernica so significant?"
         },
         {
           "stage": 2,
@@ -12855,7 +12902,8 @@ window.UNIT_DATA = {
           "trigger": "Rome-Berlin Axis (1936) & Anti-Comintern Pact (1936–37), uniting three aggressors.",
           "desc": "Rome-Berlin Axis • Anti-Comintern Pact (1936–37) • Italy drops Austria • global threat",
           "connective": "Cleared Italy out of Austria’s defence and confronted Britain with three enemies across Europe and Asia.",
-          "prose_hash": "f22a0b0543"
+          "prose_hash": "f22a0b0543",
+          "heading": "How did the Axis and Anti-Comintern Pact shift power in 1936–37?"
         },
         {
           "stage": 3,
@@ -12870,7 +12918,8 @@ window.UNIT_DATA = {
           "trigger": "Schuschnigg’s Independence Plebiscite (March 1938), provoking Hitler’s invasion threat.",
           "desc": "Schuschnigg • Austrian Nazis • plebiscite • German ultimatum",
           "connective": "Exposed how Hitler used local Nazi agitation and threats of invasion to topple neighbouring governments.",
-          "prose_hash": "0f3e1eb7b2"
+          "prose_hash": "0f3e1eb7b2",
+          "heading": "How did Hitler corner Austrian Chancellor Kurt Schuschnigg in early 1938?"
         },
         {
           "stage": 4,
@@ -12885,7 +12934,8 @@ window.UNIT_DATA = {
           "trigger": "Anschluss (12 March 1938), absorbing Austria under cheering crowds and silent Allies.",
           "desc": "Anschluss with Austria (March 1938) • rigged 99.7% plebiscite • British/French reactions",
           "connective": "Handed Hitler Austria’s gold, iron, and 100,000 soldiers while surrounding Czechoslovakia on three sides.",
-          "prose_hash": "00b96b0e8d"
+          "prose_hash": "00b96b0e8d",
+          "heading": "How did Hitler achieve Anschluss, and how did Britain and France react?"
         },
         {
           "stage": 5,
@@ -12900,7 +12950,8 @@ window.UNIT_DATA = {
           "trigger": "Sudeten German Unrest (Spring 1938), engineered to break democratic Czechoslovakia.",
           "desc": "Sudetenland Crisis • 3 million Germans • Czech defences • Škoda arms works",
           "connective": "Set the stage for the dramatic September 1938 confrontation at Munich.",
-          "prose_hash": "f5b144dd1b"
+          "prose_hash": "f5b144dd1b",
+          "heading": "Why was Czechoslovakia’s Sudetenland Hitler’s immediate next target after Austria?"
         }
       ],
       "causal_domino_spine": {
@@ -13953,7 +14004,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -13963,7 +14014,7 @@ window.UNIT_DATA = {
             "spoken": "Europe Pushed to the Brink of War. Unlike Austria, Czechoslovakia held defence pacts with France and the USSR—turning Hitler’s next demand into a war crisis."
           }
         ],
-        "takeaway": "After testing Blitzkrieg at Guernica and forging the Axis pact with Italy and Japan, Hitler absorbed Austria in March 1938—surrounding democratic Czechoslovakia on three sides and igniting the Sudetenland Crisis.",
+        "takeaway": "After testing Blitzkrieg at Guernica and forging the Axis pact with Italy and Japan, Hitler absorbed Austria in March 1938—surrounding democratic Czechoslovakia on three sides and igniting the Sudetenland Crisis. Weak British and French reactions encouraged Hitler.",
         "spokenTakeaway": "After testing Blitzkrieg at Guernica and forging the Axis pact with Italy and Japan, Hitler absorbed Austria in March 1938, surrounding democratic Czechoslovakia on three sides and igniting the Sudetenland Crisis.",
         "vocab": [
           {
@@ -14191,7 +14242,8 @@ window.UNIT_DATA = {
           "trigger": "Appeasement Strategy, trading concessions to buy rearmament time and avoid slaughter.",
           "desc": "Neville Chamberlain • Appeasement • arguments for • buy time • war horror • fear of Communism",
           "connective": "Reflected sincere, widely supported British hopes that reasonable concessions could avert another world war.",
-          "prose_hash": "2c57e1b676"
+          "prose_hash": "2c57e1b676",
+          "heading": "What were the main arguments for Neville Chamberlain’s policy of Appeasement?"
         },
         {
           "stage": 2,
@@ -14206,7 +14258,8 @@ window.UNIT_DATA = {
           "trigger": "Anti-Appeasement Warnings, arguing Hitler’s appetite only grew with every concession.",
           "desc": "Winston Churchill • Eleanor Rathbone • arguments against • emboldened Hitler",
           "connective": "Exposed the central flaw of trusting a dictator whose aims in Mein Kampf went far beyond Versailles.",
-          "prose_hash": "2608209b1e"
+          "prose_hash": "2608209b1e",
+          "heading": "Why did Churchill and Eleanor Rathbone fiercely oppose Appeasement?"
         },
         {
           "stage": 3,
@@ -14221,7 +14274,8 @@ window.UNIT_DATA = {
           "trigger": "Munich Conference (29–30 Sep 1938), handing the Sudetenland to Germany to save peace.",
           "desc": "Sudetenland Crisis • Munich Conference (September 1938) • \"Peace for our time\"",
           "connective": "Prevented war in autumn 1938—but only by carving up a sovereign democracy behind closed doors.",
-          "prose_hash": "39de8e189b"
+          "prose_hash": "39de8e189b",
+          "heading": "What happened during the September 1938 Sudetenland Crisis and Munich Conference?"
         },
         {
           "stage": 4,
@@ -14236,7 +14290,8 @@ window.UNIT_DATA = {
           "trigger": "Exclusion of Prague & Moscow, crippling Czech defences and convincing Stalin Britain was untrustworthy.",
           "desc": "exclusion of Czechoslovakia • USSR • lost mountain forts • Stalin’s distrust",
           "connective": "Shattered the last chance of a united West-Soviet front against Nazi Germany.",
-          "prose_hash": "f508503137"
+          "prose_hash": "f508503137",
+          "heading": "Why was the exclusion of Czechoslovakia and the USSR at Munich so disastrous?"
         },
         {
           "stage": 5,
@@ -14251,7 +14306,8 @@ window.UNIT_DATA = {
           "trigger": "March 1939 Invasion of Prague, proving Hitler sought European domination, not justice.",
           "desc": "occupation of the rest of Czechoslovakia (March 1939) • end of Appeasement • Poland next",
           "connective": "Shattered every remaining excuse for trusting Hitler and forced Britain to guarantee Poland.",
-          "prose_hash": "0eba9d066b"
+          "prose_hash": "0eba9d066b",
+          "heading": "Why did the March 1939 occupation of Czechoslovakia mark the end of Appeasement?"
         }
       ],
       "causal_domino_spine": {
@@ -15297,7 +15353,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -15307,7 +15363,7 @@ window.UNIT_DATA = {
             "spoken": "Appeasement Shattered, War Looms. By seizing non-German Czechs and Skoda factories, Hitler proved Churchill right—forcing Britain to rearm fast before Poland was attacked."
           }
         ],
-        "takeaway": "Chamberlain traded away the Sudetenland at Munich in September 1938 to buy rearmament time and avoid war, yet excluding Prague and Stalin backfired when Hitler seized all Czechoslovakia in March 1939.",
+        "takeaway": "Chamberlain traded away the Sudetenland at Munich in September 1938 to buy rearmament time and avoid war, yet excluding Prague and Stalin backfired when Hitler seized all Czechoslovakia in March 1939. Following the exclusion of Czechoslovakia, Hitler seized the rest of Czechoslovakia in March 1939.",
         "spokenTakeaway": "Chamberlain traded away the Sudetenland at Munich in September 1938 to buy rearmament time and avoid war, yet excluding Prague and Stalin backfired when Hitler seized all Czechoslovakia in March 1939.",
         "vocab": [
           {
@@ -15535,7 +15591,8 @@ window.UNIT_DATA = {
           "trigger": "Breakdown of Anglo-French-Soviet Talks (Aug 1939), leaving Stalin open to Berlin.",
           "desc": "British and French guarantee to Poland • breakdown of Anglo-French-Soviet talks • mutual distrust",
           "connective": "Drew a clear red line in Poland while failing to secure the one eastern ally capable of defending it.",
-          "prose_hash": "777a12e6c3"
+          "prose_hash": "777a12e6c3",
+          "heading": "Why did the Anglo-French-Soviet talks break down in summer 1939?"
         },
         {
           "stage": 2,
@@ -15550,7 +15607,8 @@ window.UNIT_DATA = {
           "trigger": "Nazi-Soviet Pact (23 Aug 1939), stunning the world with a secret plan to split Poland.",
           "desc": "Nazi-Soviet Pact (August 1939) • motives of Stalin and Hitler • secret Polish partition",
           "connective": "Removed Hitler’s fear of a two-front war and made the invasion of Poland practically certain.",
-          "prose_hash": "85d6674a4a"
+          "prose_hash": "85d6674a4a",
+          "heading": "Why did Stalin and Hitler sign the August 1939 Nazi-Soviet Pact?"
         },
         {
           "stage": 3,
@@ -15565,7 +15623,8 @@ window.UNIT_DATA = {
           "trigger": "Invasion of Poland (1 September 1939), launching Blitzkrieg across Europe.",
           "desc": "Invasion of Poland (1 September 1939) • Danzig & Westerplatte • Blitzkrieg",
           "connective": "Put Britain and France’s March 1939 guarantee to the ultimate test.",
-          "prose_hash": "965267d697"
+          "prose_hash": "965267d697",
+          "heading": "How did Hitler launch the Invasion of Poland on 1 September 1939?"
         },
         {
           "stage": 4,
@@ -15580,7 +15639,8 @@ window.UNIT_DATA = {
           "trigger": "British/French Declarations of War (3 September 1939), beginning WWII in Europe.",
           "desc": "British/French declarations of war (3 September 1939) • Hitler stunned • WWII begins",
           "connective": "Shattered Hitler’s gamble of a short local war and plunged Europe into six years of global conflict.",
-          "prose_hash": "e3b96f63a6"
+          "prose_hash": "e3b96f63a6",
+          "heading": "Why did Britain and France finally declare war on Germany on 3 September 1939?"
         },
         {
           "stage": 5,
@@ -15595,7 +15655,8 @@ window.UNIT_DATA = {
           "trigger": "Interlocking Responsibility, linking 1919 roots, 1929 Depression, and Hitler’s drive.",
           "desc": "responsibility for WWII • Hitler’s aggression • Appeasement • League collapse • Stalin’s pact",
           "connective": "Unites all three Parts of the course into a sustained Grade 9 judgement on why inter-war peace failed.",
-          "prose_hash": "d89bf1fc25"
+          "prose_hash": "d89bf1fc25",
+          "heading": "How do historians weigh responsibility for war breaking out in 1939?"
         }
       ],
       "causal_domino_spine": {
@@ -15680,7 +15741,7 @@ window.UNIT_DATA = {
           "question_badge": "AQA Visual Source Utility",
           "question_type": "AQA Visual Source Utility",
           "question": "Source A mocks the Nazi-Soviet Pact as a cynical marriage of convenience. How do you know?",
-          "model_answer": "Berryman draws sworn ideological enemies Hitler (covered in swastikas) and Stalin (in a bridal veil beside a hammer-and-sickle wedding cake) smiling awkwardly at their wedding while the caption asks \"Wonder How Long the Honeymoon Will Last?\", mocking a purely temporary alliance built on mutual distrust and Poland’s partition.",
+          "model_answer": "Berryman draws sworn ideological enemies Hitler (covered in swastikas) and Stalin (in a bridal veil beside a hammer-and-sickle wedding cake) smiling awkwardly at their wedding while the caption asks \"Wonder How Long the Honeymoon Will Last?\", mocking a purely temporary non-aggression pact built on mutual distrust and Poland’s partition.",
           "context": "Published just after Germany and the USSR partitioned Poland in September 1939, Berryman rightly doubted the pact would last—Hitler betrayed Stalin and invaded the USSR less than two years later in June 1941.",
           "source_context": "Published just after Germany and the USSR partitioned Poland in September 1939, Berryman rightly doubted the pact would last—Hitler betrayed Stalin and invaded the USSR less than two years later in June 1941.",
           "teacher_notes": {
@@ -16160,7 +16221,7 @@ window.UNIT_DATA = {
           "options": [
             "Immediate German withdrawal from Poland by 11:00 a.m.",
             "Immediate return of annexed Austria to Hungarian rule",
-            "Reparation payments of £6.6 billion in gold bullion",
+            "Reparation payments of £6.6 billion in gold reserves",
             "Germany rejoining the League of Nations Council at once"
           ],
           "answer": "Immediate German withdrawal from Poland by 11:00 a.m.",
@@ -16662,7 +16723,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -16672,7 +16733,7 @@ window.UNIT_DATA = {
             "spoken": "Hitler’s Aims Above Enabling Crises. Without Hitler’s drive for Lebensraum and military gamble against Poland, earlier crises alone would not have sparked global war."
           }
         ],
-        "takeaway": "After failed Moscow talks led to the August 1939 Nazi-Soviet Pact, Hitler’s 1 September invasion of Poland forced Britain and France to declare war—with Hitler bearing primary responsibility above enabling crises.",
+        "takeaway": "After failed Moscow talks led to the August 1939 Nazi-Soviet Pact, Hitler’s 1 September invasion of Poland forced Britain and France to declare war—with Hitler bearing primary responsibility above enabling crises. The pact reflected the shared motives of Stalin and Hitler.",
         "spokenTakeaway": "After failed Moscow talks led to the August 1939 Nazi-Soviet Pact, Hitler’s 1 September invasion of Poland forced Britain and France to declare war—with Hitler bearing primary responsibility above enabling crises.",
         "vocab": [
           {

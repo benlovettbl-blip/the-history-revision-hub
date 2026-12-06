@@ -89,7 +89,7 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "score": "5 / 8 marks",
             "level": "Level 3 (Developed Explanation)",
             "badge": "Grade 5–6",
-            "text": "<p>Winning Stamford Bridge (25 September 1066) forced Harold to march 190 miles north and south at brutal speed while suffering heavy housecarl losses. When Duke William landed unopposed at Pevensey on 28 September and burned Sussex estates, exhausted English survivors rushed into Hastings without Edwin and Morcar’s fresh northern troops.</p>",
+            "text": "<p>Winning Stamford Bridge (25 September 1066) forced Harold to march 190 miles north and 250 miles south at brutal speed while suffering heavy housecarl losses. When Duke William landed unopposed at Pevensey on 28 September and burned Sussex estates, exhausted English survivors rushed into Hastings without Edwin and Morcar’s fresh northern troops.</p>",
             "verdict": "Level 3 (5/8) — Clear two-sided or twin-factor explanation; deepen exact 1066–c1100 precision for Level 4."
           },
           "tier_8m": {

@@ -649,7 +649,7 @@
       "rawId": "2018_summer_usa",
       "title": "2018 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "Civil rights organisations in the early 1950s",
       "url": "usa_mock_1.html",
@@ -663,7 +663,7 @@
       "rawId": "2019_summer_usa",
       "title": "2019 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "Achievements of the civil rights movement in the years 1964–65",
       "url": "usa_mock_2.html",
@@ -677,7 +677,7 @@
       "rawId": "2020_summer_usa",
       "title": "2020 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "The March on Washington (1963)",
       "url": "usa_mock_3.html",
@@ -691,7 +691,7 @@
       "rawId": "2022_summer_usa",
       "title": "2022 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "The methods of the Black Panther Party",
       "url": "usa_mock_4.html",
@@ -705,7 +705,7 @@
       "rawId": "2023_summer_usa",
       "title": "2023 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "The Freedom Summer (1964)",
       "url": "usa_mock_5.html",
@@ -719,7 +719,7 @@
       "rawId": "2024_summer_usa",
       "title": "2024 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "Achievements of Martin Luther King in the civil rights movement",
       "url": "usa_mock_6.html",
@@ -733,7 +733,7 @@
       "rawId": "2025_summer_usa",
       "title": "2025 Exam-Style Practice Paper",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "Escalation of US involvement in the conflict in Vietnam in the 1960s",
       "url": "usa_mock_7.html",
@@ -747,7 +747,7 @@
       "rawId": "mock_exam_5",
       "title": "Best Guess Mock Exam 5: US Search & Destroy vs Vietcong Guerrilla Tactics (1965–68)",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "The effectiveness of US search and destroy tactics versus Vietcong guerrilla tactics",
       "url": "usa_mock_8.html",
@@ -761,7 +761,7 @@
       "rawId": "mock_exam_8",
       "title": "Best Guess Mock Exam 8: Non-Violent Direct Action and the Birmingham Campaign (1960–63)",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "The significance of the Birmingham Campaign (1963)",
       "url": "usa_mock_9.html",
@@ -775,7 +775,7 @@
       "rawId": "mock_exam_9",
       "title": "Best Guess Mock Exam 9: Peaceful Protests and their Impact (1963–65)",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "The impact of peaceful protests and the role of presidents in passing civil rights legislation",
       "url": "usa_mock_10.html",
@@ -789,7 +789,7 @@
       "rawId": "mock_exam_4",
       "title": "Best Guess Mock Exam 4: School Desegregation and Little Rock (1957)",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "the Little Rock High School crisis (1957)",
       "url": "usa_mock_11.html",
@@ -803,7 +803,7 @@
       "rawId": "mock_exam_10",
       "title": "Best Guess Mock Exam 10: Opposition and Civil Rights Acts (1957–60)",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "the opposition to the civil rights movement in the late 1950s",
       "url": "usa_mock_12.html",
@@ -817,7 +817,7 @@
       "rawId": "mock_exam_11",
       "title": "Best Guess Mock Exam 11: Limitations of Civil Rights Progress (1965–75)",
       "paper_reference": "1HI0/33",
-      "time_minutes": 80,
+      "time_minutes": 90,
       "total_marks": 52,
       "enquiry_topic": "the limitations of civil rights progress in the years 1968–75",
       "url": "usa_mock_13.html",
@@ -938,6 +938,10 @@
           {
             "misconception": "President Truman's Executive Order 9981 (July 1948) ended racial segregation across civilian life in the South.",
             "correction": "Executive Order 9981 desegregated only the United States Armed Forces following the wartime Double V Campaign, leaving state-level civilian Jim Crow laws untouched across Southern schools, buses, and waiting rooms."
+          },
+          {
+            "misconception": "Spending whole exam paragraphs on pre-1954 WWII Double V or early NAACP history.",
+            "correction": "Edexcel Option 33 begins in 1954: keep pre-1954 background (NAACP, CORE, Truman 1948) to one brief contextual sentence before focusing on 1954–75."
           }
         ],
         "send_adaptation": "Start with the Visual Story Sheet ('What Was the Position of Black Americans in the Early 1950s?') and Studio Audio read-aloud to pre-teach de jure segregation and disenfranchisement before tackling text blocks. Use the Block 5 Concept Diagram ('Challenging Jim Crow: Legal Litigation, Economic Boycotts, Direct Action') alongside the Workbook Verso 5-Stage Enquiry Roadmap so learners can separate Thurgood Marshall's NAACP courtroom lawsuits from CORE's 1947 Journey of Reconciliation.",
@@ -1872,7 +1876,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was legal segregation and voting barriers under Jim Crow laws. Southern states enforced 'separate but equal' facilities in schools, buses, and parks while white registrars forced Black applicants to pay poll taxes and pass impossible literacy tests.</p><p>Another reason was violent and economic intimidation. Ku Klux Klan terror, complicit local police, all-white juries, and white employers firing or evicting NAACP supporters made challenging segregation extremely dangerous.</p>",
                 "verdict": "AO1/AO2 (6 marks). Descriptive narrative covering legal discrimination and violent intimidation, but lacking explicit causal link conclusions."
               },
@@ -1889,7 +1893,8 @@
               "Jim Crow laws and legal disenfranchisement",
               "The Ku Klux Klan (KKK) and white supremacist terror"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -1898,7 +1903,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the position of Black Americans in the Southern states in the early 1950s? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Pair the visible everyday humiliation of de jure segregation in Source B's transit sign with the political and economic disenfranchisement documented in Amzie Moore's NAACP deposition in Source C.",
+            "examiner_tip": "Pair the visible everyday humiliation of de jure segregation in Source B's transit sign with the political and economic disenfranchisement documented in Amzie Moore's NAACP deposition in Source C. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -3656,7 +3661,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason Brown was a turning point was that Chief Justice Earl Warren declared that 'separate educational facilities are inherently unequal'. This overturned the 1896 Plessy v. Ferguson ruling and proved the 14th Amendment protected Black school children.</p><p>Another reason was that it was a huge victory for the NAACP and Thurgood Marshall. The ruling inspired civil rights activists across the South, leading to the Little Rock Nine attempting to integrate Central High School in 1957.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of the Supreme Court ruling, but lacking explicit causal link conclusions."
               },
@@ -3673,7 +3678,8 @@
               "The legal doctrine of 'separate but equal'",
               "The role of the NAACP and Thurgood Marshall"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -3682,7 +3688,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into white opposition to school desegregation in the Southern states in the years 1954–57? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Contrast congressional 'Massive Resistance' in Source B (the 1956 Southern Manifesto) with executive state-level obstruction in Source C (Governor Faubus's 1957 broadcast at Little Rock), testing Faubus's 'public order' claim against contextual knowledge.",
+            "examiner_tip": "Contrast congressional 'Massive Resistance' in Source B (the 1956 Southern Manifesto) with executive state-level obstruction in Source C (Governor Faubus's 1957 broadcast at Little Rock), testing Faubus's 'public order' claim against contextual knowledge. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -5437,7 +5443,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason the boycott succeeded was grassroots organisation under the Montgomery Improvement Association (MIA) and Martin Luther King Jr. After Rosa Parks’s arrest on 1 December 1955 and Jo Ann Robinson’s 35,000 leaflets, Black residents ran a 300-car pool and walked to work for 381 days.</p><p>Another reason was economic pressure combined with court action. Black passengers made up roughly 75% of bus ridership, costing the bus company huge sums until the Supreme Court ruled in <em>Browder v. Gayle</em> (November 1956) that bus segregation was unconstitutional.</p>",
                 "verdict": "AO1/AO2 (6 marks). Detailed narrative of the boycott, but lacking explicit causal link formulas."
               },
@@ -5454,7 +5460,8 @@
               "The Montgomery Improvement Association (MIA) and Martin Luther King Jr.",
               "The Supreme Court ruling in Browder v. Gayle (1956)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -5463,7 +5470,7 @@
             "inWorkbook": true,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Montgomery Bus Boycott (1955–56)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Compare grassroots female organisation and economic leverage in Source B (Jo Ann Robinson's WPC leaflet) with inspirational church leadership in Source C (Dr King's Holt Street address), and note that both December 1955 sources predate the decisive November 1956 Browder v. Gayle Supreme Court ruling.",
+            "examiner_tip": "Compare grassroots female organisation and economic leverage in Source B (Jo Ann Robinson's WPC leaflet) with inspirational church leadership in Source C (Dr King's Holt Street address), and note that both December 1955 sources predate the decisive November 1956 Browder v. Gayle Supreme Court ruling. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -5610,7 +5617,7 @@
             "inWorkbook": true,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons for the success of the Montgomery Bus Boycott (1955–56). What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "State the overarching difference in view clearly—grassroots Black working-class women and economic sacrifice (Interpretation 1) versus Dr King's charismatic leadership and federal court litigation (Interpretation 2)—and quote directly from BOTH interpretations.",
+            "examiner_tip": "State the overarching difference in view clearly—grassroots Black working-class women and economic sacrifice (Interpretation 1) versus Dr King's charismatic leadership and federal court litigation (Interpretation 2)—and quote directly from BOTH interpretations. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -5746,7 +5753,7 @@
             "inWorkbook": true,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the success of the Montgomery Bus Boycott (1955–56). You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Do not accuse historians of \"bias\". Explain that they reached different conclusions because they gave weight to different types of primary evidence—explicitly linking Interpretation 1 to Source B (WPC grassroots flyer) and Interpretation 2 to Source C (King's Holt Street speech).",
+            "examiner_tip": "Do not accuse historians of \"bias\". Explain that they reached different conclusions because they gave weight to different types of primary evidence—explicitly linking Interpretation 1 to Source B (WPC grassroots flyer) and Interpretation 2 to Source C (King's Holt Street speech). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -5903,7 +5910,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse HOW each historian conveys their view (e.g. Lewis's qualifying opening \"While grassroots logistics sustained...\" vs McGuire's emphatic \"fundamentally the achievement...\"), test both against precise Option 33 knowledge, and reach a criteria-led judgement.",
+            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse HOW each historian conveys their view (e.g. Lewis's qualifying opening \"While grassroots logistics sustained...\" vs McGuire's emphatic \"fundamentally the achievement...\"), test both against precise Option 33 knowledge, and reach a criteria-led judgement. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -6044,7 +6051,9 @@
                 "content": "We are here this evening for serious business. We are here in a general sense because first and foremost we are American citizens, and we are determined to apply our citizenship to the fullness of its meaning... There comes a time when people get tired of being trampled over by the iron feet of oppression. Our method will be that of persuasion, not coercion. We will say to the people: let your conscience be your guide. Our actions must be guided by the highest Christian principles of love and non-violence.",
                 "text": "We are here this evening for serious business. We are here in a general sense because first and foremost we are American citizens, and we are determined to apply our citizenship to the fullness of its meaning... There comes a time when people get tired of being trampled over by the iron feet of oppression. Our method will be that of persuasion, not coercion. We will say to the people: let your conscience be your guide. Our actions must be guided by the highest Christian principles of love and non-violence."
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [
@@ -7776,7 +7785,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was political leadership from Southern politicians. In 1956, 101 congressmen signed the Southern Manifesto, accusing the Supreme Court of abusing its power. Virginia Senator Harry Byrd urged states to use 'Massive Resistance' to close integrated public schools.</p><p>Another reason was fear of racial mixing and White Citizens' Councils. White parents resisted having their children attend integrated classrooms, using economic pressure and setting up private segregated academies to preserve Jim Crow traditions.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Massive Resistance, but lacking explicit causal link conclusions."
               },
@@ -7793,7 +7802,8 @@
               "White Citizens' Councils and economic intimidation",
               "The 'Dixiecrats' and the Southern Manifesto"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -7802,7 +7812,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Contrast extrajudicial vigilante terror in Source B (The Chicago Defender on Emmett Till's 1955 Mississippi lynching) with institutional congressional compromise in Source C (the watered-down 1957 Civil Rights Act), testing both against Southern jury impunity and low voter registration.",
+            "examiner_tip": "Contrast extrajudicial vigilante terror in Source B (The Chicago Defender on Emmett Till's 1955 Mississippi lynching) with institutional congressional compromise in Source C (the watered-down 1957 Civil Rights Act), testing both against Southern jury impunity and low voter registration. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -7963,7 +7973,7 @@
             "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "Contrast Interpretation 1's focus on violent extrajudicial terror and courtroom impunity (KKK, Emmett Till, all-white juries) with Interpretation 2's focus on respectable institutional obstruction and weak federal law (White Citizens' Councils, Southern Manifesto, diluted 1957 Civil Rights Act), quoting verbatim from both.",
+            "examiner_tip": "Contrast Interpretation 1's focus on violent extrajudicial terror and courtroom impunity (KKK, Emmett Till, all-white juries) with Interpretation 2's focus on respectable institutional obstruction and weak federal law (White Citizens' Councils, Southern Manifesto, diluted 1957 Civil Rights Act), quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -8113,7 +8123,7 @@
             "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59. You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Explain why the historians reached different conclusions by linking Interpretation 1 to primary evidence of violent racial terror like Source B (The Chicago Defender on Emmett Till) and linking Interpretation 2 to legislative/institutional records like Source C (the watered-down 1957 Civil Rights Act).",
+            "examiner_tip": "Explain why the historians reached different conclusions by linking Interpretation 1 to primary evidence of violent racial terror like Source B (The Chicago Defender on Emmett Till) and linking Interpretation 2 to legislative/institutional records like Source C (the watered-down 1957 Civil Rights Act). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -8284,7 +8294,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Interpretation 2 stresses legal/economic respectability (\"organized institutional obstruction by respectable white elites\", \"largely toothless\") while Interpretation 1 stresses lethal fear (\"raw physical terror\"), deploy rich 1954–59 Option 33 knowledge, and reach a criteria-led verdict.",
+            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Interpretation 2 stresses legal/economic respectability (\"organized institutional obstruction by respectable white elites\", \"largely toothless\") while Interpretation 1 stresses lethal fear (\"raw physical terror\"), deploy rich 1954–59 Option 33 knowledge, and reach a criteria-led verdict. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -8439,7 +8449,9 @@
                 "image_url": "/units/usa/assets/sources/eisenhower-little-rock-speech.jpg",
                 "src": "/units/usa/assets/sources/eisenhower-little-rock-speech.jpg"
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [
@@ -10265,7 +10277,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason direct action worked was the Greensboro sit-ins in 1960. Four Black students sat at Woolworth's whites-only counter. The movement spread to over 70,000 students across the South, forcing retail stores to desegregate lunch counters due to lost business.</p><p>Another reason was the 1961 Freedom Rides organised by CORE. Activists rode buses into Alabama where they were firebombed in Anniston. This violence embarrassed the Kennedy administration internationally during the Cold War, forcing the Interstate Commerce Commission to ban segregation in bus terminals.</p>",
                 "verdict": "AO1/AO2 (6 marks). Detailed narrative of sit-ins and Freedom Rides, but lacking explicit causal link formulas."
               },
@@ -10282,7 +10294,8 @@
               "The Greensboro sit-ins and the Student Nonviolent Coordinating Committee (SNCC)",
               "The Freedom Rides and the Interstate Commerce Commission (ICC)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -10291,7 +10304,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how non-violent direct action challenged segregation in the years 1960–61? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Connect the disciplined Gandhian tactical code of SNCC in Source B (October 1960) with the violent KKK backlash provoked by CORE's Freedom Rides in Source C (May 1961), explaining how televised white violence forced federal action.",
+            "examiner_tip": "Connect the disciplined Gandhian tactical code of SNCC in Source B (October 1960) with the violent KKK backlash provoked by CORE's Freedom Rides in Source C (May 1961), explaining how televised white violence forced federal action. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -12017,7 +12030,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was the Birmingham campaign in 1963. Police Chief Bull Connor turned attack dogs and fire hoses on young Black demonstrators. Television footage horrified President Kennedy, who went on national TV calling civil rights a 'moral issue' and proposing legislation.</p><p>Another reason was the political skill of President Lyndon B. Johnson. After Kennedy was assassinated, Johnson told Congress to pass the bill in his memory. Johnson used his political power to break a 54-day Southern filibuster in the Senate.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Birmingham and Johnson, but lacking explicit causal link conclusions."
               },
@@ -12034,7 +12047,8 @@
               "The Birmingham Campaign (May 1963)",
               "The assassination of President John F. Kennedy (November 1963)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -12043,7 +12057,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the civil rights movement achieved the passage of the Civil Rights Act of 1964? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Evaluate how grassroots moral pressure at the Lincoln Memorial in Source B (August 1963) combined with presidential legislative authority in Source C (LBJ signing the Act in July 1964), adding contextual knowledge of Birmingham (May 1963) and JFK's assassination.",
+            "examiner_tip": "Evaluate how grassroots moral pressure at the Lincoln Memorial in Source B (August 1963) combined with presidential legislative authority in Source C (LBJ signing the Act in July 1964), adding contextual knowledge of Birmingham (May 1963) and JFK's assassination. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -13804,7 +13818,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was the violence on 'Bloody Sunday' in Selma, Alabama in March 1965. State troopers attacked peaceful marchers with tear gas and clubs on the Edmund Pettus Bridge. The violence was shown on national television and shocked the American public.</p><p>Another reason was President Johnson's response. Johnson addressed a joint session of Congress, adopting the anthem 'We Shall Overcome' and calling for immediate voting legislation. The Act banned literacy tests and sent federal registrars to Southern counties.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Selma and Johnson's speech, but lacking explicit causal link formulas."
               },
@@ -13821,7 +13835,8 @@
               "The Selma to Montgomery marches and 'Bloody Sunday' (March 1965)",
               "The Mississippi Freedom Summer and the murder of civil rights workers (1964)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -13830,7 +13845,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the aims and ideas of Black nationalism and the Black Power movement in the years 1964–66? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Show how Malcolm X's northern urban critique of federal inaction and self-defence in Source B (April 1964) laid the ideological foundation for Stokely Carmichael's break with SCLC non-violence during the Mississippi March Against Fear in Source C (June 1966).",
+            "examiner_tip": "Show how Malcolm X's northern urban critique of federal inaction and self-defence in Source B (April 1964) laid the ideological foundation for Stokely Carmichael's break with SCLC non-violence during the Mississippi March Against Fear in Source C (June 1966). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -15664,7 +15679,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was frustration with slow progress and economic inequality. The 1964 and 1965 Acts did not solve poverty, unemployment, or poor housing in Northern ghettos. Riots erupted in Watts, Los Angeles in 1965 and Detroit in 1967.</p><p>Another reason was the influence of Malcolm X and the Black Panther Party. In 1966, Stokely Carmichael called for 'Black Power'. The Black Panthers in Oakland carried guns for self-defence against police brutality and ran free breakfast programmes for children.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Black Power and ghetto riots, but lacking explicit causal link conclusions."
               },
@@ -15681,7 +15696,8 @@
               "Malcolm X, the Black Muslims, and the Black Panther movement",
               "Frustration with the limitations of non-violent civil rights laws in northern cities"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -15690,7 +15706,7 @@
             "inWorkbook": true,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of the riots in northern and western cities between 1965 and 1967? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Contrast the federal investigation into long-term socio-economic deprivation in Source B (the Kerner Commission Report) with the militant political rhetoric rejecting non-violence in Source C (Stokely Carmichael in Chicago), testing both against Watts (1965), Newark, and Detroit (1967).",
+            "examiner_tip": "Contrast the federal investigation into long-term socio-economic deprivation in Source B (the Kerner Commission Report) with the militant political rhetoric rejecting non-violence in Source C (Stokely Carmichael in Chicago), testing both against Watts (1965), Newark, and Detroit (1967). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -15837,7 +15853,7 @@
             "inWorkbook": true,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the causes of the riots in northern and western cities between 1965 and 1967. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "Contrast Sitkoff's material/socio-economic explanation (\"spontaneous eruptions of economic rage\") in Interpretation 1 against Carson's ideological/political explanation (\"the rise of Black Power and militant Black nationalism\") in Interpretation 2, quoting verbatim from both.",
+            "examiner_tip": "Contrast Sitkoff's material/socio-economic explanation (\"spontaneous eruptions of economic rage\") in Interpretation 1 against Carson's ideological/political explanation (\"the rise of Black Power and militant Black nationalism\") in Interpretation 2, quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -15973,7 +15989,7 @@
             "inWorkbook": true,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the causes of the riots in northern and western cities between 1965 and 1967. You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Link each historian's emphasis directly to the matching primary source: Sitkoff (Interpretation 1) gave weight to socio-economic inquiries like Source B (the Kerner Report), whereas Carson (Interpretation 2) gave weight to militant activist speeches like Source C (Stokely Carmichael).",
+            "examiner_tip": "Link each historian's emphasis directly to the matching primary source: Sitkoff (Interpretation 1) gave weight to socio-economic inquiries like Source B (the Kerner Report), whereas Carson (Interpretation 2) gave weight to militant activist speeches like Source C (Stokely Carmichael). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -16130,7 +16146,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote verbatim from BOTH interpretations, examine how Carson's language (\"profound ideological transformation\", \"conscious acts of defiance\") contrasts with Sitkoff's (\"spontaneous eruptions of economic rage\"), test chronological/contextual evidence (note Watts erupted in August 1965 BEFORE Carmichael coined \"Black Power\" in June 1966!), and reach a criteria-led verdict.",
+            "examiner_tip": "Level 4 Discriminator: Quote verbatim from BOTH interpretations, examine how Carson's language (\"profound ideological transformation\", \"conscious acts of defiance\") contrasts with Sitkoff's (\"spontaneous eruptions of economic rage\"), test chronological/contextual evidence (note Watts erupted in August 1965 BEFORE Carmichael coined \"Black Power\" in June 1966!), and reach a criteria-led verdict. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -16271,7 +16287,9 @@
                 "content": "We have been begging the white man for freedom for over a century, singing ‘We Shall Overcome’ while his police beat our heads and his judges throw us in jail. Non-violence has failed to protect Black people in the northern slums. The Civil Rights Act did not give our brothers jobs; it did not tear down the rats and roaches in Harlem and Chicago! Black Power means Black people coming together to organize our own strength. If white police come into our communities acting like an occupying army, Black men have a duty to defend themselves and take control of our own destiny.",
                 "text": "We have been begging the white man for freedom for over a century, singing ‘We Shall Overcome’ while his police beat our heads and his judges throw us in jail. Non-violence has failed to protect Black people in the northern slums. The Civil Rights Act did not give our brothers jobs; it did not tear down the rats and roaches in Harlem and Chicago! Black Power means Black people coming together to organize our own strength. If white police come into our communities acting like an occupying army, Black men have a duty to defend themselves and take control of our own destiny."
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [
@@ -18042,7 +18060,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was the Domino Theory. President Eisenhower feared that if South Vietnam fell to Ho Chi Minh's communists, neighbouring countries like Laos, Cambodia, and Thailand would also fall to communism like a row of dominos.</p><p>Another reason was the weakness of South Vietnam's leader Ngo Dinh Diem. Diem was corrupt and unpopular, persecuting the Buddhist majority. The Vietcong grew stronger in the south, so President Kennedy increased US military advisers from 900 to over 16,000 by 1963.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Domino Theory and Kennedy's advisers, but lacking explicit causal link formulas."
               },
@@ -18059,7 +18077,8 @@
               "The Domino Theory and the Cold War containment policy",
               "US support for Ngo Dinh Diem and the growth of the Vietcong"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -18068,7 +18087,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into why the United States struggled to stabilise South Vietnam under Ngo Dinh Diem in the years 1954–63? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Link the external military geography shown in Source B's MACV map (infiltration bypassing the 17th Parallel DMZ via Laos and Cambodia) with Diem's internal political and religious alienation of South Vietnam's Buddhist majority in Source C (Thich Quang Duc's self-immolation).",
+            "examiner_tip": "Link the external military geography shown in Source B's MACV map (infiltration bypassing the 17th Parallel DMZ via Laos and Cambodia) with Diem's internal political and religious alienation of South Vietnam's Buddhist majority in Source C (Thich Quang Duc's self-immolation). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -19888,7 +19907,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was the Gulf of Tonkin incident in August 1964. The USS Maddox reported coming under fire from North Vietnamese patrol boats. President Johnson used this to pass the Tonkin Gulf Resolution, which gave him power to take any military action.</p><p>Another reason was Operation Rolling Thunder and the deployment of ground troops. In February 1965, the Vietcong attacked a US base at Pleiku, killing eight soldiers. Johnson ordered sustained bombing and sent 3,500 US Marines to Da Nang in March 1965.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Tonkin and Pleiku, but lacking explicit causal link formulas answering the question."
               },
@@ -19905,7 +19924,8 @@
               "The Gulf of Tonkin incident (August 1964)",
               "The attack on the US base at Pleiku (February 1965)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -19914,7 +19934,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the Gulf of Tonkin incident led to the escalation of US involvement in Vietnam in August 1964? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Contrast North Vietnam's accusation of a fabricated second attack in Source B (Radio Hanoi, 6 August 1964) with Congress's sweeping war authorisation in Source C (Gulf of Tonkin Resolution, 7 August 1964), testing both against Captain Herrick's declassified doubts and DESOTO/OPLAN 34A raids.",
+            "examiner_tip": "Contrast North Vietnam's accusation of a fabricated second attack in Source B (Radio Hanoi, 6 August 1964) with Congress's sweeping war authorisation in Source C (Gulf of Tonkin Resolution, 7 August 1964), testing both against Captain Herrick's declassified doubts and DESOTO/OPLAN 34A raids. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -21671,7 +21691,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason US tactics failed was Vietcong guerrilla tactics. The Vietcong used tunnel networks like Cu Chi to hide from air raids, laid punji stick booby traps, and mixed with local peasants so US troops could not identify the enemy.</p><p>Another reason was the destructive nature of US search-and-destroy missions. General Westmoreland used body counts to measure success. US troops dropped napalm and sprayed Agent Orange to defoliate the jungle, burning peasant villages and driving villagers to support the Vietcong.</p>",
                 "verdict": "AO1/AO2 (6 marks). Detailed narrative of guerrilla tactics and search-and-destroy, but lacking explicit causal link conclusions."
               },
@@ -21688,7 +21708,8 @@
               "Vietcong guerrilla tactics and underground tunnel networks",
               "US Search and Destroy missions and chemical defoliants (Agent Orange)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -21697,7 +21718,7 @@
             "inWorkbook": true,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why US military tactics failed to defeat the Vietcong (1965–68)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Pair US Marine officer Philip Caputo's eyewitness confession of failed \"search and destroy\" sweeps and \"Zippo\" village burnings in Source B with the Vietcong veteran's account of 200km Cu Chi tunnels, booby traps, and nationalist morale in Source C.",
+            "examiner_tip": "Pair US Marine officer Philip Caputo's eyewitness confession of failed \"search and destroy\" sweeps and \"Zippo\" village burnings in Source B with the Vietcong veteran's account of 200km Cu Chi tunnels, booby traps, and nationalist morale in Source C. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -21844,7 +21865,7 @@
             "inWorkbook": true,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why US military tactics failed to defeat the Vietcong (1965–68). What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "Contrast Appy's focus on self-defeating American military doctrine (\"search and destroy\", \"indiscriminate firepower\") in Interpretation 1 against Lewy's focus on the communist insurgency's own strengths (\"extraordinary effectiveness, discipline, and strategic design\", tunnels, Ho Chi Minh Trail) in Interpretation 2, quoting verbatim from both.",
+            "examiner_tip": "Contrast Appy's focus on self-defeating American military doctrine (\"search and destroy\", \"indiscriminate firepower\") in Interpretation 1 against Lewy's focus on the communist insurgency's own strengths (\"extraordinary effectiveness, discipline, and strategic design\", tunnels, Ho Chi Minh Trail) in Interpretation 2, quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -21980,7 +22001,7 @@
             "inWorkbook": true,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why US military tactics failed to defeat the Vietcong (1965–68). You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Connect each historian's evidence base directly to Sources B and C: Appy (Interpretation 1, a social historian of US combat soldiers) draws on GI accounts like Source B (Caputo), while Lewy (Interpretation 2) draws on insurgent operational evidence like Source C (Cu Chi tunnel fighter).",
+            "examiner_tip": "Connect each historian's evidence base directly to Sources B and C: Appy (Interpretation 1, a social historian of US combat soldiers) draws on GI accounts like Source B (Caputo), while Lewy (Interpretation 2) draws on insurgent operational evidence like Source C (Cu Chi tunnel fighter). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -22137,7 +22158,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Lewy directly rebuts critics (\"not primarily due to flawed US tactics, but to the extraordinary effectiveness...\") while Appy stresses systemic mismatch (\"fundamentally mismatched\"), test both against 1965–68 Option 33 evidence, and reach a criteria-led verdict.",
+            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Lewy directly rebuts critics (\"not primarily due to flawed US tactics, but to the extraordinary effectiveness...\") while Appy stresses systemic mismatch (\"fundamentally mismatched\"), test both against 1965–68 Option 33 evidence, and reach a criteria-led verdict. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -22278,7 +22299,9 @@
                 "content": "The Americans possessed immense firepower—jets, helicopters, tanks, and chemical poisons that destroyed our rice crops. But they did not know the forest, and they did not know our people. Beneath the soil, we built over two hundred kilometers of multi-level tunnels with barracks, hospitals, and weapons factories. When their planes bombed, we remained safe twenty feet underground. When their infantry advanced, our booby traps—punji stakes smeared with animal dung, tripwires, and toe-poppers—inflicted daily casualties and wrecked their nerves. We were fighting for our own homeland; their soldiers fought only because they were drafted.",
                 "text": "The Americans possessed immense firepower—jets, helicopters, tanks, and chemical poisons that destroyed our rice crops. But they did not know the forest, and they did not know our people. Beneath the soil, we built over two hundred kilometers of multi-level tunnels with barracks, hospitals, and weapons factories. When their planes bombed, we remained safe twenty feet underground. When their infantry advanced, our booby traps—punji stakes smeared with animal dung, tripwires, and toe-poppers—inflicted daily casualties and wrecked their nerves. We were fighting for our own homeland; their soldiers fought only because they were drafted."
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [
@@ -24151,7 +24174,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason Tet was a turning point was the 'Credibility Gap'. General Westmoreland had claimed there was 'light at the end of the tunnel'. But on the Tet holiday in January 1968, 84,000 communist troops attacked cities across South Vietnam and seized the US embassy in Saigon.</p><p>Another reason was television news coverage and political crisis. News anchor Walter Cronkite said the war was mired in a stalemate. President Johnson decided not to run for re-election in March 1968, and the US began peace negotiations in Paris.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Tet, the Credibility Gap, and Johnson's resignation, but lacking explicit causal link formulas."
               },
@@ -24168,7 +24191,8 @@
               "The military outcome for the Vietcong and US forces",
               "The 'credibility gap' and Walter Cronkite's television report"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -24177,7 +24201,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why President Nixon's 'Vietnamisation' policy failed to achieve 'peace with honour' in the years 1969–72? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Contrast Nixon and Kissinger's candid private admission in Source B (the August 1972 Oval Office tape expecting Saigon to collapse after a \"decent interval\") with Nixon's public justification for widening the war into Cambodia in Source C (30 April 1970 address).",
+            "examiner_tip": "Contrast Nixon and Kissinger's candid private admission in Source B (the August 1972 Oval Office tape expecting Saigon to collapse after a \"decent interval\") with Nixon's public justification for widening the war into Cambodia in Source C (30 April 1970 address). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -24336,7 +24360,7 @@
             "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why President Nixon's 'Vietnamisation' policy failed to achieve 'peace with honour' in the years 1969–72. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "Contrast Interpretation 1's military explanation (structural weakness and dependency of the South Vietnamese ARVN on the ground) with Interpretation 2's political explanation (Nixon's cross-border escalations into Cambodia igniting US domestic and congressional backlash), quoting verbatim from both.",
+            "examiner_tip": "Contrast Interpretation 1's military explanation (structural weakness and dependency of the South Vietnamese ARVN on the ground) with Interpretation 2's political explanation (Nixon's cross-border escalations into Cambodia igniting US domestic and congressional backlash), quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -24484,7 +24508,7 @@
             "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why President Nixon's 'Vietnamisation' policy failed to achieve 'peace with honour' in the years 1969–72. You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Link each historian's view directly to the paired primary evidence: Interpretation 1 aligns with Source B (Nixon and Kissinger's private August 1972 tape expecting South Vietnam's collapse), while Interpretation 2 aligns with Source C (Nixon's April 1970 Cambodian Incursion broadcast).",
+            "examiner_tip": "Link each historian's view directly to the paired primary evidence: Interpretation 1 aligns with Source B (Nixon and Kissinger's private August 1972 tape expecting South Vietnam's collapse), while Interpretation 2 aligns with Source C (Nixon's April 1970 Cambodian Incursion broadcast). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -24653,7 +24677,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Interpretation 2 stresses presidential self-sabotage (\"fatally undermined his own withdrawal strategy\") while Interpretation 1 stresses Saigon's incurable dependency (\"fatally dependent on US helicopters and B-52 air strikes\"), deploy precise 1969–72 knowledge, and reach a criteria-led verdict.",
+            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Interpretation 2 stresses presidential self-sabotage (\"fatally undermined his own withdrawal strategy\") while Interpretation 1 stresses Saigon's incurable dependency (\"fatally dependent on US helicopters and B-52 air strikes\"), deploy precise 1969–72 knowledge, and reach a criteria-led verdict. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -24806,7 +24830,9 @@
                 "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
                 "src": "/units/usa/assets/sources/nixon-television-address.jpg"
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [
@@ -26594,7 +26620,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason opposition intensified was the My Lai massacre, exposed in November 1969. US soldiers under Lieutenant William Calley murdered between 347 and 504 unarmed Vietnamese villagers in March 1968, destroying the moral argument that America was protecting South Vietnam.</p><p>Another reason was Nixon's invasion of Cambodia and the Kent State shootings on 4 May 1970, where Ohio National Guardsmen shot dead four students, sparking strikes across 450 college campuses.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of My Lai and Kent State, but lacking explicit causal link formulas answering the question."
               },
@@ -26611,7 +26637,8 @@
               "Revelations of the My Lai massacre (November 1969)",
               "The Kent State University shootings (May 1970)"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -26620,7 +26647,7 @@
             "inWorkbook": true,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the main reason for the growth of opposition to the Vietnam War in the USA (1968–71)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Contrast mainstream broadcast journalism shattering Washington's \"credibility gap\" among moderate families in Source B (Walter Cronkite's post-Tet CBS editorial) with radical youth anger over draft inequality and rising body bags in Source C (the October 1969 SDS Moratorium flyer).",
+            "examiner_tip": "Contrast mainstream broadcast journalism shattering Washington's \"credibility gap\" among moderate families in Source B (Walter Cronkite's post-Tet CBS editorial) with radical youth anger over draft inequality and rising body bags in Source C (the October 1969 SDS Moratorium flyer). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -26767,7 +26794,7 @@
             "inWorkbook": true,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the main reason for the growth of opposition to the Vietnam War in the USA (1968–71). What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "Contrast Pach's emphasis on uncensored television journalism and moral revulsion (\"living-room war\", Cronkite, My Lai) in Interpretation 1 against Small's emphasis on personal conscription fear, rising US deaths, and campus activism (draft, SDS, moratoriums) in Interpretation 2, quoting verbatim from both.",
+            "examiner_tip": "Contrast Pach's emphasis on uncensored television journalism and moral revulsion (\"living-room war\", Cronkite, My Lai) in Interpretation 1 against Small's emphasis on personal conscription fear, rising US deaths, and campus activism (draft, SDS, moratoriums) in Interpretation 2, quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -26903,7 +26930,7 @@
             "inWorkbook": true,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the main reason for the growth of opposition to the Vietnam War in the USA (1968–71). You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Explain that the two historians gave weight to different primary evidence: Pach (Interpretation 1, a media historian) focused on broadcast sources like Source B (Cronkite's CBS report), while Small (Interpretation 2, a historian of the anti-war movement) focused on activist/draft material like Source C (SDS Moratorium pamphlet).",
+            "examiner_tip": "Explain that the two historians gave weight to different primary evidence: Pach (Interpretation 1, a media historian) focused on broadcast sources like Source B (Cronkite's CBS report), while Small (Interpretation 2, a historian of the anti-war movement) focused on activist/draft material like Source C (SDS Moratorium pamphlet). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -27060,7 +27087,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Small subordinates media (\"While television coverage was vivid, the primary catalyst...\") whereas Pach elevates moral shock (\"fundamental engine... moral conscience of middle America\"), deploy precise 1968–71 evidence (Tet, Cronkite, My Lai, 1969 Draft Lottery, Moratoriums, Kent State, Pentagon Papers, VVAW), and reach a criteria-led verdict.",
+            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Small subordinates media (\"While television coverage was vivid, the primary catalyst...\") whereas Pach elevates moral shock (\"fundamental engine... moral conscience of middle America\"), deploy precise 1968–71 evidence (Tet, Cronkite, My Lai, 1969 Draft Lottery, Moratoriums, Kent State, Pentagon Papers, VVAW), and reach a criteria-led verdict. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -27201,7 +27228,9 @@
                 "content": "Rich young men with political connections go to prestigious colleges and receive student deferments. Working-class and Black youth who cannot afford university are handed M16 rifles and shipped off to die in the jungles for a corrupt dictatorship in Saigon. Over 35,000 American boys have already come home in aluminum coffins, while Washington politicians lie about ‘progress’. We refuse to participate in the slaughter of Vietnamese peasants. Burn your draft cards! Join the nationwide Moratorium on October 15! Strike against the war machine!",
                 "text": "Rich young men with political connections go to prestigious colleges and receive student deferments. Working-class and Black youth who cannot afford university are handed M16 rifles and shipped off to die in the jungles for a corrupt dictatorship in Saigon. Over 35,000 American boys have already come home in aluminum coffins, while Washington politicians lie about ‘progress’. We refuse to participate in the slaughter of Vietnamese peasants. Burn your draft cards! Join the nationwide Moratorium on October 15! Strike against the war machine!"
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [
@@ -28945,7 +28974,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was domestic anti-war protests and congressional pressure. Over 500,000 Americans took part in the Moratorium march in 1969. Nixon needed to reduce US casualties to quiet public anger and win re-election in 1972.</p><p>Another reason was the Nixon Doctrine. Nixon believed the ARVN (South Vietnamese army) should take over ground combat while the US provided air support. Over 500,000 US troops were steadily withdrawn between 1969 and 1972.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Vietnamisation and troop withdrawals, but lacking explicit causal link formulas."
               },
@@ -28962,7 +28991,8 @@
               "Domestic anti-war protests and the 'Silent Majority'",
               "The aim of achieving 'peace with honour'"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -28971,7 +29001,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into why many Americans supported the Vietnam War and President Nixon in the years 1969–70? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Connect blue-collar patriotic anger against campus anti-war radicals in Source B (the 8 May 1970 Wall Street Hard Hat march) with President Nixon's deliberate White House cultivation of conservative working-class unions in Source C (hard hats on the Cabinet table, 26 May 1970).",
+            "examiner_tip": "Connect blue-collar patriotic anger against campus anti-war radicals in Source B (the 8 May 1970 Wall Street Hard Hat march) with President Nixon's deliberate White House cultivation of conservative working-class unions in Source C (hard hats on the Cabinet table, 26 May 1970). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -30096,7 +30126,7 @@
           "act_title": "Stage 4: Departure of Final US Combat Troops — How did the final departure of US combat troops in March 1973 leave South Vietnam militarily vulnerable?",
           "title": "Departure of Final US Combat Troops",
           "theme_heading": "Departure of Final US Combat Troops",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: **58,220 dead**, 300,000 wounded, and **$168 billion** spent, fuelling stubborn 1970s inflation.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the **'decent interval' strategy**. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: **58,220 dead**, 300,000 wounded, and **$168 billion** spent, fuelling stubborn 1970s inflation. War spending diverted billions from Johnson's **Great Society** programmes, while returning veterans endured widespread trauma and **PTSD**.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the **'decent interval' strategy**. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: **58,220 dead**, 300,000 wounded, and **$168 billion** spent, fuelling stubborn 1970s inflation.",
             "<span class=\"para-ref\">[4.2]</span> Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the **'decent interval' strategy**. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars."
@@ -30125,7 +30155,7 @@
             }
           ],
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: **58,220 dead**, 300,000 wounded, and **$168 billion** spent, fuelling stubborn 1970s inflation.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the **'decent interval' strategy**. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: **58,220 dead**, 300,000 wounded, and **$168 billion** spent, fuelling stubborn 1970s inflation. War spending diverted billions from Johnson's **Great Society** programmes, while returning veterans endured widespread trauma and **PTSD**.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the **'decent interval' strategy**. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars.</p>",
           "image": "/images/usa/kt4/usa_kt4_l15_b3_tan_son_nhut_troop_departure_1973.jpg",
           "image_alt": "Departing American soldiers in khaki uniforms climbing aircraft boarding stairs at Tan Son Nhut Air Base in Saigon watched by a blue-bereted International Commission of Control and Supervision officer (March 1973)",
           "caption": "Final U.S. Combat Troop Withdrawal, Tan Son Nhut Air Base (March 1973): Monitored by an International Commission of Control and Supervision (ICCS) officer in blue beret (right), the last American military personnel board transport aircraft out of Saigon—ending direct US combat involvement and leaving South Vietnam isolated."
@@ -30689,7 +30719,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was triangular diplomacy by Nixon and Kissinger. By visiting China in 1972 and signing the SALT I treaty with the Soviet Union, Nixon isolated North Vietnam from its communist allies, encouraging them to negotiate.</p><p>Another reason was military pressure from the 1972 Christmas Bombings (Operation Linebacker II). The US dropped over 20,000 tons of bombs on Hanoi, forcing North Vietnam back to peace talks. The US agreed to withdraw all troops within 60 days.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of Paris negotiations and Christmas Bombings, but lacking explicit causal link formulas."
               },
@@ -30706,7 +30736,8 @@
               "The 'Christmas Bombings' (Operation Linebacker II, December 1972)",
               "The diplomatic rapprochement between the US, China, and the Soviet Union"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -30715,7 +30746,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the United States withdrew from Vietnam under the Paris Peace Accords in 1973? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Compare the legal ceasefire, troop withdrawal, and POW exchange terms in Source B (Articles 2–8 of the 27 January 1973 Paris Peace Accords) with the triumphant domestic symbolism of Operation Homecoming in Source C (12 February 1973), using contextual knowledge to point out the fatal omission in Source B—North Vietnamese troops remaining inside South Vietnam.",
+            "examiner_tip": "Compare the legal ceasefire, troop withdrawal, and POW exchange terms in Source B (Articles 2–8 of the 27 January 1973 Paris Peace Accords) with the triumphant domestic symbolism of Operation Homecoming in Source C (12 February 1973), using contextual knowledge to point out the fatal omission in Source B—North Vietnamese troops remaining inside South Vietnam. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -30901,7 +30932,7 @@
             "connective": "Determined that the White House should never again drag the country into undeclared foreign wars, Congress reasserted its authority...",
             "exam_link": "Significance: Concluded the direct military deployment of over 2.7 million Americans who served in Vietnam.",
             "question": "How did the March 1973 US troop pullout leave South Vietnam isolated?",
-            "prose_hash": "f64ebc153d"
+            "prose_hash": "e67ff6a5a0"
           },
           {
             "step": 5,
@@ -31218,7 +31249,7 @@
           "dates": "29 March 1973",
           "question": "How did the March 1973 US troop pullout leave South Vietnam isolated?",
           "questionHeading": "How did the March 1973 US troop pullout leave South Vietnam isolated?",
-          "prose_hash": "f64ebc153d"
+          "prose_hash": "e67ff6a5a0"
         },
         {
           "step": 5,
@@ -32545,7 +32576,7 @@
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 Ceiling (Descriptive Account)",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
                 "text": "<p>One reason was the US Congress cutting off financial and military aid. After intense domestic political crisis and Nixon’s departure in 1974, Congress passed the War Powers Act and banned US air strikes, slashing military funding to South Vietnam.</p><p>Another reason was the superior military strength of North Vietnam's 1975 Spring Offensive. Led by General Van Tien Dung, communist tanks swept through the Central Highlands. ARVN soldiers suffered from ammunition shortages, low morale, and deserted in thousands until Saigon fell in April 1975.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of aid cuts and the fall of Saigon, but lacking explicit causal link formulas answering the question."
               },
@@ -32562,7 +32593,8 @@
               "The corruption and military weaknesses of the ARVN",
               "US congressional cuts to military and economic aid"
             ],
-            "inWorkbook": true
+            "inWorkbook": true,
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
           },
           {
             "tariff": "8 marks",
@@ -32571,7 +32603,7 @@
             "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the main reasons why the United States failed to win the war in Vietnam? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
-            "examiner_tip": "Synthesise logistical and nationalist resilience in Vietnam from Source B (the Ho Chi Minh Trail pack-bicycle supply column) with the collapse of domestic political authority and congressional war-weariness in Washington in Source C (the November 1973 War Powers Resolution).",
+            "examiner_tip": "Synthesise logistical and nationalist resilience in Vietnam from Source B (the Ho Chi Minh Trail pack-bicycle supply column) with the collapse of domestic political authority and congressional war-weariness in Washington in Source C (the November 1973 War Powers Resolution). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -32724,7 +32756,7 @@
             "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the main reasons why the United States failed to win the war in Vietnam. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
-            "examiner_tip": "Contrast Interpretation 1's battlefield/logistical explanation (communist nationalist resolve, guerrilla tunnels, and Ho Chi Minh Trail resupply) against Interpretation 2's domestic/political explanation (collapse of US home-front consensus, $168bn cost, 1973 War Powers Resolution, and Saigon corruption), quoting verbatim from both.",
+            "examiner_tip": "Contrast Interpretation 1's battlefield/logistical explanation (communist nationalist resolve, guerrilla tunnels, and Ho Chi Minh Trail resupply) against Interpretation 2's domestic/political explanation (collapse of US home-front consensus, $168bn cost, 1973 War Powers Resolution, and Saigon corruption), quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -32866,7 +32898,7 @@
             "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the main reasons why the United States failed to win the war in Vietnam. You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
-            "examiner_tip": "Explain why the two historians differ by showing how they gave weight to contrasting primary evidence: Interpretation 1 aligns with Vietnamese logistical evidence like Source B (Ho Chi Minh Trail bicycle column), whereas Interpretation 2 aligns with US legislative evidence like Source C (the 1973 War Powers Resolution).",
+            "examiner_tip": "Explain why the two historians differ by showing how they gave weight to contrasting primary evidence: Interpretation 1 aligns with Vietnamese logistical evidence like Source B (Ho Chi Minh Trail bicycle column), whereas Interpretation 2 aligns with US legislative evidence like Source C (the 1973 War Powers Resolution). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
               "button_label": "Sentence Starters",
               "sentence_starters": [
@@ -33029,7 +33061,7 @@
               }
             ],
             "prompt": "Weigh the claim in Interpretation 2 against the counter-argument in Interpretation 1, quoting directly from both extracts, testing their claims against precise contextual knowledge, and reaching a criteria-led overall verdict.",
-            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Interpretation 2 frames an explicit geographical contrast (\"lay not in the jungles of Southeast Asia, but in the collapse of domestic political will...\") while Interpretation 1 elevates revolutionary endurance (\"Above all, relentless low-tech transport...\"), test across 1954–75 Option 33 knowledge, and reach a criteria-led verdict.",
+            "examiner_tip": "Level 4 Discriminator: Quote directly from BOTH interpretations, analyse how Interpretation 2 frames an explicit geographical contrast (\"lay not in the jungles of Southeast Asia, but in the collapse of domestic political will...\") while Interpretation 1 elevates revolutionary endurance (\"Above all, relentless low-tech transport...\"), test across 1954–75 Option 33 knowledge, and reach a criteria-led verdict. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or cap at 11/16 (Level 3); one-sided answers cap in Level 2. Sustain criteria throughout (avoid tag-on conclusions) and capitalise proper nouns (Vietcong, MLK, Nixon) to protect all 4 SPaG marks.",
             "scaffolding": {
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
@@ -33176,7 +33208,9 @@
                 "image_url": "/units/usa/assets/sources/war_powers_resolution_1973_statute.png",
                 "src": "/units/usa/assets/sources/war_powers_resolution_1973_statute.png"
               }
-            ]
+            ],
+            "spag": 4,
+            "spag_marks": 4
           }
         ],
         "stimulus": [

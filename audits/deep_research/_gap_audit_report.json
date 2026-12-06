@@ -1,0 +1,724 @@
+[
+  {
+    "unitId": "cme_new",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "P5",
+    "paper": "Paper 2 (Period Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 13,
+    "markDistribution": {
+      "4": 17,
+      "8": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "gcse_cold_war",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "P4",
+    "paper": "Paper 2 (Period Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "8": 24
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 12,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 12,
+    "epIssues": [
+      "lesson_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_5: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_6: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_7: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_8: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_9: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_10: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_11: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_12: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 6,
+    "driftHits": [
+      {
+        "where": "lesson_8.narrative_blocks[]",
+        "rule": "AQA Korean War / Vietnam War drift",
+        "matches": [
+          "Vietnam War"
+        ]
+      },
+      {
+        "where": "lesson_8.sources[gcse_cw_l8_source_d]",
+        "rule": "AQA Korean War / Vietnam War drift",
+        "matches": [
+          "Vietnam War"
+        ]
+      },
+      {
+        "where": "lesson_8.exam_practice[8-mark-importance]",
+        "rule": "AQA Korean War / Vietnam War drift",
+        "matches": [
+          "Vietnam War"
+        ]
+      },
+      {
+        "where": "lesson_9.narrative_blocks[]",
+        "rule": "AQA Korean War / Vietnam War drift",
+        "matches": [
+          "Vietnam War"
+        ]
+      },
+      {
+        "where": "lesson_9.sources[gcse_cw_l9_source_a]",
+        "rule": "AQA Korean War / Vietnam War drift",
+        "matches": [
+          "Vietnam War"
+        ]
+      },
+      {
+        "where": "lesson_9.exam_practice[8-mark-narrative]",
+        "rule": "AQA Korean War / Vietnam War drift",
+        "matches": [
+          "Vietnam War"
+        ]
+      }
+    ]
+  },
+  {
+    "unitId": "eee",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "B4",
+    "paper": "Paper 2 (British Depth)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "2": 24,
+      "12": 5,
+      "16": 7
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 12,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 12,
+    "epIssues": [
+      "lesson_1_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_1_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_1_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_1_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3_4: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "weimar_nazi_germany",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "31",
+    "paper": "Paper 3",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 16,
+    "markDistribution": {
+      "4": 32,
+      "8": 16,
+      "12": 16,
+      "16": 8
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "usa",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "33",
+    "paper": "Paper 3",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 16,
+    "markDistribution": {
+      "4": 30,
+      "8": 16,
+      "12": 16,
+      "16": 7
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "crime_punishment",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "10",
+    "paper": "Paper 1",
+    "deepResearchReady": true,
+    "deepResearchWords": 5233,
+    "lessonCount": 20,
+    "markDistribution": {
+      "4": 22,
+      "8": 4,
+      "12": 12,
+      "16": 6
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "warfare_british_society",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "12",
+    "paper": "Paper 1",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 22,
+    "markDistribution": {
+      "4": 28,
+      "8": 6,
+      "12": 7,
+      "16": 9
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 16,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 16,
+    "epIssues": [
+      "lesson_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_5: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_6: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_7: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_8: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_9: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_10: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_11: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_12: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_13: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_14: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_15: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "migrants_britain",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "13",
+    "paper": "Paper 1",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 20,
+    "markDistribution": {
+      "4": 24,
+      "8": 4,
+      "12": 8,
+      "16": 8
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 16,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 16,
+    "epIssues": [
+      "lesson_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_5: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_6: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_7: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_8: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_9: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_10: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_11: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_12: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_13: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_14: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_15: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "anglo_saxon_norman",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "B1",
+    "paper": "Paper 2 (British Depth)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "12": 6,
+      "16": 6
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 12,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 12,
+    "epIssues": [
+      "lesson_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_5: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_6: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_7: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_8: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_9: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_10: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_11: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_12: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "richard_and_john",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "B2",
+    "paper": "Paper 2 (British Depth)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "12": 8,
+      "16": 4
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 12,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 12,
+    "epIssues": [
+      "lesson_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_5: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_6: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_7: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_8: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_9: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_10: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_11: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_12: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 2,
+    "driftHits": [
+      {
+        "where": "lesson_12.narrative_blocks[]",
+        "rule": "Post-1216 Henry III / Simon de Montfort",
+        "matches": [
+          "1217"
+        ]
+      },
+      {
+        "where": "lesson_12.exam_practice[evaluative_16]",
+        "rule": "Post-1216 Henry III / Simon de Montfort",
+        "matches": [
+          "1217"
+        ]
+      }
+    ]
+  },
+  {
+    "unitId": "henry_viii_ministers",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "B3",
+    "paper": "Paper 2 (British Depth)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "12": 6,
+      "16": 6
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 12,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 12,
+    "epIssues": [
+      "lesson_1: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_2: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_3: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_4: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_5: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_6: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_7: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_8: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_9: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_10: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_11: References outdated Level 2 stimulus cap (removed 2024)",
+      "lesson_12: References outdated Level 2 stimulus cap (removed 2024)"
+    ],
+    "driftHitsCount": 5,
+    "driftHits": [
+      {
+        "where": "lesson_8.narrative_blocks[]",
+        "rule": "Post-1540 Henry VIII wives/reign",
+        "matches": [
+          "Catherine Howard"
+        ]
+      },
+      {
+        "where": "lesson_8.narrative_blocks[]",
+        "rule": "Post-1540 Henry VIII wives/reign",
+        "matches": [
+          "Catherine Howard"
+        ]
+      },
+      {
+        "where": "lesson_8.sources[h8m_l8_source_e]",
+        "rule": "Post-1540 Henry VIII wives/reign",
+        "matches": [
+          "Catherine Howard"
+        ]
+      },
+      {
+        "where": "lesson_8.exam_practice[evaluative_16]",
+        "rule": "Post-1540 Henry VIII wives/reign",
+        "matches": [
+          "Catherine Howard"
+        ]
+      },
+      {
+        "where": "lesson_11.narrative_blocks[]",
+        "rule": "Post-1540 Henry VIII wives/reign",
+        "matches": [
+          "1547"
+        ]
+      }
+    ]
+  },
+  {
+    "unitId": "american_west",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "P3",
+    "paper": "Paper 2 (Period Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 11,
+      "8": 13
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "russia_soviet_union",
+    "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+    "code": "30",
+    "paper": "Paper 3",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 16,
+    "markDistribution": {
+      "4": 16,
+      "12": 16
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": false,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 2,
+    "driftHits": [
+      {
+        "where": "lesson_3_3.narrative_blocks[]",
+        "rule": "Post-1941 Great Patriotic War / Cold War drift",
+        "matches": [
+          "Stalingrad"
+        ]
+      },
+      {
+        "where": "lesson_4_2.narrative_blocks[]",
+        "rule": "Post-1941 Great Patriotic War / Cold War drift",
+        "matches": [
+          "Stalingrad"
+        ]
+      }
+    ]
+  },
+  {
+    "unitId": "ocr_persian_empire",
+    "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+    "code": "J198/01-A",
+    "paper": "Component 1: Greece and Persia (J198/01) — Section A",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "6": 12,
+      "10": 12,
+      "15": 12,
+      "20": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "ocr_alexander",
+    "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+    "code": "J198/01-D",
+    "paper": "Component 1: Greece and Persia (J198/01) — Section D",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "5": 36,
+      "10": 12,
+      "20": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "ocr_foundations_of_rome",
+    "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+    "code": "J198/02-A",
+    "paper": "Component 2: Rome and its neighbours (J198/02) — Section A",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "6": 12,
+      "10": 12,
+      "15": 12,
+      "20": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "ocr_cleopatra",
+    "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+    "code": "J198/02-C",
+    "paper": "Component 2: Rome and its neighbours (J198/02) — Section C",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "5": 36,
+      "10": 12,
+      "20": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "aqa_germany",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/1A/B",
+    "paper": "Paper 1 Section A (Period Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 24,
+      "8": 12,
+      "12": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "aqa_conflict_interwar",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/1B/B",
+    "paper": "Paper 1 Section B (Wider World Depth Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 12,
+      "8": 6,
+      "12": 6,
+      "16": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "aqa_cold_war",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/1B/C",
+    "paper": "Paper 1 Section B (Wider World Depth Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 6,
+      "8": 10,
+      "12": 5,
+      "16": 12
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 1,
+    "driftHits": [
+      {
+        "where": "lesson_11.exam_practice[aqa_source_know_4]",
+        "rule": "Post-1972 Edexcel Cold War drift",
+        "matches": [
+          "solidarity"
+        ]
+      }
+    ]
+  },
+  {
+    "unitId": "aqa_health_people",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/2A/A",
+    "paper": "Paper 2 Section A (Thematic Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 16,
+    "markDistribution": {
+      "8": 27,
+      "16": 5
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "aqa_elizabethan_england",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/2B/C",
+    "paper": "Paper 2 Section B (British Depth Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 13,
+    "markDistribution": {
+      "8": 32,
+      "16": 3
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "aqa_america_opportunity",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/1A/D",
+    "paper": "Paper 1 Section A (Period Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 12,
+    "markDistribution": {
+      "4": 24,
+      "8": 13,
+      "12": 11
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  },
+  {
+    "unitId": "aqa_norman_england",
+    "examBoard": "AQA GCSE (9-1) History (8145)",
+    "code": "8145/2B/A",
+    "paper": "Paper 2 Section B (British Depth Study)",
+    "deepResearchReady": false,
+    "deepResearchWords": 0,
+    "lessonCount": 13,
+    "markDistribution": {
+      "8": 36,
+      "16": 3
+    },
+    "spagMentionsOnPaper2": 0,
+    "outdatedLevel2CapMentions": 0,
+    "hasThreeAspectsGuidance": null,
+    "epIssuesCount": 0,
+    "epIssues": [],
+    "driftHitsCount": 0,
+    "driftHits": []
+  }
+]

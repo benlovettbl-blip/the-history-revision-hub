@@ -1,7 +1,7 @@
 /**
  * scripts/generate_migrants_britain_mastery_pack.cjs
  *
- * Compiles the 3 Edexcel Paper 1 Option 13 (1HI0/13) 56-Mark Summative Mock Papers,
+ * Compiles the 3 Edexcel Paper 1 Option 13 (1HI0/13) 52-Mark Summative Mock Papers,
  * their 3 paired Teacher Mark Schemes & Grade 9 WAGOLLs, and the unified
  * Complete Course Mastery Exam Pack (`migrants_britain_mastery_pack_FULL.pdf`).
  *
@@ -177,7 +177,7 @@ const MOCK_PAPERS = [
         text: 'No. 8 All Saints Road, trading late at night as the Mangrove Restaurant under Trinidadian proprietor Frank Crichlow, has become a magnet for known West Indian militants, Black Power agitators associated with the British Black Panthers, and undesirable drifters from across North Kensington. Frequent drug raids and licensing objections opposing late-night refreshment renewals have proved necessary to prevent All Saints Road becoming a no-go area beyond police authority.',
       },
       model:
-        '<strong>Source A</strong> is highly useful for investigating relations between the Metropolitan Police and Notting Hill’s Black community in 1969–70 because it reveals why repeated raids on 8 All Saints Road turned a local restaurant into a mass civil-rights flashpoint. The Action Committee leaflet details twelve fruitless ‘drug warrant’ raids in eighteen months on Frank Crichlow’s Mangrove Restaurant and calls residents to march past Notting Hill, Notting Dale, and Harrow Road police stations on 9 August 1970. From contextual knowledge, the Mangrove served as an intellectual and community hub frequented by figures such as C.L.R. James, Darcus Howe, and Altheia Jones-LeCointe; when 700 police confronted ~150 peaceful marchers on Portnall Road on 9 August, violent arrests led to the prosecution of the ‘Mangrove Nine’ for incitement to riot. Although purposefully written to mobilise protest, Source A’s claim that raids found zero drugs matches official raid records and captures authentic community anger.<br><br><strong>Source B</strong> is equally valuable because its confidential Notting Hill Police Station provenance exposes the institutional mindset driving police hostility behind closed doors. PC Frank Pulley—notorious locally for targeting Black youth—frames Crichlow’s restaurant and British Black Panther activists as ‘agitators’ and ‘undesirable drifters’, openly admitting that repeated drug raids and council late-night licensing cuts were used to assert police dominance over All Saints Road. Contextual knowledge confirms that Kensington council stripped Crichlow’s night-café licence despite empty drug searches, and at the subsequent 55-day Old Bailey trial (Oct–Dec 1970) where Howe and Jones-LeCointe cross-examined Pulley directly, all nine defendants were acquitted of incitement to riot while Judge Edward Clarke acknowledged ‘evidence of racial hatred on both sides’. Taken together, Sources A and B expose both sides of a deep breakdown in policing trust.',
+        '<strong>Source A</strong> is highly useful for investigating relations between the Metropolitan Police and Notting Hill’s Black community in 1969–70 because it reveals why repeated raids on 8 All Saints Road turned a local restaurant into a mass civil-rights flashpoint. The Action Committee leaflet details twelve fruitless ‘drug warrant’ raids in eighteen months on Frank Crichlow’s Mangrove Restaurant and calls residents to march past Notting Hill, Notting Dale, and Harrow Road police stations on 9 August 1970. From contextual knowledge, the Mangrove served as an intellectual and community hub frequented by figures such as C.L.R. James, Darcus Howe, and Altheia Jones-LeCointe; when 700 police confronted ~150 peaceful marchers on Portnall Road on 9 August, violent arrests led to the prosecution of the ‘Mangrove Nine’ for incitement to riot. Although purposefully written to mobilise protest, Source A’s claim that raids found zero drugs matches official raid records and captures authentic community anger.<br><br><strong>Source B</strong> is equally valuable because its confidential Notting Hill Police Station provenance exposes the institutional mindset driving police hostility behind closed doors. PC Frank Pulley—notorious locally for targeting Black youth—frames Crichlow’s restaurant and British Black Panther activists as ‘agitators’ and ‘undesirable drifters’, openly admitting that repeated drug raids and council late-night licensing cuts were used to assert police dominance over All Saints Road. Contextual knowledge confirms that Kensington council stripped Crichlow’s night-café licence despite empty drug searches, and at the subsequent 55-day Old Bailey trial (Oct–Dec 1971) where Howe and Jones-LeCointe cross-examined Pulley directly, all nine defendants were acquitted of incitement to riot while Judge Edward Clarke acknowledged ‘evidence of racial hatred on both sides’. Taken together, Sources A and B expose both sides of a deep breakdown in policing trust.',
     },
     q2b: {
       sourceLetter: 'B',
@@ -187,7 +187,7 @@ const MOCK_PAPERS = [
       question:
         'How did the Old Bailey court evaluate police witness testimony and the conduct of Notting Hill officers during the Mangrove Nine trial in late 1970?',
       sourceType:
-        'Central Criminal Court (Old Bailey) trial depositions, defence cross-examination notes, and Judge Edward Clarke’s summing-up transcript (TNA CRIM 1/5261, October–December 1970).',
+        'Central Criminal Court (Old Bailey) trial depositions, defence cross-examination notes, and Judge Edward Clarke’s summing-up transcript (TNA CRIM 1/5261, October–December 1971).',
       howHelps:
         'CRIM 1/5261 records sworn police admissions that raids on 8 All Saints Road uncovered no drugs, jury verdicts acquitting all nine defendants of riot, and Judge Clarke’s historic judicial finding of racial hatred among Notting Hill officers.',
     },
@@ -534,7 +534,7 @@ function buildMockQuestionBookletHtml(mock) {
       ${renderRuledLines(23)}
       <div style="margin-top: auto; border-top: 2px solid #000; padding-top: 6px; text-align: center; font-size: 9.5pt; font-weight: 800; line-height: 1.45;">
         (Total for Question 5 or Question 6 = 20 marks)<br>
-        TOTAL FOR SECTION B = 40 MARKS &nbsp;&bull;&nbsp; TOTAL FOR PAPER = 56 MARKS
+        TOTAL FOR SECTION B = 36 MARKS &nbsp;&bull;&nbsp; TOTAL FOR PAPER = 52 MARKS
       </div>
     `,
     false,
@@ -742,7 +742,7 @@ function buildMockMarkSchemeHtml(mock) {
       <span class="school-brand-target">The History Department</span> &bull; Pearson Edexcel GCSE History Paper 1 Option 13 (1HI0/13)
     </div>
     <h1 style="margin: 4px 0; font-size: 15pt;">${esc(mock.seriesLabel)} — Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 8.8pt; color: #ccfbf1;">52 Content Marks + 4 SPaG = 56 Marks Total &bull; Section A: Notting Hill (16m) &amp; Section B: Migrants in Britain (40m)</div>
+    <div style="font-size: 8.8pt; color: #ccfbf1;">48 Content Marks + 4 SPaG = 52 Marks Total &bull; Section A: Notting Hill (16m) &amp; Section B: Migrants in Britain (36m)</div>
   </div>
 
   <div class="q-card">

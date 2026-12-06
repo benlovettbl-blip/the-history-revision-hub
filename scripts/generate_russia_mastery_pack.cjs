@@ -160,7 +160,7 @@ function renderKtPages(ktId, lesson, pageOffset = 0, totalPagesDoc = 12) {
       </tbody>
     </table>
     <div class="exam-rubric-note">
-      <strong>Time Management Rule:</strong> 1 Hour 20 Minutes total. Strict 1917–41 chronological focus—write concise inferences on Q1, add a distinct 3rd factor on Q2, apply Content + Own Knowledge + Provenance on Q3(a), quote both historians on Q3(b–d), and deploy specialist Soviet terminology for full SPaG credit. <em>Independent educational resource published by The History Revision Hub — not endorsed by Pearson Education Ltd.</em>
+      <strong>Time Management Rule:</strong> 1 Hour 30 Minutes total. Strict 1917–41 chronological focus—write concise inferences on Q1, add a distinct 3rd factor on Q2, apply Content + Own Knowledge + Provenance on Q3(a), quote both historians on Q3(b–d), and deploy specialist Soviet terminology for full SPaG credit. <em>Independent educational resource published by The History Revision Hub — not endorsed by Pearson Education Ltd.</em>
     </div>
     ${footer(1)}
   </div>`;
@@ -395,7 +395,7 @@ function renderKtPages(ktId, lesson, pageOffset = 0, totalPagesDoc = 12) {
       <strong>Top 3 Assessment Pitfalls on Russia &amp; Soviet Union (1HI0/30):</strong>
       (1) <em>Period Creep:</em> Never cite WWII battles (1941–45 Stalingrad/Leningrad) or post-1941 Cold War developments—stop strictly at 1941.
       (2) <em>Source Dismissal:</em> On Pravda posters or NKVD decrees, never write "biased so useless"—explain what official propaganda reveals about regime goals.
-      (3) <em>Missing Factor in Q2:</em> Relying only on the 2 printed stimulus bullets caps your answer at 5/12 marks.
+      (3) <em>Missing Factor in Q2:</em> Addressing fewer than 3 distinct aspects of content caps your answer at 8/12 (Level 3) under 2024+ mark schemes (the old 5/12 stimulus cap was abolished).
     </div>
     ${footer(12)}
   </div>`;

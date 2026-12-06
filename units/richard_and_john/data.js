@@ -594,7 +594,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[1.1–1.2]",
           "title": "The Feudal Hierarchy & Homage",
-          "heading": "The Feudal Hierarchy & Homage",
+          "heading": "How did landholding and homage structure England’s feudal hierarchy?",
           "question": "How did landholding and homage structure England’s feudal hierarchy?",
           "questionHeading": "How did landholding and homage structure England’s feudal hierarchy?",
           "actor": "The King, Barons, Knights & Villeins",
@@ -610,7 +610,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[2.1–2.2]",
           "title": "Knight Service & The Feudal Ladder",
-          "heading": "Knight Service & The Feudal Ladder",
+          "heading": "Why did barons split their royal estates among local sub-tenants?",
           "question": "Why did barons split their royal estates among local sub-tenants?",
           "questionHeading": "Why did barons split their royal estates among local sub-tenants?",
           "actor": "Tenants-in-Chief, Sub-Vassals & Knights",
@@ -626,7 +626,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[3.1–3.2]",
           "title": "Knight Service & Labour Service",
-          "heading": "Knight Service & Labour Service",
+          "heading": "What did knight service and peasant manor work require each year?",
           "question": "What did knight service and peasant manor work require each year?",
           "questionHeading": "What did knight service and peasant manor work require each year?",
           "actor": "Knights, Villeins & Bailiffs",
@@ -642,7 +642,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[4.1–4.2]",
           "title": "Forfeiture & Feudal Controls",
-          "heading": "Forfeiture & Feudal Controls",
+          "heading": "Why did forfeiture give kings powerful control over barons?",
           "question": "Why did forfeiture give kings powerful control over barons?",
           "questionHeading": "Why did forfeiture give kings powerful control over barons?",
           "actor": "Royal Judges, Sheriffs & Rebel Barons",
@@ -658,7 +658,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[5.1–5.2]",
           "title": "The Role & Influence of the Church",
-          "heading": "The Role & Influence of the Church",
+          "heading": "Why was the medieval Church so influential across English life and government?",
           "question": "Why was the medieval Church so influential across English life and government?",
           "questionHeading": "Why was the medieval Church so influential across English life and government?",
           "actor": "Archbishops, Bishops, Abbots & Parish Priests",
@@ -1253,7 +1253,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 1.1 • Printed KT1 Booklet pp. 2–3)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -1262,9 +1262,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT1 Booklet)",
-            "question": "4(a). Describe two features of the English feudal system between 1189 and 1216. [4 marks]",
+            "question": "1(a)/(b). Describe two features of the English feudal system between 1189 and 1216. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Teach the Church as a major feudal landowner (~20% of land), literacy monopoly, and political force; explain forfeiture as legal confiscation when vassals broke feudal homage.",
             "model": "<p>One feature of the feudal system was the personal ceremony of homage linking landholding to loyalty. Roughly two hundred great tenants-in-chief knelt bareheaded, placed their clasped hands inside the monarch’s palms, and swore lifelong fidelity in return for vast estates.</p><p>A second feature was reciprocal service across every rank of the hierarchy. Knights owed forty days of unpaid military knight service or castle guard a year, while unfree village villeins performed weekly unpaid labour service on the lord’s land.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -1316,7 +1316,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT1 Booklet)",
-            "question": "4(b). Explain why the medieval Church exercised great influence over life and government in England between 1189 and 1216. [12 marks]",
+            "question": "2. Explain why the medieval Church exercised great influence over life and government in England between 1189 and 1216. [12 marks]",
             "stimulus": [
               "Ownership of land and feudal wealth",
               "Spiritual authority over Heaven and Hell"
@@ -1325,11 +1325,11 @@ export default {
               "Ownership of land and feudal wealth",
               "Spiritual authority over Heaven and Hell"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, the medieval Church commanded immense economic and feudal authority through its landholding. Monasteries and bishoprics controlled roughly one-fifth of all farmland in England, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief who summoned knights and ran manor courts across entire counties.</p><p>Second, the Church shaped every subject’s conscience through spiritual authority over Heaven, Hell, and the sacraments. From humble villeins to King Richard and King John, English people believed eternal salvation depended upon parish priests and papal grace, making excommunication or church closure a terrifying weapon.</p><p>Finally, beyond these two pillars, the Church dominated royal administration because almost all Latin literacy lay inside cathedral and monastic schools. Brilliant churchmen like Archbishop Hubert Walter served as Chief Justiciar and Chancellor, turning literate clergy into the indispensable civil servants of the Angevin state.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -1370,9 +1370,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, the Church held vast wealth, owning around one-fifth of English land through rich monasteries and bishoprics, making prelates great tenants-in-chief. Second, everyday religious belief gave priests deep spiritual power because people feared Hell and needed the sacraments for salvation. Finally, kings relied on educated clergy like Hubert Walter to run courts and finances.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -1489,12 +1489,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1189–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1189–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Treating the medieval Church purely as spiritual worship or viewing feudal forfeiture as arbitrary royal cruelty.",
+            "correction": "Teach the Church as a major feudal landowner (~20% of land), literacy monopoly, and political force; explain forfeiture as legal confiscation when vassals broke feudal homage."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -1874,7 +1874,7 @@ export default {
           "date": "Sept 1189",
           "para_ref": "[1.1–1.2]",
           "title": "The Nature of Medieval Kingship",
-          "heading": "The Nature of Medieval Kingship",
+          "heading": "What duties, rights, and rituals defined medieval kingship?",
           "question": "What duties, rights, and rituals defined medieval kingship?",
           "questionHeading": "What duties, rights, and rituals defined medieval kingship?",
           "actor": "Archbishop of Canterbury & New Monarch",
@@ -1890,7 +1890,7 @@ export default {
           "date": "1189–1190",
           "para_ref": "[2.1–2.2]",
           "title": "Richard I’s Claim & Route to Power",
-          "heading": "Richard I’s Claim & Route to Power",
+          "heading": "How did Richard I press his claim and secure the throne in 1189?",
           "question": "How did Richard I press his claim and secure the throne in 1189?",
           "questionHeading": "How did Richard I press his claim and secure the throne in 1189?",
           "actor": "Richard I & Eleanor of Aquitaine",
@@ -1906,7 +1906,7 @@ export default {
           "date": "1189–1199",
           "para_ref": "[3.1–3.2]",
           "title": "Richard I’s Character as King",
-          "heading": "Richard I’s Character as King",
+          "heading": "Why did barons admire Richard’s character despite his ten-year absence?",
           "question": "Why did barons admire Richard’s character despite his ten-year absence?",
           "questionHeading": "Why did barons admire Richard’s character despite his ten-year absence?",
           "actor": "King Richard I (“Coeur de Lion”)",
@@ -1922,7 +1922,7 @@ export default {
           "date": "1199",
           "para_ref": "[4.1–4.2]",
           "title": "King John’s Disputed Claim & Coup",
-          "heading": "King John’s Disputed Claim & Coup",
+          "heading": "Why was John’s claim to the throne weaker than his brother Richard’s?",
           "question": "Why was John’s claim to the throne weaker than his brother Richard’s?",
           "questionHeading": "Why was John’s claim to the throne weaker than his brother Richard’s?",
           "actor": "King John, Arthur of Brittany & Hubert Walter",
@@ -1938,7 +1938,7 @@ export default {
           "date": "1202–1203",
           "para_ref": "[5.1–5.2]",
           "title": "John’s Character & Murder of Arthur",
-          "heading": "John’s Character & Murder of Arthur",
+          "heading": "How did the murder of Prince Arthur and John’s character damage his kingship?",
           "question": "How did the murder of Prince Arthur and John’s character damage his kingship?",
           "questionHeading": "How did the murder of Prince Arthur and John’s character damage his kingship?",
           "actor": "King John & Sixteen-Year-Old Prince Arthur",
@@ -2533,7 +2533,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 1.2 • Printed KT1 Booklet pp. 4–5)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -2542,9 +2542,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
-            "question": "4(a). Describe two features of medieval English kingship between 1189 and 1216. [4 marks]",
+            "question": "1(a)/(b). Describe two features of medieval English kingship between 1189 and 1216. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Contrast Richard’s charismatic absenteeism (raising money chiefly for war/ransom) with John’s peacetime taxation and deep baronial distrust.",
             "model": "<p>One feature was the sacred coronation ritual at Westminster Abbey. Archbishops anointed the new king with holy chrism oil before crowning him, marking him as God’s chosen ruler above secular earls.</p><p>A second feature was the monarch’s threefold coronation oath of duty. Every king promised to protect the Church, deliver fair justice, and defend the realm from enemies in exchange for royal taxes and baronial loyalty.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -2596,7 +2596,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
-            "question": "4(b). Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]",
+            "question": "2. Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]",
             "stimulus": [
               "The disputed succession of 1199 and Prince Arthur",
               "Contrasting royal characters"
@@ -2605,11 +2605,11 @@ export default {
               "The disputed succession of 1199 and Prince Arthur",
               "Contrasting royal characters"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, the bitter succession crisis of 1199 and the 1203 murder of Prince Arthur corroded John’s legitimacy from the outset. While Richard had risen peacefully in 1189 as Henry II’s eldest surviving son, John’s rival nephew Arthur held a strong claim in Anjou, allowing Philip II to sponsor rebellion. When John captured Arthur at Mirebeau and had him killed in custody at Rouen in April 1203, nobles across Europe saw John as a treacherous breaker of royal kinship.</p><p>Second, the two brothers possessed sharply contrasting characters measured against medieval chivalry. Richard dazzled aristocrats through fearless battlefield courage, courtly generosity to loyal rivals such as William Marshal, and military glory, causing nobles to excuse crushing war taxes. John, though hard-working at law courts, appeared suspicious, vindictive, and petty—keeping noble hostages and humiliating great families.</p><p>Finally, beyond personality and Arthur’s fate, Richard won loyal service from gifted ministers while keeping France at bay, whereas John’s military humiliation in 1204 exposed England directly. When John lost Normandy and taxed English estates relentlessly inside England itself, his flawed character became impossible for barons to forgive.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -2650,9 +2650,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, John’s claim in 1199 was disputed by Prince Arthur of Brittany, whereas Richard was Henry II’s clear eldest son. When John captured and murdered sixteen-year-old Arthur at Rouen in 1203, nobles felt disgusted. Second, Richard’s chivalric bravery charmed barons, while John’s suspicious, cruel character alienated them.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -2769,12 +2769,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1189–1203 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1189–1203) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Conflating King Richard I and King John—blaming Richard for John’s annual peacetime scutages and suspicious micro-management.",
+            "correction": "Contrast Richard’s charismatic absenteeism (raising money chiefly for war/ransom) with John’s peacetime taxation and deep baronial distrust."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -3154,7 +3154,7 @@ export default {
           "date": "1189–1199",
           "para_ref": "[1.1–1.2]",
           "title": "Governing England While Richard Was Absent",
-          "heading": "Governing England While Richard Was Absent",
+          "heading": "How was England governed while Richard I stayed absent in 1189–99?",
           "question": "How was England governed while Richard I stayed absent in 1189–99?",
           "questionHeading": "How was England governed while Richard I stayed absent in 1189–99?",
           "actor": "William Longchamp & Archbishop Hubert Walter",
@@ -3170,7 +3170,7 @@ export default {
           "date": "1199–1216",
           "para_ref": "[2.1–2.2]",
           "title": "Governing During John’s Presence",
-          "heading": "Governing During John’s Presence",
+          "heading": "How did King John’s continued presence in England after 1204 alter rule?",
           "question": "How did King John’s continued presence in England after 1204 alter rule?",
           "questionHeading": "How did King John’s continued presence in England after 1204 alter rule?",
           "actor": "King John & Treasury Clerks",
@@ -3186,7 +3186,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[3.1–3.2]",
           "title": "The Royal Demesne & Role of Sheriffs",
-          "heading": "The Royal Demesne & Role of Sheriffs",
+          "heading": "How did the royal demesne and sheriffs generate ordinary Crown revenues?",
           "question": "How did the royal demesne and sheriffs generate ordinary Crown revenues?",
           "questionHeading": "How did the royal demesne and sheriffs generate ordinary Crown revenues?",
           "actor": "Shire Sheriffs & Exchequer Barons",
@@ -3202,7 +3202,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[4.1–4.2]",
           "title": "Feudal Incidents & Scutage",
-          "heading": "Feudal Incidents & Scutage",
+          "heading": "How did feudal incidents and scutage turn noble obligations into royal income?",
           "question": "How did feudal incidents and scutage turn noble obligations into royal income?",
           "questionHeading": "How did feudal incidents and scutage turn noble obligations into royal income?",
           "actor": "Exchequer Officials & Baronial Heirs",
@@ -3218,7 +3218,7 @@ export default {
           "date": "1207",
           "para_ref": "[5.1–5.2]",
           "title": "Taxes on Moveables & Income (1207)",
-          "heading": "Taxes on Moveables & Income (1207)",
+          "heading": "Why was the 1207 tax on moveables and income such a decisive breakthrough?",
           "question": "Why was the 1207 tax on moveables and income such a decisive breakthrough?",
           "questionHeading": "Why was the 1207 tax on moveables and income such a decisive breakthrough?",
           "actor": "King John & Royal Tax Assessors",
@@ -3813,7 +3813,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 1.3 • Printed KT1 Booklet pp. 8–9)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -3822,9 +3822,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (KT1 Booklet)",
-            "question": "4(a). Describe two features of how England was governed while King Richard I was absent, 1189–99. [4 marks]",
+            "question": "1(a)/(b). Describe two features of how England was governed while King Richard I was absent, 1189–99. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Distinguish William Longchamp’s brief 1191 crisis from Hubert Walter’s steady 1193–98 justiciarship (coroners, keepers of the peace, stable taxation).",
             "model": "<p>One feature was delegation to strong Chief Justiciars after Longchamp’s fall. From 1193, Archbishop Hubert Walter—followed by Geoffrey fitz Peter in 1198—exercised full royal authority through sealed writs and county courts.</p><p>A second feature was the steady twice-yearly accounting of the Westminster Exchequer. Sheriffs answered before Treasury barons over Pipe Rolls and tally sticks, raising steady revenues and Richard’s ransom without England collapsing.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -3876,7 +3876,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (KT1 Booklet)",
-            "question": "4(b). Explain why King John succeeded in raising huge royal revenues in England between 1199 and 1214. [12 marks]",
+            "question": "2. Explain why King John succeeded in raising huge royal revenues in England between 1199 and 1214. [12 marks]",
             "stimulus": [
               "Royal demesne, sheriffs and feudal incidents",
               "Taxes on moveables and income in 1207"
@@ -3885,11 +3885,11 @@ export default {
               "Royal demesne, sheriffs and feudal incidents",
               "Taxes on moveables and income in 1207"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, King John extracted extraordinary sums by sharpening traditional demesne, sheriff, and feudal revenues. By dismissing gentlemen sheriffs and auctioning shire offices to profit-seeking captains, he boosted revenues from the royal demesne and forest courts, while imposing eleven soaring scutages and charging astronomical inheritance reliefs of up to 10,000 marks backed by forfeiture threats.</p><p>Second, John demonstrated remarkable administrative innovation through the 1207 Thirteenth tax on moveables and income. Rather than relying solely on outdated land assessments, sworn royal juries valued cattle, grain, tools, and wages across England, harvesting nearly £60,000 in a single campaign levy.</p><p>Finally, beyond these two financial engines, John’s constant personal presence inside England after the 1204 loss of Normandy allowed no debtor to hide. Touring counties ceaselessly alongside new Chancery Rolls, John personally tracked reliefs, wardships, and fines—raising unrivalled treasure at the steep cost of baronial hatred.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -3930,9 +3930,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, John squeezed ordinary revenues from his royal demesne and auctioned county sheriffdoms to men who enforced fines aggressively alongside ruthless feudal incidents and eleven scutages. Second, he innovated through the 1207 Thirteenth on moveables and income, collecting £60,000. Third, John’s constant presence after 1204 let him audit accounts personally.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -4049,12 +4049,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1189–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1189–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Assuming England collapsed into anarchy throughout Richard I’s absence instead of crediting Hubert Walter’s stable administration.",
+            "correction": "Distinguish William Longchamp’s brief 1191 crisis from Hubert Walter’s steady 1193–98 justiciarship (coroners, keepers of the peace, stable taxation)."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -4426,7 +4426,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[1.1–1.2]",
           "title": "The Countryside: Agriculture & Peasant Life",
-          "heading": "The Countryside: Agriculture & Peasant Life",
+          "heading": "What shaped agriculture and peasant life in the English countryside?",
           "question": "What shaped agriculture and peasant life in the English countryside?",
           "questionHeading": "What shaped agriculture and peasant life in the English countryside?",
           "actor": "Villeins, Freemen & Peasant Families",
@@ -4442,7 +4442,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[2.1–2.2]",
           "title": "Towns & Their Role in the Economy",
-          "heading": "Towns & Their Role in the Economy",
+          "heading": "How did life in towns differ from villages, and what was their economic role?",
           "question": "How did life in towns differ from villages, and what was their economic role?",
           "questionHeading": "How did life in towns differ from villages, and what was their economic role?",
           "actor": "Burgesses, Craft Guilds & Wool Merchants",
@@ -4458,7 +4458,7 @@ export default {
           "date": "1189–1216",
           "para_ref": "[3.1–3.2]",
           "title": "Jews in Medieval England: Legal Status & Loans",
-          "heading": "Jews in Medieval England: Legal Status & Loans",
+          "heading": "What were the legal status and moneylending role of Jews in Medieval England?",
           "question": "What were the legal status and moneylending role of Jews in Medieval England?",
           "questionHeading": "What were the legal status and moneylending role of Jews in Medieval England?",
           "actor": "English Jewish Communities & Aaron of Lincoln’s Heirs",
@@ -4474,7 +4474,7 @@ export default {
           "date": "Sept 1189–March 1190",
           "para_ref": "[4.1–4.2]",
           "title": "Antisemitism & the 1189–90 Pogroms",
-          "heading": "Antisemitism & the 1189–90 Pogroms",
+          "heading": "What caused the antisemitic pogroms of 1189–90, and how far did they spread?",
           "question": "What caused the antisemitic pogroms of 1189–90, and how far did they spread?",
           "questionHeading": "What caused the antisemitic pogroms of 1189–90, and how far did they spread?",
           "actor": "Benedict of York, Jewish Martyrs & Indebted Rioters",
@@ -4490,7 +4490,7 @@ export default {
           "date": "1194–1216",
           "para_ref": "[5.1–5.2]",
           "title": "Royal Exploitation via Taxes (1194–1216)",
-          "heading": "Royal Exploitation via Taxes (1194–1216)",
+          "heading": "How did monarchs financially exploit Jewish communities after 1194?",
           "question": "How did monarchs financially exploit Jewish communities after 1194?",
           "questionHeading": "How did monarchs financially exploit Jewish communities after 1194?",
           "actor": "King John & Jewish Communities",
@@ -5085,7 +5085,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 1.4 • Printed KT1 Booklet pp. 10–11)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -5094,9 +5094,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
-            "question": "4(a). Describe two features of peasant life in the English countryside between 1189 and 1216. [4 marks]",
+            "question": "1(a)/(b). Describe two features of peasant life in the English countryside between 1189 and 1216. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Explain the interlocking triggers: crusading zeal, Jewish Crown wardship, royal debts (Lincoln/York bonds), and weak regency control after Henry II died.",
             "model": "<p>One feature was farming scattered village strips under the open-field system. Using three-field crop rotation—winter wheat, spring barley, and rested fallow—villagers worked together with wooden ploughs pulled by oxen.</p><p>A second feature was unfree villeins performing heavy labour service and estate monopolies. Peasants worked unpaid days on the lord’s fields and paid fines to grind flour at the manor watermill or bake in his oven.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -5148,7 +5148,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
-            "question": "4(b). Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]",
+            "question": "2. Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]",
             "stimulus": [
               "Crusading zeal and the coronation of Richard I (1189)",
               "Debt and the role of Jews in moneylending"
@@ -5157,11 +5157,11 @@ export default {
               "Crusading zeal and the coronation of Richard I (1189)",
               "Debt and the role of Jews in moneylending"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, intense religious antisemitism whipped up by Third Crusade preaching ignited violence at the September 1189 coronation of Richard I. Preachers denounced non-Christians as enemies of Christ right before warriors sailed for Jerusalem; when Westminster guards barred Jewish leaders such as Benedict of York from Richard’s coronation feast, false rumours spread that the king wished Jews slain, killing thirty in London.</p><p>Second, the legal isolation of Jews inside moneylending created explosive financial resentment. Excluded from feudal landholding and Christian guilds, Jewish creditors lent essential silver to barons and monasteries at interest; once Richard departed for France, heavily indebted local landowners like Richard Malebisse led the March 1190 siege of York Castle specifically so rioters could burn mortgage debt records inside York Minster.</p><p>Finally, beyond faith and debt, the collapse of active royal protection between Richard’s departure and Hubert Walter’s 1194 reforms left eastern market towns exposed. Local sheriffs failed to defend communities in Lynn, Norwich, Stamford, and Bury St Edmunds once rioters believed an absent crusader king would not punish them.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -5202,9 +5202,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, religious antisemitism surged during preparations for the Third Crusade and erupted at Richard I’s September 1189 coronation riot in London. Second, Jewish legal exclusion forced them into moneylending, sparking deadly hostility among indebted knights like Richard Malebisse at York. Third, Richard I’s departure overseas removed royal protection.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -5321,12 +5321,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1189–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1189–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Describing the 1189–90 antisemitic pogroms at London and York merely as religious prejudice without political/financial causes.",
+            "correction": "Explain the interlocking triggers: crusading zeal, Jewish Crown wardship, royal debts (Lincoln/York bonds), and weak regency control after Henry II died."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -5736,7 +5736,7 @@ export default {
           "date": "1187–1189",
           "para_ref": "[1.1–1.2]",
           "title": "The Concept of Crusade",
-          "heading": "The Concept of Crusade",
+          "heading": "What was the medieval concept of crusade by the late twelfth century?",
           "question": "What was the medieval concept of crusade by the late twelfth century?",
           "questionHeading": "What was the medieval concept of crusade by the late twelfth century?",
           "actor": "Pope Gregory VIII & Crusaders",
@@ -5752,7 +5752,7 @@ export default {
           "date": "1188–1189",
           "para_ref": "[2.1–2.2]",
           "title": "Attitudes in England to the Crusades",
-          "heading": "Attitudes in England to the Crusades",
+          "heading": "What were attitudes in England toward taking the cross in 1188–90?",
           "question": "What were attitudes in England toward taking the cross in 1188–90?",
           "questionHeading": "What were attitudes in England toward taking the cross in 1188–90?",
           "actor": "Archbishop Baldwin, Welsh & English Listeners",
@@ -5768,7 +5768,7 @@ export default {
           "date": "1189–1190",
           "para_ref": "[3.1–3.2]",
           "title": "Composition of the English Crusading Army",
-          "heading": "Composition of the English Crusading Army",
+          "heading": "Who made up the English crusading army sailing in 1190?",
           "question": "Who made up the English crusading army sailing in 1190?",
           "questionHeading": "Who made up the English crusading army sailing in 1190?",
           "actor": "Earls, Knights, Archers, Sailors & Women Pilgrims",
@@ -5784,7 +5784,7 @@ export default {
           "date": "1189–1190",
           "para_ref": "[4.1–4.2]",
           "title": "Crusader Motives Across English Ranks",
-          "heading": "Crusader Motives Across English Ranks",
+          "heading": "Why did English lords, knights, and ordinary sailors join the crusade?",
           "question": "Why did English lords, knights, and ordinary sailors join the crusade?",
           "questionHeading": "Why did English lords, knights, and ordinary sailors join the crusade?",
           "actor": "Aristocrats, Landless Younger Sons & Sailors",
@@ -5800,7 +5800,7 @@ export default {
           "date": "1190",
           "para_ref": "[5.1–5.2]",
           "title": "Costs, Military Discipline & Templars",
-          "heading": "Costs, Military Discipline & Templars",
+          "heading": "How did naval discipline and military orders strengthen Richard’s army?",
           "question": "How did naval discipline and military orders strengthen Richard’s army?",
           "questionHeading": "How did naval discipline and military orders strengthen Richard’s army?",
           "actor": "Richard I & Knights Templar",
@@ -6394,7 +6394,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 2.1 • Printed KT2 Booklet pp. 2–3)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -6403,9 +6403,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT2 Booklet)",
-            "question": "4(a). Describe two features of the English crusading army that left for the Third Crusade in 1190. [4 marks]",
+            "question": "1(a)/(b). Describe two features of the English crusading army that left for the Third Crusade in 1190. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Balance sincere spiritual remission of sins with feudal loyalty, glory/adventure, and escape from debt or domestic disputes.",
             "model": "<p>One feature was its wide social diversity beyond mounted knights. Alongside nobles and bishops like Baldwin of Canterbury sailed thousands of English archers, crossbowmen, siege miners, coastal mariners manning over a hundred ships, and camp laundresses.</p><p>A second feature was strict naval discipline enforced under Richard I’s Chinon ordinances. To prevent sea mutinies, murderers were lashed to corpses and thrown overboard while thieves were shaved, tarred, and feathered.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -6457,7 +6457,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT2 Booklet)",
-            "question": "4(b). Explain why people in England joined or supported the Third Crusade between 1188 and 1190. [12 marks]",
+            "question": "2. Explain why people in England joined or supported the Third Crusade between 1188 and 1190. [12 marks]",
             "stimulus": [
               "Religious devotion and papal indulgences",
               "Social duty and economic pressures"
@@ -6466,11 +6466,11 @@ export default {
               "Religious devotion and papal indulgences",
               "Social duty and economic pressures"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, sincere religious devotion and belief in papal indulgences were the bedrock motive driving English recruitment. When Saladin’s 1187 capture of Jerusalem and the True Cross stunned Christendom, Pope Gregory VIII offered a plenary indulgence wiping away eternal penance; preaching tours by Archbishop Baldwin in 1188 converted grief and fear of Hell into three thousand vows in Wales alone.</p><p>Second, feudal loyalty and financial incentives widened commitment beyond zealous saints. Household knights and grooms rode east out of personal obligation to earls and bishops taking the cross, while papal bulls froze debt interest back home and the 1188 Saladin Tithe pressured landlords to volunteer rather than simply pay a tenth of their goods away.</p><p>Finally, beyond faith and feudal ties, regular royal pay and chivalric ambition drew working archers, coastal mariners, siege miners, and landless younger sons. Serving under Europe’s most famous warrior king promised steady silver wages, battlefield renown, and a share of eastern plunder.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -6511,9 +6511,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, religious faith and papal indulgences were vital, as shocked Christians wanted to rescue Jerusalem and win remission of sins after 1187. Second, social and economic motives pushed retainers to follow barons while freezing debt interest. Third, soldiers and sailors went for steady royal wages and chivalric adventure.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -6630,12 +6630,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1187–1190 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1187–1190) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Treating religious salvation as the sole motive for joining the Third Crusade.",
+            "correction": "Balance sincere spiritual remission of sins with feudal loyalty, glory/adventure, and escape from debt or domestic disputes."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -7007,7 +7007,7 @@ export default {
           "date": "1187–1191",
           "para_ref": "[1.1–1.2]",
           "title": "Immediate Causes & Richard’s Motives",
-          "heading": "Immediate Causes & Richard’s Motives",
+          "heading": "What sparked the Third Crusade immediately, and what were Richard’s motives?",
           "question": "What sparked the Third Crusade immediately, and what were Richard’s motives?",
           "questionHeading": "What sparked the Third Crusade immediately, and what were Richard’s motives?",
           "actor": "Richard I, Saladin & King Guy",
@@ -7023,7 +7023,7 @@ export default {
           "date": "1191",
           "para_ref": "[2.1–2.2]",
           "title": "Acre Captured & Quarrel with Philip II",
-          "heading": "Acre Captured & Quarrel with Philip II",
+          "heading": "Why did Richard quarrel with Philip II while capturing Acre in July 1191?",
           "question": "Why did Richard quarrel with Philip II while capturing Acre in July 1191?",
           "questionHeading": "Why did Richard quarrel with Philip II while capturing Acre in July 1191?",
           "actor": "Richard I & King Philip II Augustus",
@@ -7039,7 +7039,7 @@ export default {
           "date": "7 Sept 1191",
           "para_ref": "[3.1–3.2]",
           "title": "Military Victory at Arsuf",
-          "heading": "Military Victory at Arsuf",
+          "heading": "How did Richard achieve decisive military victory at the Battle of Arsuf?",
           "question": "How did Richard achieve decisive military victory at the Battle of Arsuf?",
           "questionHeading": "How did Richard achieve decisive military victory at the Battle of Arsuf?",
           "actor": "Richard I, Hospitallers & Saladin",
@@ -7055,7 +7055,7 @@ export default {
           "date": "1191–1192",
           "para_ref": "[4.1–4.2]",
           "title": "Why Richard Failed to Recapture Jerusalem",
-          "heading": "Why Richard Failed to Recapture Jerusalem",
+          "heading": "Why did Richard turn back twice from Jerusalem despite beating Saladin?",
           "question": "Why did Richard turn back twice from Jerusalem despite beating Saladin?",
           "questionHeading": "Why did Richard turn back twice from Jerusalem despite beating Saladin?",
           "actor": "Richard I, Templars & French Lords",
@@ -7071,7 +7071,7 @@ export default {
           "date": "Aug–Sept 1192",
           "para_ref": "[5.1–5.2]",
           "title": "Jaffa & the Three-Year Truce with Saladin",
-          "heading": "Jaffa & the Three-Year Truce with Saladin",
+          "heading": "What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?",
           "question": "What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?",
           "questionHeading": "What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?",
           "actor": "Richard I & Sultan Saladin",
@@ -7666,7 +7666,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 2.2 • Printed KT2 Booklet pp. 4–5)",
-        "tariff": "4 marks Two Features + 16 marks Extended (How Far Agree)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 16 marks How Far Agree (Q3/Q4, 0 SPaG)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -7675,9 +7675,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT2 Booklet)",
-            "question": "4(a). Describe two features of Richard I’s victory at the Battle of Arsuf (September 1191). [4 marks]",
+            "question": "1(a)/(b). Describe two features of Richard I’s victory at the Battle of Arsuf (September 1191). [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Warn against narrative listing: link every fact directly to Saladin’s scorched-earth logistics, long supply lines, and Crusader council fears of overextension.",
             "model": "<p>One feature was tight defensive march discipline beside the coastal fleet. Crossbowmen wearing arrow-stopping felt armour shielded knights from Saladin’s horse-archers while supply ships kept troops fed.</p><p>A second feature was Richard’s decisive counter-charge when Hospitallers broke rank early on 7 September 1191. Sounding trumpets immediately, Richard unleashed his heavy cavalry line to break Saladin’s tired centre and secure Jaffa.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -7729,7 +7729,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT2 Booklet)",
-            "question": "4(c). ‘The main reason Richard I failed to recapture Jerusalem in 1191–92 was the quarrel with King Philip II.’ How far do you agree? [16 marks]",
+            "question": "3. ‘The main reason Richard I failed to recapture Jerusalem in 1191–92 was the quarrel with King Philip II.’ How far do you agree? [16 marks]",
             "stimulus": [
               "Richard’s quarrel with Philip II",
               "Logistics, water supplies and Saladin’s strategy"
@@ -7738,11 +7738,11 @@ export default {
               "Richard’s quarrel with Philip II",
               "Logistics, water supplies and Saladin’s strategy"
             ],
-            "prompt": "Opening judgement → Arguments FOR the stated factor → Counter-arguments weighing OTHER factors (including own knowledge beyond the bullets) → Sustained criteria-based conclusion (Zero SPaG marks on Paper 2 B2).",
-            "examiner_tip": "Paper 2 Booklet B carries 16 marks (0 SPaG). Capped at Level 2 (8/16) if you only use the two stimulus bullets—always weigh at least three factors using explicit judgement criteria (e.g. underlying cause vs immediate trigger).",
+            "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
+            "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
             "model": "<p>There is real weight in arguing that the quarrel with Philip II severely undermined Richard’s crusade. Poisoned by Richard’s rejection of Alice, rivalry in Sicily, and arguments over Cyprus and Jerusalem’s throne, Philip II sailed back to France in July 1191 right after Acre surrendered. That split robbed Richard of key French manpower, left surviving French lords under the Duke of Burgundy resentful and uncooperative, and forced Richard constantly to glance back anxiously towards Normandy.</p><p>However, far deeper geographical and strategic realities explain why Richard failed to recapture Jerusalem despite beating Saladin at Acre and Arsuf. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of the city yet confronted devastating logistical barriers: freezing storms rotted food, Saladin poisoned rural wells and fortified Jerusalem’s citadel, and an inland siege risked stranding troops thirty-five miles from coastal fleet supplies.</p><p>Finally, experienced Knights Templar and Hospitaller advisers warned Richard that even storming Jerusalem would fail strategically. Once homesick European crusaders fulfilled their vows and sailed home by winter, the handful remaining could never hold an isolated inland fortress against Saladin’s intact field army—while urgent news of John and Philip plotting at home forced Richard to settle for the pragmatic 1192 Treaty of Jaffa. Overall, therefore, while Philip’s desertion hurt Christian numbers and endangered Normandy, brutal Syrian geography, water shortages, and Saladin’s unbroken defence were even more decisive than the French quarrel.</p>",
             "scaffolding": {
-              "acronym": "Balanced Judgement + Own Knowledge (Cap 8/16) + Criteria Conclusion • 24 mins",
+              "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
               "acronym_title": "",
               "guidance": "",
@@ -7785,9 +7785,9 @@ export default {
               "tier_8m": {
                 "title": "8/16 Stimulus-Bound Balance",
                 "score": "8 / 16 Marks",
-                "level": "Level 2 (Implicit Evaluation / Stimulus Cap)",
+                "level": "Level 2 (2024+ Mid-Band)",
                 "text": "<p>The quarrel with Philip II definitely weakened the crusade because Philip left Outremer after Acre in July 1191 and French knights under Burgundy later split Christian unity. However, Saladin’s poisoned wells, severe winter rain, vulnerable inland supply lines from Jaffa, and urgent news of John and Philip threatening Normandy proved even more decisive at Beit Nuba.</p>",
-                "verdict": "Level 2 (8/16) — Accurate knowledge across both sides, yet lacks sustained evaluative criteria comparing relative weight across all paragraphs."
+                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
@@ -7904,12 +7904,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1189–1192 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1189–1192) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Writing a blow-by-blow story of Arsuf or Jaffa without linking military detail to the conceptual reason Jerusalem was not retaken.",
+            "correction": "Warn against narrative listing: link every fact directly to Saladin’s scorched-earth logistics, long supply lines, and Crusader council fears of overextension."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -8327,7 +8327,7 @@ export default {
           "date": "Oct–Dec 1192",
           "para_ref": "[1.1–1.2]",
           "title": "Richard’s Return from the Holy Land",
-          "heading": "Richard’s Return from the Holy Land",
+          "heading": "Why did Richard I’s return from the Holy Land turn perilous in late 1192?",
           "question": "Why did Richard I’s return from the Holy Land turn perilous in late 1192?",
           "questionHeading": "Why did Richard I’s return from the Holy Land turn perilous in late 1192?",
           "actor": "Richard I, Berengaria & Merchants",
@@ -8343,7 +8343,7 @@ export default {
           "date": "Dec 1192–Feb 1193",
           "para_ref": "[2.1–2.2]",
           "title": "Richard’s Capture Near Vienna",
-          "heading": "Richard’s Capture Near Vienna",
+          "heading": "How and why was Richard I captured near Vienna in December 1192?",
           "question": "How and why was Richard I captured near Vienna in December 1192?",
           "questionHeading": "How and why was Richard I captured near Vienna in December 1192?",
           "actor": "Richard I, Duke Leopold V & Emperor Henry VI",
@@ -8359,7 +8359,7 @@ export default {
           "date": "1193–1194",
           "para_ref": "[3.1–3.2]",
           "title": "The Colossal 150,000-Mark Ransom",
-          "heading": "The Colossal 150,000-Mark Ransom",
+          "heading": "How huge was the ransom and what terms did Emperor Henry VI demand?",
           "question": "How huge was the ransom and what terms did Emperor Henry VI demand?",
           "questionHeading": "How huge was the ransom and what terms did Emperor Henry VI demand?",
           "actor": "Emperor Henry VI, Eleanor & Justiciars",
@@ -8375,7 +8375,7 @@ export default {
           "date": "1193–1194",
           "para_ref": "[4.1–4.2]",
           "title": "The Heavy Burden on England",
-          "heading": "The Heavy Burden on England",
+          "heading": "How was the ransom collected, and what burden fell on England?",
           "question": "How was the ransom collected, and what burden fell on England?",
           "questionHeading": "How was the ransom collected, and what burden fell on England?",
           "actor": "Archbishop Hubert Walter, Monks & English Taxpayers",
@@ -8391,7 +8391,7 @@ export default {
           "date": "Feb–April 1194",
           "para_ref": "[5.1–5.2]",
           "title": "Release, Crushing John & Second Crown",
-          "heading": "Release, Crushing John & Second Crown",
+          "heading": "How did Richard re-establish power in England after his 1194 release?",
           "question": "How did Richard re-establish power in England after his 1194 release?",
           "questionHeading": "How did Richard re-establish power in England after his 1194 release?",
           "actor": "Richard I, Prince John & Eleanor",
@@ -8986,7 +8986,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 2.3 • Printed KT2 Booklet pp. 8–9)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -8995,9 +8995,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (KT2 Booklet)",
-            "question": "4(a). Describe two features of how England raised the 150,000-mark ransom for Richard I in 1193–94. [4 marks]",
+            "question": "1(a)/(b). Describe two features of how England raised the 150,000-mark ransom for Richard I in 1193–94. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Make clear England owed 150,000 silver marks (~£100,000), raising an extraordinary 100,000-mark first instalment through 25% taxes, church plate, and wool.",
             "model": "<p>One feature was an unprecedented 25% (one-quarter) tax charged across every layman’s goods and annual revenue, paired with 20-shilling scutage on every knight’s fee and heavy town tallages.</p><p>A second feature was sacrificing Church treasure: bishops and abbots melted down sacred gold and silver altar plate while Cistercian monasteries gave an entire year’s sheep wool harvest for European sale.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -9049,7 +9049,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (KT2 Booklet)",
-            "question": "4(b). Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]",
+            "question": "2. Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]",
             "stimulus": [
               "Quarrels and dangers on his return voyage",
               "The 150,000-mark ransom demands in 1193–94"
@@ -9058,11 +9058,11 @@ export default {
               "Quarrels and dangers on his return voyage",
               "The 150,000-mark ransom demands in 1193–94"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, Richard I walked into captivity because bitter crusading rivalries made any normal route home dangerous. Knowing Philip II awaited him across French ports after their 1191 quarrel, Richard sailed up the Adriatic, suffered shipwreck near Aquileia, and disguised himself as a merchant—only to be betrayed by lavish gold spending at Erdberg near Vienna, where insulted Duke Leopold V seized him on 21 December 1192 to avenge Acre’s banner.</p><p>Second, the scale of Emperor Henry VI’s 1193 ransom terms turned capture into a national financial crisis. Demanding 150,000 silver marks (£100,000)—double England’s normal annual Crown revenue—while Philip II and Prince John offered counter-bribes forced Eleanor of Aquitaine and Chief Justiciar Hubert Walter to extract maximum silver urgently.</p><p>Finally, England’s society bore a punishing nationwide burden across 1193–94. Every free subject owed one-quarter of goods and income alongside 20-shilling scutages, cathedrals melted sacred altar chalices, Cistercian houses gave an entire year’s wool harvest, and Jewish communities faced harsh tallages—draining England’s silver reserves just before ten years of costly French wars.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -9103,9 +9103,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, Richard risked an overland disguise after shipwreck because hostile King Philip II waited to ambush him in France—leading insulted Duke Leopold V to seize him near Vienna in December 1192. Second, Emperor Henry VI demanded an enormous 150,000-mark ransom plus hostages and homage. Finally, Hubert Walter and Eleanor strained England via 25% taxes, scutage, melted church plate, and Cistercian wool.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -9222,12 +9222,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1192–1194 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1192–1194) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Confusing the full 150,000-mark (~£100,000) ransom demand with the 100,000-mark down payment required for Richard’s February 1194 release.",
+            "correction": "Make clear England owed 150,000 silver marks (~£100,000), raising an extraordinary 100,000-mark first instalment through 25% taxes, church plate, and wool."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -9515,8 +9515,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream toward Normandy’s capital, Rouen.",
             "<span class=\"para-ref\">[3.2]</span> Nor was the fortress merely passive concrete stone. Garrisoned beside a walled riverside new town, Chateau Gaillard acted as Richard’s heavily stocked arsenal and forward cavalry base just forty miles from Paris. So long as its garrison held firm under brave constable <strong>Roger de Lacy</strong>, Philip II dared not leave the fortress intact behind him to march on Rouen."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream toward Normandy’s capital, Rouen.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nor was the fortress merely passive concrete stone. Garrisoned beside a walled riverside new town, Chateau Gaillard acted as Richard’s heavily stocked arsenal and forward cavalry base just forty miles from Paris. So long as its garrison held firm under brave constable <strong>Roger de Lacy</strong>, Philip II dared not leave the fortress intact behind him to march on Rouen.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream toward Normandy’s capital, Rouen.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nor was the fortress merely passive concrete stone. Garrisoned beside a walled riverside new town, Chateau Gaillard acted as Richard’s heavily stocked arsenal and forward cavalry base just forty miles from Paris. So long as its garrison held firm under brave constable <strong>Roger de Lacy</strong>, Philip II dared not leave the fortress intact behind him to march on Rouen.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream toward Normandy’s capital, Rouen.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nor was the fortress merely passive limestone masonry. Garrisoned beside a walled riverside new town, Chateau Gaillard acted as Richard’s heavily stocked arsenal and forward cavalry base just forty miles from Paris. So long as its garrison held firm under brave constable <strong>Roger de Lacy</strong>, Philip II dared not leave the fortress intact behind him to march on Rouen.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream toward Normandy’s capital, Rouen.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nor was the fortress merely passive limestone masonry. Garrisoned beside a walled riverside new town, Chateau Gaillard acted as Richard’s heavily stocked arsenal and forward cavalry base just forty miles from Paris. So long as its garrison held firm under brave constable <strong>Roger de Lacy</strong>, Philip II dared not leave the fortress intact behind him to march on Rouen.</p>",
           "level_4": "Chateau Gaillard’s importance lay in blocking Philip II’s only direct river and road invasion path down the Seine toward Rouen—Normandy’s capital—while serving simultaneously as Richard’s forward supply base to strike toward Paris.",
           "isReversed": false,
           "image": "/images/richard_and_john/kt2_cover_chateau_gaillard_seine.jpg",
@@ -9607,7 +9607,7 @@ export default {
           "date": "1194–1200",
           "para_ref": "[1.1–1.2]",
           "title": "Competing Aims: Richard, John & Philip II",
-          "heading": "Competing Aims: Richard, John & Philip II",
+          "heading": "What were the competing aims of Richard, John, and Philip II in Normandy?",
           "question": "What were the competing aims of Richard, John, and Philip II in Normandy?",
           "questionHeading": "What were the competing aims of Richard, John, and Philip II in Normandy?",
           "actor": "Richard I, King John & Philip II",
@@ -9623,7 +9623,7 @@ export default {
           "date": "1196–1198",
           "para_ref": "[2.1–2.2]",
           "title": "Chateau Gaillard: Cost & Engineering",
-          "heading": "Chateau Gaillard: Cost & Engineering",
+          "heading": "How much did Chateau Gaillard cost, and why was its design revolutionary?",
           "question": "How much did Chateau Gaillard cost, and why was its design revolutionary?",
           "questionHeading": "How much did Chateau Gaillard cost, and why was its design revolutionary?",
           "actor": "Richard I & Royal Master Masons",
@@ -9639,7 +9639,7 @@ export default {
           "date": "1198–1203",
           "para_ref": "[3.1–3.2]",
           "title": "Strategic Importance of Chateau Gaillard",
-          "heading": "Strategic Importance of Chateau Gaillard",
+          "heading": "Why was Chateau Gaillard strategically important for defending Normandy?",
           "question": "Why was Chateau Gaillard strategically important for defending Normandy?",
           "questionHeading": "Why was Chateau Gaillard strategically important for defending Normandy?",
           "actor": "Richard I & Constable Roger de Lacy",
@@ -9647,7 +9647,7 @@ export default {
           "trigger": "Seine River Blockade, sealing Normandy’s rich capital Rouen from French river barges.",
           "desc": "Chateau Gaillard importance • Rouen • river chains • launchpad for Paris",
           "connective": "Held the entire Anglo-Norman duchy secure so long as determined armies manned its river approaches.",
-          "prose_hash": "a2ad596550"
+          "prose_hash": "1813185a8a"
         },
         {
           "stage": 4,
@@ -9655,7 +9655,7 @@ export default {
           "date": "Sept 1203–March 1204",
           "para_ref": "[4.1–4.2]",
           "title": "John & the Fall of Chateau Gaillard",
-          "heading": "John & the Fall of Chateau Gaillard",
+          "heading": "Why did Chateau Gaillard fall to Philip II in March 1204?",
           "question": "Why did Chateau Gaillard fall to Philip II in March 1204?",
           "questionHeading": "Why did Chateau Gaillard fall to Philip II in March 1204?",
           "actor": "King John, Roger de Lacy & Philip II",
@@ -9671,7 +9671,7 @@ export default {
           "date": "June 1204",
           "para_ref": "[5.1–5.2]",
           "title": "Why Normandy Fell & Its Consequences (1204)",
-          "heading": "Why Normandy Fell & Its Consequences (1204)",
+          "heading": "Why did John lose Normandy in 1204, and how did its loss reshape English politics?",
           "question": "Why did John lose Normandy in 1204, and how did its loss reshape English politics?",
           "questionHeading": "Why did John lose Normandy in 1204, and how did its loss reshape English politics?",
           "actor": "King John, Philip II & English/Norman Barons",
@@ -9723,7 +9723,7 @@ export default {
             "desc": "Chateau Gaillard importance • Rouen • river chains • launchpad for Paris",
             "connective": "Held the entire Anglo-Norman duchy secure so long as determined armies manned its river approaches.",
             "question": "Why was Chateau Gaillard strategically important for defending Normandy?",
-            "prose_hash": "a2ad596550"
+            "prose_hash": "1813185a8a"
           },
           {
             "step": 4,
@@ -10265,7 +10265,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 2.4 • Printed KT2 Booklet pp. 10–11)",
-        "tariff": "4 marks Two Features + 16 marks Extended (How Far Agree)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 16 marks How Far Agree (Q3/Q4, 0 SPaG)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -10274,9 +10274,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
-            "question": "4(a). Describe two features of Richard I’s fortress of Chateau Gaillard (1196–98). [4 marks]",
+            "question": "1(a)/(b). Describe two features of Richard I’s fortress of Chateau Gaillard (1196–98). [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Compare Philip Augustus’s superior French revenues and artillery siege of Chateau Gaillard against John’s alienation of Norman barons (Arthur of Brittany) and loss of Richard’s cash reserves.",
             "model": "<p>One feature was its pioneering concentric stone design overlooking the Seine at Les Andelys. Built for roughly £12,000 in two years, curved scalloped towers deflected catapult missiles while eliminating blind spots for miners.</p><p>A second feature was its strategic blockade protecting Rouen. Overhanging stone machicolations rained stones downward while river stakes and chains stopped French warships forty miles outside Paris.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -10328,7 +10328,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
-            "question": "4(c). ‘King John lost Normandy in 1204 mainly because of his own military mistakes.’ How far do you agree? [16 marks]",
+            "question": "3. ‘King John lost Normandy in 1204 mainly because of his own military mistakes.’ How far do you agree? [16 marks]",
             "stimulus": [
               "John’s failure to relieve Chateau Gaillard (1203–04)",
               "The strengths of King Philip II of France"
@@ -10337,11 +10337,11 @@ export default {
               "John’s failure to relieve Chateau Gaillard (1203–04)",
               "The strengths of King Philip II of France"
             ],
-            "prompt": "Opening judgement → Arguments FOR the stated factor → Counter-arguments weighing OTHER factors (including own knowledge beyond the bullets) → Sustained criteria-based conclusion (Zero SPaG marks on Paper 2 B2).",
-            "examiner_tip": "Paper 2 Booklet B carries 16 marks (0 SPaG). Capped at Level 2 (8/16) if you only use the two stimulus bullets—always weigh at least three factors using explicit judgement criteria (e.g. underlying cause vs immediate trigger).",
+            "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
+            "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
             "model": "<p>There is strong evidence that King John’s own errors crippled Normandy’s defence between 1202 and 1204. Despite possessing England’s strong financial machine and inheriting Richard’s £12,000 shield fortress at Chateau Gaillard, John alienated French vassals by snatching Isabella of Angoulême and refusing Philip II’s feudal summons. Worse, his autumn 1203 night relief operation on the Seine failed through tangled coordination, and his stunning retreat across the Channel in December 1203 convinced loyal Norman garrisons that no royal army was coming to save them.</p><p>However, John’s mistakes interacted directly with the surging strength and cunning of King Philip II Augustus. Having spent twenty years modernising French royal revenues around Paris, Philip now fielded massive siege engines, skilful miners, and paid mercenaries able to starve Chateau Gaillard across six brutal winter months and crack its outer defences through a chapel latrine chute in March 1204—before winning over towns like Rouen through generous merchant charters.</p><p>Finally, political mistrust triggered by the April 1203 murder of Prince Arthur fatally eroded Normandy from within. Norman and Breton barons preferred swearing homage to steady Philip II rather than risking battle for a king suspected of stabbing his sixteen-year-old nephew. Overall, therefore, while Philip’s growing wealth and siegecraft posed a formidable challenge that even Richard would have struggled to outspend, John’s political blunders—slaying Arthur and retreating home—delivered Normandy straight into French hands.</p>",
             "scaffolding": {
-              "acronym": "Balanced Judgement + Own Knowledge (Cap 8/16) + Criteria Conclusion • 24 mins",
+              "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
               "acronym_title": "",
               "guidance": "",
@@ -10384,9 +10384,9 @@ export default {
               "tier_8m": {
                 "title": "8/16 Stimulus-Bound Balance",
                 "score": "8 / 16 Marks",
-                "level": "Level 2 (Implicit Evaluation / Stimulus Cap)",
+                "level": "Level 2 (2024+ Mid-Band)",
                 "text": "<p>John’s military and political mistakes definitely mattered greatly: his late-1203 night rescue at Les Andelys collapsed in missed timing, and sailing back to England in December 1203 abandoned Roger de Lacy and disgusted Norman towns. However, Philip II’s growing Capetian treasury, engineering skill, diplomatic bribes at Rouen, and baronial outrage over Prince Arthur’s 1203 murder also forced Normandy’s fall.</p>",
-                "verdict": "Level 2 (8/16) — Accurate knowledge across both sides, yet lacks sustained evaluative criteria comparing relative weight across all paragraphs."
+                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
@@ -10503,12 +10503,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1194–1204 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1194–1204) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Reducing John’s 1204 loss of Normandy solely to personal cowardice (“Softsword”) without weighing Philip II’s wealth and Arthur’s murder.",
+            "correction": "Compare Philip Augustus’s superior French revenues and artillery siege of Chateau Gaillard against John’s alienation of Norman barons (Arthur of Brittany) and loss of Richard’s cash reserves."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -10880,7 +10880,7 @@ export default {
           "date": "1205–1207",
           "para_ref": "[1.1–1.2]",
           "title": "Causes of the Canterbury Dispute",
-          "heading": "Causes of the Canterbury Dispute",
+          "heading": "What caused King John’s dispute with Rome after July 1205?",
           "question": "What caused King John’s dispute with Rome after July 1205?",
           "questionHeading": "What caused King John’s dispute with Rome after July 1205?",
           "actor": "King John & Pope Innocent III",
@@ -10896,7 +10896,7 @@ export default {
           "date": "March 1208",
           "para_ref": "[2.1–2.2]",
           "title": "The Papal Interdict Falls on England",
-          "heading": "The Papal Interdict Falls on England",
+          "heading": "How did the 1208 Interdict affect everyday life across England?",
           "question": "How did the 1208 Interdict affect everyday life across England?",
           "questionHeading": "How did the 1208 Interdict affect everyday life across England?",
           "actor": "Pope Innocent III & English Parish Priests",
@@ -10912,7 +10912,7 @@ export default {
           "date": "1208–1211",
           "para_ref": "[3.1–3.2]",
           "title": "John Strikes Back & Excommunication",
-          "heading": "John Strikes Back & Excommunication",
+          "heading": "How did King John respond to the Interdict and his 1209 excommunication?",
           "question": "How did King John respond to the Interdict and his 1209 excommunication?",
           "questionHeading": "How did King John respond to the Interdict and his 1209 excommunication?",
           "actor": "King John & English Bishops",
@@ -10928,7 +10928,7 @@ export default {
           "date": "1212–1213",
           "para_ref": "[4.1–4.2]",
           "title": "Reconciliation at Dover",
-          "heading": "Reconciliation at Dover",
+          "heading": "Why did John surrender to Pope Innocent III at Dover in May 1213?",
           "question": "Why did John surrender to Pope Innocent III at Dover in May 1213?",
           "questionHeading": "Why did John surrender to Pope Innocent III at Dover in May 1213?",
           "actor": "King John & Papal Legate Pandulf",
@@ -10944,7 +10944,7 @@ export default {
           "date": "1213–1215",
           "para_ref": "[5.1–5.2]",
           "title": "Significance of the Papal Settlement",
-          "heading": "Significance of the Papal Settlement",
+          "heading": "What was the political significance of John’s submission to Rome?",
           "question": "What was the political significance of John’s submission to Rome?",
           "questionHeading": "What was the political significance of John’s submission to Rome?",
           "actor": "Pope Innocent III, John & Stephen Langton",
@@ -11248,7 +11248,7 @@ export default {
           },
           {
             "stage": 5,
-            "question": "Why was Richard I’s 100,000-mark German ransom raised so rapidly in 1193–94?",
+            "question": "Why was Richard I’s 150,000-mark (~£100,000) German ransom raised so rapidly in 1193–94?",
             "answer": "Hubert Walter and Eleanor of Aquitaine collected a heavy national tax on goods, church silver, and feudal aid",
             "explanation": "It stripped churches of chalices and taxed a quarter of goods (KT 2.3)."
           }
@@ -11539,7 +11539,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 3.1 • Printed KT3 Booklet pp. 2–3)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -11548,9 +11548,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT3 Booklet)",
-            "question": "4(a). Describe two features of the Papal Interdict imposed on England between 1208 and 1213. [4 marks]",
+            "question": "1(a)/(b). Describe two features of the Papal Interdict imposed on England between 1208 and 1213. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Stress that the Interdict suspended church services, bells, and sacraments across England while leaving individuals un-excommunicated (only John was excommunicated in 1209).",
             "model": "<p>One feature was the suspension of regular public worship across parishes. Church bells stayed silent, altar Mass stopped, and priests could no longer perform normal public weddings.</p><p>A second feature was the restriction of burials and sacraments. Only dying confession and emergency infant baptism remained permitted, while ordinary corpses were buried silently outside consecrated churchyards.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -11602,7 +11602,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT3 Booklet)",
-            "question": "4(b). Explain why King John reconciled with Pope Innocent III in May 1213. [12 marks]",
+            "question": "2. Explain why King John reconciled with Pope Innocent III in May 1213. [12 marks]",
             "stimulus": [
               "Fear of a French invasion by Philip II",
               "The 1212 baronial assassination plot"
@@ -11611,11 +11611,11 @@ export default {
               "Fear of a French invasion by Philip II",
               "The 1212 baronial assassination plot"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, the immediate threat of a French invasion backed by Rome forced King John to act decisively. By spring 1213, Pope Innocent III had exhausted patience after five years of Interdict and threatened John with deposition, encouraging King Philip II of France to assemble a massive fleet and army at Boulogne. Reconciling through Pandulf immediately deprived Philip of papal authority to attack.</p><p>Second, growing domestic rebellion proved John could no longer rely on united English loyalty. Following the summer 1212 assassination plot led by Robert FitzWalter and Eustace de Vesci during a Welsh campaign, John feared his own English barons might desert him if a French crusading army landed on Kent shores.</p><p>Finally, diplomatic calculation turned surrender into an unexpected shield. By offering England and Ireland as papal fiefs for 1,000 marks yearly and welcoming Stephen Langton, John transformed his most dangerous enemy—Innocent III—into a feudal protector sworn to oppose rebels and French invaders alike.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -11656,9 +11656,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, Philip II’s invasion fleet threatened to conquer England once Innocent III offered papal backing for deposing John. Second, discovering the 1212 baronial assassination plot convinced John he could not trust English nobles in battle. Third, making England a papal fief won Rome’s protection against both enemies.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -11775,12 +11775,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1205–1213 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1205–1213) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Confusing the 1208 Papal Interdict with general excommunication of every ordinary villager.",
+            "correction": "Stress that the Interdict suspended church services, bells, and sacraments across England while leaving individuals un-excommunicated (only John was excommunicated in 1209)."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -12182,7 +12182,7 @@ export default {
           "date": "1204–1214",
           "para_ref": "[1.1–1.2]",
           "title": "Financial Impositions & Crushing Fines",
-          "heading": "Financial Impositions & Crushing Fines",
+          "heading": "How did financial impositions and fines worsen John’s relations with the barons?",
           "question": "How did financial impositions and fines worsen John’s relations with the barons?",
           "questionHeading": "How did financial impositions and fines worsen John’s relations with the barons?",
           "actor": "King John & English Barons",
@@ -12198,7 +12198,7 @@ export default {
           "date": "1204–1212",
           "para_ref": "[2.1–2.2]",
           "title": "John’s Arbitrary Power & Suspicion",
-          "heading": "John’s Arbitrary Power & Suspicion",
+          "heading": "How did John’s arbitrary power terrify barons by 1210?",
           "question": "How did John’s arbitrary power terrify barons by 1210?",
           "questionHeading": "How did John’s arbitrary power terrify barons by 1210?",
           "actor": "King John, Poitevin Favourites & William de Braose",
@@ -12214,7 +12214,7 @@ export default {
           "date": "Summer 1212",
           "para_ref": "[3.1–3.2]",
           "title": "The Plot of 1212",
-          "heading": "The Plot of 1212",
+          "heading": "What was the plot of 1212, and what did it reveal about John’s rule?",
           "question": "What was the plot of 1212, and what did it reveal about John’s rule?",
           "questionHeading": "What was the plot of 1212, and what did it reveal about John’s rule?",
           "actor": "Robert FitzWalter, Eustace de Vesci & Welsh Princes",
@@ -12230,7 +12230,7 @@ export default {
           "date": "1214",
           "para_ref": "[4.1–4.2]",
           "title": "Failure to Regain Normandy & Bouvines",
-          "heading": "Failure to Regain Normandy & Bouvines",
+          "heading": "Why did the 1214 failure to regain Normandy trigger open baronial rebellion?",
           "question": "Why did the 1214 failure to regain Normandy trigger open baronial rebellion?",
           "questionHeading": "Why did the 1214 failure to regain Normandy trigger open baronial rebellion?",
           "actor": "King John, Emperor Otto IV & Philip II",
@@ -12246,7 +12246,7 @@ export default {
           "date": "Late 1214–May 1215",
           "para_ref": "[5.1–5.2]",
           "title": "From Tax Strike to Armed Revolt",
-          "heading": "From Tax Strike to Armed Revolt",
+          "heading": "How did defeated baronial resistance erupt into armed revolt by May 1215?",
           "question": "How did defeated baronial resistance erupt into armed revolt by May 1215?",
           "questionHeading": "How did defeated baronial resistance erupt into armed revolt by May 1215?",
           "actor": "Rebel Barons, Robert FitzWalter & King John",
@@ -12840,7 +12840,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 3.2 • Printed KT3 Booklet pp. 4–5)",
-        "tariff": "4 marks Two Features + 16 marks Extended (How Far Agree)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 16 marks How Far Agree (Q3/Q4, 0 SPaG)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -12849,9 +12849,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT3 Booklet)",
-            "question": "4(a). Describe two features of King John’s arbitrary power that angered English barons before 1215. [4 marks]",
+            "question": "1(a)/(b). Describe two features of King John’s arbitrary power that angered English barons before 1215. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Evidence John’s arbitrary rule precisely: Peter des Roches and mercenary captains (‘new men’), inflated feudal fines/reliefs, and starving Matilda & William de Braose in 1210.",
             "model": "<p>One feature was arbitrary punishment without trial by peers. When William de Braose fell into royal debt, John hunted his family down and starved his wife Maud and son to death inside royal prisons in 1210.</p><p>A second feature was taking noble children as hostages and favouring foreign captains. John forced suspicious lords to hand over sons and appointed Poitevin mercenaries like Gerard d’Athée as powerful local sheriffs.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -12903,7 +12903,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT3 Booklet)",
-            "question": "4(c). ‘King John’s financial impositions were the main reason why relations with his barons collapsed by May 1215.’ How far do you agree? [16 marks]",
+            "question": "3. ‘King John’s financial impositions were the main reason why relations with his barons collapsed by May 1215.’ How far do you agree? [16 marks]",
             "stimulus": [
               "Eleven heavy scutages and feudal fines",
               "John’s arbitrary power and the 1214 defeat at Bouvines"
@@ -12912,11 +12912,11 @@ export default {
               "Eleven heavy scutages and feudal fines",
               "John’s arbitrary power and the 1214 defeat at Bouvines"
             ],
-            "prompt": "Opening judgement → Arguments FOR the stated factor → Counter-arguments weighing OTHER factors (including own knowledge beyond the bullets) → Sustained criteria-based conclusion (Zero SPaG marks on Paper 2 B2).",
-            "examiner_tip": "Paper 2 Booklet B carries 16 marks (0 SPaG). Capped at Level 2 (8/16) if you only use the two stimulus bullets—always weigh at least three factors using explicit judgement criteria (e.g. underlying cause vs immediate trigger).",
+            "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
+            "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
             "model": "<p>There is compelling evidence that King John’s financial impositions poisoned noble relations across England after 1204. Robbed of rich Norman tax revenues, John demanded eleven heavy scutages alongside the record 1207 tax on moveables, while charging punishing inheritance reliefs and marriage fines such as Geoffrey de Mandeville’s 20,000 marks. Keeping earls deliberately trapped inside royal debt alienated loyal families who saw England treated purely as a cash machine.</p><p>However, arbitrary royal power turned financial anger into genuine personal terror. Barons endured heavy taxation far more quietly until John’s suspicious cruelty broke feudal trust: demanding nobles’ sons as hostages, promoting hated Poitevin captains to govern counties, selling court verdicts, and starving Maud de Braose and her son in 1210—abuses that directly triggered the 1212 assassination plot before Bouvines even occurred.</p><p>Finally, the 1214 failure to regain Normandy acted as the decisive spark converting hidden resentment into united rebellion. After pouring £40,000 into allies defeated at Bouvines in July 1214, John lost both fear and prestige; when he immediately demanded another three-mark scutage, barons had both motive and confidence to defy him. Therefore, while financial impositions formed the long-term root cause, John’s arbitrary power and 1214 defeat made civil war unavoidable.</p>",
             "scaffolding": {
-              "acronym": "Balanced Judgement + Own Knowledge (Cap 8/16) + Criteria Conclusion • 24 mins",
+              "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
               "acronym_title": "",
               "guidance": "",
@@ -12959,9 +12959,9 @@ export default {
               "tier_8m": {
                 "title": "8/16 Stimulus-Bound Balance",
                 "score": "8 / 16 Marks",
-                "level": "Level 2 (Implicit Evaluation / Stimulus Cap)",
+                "level": "Level 2 (2024+ Mid-Band)",
                 "text": "<p>Financial impositions clearly built huge anger over ten years: lost Norman income made John charge eleven scutages, huge reliefs like 20,000 marks for Geoffrey de Mandeville, and harsh debts. Yet John’s arbitrary power—child hostages, foreign sheriffs, and the de Braose murders—sparked hatred and the 1212 plot, while the July 1214 defeat at Bouvines finally triggered open revolt.</p>",
-                "verdict": "Level 2 (8/16) — Accurate knowledge across both sides, yet lacks sustained evaluative criteria comparing relative weight across all paragraphs."
+                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
@@ -13078,12 +13078,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1204–1215 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1204–1215) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Using vague moral judgements (“John was a bad king”) instead of citing specific arbitrary acts and ‘new men’.",
+            "correction": "Evidence John’s arbitrary rule precisely: Peter des Roches and mercenary captains (‘new men’), inflated feudal fines/reliefs, and starving Matilda & William de Braose in 1210."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -13271,7 +13271,7 @@ export default {
       "enquiry": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
       "enquiryQuestion": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
       "enquiry_question": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
-      "specification_anchor": "3.3 Magna Carta and the First Baron’s War: The events at Northampton, Lincoln and the march on London • Runnymede: the reasons for and key provisions of Magna Carta • The outbreak of the Barons’ War, including the siege and taking of Rochester and the invasion of Prince Louis.",
+      "specification_anchor": "3.3 Magna Carta and the First Barons’ War: The events at Northampton, Lincoln and the march on London • Runnymede: the reasons for and key provisions of Magna Carta • The outbreak of the Barons’ War, including the siege and taking of Rochester and the invasion of Prince Louis.",
       "card_image": "/images/richard_and_john/l11_banner_lincoln_magna_carta_cathedral.jpg",
       "card_position": "center center",
       "banner": {
@@ -13390,8 +13390,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Runnymede’s fragile truce lasted barely nine weeks. When rebels refused to hand back London, John hired mercenary armies from Flanders. Pope Innocent III annulled Magna Carta in late August 1215, sparking the bitter outbreak of the <strong>First Baron’s War</strong>.",
             "<span class=\"para-ref\">[4.2]</span> First blood centred on the <strong>siege</strong> and taking of <strong>Rochester</strong> guarding the road between London and Dover. Rebel knight William d’Albini held out until John’s sappers dug under the keep’s south-east corner. Setting forty fat bacon pigs ablaze underground collapsed half the tower, forcing surrender on 30 November."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Runnymede’s fragile truce lasted barely nine weeks. When rebels refused to hand back London, John hired mercenary armies from Flanders. Pope Innocent III annulled Magna Carta in late August 1215, sparking the bitter outbreak of the <strong>First Baron’s War</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> First blood centred on the <strong>siege</strong> and taking of <strong>Rochester</strong> guarding the road between London and Dover. Rebel knight William d’Albini held out until John’s sappers dug under the keep’s south-east corner. Setting forty fat bacon pigs ablaze underground collapsed half the tower, forcing surrender on 30 November.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Runnymede’s fragile truce lasted barely nine weeks. When rebels refused to hand back London, John hired mercenary armies from Flanders. Pope Innocent III annulled Magna Carta in late August 1215, sparking the bitter outbreak of the <strong>First Baron’s War</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> First blood centred on the <strong>siege</strong> and taking of <strong>Rochester</strong> guarding the road between London and Dover. Rebel knight William d’Albini held out until John’s sappers dug under the keep’s south-east corner. Setting forty fat bacon pigs ablaze underground collapsed half the tower, forcing surrender on 30 November.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Runnymede’s fragile truce lasted barely nine weeks. When rebels refused to hand back London, John hired mercenary armies from Flanders. Pope Innocent III annulled Magna Carta in late August 1215, sparking the bitter outbreak of the <strong>First Barons’ War</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> First blood centred on the <strong>siege</strong> and taking of <strong>Rochester</strong> guarding the road between London and Dover. Rebel knight William d’Albini held out until John’s sappers dug under the keep’s south-east corner. Setting forty fat bacon pigs ablaze underground collapsed half the tower, forcing surrender on 30 November.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Runnymede’s fragile truce lasted barely nine weeks. When rebels refused to hand back London, John hired mercenary armies from Flanders. Pope Innocent III annulled Magna Carta in late August 1215, sparking the bitter outbreak of the <strong>First Barons’ War</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> First blood centred on the <strong>siege</strong> and taking of <strong>Rochester</strong> guarding the road between London and Dover. Rebel knight William d’Albini held out until John’s sappers dug under the keep’s south-east corner. Setting forty fat bacon pigs ablaze underground collapsed half the tower, forcing surrender on 30 November.</p>",
           "level_4": "By August 1215, Innocent III annulled Magna Carta as coerced; as the First Barons’ War erupted, rebels seized Rochester Castle on the London road, only for John’s miners to collapse its corner tower in November after burning forty pigs’ fat underneath.",
           "isReversed": true,
           "image": "/images/richard_and_john/l11_b4_rochester_castle_keep.jpg",
@@ -13455,7 +13455,7 @@ export default {
           "date": "May–June 1215",
           "para_ref": "[1.1–1.2]",
           "title": "Northampton, Lincoln & the March on London",
-          "heading": "Northampton, Lincoln & the March on London",
+          "heading": "How did events at Northampton, Lincoln, and London corner John before Runnymede?",
           "question": "How did events at Northampton, Lincoln, and London corner John before Runnymede?",
           "questionHeading": "How did events at Northampton, Lincoln, and London corner John before Runnymede?",
           "actor": "Rebel Barons, London Citizens & King John",
@@ -13471,7 +13471,7 @@ export default {
           "date": "15–19 June 1215",
           "para_ref": "[2.1–2.2]",
           "title": "Runnymede: Reasons for Magna Carta",
-          "heading": "Runnymede: Reasons for Magna Carta",
+          "heading": "Why did King John and barons seal Magna Carta between Windsor and Staines?",
           "question": "Why did King John and barons seal Magna Carta between Windsor and Staines?",
           "questionHeading": "Why did King John and barons seal Magna Carta between Windsor and Staines?",
           "actor": "King John, Stephen Langton & William Marshal",
@@ -13487,7 +13487,7 @@ export default {
           "date": "June 1215",
           "para_ref": "[3.1–3.2]",
           "title": "Key Provisions of Magna Carta",
-          "heading": "Key Provisions of Magna Carta",
+          "heading": "What were the main provisions agreed inside Magna Carta in 1215?",
           "question": "What were the main provisions agreed inside Magna Carta in 1215?",
           "questionHeading": "What were the main provisions agreed inside Magna Carta in 1215?",
           "actor": "Magna Carta Drafters & 25 Barons",
@@ -13503,7 +13503,7 @@ export default {
           "date": "Aug–Nov 1215",
           "para_ref": "[4.1–4.2]",
           "title": "First Barons’ War & the Siege of Rochester",
-          "heading": "First Barons’ War & the Siege of Rochester",
+          "heading": "How did the First Barons’ War erupt, and why did the siege of Rochester matter?",
           "question": "How did the First Barons’ War erupt, and why did the siege of Rochester matter?",
           "questionHeading": "How did the First Barons’ War erupt, and why did the siege of Rochester matter?",
           "actor": "King John, William d’Albini & Innocent III",
@@ -13511,7 +13511,7 @@ export default {
           "trigger": "Pope Innocent III’s annulment bull arriving alongside John’s hired Flemish mercenaries.",
           "desc": "outbreak of the Barons’ War • siege and taking of Rochester • First Baron’s War",
           "connective": "Shattered the Runnymede truce and showcased John’s brutal skill at siege warfare.",
-          "prose_hash": "64d14b440b"
+          "prose_hash": "dc887f668f"
         },
         {
           "stage": 5,
@@ -13519,7 +13519,7 @@ export default {
           "date": "1215–1216",
           "para_ref": "[5.1–5.2]",
           "title": "Prince Louis’s French Invasion",
-          "heading": "Prince Louis’s French Invasion",
+          "heading": "Why did rebels invite Prince Louis to invade England in May 1216?",
           "question": "Why did rebels invite Prince Louis to invade England in May 1216?",
           "questionHeading": "Why did rebels invite Prince Louis to invade England in May 1216?",
           "actor": "Prince Louis of France, Rebel Barons & Hubert de Burgh",
@@ -13584,7 +13584,7 @@ export default {
             "desc": "outbreak of the Barons’ War • siege and taking of Rochester • First Baron’s War",
             "connective": "Shattered the Runnymede truce and showcased John’s brutal skill at siege warfare.",
             "question": "How did the First Barons’ War erupt, and why did the siege of Rochester matter?",
-            "prose_hash": "64d14b440b"
+            "prose_hash": "dc887f668f"
           },
           {
             "step": 5,
@@ -14114,7 +14114,7 @@ export default {
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 3.3 • Printed KT3 Booklet pp. 8–9)",
-        "tariff": "4 marks Two Features + 12 marks Extended (Explain Why)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 12 marks Explain Why (Q2)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -14123,9 +14123,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (KT3 Booklet)",
-            "question": "4(a). Describe two key provisions of Magna Carta sealed at Runnymede in June 1215. [4 marks]",
+            "question": "1(a)/(b). Describe two key provisions of Magna Carta sealed at Runnymede in June 1215. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Stress Magna Carta protected \"free men\" (barons and Church liberties) rather than tied villeins, and collapsed within nine weeks when Innocent III annulled it, sparking the First Barons’ War.",
             "model": "<p>One provision limited royal financial extortion. Clause 2 capped a baron’s inheritance relief at £100, while Clause 12 banned collecting scutages or aids without the common counsel of the realm.</p><p>A second provision guaranteed fair legal process for freemen. Clauses 39 and 40 stated no freeman could be imprisoned or stripped of land without lawful judgement of peers, and forbade selling justice.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -14177,7 +14177,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (KT3 Booklet)",
-            "question": "4(b). Explain why Magna Carta failed to prevent the outbreak of the First Barons’ War in 1215. [12 marks]",
+            "question": "2. Explain why Magna Carta failed to prevent the outbreak of the First Barons’ War in 1215. [12 marks]",
             "stimulus": [
               "John’s secret appeal to Pope Innocent III",
               "Clause 61 and mutual distrust after Runnymede"
@@ -14186,11 +14186,11 @@ export default {
               "John’s secret appeal to Pope Innocent III",
               "Clause 61 and mutual distrust after Runnymede"
             ],
-            "prompt": "Write 3 analytical paragraphs covering both stimulus bullets PLUS a third point from your own knowledge (mandatory to unlock Level 3/4 above 8/12).",
-            "examiner_tip": "Edexcel caps essays using ONLY the two printed stimulus bullets at Level 2 (max 8/12). Always introduce an independent third factor cleanly.",
+            "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
+            "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
             "model": "<p>First, King John sealed Magna Carta purely as a temporary survival tactic rather than in good faith. Immediately after leaving Runnymede on 19 June 1215, he despatched urgent agents to Rome begging his papal overlord, Pope Innocent III, to reject the settlement as forced upon him, while hiring Flemish mercenary armies across the Channel.</p><p>Second, the security clause—Clause 61—made genuine cooperation almost impossible. By empowering twenty-five hostile barons led by Robert FitzWalter to distrain royal castles whenever they judged John guilty, Magna Carta legalised civil war and humiliated royal pride, leaving John determined to crush his critics once papal annulment arrived in August.</p><p>Finally, deep mutual distrust meant rebels also refused to lower their guard. Remembering John’s past broken vows, barons kept control of London instead of handing the capital back as agreed and swiftly seized strategic Rochester Castle—convincing John that only decisive military force could settle England’s rule.</p>",
             "scaffolding": {
-              "acronym": "PEEL × 3 + Independent Own Knowledge (Cap 8/12) • 18 mins",
+              "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
               "acronym_title": "",
               "guidance": "",
@@ -14231,9 +14231,9 @@ export default {
               "tier_6m": {
                 "title": "6/12 Stimulus-Bound Description",
                 "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound Cap)",
+                "level": "Level 2–3 (<3 Aspects Ceiling)",
                 "text": "<p>First, King John never meant to obey the charter, appealing swiftly to Pope Innocent III who annulled it in August 1215. Second, Clause 61 stripped John’s royal dignity by placing twenty-five barons over him as enforcers. Third, rebels kept London and seized Rochester, sparking violent clashes.</p>",
-                "verdict": "Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links."
+                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
@@ -14350,12 +14350,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing 1215–1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (1215–1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Thinking Magna Carta instantly ended rebellion or helped serfs and villeins equally in June 1215.",
+            "correction": "Stress Magna Carta protected \"free men\" (barons and Church liberties) rather than tied villeins, and collapsed within nine weeks when Innocent III annulled it, sparking the First Barons’ War."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -14711,8 +14711,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Marshal’s Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights taking English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the war into an official papal crusade, pinning white crusader crosses onto loyalists.",
             "<span class=\"para-ref\">[5.2]</span> When rebels besieged Lincoln Castle, brave sheriff <strong>Nicola de la Haye</strong> held its walls against French assault. Seventy-year-old <strong>William Marshal</strong> then smashed the besiegers at Lincoln in May 1217, before Hubert de Burgh sank Louis’s supply fleet off Sandwich—securing Magna Carta and peace."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights taking English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the war into an official papal crusade, pinning white crusader crosses onto loyalists.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When rebels besieged Lincoln Castle, brave sheriff <strong>Nicola de la Haye</strong> held its walls against French assault. Seventy-year-old <strong>William Marshal</strong> then smashed the besiegers at Lincoln in May 1217, before Hubert de Burgh sank Louis’s supply fleet off Sandwich—securing Magna Carta and peace.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights taking English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the war into an official papal crusade, pinning white crusader crosses onto loyalists.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When rebels besieged Lincoln Castle, brave sheriff <strong>Nicola de la Haye</strong> held its walls against French assault. Seventy-year-old <strong>William Marshal</strong> then smashed the besiegers at Lincoln in May 1217, before Hubert de Burgh sank Louis’s supply fleet off Sandwich—securing Magna Carta and peace.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the struggle into a papal crusade, pinning white crusader crosses onto royalist troops.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royalist castellan <strong>Nicola de la Haye</strong> stubbornly defended strategic Lincoln Castle throughout the winter crisis, preserving loyal eastern communications for Protector <strong>William Marshal</strong>. *(Beyond the 1216 exam cut-off, Marshal’s relief of Lincoln in May 1217 and Hubert de Burgh’s victory off Sandwich ended Louis’s claim entirely.)*</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the struggle into a papal crusade, pinning white crusader crosses onto royalist troops.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royalist castellan <strong>Nicola de la Haye</strong> stubbornly defended strategic Lincoln Castle throughout the winter crisis, preserving loyal eastern communications for Protector <strong>William Marshal</strong>. *(Beyond the 1216 exam cut-off, Marshal’s relief of Lincoln in May 1217 and Hubert de Burgh’s victory off Sandwich ended Louis’s claim entirely.)*</p>",
           "level_4": "Marshal’s 1216 Magna Carta reissue sparked rebel desertions back to Henry III; after heroic sheriff Nicola de la Haye held Lincoln Castle, Marshal’s royalists crushed rebels at Lincoln (May 1217) and sank French reinforcements off Sandwich, forcing Louis home.",
           "isReversed": false,
           "image": "/images/richard_and_john/l12_b5_lincoln_castle_west_gate.jpg",
@@ -14727,7 +14727,7 @@ export default {
           "date": "Autumn 1216",
           "para_ref": "[1.1–1.2]",
           "title": "The Condition of England & Problem of Succession",
-          "heading": "The Condition of England & Problem of Succession",
+          "heading": "What was the condition of England and the succession problem in autumn 1216?",
           "question": "What was the condition of England and the succession problem in autumn 1216?",
           "questionHeading": "What was the condition of England and the succession problem in autumn 1216?",
           "actor": "King John, Prince Louis & English Towns",
@@ -14743,7 +14743,7 @@ export default {
           "date": "18–19 October 1216",
           "para_ref": "[2.1–2.2]",
           "title": "John’s Death & Retreat from the Wash",
-          "heading": "John’s Death & Retreat from the Wash",
+          "heading": "How did King John’s death in October 1216 suddenly change the civil war?",
           "question": "How did King John’s death in October 1216 suddenly change the civil war?",
           "questionHeading": "How did King John’s death in October 1216 suddenly change the civil war?",
           "actor": "King John & Loyal Executors",
@@ -14759,7 +14759,7 @@ export default {
           "date": "28 October 1216",
           "para_ref": "[3.1–3.2]",
           "title": "Hastily Crowning Young Henry III at Gloucester",
-          "heading": "Hastily Crowning Young Henry III at Gloucester",
+          "heading": "How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?",
           "question": "How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?",
           "questionHeading": "How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?",
           "actor": "Henry III, Papal Legate Guala & Royalist Bishops",
@@ -14775,7 +14775,7 @@ export default {
           "date": "Oct–Nov 1216",
           "para_ref": "[4.1–4.2]",
           "title": "William Marshal as Protector & the Bristol Charter",
-          "heading": "William Marshal as Protector & the Bristol Charter",
+          "heading": "How did William Marshal as Protector rescue young Henry III in November 1216?",
           "question": "How did William Marshal as Protector rescue young Henry III in November 1216?",
           "questionHeading": "How did William Marshal as Protector rescue young Henry III in November 1216?",
           "actor": "William Marshal, Papal Legate Guala & Peter des Roches",
@@ -14788,10 +14788,10 @@ export default {
         {
           "stage": 5,
           "step": 5,
-          "date": "Nov 1216–1217",
+          "date": "Nov–Dec 1216",
           "para_ref": "[5.1–5.2]",
           "title": "Crushing the Invasion & Restoring the Crown",
-          "heading": "Crushing the Invasion & Restoring the Crown",
+          "heading": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
           "question": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
           "questionHeading": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
           "actor": "William Marshal, Nicola de la Haye & Prince Louis",
@@ -14799,7 +14799,7 @@ export default {
           "trigger": "English rebels deserting Louis after Marshal’s Bristol charter and royalist relief marches.",
           "desc": "invasion defeated • William Marshal • Nicola de la Haye • Lincoln",
           "connective": "Turned near-certain French conquest into triumphant recovery for Henry III and the Magna Carta settlement.",
-          "prose_hash": "3b938d7e55"
+          "prose_hash": "eee0b9dccd"
         }
       ],
       "causal_domino_spine": {
@@ -14860,7 +14860,7 @@ export default {
           },
           {
             "step": 5,
-            "date": "Nov 1216–1217",
+            "date": "Nov–Dec 1216",
             "para_ref": "[5.1–5.2]",
             "title": "Crushing the Invasion & Restoring the Crown",
             "actor": "William Marshal, Nicola de la Haye & Prince Louis",
@@ -14869,7 +14869,7 @@ export default {
             "desc": "invasion defeated • William Marshal • Nicola de la Haye • Lincoln",
             "connective": "Turned near-certain French conquest into triumphant recovery for Henry III and the Magna Carta settlement.",
             "question": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
-            "prose_hash": "3b938d7e55"
+            "prose_hash": "eee0b9dccd"
           }
         ]
       },
@@ -15156,7 +15156,7 @@ export default {
           ],
           "answer": "Lincoln Castle",
           "a": "Lincoln Castle",
-          "explanation": "Nicola de la Haye held Lincoln stubbornly against rebel sieges until 1217."
+          "explanation": "Nicola de la Haye held strategic Lincoln Castle stubbornly for the Crown."
         },
         {
           "stage": 2,
@@ -15342,51 +15342,51 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which May 1217 battle saw seventy-year-old William Marshal break the siege of Lincoln?",
-          "q": "Which May 1217 battle saw seventy-year-old William Marshal break the siege of Lincoln?",
+          "question": "Which Papal official backed nine-year-old Henry III by turning the royalist defence into an official crusade with white crosses?",
+          "q": "Which Papal official backed nine-year-old Henry III by turning the royalist defence into an official crusade with white crosses?",
           "options": [
-            "Battle of Lincoln (‘Lincoln Fair’)",
-            "Battle of Arsuf",
-            "Battle of Bouvines",
-            "Siege of Acre"
+            "Papal Legate Guala",
+            "Archbishop Hubert Walter",
+            "Bishop Peter des Roches",
+            "Abbot Samson of Bury"
           ],
-          "answer": "Battle of Lincoln (‘Lincoln Fair’)",
-          "a": "Battle of Lincoln (‘Lincoln Fair’)",
-          "explanation": "Marshal charged through Lincoln’s western gate alongside Nicola de la Haye’s garrison."
+          "answer": "Papal Legate Guala",
+          "a": "Papal Legate Guala",
+          "explanation": "Papal Legate Guala crowned Henry III at Gloucester and blessed royalist soldiers with white crusader crosses."
         },
         {
           "stage": 5,
-          "question": "Which English naval victory in August 1217 finally doomed Prince Louis’s hopes of holding England?",
-          "q": "Which English naval victory in August 1217 finally doomed Prince Louis’s hopes of holding England?",
+          "question": "How did William Marshal’s November 1216 Bristol reissue of Magna Carta weaken Prince Louis’s English support?",
+          "q": "How did William Marshal’s November 1216 Bristol reissue of Magna Carta weaken Prince Louis’s English support?",
           "options": [
-            "Hubert de Burgh’s defeat of French reinforcement ships off Sandwich",
-            "Battle of Damme",
-            "Messina Harbour raid",
-            "Capture of Cyprus"
+            "It stripped away rebel grievances by promising baronial liberties under the young King Henry III",
+            "It ceded London and Dover permanently to the Capetian Crown",
+            "It excommunicated all nine-year-old heirs across England and Wales",
+            "It replaced sheriffs with Poitevin mercenary captains across the shires"
           ],
-          "answer": "Hubert de Burgh’s defeat of French reinforcement ships off Sandwich",
-          "a": "Hubert de Burgh’s defeat of French reinforcement ships off Sandwich",
-          "explanation": "Destroying France’s supply fleet forced Louis to accept peace at Kingston/Lambeth."
+          "answer": "It stripped away rebel grievances by promising baronial liberties under the young King Henry III",
+          "a": "It stripped away rebel grievances by promising baronial liberties under the young King Henry III",
+          "explanation": "Reissuing Magna Carta in Henry III’s name removed the original excuse for baronial rebellion against John."
         },
         {
           "stage": 5,
-          "question": "How did William Marshal treat defeated rebel barons once Prince Louis sailed home in 1217?",
-          "q": "How did William Marshal treat defeated rebel barons once Prince Louis sailed home in 1217?",
+          "question": "Why did many English barons grow disillusioned inside Prince Louis’s camp by late 1216?",
+          "q": "Why did many English barons grow disillusioned inside Prince Louis’s camp by late 1216?",
           "options": [
-            "Offering fair pardons, restored estates, and a fresh Forest Charter alongside Magna Carta",
-            "Executing every lord north of York",
-            "Giving London to Poitevin captains",
-            "Abolishing Magna Carta completely"
+            "They distrusted French knights receiving English castles and feared Louis as a foreign conqueror",
+            "Prince Louis returned to France in March 1216 before reaching London",
+            "King John paid Louis 150,000 silver marks to withdraw without fighting",
+            "Pope Innocent III appointed Prince Louis permanent Archbishop of Canterbury"
           ],
-          "answer": "Offering fair pardons, restored estates, and a fresh Forest Charter alongside Magna Carta",
-          "a": "Offering fair pardons, restored estates, and a fresh Forest Charter alongside Magna Carta",
-          "explanation": "Reconciliation rather than revenge healed England after two years of war."
+          "answer": "They distrusted French knights receiving English castles and feared Louis as a foreign conqueror",
+          "a": "They distrusted French knights receiving English castles and feared Louis as a foreign conqueror",
+          "explanation": "Once John died, distrust of French knights paired with Marshal’s Bristol charter drew barons back to Henry III."
         }
       ],
       "exam_practice": {
         "type": "feature_and_extended",
         "title": "Edexcel GCSE (9–1) Paper 2 Option B2 Exam Practice (KT 3.4 • Printed KT3 Booklet pp. 10–11)",
-        "tariff": "4 marks Two Features + 16 marks Extended (How Far Agree)",
+        "tariff": "4 marks Features (2 × 2m: Q1a/Q1b) + 16 marks How Far Agree (Q3/Q4, 0 SPaG)",
         "questions": [
           {
             "tariff": "4 marks",
@@ -15395,9 +15395,9 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT3 Booklet)",
-            "question": "4(a). Describe two problems facing Henry III’s supporters immediately after King John’s death in October 1216. [4 marks]",
+            "question": "1(a)/(b). Describe two problems facing Henry III’s supporters immediately after King John’s death in October 1216. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
-            "examiner_tip": "Edexcel Paper 2 Option B2: Give two clearly separated features with accurate 1189–1216 factual support—never repeat the same point twice.",
+            "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Edexcel Option B2 ends strictly in 1216: anchor essays in John’s death (Oct 1216), Henry III’s coronation, Guala’s backing, and Marshal’s Bristol reissue of Magna Carta.",
             "model": "<p>One problem was the strength of French Prince Louis’s invasion. Louis held London, Westminster Abbey, and around two-thirds of English barons across wealthy eastern shires.</p><p>A second problem was the king’s youth and lack of ceremony. Henry III was only nine years old, and royalists had to crown him quickly at Gloucester using his mother’s plain gold circlet without Westminster regalia.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
@@ -15449,7 +15449,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT3 Booklet)",
-            "question": "4(c). ‘King John’s death in October 1216 was the main reason why Prince Louis’s invasion of England failed.’ How far do you agree? [16 marks]",
+            "question": "3. ‘King John’s death in October 1216 was the main reason why Prince Louis’s invasion of England failed.’ How far do you agree? [16 marks]",
             "stimulus": [
               "John’s death removing baronial hatred",
               "William Marshal’s role as Protector and the 1216 Magna Carta reissue"
@@ -15458,11 +15458,11 @@ export default {
               "John’s death removing baronial hatred",
               "William Marshal’s role as Protector and the 1216 Magna Carta reissue"
             ],
-            "prompt": "Opening judgement → Arguments FOR the stated factor → Counter-arguments weighing OTHER factors (including own knowledge beyond the bullets) → Sustained criteria-based conclusion (Zero SPaG marks on Paper 2 B2).",
-            "examiner_tip": "Paper 2 Booklet B carries 16 marks (0 SPaG). Capped at Level 2 (8/16) if you only use the two stimulus bullets—always weigh at least three factors using explicit judgement criteria (e.g. underlying cause vs immediate trigger).",
+            "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
+            "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
             "model": "<p>There is strong support for arguing that King John’s sudden death at Newark Castle on 18–19 October 1216 transformed England’s civil war overnight. For eighteen months, English barons had endured French alliance largely out of deep personal distrust and hatred toward John himself. Replacing a tyrannical, excommunicated king with his blameless nine-year-old son Henry III instantly weakened Prince Louis’s moral appeal, turning French knights from welcome rescuers into suspicious foreign conquerors.</p><p>Nevertheless, John’s death alone could never have saved a helpless boy-king without William Marshal’s statesmanship as Protector. Accepting charge of the fractured realm at nearly seventy, Marshal moved within weeks to secure Henry’s coronation at Gloucester and reissue a modified Magna Carta at Bristol in November 1216—proving Henry III’s government offered the fair laws barons wanted, thereby tempting undecided rebels smoothly back from Louis.</p><p>Finally, decisive military and papal resolve sealed Louis’s expulsion. Papal Legate Guala turned royal resistance into a blessed crusade, while stubborn royalist commanders—Hubert de Burgh holding Dover throughout 1216 and Nicola de la Haye defending Lincoln before Marshal’s May 1217 triumph and the naval victory off Sandwich—broke French supply lines. Overall, therefore, John’s death created the vital political opening, yet William Marshal’s Bristol charter and military leadership actually won the crown back.</p>",
             "scaffolding": {
-              "acronym": "Balanced Judgement + Own Knowledge (Cap 8/16) + Criteria Conclusion • 24 mins",
+              "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
               "acronym_title": "",
               "guidance": "",
@@ -15505,9 +15505,9 @@ export default {
               "tier_8m": {
                 "title": "8/16 Stimulus-Bound Balance",
                 "score": "8 / 16 Marks",
-                "level": "Level 2 (Implicit Evaluation / Stimulus Cap)",
+                "level": "Level 2 (2024+ Mid-Band)",
                 "text": "<p>John’s death was clearly crucial: barons had rebelled against John personally, so replacing him with nine-year-old Henry III took away their motive to serve French Prince Louis. However, equally decisive was William Marshal becoming Protector, reissuing Magna Carta at Bristol in November 1216, and working alongside Papal Legate Guala and loyal garrison commanders like Hubert de Burgh and Nicola de la Haye.</p>",
-                "verdict": "Level 2 (8/16) — Accurate knowledge across both sides, yet lacks sustained evaluative criteria comparing relative weight across all paragraphs."
+                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
@@ -15546,7 +15546,7 @@ export default {
             "question": "How did William Marshal as Protector rescue young Henry III in November 1216?"
           },
           {
-            "objective": "Explain and evaluate Crushing the Invasion & Restoring the Crown (Nov 1216–1217): invasion defeated, William Marshal, Nicola de la Haye, Lincoln.",
+            "objective": "Explain and evaluate Restoring the Crown (Nov–Dec 1216): Magna Carta Bristol reissue, Papal Legate Guala, William Marshal, Nicola de la Haye.",
             "primer": "Direct students to paragraphs [5.1]–[5.2]. Focus on invasion defeated, William Marshal, Nicola de la Haye, Lincoln.",
             "question": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?"
           }
@@ -15624,12 +15624,12 @@ export default {
         },
         "misconceptions": [
           {
-            "misconception": "Confusing October–November 1216 chronology with earlier Angevin rule (Henry II before 1189) or later Henry III baronial wars after 1217 in Paper 2 Option B2 answers.",
-            "correction": "Anchor students strictly within 1189–1216 (October–November 1216) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+            "misconception": "Extending essays past the 1216 exam cut-off into 1217 battles, or ignoring how rapidly William Marshal isolated Prince Louis by November 1216.",
+            "correction": "Edexcel Option B2 ends strictly in 1216: anchor essays in John’s death (Oct 1216), Henry III’s coronation, Guala’s backing, and Marshal’s Bristol reissue of Magna Carta."
           },
           {
-            "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
-            "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor."
+            "misconception": "Using outdated pre-2024 Level 2 stimulus caps (6/12 or 8/16), pre-2025 Q4(a)/(b)/(c) numbering, or looking for SPaG marks on Paper 2.",
+            "correction": "Follow 2025+ numbering (Q1a/1b 2+2m, Q2 12m, Q3/4 16m; 0 SPaG). June 2024+ mark schemes require 3+ aspects of content (else capped at 8/12 on Q2 and 11/16 Level 3 on Q3/Q4)."
           }
         ],
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
@@ -15764,12 +15764,12 @@ export default {
           {
             "badge": "Stage 5",
             "heading": "Crushing the Invasion & Restoring",
-            "date": "Nov 1216–1217",
+            "date": "Nov–Dec 1216",
             "img": "/images/richard_and_john/l12_b5_lincoln_castle_west_gate.jpg",
             "mode": "contain",
             "stat": "Lincoln Defended • French Invasion Ended",
-            "html": "Strengthened by Marshal’s 1216 charter, royalists under <strong>William Marshal</strong> and <strong>Nicola de la Haye</strong> defeated the French <strong>invasion</strong> and secured England for Henry III.",
-            "spoken": "Crushing the Invasion & Restoring the Crown. Strengthened by Marshal’s 1216 charter, royalists under William Marshal and Nicola de la Haye defeated the French invasion and secured England for Henry III.",
+            "html": "Marshal’s <strong>November 1216</strong> Bristol charter, Papal Legate Guala’s crusader backing, and loyalists like <strong>Nicola de la Haye</strong> holding Lincoln fractured Prince Louis’s baronial support by winter <strong>1216</strong>.",
+            "spoken": "Crushing the Invasion and Restoring the Crown. Marshal’s November 1216 Bristol charter, Papal Legate Guala’s crusader backing, and loyalists like Nicola de la Haye holding Lincoln fractured Prince Louis’s baronial support by winter 1216.",
             "question": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?"
           },
           {

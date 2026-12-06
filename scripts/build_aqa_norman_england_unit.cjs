@@ -445,13 +445,13 @@ function buildExamQuestions(lesson, idx) {
       prompt:
         'Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!',
       examiner_tip:
-        'AQA Paper 2B Q1 awards zero marks for author bias or provenance. Quote specific points inside Interpretation A and test them directly against c1066–c1100 facts.',
+        'AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.',
       inWorkbook: true,
       workbook_badge: `In Printed Pupil Workbook • Lesson ${idx + 1}`,
       model: tiers.tier_8m.text,
       model_tiers: tiers,
       mark_scheme:
-        'Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m): Explains one point using own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.',
+        'Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.',
     });
   }
 
@@ -467,11 +467,11 @@ function buildExamQuestions(lesson, idx) {
       prompt:
         'Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.',
       examiner_tip:
-        'Do not merely tell the story: open paragraphs with "First, X was important because..." and connect directly to royal control, feudal land, law, or Church authority.',
+        'Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with "First, X was important because..." and connect directly to royal control, feudal land, law, or Church authority.',
       model: tiers.tier_8m.text,
       model_tiers: tiers,
       mark_scheme:
-        'Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m): Explains one clear reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.',
+        'Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.',
     });
   }
 
@@ -487,11 +487,11 @@ function buildExamQuestions(lesson, idx) {
       prompt:
         'Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.',
       examiner_tip:
-        'Explain causation between stages ("This crisis forced...", "As a direct consequence...") rather than listing unconnected events.',
+        'A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives ("This crisis forced...", "As a direct consequence...") across steps.',
       model: tiers.tier_8m.text,
       model_tiers: tiers,
       mark_scheme:
-        'Level 1 (1–2m): Basic chronological description. Level 2 (3–4m): Structured narrative identifying one cause/change. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.',
+        'Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.',
     });
   }
 
@@ -590,11 +590,15 @@ function buildTeacherNotes(lesson, idx) {
   const isQ4Hub = lesson.ktNum === 4;
   const misconceptions = [
     isQ4Hub
-      ? 'Writing a descriptive tour-guide list of rooms or battle manoeuvres without explaining how physical features illuminate wider Norman conquest, control, wealth, or faith.'
-      : 'Evaluating author reliability or provenance on AQA Paper 2B Q1 ("How convincing is Interpretation A?")—Question 1 awards zero provenance marks and tests contextual knowledge only.',
-    idx >= 3
-      ? 'Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm.'
-      : 'Assuming Norman control rested purely on knights without Anglo-Saxon institutions such as writs, shire courts, Danegeld, and the fyrd.',
+      ? 'Writing a descriptive tour-guide list of rooms or battle manoeuvres (or attributing Castle Acre Priory to Gundrada as William de Warenne II’s wife rather than his mother) without linking physical features to Norman control, wealth, or faith.'
+      : 'Evaluating author reliability or provenance on AQA Paper 2B Q1 ("How convincing is Interpretation A?"), or only paraphrasing the extract without contextual testing (capped at Level 2, max 4/8).',
+    isQ4Hub
+      ? 'Treating Q2 ("Explain what was important") or Q3 ("Write an account") as descriptive storytelling without consequences or causal links—examiners cap unlinked narrative at Level 2 (max 4/8).'
+      : idx >= 8
+        ? 'Confusing William I’s cooperative Church reforms under Lanfranc with William II Rufus’s vacancy exploitation, the 1088 secular trial of William of St Calais, and mixing up secular clergy (parish priests) with regular clergy (monks).'
+        : idx >= 3
+          ? 'Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, the 1088 St Calais trial, Council of Rockingham (1095), and Anselm.'
+          : 'Assuming Norman control rested purely on knights without writs, shire courts, Danegeld, and the fyrd, or confusing Stamford Bridge (~190 miles north) with the ~250-mile return march to Senlac Ridge.',
   ];
   const send_adaptation = `Pre-teach core Tier-3 vocabulary (${(lesson.vocab || []).slice(0, 4).map((v) => v.term).join(', ')}) alongside the 6-card Quick Story before shared paragraph reading.`;
   const stretch_challenge = isQ4Hub

@@ -2270,8 +2270,8 @@
           }
         ],
         "watch_out": "Keep examples inside c1820–1890 and link experience of migrants in directly to the question focus",
-        "prose_hash": "386ea4581d",
-        "prose_fp": "c0f03a56",
+        "prose_hash": "765abb348a",
+        "prose_fp": "ca24d858",
         "question_hash": "69b9b012ce"
       },
       {
@@ -4844,22 +4844,12 @@
       },
       {
         "stage": 4,
+        "prose_hash": "1240d0cd19",
+        "question_hash": "1bcffe4da0",
         "passage": [
           {
-            "hint": "Mangrove Nine",
-            "bullet": "Mangrove Nine → 55-Day Old Bailey Riot Trial, turning prosecution into a trial of police racism"
-          },
-          {
-            "hint": "Darcus Howe",
-            "bullet": "Darcus Howe → A Marylebone magistrate dismissed the initial riot charge for lack of evidence"
-          },
-          {
-            "hint": "Judge Edward Clarke",
-            "bullet": "Judge Edward Clarke → Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe"
-          },
-          {
-            "hint": "self-representation",
-            "bullet": "self-representation → Won acquittal for all nine on incitement to riot and forced the first judicial acknowledgement of"
+            "hint": "Key point 1",
+            "bullet": "Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe, Jones-LeCointe, Beese, and five comrades—the Mangrove Nine"
           }
         ],
         "context": [
@@ -4874,22 +4864,20 @@
         ],
         "stems": [
           {
-            "badge": "CONTRASTING FORCE",
-            "stem": "Whereas ____________ experienced ____________, ____________ instead"
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Once ____________ occurred, ____________ rapidly"
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
           },
           {
-            "badge": "SIGNIFICANCE",
-            "stem": "This proved decisive for ____________ by ensuring"
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
           }
         ],
-        "watch_out": "Keep examples inside Oct–Dec 1970 and link Mangrove Nine directly to the question focus",
-        "prose_hash": "9f98edbbc4",
-        "prose_fp": "20f8d17b",
-        "question_hash": "36eddd06a1"
+        "watch_out": "Link facts directly to the question: Won acquittal for all nine on incitement to riot and forced the first judicial acknowledgement of racial hatred inside London policing.",
+        "prose_fp": "3df2205d"
       },
       {
         "stage": 5,

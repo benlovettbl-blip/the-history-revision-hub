@@ -576,7 +576,7 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="card">
     <div class="q-head"><span class="q-title">Question 03 &bull; Which Interpretation Is More Convincing?</span><span class="marks">8 Marks (AO4)</span></div>
     <div class="stem">${esc(mock.q3.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> One interpretation evaluated with knowledge. <strong>Level 3 (5–6m):</strong> Both tested against contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</div>
+    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic judgement with minimal knowledge. <strong>Level 2 (3–4m):</strong> One interpretation evaluated with knowledge. <strong>Level 3 (5–6m):</strong> Both tested against contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q3.model}</div>
   </div>
 
@@ -593,14 +593,14 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="card">
     <div class="q-head"><span class="q-title">Question 05 &bull; In What Ways Were Lives Affected? (${esc(mock.q5.tag)})</span><span class="marks">8 Marks (AO1/AO2)</span></div>
     <div class="stem">${esc(mock.q5.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Simple explanation of one change. <strong>Level 3 (5–6m):</strong> Developed explanation of multiple changes. <strong>Level 4 (7–8m):</strong> Complex explanation across contrasting groups and changing time periods with precise factual knowledge.</div>
+    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of a change. <strong>Level 2 (3–4m):</strong> Simple explanation of one change. <strong>Level 3 (5–6m):</strong> Developed explanation of multiple changes. <strong>Level 4 (7–8m):</strong> Complex explanation across contrasting groups and changing time periods with precise factual knowledge.</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q5.model}</div>
   </div>
 
   <div class="card">
     <div class="q-head"><span class="q-title">Question 06 &bull; Two-Bullet Evaluative Essay (${esc(mock.q6.tag)})</span><span class="marks">12 Marks (0 SPaG)</span></div>
     <div class="stem">${esc(mock.q6.stem)} &bull; ${esc(mock.q6.bullets[0])} &bull; ${esc(mock.q6.bullets[1])}</div>
-    <div class="ladder"><strong>Level 2 (4–6m):</strong> Explains one bullet. <strong>Level 3 (7–9m):</strong> Developed analysis of both bullets. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH bullets, explicit interaction between them, and a decisive sustained judgement on which was more important (0 SPaG).</div>
+    <div class="ladder"><strong>Level 1 (1–3m):</strong> Basic points on one or both bullets. <strong>Level 2 (4–6m):</strong> Explains one bullet. <strong>Level 3 (7–9m):</strong> Developed analysis of both bullets. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH bullets, explicit interaction between them, and a decisive sustained judgement on which was more important (0 SPaG).</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div>${mock.q6.model}</div>
   </div>
 

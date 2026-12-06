@@ -564,8 +564,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler **Pixodarus**. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.",
             "<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown, **Alexander III** moved decisively to eliminate dangerous rivals, including Attalus."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown, **Alexander III** moved decisively to eliminate dangerous rivals, including Attalus.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown, **Alexander III** moved decisively to eliminate dangerous rivals, including Attalus."
+          "text": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown—later symbolised on the prescribed **Silver tetradrachm minted by Lysimachus** showing Alexander with ram’s horns—Alexander swiftly eliminated rivals like Attalus.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown—later symbolised on the prescribed **Silver tetradrachm minted by Lysimachus** showing Alexander with ram’s horns—Alexander swiftly eliminated rivals like Attalus."
         }
       ],
       "workbook_stages": [
@@ -623,7 +623,7 @@ export default {
           "summary": "When Philip II’s bodyguard Pausanias stabbed him dead at Aegae’s theatre in October 336 BC, Antipater and the army swiftly hailed twenty-year-old Alexander as king, allowing him to crush rivals like Attalus.",
           "step": 5,
           "heading": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
-          "prose_hash": "53aaeef6ff"
+          "prose_hash": "6325a1a53d"
         }
       ],
       "causal_domino_spine": {
@@ -672,7 +672,7 @@ export default {
             "question": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
             "answer": "After Pausanias assassinated Philip II at Aegae in October 336 BC, Antipater rallied the Macedonian army to proclaim twenty-year-old Alexander king before eliminating rivals such as Attalus.",
             "step": 5,
-            "prose_hash": "53aaeef6ff"
+            "prose_hash": "6325a1a53d"
           }
         ]
       },
@@ -980,7 +980,7 @@ export default {
               }
             ],
             "question": "Using details from Source C, evaluate how accurate you think this presentation of Alexander is. [5 marks]",
-            "examiner_tip": "Judge BOTH what the coin accurately reflects about Alexander’s beliefs AND why Lysimachus idealised him as propaganda.",
+            "examiner_tip": "Judge BOTH what the coin accurately reflects about Alexander’s beliefs AND why Lysimachus idealised him as propaganda. Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Source C accurately captures the ideological image Alexander promoted during his own lifetime: the <mark class=\"ocr-quote-green\">\"royal diadem\"</mark> reflects his kingship over Asia, while the curved <mark class=\"ocr-quote-green\">\"ram’s horn of Zeus Ammon\"</mark> curling around his ear matches the divine-sonship beliefs nurtured by Olympias (Plutarch 2–3) and later confirmed at the Siwah oracle, alongside Lysippos’ upward-gazing portrait style.</p><p>However, as a physical portrait it is deliberate posthumous propaganda rather than literal realism: minted c. 305–281 BC by his former bodyguard King Lysimachus alongside <mark class=\"ocr-quote-green\">\"seated Athena holding Nike\"</mark>, it idealises a perpetually youthful, godlike conqueror—erasing battle scars and human flaws—so Lysimachus could borrow Alexander’s divine charisma to legitimise ruling Thrace and Asia Minor.</p>"
           },
           {
@@ -989,7 +989,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why Alexander’s relationship with Philip II became increasingly strained by 337 BC. [10 marks]",
-            "examiner_tip": "Q19 tests 5 AO1 + 5 AO2 ONLY (zero AO3 source evaluation needed!). Write 2 analytical paragraphs explaining WHY tensions escalated.",
+            "examiner_tip": "Q19 tests 5 AO1 + 5 AO2 ONLY (zero AO3 source evaluation needed!). Write 2 analytical paragraphs explaining WHY tensions escalated. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>The root structural cause of tension was Macedon’s polygamous royal system combined with Olympias’ non-Macedonian origin. Because Philip II took seven wives without a fixed law of primogeniture, Alexander’s status as heir felt secure only while no pure-blooded Macedonian rival existed. When Philip married Cleopatra Eurydice—young niece of the influential Macedonian general Attalus—in 337 BC, Attalus’ drunken toast urging Macedonians to pray for a \"legitimate heir\" directly threatened to demote eighteen-year-old Alexander despite his proven service as regent against the Maedi and commander against the Sacred Band at Chaeronea (338 BC). That dynastic insecurity triggered the cup-throwing banquet brawl, Philip’s drawn sword, and Alexander and Olympias’ flight to Illyria and Epirus.</p><p>Second, deep personal and ideological rivalry between a proud father and an ambitious son magnified every court dispute. Raised by Olympias to revere Achilles and ponder divine parentage from Zeus Ammon, and educated by Aristotle at Mieza on Homer’s Iliad, Alexander craved unrivalled personal glory—complaining as a boy that Philip’s victories would leave him nothing great left to conquer. Even after Demaratus of Corinth reconciled them, the 336 BC Pixodarus affair—where Alexander secretly offered himself to wed a Carian satrap’s daughter ahead of his half-brother Arrhidaeus—proved that mutual suspicion over succession and authority remained unresolved.</p>"
           },
           {
@@ -998,7 +998,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Olympias had a far greater influence than Philip II on shaping Alexander’s character and ambitions during his youth.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "10 out of 20 marks are AO3! Quote Plutarch 2–3, Plutarch 6–9, AND the Lysimachus Tetradrachm in \"quotation marks\", and evaluate their provenance in historical context.",
+            "examiner_tip": "10 out of 20 marks are AO3! Quote Plutarch 2–3, Plutarch 6–9, AND the Lysimachus Tetradrachm in \"quotation marks\", and evaluate their provenance in historical context. J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Olympias and Philip II shaped two inseparable halves of young Alexander: while Olympias forged his heroic religious identity and fierce dynastic pride, Philip II provided the intellectual training, military apprenticeship, and competitive benchmark without which Alexander’s ambitions could never have been realised.</span></p><p><span class=\"ocr-ao2-span\">Olympias’ personal and spiritual influence was undoubtedly profound.</span> In <mark class=\"ocr-quote-green\">\"Plutarch, Life of Alexander 2–3\"</mark>, <span class=\"ocr-ao1-span\">Olympias passes on Aeacid descent from Achilles, practises ecstatic Dionysian snake rites,</span> and dreams <mark class=\"ocr-quote-green\">\"a lightning bolt struck her womb\"</mark> alongside a <mark class=\"ocr-quote-green\">\"huge tame serpent\"</mark> linked to Zeus Ammon. Writing moral biography over four centuries later under the Roman Empire, Plutarch deliberately selects omens that foreshadow Alexander’s adult god-claims—and male Greek hostility exaggerates Olympias’ Molossian cult as sorcery—yet our near-contemporary <mark class=\"ocr-quote-green\">\"Silver Tetradrachm of Lysimachus\"</mark> (c. 305–281 BC) corroborates the lasting power of that belief by stamping Alexander with the <mark class=\"ocr-quote-green\">\"ram’s horn of Zeus Ammon\"</mark>. <span class=\"ocr-ao1-span\">Politically, too,</span> <mark class=\"ocr-quote-green\">\"Plutarch 9\"</mark> notes that Olympias <mark class=\"ocr-quote-green\">\"egged Alexander on\"</mark> during Philip’s polygamous quarrels, <span class=\"ocr-ao1-span\">taking him to Epirus in 337 BC</span> when Attalus demanded a <mark class=\"ocr-quote-green\">\"legitimate heir\"</mark>.</p><p><span class=\"ocr-ao2-span\">Nevertheless, arguing Olympias outweighed Philip underestimates how decisively Philip moulded Alexander’s practical kingship and competitive drive.</span> In <mark class=\"ocr-quote-green\">\"Plutarch 6\"</mark>, when Alexander tames Bucephalas after spotting the stallion feared <mark class=\"ocr-quote-green\">\"the fluttering of its own shadow\"</mark>, it is Philip who weeps with pride and declares <mark class=\"ocr-quote-green\">\"Macedonia does not have room for you\"</mark>. Although Plutarch polishes this scene as a literary foreshadowing of Asian conquest, <span class=\"ocr-ao1-span\">Philip’s concrete actions in <mark class=\"ocr-quote-green\">\"Plutarch 7–9\"</mark> are indisputable historical fact: Philip hired Aristotle at Mieza (giving Alexander his prized casket Iliad), trusted him as regent at sixteen to subdue the Maedi, and gave him the decisive cavalry wing at Chaeronea in 338 BC.</span> <span class=\"ocr-ao2-span\">Even Alexander’s complaint that Philip would leave him nothing great to conquer proves Philip was the benchmark driving his ambition.</span></p><p><span class=\"ocr-ao2-span\">Overall, therefore, the two parents were equally decisive in different spheres: Olympias supplied the Achilles and Zeus Ammon mythology that inspired superhuman self-belief, whereas Philip II forged the educated commander and military machine capable of turning myth into empire.</span></p>"
           }
         ]
@@ -1343,7 +1343,17 @@ export default {
               "activity": "Use the Live Examiner Reductive-Trap Detector while drafting Q18 or planning Q20*, checking that every source reference uses \"quotation marks\" highlighted in Green."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -1936,7 +1946,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Diodorus’ account of Philip II’s murder is. [5 marks]",
-            "examiner_tip": "Balance Diodorus’ credible 4th-century BC court details (corroborated by Aristotle) against his theatrical Vulgate love of divine irony.",
+            "examiner_tip": "Balance Diodorus’ credible 4th-century BC court details (corroborated by Aristotle) against his theatrical Vulgate love of divine irony. Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Diodorus’ core reconstruction of the assassination at Aegae carries strong historical weight: although writing ~270 years later, he drew on 4th-century BC writers like Cleitarchus, and his account of Pausanias stabbing an unguarded Philip with a <mark class=\"ocr-quote-green\">\"Celtic dagger\"</mark> over Attalus’ unpunished abuse is independently corroborated by contemporary philosopher Aristotle.</p><p>However, Diodorus follows the sensationalist \"Vulgate\" tradition that loved dramatic hubris—framing Philip’s <mark class=\"ocr-quote-green\">\"thirteenth god-fit statue\"</mark> and Delphic bull oracle as divine punishment—while omitting the wider political suspicions recorded in Plutarch 9–10 that Olympias or Alexander benefited conveniently from Pausanias’ immediate death.</p>"
           },
           {
@@ -1945,7 +1955,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why Alexander decided to launch the expedition against Persia in 334 BC. [10 marks]",
-            "examiner_tip": "Q19 = 5 AO1 + 5 AO2 (no source reliability needed). Explain how inherited diplomacy, finances, and personal drive combined.",
+            "examiner_tip": "Q19 = 5 AO1 + 5 AO2 (no source reliability needed). Explain how inherited diplomacy, finances, and personal drive combined. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>First, Alexander inherited an active strategic and ideological commitment from Philip II that he could not abandon without losing authority over Greece. Following Chaeronea, Philip had united the Greek states (apart from Sparta) in the League of Corinth under the pan-Hellenic banner of liberating Ionian Greek cities and avenging Xerxes’ 480 BC burning of Greek temples, already dispatching Parmenio with 10,000 soldiers into Asia Minor in 336 BC. Once Alexander razed rebellious Thebes in 335 BC and left trusted Antipater as regent with 13,500 troops to police Europe, leading Greece against a common Persian enemy under Darius III was the surest way to cement his leadership.</p><p>Second, urgent financial necessity and Alexander’s own Homeric hunger for glory made immediate invasion essential. Keeping Philip’s professional sarissa phalanx and cavalry under arms had drained the Macedonian treasury into heavy debt, meaning Persian treasuries and tribute were vital to pay the army. Equally, raised on Homer’s Iliad and anxious since childhood not to be overshadowed by Philip, twenty-one-year-old Alexander sought a grand war of conquest—signalled when he hurled his spear into Asian soil at the Hellespont to claim Asia as \"spear-won\" territory.</p>"
           },
           {
@@ -1954,7 +1964,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Pausanias’ personal desire for revenge is the most convincing explanation for the murder of Philip II in 336 BC.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Weigh Diodorus 16.91–94 against Plutarch 9–10 and Alexander’s Persian bribery claim, evaluating both authors’ methods for 10 AO3 marks.",
+            "examiner_tip": "Weigh Diodorus 16.91–94 against Plutarch, Life of Alexander 9 and Alexander’s Persian bribery claim, evaluating both authors’ methods for 10 AO3 marks. J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Pausanias’ personal grievance over General Attalus’ unpunished abuse provides the single best-evidenced trigger for Philip II’s assassination at Aegae in October 336 BC, though the explosive dynastic insecurity of Olympias and Alexander explains why wider conspiracy rumours immediately took root.</span></p><p><span class=\"ocr-ao2-span\">Our fullest ancient narrative strongly supports lone personal revenge.</span> In <mark class=\"ocr-quote-green\">\"Diodorus Siculus, Library of History 16.93–94\"</mark>, <span class=\"ocr-ao1-span\">royal bodyguard Pausanias had been drugged with neat wine and abused by Attalus’ muleteers, yet Philip refused to punish Attalus because Attalus was Cleopatra Eurydice’s uncle and a key general for the Persian vanguard.</span> Waiting until Philip <mark class=\"ocr-quote-green\">\"ordered his bodyguards to follow far behind\"</mark> in Aegae’s theatre, Pausanias <mark class=\"ocr-quote-green\">\"drove a Celtic dagger straight through Philip’s ribs\"</mark>. Although Diodorus embellishes the festival with theatrical moralising around Philip’s <mark class=\"ocr-quote-green\">\"thirteenth god-fit statue\"</mark> and the bull oracle, his core motive is historically compelling because contemporary philosopher Aristotle independently cited Pausanias’ humiliation by Attalus’ circle as a classic personal tyrannicide.</p><p><span class=\"ocr-ao2-span\">On the other hand, dynastic tensions at Pella gave contemporaries powerful reasons to suspect a wider plot.</span> In <mark class=\"ocr-quote-green\">\"Plutarch, Life of Alexander 9\"</mark>, Attalus’ 337 BC wedding toast praying for a <mark class=\"ocr-quote-green\">\"legitimate heir\"</mark> had driven Alexander to hurl his cup and flee into exile with Olympias, proving how gravely Cleopatra Eurydice threatened Alexander’s succession. Plutarch notes that <mark class=\"ocr-quote-green\">\"most of the blame fell upon Olympias\"</mark> for inciting Pausanias, while critics claimed Alexander quoted Euripides (<mark class=\"ocr-quote-green\">\"the giver of the bride, the bridegroom, and the bride\"</mark>) and benefited when Perdiccas’ guards conveniently speared Pausanias dead rather than questioning him. Yet as a Roman-era moral biographer, Plutarch repeats hostile Greek court gossip against a foreign Epirote queen—and murdering Philip before his loyal veteran army would have been an enormous gamble for Alexander, just as Alexander’s later claim blaming Darius III’s Persian gold served wartime propaganda.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, Pausanias’ bitter fury against Philip and Attalus remains the most convincing explanation for the murder itself, while Olympias and Alexander simply moved fastest with Antipater’s help to seize the political prize once Philip fell.</span></p>"
           }
         ]
@@ -2299,7 +2309,17 @@ export default {
               "activity": "Draft Q18 balancing Aristotle’s corroboration against Diodorus’ Vulgate hubris theme, then plan Q20* with Green Quotes."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -2883,7 +2903,7 @@ export default {
               }
             ],
             "question": "Using details from Passage B, evaluate how accurate you think Arrian’s assessment of Alexander’s character is. [5 marks]",
-            "examiner_tip": "Test Arrian’s defence against specific events (like Cleitus and Callisthenes) AND connect to Arrian’s stated goal in 1.12.",
+            "examiner_tip": "Test Arrian’s defence against specific events (like Cleitus and Callisthenes) AND connect to Arrian’s stated goal in 1.12. Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Passage B contains real truth in acknowledging that Alexander suffered from <mark class=\"ocr-quote-green\">\"haste or anger\"</mark> and <mark class=\"ocr-quote-green\">\"barbarian arrogance\"</mark>, while his <mark class=\"ocr-quote-green\">\"genuine remorse\"</mark> is corroborated by his three days of weeping and fasting after spearing Cleitus at Maracanda.</p><p>However, Arrian’s verdict is apologetic rather than neutral: because Arrian openly declared in 1.12 that he wrote as a \"second Homer\" to celebrate Alexander, and relied heavily on admirers Ptolemy and Aristobulus, blaming <mark class=\"ocr-quote-green\">\"court flatterers\"</mark> and <mark class=\"ocr-quote-green\">\"his youth\"</mark> whitewashes deliberate ruthlessness such as assassinating Parmenio and arresting Callisthenes.</p>"
           },
           {
@@ -2892,7 +2912,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why the structure, weapons, and armour of the Macedonian army made it such an effective fighting force. [10 marks]",
-            "examiner_tip": "Cover ALL spec strands in 2 analytical paragraphs: phalanx + cavalry (hammer & anvil) AND specialist troops + weapons/armour.",
+            "examiner_tip": "Cover ALL spec strands in 2 analytical paragraphs: phalanx + cavalry (hammer & anvil) AND specialist troops + weapons/armour. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>First, the Macedonian army excelled because its infantry phalanx and heavy cavalry operated as a coordinated \"hammer and anvil\". Six brigades of Foot Companions formed a sixteen-deep phalanx armed with eighteen-foot iron-tipped cornel-wood sarissa pikes; with five ranks of spear-points projecting ahead of the front line and rear ranks slanting pikes overhead against missiles, they pinned enemy infantry in place while wearing light linen linothorax armour that permitted rapid forced marches. Once the enemy line stretched or opened a gap, Alexander led 1,800 elite Companion cavalry on the right wing in a tight wedge formation—wearing wide-vision bronze Boeotian helmets and thrusting double-ended xyston lances at opponents’ faces—while Parmenio’s diamond-formation Thessalian cavalry held the defensive left wing.</p><p>Second, specialist troops and siege engineering eliminated the phalanx’s vulnerability on rough ground or against fortified walls. Three thousand elite shield-bearing hypaspists marched between the fast Companion cavalry and slower sarissa phalanx so no fatal gap opened in the battle line, while unarmoured Agrianes javelin-throwers and Cretan archers screened the flanks on steep slopes and disrupted enemy scythed chariots. Combined with Diades’ portable torsion catapults and siege towers, Alexander possessed a balanced force capable of winning pitched plain battles, river crossings, and island or mountain sieges alike.</p>"
           },
           {
@@ -2902,7 +2922,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Arrian presents a completely one-sided, uncritical portrait of Alexander’s character and beliefs.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Contrast Arrian’s overt hero-worship in 1.11–12 & 7.28–30 against the real criticisms Arrian STILL admits—and cross-check with Plutarch or Lysimachus’ coin!",
+            "examiner_tip": "Contrast Arrian’s overt hero-worship in 1.11–12 & 7.28–30 against the real criticisms Arrian STILL admits—and cross-check with Plutarch or Lysimachus’ coin! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Arrian certainly writes as an avowed admirer who frames Alexander in heroic colours and excuses his worst excesses, yet calling his portrait \"completely uncritical\" goes too far because Arrian explicitly records—and occasionally condemns—Alexander’s hot temper, Eastern vanity, and susceptibility to flatterers.</span></p><p><span class=\"ocr-ao2-span\">There is strong evidence in our prescribed texts that Arrian slanted his work to glorify Alexander.</span> In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 1.12\"</mark>, after narrating Alexander dedicating his armour at Troy and envying Achilles for having Homer, Arrian declares that no human ever matched Alexander’s deeds and <mark class=\"ocr-quote-green\">\"that is why I myself set out on writing this history\"</mark>—positioning himself as Alexander’s Homer. Similarly, in <mark class=\"ocr-quote-green\">\"Arrian 7.28–30\"</mark>, Arrian heaps superlatives on Alexander as <mark class=\"ocr-quote-green\">\"most passionate for honour and danger\"</mark> and <mark class=\"ocr-quote-green\">\"most scrupulous in his care for the divine\"</mark>, while using eyewitness Aristobulus to claim Alexander’s long drinking bouts merely showed friendly sociability. Even Alexander’s claim to Zeus Ammon (corroborated visually on the <mark class=\"ocr-quote-green\">\"Silver Tetradrachm of Lysimachus\"</mark> with its <mark class=\"ocr-quote-green\">\"ram’s horn\"</mark>) and adoption of Persian dress are defended by Arrian as clever political statecraft rather than megalomania.</p><p><span class=\"ocr-ao2-span\">Nevertheless, Arrian is far too disciplined a Roman military historian to erase Alexander’s dark side altogether.</span> Even inside his glowing obituary in <mark class=\"ocr-quote-green\">\"Arrian 7.29\"</mark>, Arrian openly admits Alexander committed grave errors through <mark class=\"ocr-quote-green\">\"haste or anger\"</mark> and drifted towards <mark class=\"ocr-quote-green\">\"barbarian arrogance\"</mark> surrounded by corrupting <mark class=\"ocr-quote-green\">\"court flatterers\"</mark> like Anaxarchus. Unlike pure propaganda, Arrian argues Alexander should be forgiven because he <mark class=\"ocr-quote-green\">\"alone of ancient kings had the nobility of heart to feel genuine remorse\"</mark>—an argument that only makes sense because Arrian has honestly narrated tragedies like Cleitus’ murder and Persepolis’ burning, echoing the volatile wine-fuelled temper already foreshadowed in <mark class=\"ocr-quote-green\">\"Plutarch 9\"</mark> during the Attalus brawl.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, while Arrian’s reliance on Ptolemy and Aristobulus and his \"second Homer\" agenda make him strongly sympathetic, he offers a favourable defence rather than blind, uncritical whitewashing.</span></p>"
           }
         ]
@@ -3247,7 +3267,17 @@ export default {
               "activity": "Write two analytical combined-arms paragraphs for Q19 (zero AO3 needed), then plan Q20* weighing Arrian 1.12 against 7.29."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -3765,7 +3795,7 @@ export default {
             "type": "ocr_discrete_5",
             "marks": 5,
             "question": "(a) Name the Greek mercenary general who advised the Persian satraps to burn their crops before the Battle of the Granicus. [1]\n(b) Name the Macedonian officer who saved Alexander’s life from Spithridates at the Granicus. [1]\n(c) State three actions Alexander took immediately after winning the Battle of the Granicus. [3]",
-            "examiner_tip": "Distinguish how Alexander treated enemy Greek mercenaries, his own dead/wounded, and Athens.",
+            "examiner_tip": "Distinguish how Alexander treated enemy Greek mercenaries, his own dead/wounded, and Athens. Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.",
             "model_answer": "<p><strong>(a)</strong> Memnon of Rhodes. [1]</p><p><strong>(b)</strong> Cleitus (\"Cleitus the Black\", son of Dropides). [1]</p><p><strong>(c)</strong> He surrounded and massacred most of the Greek mercenaries while sending 2,000 survivors to slave labour in Macedonia [1]; commissioned Lysippos to make bronze statues of the 25 fallen Companions (granting tax relief to dead soldiers’ families and visiting the wounded) [1]; and dedicated 300 captured Persian panoplies to Athena in Athens [1].</p>"
           },
           {
@@ -3784,7 +3814,7 @@ export default {
               }
             ],
             "question": "What can we learn from Passage B about Alexander’s leadership and use of religion on campaign? [5 marks]",
-            "examiner_tip": "Link two quotes from Passage B to army morale and Asian imperial propaganda.",
+            "examiner_tip": "Link two quotes from Passage B to army morale and Asian imperial propaganda. Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.",
             "model_answer": "<p>First, Passage B reveals how acutely Alexander managed army and local morale: being <mark class=\"ocr-quote-green\">\"unwilling to leave it still fastened lest that stir up unease among the crowd\"</mark>, he improvised decisively—either cutting the knot or pulling out the <mark class=\"ocr-quote-green\">\"wooden pin of the wagon-pole\"</mark>—so his prestige never faltered.</p><p>Second, seizing upon an oracle promising rule over <mark class=\"ocr-quote-green\">\"Asia\"</mark> and sacrificing after <mark class=\"ocr-quote-green\">\"thunder and flashes of lightning\"</mark> shows his campaign aims already reached beyond Greek coastal liberation while harnessing divine signs to inspire confidence.</p>"
           },
           {
@@ -3803,7 +3833,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Arrian’s account of the fighting at the Granicus is. [5 marks]",
-            "examiner_tip": "Praise Arrian’s eyewitness military detail (xyston vs javelins; Cleitus) while questioning court casualty figures and heroic spotlighting.",
+            "examiner_tip": "Praise Arrian’s eyewitness military detail (xyston vs javelins; Cleitus) while questioning court casualty figures and heroic spotlighting. Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\"). Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.",
             "model_answer": "<p>Passage A offers highly convincing military detail because Arrian, an experienced Roman commander relying on eyewitnesses Ptolemy and Aristobulus, accurately explains how Macedonian thrusting <mark class=\"ocr-quote-green\">\"cornel-wood lances against short javelins\"</mark> won close-quarters river fighting, while <mark class=\"ocr-quote-green\">\"Cleitus son of Dropides\"</mark> saving Alexander from Spithridates is corroborated later during their fatal quarrel at Maracanda.</p><p>Nevertheless, Arrian’s pro-Macedonian court sources slant the wider battle picture: claiming barely ~115 total Macedonian dead (<mark class=\"ocr-quote-green\">\"25 of the Companions... 60 other cavalry and around 30 infantry\"</mark>) alongside nearly 20,000 Persian and mercenary casualties almost certainly understates Macedonian losses while spotlighting Alexander’s Homeric single combat.</p>"
           },
           {
@@ -3812,7 +3842,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why the Battle of the Granicus (334 BC) was so significant for Alexander’s conquest of the Persian Empire. [10 marks]",
-            "examiner_tip": "Explain BOTH military/strategic impact in Asia Minor AND political/propaganda consequences.",
+            "examiner_tip": "Explain BOTH military/strategic impact in Asia Minor AND political/propaganda consequences. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles). Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.",
             "model_answer": "<p>Militarily and strategically, victory at the Granicus shattered Persian defences across western Asia Minor at a single stroke and validated Alexander’s combined-arms tactics. By rejecting Parmenio’s call to delay, stretching the Persian riverbank line via Amyntas’ vanguard feint, and charging obliquely with Companion cavalry xyston lances and mingled light infantry while the phalanx and Thessalian horsemen pinned the rest of the line, Alexander routed the western satraps (driving Arsites to suicide). As a result, rich provincial capitals such as Sardis surrendered their treasuries intact—solving Alexander’s urgent debt crisis—while Ionian Greek cities opened their gates.</p><p>Politically and psychologically, the Granicus cemented Alexander’s bond with his Macedonian army while terrifying potential Greek rebels. Commissioning Lysippos bronzes for the 25 fallen Companions, granting tax exemptions to bereaved families, and visiting every wounded soldier proved Alexander valued his men, whereas massacring ~18,000 Greek mercenaries and enslaving 2,000 in chains deterred Greeks from serving Darius III, reinforced by dedicating 300 Persian panoplies in Athens with a pointed snub at Sparta.</p>"
           },
           {
@@ -3821,7 +3851,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Enemy mistakes mattered more than Alexander’s own tactical brilliance in winning the Battle of the Granicus.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Weigh Persian blunders (rejecting Memnon + stranding 20,000 Greek mercenaries) against Alexander’s tactics AND reckless personal risk in Arrian 1.12–16.",
+            "examiner_tip": "Weigh Persian blunders (rejecting Memnon + stranding 20,000 Greek mercenaries) against Alexander’s tactics AND reckless personal risk in Arrian 1.12–16. J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes. Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Persian strategic and tactical blunders certainly handed Alexander a golden opportunity at the River Granicus in May 334 BC, yet it required Alexander’s bold operational timing, oblique combined-arms tactics, and Macedonian weaponry to turn a perilous river bank into decisive victory.</span></p><p><span class=\"ocr-ao2-span\">Persian errors before and during the battle were undeniably grave.</span> First, at the council of Zeleia, satrap Arsites proudly rejected Memnon of Rhodes’ sensible scorched-earth strategy—which would have starved Alexander’s debt-ridden army without risking pitched battle before Darius III arrived. Second, in <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 1.14–16\"</mark>, the Persian commanders made two fatal deployment mistakes: they immobilised their cavalry along the steep riverbank—robbing horsemen of momentum—while leaving 20,000 battle-hardened Greek hoplite mercenaries idle on the rear slope until the cavalry battle was already lost, allowing Alexander to surround and slaughter them piecemeal.</p><p><span class=\"ocr-ao2-span\">However, Persian mistakes would not have collapsed a strong defensive riverbank without Alexander’s tactical execution and Philip’s army.</span> Rejecting Parmenio’s cautious plea to wait until dawn (<mark class=\"ocr-quote-green\">\"ashamed of the Hellespont\"</mark>), Alexander struck before the Persians could redeploy, sent Amyntas’ vanguard feint to pull Persian riders out of alignment, and angled his Companion cavalry obliquely with the current so they climbed out in formation. Once engaged, <mark class=\"ocr-quote-green\">\"Arrian 1.15–16\"</mark> credits Macedonian <mark class=\"ocr-quote-green\">\"heavy cornel-wood lances against short javelins\"</mark> alongside light-armed Agrianes mingled among the horses—details grounded in eyewitness officers Ptolemy and Aristobulus, even if Arrian’s Homeric admiration (declared in <mark class=\"ocr-quote-green\">\"Arrian 1.12\"</mark>) inflates enemy losses. Indeed, Alexander’s own reckless frontline charge nearly Gifted Persia victory when Rhoesaces cracked his helmet and <mark class=\"ocr-quote-green\">\"Cleitus son of Dropides\"</mark> barely severed Spithridates’ raised sword-arm in time!</p><p><span class=\"ocr-ao2-span\">Overall, therefore, while Persian commanders set up their own defeat by spurning Memnon and wasting their Greek infantry, Alexander’s aggressive river-crossing tactics and combined-arms army were the decisive forces that exploited those mistakes—despite Alexander’s near-fatal personal recklessness.</span></p>"
           }
         ]
@@ -4166,7 +4196,17 @@ export default {
               "activity": "Practise balancing eyewitness tactical precision against pro-Macedonian casualty counts in Q18 and Q20*."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -4741,7 +4781,7 @@ export default {
             "type": "ocr_discrete_5",
             "marks": 5,
             "question": "(a) How many months did Alexander’s siege of island Tyre last in 332 BC? [1]\n(b) For which Phoenician ruler was the marble \"Alexander Sarcophagus\" actually made? [1]\n(c) State three roles played by Alexander’s foundation cities across his empire. [3]",
-            "examiner_tip": "Never say the Alexander Sarcophagus held Alexander’s body—name King Abdalonymus of Sidon!",
+            "examiner_tip": "Never say the Alexander Sarcophagus held Alexander’s body—name King Abdalonymus of Sidon! Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).",
             "model_answer": "<p><strong>(a)</strong> Seven months (January–July 332 BC). [1]</p><p><strong>(b)</strong> King Abdalonymus of Sidon. [1]</p><p><strong>(c)</strong> Major maritime and overland trade hubs (such as Alexandria in Egypt replacing Tyre) [1]; fortified military garrisons settling wounded Macedonian veterans and mercenaries on rebellious frontiers [1]; and centres spreading Greek civic culture while immortalising Alexander’s name [1].</p>"
           },
           {
@@ -4760,7 +4800,7 @@ export default {
               }
             ],
             "question": "What can we learn from Passage A about the behaviour of Alexander and his army during the final capture of Tyre? [5 marks]",
-            "examiner_tip": "Contrast the army’s retaliatory brutality with Alexander’s calculated religious clemency.",
+            "examiner_tip": "Contrast the army’s retaliatory brutality with Alexander’s calculated religious clemency. Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).",
             "model_answer": "<p>First, Passage A shows that Alexander and his soldiers inflicted extreme retaliatory terror on cities that defied a long siege: exhausted and furious that Tyrians had executed captives <mark class=\"ocr-quote-green\">\"in plain view of the camp\"</mark>, they killed <mark class=\"ocr-quote-green\">\"Around 8,000 Tyrians\"</mark> and enslaved <mark class=\"ocr-quote-green\">\"roughly 30,000\"</mark> survivors.</p><p>Second, granting <mark class=\"ocr-quote-green\">\"complete pardon\"</mark> to King Azemilcus and pilgrims inside the <mark class=\"ocr-quote-green\">\"temple of Heracles\"</mark> proves Alexander retained strict religious discipline even amid slaughter, honouring his divine ancestor Heracles.</p>"
           },
           {
@@ -4777,7 +4817,7 @@ export default {
               }
             ],
             "question": "Using details from Source C, evaluate how accurate you think this carving is as a portrayal of Alexander in battle. [5 marks]",
-            "examiner_tip": "Explain BOTH its contemporary 4th-century BC accuracy on cavalry equipment AND its idealised Heracles propaganda for King Abdalonymus.",
+            "examiner_tip": "Explain BOTH its contemporary 4th-century BC accuracy on cavalry equipment AND its idealised Heracles propaganda for King Abdalonymus. Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\"). Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).",
             "model_answer": "<p>Created in the late 4th century BC within living memory of Issus (333 BC), Source C accurately reflects Alexander’s real reputation as a fearless frontline cavalry commander charging on horseback alongside Macedonians in <mark class=\"ocr-quote-green\">\"Boeotian helmets\"</mark> against authentically dressed Persian riders.</p><p>However, commissioned for Phoenician client king Abdalonymus of Sidon (whom Hephaestion installed after Issus), the frieze is idealised royal propaganda rather than battlefield realism: crowning Alexander in <mark class=\"ocr-quote-green\">\"Heracles’ lion-skin helmet\"</mark> elevates him into a demi-god so Abdalonymus could glorify his Macedonian patron.</p>"
           },
           {
@@ -4786,7 +4826,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain how Alexander’s use of siege warfare and naval power enabled him to capture Tyre in 332 BC. [10 marks]",
-            "examiner_tip": "Explain the 2 decisive phases: engineering on the stone mole AND acquiring Phoenician/Cypriot sea power.",
+            "examiner_tip": "Explain the 2 decisive phases: engineering on the stone mole AND acquiring Phoenician/Cypriot sea power. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles). Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).",
             "model_answer": "<p>First, stubborn engineering ingenuity allowed Alexander’s land army to confront an island city half a mile offshore without initially possessing a strong fleet. Driving timber stakes into the seabed and hauling stone rubble from Old Tyre, Diades and Macedonian troops built a 200-foot-wide mole towards Tyre’s 150-foot walls, mounting two 50-metre hide-covered wooden siege towers equipped with catapults and ballistas to sweep defenders off the battlements. Even when a Tyrian pitch-filled fire-ship burned those towers, Alexander refused to abandon the siege, ordering an even broader mole constructed to carry fresh artillery.</p><p>Second, winning command of the sea unlocked the island’s defences. Following Alexander’s victory at Issus, over 200 Phoenician (Sidon, Byblos, Aradus) and Cypriot warships defected from Persia to join him. Blockading both the Sidonian and Egyptian harbours, Alexander mounted heavy battering rams onto anchored ships—replacing cut hemp anchor ropes with iron chains to foil Tyrian divers—until naval bombardment breached the weaker southern seaward wall, allowing Admetus, Alexander, and the hypaspists to storm the city via boarding bridges.</p>"
           },
           {
@@ -4795,8 +4835,8 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Brutal terror, rather than constructive statecraft or military skill, best explains Alexander’s success between Issus and Egypt (333–331 BC).’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Combine Arrian 2.24, the Pompeii Mosaic, AND the Sidon Sarcophagus alongside Siwah and Alexandria!",
-            "model_answer": "<p><span class=\"ocr-ao2-span\">Calculated terror at Tyre and Gaza undeniably crushed eastern Mediterranean defiance between 333 and 331 BC, yet terror only succeeded alongside extraordinary military engineering, frontline cavalry leadership, and constructive statecraft in Phoenicia and Egypt.</span></p><p><span class=\"ocr-ao2-span\">There is stark evidence that Alexander used exemplary brutality to break resistance.</span> In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 2.24\"</mark>, once Tyre’s southern wall fell after seven months, Macedonian fury unleashed a massacre in which <mark class=\"ocr-quote-green\">\"Around 8,000 Tyrians perished\"</mark> and Alexander <mark class=\"ocr-quote-green\">\"sold into slavery... roughly 30,000\"</mark> men, women, and children (while Curtius adds 2,000 crucified on the shore), followed soon after by a grim sack at Gaza. Even though Arrian—relying on sympathetic officers Ptolemy and Aristobulus—partially excuses this carnage by blaming Tyrians who slaughtered Macedonian captives <mark class=\"ocr-quote-green\">\"in plain view of the camp\"</mark>, enslaving 30,000 civilians matched the earlier destruction of Thebes as deliberate terror to warn coastal cities against resisting.</p><p><span class=\"ocr-ao2-span\">Nevertheless, terror alone could never have toppled Darius at Issus or breached island Tyre without tactical and engineering brilliance, nor held conquered lands without shrewd diplomacy.</span> Both the <mark class=\"ocr-quote-green\">\"House of the Faun Mosaic\"</mark> (copied from a 4th-century BC Hellenistic painting showing bare-headed Alexander driving his <mark class=\"ocr-quote-green\">\"xyston\"</mark> toward Darius’ chariot ahead of <mark class=\"ocr-quote-green\">\"sarissa\"</mark> ranks) and the contemporary <mark class=\"ocr-quote-green\">\"Alexander Sarcophagus\"</mark> from Sidon corroborate how Alexander’s personal frontline charge shattered Persian morale at Issus—though both idealise him heroically, with the Sidon tomb crowning him in <mark class=\"ocr-quote-green\">\"Heracles’ lion-skin helmet\"</mark>. Crucially, the very existence of that sarcophagus—commissioned for local Phoenician client king Abdalonymus—proves constructive partnership won Sidonian naval ships needed to breach Tyre’s wall! Likewise, pardoning King Azemilcus inside <mark class=\"ocr-quote-green\">\"the temple of Heracles\"</mark> (<mark class=\"ocr-quote-green\">\"Arrian 2.24\"</mark>), honouring Egypt’s Apis bull, visiting Zeus Ammon at Siwah, and founding <span class=\"ocr-ao1-span\">Alexandria in 331 BC as a lasting Greek trade hub</span> secured peaceful Egyptian loyalty.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, terror was a ruthless weapon reserved for cities that defied him like Tyre, whereas military genius and pragmatic local statecraft—from Sidon to Alexandria—provided the true foundation of Alexander’s success.</span></p>"
+            "examiner_tip": "Combine Arrian 2.24, the Pompeii Mosaic, AND the Sidon Sarcophagus alongside Siwah and Alexandria! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes. Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).",
+            "model_answer": "<p><span class=\"ocr-ao2-span\">Calculated terror at Tyre and Gaza undeniably crushed eastern Mediterranean defiance between 333 and 331 BC, yet terror only succeeded alongside extraordinary military engineering, frontline cavalry leadership, and constructive statecraft in Phoenicia and Egypt.</span></p><p><span class=\"ocr-ao2-span\">There is stark evidence that Alexander used exemplary brutality to break resistance.</span> In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 2.24\"</mark>, once Tyre’s southern wall fell after seven months, Macedonian fury unleashed a massacre in which <mark class=\"ocr-quote-green\">\"Around 8,000 Tyrians perished\"</mark> and Alexander <mark class=\"ocr-quote-green\">\"sold into slavery... roughly 30,000\"</mark> men, women, and children (. Even though Arrian—relying on sympathetic officers Ptolemy and Aristobulus—partially excuses this carnage by blaming Tyrians who slaughtered Macedonian captives <mark class=\"ocr-quote-green\">\"in plain view of the camp\"</mark>, enslaving 30,000 civilians matched the earlier destruction of Thebes as deliberate terror to warn coastal cities against resisting.</p><p><span class=\"ocr-ao2-span\">Nevertheless, terror alone could never have toppled Darius at Issus or breached island Tyre without tactical and engineering brilliance, nor held conquered lands without shrewd diplomacy.</span> Both the <mark class=\"ocr-quote-green\">\"House of the Faun Mosaic\"</mark> (copied from a 4th-century BC Hellenistic painting showing bare-headed Alexander driving his <mark class=\"ocr-quote-green\">\"xyston\"</mark> toward Darius’ chariot ahead of <mark class=\"ocr-quote-green\">\"sarissa\"</mark> ranks) and the contemporary <mark class=\"ocr-quote-green\">\"Alexander Sarcophagus\"</mark> from Sidon corroborate how Alexander’s personal frontline charge shattered Persian morale at Issus—though both idealise him heroically, with the Sidon tomb crowning him in <mark class=\"ocr-quote-green\">\"Heracles’ lion-skin helmet\"</mark>. Crucially, the very existence of that sarcophagus—commissioned for local Phoenician client king Abdalonymus—proves constructive partnership won Sidonian naval ships needed to breach Tyre’s wall! Likewise, pardoning King Azemilcus inside <mark class=\"ocr-quote-green\">\"the temple of Heracles\"</mark> (<mark class=\"ocr-quote-green\">\"Arrian 2.24\"</mark>), honouring Egypt’s Apis bull, visiting Zeus Ammon at Siwah, and founding <span class=\"ocr-ao1-span\">Alexandria in 331 BC as a lasting Greek trade hub</span> secured peaceful Egyptian loyalty.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, terror was a ruthless weapon reserved for cities that defied him like Tyre, whereas military genius and pragmatic local statecraft—from Sidon to Alexandria—provided the true foundation of Alexander’s success.</span></p>"
           }
         ]
       },
@@ -5077,7 +5117,7 @@ export default {
           "q": "Which commercial role did Egyptian Alexandria immediately take over on the Mediterranean?",
           "options": [
             "Replacing ruined Tyre as a Mediterranean trade hub",
-            "Supplying silver bullion from Mount Pangaeum’s mines",
+            "Supplying silver gold and silver from Mount Pangaeum’s mines",
             "Serving as winter dockyard for Spartan war fleets",
             "Replacing Babylon as Persia’s inland tax capital"
           ],
@@ -5140,7 +5180,17 @@ export default {
               "activity": "Write Q18 avoiding the tomb-owner trap, then weave 1 literary + 2 visual prescribed sources into Q20*."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -5727,7 +5777,7 @@ export default {
             "type": "ocr_discrete_5",
             "marks": 5,
             "question": "(a) Which lethal wheeled weapon did Darius III deploy on the levelled plain at Gaugamela in 331 BC? [1]\n(b) Name the Persian satrap who defended the Persian Gates against Alexander in early 330 BC. [1]\n(c) Give three details from Plutarch’s or Arrian’s accounts of the burning of Persepolis. [3]",
-            "examiner_tip": "Include both Parmenio’s warning (Arrian 3.18) and Thais’ banquet role (Plutarch 38) for full marks.",
+            "examiner_tip": "Include both Parmenio’s warning (Arrian 3.18) and Thais’ banquet role (Plutarch 38) for full marks. Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.",
             "model_answer": "<p><strong>(a)</strong> Two hundred scythed chariots. [1]</p><p><strong>(b)</strong> Ariobarzanes. [1]</p><p><strong>(c)</strong> Parmenio warned Alexander not to destroy what was now his own royal property [1]; Athenian courtesan Thais urged drunken guests to burn Xerxes’ house in revenge for Athens (Plutarch 38) [1]; and Alexander threw the first torch while wearing a garland before later regretting it and ordering the fire extinguished [1].</p>"
           },
           {
@@ -5746,7 +5796,7 @@ export default {
               }
             ],
             "question": "What can we learn from Source B about Darius III’s defeat at Gaugamela and how Babylonians responded to Alexander? [5 marks]",
-            "examiner_tip": "Extract 1 clear point on why Darius lost AND 1 clear point on Alexander’s diplomacy in Babylon.",
+            "examiner_tip": "Extract 1 clear point on why Darius lost AND 1 clear point on Alexander’s diplomacy in Babylon. Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.",
             "model_answer": "<p>First, Source B shows that Darius III lost Gaugamela because Persian army morale collapsed from within: after Alexander inflicted a heavy defeat, <mark class=\"ocr-quote-green\">\"his troops deserted him and to their cities they went\"</mark>, forcing Darius to retreat eastwards rather than fleeing cowardly ahead of loyal troops.</p><p>Second, Babylonians welcomed Alexander warmly as <mark class=\"ocr-quote-green\">\"the King of the World\"</mark> with gifts because he respected local property and religion—promising <mark class=\"ocr-quote-green\">\"I shall not enter your houses!\"</mark> and ordering the restoration of Marduk’s Esagila temple.</p>"
           },
           {
@@ -5765,7 +5815,7 @@ export default {
               }
             ],
             "question": "Using details from Passage C, evaluate how accurate you think Plutarch’s account of the burning of Persepolis is. [5 marks]",
-            "examiner_tip": "Compare Plutarch’s Vulgate/Cleitarchus banquet story with Arrian 3.18 AND archaeological ash layers at Persepolis!",
+            "examiner_tip": "Compare Plutarch’s Vulgate/Cleitarchus banquet story with Arrian 3.18 AND archaeological ash layers at Persepolis! Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\"). Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.",
             "model_answer": "<p>Passage C plausibly reflects Macedonian banquet culture, pan-Hellenic hatred of <mark class=\"ocr-quote-green\">\"Xerxes who burned Athens\"</mark>, and why Ptolemy’s sober memoir in Arrian 3.18 suppressed the embarrassing role of Ptolemy’s own companion <mark class=\"ocr-quote-green\">\"the Athenian courtesan Thais\"</mark>.</p><p>However, writing moral biography from sensationalist Vulgate writer Cleitarchus, Plutarch’s claim that Alexander <mark class=\"ocr-quote-green\">\"quickly repented and ordered the fire put out\"</mark> is contradicted both by Arrian 3.18 (recording a premeditated policy debate with Parmenio before dismissing League Greeks) and by thick archaeological ash proving Persepolis’ cedar halls burned completely after systematic treasury removal.</p>"
           },
           {
@@ -5774,7 +5824,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain how Alexander’s tactical decisions won both the Battle of Gaugamela (331 BC) and the Battle of the Persian Gates (330 BC). [10 marks]",
-            "examiner_tip": "Dedicate Paragraph 1 to Gaugamela (open plain encirclement + chariots + wedge) and Paragraph 2 to the Persian Gates (mountain gorge).",
+            "examiner_tip": "Dedicate Paragraph 1 to Gaugamela (open plain encirclement + chariots + wedge) and Paragraph 2 to the Persian Gates (mountain gorge). Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles). Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.",
             "model_answer": "<p>On the open, levelled plain of Gaugamela (1 October 331 BC), Alexander neutralised Darius III’s numerical and chariot superiority through psychological preparation, defensive depth, and offensive geometry. Refusing Parmenio’s risky night raid forced Darius’ unfortified army to stand exhausted in armour until dawn, while Alexander deployed a second reserve infantry line ordered to wheel into a hollow rectangle against encirclement. When Darius’ 200 scythed chariots charged, Agrianes javelin-men shot horses and drivers while disciplined phalanx ranks parted into harmless lanes. Meanwhile, marching obliquely rightward drew Bessus’ cavalry sideways until a gap tore open in Persia’s left-centre, allowing Alexander to wheel a devastating Companion cavalry and sarissa wedge straight at Darius before turning back to rescue Parmenio’s hard-pressed left wing.</p><p>Conversely, in the precipitous Zagros gorge of the Persian Gates (January 330 BC), Alexander adapted rapidly when frontal force failed against satrap Ariobarzanes’ stone wall and rolling boulders. Rather than wasting troops in repeated head-on assaults, Alexander left Craterus burning extra campfires below to pin Persian attention, then led elite hypaspists, Agrianes, archers, and Companions ten miles overnight through deep mountain snow along a prisoner-guided trail—striking Ariobarzanes simultaneously from front and rear at dawn to capture Persepolis’ 120,000-talent treasury intact.</p>"
           },
           {
@@ -5783,7 +5833,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘The burning of Persepolis in 330 BC was a drunken loss of self-control rather than a calculated political decision.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Play Plutarch 38 directly off against Arrian 3.18 (plus Plutarch 9 / Arrian 7.29 character patterns), using Ptolemy’s link to Thais for top-level AO3!",
+            "examiner_tip": "Play Plutarch 38 directly off against Arrian 3.18 (plus Plutarch 9 / Arrian 7.29 character patterns), using Ptolemy’s link to Thais for top-level AO3! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes. Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Athenian courtesan Thais’ wine-fuelled revelry very likely provided the theatrical spark that lit Xerxes’ cedar roofs in spring 330 BC, yet behind the drunken spectacle lay a cold, premeditated political calculation by Alexander to close his pan-Hellenic crusade for the League of Corinth.</span></p><p><span class=\"ocr-ao2-span\">Plutarch provides vivid support for a wine-soaked loss of self-control that fits Alexander’s wider temperament.</span> In <mark class=\"ocr-quote-green\">\"Plutarch, Life of Alexander 38\"</mark>, after months of feasting at Persepolis, Thais excites drunken banquet guests by urging them to <mark class=\"ocr-quote-green\">\"set fire to the house of Xerxes who burned Athens\"</mark>, prompting garlanded Alexander to leap up with a torch before he <mark class=\"ocr-quote-green\">\"quickly repented and ordered the fire put out\"</mark>. This fits the volatile wine-fuelled temper Plutarch already highlighted in <mark class=\"ocr-quote-green\">\"Plutarch 9\"</mark> (the hurled cup at Attalus) and that <mark class=\"ocr-quote-green\">\"Arrian 7.29\"</mark> admits led to errors of <mark class=\"ocr-quote-green\">\"haste or anger\"</mark> followed by remorse. Moreover, AO3 scrutiny explains why Arrian omitted Thais: Thais was the mistress of King Ptolemy—Arrian’s chief eyewitness source—giving Ptolemy an obvious motive to erase his partner’s role in a controversial arson!</p><p><span class=\"ocr-ao2-span\">Nevertheless, reducing Persepolis’ destruction solely to an accidental drunken impulse ignores overwhelming evidence of deliberate planning.</span> In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 3.18\"</mark>, Alexander holds a sober strategic debate beforehand in which veteran Parmenio begs him not to <mark class=\"ocr-quote-green\">\"destroy what was now his own property\"</mark> or alienate Asians, and Alexander explicitly answers he intends to <mark class=\"ocr-quote-green\">\"punish the Persians for razing Athens and burning Greek temples\"</mark>. Crucially, Arrian’s account carries rare independence here because Arrian openly criticises his own hero, stating <mark class=\"ocr-quote-green\">\"Alexander seems not to have acted sensibly in this\"</mark>! Furthermore, hard logistics prove premeditation: Alexander waited until 120,000 talents of treasure had been methodically packed onto mules before burning Xerxes’ ceremonial halls, contrasted sharply with his respectful promise in Babylon (<mark class=\"ocr-quote-green\">\"Babylonian Astronomical Diary\"</mark>: <mark class=\"ocr-quote-green\">\"I shall not enter your houses\"</mark>), and immediately afterward he dismissed his allied Greek League troops home—with King Agis III of Sparta’s anti-Macedonian revolt in Greece giving Alexander urgent cause to advertise pan-Hellenic loyalty.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, the two traditions complement rather than exclude each other: Alexander made a calculated political decision to signal pan-Hellenic payback for 480 BC, and deliberately staged its execution as a Dionysian banquet triumph alongside Thais.</span></p>"
           }
         ]
@@ -5992,7 +6042,7 @@ export default {
             "It meant burning Alexander’s own property and looking like a passing raider",
             "Asians would hate a conqueror who destroyed the ancient seat of Cyrus and Darius",
             "Persian priests warned that burning the royal hall would anger Zeus Ammon",
-            "Demolishing the stone columns risked burying the remaining silver bullion"
+            "Demolishing the stone columns risked burying the remaining silver gold and silver"
           ],
           "correct": 0,
           "answer": "It meant burning Alexander’s own property and looking like a passing raider",
@@ -6021,7 +6071,7 @@ export default {
           "options": [
             "Thousands of mules and camels hauled the royal treasure away",
             "River barges carried the silver bars down the Tigris toward Susa",
-            "Greek allied soldiers packed the bullion onto Macedonian baggage carts",
+            "Greek allied soldiers packed the gold and silver onto Macedonian baggage carts",
             "Royal treasurers sealed the gold vaults untouched inside the fortress"
           ],
           "correct": 0,
@@ -6128,7 +6178,17 @@ export default {
               "activity": "Draft Q17/Q18 using Green Quotes, then map out the synthesis argument for Q20*."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -6324,8 +6384,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at **Maracanda** in autumn 328 BC. On a festival day sacred to **Dionysus**, Alexander sacrificed instead to the twin **Dioscuri**. Over heavy wine, court flatterers belittled Heracles and Philip II while mocking Macedonian commanders recently ambushed by Spitamenes.",
             "<span class=\"para-ref\">[4.2]</span> Infuriated and drunk, veteran officer **Cleitus the Black**, newly appointed governor of Bactria, defended **Philip II** and rebuked courtiers laughing before Asians. Stretching out his right arm toward Alexander, Cleitus shouted that this very hand had saved the \"son of Ammon\" when Spithridates’ sword nearly killed him at the **Granicus**."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at Maracanda in autumn 328 BC. On a festival day sacred to **Dionysus**, Alexander sacrificed instead to the twin Dioscuri. Over heavy wine, court flatterers belittled Heracles and Philip II while mocking Macedonian commanders recently ambushed by Spitamenes.\n\n<span class=\"para-ref\">[4.2]</span> Infuriated and drunk, veteran officer **Cleitus the Black**, newly appointed governor of Bactria, defended **Philip II** and rebuked courtiers laughing before Asians. Stretching out his right arm toward Alexander, Cleitus shouted that this very hand had saved the \"son of Ammon\" when Spithridates’ sword nearly killed him at the **Granicus**.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at Maracanda in autumn 328 BC. On a festival day sacred to **Dionysus**, Alexander sacrificed instead to the twin Dioscuri. Over heavy wine, court flatterers belittled Heracles and Philip II while mocking Macedonian commanders recently ambushed by Spitamenes.\n\n<span class=\"para-ref\">[4.2]</span> Infuriated and drunk, veteran officer **Cleitus the Black**, newly appointed governor of Bactria, defended **Philip II** and rebuked courtiers laughing before Asians. Stretching out his right arm toward Alexander, Cleitus shouted that this very hand had saved the \"son of Ammon\" when Spithridates’ sword nearly killed him at the **Granicus**."
+          "text": "<span class=\"para-ref\">[4.1]</span> Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at Maracanda in autumn 328 BC. Recorded in **Plutarch, Life of Alexander 50–51** and **Arrian, Campaigns of Alexander 4.8–9**, on a festival day sacred to **Dionysus**, Alexander sacrificed instead to the twin Dioscuri. Over heavy wine, court flatterers belittled Heracles and Philip II while mocking Macedonian commanders recently ambushed by Spitamenes.\n\n<span class=\"para-ref\">[4.2]</span> Infuriated and drunk, veteran officer **Cleitus the Black**, newly appointed governor of Bactria, defended **Philip II** and rebuked courtiers laughing before Asians. Stretching out his right arm toward Alexander, Cleitus shouted that this very hand had saved the \"son of Ammon\" when Spithridates’ sword nearly killed him at the **Granicus**.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at Maracanda in autumn 328 BC. Recorded in **Plutarch, Life of Alexander 50–51** and **Arrian, Campaigns of Alexander 4.8–9**, on a festival day sacred to **Dionysus**, Alexander sacrificed instead to the twin Dioscuri. Over heavy wine, court flatterers belittled Heracles and Philip II while mocking Macedonian commanders recently ambushed by Spitamenes.\n\n<span class=\"para-ref\">[4.2]</span> Infuriated and drunk, veteran officer **Cleitus the Black**, newly appointed governor of Bactria, defended **Philip II** and rebuked courtiers laughing before Asians. Stretching out his right arm toward Alexander, Cleitus shouted that this very hand had saved the \"son of Ammon\" when Spithridates’ sword nearly killed him at the **Granicus**."
         },
         {
           "act": 5,
@@ -6411,7 +6471,7 @@ export default {
           "summary": "After Alexander sacrificed to the Dioscuri instead of Dionysus, court flatterers belittled Philip II and mocked ambushed Macedonians, provoking drunken Cleitus to raise the arm that saved Alexander at Granicus.",
           "step": 4,
           "heading": "What sparked the furious banquet argument with Cleitus at Maracanda?",
-          "prose_hash": "05840bb9dc"
+          "prose_hash": "bf5771e0be"
         },
         {
           "stage": 5,
@@ -6462,7 +6522,7 @@ export default {
             "question": "What sparked the furious banquet argument with Cleitus at Maracanda?",
             "answer": "Drunken flatterers mocked defeated Macedonians and belittled Philip II, stinging veteran Cleitus into reminding Alexander who saved him at Granicus.",
             "step": 4,
-            "prose_hash": "05840bb9dc"
+            "prose_hash": "bf5771e0be"
           },
           {
             "stage": 5,
@@ -6716,7 +6776,7 @@ export default {
               }
             ],
             "question": "Using details from Passage B, evaluate how accurate and balanced Arrian’s account of Cleitus’ murder is. [5 marks]",
-            "examiner_tip": "Examine how Ptolemy and Aristobulus slanted the scene AND how Arrian’s Roman imperial view shapes his verdict.",
+            "examiner_tip": "Examine how Ptolemy and Aristobulus slanted the scene AND how Arrian’s Roman imperial view shapes his verdict. Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Passage B preserves authentic eyewitness testimony from companions present that night, yet those witnesses carried clear self-interest: <mark class=\"ocr-quote-green\">\"Ptolemy son of Lagus\"</mark> highlights his own level-headed effort pushing Cleitus past the ditch, while <mark class=\"ocr-quote-green\">\"Aristobulus\"</mark> suppresses Alexander’s provocation to shift blame onto Cleitus walking back inside.</p><p>Equally, while Arrian honestly condemns Alexander’s <mark class=\"ocr-quote-green\">\"anger and drunkenness\"</mark>, his Roman senator’s respect for monarchy makes him harsh toward Cleitus’ <mark class=\"ocr-quote-green\">\"outrageous insolence\"</mark> and overly eager to <mark class=\"ocr-quote-green\">\"praise Alexander\"</mark> simply for weeping afterward.</p>"
           },
           {
@@ -6725,7 +6785,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why Alexander’s relationships with senior Macedonian companions deteriorated between 330 and 328 BC. [10 marks]",
-            "examiner_tip": "Compare BOTH Parmenio/Philotas (330 BC) AND Cleitus at Maracanda (328 BC) to show structural + personal causes.",
+            "examiner_tip": "Compare BOTH Parmenio/Philotas (330 BC) AND Cleitus at Maracanda (328 BC) to show structural + personal causes. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>First, the death of Darius III and capture of Bessus transformed Alexander’s self-image from first-among-equals Macedonian warrior king into autocratic Great King of Asia and divine son of Zeus Ammon, alienating Philip II’s older guard. Veterans like Parmenio, Philotas, and Cleitus the Black had fought from Granicus to Gaugamela expecting Macedonian camaraderie and primacy; instead, they watched Alexander wear Persian tunics and belts, employ Median court ushers, and surround himself with Greek flatterers like Anaxarchus who belittled Philip II’s achievements and placed Alexander above Heracles. At Maracanda in 328 BC, combined with exhausting guerrilla warfare against Spitamenes and heavy Macedonian wine-drinking, that ideological gulf erupted into Cleitus’ murder.</p><p>Second, growing dynastic insecurity and fear of treason deep in Central Asia made Alexander ruthlessly intolerant of independent noble power or outspoken criticism. When proud Companion commander Philotas failed twice to pass on warnings of Dimnus’ minor plot in Drangiana (autumn 330 BC), Alexander seized the chance not only to have the army execute Philotas, but to send camel riders to assassinate seventy-year-old Parmenio without trial at Ecbatana lest Parmenio use Media’s treasury and garrison to avenge his son—proving past loyalty no longer protected senior companions.</p>"
           },
           {
@@ -6734,7 +6794,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘The murder of Cleitus in 328 BC was caused purely by drunkenness rather than deep political disagreements.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Cross-examine Plutarch 50–51 against Arrian 4.8–9, and link backward to Granicus (Arrian 1.15) and Parmenio (330 BC)!",
+            "examiner_tip": "Cross-examine Plutarch 50–51 against Arrian 4.8–9, and link backward to Granicus (Arrian 1.15) and Parmenio (330 BC)! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Heavy Macedonian banquet drinking was undeniably the immediate catalyst that stripped away self-control at Maracanda in autumn 328 BC, yet claiming Cleitus died \"purely\" from drunkenness ignores the explosive political, generational, and cultural rift that gave every drunken insult its lethal edge.</span></p><p><span class=\"ocr-ao2-span\">Both prescribed narratives confirm that without excessive alcohol neither man would have crossed the line into bloodshed that night.</span> In <mark class=\"ocr-quote-green\">\"Plutarch, Life of Alexander 50–51\"</mark>, Plutarch explicitly insists the killing was not premeditated: after fierce drinking, Cleitus’ stubborn temper and Alexander’s rage escalated rapidly from a hurled apple to snatching a guard’s spear, and the instant Cleitus fell <mark class=\"ocr-quote-green\">\"his rage vanished\"</mark> so completely that Alexander tried to impale his own throat. Likewise, <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 4.8–9\"</mark> laments Alexander <mark class=\"ocr-quote-green\">\"falling slave to two terrible vices—anger and drunkenness\"</mark> before fasting and weeping for three days over his childhood nurse Lanice’s brother. Even factoring in Aristobulus’ court bias (shifting blame onto Cleitus walking back inside after <mark class=\"ocr-quote-green\">\"Ptolemy son of Lagus\"</mark> led him out), Alexander’s genuine suicidal grief proves he never planned to murder the friend whose right hand had saved him from Spithridates in <mark class=\"ocr-quote-green\">\"Arrian 1.15\"</mark>.</p><p><span class=\"ocr-ao2-span\">Nevertheless, wine merely uncorked bitter political and ideological grievances that had been festering since 330 BC.</span> Every single taunt recorded in <mark class=\"ocr-quote-green\">\"Plutarch 50–51\"</mark> and <mark class=\"ocr-quote-green\">\"Arrian 4.8\"</mark> was intensely political: court flatterers belittling Philip II and mocking ambushed Macedonian officers <mark class=\"ocr-quote-green\">\"in front of barbarians\"</mark>; Cleitus condemning Alexander for using Macedonian blood to <mark class=\"ocr-quote-green\">\"disown Philip and make yourself the son of Ammon\"</mark>; and veteran fury at having to <mark class=\"ocr-quote-green\">\"bow to Persian belts and white tunics\"</mark>. Tellingly, when Alexander shouted in broad Macedonian dialect for his hypaspists and struck the hesitant trumpeter (<mark class=\"ocr-quote-green\">\"Plutarch 51\"</mark>), he reacted as if facing an army coup—haunted by the recent execution of Philotas and assassination of Parmenio—while Anaxarchus’ chilling comfort (<mark class=\"ocr-quote-green\">\"everything done by a reigning king is automatically just\"</mark>, <mark class=\"ocr-quote-green\">\"Arrian 4.9\"</mark>) turned remorse into deeper autocracy.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, drunkenness pulled the trigger at Maracanda, but deep political conflict over Philip’s memory, divine kingship, and Persian court customs loaded the weapon.</span></p>"
           }
         ]
@@ -7079,7 +7139,17 @@ export default {
               "activity": "Draft Q18 exposing Ptolemy/Aristobulus’ agendas, then write a balanced Q20* argument with Green Quotes."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -7690,7 +7760,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Arrian’s presentation of the proskynesis dispute is. [5 marks]",
-            "examiner_tip": "Balance accurate Greek religious anxiety over Ammon against 2nd-century AD Roman rhetorical speech-writing and Persian social reality!",
+            "examiner_tip": "Balance accurate Greek religious anxiety over Ammon against 2nd-century AD Roman rhetorical speech-writing and Persian social reality! Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Passage A accurately captures why Greeks and Macedonians hated proskynesis: because Greeks reserved bowing for <mark class=\"ocr-quote-green\">\"divine temples, altars\"</mark>, linking it to <mark class=\"ocr-quote-green\">\"Ammon rather than Philip\"</mark> offended proud soldiers who viewed themselves as <mark class=\"ocr-quote-green\">\"the freest peoples on earth\"</mark>.</p><p>However, writing ~460 years later under Roman emperors (when Stoics debated emperor-worship and Parthian enemies coloured views of Persia), Arrian composes an artificial rhetorical set-piece speech for Callisthenes and misinterprets Persian etiquette—since Persians performed proskynesis as polite social respect to an earthly king, not religious god-worship.</p>"
           },
           {
@@ -7699,7 +7769,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain how and why Alexander’s aims and views of Persians changed between 334 and 327 BC. [10 marks]",
-            "examiner_tip": "Trace chronological change & continuity: 334 BC pan-Hellenic avenger -> post-330 BC King of Asia.",
+            "examiner_tip": "Trace chronological change & continuity: 334 BC pan-Hellenic avenger -> post-330 BC King of Asia. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>When Alexander crossed the Hellespont in 334 BC, his public aim followed Philip II’s League of Corinth mandate and Aristotle’s Greek worldview: treating Persians as natural \"barbarian\" enemies, liberating Ionian Greek cities, chaining Greek mercenaries at Granicus as traitors, and burning Xerxes’ palace at Persepolis in 330 BC to avenge the 480 BC sack of Athens. Even during this early phase, however, episodes like the Gordian Knot prophecy (\"rule Asia\") and Siwah (\"son of Zeus Ammon\") hinted at wider imperial ambition.</p><p>Once Darius III was murdered by Bessus in summer 330 BC, pragmatic necessity and limitless ambition fundamentally transformed both Alexander’s aims and his treatment of Persians. Determined to rule the entire Achaemenid Empire and push onward toward the eastern edges of the world in India, Alexander recognised 40,000 Macedonians could never govern millions of Asians without co-opting the local aristocracy. He therefore buried Darius royally, appointed Persians like Mazaeus as satraps, wore a selective hybrid of Persian diadem, white-striped tunic, and belt, married Oxyartes’ Bactrian daughter Roxane to pacify Sogdiana (327 BC), recruited 30,000 Asian epigoni for sarissa training, and attempted to unify Macedonian and Persian court etiquette through proskynesis.</p>"
           },
           {
@@ -7708,7 +7778,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Alexander’s adoption of Persian dress and customs was shrewd political statecraft rather than personal arrogance.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Pit Arrian 7.29 (pragmatic statecraft defence) against Arrian 4.9–12 & Plutarch 50–51 (Ammon hubris & alienating his own Macedonian army)!",
+            "examiner_tip": "Pit Arrian 7.29 (pragmatic statecraft defence) against Arrian 4.9–12 & Plutarch 50–51 (Ammon hubris & alienating his own Macedonian army)! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Adopting elements of Persian royal dress, marriage, and administration was rooted in shrewd imperial pragmatism needed to hold a vast Asian empire intact, yet pushing proskynesis onto free Macedonians crossed into counter-productive personal arrogance that poisoned Alexander’s own camp.</span></p><p><span class=\"ocr-ao2-span\">A strong strategic case supports viewing Alexander’s \"orientalism\" as calculated statecraft.</span> After Darius III’s death in 330 BC, forty thousand Macedonians could not hold territories stretching from Egypt to Sogdiana by brute force alone—precisely what Parmenio had warned when begging Alexander not to burn Persepolis in <mark class=\"ocr-quote-green\">\"Arrian 3.18\"</mark>. In his closing assessment (<mark class=\"ocr-quote-green\">\"Arrian 7.29\"</mark>), Arrian explicitly defends Alexander’s <mark class=\"ocr-quote-green\">\"changing his dress\"</mark> as a deliberate device so their new king would not appear wholly alien to Persians! Crucially, Alexander showed careful restraint in his wardrobe—adopting the Persian diadem, white-striped tunic, and belt while rejecting Median trousers and the tall upright tiara—just as marrying Oxyartes’ daughter Roxane pacified Sogdiana overnight and recruiting 30,000 Asian <em>epigoni</em> solved manpower shortages.</p><p><span class=\"ocr-ao2-span\">Nevertheless, our prescribed Central Asian texts show personal vanity, flatterers, and divine Ammon claims driving Alexander into dangerous misjudgements with his own army.</span> In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 4.9–12\"</mark>, Arrian notes that Alexander sought <em>proskynesis</em> <mark class=\"ocr-quote-green\">\"rooted in the idea that Ammon rather than Philip was his father\"</mark>, staging Anaxarchus’ banquet speech claiming living Alexander surpassed Heracles and Dionysus. While Roman-era rhetoric colours Callisthenes’ counter-speech (<mark class=\"ocr-quote-green\">\"sharply separated mortal honours from divine temples\"</mark>), the fierce Macedonian backlash was undeniably real: Cleitus died protesting having to <mark class=\"ocr-quote-green\">\"bow to Persian belts and white tunics\"</mark> (<mark class=\"ocr-quote-green\">\"Plutarch 51\"</mark>), bodyguard Leonnatus <mark class=\"ocr-quote-green\">\"mocked the posture as undignified\"</mark> (<mark class=\"ocr-quote-green\">\"Arrian 4.12\"</mark>), Callisthenes walked away <mark class=\"ocr-quote-green\">\"poorer by a kiss\"</mark> before dying in custody after Hermolaus’ Royal Pages’ plot, and veteran resentment later boiled over again after Susa (<mark class=\"ocr-quote-green\">\"Arrian 7.4\"</mark>).</p><p><span class=\"ocr-ao2-span\">Overall, therefore, while wearing hybrid dress and marrying Roxane were masterstrokes of Asian governance, demanding proskynesis alongside Ammon flattery betrayed growing personal hubris that needlessly alienated his core Macedonian companions.</span></p>"
           }
         ]
@@ -8053,7 +8123,17 @@ export default {
               "activity": "Write Q19 tracing 334 -> 327 BC evolution, then plan Q20* contrasting Arrian 7.29 against 4.9–12."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -8661,7 +8741,7 @@ export default {
               }
             ],
             "question": "Using details from Source B, evaluate how accurate you think this coin’s presentation of Alexander’s Indian campaign is. [5 marks]",
-            "examiner_tip": "Discuss BOTH obverse (elephant scalp + Ammon horn) and reverse (Athena + eagle), weighing Indian triumph vs hiding the Hyphasis mutiny!",
+            "examiner_tip": "Discuss BOTH obverse (elephant scalp + Ammon horn) and reverse (Athena + eagle), weighing Indian triumph vs hiding the Hyphasis mutiny! Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Minted shortly after Alexander’s death by eyewitness commander Ptolemy I, Source B accurately reflects the real shock and prestige of defeating Porus’ war elephants in the Indus Valley (symbolised by the <mark class=\"ocr-quote-green\">\"elephant-scalp headdress\"</mark>, matching Arrian 4.30’s elephant hunt) alongside Alexander’s genuine devotion to Zeus Ammon (<mark class=\"ocr-quote-green\">\"ram’s horn\"</mark>) and Macedonian war-goddess <mark class=\"ocr-quote-green\">\"Athena Alkidemos\"</mark>.</p><p>However, it is selective Ptolemaic propaganda rather than balanced history: wrapping Alexander in Zeus’ <mark class=\"ocr-quote-green\">\"scaly aegis\"</mark> beside Ptolemy’s <mark class=\"ocr-quote-green\">\"eagle on thunderbolt\"</mark> presents him as an unconquered god of all India—completely erasing the humiliating mutiny at the Hyphasis and Mallian near-disaster so Ptolemy could legitimise his new Egyptian kingdom.</p>"
           },
           {
@@ -8670,7 +8750,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Compare how Alexander used siege warfare at Tyre (332 BC) and at the Aornus Rock (326 BC). How similar were his methods and actions? [10 marks]",
-            "examiner_tip": "Classic OCR Q19 similarity/difference question (AO1 + AO2)! Compare motives (Heracles!), engineering ramps, and post-siege violence.",
+            "examiner_tip": "Classic OCR Q19 similarity/difference question (AO1 + AO2)! Compare motives (Heracles!), engineering ramps, and post-siege violence. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>Alexander’s methods, motives, and ruthlessness at Tyre (332 BC) and the Aornus Rock (326 BC) shared striking similarities across six years and thousands of miles. Ideologically, both sieges centred on Alexander’s ancestor Heracles: Tyre sparked war by barring him from Melqart-Heracles’ island shrine, while Aornus drew him because legend claimed even Heracles had failed to take it. Tactically, whenever water or mountain chasms blocked normal assault, Alexander reshaped the landscape itself through relentless troop labour and artillery—driving a 200-foot stone mole with 50m catapult towers across Tyre’s sea channel, and ordering 100 stakes per soldier to pile a 200-yard-per-day timber-and-earth mound under catapult and slinger cover across Aornus’ ravine. In both final assaults, Alexander personally led elite hypaspists into the breach first and unleashed merciless slaughter on defeated defenders (killing 8,000 and enslaving 30,000 at Tyre; cutting down retreating Indians after their fake truce at Aornus) before offering triumphant sacrifices.</p><p>At the same time, terrain and duration forced important adaptations. Tyre was a fortified maritime metropolis requiring seven gruelling months and over 200 defecting Phoenician and Cypriot warships armed with chained battering rams to breach seaward walls, after which Alexander pardoned King Azemilcus inside Heracles’ temple. By contrast, Aornus was an inland 7,000-foot mountain refuge broken psychologically in barely a week once Ptolemy seized an upper ridge and the four-day timber mound terrified defenders into attempting night flight.</p>"
           },
           {
@@ -8679,7 +8759,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Alexander’s campaign in India (327–325 BC) was a reckless personal obsession rather than a strategic success.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Weigh Arrian 4.28–30 + Ptolemy’s Elephant Tetradrachm (brilliant siege/battle victories + Indus frontier) against the Hyphasis mutiny, Mallian lung wound, and Arrian 7.4!",
+            "examiner_tip": "Weigh Arrian 4.28–30 + Ptolemy’s Elephant Tetradrachm (brilliant siege/battle victories + Indus frontier) against the Hyphasis mutiny, Mallian lung wound, and Arrian 7.4! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Alexander’s Indian campaign achieved astonishing tactical victories at Aornus Rock and the Hydaspes that secured his eastern Indus frontier through allied Indian rulers, yet pushing exhausted troops into monsoon-soaked Punjab toward the Ganges ultimately degenerated into reckless personal obsession that triggered mutiny and nearly cost Alexander his life.</span></p><p><span class=\"ocr-ao2-span\">Up to the Hydaspes, strong evidence supports viewing the campaign as brilliantly executed frontier consolidation.</span> Since Darius I had once claimed the Indus as Persia’s eastern satrapy, subduing hostile mountain tribes and Punjab kings stabilised Alexander’s new empire. In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 4.28–30\"</mark>, Alexander captures the sheer 7,000-foot Aornus Rock in days by paying local guides to place Ptolemy on a high ridge, ordering every soldier to <mark class=\"ocr-quote-green\">\"cut 100 stakes to build a great mound\"</mark> under catapult fire, and leaving Indian ally Sisicottus to garrison the fortress before capturing stray war elephants for his army. Although Arrian relies heavily on Ptolemy’s self-promoting memoirs (putting Ptolemy centre stage on the ridge), the speed of that siege—followed in May 326 BC by crossing the stormy Hydaspes to defeat King Porus’ 200 war elephants, founding Nicaea and Bucephala, and restoring Porus \"like a king\" as a loyal buffer ruler—demonstrated strategic genius, immortalised on the prescribed <mark class=\"ocr-quote-green\">\"Silver Tetradrachm of Ptolemy I\"</mark> crowning Alexander in an <mark class=\"ocr-quote-green\">\"elephant-scalp headdress\"</mark> alongside <mark class=\"ocr-quote-green\">\"Athena Alkidemos\"</mark>.</p><p><span class=\"ocr-ao2-span\">Beyond the Hydaspes, however, heroic <em>pothos</em> overrode military common sense and shattered army consent.</span> Even at Aornus, <mark class=\"ocr-quote-green\">\"Arrian 4.28\"</mark> admits Alexander attacked largely out of personal vanity because legend claimed <mark class=\"ocr-quote-green\">\"not even Heracles son of Zeus could capture it\"</mark>—a myth Arrian himself doubts! Whereas Ptolemy’s posthumous coin (<mark class=\"ocr-quote-green\">\"BM 1987,0649.508\"</mark>) wraps Alexander in Zeus’ <mark class=\"ocr-quote-green\">\"scaly aegis\"</mark> as a godlike conqueror of India to legitimise Ptolemaic Egypt, it hides the grim human reality noted later in <mark class=\"ocr-quote-green\">\"Arrian 7.4\"</mark>: worn down by fighting elephants and 70 days of rotting monsoon rains, facing thousands more Nanda elephants beyond the Ganges, Alexander’s unbeaten veterans staged the mutiny at the Hyphasis behind Coenus. Worse still, furious at being turned back, Alexander leaped virtually alone inside the Mallian citadel when ladders broke, taking a three-foot arrow through his lung that left the leaderless army in terror.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, while conquering Aornus and turning Porus into an Indus ally showed dazzling military skill, refusing to stop at sensible natural borders proved Alexander’s Indian march was driven above all by insatiable personal obsession.</span></p>"
           }
         ]
@@ -9024,7 +9104,17 @@ export default {
               "activity": "Draft Q18 discussing BOTH coin sides, then structure Q19/Q20*."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -9568,7 +9658,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Arrian’s presentation of Alexander’s actions in 324 BC is. [5 marks]",
-            "examiner_tip": "Credit Aristobulus’ eyewitness wedding detail while challenging Arrian’s rosy Roman view of \"harsh\" purges and \"popular\" Persian weddings!",
+            "examiner_tip": "Credit Aristobulus’ eyewitness wedding detail while challenging Arrian’s rosy Roman view of \"harsh\" purges and \"popular\" Persian weddings! Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Drawing directly on eyewitness Aristobulus, Passage A preserves reliable factual detail on the ninety-couch Persian wedding ceremony, royal bride pairings, and why satraps like <mark class=\"ocr-quote-green\">\"Abulites\"</mark> abused power thinking Alexander had perished in India or Gedrosia.</p><p>However, Arrian’s rosy claim that Persian weddings showed <mark class=\"ocr-quote-green\">\"Alexander’s popular touch and warm comradeship\"</mark> reflects pro-Alexander court spin (and a Roman governor’s approval of punishing <mark class=\"ocr-quote-green\">\"even slight abuses harshly\"</mark>): in reality, Macedonian officers resented forced Persian rites—almost all divorcing their Iranian brides after 323 BC—and the army mutinied months later at Opis!</p>"
           },
           {
@@ -9577,7 +9667,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why Alexander encountered such severe difficulties on his return journey to Babylon and when re-establishing control in 325–324 BC. [10 marks]",
-            "examiner_tip": "Cover BOTH physical/logistical ordeal in Gedrosia AND political/military disorder back in Persia (satraps + Opis).",
+            "examiner_tip": "Cover BOTH physical/logistical ordeal in Gedrosia AND political/military disorder back in Persia (satraps + Opis). Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>First, environmental hostility and Alexander’s own competitive hubris turned the autumn 325 BC march across the Gedrosian Desert into a logistical catastrophe. Choosing Balochistan’s barren Makran coast partly to dig supply wells for Admiral Nearchus’ fleet and partly to outdo Cyrus and Semiramis, Alexander saw monsoon winds delay Nearchus while coastal cliffs forced his overburdened column—packed with women, children, and baggage—sixty days inland across waterless sand dunes. Starving troops secretly slaughtered pack horses and mules, abandoned exhausted comrades along wind-erased tracks, and lost scores more camp-followers when a sudden overnight flash flood swept down a dry riverbed.</p><p>Second, Alexander’s multi-year absence in India triggered both administrative breakdown among provincial governors and bitter mutiny inside his Macedonian army upon his return in 324 BC. Convinced by reports of Indian elephants and Gedrosia that Alexander would never return alive, both Persian and Macedonian satraps (such as Abulites at Susa) looted temples, robbed Cyrus’ tomb, and hired private mercenaries, forcing a ruthless purge. Simultaneously, staging Persian-style mass marriages at Susa, enrolling eastern horsemen into the Companions, and parading 30,000 sarissa-armed Asian epigoni convinced veteran Macedonians they were being replaced—sparking the explosive Opis mutiny where troops jeered Alexander to campaign with his \"father Ammon\".</p>"
           },
           {
@@ -9586,7 +9676,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Throughout his campaigns, Alexander maintained an unshakeably strong and positive relationship with his Macedonian army.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Span the WHOLE course (334 -> 324 BC)! Balance Granicus/Gaugamela/Helmet of Water/20,000 talents against Cleitus, Hyphasis, Susa, and Opis using Arrian 1.16, 3.9–10, 4.8–12 & 7.4!",
+            "examiner_tip": "Span the WHOLE course (334 -> 324 BC)! Balance Granicus/Gaugamela/Helmet of Water/20,000 talents against Cleitus, Hyphasis, Susa, and Opis using Arrian 1.16, 3.9–10, 4.8–12 & 7.4! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Alexander forged a uniquely passionate bond with his Macedonian rank-and-file through shared frontline scars and lavish generosity that endured to his deathbed, yet calling that relationship \"unshakeably positive\" ignores two major mutinies—at the Hyphasis (326 BC) and Opis (324 BC)—sparked by relentless campaigning, divine Ammon claims, and Persian integration.</span></p><p><span class=\"ocr-ao2-span\">Across the entire war, powerful evidence demonstrates why ordinary Macedonians adored Alexander as a soldier’s king.</span> In <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 1.16\"</mark>, right after nearly dying himself at the Granicus, Alexander commissions Lysippos bronzes for the 25 fallen Companions, exempts bereaved families from taxes, and visits every wounded man individually to hear his story. Likewise, before Gaugamela (<mark class=\"ocr-quote-green\">\"Plutarch 31\"</mark>; <mark class=\"ocr-quote-green\">\"Arrian 3.9–10\"</mark>), he lets his men rest rather than exhausting them all night like Darius, while in Gedrosia he famously pours a scarce helmet of water onto the sand to share their thirst. Even in 324 BC, <mark class=\"ocr-quote-green\">\"Arrian 7.4–5\"</mark> records Alexander registering <mark class=\"ocr-quote-green\">\"over 10,000 Macedonians who had married Asian women\"</mark> for wedding gifts and putting 20,000 talents on tables to clear debts anonymously—details grounded in eyewitness Aristobulus, even if Arrian overstates their <mark class=\"ocr-quote-green\">\"popular touch\"</mark>.</p><p><span class=\"ocr-ao2-span\">Nevertheless, from 330 BC onwards, Alexander’s limitless <em>pothos</em> and \"orientalism\" repeatedly strained army loyalty to breaking point.</span> Assassinating veteran general Parmenio in 330 BC and spearing Cleitus at Maracanda after Cleitus protested that Macedonian wounds were forgotten while Alexander claimed Ammon and wore <mark class=\"ocr-quote-green\">\"Persian belts and white tunics\"</mark> (<mark class=\"ocr-quote-green\">\"Plutarch 50–51\"</mark>; <mark class=\"ocr-quote-green\">\"Arrian 4.8–9\"</mark>) shocked the officer corps, reinforced when Macedonians silently backed Callisthenes against <em>proskynesis</em> (<mark class=\"ocr-quote-green\">\"Arrian 4.11–12\"</mark>). Among ordinary troops, physical exhaustion from Porus’ war elephants and 70 days of monsoon rain (<mark class=\"ocr-quote-green\">\"Arrian 7.4\"</mark>) triggered outright mutiny at the River Hyphasis in 326 BC where the army forced Alexander to turn back, followed by catastrophic losses in Gedrosia and a second mutiny at Opis in 324 BC when 30,000 sarissa-armed Asian <em>epigoni</em> arrived after the Susa weddings—driving veterans to jeer \"campaign with your father Ammon!\" until Alexander executed thirteen ringleaders.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, Alexander’s relationship with his army resembled a turbulent family bond rather than smooth harmony: strained to mutiny by India, Gedrosia, and Persian troops, yet deep enough that weeping veterans still begged outside his palace at Opis to be called his \"kinsmen\".</span></p>"
           }
         ]
@@ -9931,7 +10021,17 @@ export default {
               "activity": "Draft Q18 critiquing Arrian’s \"popular touch\" claim, then plan the synoptic Q20* across 334–324 BC."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -10523,7 +10623,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate and convincing Arrian’s handling of his sources is here. [5 marks]",
-            "examiner_tip": "Praise Arrian’s explicit source-bias awareness (\"goodwill or malice\") THEN critique his circular hero-worship on Asclepius!",
+            "examiner_tip": "Praise Arrian’s explicit source-bias awareness (\"goodwill or malice\") THEN critique his circular hero-worship on Asclepius! Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Arrian demonstrates impressive historical method by openly recognising that rival authors distorted Ecbatana stories <mark class=\"ocr-quote-green\">\"according to their goodwill or malice\"</mark> toward Hephaestion and Alexander, and persuasively tests the hair-cutting detail against Alexander’s lifelong <mark class=\"ocr-quote-green\">\"rivalry with Achilles\"</mark> established back at Troy (1.12).</p><p>However, Arrian’s pro-Alexander bias weakens his rejection of razing Asclepius’ shrine: dismissing it simply as <mark class=\"ocr-quote-green\">\"barbarian arrogance of Xerxes... completely out of keeping with Alexander\"</mark> is circular reasoning, especially since Alexander had already burned Persepolis, speared Cleitus, and <mark class=\"ocr-quote-green\">\"hanged physician Glaucias\"</mark>!</p>"
           },
           {
@@ -10532,7 +10632,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain how far Alexander’s relationship with Hephaestion differed from his relationships with Parmenio and Cleitus. [10 marks]",
-            "examiner_tip": "Textbook Bloomsbury Q19! Include BOTH real military similarities AND the decisive ideological/emotional differences.",
+            "examiner_tip": "Textbook Bloomsbury Q19! Include BOTH real military similarities AND the decisive ideological/emotional differences. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>In military trust and battlefield service, Hephaestion shared genuine common ground with Parmenio and Cleitus. All three belonged to Macedon’s noble elite and held critical frontline commands essential to Alexander’s conquests: Parmenio anchored the defensive left wing across Granicus, Issus, and Gaugamela; Cleitus saved Alexander’s life at the Granicus and co-commanded the Companion cavalry from 330 BC alongside Hephaestion, who himself took a spear wound in the arm rescuing Parmenio’s wing at Gaugamela.</p><p>Emotionally and ideologically, however, Hephaestion stood in complete contrast to Parmenio and Cleitus. Whereas Parmenio and Cleitus belonged to Philip II’s older Macedonian generation—clashing repeatedly with Alexander over strategic caution, Zeus Ammon, and \"bowing to Persian belts\" until Alexander assassinated Parmenio (330 BC) and speared Cleitus in a drunken rage at Maracanda (328 BC)—peer-aged Hephaestion was Alexander’s Homeric \"Patroclus\" and \"lover of Alexander\" (<em>philalexandros</em>). Because Hephaestion embraced Persian dress, backed <em>proskynesis</em>, rose to imperial Chiliarch, and wed Darius’ daughter Drypetis at Susa so his children would be cousins to Alexander’s, their trust never broke—culminating in three days of fasting, shorn horses, a 10,000-talent pyre, and a Siwah Hero cult upon Hephaestion’s death at Ecbatana in 324 BC.</p>"
           },
           {
@@ -10541,7 +10641,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Alexander’s relationships with his closest companions show him becoming an increasingly paranoid and destructive tyrant.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Synthesise ALL 5 named companions on the spec (Parmenio, Cleitus, Callisthenes, Hephaestion, Antipater) across Plutarch 50–51, 74 and Arrian 4.8–12, 7.4, 7.14!",
+            "examiner_tip": "Synthesise ALL 5 named companions on the spec (Parmenio, Cleitus, Callisthenes, Hephaestion, Antipater) across Plutarch 50–51, 74 and Arrian 4.8–12, 7.4, 7.14! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">From 330 BC onwards, Alexander’s treatment of dissenting companions—assassinating Parmenio, spearing Cleitus, arresting Callisthenes, and suspecting Antipater—reveals a dangerous drift into autocratic intolerance, yet his lifelong devotion to Hephaestion and generosity at Susa prove he never became a cold, friendless tyrant toward companions who accepted his new imperial vision.</span></p><p><span class=\"ocr-ao2-span\">Powerful prescribed evidence supports the charge of growing paranoia and destructive violence whenever companions challenged his authority or Eastern kingship.</span> After executing Philotas in 330 BC, Alexander had seventy-year-old veteran Parmenio stabbed without trial at Ecbatana. Two years later at Maracanda (<mark class=\"ocr-quote-green\">\"Plutarch 50–51\"</mark>; <mark class=\"ocr-quote-green\">\"Arrian 4.8–9\"</mark>), when Cleitus defended Philip II and reminded Alexander whose hand saved him at Granicus, drunken Alexander shouted for his hypaspists as if facing a coup and <mark class=\"ocr-quote-green\">\"ran Cleitus clean through\"</mark>—before flatterer Anaxarchus dangerously assured him <mark class=\"ocr-quote-green\">\"everything done by a reigning king is automatically just\"</mark>. Similarly, in <mark class=\"ocr-quote-green\">\"Arrian 4.10–12\"</mark>, after Callisthenes blocked <em>proskynesis</em> at Bactra and joked <mark class=\"ocr-quote-green\">\"I go away poorer by a kiss\"</mark>, Alexander used Hermolaus’ Pages’ Conspiracy to arrest and destroy Aristotle’s great-nephew, while by 324–323 BC (<mark class=\"ocr-quote-green\">\"Plutarch 74\"</mark>) he even grew fearful of loyal regent Antipater, slamming Cassander’s head against a wall when he laughed at barbarian bows! Even on Ecbatana (<mark class=\"ocr-quote-green\">\"Arrian 7.14\"</mark>), Eumenes heaped gifts onto Hephaestion’s bier out of sheer court fear, and luckless doctor Glaucias was hanged.</p><p><span class=\"ocr-ao2-span\">Nevertheless, branding Alexander purely a paranoid tyrant ignores his warm loyalty, remorse, and generosity toward loyal friends right up to his death.</span> Unlike calculating despots, Alexander felt agonising three-day suicidal remorse immediately after killing Cleitus (<mark class=\"ocr-quote-green\">\"Arrian 4.9\"</mark>; <mark class=\"ocr-quote-green\">\"7.29\"</mark>). Above all, <mark class=\"ocr-quote-green\">\"Arrian 7.4\"</mark> and <mark class=\"ocr-quote-green\">\"7.14\"</mark> prove deep, enduring affection for Hephaestion, Craterus, Ptolemy, and Nearchus: at Susa he bestowed royal Iranian brides and rich dowries on 80 Companions—giving Drypetis to Hephaestion <mark class=\"ocr-quote-green\">\"wanting Hephaestion’s children to be cousins to his own\"</mark>—and when Hephaestion died at Ecbatana, all writers (despite <mark class=\"ocr-quote-green\">\"goodwill or malice\"</mark>) agreed Alexander fasted three days in genuine Achilles-like heartbreak, winning Ammon’s blessing for a perpetual Hero cult.</p><p><span class=\"ocr-ao2-span\">Overall, therefore, Alexander did not hate friendship itself—he loved loyal companions passionately like Hephaestion—but his godlike Asian autocracy made candid Macedonian equality impossible, destroying anyone who dared speak to him as Philip’s equal.</span></p>"
           }
         ]
@@ -10886,7 +10986,17 @@ export default {
               "activity": "Practise Q18’s two-sided critique of Arrian 7.14, then write Q19 or plan the synoptic 5-Companion Q20*."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     },
     {
@@ -11088,8 +11198,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever, likely malaria or typhoid, striking a body weakened by wounds and wine.",
             "<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer **Iolaus** to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever, likely malaria or typhoid, striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever, likely malaria or typhoid, striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days."
+          "text": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever in scorching Mesopotamia striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever in scorching Mesopotamia striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days."
         },
         {
           "act": 5,
@@ -11174,7 +11284,7 @@ export default {
           "summary": "Whispering \"to the strongest\", Alexander likely died of malarial/typhoid fever worsened by wounds and wine (Royal Journals), whereas Olympias later claimed Antipater, Aristotle, Cassander, and cup-bearer Iolaus poisoned him.",
           "step": 4,
           "heading": "What differing explanations surrounded Alexander’s death in June 323 BC?",
-          "prose_hash": "cea768b496"
+          "prose_hash": "3c777b6f28"
         },
         {
           "stage": 5,
@@ -11225,7 +11335,7 @@ export default {
             "question": "What differing explanations surrounded Alexander’s death in June 323 BC?",
             "answer": "The Royal Journals point to natural fever worsened by exhaustion and wine, whereas later political propaganda blamed Styx poison administered by Antipater’s son Iolaus.",
             "step": 4,
-            "prose_hash": "cea768b496"
+            "prose_hash": "3c777b6f28"
           },
           {
             "stage": 5,
@@ -11517,7 +11627,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate and convincing Plutarch’s rejection of the poison rumour is. [5 marks]",
-            "examiner_tip": "Praise Plutarch’s forensic dating (5 years later + Olympias’ vendetta) while questioning his \"uncorrupted corpse\" miracle!",
+            "examiner_tip": "Praise Plutarch’s forensic dating (5 years later + Olympias’ vendetta) while questioning his \"uncorrupted corpse\" miracle! Do not confuse \"accurate\" (historically true) with \"reliable\"—credit Arrian when he admits source uncertainty (\"I cannot say for certain\").",
             "model_answer": "<p>Plutarch’s rejection of murder is historically very convincing: noting that <mark class=\"ocr-quote-green\">\"nobody suspected poison at the time\"</mark> and that the <mark class=\"ocr-quote-green\">\"ass’s hoof\"</mark> Styx fable only surfaced <mark class=\"ocr-quote-green\">\"five years later\"</mark> exposes it as Successor-War propaganda used by Olympias to blacken rival Antipater’s family, especially alongside the Royal Journals’ gradual 12-day fever.</p><p>However, Plutarch’s closing physical proof—claiming Alexander’s untended corpse lay <mark class=\"ocr-quote-green\">\"pure, fresh, and uncorrupted\"</mark> for days in stifling Mesopotamian summer heat—reflects posthumous heroic folklore (or Egyptian/Babylonian embalming) rather than medical proof against slow poison.</p>"
           },
           {
@@ -11526,7 +11636,7 @@ export default {
             "type": "ocr_depth_explain_10",
             "marks": 10,
             "question": "Explain why differing explanations emerged surrounding Alexander’s death in Babylon in 323 BC. [10 marks]",
-            "examiner_tip": "Explain BOTH medical/circumstantial reasons (banquet + wounds + omens) AND political propaganda motives (Olympias vs Antipater).",
+            "examiner_tip": "Explain BOTH medical/circumstantial reasons (banquet + wounds + omens) AND political propaganda motives (Olympias vs Antipater). Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).",
             "model_answer": "<p>First, the suddenness of thirty-two-year-old Alexander’s collapse right after heavy drinking, combined with court tensions in Babylon, naturally bred conflicting medical and dramatic accounts. On one hand, the official Royal Journals recorded an escalating twelve-day fever following late-night drinking at Medius of Larissa’s banquet—consistent with malaria or typhoid striking a king exhausted by Gedrosia, Hephaestion’s loss, and a punctured lung from India. On the other hand, ancient moralists thought a gradual sickbed death lacked tragic drama for a semi-divine conqueror warned by Chaldean priests and throne omens, inventing theatrical stories that he drained a huge \"cup of Heracles\" and shrieked as if speared.</p><p>Second, bitter dynastic warfare among Alexander’s family and Successor generals after 323 BC created powerful political incentives to invent assassination plots. Because Alexander had recently ordered Craterus to replace regent Antipater in Macedonia, violently slammed Cassander’s head against a wall in Babylon, and employed Antipater’s younger son Iolaus as royal cup-bearer—while estranged from Aristotle over Callisthenes’ death—Antipater’s circle had plausible motive and access. Five years after 323 BC, Queen Olympias weaponised those suspicions during the Successor Wars, spreading the sensational Styx-water-in-a-mule’s-hoof poison story to justify executing Antipater’s supporters and desecrating Iolaus’ tomb.</p>"
           },
           {
@@ -11535,8 +11645,8 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Natural illness, rather than poison or assassination, is the only credible explanation for Alexander’s death in 323 BC.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Cross-reference Plutarch 73–77 AND Arrian 7.24–26 (Royal Journals + Aristobulus/Ptolemy), weighing Antipater’s real motive in Plutarch 74!",
-            "model_answer": "<p><span class=\"ocr-ao2-span\">Natural infectious fever—aggravated by battle wounds, grief, and heavy Macedonian drinking—is overwhelmingly the best-evidenced explanation for Alexander’s death in June 323 BC, though genuine terror inside Antipater’s family explains why poison suspicions were not completely absurd in principle even if the surviving mule-hoof story is propaganda.</span></p><p><span class=\"ocr-ao2-span\">Both of our prescribed historians converge forcefully on natural illness through near-contemporary court records.</span> Independently quoting the official <mark class=\"ocr-quote-green\">\"Royal Journals\"</mark> (<em>Ephemerides</em>) alongside eyewitnesses Aristobulus and Ptolemy, <mark class=\"ocr-quote-green\">\"Plutarch, Life of Alexander 75–76\"</mark> and <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 7.25–26\"</mark> trace a gradual, textbook twelve-day Mesopotamian fever (such as malaria or typhoid) after Medius of Larissa’s drinking party: daily baths, morning sacrifices carried on a litter, Arabian fleet briefings to Nearchus, progressive loss of speech as weeping soldiers filed past as he greeted them <mark class=\"ocr-quote-green\">\"signing with his eyes\"</mark>, and consulting Serapis’ temple. Crucially, <mark class=\"ocr-quote-green\">\"Plutarch 75\"</mark> explicitly debunks the sudden \"cup of Heracles\" spear-shriek as <mark class=\"ocr-quote-green\">\"invented for a dramatic finale\"</mark>, while <mark class=\"ocr-quote-green\">\"Plutarch 77\"</mark> notes <mark class=\"ocr-quote-green\">\"nobody suspected poison at the time\"</mark>—exposing the <mark class=\"ocr-quote-green\">\"ass’s hoof\"</mark> Styx-water plot as political slander weaponised <mark class=\"ocr-quote-green\">\"five years later\"</mark> by Olympias against Antipater’s clan (even if Plutarch’s <mark class=\"ocr-quote-green\">\"pure, fresh, and uncorrupted\"</mark> corpse argument sounds romanticised).</p><p><span class=\"ocr-ao2-span\">Nevertheless, saying poison is \"completely unthinkable\" overlooks why suspicious court conditions in 323 BC made assassination rumours plausible—and why official Royal Journals deserve slight caution.</span> In <mark class=\"ocr-quote-green\">\"Plutarch 74\"</mark>, Alexander had grown deeply fearful of regent Antipater, ordered Craterus to replace him, and violently <mark class=\"ocr-quote-green\">\"banged his head against the wall\"</mark> when Antipater’s son Cassander laughed at <em>proskynesis</em>—while Antipater’s other son Iolaus served directly as chief royal cup-bearer at Medius’ feast! Remembering Parmenio’s summary assassination in 330 BC and Callisthenes’ arrest in 327 BC (<mark class=\"ocr-quote-green\">\"Arrian 4.12–14\"</mark>), Antipater’s family genuinely feared for their lives, and official court journals published by Successor generals after 323 BC would naturally calm army suspicion (already noted in <mark class=\"ocr-quote-green\">\"Arrian 7.26\"</mark> when troops feared bodyguards hid his death).</p><p><span class=\"ocr-ao2-span\">Overall, therefore, while Antipater’s family possessed real fear and opportunity, no fast-acting 4th-century BC poison mimics a twelve-day intermittent fever, and the fairy-tale Styx mule-hoof legend confirms natural illness—worsened by relentless campaigning and wine—remains the only historically credible cause of Alexander’s death.</span></p>"
+            "examiner_tip": "Cross-reference Plutarch 73–77 AND Arrian 7.24–26 (Royal Journals + Aristobulus/Ptolemy), weighing Antipater’s real motive in Plutarch 74! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
+            "model_answer": "<p><span class=\"ocr-ao2-span\">Natural infectious fever—aggravated by battle wounds, grief, and heavy Macedonian drinking—is overwhelmingly the best-evidenced explanation for Alexander’s death in June 323 BC, though genuine terror inside Antipater’s family explains why poison suspicions were not completely absurd in principle even if the surviving mule-hoof story is propaganda.</span></p><p><span class=\"ocr-ao2-span\">Both of our prescribed historians converge forcefully on natural illness through near-contemporary court records.</span> Independently quoting the official <mark class=\"ocr-quote-green\">\"Royal Journals\"</mark> (<em>Ephemerides</em>) alongside eyewitnesses Aristobulus and Ptolemy, <mark class=\"ocr-quote-green\">\"Plutarch, Life of Alexander 75–76\"</mark> and <mark class=\"ocr-quote-green\">\"Arrian, Campaigns of Alexander 7.25–26\"</mark> trace a gradual, textbook twelve-day Mesopotamian fever caused by natural illness after Medius of Larissa’s drinking party: daily baths, morning sacrifices carried on a litter, Arabian fleet briefings to Nearchus, progressive loss of speech as weeping soldiers filed past as he greeted them <mark class=\"ocr-quote-green\">\"signing with his eyes\"</mark>, and consulting Serapis’ temple. Crucially, <mark class=\"ocr-quote-green\">\"Plutarch 75\"</mark> explicitly debunks the sudden \"cup of Heracles\" spear-shriek as <mark class=\"ocr-quote-green\">\"invented for a dramatic finale\"</mark>, while <mark class=\"ocr-quote-green\">\"Plutarch 77\"</mark> notes <mark class=\"ocr-quote-green\">\"nobody suspected poison at the time\"</mark>—exposing the <mark class=\"ocr-quote-green\">\"ass’s hoof\"</mark> Styx-water plot as political slander weaponised <mark class=\"ocr-quote-green\">\"five years later\"</mark> by Olympias against Antipater’s clan (even if Plutarch’s <mark class=\"ocr-quote-green\">\"pure, fresh, and uncorrupted\"</mark> corpse argument sounds romanticised).</p><p><span class=\"ocr-ao2-span\">Nevertheless, saying poison is \"completely unthinkable\" overlooks why suspicious court conditions in 323 BC made assassination rumours plausible—and why official Royal Journals deserve slight caution.</span> In <mark class=\"ocr-quote-green\">\"Plutarch 74\"</mark>, Alexander had grown deeply fearful of regent Antipater, ordered Craterus to replace him, and violently <mark class=\"ocr-quote-green\">\"banged his head against the wall\"</mark> when Antipater’s son Cassander laughed at <em>proskynesis</em>—while Antipater’s other son Iolaus served directly as chief royal cup-bearer at Medius’ feast! Remembering Parmenio’s summary assassination in 330 BC and Callisthenes’ arrest in 327 BC (<mark class=\"ocr-quote-green\">\"Arrian 4.12–14\"</mark>), Antipater’s family genuinely feared for their lives, and official court journals published by Successor generals after 323 BC would naturally calm army suspicion (already noted in <mark class=\"ocr-quote-green\">\"Arrian 7.26\"</mark> when troops feared bodyguards hid his death).</p><p><span class=\"ocr-ao2-span\">Overall, therefore, while Antipater’s family possessed real fear and opportunity, no fast-acting 4th-century BC poison mimics a twelve-day intermittent fever, and the fairy-tale Styx mule-hoof legend confirms natural illness—worsened by relentless campaigning and wine—remains the only historically credible cause of Alexander’s death.</span></p>"
           }
         ]
       },
@@ -11880,7 +11990,17 @@ export default {
               "activity": "Complete timed Q18 and Q20* practice checking zero reductive clichés and Green-highlighted direct quotes."
             }
           ]
-        }
+        },
+        "misconceptions": [
+          {
+            "misconception": "Conflating Granicus, Issus, and Gaugamela tactics, confusing Persepolis with Susa/Babylon, or importing early Persian kings (Cyrus/Xerxes) and Athenian figures (Pericles).",
+            "correction": "Keep battles, capitals, and strictly prescribed 356–323 BC set texts (Arrian, Plutarch, Diodorus, plus Pompeii Mosaic, Lysimachus/Ptolemy coins, Susa decrees) distinct; reject non-spec modern forensic guesses like typhoid/malaria."
+          },
+          {
+            "misconception": "Equating accuracy with reliability on Q18, writing pure narrative on Q19/Q20*, or omitting AO3 prescribed sources on Q20*.",
+            "correction": "Credit Arrian’s admissions of uncertainty, avoid narrative substitution, leave 25+ mins for Q20* (0 SPaG), and integrate AO3 prescribed sources to pass the Level 2 (max 8/20) ceiling."
+          }
+        ]
       }
     }
   ]

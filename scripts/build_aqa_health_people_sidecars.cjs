@@ -43,6 +43,15 @@ function stripProseRefs(html) {
   return stripHtmlNormalized(html).replace(/\[\d+\.\d+\]\s*/g, '').trim();
 }
 
+function getStageLevel4(lesson, stageIdx) {
+  return (
+    lesson?.workbook_stages?.[stageIdx]?.level_4 ||
+    lesson?.causal_domino_spine?.stages?.[stageIdx]?.summary ||
+    lesson?.narrative_blocks?.[stageIdx]?.level_4 ||
+    stripProseRefs(lesson?.narrative_blocks?.[stageIdx]?.text || '').split(/(?<=[.!?])\s+/).slice(0, 2).join(' ')
+  );
+}
+
 function stripParens(str) {
   return String(str || '')
     .replace(/\s*\([^)]*\)/g, '')
@@ -1022,7 +1031,8 @@ function buildSpecTreeSidecar() {
     const f = fences[ktNum];
     const secTitleClean = cleanSpecText(sec.title || sec.keyTopic);
     const subTopics = sec.topics.map((top, tIdx) => {
-      const lessonIdx = (ktNum - 1) * 4 + tIdx;
+      // Spec 3.1 (Germ Theory) aligns with Lesson 10 (idx 9); 3.2 (Surgery) aligns with Lesson 9 (idx 8)
+      const lessonIdx = ktNum === 3 && tIdx === 0 ? 9 : ktNum === 3 && tIdx === 1 ? 8 : (ktNum - 1) * 4 + tIdx;
       const lesson = unitData.lessons[lessonIdx];
       const code = `${ktNum}.${tIdx + 1}`;
       const cleanTopTitle = cleanSpecText(top.title);
@@ -1035,8 +1045,8 @@ function buildSpecTreeSidecar() {
           lessonIndex: lessonIdx,
           recallPrompt: lesson.workbook_stages[0].question,
           facts: [
-            lesson.narrative_blocks[0].level_4,
-            lesson.narrative_blocks[1].level_4,
+            getStageLevel4(lesson, 0),
+            getStageLevel4(lesson, 1),
             `Specification focus: ${cleanPoints.slice(0, Math.ceil(cleanPoints.length / 2)).join('; ').replace(/[()]/g, '')}.`,
           ],
           examLens: {
@@ -1056,16 +1066,16 @@ function buildSpecTreeSidecar() {
           lessonIndex: lessonIdx,
           recallPrompt: lesson.workbook_stages[3].question,
           facts: [
-            lesson.narrative_blocks[2].level_4,
-            lesson.narrative_blocks[3].level_4,
-            `${lesson.narrative_blocks[4].level_4} (${cleanPoints.slice(Math.ceil(cleanPoints.length / 2)).join('; ').replace(/[()]/g, '')}).`,
+            getStageLevel4(lesson, 2),
+            getStageLevel4(lesson, 3),
+            `${getStageLevel4(lesson, 4)} (${cleanPoints.slice(Math.ceil(cleanPoints.length / 2)).join('; ').replace(/[()]/g, '')}).`,
           ],
           examLens: {
             lensType: 'AQA Paper 2 Sec A (8145/2A/A)',
             points: [
               { label: 'Q1 Utility Trap', text: `Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose.` },
               { label: 'Q3 Cross-Era Bridge', text: `Link ${lesson.visual_story_sheet.datesBadge} directly to another era to prove thematic mastery.` },
-              { label: 'Q4 Factor Essay (16m + 4 SPaG)', text: `Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict.` },
+              { label: 'Q4 Factor Essay (16m + 4 SPaG)', text: `Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict.` },
             ],
           },
           questionSearchTerm: lesson.vocab[2].term.toLowerCase(),
@@ -1131,11 +1141,51 @@ function buildGlossarySidecar() {
 function buildTeacherGuidanceSidecar() {
   const lessonsObj = {};
   unitData.lessons.forEach((l, idx) => {
+    const pitfallByLesson = {
+      0: {
+        misconception: 'Blurring natural (Four Humours) and supernatural (God, prayer, astrology) causes and cures in medieval medicine.',
+        correction: 'Contrast physical humoral treatments (bloodletting, purging) with spiritual/astrological practices (Zodiac charts, pilgrimages).'
+      },
+      1: {
+        misconception: 'Overestimating medieval surgical capabilities or assuming pre-1100 England lacked herbal tradition.',
+        correction: 'Emphasise shock, haemorrhage, and sepsis barriers alongside early English manuals like Bald’s Leechbook (c950–1000) and John of Arderne’s 50%+ survival rate.'
+      },
+      5: {
+        misconception: 'Writing Q3 comparisons as two chronological paragraphs rather than thematic similarities across 1348 and 1665, or ignoring 18th-century hospital shifts.',
+        correction: 'Compare causes (miasma), civic orders, and cures side-by-side, and note how 18th-century voluntary hospitals began shifting from medieval care toward cure.'
+      },
+      7: {
+        misconception: 'Confusing smallpox inoculation with Jenner’s cowpox vaccination or treating Gillray’s 1802 cow-sprouting cartoon literally on Q1.',
+        correction: 'Teach Gillray as Anti-Vaccine Society satire reflecting fears of injecting animal matter, decades before Pasteur proved why immunity worked.'
+      },
+      8: {
+        misconception: 'Confusing anaesthetics (pain relief: chloroform 1847) with antiseptics (germ control: carbolic acid 1865) and the "Black Period of Surgery".',
+        correction: 'Explain why painless chloroform initially allowed deeper, longer cuts with unwashed hands—spiking post-operative gangrene until Lister applied Pasteur’s Germ Theory.'
+      },
+      9: {
+        misconception: 'Chronological blurring—claiming Edward Jenner or Florence Nightingale discovered germs or knew Germ Theory.',
+        correction: 'Anchor Germ Theory strictly to Louis Pasteur (1861) and Robert Koch’s microbe staining (1876–83), 65+ years after Jenner’s 1796 vaccine.'
+      },
+      10: {
+        misconception: 'Treating Edwin Chadwick and Dr John Snow as agreeing on causes of cholera or confusing the permissive 1848 Act with the 1875 Act.',
+        correction: 'Contrast Chadwick’s miasma view and the voluntary 1848 Act with Snow’s waterborne Broad Street pump proof (1854) and Bazalgette/1875 compulsion.'
+      },
+      11: {
+        misconception: 'Mixing up medicine/surgery breakthroughs (e.g. penicillin or plastic surgery) into Q4 essays specifically asking about Public Health.',
+        correction: 'Warn pupils that citing penicillin or Gillies/McIndoe inside a Q4 Public Health essay scores 0 marks for those paragraphs; skip long zero-mark intros too.'
+      },
+      14: {
+        misconception: 'Describing Winston Churchill literally in the 1942 Beveridge cartoon on Q1 rather than analysing wartime welfare demand and political motive.',
+        correction: 'Model Q1 attribution and wartime context: Britain’s public demanded post-war security against the Five Giants after Blitz solidarity.'
+      }
+    };
+    const mergedMisconceptions = [...(l.teacher_notes.misconceptions || [])];
+    if (pitfallByLesson[idx]) mergedMisconceptions.push(pitfallByLesson[idx]);
     lessonsObj[l.id] = {
       curriculum_link: l.teacher_notes.curriculum_link,
       discussion_question: l.enquiry,
-      discussion_guidance: l.narrative_blocks[4].level_4,
-      misconceptions: l.teacher_notes.misconceptions,
+      discussion_guidance: getStageLevel4(l, 4),
+      misconceptions: mergedMisconceptions,
       send_adaptation: l.teacher_notes.send_adaptation,
       stretch_challenge: l.teacher_notes.stretch_challenge,
       safeguarding_impartiality:
@@ -1378,7 +1428,7 @@ const EXTRA_BANK_ITEMS = [
     l4: '<p>One key difference between Joseph Lister’s 1865 <strong>antiseptic surgery</strong> and late nineteenth-century <strong>aseptic surgery</strong> lay in their underlying method of fighting surgical infection. Working immediately after Louis Pasteur’s 1861 Germ Theory during the deadly "Black Period of Surgery," Lister focused on actively <em>killing</em> microbes present on wounds, hands, and air during an operation by soaking bandages and spraying carbolic acid mist over the table—slashing Glasgow ward deaths from 46% to 15%. By contrast, once Robert Koch’s 1878 bacteriological proofs ended doubts over microbes, 1890s aseptic pioneers shifted from killing germs mid-cut to <em>excluding every microbe beforehand</em> so the entire theatre started completely germ-free.</p><p>A second major difference lay in <strong>theatre technology and surgical comfort</strong>. Lister’s carbolic acid smelled foul, burned and cracked surgeons’ hands, stung eyes, and made steel knives slippery—provoking fierce British opposition throughout the 1870s. Aseptic operating theatres eliminated those harsh chemical drawbacks through rapid late-Victorian technology: German surgeon Ernst von Bergmann introduced pressurised <strong>steam sterilisers (autoclaves, 1886)</strong> to boil instruments and dressings clean, American surgeon William Halsted introduced thin <strong>rubber gloves (1889)</strong>, and wooden blood-stained rooms were replaced by washable white-tiled theatres, sterilised gowns, caps, and gauze masks—making safe internal chest and abdominal surgery routine by 1900.</p>',
   },
   {
-    lessonId: 'lesson_3_2', qCode: 'Q4', type: 'aqa_factor_16', marks: 16, spag: 4, targetMins: 20,
+    lessonId: 'lesson_3_2', qCode: 'Q4', type: 'aqa_factors_16_spag', marks: 16, spag: 4, spag_marks: 4, targetMins: 25,
     questionText: 'Has Science and Technology been the main factor in understanding and treating disease in Britain since c1000? Explain your answer with reference to Science and Technology and other factors.',
     l1: 'Science and technology like microscopes, Germ Theory, DNA, and scanners helped doctors find out what caused disease and how to cure it. Individuals, war, and government were also very important.',
     l2: 'Science and Technology drove Britain’s biggest intellectual breakthroughs: microscopes enabled Pasteur’s 1861 Germ Theory and Koch’s microbe staining, chemical research built Ehrlich’s Salvarsan 606 (1909), and modern physics/computing delivered X-rays, DNA (1953), and CT/MRI scanners (1971). However, Science depended heavily on other factors: pioneering Individuals like Vesalius, Harvey, Jenner, Lister, and Fleming; War accelerating Paré’s surgery, WWI blood banks, and WWII penicillin mass production; and Government providing compulsory laws and funding through the 1853 Vaccination Act, 1875 Public Health Act, and 1948 NHS. Overall, Science and Technology was the primary engine of discovery, while Government and Individuals turned science into national survival.',
@@ -1420,7 +1470,7 @@ const EXTRA_BANK_ITEMS = [
     l4: '<p>The <strong>Liberal Social Reforms (1906–1911)</strong> and the <strong>1942 Beveridge Report</strong> were pivotal milestones that shifted Britain from nineteenth-century sanitary laws into a comprehensive twentieth-century Welfare State. In the short term, spurred by Charles Booth and Seebohm Rowntree’s scientific poverty surveys (proving 28–30% lived in poverty through low pay and sickness, not laziness) and the shock of 40% of Boer War volunteers failing army medicals, David Lloyd George and Winston Churchill dismantled Victorian Poor Law assumptions. Free School Meals (1906), School Medical Inspections (1907), 5-shilling Old Age Pensions (1908), and the <strong>1911 National Insurance Act</strong> ("ninepence for fourpence") gave millions of insured male wage-earners sick pay and a free panel doctor for the first time—even though excluding wives, children, and hospital operations left major gaps throughout the 1930s Depression.</p><p>In the longer term, the Second World War turned those partial reforms into a universal national demand. Wartime evacuation exposed slum rickets to middle-class hosts while rationing and the free Emergency Medical Service proved national planning worked. Selling over 600,000 copies, <strong>Sir William Beveridge’s December 1942 Report</strong> declared war on the <strong>Five Giants</strong>—Want, Disease, Ignorance, Squalor, and Idleness—proposing "cradle to the grave" welfare and a free health service for all. Inspiring Labour’s 1945 landslide, Beveridge’s blueprint led directly to Aneurin Bevan’s <strong>National Health Service (1948)</strong>, transforming healthcare permanently from charity into a universal right.</p>',
   },
   {
-    lessonId: 'lesson_4_4', qCode: 'Q4', type: 'aqa_factor_16', marks: 16, spag: 4, targetMins: 20,
+    lessonId: 'lesson_4_4', qCode: 'Q4', type: 'aqa_factors_16_spag', marks: 16, spag: 4, spag_marks: 4, targetMins: 25,
     questionText: 'Has Government been the main factor in improving public health in Britain since c1000? Explain your answer with reference to Government and other factors.',
     l1: 'Government passed the 1875 Public Health Act, the Liberal Reforms, the 1948 NHS, and the 2007 smoking ban. Individuals like Chadwick and Snow and Science like Germ Theory also helped.',
     l2: 'Government proved essential whenever national scale and compulsory enforcement were needed: while medieval ordinances (1388) and the voluntary 1848 Act failed without funding, Parliament’s £3m sewer grant (1858), compulsory 1875 Public Health Act, 1906–11 Liberal Reforms, 1948 NHS, and 2007 smoking ban transformed survival. Yet Government often acted slowly until forced by other factors: pioneering Individuals (Chadwick, Snow, Booth, Rowntree, Bevan), Science & Technology (Pasteur’s 1861 Germ Theory, Bazalgette’s Portland cement, Richard Doll’s 1950 cancer proof), War (Boer War, WWII evacuation & Beveridge), and Communication (Punch, newspapers). Overall, Government was the decisive factor in scaling public health nationwide, though only after Science and Individuals showed what to do.',
@@ -1443,6 +1493,9 @@ function buildMockExamBankJs() {
           type: item.type,
           marks: 8,
           targetMins: item.targetMins,
+          examiner_tip: item.qCode === 'Q2'
+            ? 'AQA Paper 2A Q2 (8m • 10 mins): Significance is not biography—evaluate short-term limits alongside long-term transformation across centuries.'
+            : 'AQA Paper 2A Q3 (8m • 10 mins): Compare BOTH periods side-by-side inside thematic paragraphs rather than writing two separate stories.',
           questionText: item.questionText,
           stimulus: [],
           sourceExtract: '',
@@ -1486,7 +1539,9 @@ function buildMockExamBankJs() {
           type: item.type,
           marks: 16,
           spag: 4,
+          spag_marks: 4,
           targetMins: item.targetMins,
+          examiner_tip: 'AQA Paper 2A Q4 (16+4 SPaG • 25 mins): Weigh the named factor against alternative factor(s) in depth across 2+ chronological eras, explain interactions, and skip long zero-mark introductions.',
           questionText: item.questionText,
           stimulus: [],
           sourceExtract: '',
@@ -1497,7 +1552,7 @@ function buildMockExamBankJs() {
               score: '4 / 16 (+1 SPaG)',
               level: 'Level 1 (Simple Factor Recall)',
               text: `<p>${item.l1}</p>`,
-              verdict: 'Level 1 (4/16) — Basic recall; compare the named factor against 2+ other AQA factors across 3+ eras.',
+              verdict: 'Level 1 (4/16) — Basic recall; compare the named factor against alternative AQA factors across 2+ eras.',
             },
             tier_10m: {
               title: '10/16 (+3 SPaG) Developed Essay',
@@ -1512,7 +1567,7 @@ function buildMockExamBankJs() {
               level: 'Level 4 Top (Sustained Factor Judgement)',
               badge: 'AQA 2A Benchmark',
               text: item.l4,
-              verdict: 'Level 4 (16+4 SPaG) — Named factor + 2+ other AQA factors across 3+ eras, causal links, sustained verdict (~460–560w).',
+              verdict: 'Level 4 (16+4 SPaG) — Named factor + alternative AQA factors across 2+ eras, causal links, sustained verdict (~460–560w).',
             },
           },
           pdfUrl: `/pdfs/${UNIT_ID}_mastery_pack_FULL.pdf`,

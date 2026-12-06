@@ -392,8 +392,8 @@
           }
         ],
         "watch_out": "Anchor c1100–1450 clearly and weigh both short-term limits and long-term impact for barber-surgeons",
-        "prose_hash": "4386bde53e",
-        "prose_fp": "dcfcd8cb",
+        "prose_hash": "6546e1cdc1",
+        "prose_fp": "a7a3669b",
         "question_hash": "ccde8b6cea"
       },
       {
@@ -490,8 +490,8 @@
           }
         ],
         "watch_out": "Anchor c1000–1500 clearly and weigh both short-term limits and long-term impact for apothecaries",
-        "prose_hash": "73afabc6ff",
-        "prose_fp": "1f486e94",
+        "prose_hash": "027083f026",
+        "prose_fp": "6041a8d6",
         "question_hash": "509426f877"
       }
     ],
@@ -944,11 +944,11 @@
         "passage": [
           {
             "hint": "Peasants Revolt of 1381",
-            "bullet": "Peasants Revolt of 1381 → Loss of 30–40% of Britain’s population shattering feudal control and prompting clean-up orders"
+            "bullet": "Peasants Revolt of 1381 → Loss of around 40% of Britain’s population shattering feudal control and prompting clean-up orders"
           },
           {
-            "hint": "30–40% population loss",
-            "bullet": "30–40% population loss → By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and"
+            "hint": "around 40% population loss",
+            "bullet": "around 40% population loss → By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and"
           },
           {
             "hint": "labour shortages",
@@ -984,8 +984,8 @@
           }
         ],
         "watch_out": "Anchor 1349–1381 clearly and weigh both short-term limits and long-term impact for Peasants Revolt of 1381",
-        "prose_hash": "395caafc5e",
-        "prose_fp": "aeaed478",
+        "prose_hash": "59bca84dc1",
+        "prose_fp": "e4739158",
         "question_hash": "b4241ff835"
       }
     ],

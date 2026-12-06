@@ -1429,7 +1429,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Potsdam Conference (1945). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact from Potsdam -> explain what this directly led to.",
-            "examiner_tip": "Develop ONE focused consequence deeply (either zone-by-zone German reparations splitting Germany economically OR deepened distrust over Stalin’s Communist regime in Poland) rather than listing several.",
+            "examiner_tip": "Develop ONE focused consequence deeply (either zone-by-zone German reparations splitting Germany economically OR deepened distrust over Stalin’s Communist regime in Poland) rather than listing several. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Potsdam Conference in July–August 1945 was a breakdown in superpower trust that led Stalin to tighten Communist control across Eastern Europe and divided Germany. After President Truman confronted Stalin over Poland following America’s atomic test and blocked heavy reparations from Western zones, Stalin accelerated one-party Soviet satellite takeovers across his buffer zone (1945–48), sparking the 1946 Long and Novikov Telegrams.",
             "model_tiers": {
               "tier_1m": {
@@ -1490,7 +1490,7 @@ export default {
               "the development of the atomic bomb (1945)"
             ],
             "prompt": "Write 3 chronological paragraphs (Beginning: Tehran Nov 1943 -> Developments: Yalta Feb 1945 [own knowledge] -> Outcome: Potsdam & the atomic bomb July–Aug 1945) linked by explicit causal connectives.",
-            "examiner_tip": "Edexcel caps responses at 4/8 if you rely only on the two stimulus points. Deploy Yalta (February 1945 — four zones, $20bn reparations, Declaration on Liberated Europe, Lublin vs London Poles) as your bridging own knowledge.",
+            "examiner_tip": "2025+ Mark-Scheme Rule: develop at least THREE aspects of content using own knowledge beyond the two stimulus bullets to access Level 3 (6–8/8). Deploy Yalta (February 1945 — four zones, $20bn reparations, Declaration on Liberated Europe, Lublin vs London Poles) as your bridging own knowledge. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, at the Tehran Conference in November 1943, the shared imperative of defeating Hitler drove Roosevelt, Churchill, and Stalin toward wartime compromise. Britain and the USA promised to launch a Second Front in Nazi-occupied France by May 1944 rather than invading via the Balkans; in return, Stalin pledged to fight Japan once Germany surrendered and backed a post-war United Nations, while securing Western acceptance of Soviet gains in eastern Poland.<br><br>This pragmatic unity carried into the Yalta Conference in February 1945, when Nazi defeat was imminent and Red Army forces occupied Poland. The Big Three agreed to divide Germany and Berlin into four occupation zones, set reparations provisionally at $20 billion, and sign the Declaration on Liberated Europe promising free elections, yet sharp tension surfaced as Stalin backed the Communist Lublin Poles against the democratic London Poles.<br><br>Consequently, once Hitler fell and anti-communist Harry S. Truman replaced Roosevelt, cooperation unravelled at Potsdam in July 1945. Emboldened by the 16 July New Mexico atomic test—followed by the Hiroshima and Nagasaki bombings in August—Truman no longer needed Soviet help against Japan and challenged Stalin over Poland and reparations, driving Stalin to tighten his Eastern European buffer zone.",
             "model_tiers": {
               "tier_2m": {
@@ -1503,9 +1503,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "At the Tehran Conference in November 1943, Britain and the USA promised Stalin they would open a Second Front in France by May 1944, while Stalin promised to join the war against Japan after Germany surrendered and support the United Nations.<br><br>On 16 July 1945, the USA tested the first atomic bomb in New Mexico and Truman told Stalin about the new weapon at Potsdam before dropping atomic bombs on Hiroshima and Nagasaki in August 1945, making Stalin suspicious of the West.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Yalta’s February 1945 agreements on four zones, the Declaration on Liberated Europe, and Lublin vs London Poles), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -1517,7 +1517,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, at the Tehran Conference in November 1943, wartime necessity drove the Big Three to...",
@@ -1555,7 +1555,7 @@ export default {
             "workbook_badge": "Extra Exam Practice • Official Spec Target",
             "question": "3. Explain the importance of the development of the atomic bomb (1945) for US-Soviet relations in the years 1945–49. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY the atomic bomb mattered for US-Soviet relations: (1) Diplomatic confrontation at Potsdam & Eastern Europe, and (2) Igniting the nuclear arms race to August 1949.",
-            "examiner_tip": "Avoid merely describing Hiroshima—explicitly link every piece of factual detail to how it changed US-Soviet trust and rivalry between 1945 and 1949.",
+            "examiner_tip": "Avoid merely describing Hiroshima—explicitly link every piece of factual detail to how it changed US-Soviet trust and rivalry between 1945 and 1949. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the development of the atomic bomb in July 1945 was important for US-Soviet relations because it ended wartime military interdependence and hardened confrontation at Potsdam. Once American scientists tested the bomb in New Mexico on 16 July 1945 and August strikes on Hiroshima and Nagasaki forced Japan’s surrender without Red Army help, President Truman felt confident challenging Stalin over Polish elections and German reparations. However, Stalin viewed this secrecy and nuclear monopoly as atomic intimidation aimed at Moscow, driving him to tighten Soviet control across his Eastern European buffer zone and poisoning US-Soviet relations at the birth of the Cold War.<br><br>Second, the development of the atomic bomb was also important for US-Soviet relations in the years 1945–49 because it ignited a permanent superpower nuclear arms race. Determined never to remain vulnerable to American nuclear pressure—and already briefed by spies inside the Manhattan Project—Stalin ordered Lavrentiy Beria to accelerate a rival crash weapons programme. When Soviet physicists tested their own atomic bomb in August 1949, America’s four-year monopoly ended and mutual suspicion locked US-Soviet relations between 1945 and 1949 into enduring nuclear rivalry.",
             "model_tiers": {
               "tier_2m": {
@@ -1718,6 +1718,10 @@ export default {
           {
             "misconception": "Writing that the Berlin Wall was built in 1945 when Germany and Berlin were divided into four occupation zones.",
             "correction": "GCSE Exam Tip: In 1945 Germany and Berlin (100 miles inside the Soviet zone) were divided into four administrative occupation zones (US, British, French, Soviet), with citizens still able to cross between sectors; the concrete Berlin Wall was not built until August 1961."
+          },
+          {
+            "misconception": "Confusing US Presidents and Soviet Premiers across eras (e.g. placing JFK in 1948 or Stalin in 1961).",
+            "correction": "Memorise exact Cold War pairings: 1945–53 Truman & Stalin; 1953–61 Eisenhower & Khrushchev; 1961–63 JFK & Khrushchev; 1964–82 Brezhnev (with LBJ/Nixon/Carter/Reagan); 1985–91 Gorbachev & Reagan/Bush."
           }
         ],
         "send_adaptation": "Display the Capitalism vs Communism and Yalta Faultline Concept Diagrams alongside the Visual Story Sheet while playing Studio Audio. Have learners complete the Workbook Verso 5-Stage Chronological Spine to contrast 'Agreements' (Tehran & Yalta) against 'Disagreements' (Poland, Reparations, A-Bomb at Potsdam).",
@@ -2980,7 +2984,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Truman Doctrine (1947). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, figure ($400m), or country -> explain what this directly led to.",
-            "examiner_tip": "Do not confuse the Truman Doctrine ($400m political/military aid for Greece and Turkey in March 1947) with the Marshall Plan ($13bn+ Western European economic recovery).",
+            "examiner_tip": "Do not confuse the Truman Doctrine ($400m political/military aid for Greece and Turkey in March 1947) with the Marshall Plan ($13bn+ Western European economic recovery). Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Truman Doctrine in March 1947 was Joseph Stalin’s decision to tighten ideological control across European communism through Cominform. Viewing Truman’s $400 million containment aid to Greece and Turkey as aggressive American encirclement, Stalin established Cominform in September 1947 to direct satellite Communist parties from Moscow and block them from accepting Western influence.",
             "model_tiers": {
               "tier_1m": {
@@ -3042,7 +3046,7 @@ export default {
               "Comecon (1949)"
             ],
             "prompt": "Write 3 chronological paragraphs: (1) 1946 Long & Novikov Telegrams + Iron Curtain -> (2) 1947–48 Satellite States, Truman Doctrine & Marshall Plan [own knowledge] -> (3) Stalin’s counter-bloc via Cominform (1947) & Comecon (1949).",
-            "examiner_tip": "Bridge the gap between 1946 and 1949 using own knowledge of the Truman Doctrine ($400m), the Marshall Plan ($13bn+), the February 1948 Czechoslovak coup, and Cominform (September 1947).",
+            "examiner_tip": "Bridge the gap between 1946 and 1949 using own knowledge of the Truman Doctrine ($400m), the Marshall Plan ($13bn+), the February 1948 Czechoslovak coup, and Cominform (September 1947). 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, superpower suspicion hardened into open hostility during 1946 through rival diplomatic dispatches. In February 1946, US diplomat George F. Kennan’s Long Telegram warned Washington that Soviet insecurity drove expansionism requiring firm containment, followed by Churchill’s March \"Iron Curtain\" speech; in response, Soviet Ambassador Nikolai Novikov’s September 1946 telegram accused the USA of using overseas bases and atomic power to seek \"world supremacy\".<br><br>This mutual distrust escalated into rival political and economic containment in 1947–48 as Stalin used \"salami tactics\" to establish Eastern European satellite states. When bankrupt Britain withdrew aid during the Greek Civil War, Truman proclaimed the March 1947 Truman Doctrine ($400 million for Greece and Turkey), followed by George Marshall’s $13 billion Marshall Plan—approved swiftly by Congress after the February 1948 Communist coup in Czechoslovakia.<br><br>Consequently, condemning Marshall Aid as \"dollar imperialism\" designed to pry his buffer zone away, Stalin forbade Poland and Czechoslovakia from participating. To seal his counter-bloc, Stalin created Cominform in September 1947 to enforce Moscow’s ideological control—expelling Tito’s Yugoslavia—and launched Comecon in January 1949 to integrate Eastern Bloc trade around Soviet priorities, dividing Europe into two rival camps.",
             "model_tiers": {
               "tier_2m": {
@@ -3055,9 +3059,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In February 1946, George Kennan sent the Long Telegram warning Washington that the USSR wanted to weaken capitalist powers, and in September 1946 Soviet Ambassador Nikolai Novikov sent a telegram warning Stalin that the USA sought world supremacy through military bases and atomic weapons.<br><br>In January 1949, Moscow established Comecon—the Council for Mutual Economic Assistance—to coordinate industry and state-directed trade across Eastern European satellite states in line with Soviet economic priorities.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (the 1947 Truman Doctrine, Marshall Plan, February 1948 Czechoslovak coup, and Cominform), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -3069,7 +3073,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, superpower suspicion hardened in 1946 when Kennan’s Long Telegram and the Novikov Telegram...",
@@ -3106,7 +3110,7 @@ export default {
             "inWorkbook": true,
             "question": "3. Explain the importance of the Marshall Plan (1947) for US-Soviet relations. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY the Marshall Plan mattered for US-Soviet relations: (1) Stabilising Western Europe as a pro-US bloc, and (2) Provoking Stalin’s counter-institutions (Cominform & Comecon).",
-            "examiner_tip": "Weigh both halves of the superpower relationship: how Marshall Aid strengthened US containment in the West AND why Stalin retaliated by sealing off the East.",
+            "examiner_tip": "Weigh both halves of the superpower relationship: how Marshall Aid strengthened US containment in the West AND why Stalin retaliated by sealing off the East. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the Marshall Plan was important for US-Soviet relations because it economically stabilised Western Europe into a prosperous pro-American bloc and halted communism’s westward appeal. Approved rapidly after the February 1948 Czechoslovak coup, Secretary of State George Marshall’s programme channelled over $13 billion in food, fuel, machinery, and loans across 16 Western European nations by 1952. Eliminating post-war hunger and unemployment undercut Communist parties in France and Italy while requiring recipients to trade freely with the United States, cementing American economic leadership and deepening ideological division in US-Soviet relations.<br><br>Second, the Marshall Plan was also important for US-Soviet relations because it provoked Joseph Stalin into sealing Eastern Europe inside a rival political and economic bloc. Viewing open financial records and American loans as \"dollar imperialism\" designed to pry satellite states out of Moscow’s buffer zone, Stalin forbade Poland and Czechoslovakia from attending the Paris talks. In direct retaliation, he founded Cominform in September 1947—expelling Tito’s Yugoslavia in 1948—and Comecon in January 1949, cutting East–West trade and locking Europe into two rival camps. Consequently, the Marshall Plan hardened US-Soviet relations by splitting Europe into mutually hostile economic and political spheres.",
             "model_tiers": {
               "tier_2m": {
@@ -4518,7 +4522,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Berlin Crisis of 1948–49. [4 marks]",
             "prompt": "State one clear consequence (either the creation of FRG & GDR OR the founding of NATO) -> support with precise 1949 dates/names -> explain the impact.",
-            "examiner_tip": "Keep the 1948–49 Berlin Blockade and Airlift strictly separate from the 1961 Berlin Wall—mentioning the Wall here scores zero marks.",
+            "examiner_tip": "Keep the 1948–49 Berlin Blockade and Airlift strictly separate from the 1961 Berlin Wall—mentioning the Wall here scores zero marks. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Berlin Crisis of 1948–49 was the permanent division of Germany into two rival states. Because Stalin’s blockade destroyed any remaining prospect of four-power reunification, the Western Allies merged Trizonia into the democratic Federal Republic of Germany (FRG) in May 1949, prompting Stalin to turn the Soviet zone into the Communist German Democratic Republic (GDR) in October 1949.",
             "model_tiers": {
               "tier_1m": {
@@ -4579,7 +4583,7 @@ export default {
               "the Berlin airlift (1948–49)"
             ],
             "prompt": "Write 3 chronological paragraphs: (1) Four zones + Bizonia/Trizonia & June 1948 Deutschmark triggering Stalin’s blockade -> (2) Operation Vittles/Plainfare airlift -> (3) 12 May 1949 lifting, NATO & FRG/GDR [own knowledge].",
-            "examiner_tip": "To move past the 4/8 stimulus cap, explain BOTH the June 1948 Deutschmark trigger in Trizonia AND the 1949 outcomes (Stalin lifting the blockade on 12 May 1949, NATO, and FRG/GDR).",
+            "examiner_tip": "To move past the three-aspects Level 3 requirement, explain BOTH the June 1948 Deutschmark trigger in Trizonia AND the 1949 outcomes (Stalin lifting the blockade on 12 May 1949, NATO, and FRG/GDR). 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the Yalta and Potsdam agreements divided both Germany and Berlin—lying 100 miles inside the Soviet zone—into four occupation zones. While Stalin stripped eastern reparations, Britain, the USA, and France merged their zones into Bizonia (1947) and Trizonia (1948) and introduced a new currency, the Deutschmark, in June 1948; fearing a prosperous capitalist West Germany, Stalin severed all road, rail, and canal links into West Berlin on 24 June 1948.<br><br>Refusing either to abandon 2.1 million West Berliners or risk World War Three by forcing armed convoys across East German roads, President Truman and Britain launched the Berlin Airlift (Operation Vittles and Operation Plainfare) on 26 June 1948. Flying down three agreed 20-mile air corridors—which Stalin dared not shoot down—Allied crews completed over 275,000 flights into Tempelhof, Gatow, and Tegel, delivering up to 8,000–13,000 tons of coal and food daily.<br><br>Consequently, realising his blockade had failed and alienated world opinion, Stalin reopened land routes on 12 May 1949. Far from expelling the Allies, the crisis spurred twelve Western nations to form NATO in April 1949 and destroyed four-power reunification, splitting Germany into West Germany (FRG) in May 1949 and East Germany (GDR) in October 1949.",
             "model_tiers": {
               "tier_2m": {
@@ -4592,9 +4596,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "Under post-war agreements, Berlin was divided into British, French, American, and Soviet occupation zones even though the city lay 100 miles inside the Soviet zone of eastern Germany, leaving Western land routes vulnerable when Stalin closed road, rail, and canal links in June 1948.<br><br>Between June 1948 and May 1949, US and British aircraft carried out the Berlin Airlift along three 20-mile air corridors, flying over 275,000 missions into Tempelhof, Gatow, and Tegel to supply coal and food to 2.1 million West Berliners.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Bizonia/Trizonia, the June 1948 Deutschmark trigger, NATO, and the creation of FRG and GDR in 1949), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -4606,7 +4610,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, although post-war agreements divided Berlin into four zones inside the Soviet zone, tensions boiled over in June 1948 when...",
@@ -4644,7 +4648,7 @@ export default {
             "workbook_badge": "Extra Exam Practice • Official Spec Target",
             "question": "3. Explain the importance of the formation of NATO (1949) for the development of the Cold War. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY NATO mattered for the Cold War: (1) Article 5 collective security committing US forces to Europe in peacetime, and (2) FRG joining NATO in 1955 provoking the Warsaw Pact.",
-            "examiner_tip": "Trace the full military chain from April 1949 (Article 5 & US bombers in Europe) to May 1955 (West Germany joining NATO -> Khrushchev forming the Warsaw Pact).",
+            "examiner_tip": "Trace the full military chain from April 1949 (Article 5 & US bombers in Europe) to May 1955 (West Germany joining NATO -> Khrushchev forming the Warsaw Pact). Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the formation of NATO on 4 April 1949 was important for the development of the Cold War because it bound the United States into its first peacetime European military alliance. Shocked by the 1948 Czechoslovak coup and Stalin’s Berlin Blockade, twelve Western nations agreed under Article 5 collective security that an armed attack against one member would be treated as an attack against all. Stationing American troops and strategic bombers permanently on European soil deterred any Red Army advance westward while convincing Moscow that Washington was encircling the USSR militarily. Therefore, NATO transformed the development of the Cold War by turning political rivalry into a permanent American military commitment in Europe.<br><br>Second, the formation of NATO was also important for the development of the Cold War because its later expansion directly provoked the rival Warsaw Pact and hardened two armed blocs. When NATO admitted a rearmed West Germany (FRG) in May 1955—alongside escalating US and Soviet hydrogen bomb tests—Soviet leader Nikita Khrushchev responded within days on 14 May 1955 by establishing the Warsaw Pact, placing seven Eastern European satellite states under unified Soviet military command and dividing Europe into opposing nuclear-backed alliances. Thus, NATO proved decisive for the development of the Cold War by triggering the rival Warsaw Pact and formalising two armed blocs.",
             "model_tiers": {
               "tier_2m": {
@@ -5904,7 +5908,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Soviet invasion of Hungary in 1956. [4 marks]",
             "prompt": "State one clear consequence -> support with specific November 1956 facts (1,000+ tanks, ~2,500 killed, Kádár, or Nagy’s 1958 execution) -> explain what this directly led to.",
-            "examiner_tip": "Focus tightly on what happened AFTER Soviet tanks entered Budapest on 4 November 1956—either tightening Warsaw Pact control under Kádár or exposing Western military non-intervention.",
+            "examiner_tip": "Focus tightly on what happened AFTER Soviet tanks entered Budapest on 4 November 1956—either tightening Warsaw Pact control under Kádár or exposing Western military non-intervention. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Soviet invasion of Hungary in November 1956 was the ruthless tightening of Soviet control across the Warsaw Pact. After over 1,000 tanks crushed Budapest, Khrushchev installed loyalist János Kádár, arrested 35,000 activists, and hanged Imre Nagy in June 1958, deterring any other Eastern European satellite state from attempting to leave the Soviet bloc.",
             "model_tiers": {
               "tier_1m": {
@@ -5966,7 +5970,7 @@ export default {
               "the Soviet invasion of Hungary (November 1956)"
             ],
             "prompt": "Write 3 chronological paragraphs: (1) Rákosi’s ÁVH terror + Khrushchev’s Secret Speech sparking 23 Oct protests -> (2) Imre Nagy’s reforms & 1 Nov withdrawal from the Warsaw Pact [own knowledge] -> (3) 4 Nov Operation Whirlwind tank invasion & Kádár’s repression.",
-            "examiner_tip": "Your middle paragraph MUST supply own knowledge of Imre Nagy’s 1 November 1956 withdrawal from the Warsaw Pact—that is the exact causal hinge explaining why Khrushchev invaded on 4 November.",
+            "examiner_tip": "Your middle paragraph MUST supply own knowledge of Imre Nagy’s 1 November 1956 withdrawal from the Warsaw Pact—that is the exact causal hinge explaining why Khrushchev invaded on 4 November. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, years of ÁVH secret-police terror and falling living standards under Stalinist dictator Mátyás Rákosi left Hungary primed for revolt when Nikita Khrushchev’s February 1956 \"Secret Speech\" promised de-Stalinisation. Encouraged by June protests in Poland, Budapest students marched on 23 October 1956 toppling Stalin’s bronze statue and demanding free elections, press freedom, and Soviet troop withdrawal.<br><br>Hoping to calm the street fighting peacefully, Khrushchev appointed reformist Communist Imre Nagy as Prime Minister on 24 October 1956 and pulled tanks out of Budapest. However, Nagy rapidly pushed beyond Moscow’s limits: after dissolving the ÁVH and inviting non-communist parties into a coalition promising free elections, he announced on 1 November 1956 that Hungary would leave the Warsaw Pact and become a neutral state.<br><br>Consequently, fearing Hungary’s exit would shatter the Eastern Bloc buffer zone across Poland and Czechoslovakia, Khrushchev launched Operation Whirlwind at dawn on 4 November 1956 with over 1,000 Soviet tanks. With Eisenhower unwilling to risk hydrogen-bomb war during the Suez Crisis, around 2,500 Hungarians died, 200,000 fled to Austria, and loyalist János Kádár restored strict Warsaw Pact rule before Nagy was hanged in 1958.",
             "model_tiers": {
               "tier_2m": {
@@ -5979,9 +5983,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "On 23 October 1956, mass student demonstrations erupted in Budapest demanding press freedom, free elections, and the removal of Soviet troops, toppling a giant bronze statue of Stalin in the capital.<br><br>At dawn on 4 November 1956, Soviet leader Nikita Khrushchev launched Operation Whirlwind, sending over 1,000 Soviet tanks into Budapest and killing around 2,500 Hungarians while 200,000 refugees fled into Austria.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Rákosi’s ÁVH terror, Khrushchev’s Secret Speech, Imre Nagy’s appointment, and Nagy’s 1 November 1956 withdrawal from the Warsaw Pact), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -5993,7 +5997,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, after years of ÁVH terror under Rákosi and Khrushchev’s February 1956 Secret Speech, protests erupted on 23 October 1956 when...",
@@ -6030,7 +6034,7 @@ export default {
             "inWorkbook": true,
             "question": "3. Explain the importance of the Hungarian Uprising (1956) for US-Soviet relations. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY Hungary 1956 mattered for US-Soviet relations: (1) Exposing the limits of US rollback/intervention and emboldening Khrushchev, and (2) Shattering peaceful coexistence and souring East–West trust.",
-            "examiner_tip": "Immediate 1956 focus: keep every sentence anchored to US-Soviet relations (Eisenhower’s H-bomb restraint, Suez distraction, Khrushchev’s confidence, and collapse of the post-Stalin thaw). Spaced-Retrieval Tip: once you study KT 2.1 (Berlin 1958–61), you can also link Khrushchev’s 1956 confidence forward to his 1958 Berlin Ultimatum.",
+            "examiner_tip": "Immediate 1956 focus: keep every sentence anchored to US-Soviet relations (Eisenhower’s H-bomb restraint, Suez distraction, Khrushchev’s confidence, and collapse of the post-Stalin thaw). Spaced-Retrieval Tip: once you study KT 2.1 (Berlin 1958–61), you can also link Khrushchev’s 1956 confidence forward to his 1958 Berlin Ultimatum. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the Hungarian Uprising in 1956 was important for US-Soviet relations because it exposed the practical limits of American containment inside Eastern Europe and emboldened Nikita Khrushchev. Although US-funded Radio Free Europe broadcasts and John Foster Dulles had spoken of \"rolling back\" communism, President Eisenhower refused to send troops to save Imre Nagy because intervening inside an existing Warsaw Pact state risked thermonuclear hydrogen-bomb war—especially while Britain and France distracted NATO in the Suez Crisis. Seeing Washington restrict itself to UN condemnation and $20 million in relief convinced Khrushchev that the West dared not challenge Soviet control militarily. Therefore, the Hungarian Uprising reshaped US-Soviet relations by proving Washington would not intervene militarily inside the Soviet sphere, emboldening Moscow.<br><br>Second, the Hungarian Uprising was also important for US-Soviet relations because its brutal suppression shattered the mid-1950s thaw and deepened Cold War hostility. Watching over 1,000 Soviet tanks kill around 2,500 Hungarians, drive 200,000 refugees into Austria, and install János Kádár exposed Khrushchev’s \"peaceful coexistence\" slogan as hollow. Western outrage—including 1956 Melbourne Olympics boycotts and mass resignations from Western Communist parties—poisoned diplomatic trust in US-Soviet relations and set up a sharper superpower confrontation over Berlin in 1958.",
             "model_tiers": {
               "tier_2m": {
@@ -7507,7 +7511,7 @@ export default {
             "marks": 4,
             "question": "1(a). Explain one consequence of the summit meetings of 1959–61. [4 marks]",
             "prompt": "State one clear consequence -> support with specific summit detail (Paris/U-2 May 1960 OR Vienna June 1961) -> explain what this directly led to over Berlin.",
-            "examiner_tip": "Focus on ONE summit outcome in depth—either the collapse of diplomacy at Paris (May 1960) or Kennedy’s military build-up and the construction of the Berlin Wall after Vienna (June–August 1961).",
+            "examiner_tip": "Focus on ONE summit outcome in depth—either the collapse of diplomacy at Paris (May 1960) or Kennedy’s military build-up and the construction of the Berlin Wall after Vienna (June–August 1961). Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the summit meetings of 1959–61 was the final breakdown of negotiations over Berlin that led directly to the construction of the Berlin Wall. When Khrushchev reissued his six-month ultimatum at the June 1961 Vienna Summit and President Kennedy responded by adding $3.2 billion to US defence spending, Khrushchev abandoned diplomacy and sealed East Berlin’s border on 13 August 1961.",
             "model_tiers": {
               "tier_1m": {
@@ -7568,7 +7572,7 @@ export default {
               "the construction of the Berlin Wall (1961)"
             ],
             "prompt": "Write 3 causally linked chronological paragraphs: (1) East German refugee \"brain drain\" triggering Khrushchev’s November 1958 ultimatum -> (2) 1959–61 summits (Camp David, Paris/U-2, Vienna & JFK’s $3.2bn build-up) [own knowledge] -> (3) Overnight border closure on 13 August 1961 & Checkpoint Charlie.",
-            "examiner_tip": "Edexcel caps answers at 4/8 if you only describe the 1958 ultimatum and the 1961 Wall! Bridge the gap with own knowledge on the 2.7m–3m refugee \"brain drain\", the May 1960 Paris/U-2 collapse, and the June 1961 Vienna Summit.",
+            "examiner_tip": "Edexcel caps answers at 4/8 if you only describe the 1958 ultimatum and the 1961 Wall! Bridge the gap with own knowledge on the 2.7m–3m refugee \"brain drain\", the May 1960 Paris/U-2 collapse, and the June 1961 Vienna Summit. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Between 1949 and 1958, nearly three million East Germans—including vital doctors, engineers, and teachers—fled low wages and Stasi repression under Walter Ulbricht through West Berlin’s open border. Determined to halt this crippling \"brain drain\", Nikita Khrushchev issued his Berlin ultimatum on 27 November 1958, demanding Western troops leave West Berlin within six months.<br><br>Because neither superpower risked nuclear war, the ultimatum triggered a series of summit meetings between 1959 and 1961. Although Khrushchev withdrew his deadline after meeting Eisenhower at Camp David (September 1959), Soviet downing of Gary Powers’s U-2 spy plane wrecked the May 1960 Paris Summit. At the June 1961 Vienna Summit, Khrushchev renewed his six-month ultimatum to test young President John F. Kennedy; however, Kennedy refused to yield, calling up 250,000 reservists and adding $3.2 billion to US defence spending, which sparked a surge of over 30,000 East German refugees in July 1961 alone.<br><br>Realising Kennedy would fight to defend West Berlin—yet would not invade East Berlin—Khrushchev backed Ulbricht’s request to seal the border. Before dawn on 13 August 1961, East German troops erected barbed wire and then a 3.6-metre concrete Berlin Wall, halting the refugee exodus and ending the ultimatum crisis despite October’s tense Checkpoint Charlie tank standoff.",
             "model_tiers": {
               "tier_2m": {
@@ -7581,9 +7585,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In November 1958, Nikita Khrushchev issued his Berlin ultimatum demanding that Western forces withdraw from West Berlin within six months and turn it into a demilitarised \"free city\".<br><br>Over the next three years no agreement was reached, and on 13 August 1961 East German troops put up barbed wire around West Berlin before building a concrete Berlin Wall guarded by watchtowers.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (such as the 2.7m–3m skilled brain drain, the 1960 Paris U-2 walkout, or Kennedy’s post-Vienna $3.2bn defence increase), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -7595,7 +7599,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, the crisis over Berlin began in November 1958 because East Germany’s refugee \"brain drain\"...",
@@ -7631,7 +7635,7 @@ export default {
             "marks": 8,
             "question": "3. Explain the importance of the construction of the Berlin Wall (1961) for US-Soviet relations. [8 marks]",
             "prompt": "Write two distinct analytical paragraphs: (1) How sealing the border reduced the immediate danger of nuclear war over Berlin (ending the 1958 ultimatum), and (2) How the Wall reshaped propaganda rivalry (Kennedy’s June 1963 \"Ich bin ein Berliner\" visit).",
-            "examiner_tip": "Capture the Cold War paradox: the Wall stabilised superpower military tensions over Berlin while handing the USA a major ideological propaganda victory.",
+            "examiner_tip": "Capture the Cold War paradox: the Wall stabilised superpower military tensions over Berlin while handing the USA a major ideological propaganda victory. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the construction of the Berlin Wall from 13 August 1961 was important for US-Soviet relations because it paradoxically reduced the immediate risk of nuclear war over Germany. By physically halting the exodus of nearly three million East German refugees, the Wall stabilised Walter Ulbricht’s GDR economy and allowed Nikita Khrushchev quietly to drop his 1958 ultimatum demanding Western withdrawal from West Berlin. Even after the tense 18-hour tank standoff at Checkpoint Charlie in October 1961 ended peacefully, President Kennedy privately concluded that \"a wall is a hell of a lot better than a war\" because Allied garrison rights in West Berlin remained intact. Consequently, building the Berlin Wall paradoxically stabilised US-Soviet relations over Berlin by removing the immediate flashpoint for superpower war.<br><br>Second, the Wall was important because it handed the United States a powerful propaganda weapon in the global ideological struggle while cementing Europe’s division until 1989. Because Communist authorities shot citizens attempting to flee—such as 18-year-old Peter Fechter in August 1962—the concrete barrier proved worldwide that communism had to imprison its own people. Visiting West Berlin in June 1963, Kennedy proclaimed \"Ich bin ein Berliner\" before 120,000 citizens, turning the Wall into an enduring symbol of Western freedom versus Soviet repression. As a result, the Wall also entrenched long-term ideological hostility in US-Soviet relations as a lasting symbol of Cold War division.",
             "model_tiers": {
               "tier_2m": {
@@ -9113,7 +9117,7 @@ export default {
             "marks": 4,
             "question": "1(a). Explain one consequence of the Bay of Pigs incident (1961). [4 marks]",
             "prompt": "State one clear consequence -> support with specific April 1961 detail (1,400 Brigade 2506 exiles / Kennedy / Castro) -> explain how it led to Soviet nuclear missiles in Cuba.",
-            "examiner_tip": "Either focus on Castro openly declaring Cuba Communist and requesting Soviet military protection OR Kennedy’s public humiliation emboldening Khrushchev.",
+            "examiner_tip": "Either focus on Castro openly declaring Cuba Communist and requesting Soviet military protection OR Kennedy’s public humiliation emboldening Khrushchev. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the failed Bay of Pigs incident in April 1961 was that Fidel Castro moved Cuba openly into the Soviet military camp for protection against a future US invasion. Following the defeat of 1,400 CIA-backed Brigade 2506 exiles, Castro declared himself a Marxist-Leninist and agreed in 1962 to let Khrushchev secretly station medium-range Soviet nuclear missiles on Cuban soil.",
             "model_tiers": {
               "tier_1m": {
@@ -9174,7 +9178,7 @@ export default {
               "the Cuban Missile Crisis (1962)"
             ],
             "prompt": "Write 3 chronological paragraphs: (1) January 1959 Cuban Revolution, US sugar embargo & refusal to recognise Castro -> (2) Soviet trade ties & April 1961 Bay of Pigs pushing Cuba to accept Soviet missiles [own knowledge] -> (3) October 1962 U-2 discovery, Kennedy’s naval quarantine, and 28 October withdrawal deal.",
-            "examiner_tip": "Include the April 1961 Bay of Pigs incident, the 22 October 1962 US naval quarantine, and the secret US pledge over Jupiter missiles in Turkey as your high-scoring own knowledge!",
+            "examiner_tip": "Include the April 1961 Bay of Pigs incident, the 22 October 1962 US naval quarantine, and the secret US pledge over Jupiter missiles in Turkey as your high-scoring own knowledge! 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Following Fidel Castro’s overthrow of US-backed dictator Batista in the January 1959 Cuban Revolution, Castro nationalised American-owned land and sugar refineries. Refusing to recognise a hostile regime 90 miles from Florida, President Eisenhower banned Cuban sugar imports and severed diplomatic ties in January 1961—driving Castro to sign oil, sugar, and arms agreements with Nikita Khrushchev’s Soviet Union.<br><br>This superpower alignment deepened dramatically after April 1961, when 1,400 CIA-trained Cuban exiles (Brigade 2506) failed to topple Castro at the Bay of Pigs. Convinced Washington would launch a full-scale invasion, Castro declared Cuba Communist and requested Soviet protection, prompting Khrushchev in 1962 to ship medium-range nuclear missiles to Cuba to defend Castro and counter US Jupiter missiles in Turkey.<br><br>When an American U-2 spy plane photographed the missile sites on 14 October 1962—triggering the Thirteen Days of the Cuban Missile Crisis—President Kennedy convened ExComm and imposed a 500-mile naval quarantine on 22 October. After Soviet ships turned back on 24 October and Robert Kennedy held urgent back-channel talks, Khrushchev agreed on 28 October 1962 to dismantle the Cuban missiles in return for a public US non-invasion pledge and a secret promise to remove US missiles from Turkey.",
             "model_tiers": {
               "tier_2m": {
@@ -9187,9 +9191,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In January 1959 Fidel Castro overthrew Batista in the Cuban Revolution and nationalised US-owned sugar businesses. The USA refused to recognise his government, cut off Cuban sugar imports, and broke diplomatic ties.<br><br>In October 1962 the Soviet Union placed nuclear missiles in Cuba during the Cuban Missile Crisis, bringing the superpowers close to nuclear war before Khrushchev agreed on 28 October to remove the missiles.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without bridging own knowledge (the April 1961 Bay of Pigs invasion, U-2 photographs on 14 October, Kennedy’s naval quarantine, and the secret Turkey deal), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -9201,7 +9205,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, superpower rivalry over Cuba began after the January 1959 Cuban Revolution when...",
@@ -9237,7 +9241,7 @@ export default {
             "marks": 8,
             "question": "3. Explain the importance of the Cuban Missile Crisis (1962) for US-Soviet relations. [8 marks]",
             "prompt": "Write two distinct analytical paragraphs: (1) Immediate crisis communication & nuclear test limits in 1963 (the \"hotline\" and Limited Test Ban Treaty), and (2) Longer-term arms-control treaties & strategic parity (Outer Space Treaty 1967, Nuclear Non-Proliferation Treaty 1968, Khrushchev’s 1964 removal).",
-            "examiner_tip": "Show how standing on the brink of nuclear annihilation in October 1962 frightened both Washington and Moscow into direct communication and formal arms-control treaties between 1963 and 1968.",
+            "examiner_tip": "Show how standing on the brink of nuclear annihilation in October 1962 frightened both Washington and Moscow into direct communication and formal arms-control treaties between 1963 and 1968. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, the Cuban Missile Crisis of October 1962 was vitally important for US-Soviet relations because standing on the brink of thermonuclear war shocked both superpowers into establishing direct crisis communication and curbing atmospheric testing. Realising how slow diplomatic messages during the Thirteen Days had nearly caused catastrophe, Washington and Moscow installed the direct White House–Kremlin teleprinter \"hotline\" in June 1963 to prevent future miscalculation, followed in August 1963 by the Limited Test Ban Treaty banning nuclear tests in the atmosphere, outer space, and underwater. Therefore, the Cuban Missile Crisis marked a crucial turning point in US-Soviet relations by compelling both superpowers to create safeguards against accidental nuclear war.<br><br>Second, the crisis ushered in a more stable era of negotiated arms control and Mutually Assured Destruction (MAD) across the mid-1960s, even as Moscow strove for nuclear parity. Determined to prevent runaway nuclear expansion, the superpowers signed the Outer Space Treaty (1967), outlawing nuclear weapons in orbit, and the Nuclear Non-Proliferation Treaty (1968), halting the spread of nuclear arms to new states—while perceived humiliation over withdrawing from Cuba contributed to the Soviet Politburo ousting Khrushchev in 1964. Consequently, the crisis steered US-Soviet relations towards more regulated strategic competition grounded in negotiated arms control.",
             "model_tiers": {
               "tier_2m": {
@@ -10660,7 +10664,7 @@ export default {
             "marks": 4,
             "question": "1(a). Explain one consequence of the Prague Spring (1968). [4 marks]",
             "prompt": "State one clear consequence -> support with specific Spring/Summer 1968 detail (ending censorship / \"Two Thousand Words\" / July Warsaw Letter) -> explain the direct result.",
-            "examiner_tip": "Focus either on intense alarm among Warsaw Pact hardliners culminating in the July 1968 Warsaw Letter OR the surge of uncensored public debate inside Czechoslovakia.",
+            "examiner_tip": "Focus either on intense alarm among Warsaw Pact hardliners culminating in the July 1968 Warsaw Letter OR the surge of uncensored public debate inside Czechoslovakia. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of Alexander Dubček’s Prague Spring reforms in 1968 was the Soviet-led military invasion of Czechoslovakia and the announcement of the Brezhnev Doctrine. Fearing that abolishing censorship under \"Socialism with a human face\" would unravel one-party rule across the bloc, Brezhnev sent 500,000 Warsaw Pact troops into Prague on 20–21 August 1968, arresting Dubček and declaring Moscow’s right to intervene in any satellite state.",
             "model_tiers": {
               "tier_1m": {
@@ -10721,7 +10725,7 @@ export default {
               "the Warsaw Letter (July 1968)"
             ],
             "prompt": "Write 3 chronological paragraphs: (1) Economic decline, StB repression & Oct 1967 student protests forcing Novotný out -> Dubček appointed First Secretary (Jan 1968) -> (2) April 1968 Action Programme (\"Socialism with a human face\", abolishing censorship & Warsaw Pact loyalty) -> snowballing radicalism (\"Two Thousand Words\", June 1968) [own knowledge] -> (3) Alarm in East Germany, Poland & Moscow culminating in the five-party Warsaw Letter (15 July 1968).",
-            "examiner_tip": "Keep your narrative strictly within January–July 1968! Bridge the two stimulus bullets with accurate own knowledge: Novotný’s unpopularity, the April Action Programme (\"Socialism with a human face\"), abolishing censorship, Ludvík Vaculík’s June \"Two Thousand Words\" manifesto, and Ulbricht/Gomułka’s fears.",
+            "examiner_tip": "Keep your narrative strictly within January–July 1968! Bridge the two stimulus bullets with accurate own knowledge: Novotný’s unpopularity, the April Action Programme (\"Socialism with a human face\"), abolishing censorship, Ludvík Vaculík’s June \"Two Thousand Words\" manifesto, and Ulbricht/Gomułka’s fears. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Following economic decline under Comecon quotas, StB secret-police repression, and police brutality against Prague student protesters in October 1967, hardliner Antonín Novotný lost party backing and reformist Slovak Communist Alexander Dubček became First Secretary on 5 January 1968. Seeking to renew socialism’s popularity rather than abandon communism, Dubček launched the Prague Spring through the April 1968 Action Programme—promising \"Socialism with a human face\" by abolishing press censorship, curbing StB arrests, permitting foreign travel, and planning market decentralisation under Ota Šik while repeatedly assuring Moscow that Czechoslovakia would remain loyal to the Warsaw Pact and Comecon.<br><br>However, once state censorship disappeared, public debate snowballed rapidly beyond Dubček’s cautious timetable. Uncensored television broadcasts exposed Stalinist crimes, non-communist political clubs such as KAN emerged, and on 27 June 1968 writer Ludvík Vaculík published the radical \"Two Thousand Words\" manifesto urging citizens to use strikes and demonstrations to remove Communist hardliners from below.<br><br>Consequently, uncensored reform in Prague triggered acute alarm across neighbouring Eastern Bloc states. East German leader Walter Ulbricht and Polish leader Władysław Gomułka warned Leonid Brezhnev that free speech in Prague acted like an ideological virus threatening one-party Communist monopoly—especially given Czechoslovakia’s strategic border with NATO West Germany. After staging intimidatory Warsaw Pact exercises in June, leaders of the USSR, East Germany, Poland, Hungary, and Bulgaria issued the stern Warsaw Letter on 15 July 1968, declaring that events in Prague endangered the common security of the entire socialist bloc.",
             "model_tiers": {
               "tier_2m": {
@@ -10734,9 +10738,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In January 1968 Alexander Dubček replaced Antonín Novotný as First Secretary in Czechoslovakia, hoping to make communism more popular while keeping the country loyal to the Warsaw Pact.<br><br>By July 1968 Soviet leader Leonid Brezhnev and four other Warsaw Pact leaders sent the Warsaw Letter warning that counter-revolution in Czechoslovakia threatened the whole Communist bloc.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Accurate chronological sequence based on the two stimulus points, but lacking bridging own knowledge of April–June 1968 developments (such as the Action Programme abolishing censorship, KAN clubs, and Vaculík’s \"Two Thousand Words\"), capping the response at 4/8."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -10748,7 +10752,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start (Jan) → Middle (Apr–Jun) → Outcome (July) • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start (Jan) → Middle (Apr–Jun) → Outcome (July) • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, following economic decline and anger at Antonín Novotný’s StB repression, Alexander Dubček became leader in January 1968 and...",
@@ -10784,7 +10788,7 @@ export default {
             "marks": 8,
             "question": "3. Explain the importance of opposition in Czechoslovakia in 1968 for Soviet control in Eastern Europe. [8 marks]",
             "prompt": "Write two distinct analytical paragraphs: (1) Exposed how fragile Soviet-backed Stalinist rule was once censorship lifted (forcing Brezhnev to invade with 500,000 troops), and (2) Led directly to the Brezhnev Doctrine & Husák’s \"normalisation\" locking down the Eastern Bloc until 1989.",
-            "examiner_tip": "Immediate 1968 focus: connect Czechoslovak opposition (Dubček, ending censorship, \"Two Thousand Words\", Warsaw Letter) directly to Moscow’s fear of losing control across Eastern Europe. Spaced-Retrieval Tip: after Lesson 8 (The Soviet Invasion), revisit this answer to add the August 1968 invasion, the Brezhnev Doctrine, and Gustáv Husák’s \"Normalisation\".",
+            "examiner_tip": "Immediate 1968 focus: connect Czechoslovak opposition (Dubček, ending censorship, \"Two Thousand Words\", Warsaw Letter) directly to Moscow’s fear of losing control across Eastern Europe. Spaced-Retrieval Tip: after Lesson 8 (The Soviet Invasion), revisit this answer to add the August 1968 invasion, the Brezhnev Doctrine, and Gustáv Husák’s \"Normalisation\". Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, opposition in Czechoslovakia during the 1968 Prague Spring was important because it exposed that Soviet control in Eastern Europe could not survive free expression even under a loyal Warsaw Pact government. Although Alexander Dubček promised to keep Czechoslovakia inside the Warsaw Pact, abolishing press censorship unleashed anti-Soviet newspapers and the \"Two Thousand Words\" manifesto, terrifying East German leader Walter Ulbricht and Polish leader Władysław Gomułka that reform would spill across their borders and compelling Moscow to deploy 500,000 troops in August 1968. This directly explains why Czechoslovak opposition threatened Soviet control in Eastern Europe, proving Moscow had to use overwhelming military force whenever satellite reforms risked spreading.<br><br>Second, crushing Czechoslovak opposition hardened the rules of Soviet bloc control for the next twenty years through \"normalisation\" and the Brezhnev Doctrine. By replacing Dubček with Gustáv Husák (April 1969), purging 500,000 party members, and proclaiming a collective military duty to defend one-party Communist rule in any socialist state, Leonid Brezhnev deterred open reform movements across Warsaw Pact governments until Gorbachev abandoned the doctrine in 1989. Therefore, suppressing opposition in Czechoslovakia tightened Soviet control in Eastern Europe for two decades by codifying Moscow’s right to intervene militarily.",
             "model_tiers": {
               "tier_2m": {
@@ -10947,6 +10951,10 @@ export default {
           {
             "misconception": "Assuming Leonid Brezhnev rushed straight to military invasion the moment Dubcek announced reforms in April 1968.",
             "correction": "Remember the four-month escalation ladder for 8-mark narratives: Brezhnev spent summer 1968 trying military exercises (June), the five-party Warsaw Letter (15 July), bilateral talks at Cierna nad Tisou and Bratislava (late July–Aug), and direct phone warnings (13 Aug) before invading on 20–21 August."
+          },
+          {
+            "misconception": "Confusing the 1963 Limited Test Ban Treaty with the 1968 Nuclear Non-Proliferation Treaty.",
+            "correction": "The 1963 Test Ban Treaty halted above-ground/underwater/space nuclear tests; the 1968 Non-Proliferation Treaty stopped nuclear powers transferring weapons to non-nuclear states."
           }
         ],
         "send_adaptation": "Display the Stalinism-Prague Spring-Radical Pluralism Concept Diagram alongside the Visual Story Sheet while playing Studio Audio so learners visually distinguish what Dubcek intended (middle box) from what Brezhnev and Ulbricht feared (right box). Map the five stages onto the Workbook Verso Spine.",
@@ -12197,17 +12205,17 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which major Asian conflict tying down 500,000 US soldiers deterred Washington from confronting Moscow in 1968?",
-          "q": "Which major Asian conflict tying down 500,000 US soldiers deterred Washington from confronting Moscow in 1968?",
+          "question": "Why did President Lyndon Johnson limit the US response to the August 1968 Soviet invasion of Czechoslovakia to verbal protest?",
+          "q": "Why did President Lyndon Johnson limit the US response to the August 1968 Soviet invasion of Czechoslovakia to verbal protest?",
           "options": [
-            "The Vietnam War",
-            "The Korean War",
-            "The Suez Crisis",
-            "The Soviet-Afghan War"
+            "Unwillingness to risk nuclear war inside the Soviet sphere while US forces were stretched abroad",
+            "Because NATO had officially dissolved following the 1962 Cuban Missile Crisis",
+            "Because Czechoslovakia was a neutral Western European democracy outside Europe",
+            "Because Alexander Dubček formally invited Soviet troops to restore order"
           ],
-          "answer": "The Vietnam War",
-          "a": "The Vietnam War",
-          "explanation": "With 500,000 US troops bogged down in Vietnam and a 1968 presidential election underway, Washington avoided a European crisis."
+          "answer": "Unwillingness to risk nuclear war inside the Soviet sphere while US forces were stretched abroad",
+          "a": "Unwillingness to risk nuclear war inside the Soviet sphere while US forces were stretched abroad",
+          "explanation": "Respecting unofficial Cold War spheres of influence—while distracted by the 1968 US election and overseas commitments—Washington avoided risking thermonuclear confrontation in Eastern Europe."
         },
         {
           "stage": 5,
@@ -12249,7 +12257,7 @@ export default {
             "marks": 4,
             "question": "1(a). Explain one consequence of the Brezhnev Doctrine (1968). [4 marks]",
             "prompt": "State one clear consequence -> support with specific detail (one-party rule guarantee / Husák OR split with Romania, Yugoslavia, China & Eurocommunism) -> explain the result.",
-            "examiner_tip": "Choose ONE clear angle: either freezing Eastern European satellite states under strict one-party rule until 1989 OR fracturing the wider international Communist movement.",
+            "examiner_tip": "Choose ONE clear angle: either freezing Eastern European satellite states under strict one-party rule until 1989 OR fracturing the wider international Communist movement. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Brezhnev Doctrine in autumn 1968 was the freezing of political reform across Warsaw Pact satellite states for the next twenty years. By declaring that every socialist state had a military duty to intervene if one-party Communist rule was threatened anywhere in the bloc, Brezhnev backed Gustáv Husák’s \"normalisation\" in Prague and deterred open government reform until 1989.",
             "model_tiers": {
               "tier_1m": {
@@ -12310,7 +12318,7 @@ export default {
               "international reaction to Soviet measures in Czechoslovakia"
             ],
             "prompt": "Write 3 chronological paragraphs: (1) 20–21 August 1968 invasion by 500,000 Warsaw Pact troops & Czech passive resistance -> (2) Dubček’s arrest, Moscow Protocol (Aug 1968), Jan Palach, & Husák’s \"normalisation\" (April 1969) [own knowledge] -> (3) Brezhnev Doctrine & muted US vs fractured Communist international reaction.",
-            "examiner_tip": "Include concrete own knowledge on 20–21 August 1968, peaceful passive resistance, the August 1968 Moscow Protocol, Gustáv Husák’s April 1969 appointment, and why Vietnam limited US action.",
+            "examiner_tip": "Include concrete own knowledge on 20–21 August 1968, peaceful passive resistance, the August 1968 Moscow Protocol, Gustáv Husák’s April 1969 appointment, and why Vietnam limited US action. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Late on 20–21 August 1968, Leonid Brezhnev launched the re-establishment of Soviet control by sending roughly 500,000 Warsaw Pact troops across Czechoslovakia’s borders to crush the Prague Spring. Remembering 1956 Hungary, President Svoboda kept the Czech army in barracks while citizens mounted peaceful passive resistance—removing road signs and confronting tank crews—yet Soviet officers arrested Alexander Dubček and forced him to sign the Moscow Protocol on 26 August reimposing censorship.<br><br>Having broken reformist momentum, Moscow proclaimed the Brezhnev Doctrine in autumn 1968—asserting a collective duty to defend one-party Communist rule—and completed domestic control in April 1969 by replacing Dubček with hardliner Gustáv Husák. Despite student Jan Palach’s January 1969 protest in Wenceslas Square, Husák’s \"normalisation\" purged nearly 500,000 party members and restored StB police surveillance.<br><br>Consequently, international reaction exposed sharp Cold War limits and Communist division: tied down with 500,000 troops in Vietnam, US President Johnson cancelled a Moscow summit and protested at the UN (vetoed by the USSR) without risking war, whereas Romania, Yugoslavia, China, and French and Italian \"Eurocommunist\" parties fiercely condemned Soviet imperialism.",
             "model_tiers": {
               "tier_2m": {
@@ -12323,9 +12331,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In August 1968 Warsaw Pact troops entered Czechoslovakia to re-establish Soviet control, arresting Dubček and restoring strict censorship over newspapers and political clubs.<br><br>Internationally, the United States condemned the invasion at the United Nations, while several Communist parties in Europe also criticised Soviet actions in Czechoslovakia.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without specific bridging own knowledge (500,000 troops, passive resistance, Moscow Protocol, Gustáv Husák’s April 1969 normalisation, Brezhnev Doctrine, Vietnam/Eurocommunism), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -12337,7 +12345,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, Moscow began re-establishing control on 20–21 August 1968 when 500,000 Warsaw Pact troops...",
@@ -12374,7 +12382,7 @@ export default {
             "marks": 8,
             "question": "3. Explain the importance of Soviet measures in Czechoslovakia (1968) for international relations. [8 marks]",
             "prompt": "Write two distinct analytical paragraphs: (1) Impact on US-Soviet superpower relations (temporary chill & cancelled Johnson–Kosygin summit, yet no military clash due to Vietnam & unspoken spheres), and (2) Severe fracturing of international Communism (Romania, Yugoslavia, China, and Western European Eurocommunism).",
-            "examiner_tip": "Notice the stem says \"international relations\"—cover BOTH superpower relations with the USA AND Moscow’s damaged relations within the wider Communist world!",
+            "examiner_tip": "Notice the stem says \"international relations\"—cover BOTH superpower relations with the USA AND Moscow’s damaged relations within the wider Communist world! Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, Soviet measures in Czechoslovakia in August 1968 were important for superpower relations because they caused only a short-lived diplomatic chill while confirming that neither superpower would risk nuclear war over the other’s sphere of influence. Although US President Lyndon B. Johnson condemned the invasion, cancelled a planned Moscow disarmament summit, and supported a UN Security Council resolution (vetoed by Moscow), Washington was bogged down with 500,000 troops in the Vietnam War and took zero military action—demonstrating tacit acceptance of the Iron Curtain that allowed détente talks to resume within two years. Thus, Soviet measures in Czechoslovakia had only a limited impact on superpower international relations, confirming neither side would risk nuclear war over the other’s sphere.<br><br>Second, Moscow’s armed intervention and the Brezhnev Doctrine permanently fractured unity across the international Communist movement. Inside Eastern Europe, Nicolae Ceaușescu’s Romania refused to send troops and aligned more independently alongside Tito’s Yugoslavia, while Mao Zedong’s China denounced Soviet \"social imperialism\" fearing a similar Soviet strike. Simultaneously, outrage led the powerful French and Italian Communist Parties to distance themselves from Kremlin control under \"Eurocommunism\", eroding Moscow’s authority in international relations as the unchallenged leader of world communism.",
             "model_tiers": {
               "tier_2m": {
@@ -13090,8 +13098,8 @@ export default {
           "focus_clue": "Why did the USA and USSR both pursue Détente in the early 1970s?",
           "words": [
             {
-              "term": "Vietnam & $150bn Cost",
-              "clue": "Nixon and Kissinger needed relief from 58,000 US deaths, inflation, and anti-war protests."
+              "term": "MAD & Spending Pressures",
+              "clue": "Nixon and Kissinger sought relief from nuclear danger, inflation, and soaring Cold War defence costs."
             },
             {
               "term": "Soviet Economic Strain",
@@ -13565,17 +13573,17 @@ export default {
       "quiz": [
         {
           "stage": 1,
-          "question": "Roughly how much had the Vietnam War cost the United States financially by the early 1970s?",
-          "q": "Roughly how much had the Vietnam War cost the United States financially by the early 1970s?",
+          "question": "Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers toward Détente in the early 1970s?",
+          "q": "Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers toward Détente in the early 1970s?",
           "options": [
-            "Over $150 billion",
-            "Under $5 billion",
-            "Exactly $20 billion",
-            "Over $2 trillion"
+            "Mutually Assured Destruction (MAD)",
+            "The immediate collapse of the Berlin Wall",
+            "Soviet membership of NATO",
+            "The end of the Warsaw Pact in 1968"
           ],
-          "answer": "Over $150 billion",
-          "a": "Over $150 billion",
-          "explanation": "Vietnam drained over $150 billion from the US budget alongside 58,000 American deaths, fuelling inflation and social protest."
+          "answer": "Mutually Assured Destruction (MAD)",
+          "a": "Mutually Assured Destruction (MAD)",
+          "explanation": "Since the 1962 Cuban crisis, both superpowers dreaded Mutually Assured Destruction (MAD), alongside soaring defence costs and Soviet need for Western grain and technology."
         },
         {
           "stage": 1,
@@ -13856,7 +13864,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Helsinki Accords (1975). [4 marks]",
             "prompt": "State one clear consequence -> support with specific Helsinki detail (Basket 3 human rights OR Basket 1 European borders) -> explain what this directly led to.",
-            "examiner_tip": "Develop ONE focused consequence in depth—either Basket 3 inspiring Helsinki Watch and Charter 77 dissidents, OR Basket 1 formally recognising post-1945 European frontiers and East Germany.",
+            "examiner_tip": "Develop ONE focused consequence in depth—either Basket 3 inspiring Helsinki Watch and Charter 77 dissidents, OR Basket 1 formally recognising post-1945 European frontiers and East Germany. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One major consequence of the August 1975 Helsinki Accords was the growth of organised human-rights monitoring that publicly embarrassed Moscow. Because Basket 3 committed all 35 signatory states to uphold freedom of speech, religion, and movement, courageous activists formed Helsinki Watch inside the USSR and Charter 77 in Czechoslovakia, exposing Soviet arrests and straining relations under President Jimmy Carter.",
             "model_tiers": {
               "tier_1m": {
@@ -13917,7 +13925,7 @@ export default {
               "SALT 2 (1979)"
             ],
             "prompt": "Write 3 chronological paragraphs (Beginning: pressures for détente & May 1972 SALT 1 -> Middle: July 1975 Apollo–Soyuz & August 1975 Helsinki Accords [own knowledge] -> Outcome: Carter’s human-rights clash, June 1979 SALT 2 & January 1980 withdrawal) linked by causal connectives.",
-            "examiner_tip": "Pearson Edexcel caps answers at 4/8 if you only describe SALT 1 and SALT 2. Bridge the two treaties with accurate own knowledge of the July 1975 Apollo–Soyuz mission, the August 1975 Helsinki Accords, and December 1979 Afghanistan.",
+            "examiner_tip": "Pearson Edexcel caps answers at 4/8 if you only describe SALT 1 and SALT 2. Bridge the two treaties with accurate own knowledge of the July 1975 Apollo–Soyuz mission, the August 1975 Helsinki Accords, and December 1979 Afghanistan. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Drained by the $150 billion Vietnam War while Leonid Brezhnev needed Western grain and feared isolation after Richard Nixon visited China in February 1972, both superpowers turned toward détente. This directly produced the May 1972 Moscow Summit, where Nixon and Brezhnev signed SALT 1—restricting each nation to two ABM sites and freezing ICBM and SLBM launchers for five years, though leaving multi-warhead MIRVs uncapped.<br><br>Building on SALT 1, expanding American grain exports and follow-up summits culminated in the televised July 1975 Apollo–Soyuz orbital handshake and the August 1975 Helsinki Accords signed by Gerald Ford, Brezhnev, and 33 other leaders. While Basket 1 recognised post-war borders and East Germany, Basket 3’s human-rights pledges unexpectedly inspired Helsinki Watch and Charter 77 dissidents to expose Soviet repression.<br><br>Consequently, superpower trust frayed from 1977 when President Jimmy Carter championed dissidents like Andrei Sakharov while US Senate hawks condemned Soviet SS-20 missiles and interventions in Angola and Ethiopia. Although Carter and Brezhnev signed SALT 2 in Vienna in June 1979 to cap strategic launchers at 2,400 and limit MIRVs, Senate opposition stalled ratification until the December 1979 Soviet invasion of Afghanistan led Carter to withdraw SALT 2 in January 1980, ending détente.",
             "model_tiers": {
               "tier_2m": {
@@ -13930,9 +13938,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "On 26 May 1972, President Richard Nixon and Leonid Brezhnev met in Moscow and signed SALT 1. This limited each superpower to two Anti-Ballistic Missile sites and froze ICBM and SLBM missile launchers for five years, though MIRVs were not banned.<br><br>Later in the decade, President Jimmy Carter and Brezhnev met in Vienna in June 1979 and signed SALT 2, setting an equal limit of 2,400 strategic nuclear delivery vehicles and restricting MIRV launchers, though the US Senate never ratified it.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Apollo–Soyuz, Helsinki Accords, Afghanistan), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -13944,7 +13952,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, both superpowers pursued détente in the early 1970s when...",
@@ -13982,7 +13990,7 @@ export default {
             "workbook_badge": "Extra Exam Practice • Official Spec Target",
             "question": "3. Explain the importance of SALT 1 (1972) for attempts to reduce superpower tensions in the 1970s. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY SALT 1 mattered for attempts to reduce tensions: (1) Stabilising nuclear deterrence and unlocking 1973–75 cooperation, and (2) Leaving MIRVs uncapped so rival arms competition continued.",
-            "examiner_tip": "Anchor both paragraphs directly to \"attempts to reduce superpower tensions in the 1970s\"—explain both the diplomatic breakthrough SALT 1 unlocked and the technical limits that forced tense SALT 2 talks.",
+            "examiner_tip": "Anchor both paragraphs directly to \"attempts to reduce superpower tensions in the 1970s\"—explain both the diplomatic breakthrough SALT 1 unlocked and the technical limits that forced tense SALT 2 talks. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, SALT 1 in May 1972 was crucially important for attempts to reduce superpower tensions because it established the first binding nuclear arms limits and unlocked wider East–West diplomacy. By restricting each superpower to just two Anti-Ballistic Missile (ABM) sites and freezing strategic ICBM and SLBM launchers for five years, Nixon and Brezhnev stabilised Mutually Assured Destruction (MAD) and pledged peaceful coexistence under the Basic Principles Agreement. This breakthrough proved Washington and Moscow could negotiate constructively, paving the way for 1973–74 trade summits, major US grain exports, the July 1975 Apollo–Soyuz mission, and the August 1975 Helsinki Accords. Therefore, SALT 1 was vital for attempts to reduce superpower tensions in the 1970s by establishing a practical model of détente that unlocked wider diplomatic cooperation.<br><br>Second, SALT 1 was also important because its major technical loopholes limited how deeply tensions fell, forcing difficult follow-up negotiations throughout the 1970s. Because the five-year Interim Agreement froze missile launchers rather than warheads and left Multiple Independently Targeted Re-entry Vehicles (MIRVs) completely unrestricted, nuclear warhead stockpiles continued multiplying on both sides. Consequently, SALT 1’s loopholes also constrained attempts to reduce superpower tensions in the 1970s, compelling Carter and Brezhnev to spend years negotiating SALT 2 (1979).",
             "model_tiers": {
               "tier_2m": {
@@ -14145,6 +14153,10 @@ export default {
           {
             "misconception": "Assuming SALT 2 (signed June 1979) became binding law ratified by the US Senate.",
             "correction": "Although Jimmy Carter and Leonid Brezhnev signed SALT 2 in Vienna on 18 June 1979, conservative Senate opposition stalled ratification, and Carter formally withdrew SALT 2 from the Senate after Soviet troops invaded Afghanistan in December 1979."
+          },
+          {
+            "misconception": "Treating the Korean War or Vietnam War as full case-study topics on Edexcel Paper 2 Option P4.",
+            "correction": "Korean War and Vietnam War are AQA 8145/1B/C topics—NOT Edexcel Option P4! Mention US Vietnam pressures only briefly as background context for 1970s Détente."
           }
         ],
         "send_adaptation": "Pair the Why Both Superpowers Wanted Detente Concept Diagram with the Visual Story Sheet while playing Studio Audio so learners match US motives (Vietnam cost/inflation/China triangle) with Soviet motives (stagnant living standards/grain imports/Sino-Soviet split/border recognition). Map SALT 1 -> Apollo-Soyuz -> Helsinki 3 Baskets -> SALT 2 onto the Workbook Verso Spine.",
@@ -15115,9 +15127,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Roughly how much had the Vietnam War cost the United States financially by the early 1970s?",
-            "answer": "Over $150 billion",
-            "explanation": "Vietnam drained over $150 billion from the US budget alongside 58,000 American deaths, fuelling inflation and social protest."
+            "question": "Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers toward Détente in the early 1970s?",
+            "answer": "Mutually Assured Destruction (MAD)",
+            "explanation": "Since the 1962 Cuban crisis, both superpowers dreaded Mutually Assured Destruction (MAD), alongside soaring defence costs and Soviet need for Western grain and technology."
           },
           {
             "stage": 2,
@@ -15469,7 +15481,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the Carter Doctrine (1980). [4 marks]",
             "prompt": "State one clear consequence -> support with specific January 1980 detail (Persian Gulf / Rapid Deployment Force OR sanctions / Operation Cyclone) -> explain what this led to.",
-            "examiner_tip": "Do not confuse Jimmy Carter’s January 1980 Gulf commitment and sanctions with Ronald Reagan’s 1983 SDI—keep your evidence anchored tightly to 1980.",
+            "examiner_tip": "Do not confuse Jimmy Carter’s January 1980 Gulf commitment and sanctions with Ronald Reagan’s 1983 SDI—keep your evidence anchored tightly to 1980. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One major consequence of the Carter Doctrine in January 1980 was the formal end of 1970s détente and the launch of the \"Second Cold War\". Pledging US military force via a Rapid Deployment Force to block Soviet expansion toward Persian Gulf oil, President Carter shelved SALT 2, led over 60 nations in boycotting the 1980 Moscow Olympics, and set the stage for Ronald Reagan’s massive military build-up.",
             "model_tiers": {
               "tier_1m": {
@@ -15531,7 +15543,7 @@ export default {
               "the Strategic Defence Initiative (SDI)"
             ],
             "prompt": "Write 3 chronological paragraphs (Beginning: Dec 1979 invasion of Afghanistan & Jan 1980 Carter Doctrine/Moscow boycott -> Middle: Reagan’s 1981–83 $1trn rearmament & Evil Empire speech [own knowledge] -> Outcome: March 1983 SDI & May 1984 LA Olympic boycott).",
-            "examiner_tip": "Bridge 1979 and 1983–84 using own knowledge of the January 1980 Carter Doctrine, the 1980 Moscow Olympic boycott, Ronald Reagan’s $1 trillion arms build-up, and the 1984 Los Angeles boycott.",
+            "examiner_tip": "Bridge 1979 and 1983–84 using own knowledge of the January 1980 Carter Doctrine, the 1980 Moscow Olympic boycott, Ronald Reagan’s $1 trillion arms build-up, and the 1984 Los Angeles boycott. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Détente collapsed in December 1979 when Leonid Brezhnev sent Soviet troops into Afghanistan to kill erratic Communist leader Hafizullah Amin, install Babrak Karmal, and stop Islamic Mujahideen rebellion spreading north. Viewing Red Army forces near the Persian Gulf as aggressive expansion, US President Jimmy Carter retaliated in January 1980 by proclaiming the Carter Doctrine, withdrawing SALT 2, halting grain and computer sales, arming the Mujahideen under Operation Cyclone, and leading over 60 nations to boycott the 1980 Moscow Olympics.<br><br>This breakdown escalated into the ‘Second Cold War’ once Ronald Reagan became president in January 1981. Dismissing détente as a \"one-way street\", Reagan launched a $1 trillion defence build-up—funding B-1 bombers, Trident submarines, and Pershing II and Cruise missiles in Western Europe—backed anti-communist guerrillas under the Reagan Doctrine, and denounced the USSR on 8 March 1983 as an \"Evil Empire\".<br><br>Consequently, superpower hostility peaked on 23 March 1983 when Reagan unveiled the Strategic Defence Initiative (SDI), proposing orbiting space lasers to destroy Soviet ICBMs in flight. Because SDI threatened to neutralise Mutually Assured Destruction and bankrupt the computer-lagging Soviet economy, Kremlin leaders reacted furiously and led 14 Eastern Bloc allies to boycott the May 1984 Los Angeles Olympics.",
             "model_tiers": {
               "tier_2m": {
@@ -15544,9 +15556,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In December 1979, Soviet airborne and armoured forces invaded Afghanistan under the Brezhnev Doctrine, killing Hafizullah Amin and installing Babrak Karmal to fight Islamic Mujahideen rebels.<br><br>In March 1983, US President Ronald Reagan announced the Strategic Defence Initiative (SDI), nicknamed \"Star Wars\", proposing orbiting laser satellites in space to shoot down Soviet ballistic missiles before they could reach America.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Carter Doctrine, SALT 2 withdrawal, Olympic boycotts, Reagan’s $1 trillion build-up), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -15558,7 +15570,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, détente collapsed in December 1979–January 1980 when...",
@@ -15595,7 +15607,7 @@ export default {
             "inWorkbook": true,
             "question": "3. Explain the importance of the Strategic Defence Initiative (SDI) for US-Soviet relations. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY SDI mattered for US-Soviet relations: (1) Threatening Mutually Assured Destruction (MAD) and escalating suspicion, and (2) Exposing Soviet economic/computer weakness and forcing later arms talks.",
-            "examiner_tip": "Focus on strategic and economic consequences rather than technical descriptions of lasers—explain both short-term Kremlin alarm (1983–84) and longer-term pressure on Soviet spending.",
+            "examiner_tip": "Focus on strategic and economic consequences rather than technical descriptions of lasers—explain both short-term Kremlin alarm (1983–84) and longer-term pressure on Soviet spending. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, Ronald Reagan’s March 1983 Strategic Defence Initiative (SDI) was strategically important for US-Soviet relations because it threatened to overturn Mutually Assured Destruction (MAD) and deepened distrust during the Second Cold War. By proposing orbiting space satellites armed with lasers to intercept Soviet ICBMs in flight before hitting America, SDI bypassed the spirit of the 1972 ABM Treaty and threatened to render Soviet nuclear missiles obsolete. Consequently, elderly Kremlin leaders Yuri Andropov and Konstantin Chernenko feared Washington was seeking a nuclear first-strike shield, deeply destabilising US-Soviet relations and intensifying superpower hostility between 1983 and 1985.<br><br>Second, SDI was decisively important because it exposed the severe economic and technological weakness of the USSR, shifting Cold War leverage toward Washington. Already drained by fighting Mujahideen guerrillas in Afghanistan and starved of Western technology since 1980, the stagnant Soviet command economy lagged far behind America in microchips and supercomputers. Thus, SDI ultimately transformed US-Soviet relations because realising that matching \"Star Wars\" would bankrupt the USSR compelled Mikhail Gorbachev from 1985 to pursue summit diplomacy and deep arms reductions.",
             "model_tiers": {
               "tier_2m": {
@@ -16050,7 +16062,7 @@ export default {
       "title": "KT 3.3: Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89",
       "enquiry": "How did Mikhail Gorbachev’s ‘New Thinking’ and superpower summit diplomacy transform US–Soviet relations between 1985 and 1989?",
       "enquiryQuestion": "How did Mikhail Gorbachev’s ‘New Thinking’ and superpower summit diplomacy transform US–Soviet relations between 1985 and 1989?",
-      "specification_anchor": "Key topic 3.2: Mikhail Gorbachev’s ‘New Thinking’ (Perestroika, Glasnost, dropping the Brezhnev Doctrine, withdrawal from Afghanistan) and the impact of the Geneva (1985), Reykjavik (1986), Washington/INF Treaty (1987), Moscow (1988), and Malta (1989) summits.",
+      "specification_anchor": "Key topic 3.2: Mikhail Gorbachev’s ‘New Thinking’ (Perestroika, Glasnost, dropping the Brezhnev Doctrine, withdrawal from Afghanistan) and the impact of the Geneva (1985), Reykjavik (1986), Washington/INF Treaty (1987), Moscow (1988), and Malta (1989) summits. Also links directly to Key topic 3.3: impact of Gorbachev’s ‘new thinking’ on Eastern Europe and the loosening Soviet grip.",
       "card_image": "/images/upgraded/gcse-cw-cme/cw_l11_reagan_gorbachev_reykjavik_1986.jpg",
       "card_position": "centre centre",
       "learning_objective": "Explain why domestic crisis inside the USSR drove Gorbachev’s ‘New Thinking’ and how summit diplomacy with Reagan and Bush ended superpower confrontation by 1989.",
@@ -17011,7 +17023,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of Gorbachev’s ‘new thinking’ for US-Soviet relations (1985–89). [4 marks]",
             "prompt": "State one clear consequence for US-Soviet relations -> support with precise 1985–89 detail (INF Treaty 1987 OR UN speech & Afghan withdrawal) -> explain the diplomatic impact.",
-            "examiner_tip": "Keep your focus strictly on US-Soviet relations (1985–89) rather than purely domestic Soviet politics—link perestroika’s need for defence cuts directly to disarmament or ending foreign intervention.",
+            "examiner_tip": "Keep your focus strictly on US-Soviet relations (1985–89) rather than purely domestic Soviet politics—link perestroika’s need for defence cuts directly to disarmament or ending foreign intervention. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One major consequence of Gorbachev’s ‘new thinking’ was a historic nuclear disarmament breakthrough between Washington and Moscow. Needing to slash military spending consuming 25% of Soviet GDP to fund domestic perestroika, Gorbachev uncoupled talks from SDI and signed the December 1987 INF Treaty with Ronald Reagan, destroying over 2,600 intermediate-range missiles under mutual on-site inspections.",
             "model_tiers": {
               "tier_1m": {
@@ -17072,7 +17084,7 @@ export default {
               "Reagan and the Strategic Defence Initiative (SDI)"
             ],
             "prompt": "Write 3 chronological paragraphs (Beginning: Soviet crisis, ‘new thinking’ & Nov 1985 Geneva Summit -> Middle: Oct 1986 Reykjavik SDI clash & Dec 1987 INF Treaty [own knowledge] -> Outcome: 1988 Moscow/UN speech, Feb 1989 Afghan exit & Dec 1989 Malta Summit).",
-            "examiner_tip": "Use Reykjavik (October 1986) to connect both stimulus points, then bring in the December 1987 INF Treaty, Gorbachev’s December 1988 UN speech, and the December 1989 Malta Summit as own knowledge.",
+            "examiner_tip": "Use Reykjavik (October 1986) to connect both stimulus points, then bring in the December 1987 INF Treaty, Gorbachev’s December 1988 UN speech, and the December 1989 Malta Summit as own knowledge. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Inheriting economic stagnation, the $8 billion-a-year Afghan war, and military costs absorbing 25% of Soviet GDP in March 1985, Mikhail Gorbachev launched ‘new thinking’—perestroika and glasnost—requiring urgent arms reductions. This directly led to the November 1985 Geneva Summit, where Ronald Reagan and Gorbachev built warm fireside trust and signed a joint statement declaring that \"a nuclear war cannot be won and must never be fought\".<br><br>At the October 1986 Reykjavik Summit, Gorbachev proposed sweeping ballistic missile abolition provided Reagan confined SDI to the laboratory, causing talks to collapse when Reagan refused to scrap SDI. However, once Soviet scientists advised in February 1987 that SDI was unproven and cheaper to counter than match, Gorbachev uncoupled disarmament from SDI—producing the December 1987 Washington Summit and the INF Treaty eliminating over 2,600 missiles (500–5,500 km range) under on-site inspections.<br><br>Consequently, reconciliation accelerated across 1988–89. After Reagan walked Red Square at the May 1988 Moscow Summit and dropped his \"Evil Empire\" label, Gorbachev used his December 1988 UN speech to cut 500,000 troops and abandon the Brezhnev Doctrine, withdrew all Soviet forces from Afghanistan in February 1989, and joined President George H. W. Bush at Malta in December 1989 to declare the Cold War over.",
             "model_tiers": {
               "tier_2m": {
@@ -17085,9 +17097,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "In March 1985 Mikhail Gorbachev launched ‘new thinking’, introducing perestroika to restructure the stagnant Soviet economy and glasnost to allow greater political openness while seeking cuts in military spending.<br><br>Meanwhile, President Ronald Reagan insisted on keeping the Strategic Defence Initiative (SDI) space laser programme, refusing Gorbachev’s demand to confine SDI research to laboratories before eventually negotiating nuclear reductions.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Geneva, Reykjavik, the December 1987 INF Treaty, Afghanistan withdrawal, Malta), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -17099,7 +17111,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, Soviet economic exhaustion drove Gorbachev’s ‘new thinking’ in 1985, leading to...",
@@ -17137,7 +17149,7 @@ export default {
             "workbook_badge": "Extra Exam Practice • Official Spec Target",
             "question": "3. Explain the importance of Reagan and Gorbachev for reducing superpower tensions in the years 1985–89. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY both Reagan and Gorbachev were important for reducing tensions: (1) Personal summit rapport and pragmatic compromise delivering the 1987 INF Treaty, and (2) Ending ideological hostility and foreign military intervention by 1988–89.",
-            "examiner_tip": "Balance BOTH leaders in your explanation: show how Gorbachev’s reformist courage interacted with Reagan’s shift from \"Evil Empire\" pressure to warm summit partnership.",
+            "examiner_tip": "Balance BOTH leaders in your explanation: show how Gorbachev’s reformist courage interacted with Reagan’s shift from \"Evil Empire\" pressure to warm summit partnership. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, Reagan and Gorbachev were vitally important for reducing superpower tensions because their personal summit rapport and pragmatic compromises broke the nuclear deadlock of the Second Cold War. Stepping away from advisers for fireside talks at Geneva (November 1985), both leaders agreed nuclear war must never be fought, while their ambitious proposals at Reykjavik (October 1986) proved deep cuts were possible despite Reagan refusing to scrap SDI. When Gorbachev pragmatically uncoupled disarmament from SDI and Reagan welcomed verifiable cuts, they signed the December 1987 INF Treaty—destroying over 2,600 SS-20, Pershing II, and Cruise missiles under intrusive on-site inspections. Therefore, Reagan and Gorbachev’s summit breakthroughs proved decisive for reducing superpower tensions in 1985–89 by delivering the first treaty to scrap an entire class of nuclear missiles.<br><br>Second, both leaders were decisive because they dismantled the ideological hostility and military interventions that had sustained East–West confrontation. Determined to fund domestic perestroika rather than spend 25% of GDP on defence, Gorbachev cut 500,000 Red Army troops and abandoned the Brezhnev Doctrine at the UN in December 1988 before withdrawing all Soviet troops from Afghanistan in February 1989. Crucially, Reagan matched Soviet reform with diplomatic warmth at the May 1988 Moscow Summit by renouncing his \"Evil Empire\" label, enabling George H. W. Bush and Gorbachev to declare the Cold War over at Malta in December 1989. Consequently, their reciprocal concessions fundamentally reduced superpower tensions between 1985 and 1989 and brought the Cold War to a peaceful close.",
             "model_tiers": {
               "tier_2m": {
@@ -18624,7 +18636,7 @@ export default {
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the fall of the Berlin Wall (1989). [4 marks]",
             "prompt": "State one clear consequence -> support with precise 1989–90 detail (German reunification under Kohl OR domino revolutions across Czechoslovakia/Romania) -> explain the outcome.",
-            "examiner_tip": "Do not narrate how Günter Schabowski opened the Wall—focus strictly on what happened AFTER 9 November 1989 as a direct result.",
+            "examiner_tip": "Do not narrate how Günter Schabowski opened the Wall—focus strictly on what happened AFTER 9 November 1989 as a direct result. Ensure your second consequence is genuinely distinct (do not repeat the same idea in different words). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One major consequence of the fall of the Berlin Wall on 9 November 1989 was the rapid collapse of Communist East Germany and formal German reunification. Once checkpoints opened freely and Mikhail Gorbachev kept Soviet troops in their barracks, West German Chancellor Helmut Kohl secured Soviet consent for East and West Germany to unite inside NATO on 3 October 1990.",
             "model_tiers": {
               "tier_1m": {
@@ -18686,7 +18698,7 @@ export default {
               "the end of the Warsaw Pact (1991)"
             ],
             "prompt": "Write 3 chronological paragraphs (Beginning: Sinatra Doctrine, Poland/Hungary & 9 Nov 1989 Berlin Wall -> Middle: Velvet Revolution, Oct 1990 German reunification, July 1991 Warsaw Pact end & Baltic independence -> Outcome: Aug 1991 Gang of Eight coup, Yeltsin & 25 Dec 1991 USSR dissolution [own knowledge]).",
-            "examiner_tip": "Notice the stem covers BOTH Eastern Europe AND the collapse of the Soviet Union up to December 1991—extend beyond the July 1991 Warsaw Pact bullet using Baltic secession, the August 1991 coup, Boris Yeltsin, and Gorbachev’s resignation.",
+            "examiner_tip": "Notice the stem covers BOTH Eastern Europe AND the collapse of the Soviet Union up to December 1991—extend beyond the July 1991 Warsaw Pact bullet using Baltic secession, the August 1991 coup, Boris Yeltsin, and Gorbachev’s resignation. 2025+ Mark-Scheme Rule: cover at least 3 aspects of content with causal links across the whole chronology. Note: Paper 2 awards 0 SPaG marks.",
             "model": "Once Mikhail Gorbachev replaced the Brezhnev Doctrine with the \"Sinatra Doctrine\", Solidarity won Poland’s June 1989 elections and Hungary dismantled its Austrian border fence, allowing thousands of East Germans to flee west. Combined with peaceful Leipzig protests and Soviet non-intervention, Günter Schabowski’s bungled televised announcement on 9 November 1989 prompted guards to open the Berlin Wall.<br><br>The Wall’s collapse triggered Czechoslovakia’s Velvet Revolution and Romania’s uprising, led to German reunification inside NATO on 3 October 1990, and prompted newly democratic Eastern European governments to dissolve the Warsaw Pact formally on 1 July 1991. Watching Eastern Europe break free encouraged Lithuania, Latvia, and Estonia to declare independence from Moscow, pushing Gorbachev to schedule a decentralised New Union Treaty for 20 August 1991.<br><br>Consequently, Communist hardliners in the Gang of Eight detained Gorbachev in Crimea on 19 August 1991 to block that treaty, only for Russian President Boris Yeltsin to rally Muscovites atop a tank and defeat the coup within 72 hours. With Gorbachev’s authority shattered, Russia, Ukraine, and Belarus formed the Commonwealth of Independent States (CIS) in December 1991, forcing Gorbachev’s resignation on 25 December 1991 and splitting the USSR into fifteen independent states.",
             "model_tiers": {
               "tier_2m": {
@@ -18699,9 +18711,9 @@ export default {
               "tier_4m": {
                 "title": "4/8 Sequenced Account",
                 "score": "4 / 8 Marks",
-                "level": "Level 2 (Implicit Links / Stimulus Cap)",
+                "level": "Level 2 (Limited Sequencing / 2 Aspects)",
                 "text": "On 9 November 1989, after mass protests in East Germany and a mistaken announcement by spokesman Günter Schabowski, East Berliners surged to checkpoints and opened the Berlin Wall while Soviet troops stayed in their barracks.<br><br>Following elections of non-communist governments across Eastern Europe and German reunification in October 1990, member states demanded Soviet troop withdrawals and formally dissolved the Warsaw Pact on 1 July 1991.",
-                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Chronological description relying on the two stimulus points without explicit causal links or bridging own knowledge (Poland/Hungary, Baltic independence, August 1991 coup, Yeltsin, CIS, Gorbachev’s resignation), legally capping the response at 4/8 under the Pearson Edexcel mark scheme."
+                "verdict": "AO1/AO2 Level 2 (4 marks). Relies heavily on the two stimulus points without developing three distinct aspects of content or clear causal links across the full sequence."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
@@ -18713,7 +18725,7 @@ export default {
               }
             },
             "scaffolding": {
-              "acronym": "Start → Middle → Outcome • Own Knowledge Required (Cap 4/8) • 12m",
+              "acronym": "Start → Middle → Outcome • 3+ Aspects of Content (2025+ Mark Scheme) • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
                 "First, Gorbachev’s \"Sinatra Doctrine\" sparked upheaval in Poland and Hungary before...",
@@ -18750,7 +18762,7 @@ export default {
             "inWorkbook": true,
             "question": "3. Explain the importance of Gorbachev’s ‘new thinking’ for the collapse of Soviet control of Eastern Europe. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY Gorbachev’s ‘new thinking’ caused Soviet control of Eastern Europe to collapse: (1) Abandoning the Brezhnev Doctrine (\"Sinatra Doctrine\") so 1989 revolutions succeeded peacefully, and (2) Accepting self-determination, German reunification, and the end of the Warsaw Pact.",
-            "examiner_tip": "Keep your answer tightly focused on the collapse of Soviet control in EASTERN EUROPE (1989–July 1991)—do not drift into domestic Russian events of December 1991.",
+            "examiner_tip": "Keep your answer tightly focused on the collapse of Soviet control in EASTERN EUROPE (1989–July 1991)—do not drift into domestic Russian events of December 1991. Focus squarely on IMPORTANCE/IMPACT (not why it happened) and avoid hollow phrases like \"increased tension\" without specific historical proof. Note: Paper 2 awards 0 SPaG marks.",
             "model": "First, Gorbachev’s ‘new thinking’ was decisively important for the collapse of Soviet control of Eastern Europe because abandoning the 1968 Brezhnev Doctrine removed the Red Army threat that had propped up unpopular Communist regimes since 1945. Confirmed in his December 1988 UN speech and dubbed the \"Sinatra Doctrine\" in October 1989, Soviet non-intervention meant satellite dictatorships could no longer rely on Moscow’s tanks. Consequently, Solidarity won Poland’s June 1989 elections under Tadeusz Mazowiecki, Hungary dismantled its Austrian border fence, and unarmed crowds toppled the Berlin Wall on 9 November 1989 alongside Czechoslovakia’s Velvet Revolution. This directly explains why Gorbachev’s ‘new thinking’ triggered the collapse of Soviet control of Eastern Europe, as withdrawing military backing left satellite regimes unable to survive popular revolution.<br><br>Second, ‘new thinking’ was crucial because Gorbachev’s commitment to glasnost and Western economic cooperation dismantled the military alliance binding the Eastern Bloc to Moscow. Encouraging political openness emboldened opposition movements across satellite states, while Gorbachev’s need for Western loans persuaded him to accept formal German reunification inside NATO on 3 October 1990. Once newly elected democracies in Poland, Hungary, and Czechoslovakia demanded Soviet troop withdrawals, the Warsaw Pact formally dissolved on 1 July 1991. As a result, ‘new thinking’ completed the collapse of Soviet control in Eastern Europe by dismantling the Warsaw Pact alliance that had tethered the bloc to Moscow.",
             "model_tiers": {
               "tier_2m": {

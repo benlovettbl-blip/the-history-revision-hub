@@ -20,7 +20,7 @@ export default {
   "color": "#0f172a",
   "bg": "linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #b91c1c 100%)",
   "cover_image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
-  "cover_caption": "Clement Attlee, Harry S. Truman, and Joseph Stalin seated together at the Potsdam Conference, July 1945 (US Army / Public Domain).",
+  "cover_caption": "Clement Attlee, Harry S. Truman, and Joseph Stalin seated together at the Potsdam Conference, July–August 1945 (US Army / Public Domain).",
   "homepage_background": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
   "thematic_strands": [
     {
@@ -908,72 +908,72 @@ export default {
           {
             "id": "aqa_cold_war_l1_dn1",
             "stage": 1,
-            "question": "Which country did Germany invade on 1 September 1939, starting the Second World War in Europe?",
-            "answer": "Poland",
-            "explanation": "Germany invaded Poland from the west while the USSR invaded from the east under the 1939 Nazi-Soviet Pact."
+            "question": "Which economic system is based on private business ownership and free-market competition?",
+            "answer": "Capitalism",
+            "explanation": "The United States championed capitalist democracy with multi-party elections and open trade."
           },
           {
             "id": "aqa_cold_war_l1_dn2",
             "stage": 1,
-            "question": "In which year did the Bolshevik Revolution bring a Communist government to power in Russia?",
-            "answer": "1917",
-            "explanation": "Lenin’s Bolsheviks seized power in October 1917, creating deep Western hostility toward Soviet communism."
+            "question": "Which political and economic system places land, industry, and government under single-party state control?",
+            "answer": "Communism",
+            "explanation": "The Soviet Union was governed as a one-party communist state where Moscow directed the economy."
           },
           {
             "id": "aqa_cold_war_l1_dn3",
             "stage": 2,
-            "question": "Which pact did Stalin and Hitler sign in August 1939 before dividing Eastern Europe?",
-            "answer": "The Nazi-Soviet Pact",
-            "explanation": "Stalin signed the non-aggression pact with Hitler because he distrusted Britain and France."
+            "question": "Which three Great Powers formed the wartime \"Big Three\" Grand Alliance against Nazi Germany by 1945?",
+            "answer": "The USA, the USSR, and Britain",
+            "explanation": "Washington, Moscow, and London united temporarily to defeat Hitler despite opposing ideologies."
           },
           {
             "id": "aqa_cold_war_l1_dn4",
             "stage": 2,
-            "question": "In which month and year did Nazi Germany invade the Soviet Union, forcing Stalin to ally with Britain?",
-            "answer": "June 1941",
-            "explanation": "Hitler’s Operation Barbarossa broke the 1939 pact and pushed the USSR into the Allied camp."
+            "question": "What collective name was given to the Soviet armed forces fighting into Central and Eastern Europe in 1945?",
+            "answer": "The Red Army",
+            "explanation": "Soviet forces occupied much of Eastern Europe as Nazi Germany collapsed."
           },
           {
             "id": "aqa_cold_war_l1_dn5",
             "stage": 3,
-            "question": "Which event in December 1941 brought the United States directly into the Second World War?",
-            "answer": "The attack on Pearl Harbor",
-            "explanation": "Japan bombed the US Pacific fleet at Pearl Harbor on 7 December 1941."
+            "question": "Which country directly separated Germany in the west from the Soviet Union in the east on Europe’s post-war map?",
+            "answer": "Poland",
+            "explanation": "Control over Poland’s borders and government was the sharpest security clash between Moscow and the West."
           },
           {
             "id": "aqa_cold_war_l1_dn6",
             "stage": 3,
-            "question": "Who led the Soviet Union throughout the Second World War?",
+            "question": "Who ruled the Soviet Union as supreme dictator in 1945?",
             "answer": "Joseph Stalin",
-            "explanation": "Stalin ruled the USSR as totalitarian dictator from the late 1920s until 1953."
+            "explanation": "Stalin led the USSR from the late 1920s until his death in 1953."
           },
           {
             "id": "aqa_cold_war_l1_dn7",
             "stage": 4,
-            "question": "Who was the Prime Minister who led Britain through most of the Second World War until July 1945?",
-            "answer": "Winston Churchill",
-            "explanation": "Churchill formed the wartime coalition in May 1940 before losing the July 1945 election to Clement Attlee."
+            "question": "Why did the Soviet Union insist on friendly neighbouring governments across Eastern Europe after 1945?",
+            "answer": "To create a defensive buffer zone after losing roughly 27 million people",
+            "explanation": "Catastrophic wartime losses made Soviet leaders obsessed with border security."
           },
           {
             "id": "aqa_cold_war_l1_dn8",
             "stage": 4,
-            "question": "Which country suffered roughly 27 million dead fighting Nazi Germany between 1941 and 1945?",
-            "answer": "The Soviet Union",
-            "explanation": "Vast Soviet war deaths explain Stalin’s post-war obsession with secure border states."
+            "question": "Which German capital city was surrounded inside the Soviet occupation zone in May 1945?",
+            "answer": "Berlin",
+            "explanation": "Although located deep inside eastern Germany, Berlin itself was slated for four-power division."
           },
           {
             "id": "aqa_cold_war_l1_dn9",
             "stage": 5,
-            "question": "In which city did Hitler’s Nazi regime collapse in May 1945?",
-            "answer": "Berlin",
-            "explanation": "The Soviet Red Army captured Berlin in May 1945, forcing unconditional German surrender."
+            "question": "What secret new weapon did American scientists test in New Mexico in July 1945?",
+            "answer": "The atomic bomb",
+            "explanation": "Nuclear weapons transformed post-war diplomacy and military balance from summer 1945 onward."
           },
           {
             "id": "aqa_cold_war_l1_dn10",
             "stage": 5,
-            "question": "Which British-US-French amphibious invasion opened the Western Front in France in June 1944?",
-            "answer": "D-Day",
-            "explanation": "Delays in launching D-Day until 1944 had frustrated Stalin while the USSR bore the brunt of German armies."
+            "question": "Which two Japanese cities were struck by American atomic bombs in August 1945?",
+            "answer": "Hiroshima and Nagasaki",
+            "explanation": "These bombings forced Japan’s surrender and signalled a terrifying new nuclear age."
           }
         ]
       },
@@ -1460,7 +1460,7 @@ export default {
             ],
             "model": "<p>America’s use of atomic bombs on Hiroshima and Nagasaki in August 1945 undeniably dealt a devastating blow to superpower trust. Although Soviet spies had warned Moscow, Truman’s refusal to share nuclear technology with a wartime ally—coupled with his cryptic hint at Potsdam—convinced Stalin that Washington intended to use nuclear monopoly as diplomatic blackmail in Eastern Europe. Within days of Hiroshima, Stalin ordered Soviet scientists to build a rival bomb at all costs, transforming political friction into an existential military race.</p><p>However, blaming the 1945 breakdown solely on the atomic bomb ignores deeper ideological differences that poisoned relations long before August. American capitalism and multi-party democracy stood fundamentally opposed to Stalin’s one-party communist dictatorship. Stalin never forgot Western military intervention against the Bolsheviks in 1918, while Western leaders remembered Stalin’s 1939 pact with Hitler. The Grand Alliance formed in 1941 purely to survive Nazi conquest; once Germany surrendered in May 1945, that unifying glue dissolved immediately.</p><p>Equally decisive were the concrete territorial and political clashes at Yalta and Potsdam over Poland and Germany. Even at Yalta in February 1945, Stalin and Churchill argued fiercely over whether Poland’s post-war borders and government would answer to Moscow or London. By the July 1945 Potsdam Conference—weeks before Hiroshima—relations had already soured sharply. Roosevelt’s death handed American leadership to blunt, suspicious Harry Truman, while Stalin broke his Yalta promise of free elections by installing communist control in Warsaw. Meanwhile, bitter rows over Soviet demands for crippling German reparations forced the allies to manage their four occupation zones separately.</p><p>Crucially, these factors fed one another in a destructive spiral. Underlying ideological distrust made Truman unwilling to yield on Poland or share nuclear secrets, while Stalin’s paranoia after Hiroshima reinforced his determination to lock down Eastern Europe as a buffer zone.</p><p>Overall, while the atomic bomb dramatically accelerated nuclear suspicion and ended any hope of post-war cooperation, it was not the root cause of the breakdown. Superpower trust cracked primarily because victory in May 1945 removed the Grand Alliance’s common enemy, exposing irreconcilable ideological aims and concrete disputes over Poland and Germany that were already breaking the alliance apart at Potsdam.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -1783,7 +1783,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -1823,7 +1823,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_01_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_01_visual_story.html",
+        "num": "01"
       },
       "four_corners": {
         "prompt": "What did most damage to superpower trust between February and August 1945?",
@@ -2916,7 +2917,7 @@ export default {
             ],
             "model": "<p>There is a strong case that protecting the Soviet Union from future attack was Stalin’s primary motive for dominating Eastern Europe between 1945 and 1948. Twice within thirty years—in 1914 and 1941—German armies had smashed across Poland into Russia, killing roughly 27 million Soviet citizens in the Second World War alone. As Stalin bluntly explained in March 1946, creating a friendly buffer zone of loyal border states across Poland, Hungary, Romania, and Bulgaria offered physical security that paper promises from capitalist powers could never match.</p><p>Nevertheless, pure defence cannot explain the ruthless ideological uniformity Stalin forced onto the region. Had Stalin wanted merely friendly, neutral neighbours, non-communist coalition governments willing to cooperate with Moscow—such as Czechoslovakia between 1945 and 1947—could have survived. Instead, local communists backed by the Red Army deployed \"salami tactics\" to seize interior ministries, jail Polish Peasant Party leaders, and stage the violent February 1948 Prague coup. Spreading single-party communism and crushing political pluralism clearly mattered deeply to Soviet leaders.</p><p>Furthermore, escalating Cold War rivalry with the United States pushed Stalin from cautious control toward total dictatorship. America’s atomic monopoly after Hiroshima in August 1945, followed by Churchill’s March 1946 Iron Curtain speech and American aid offers in 1947, convinced Moscow that any independent Eastern European state might drift into the Western camp. Stalin’s June 1948 split with Marshal Tito’s Yugoslavia proved that even a loyal communist hero who liberated his own country could not be tolerated if he refused Kremlin discipline—sparking bloody purges across every other satellite state.</p><p>Crucially, defensive security and communist ideology reinforced one another in Stalin’s mind: in his worldview, capitalist democracies were inherently hostile, so only fellow communist regimes obeying Moscow could ever be trusted as safe neighbours.</p><p>Overall, defensive fear after 1941’s catastrophic invasion was the original driving force behind Stalin’s Eastern European policy. Yet because Stalin equated security exclusively with total one-party communist obedience, his defensive buffer rapidly hardened into an oppressive empire that destroyed Eastern European democracy and sparked Western containment.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -3235,7 +3236,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -3275,7 +3276,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_02_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_02_visual_story.html",
+        "num": "02"
       },
       "four_corners": {
         "prompt": "What best explains Soviet expansion across Eastern Europe between 1945 and 1948?",
@@ -4346,7 +4348,7 @@ export default {
             ],
             "model": "<p>The Marshall Plan played an immense role in cementing Europe’s economic division between 1947 and 1949. By injecting over $13 billion into sixteen Western European countries, George Marshall’s recovery programme transformed shattered cities like West Berlin into prosperous capitalist markets while slashing communist support in France and Italy. Crucially, because Marshall Aid demanded open budgets and Western economic integration, Stalin condemned it as \"dollar imperialism\", forced Poland and Czechoslovakia to refuse US funds, and launched Comecon in January 1949—splitting Europe into two incompatible trading systems.</p><p>However, arguing that the Marshall Plan divided Europe on its own overlooks the prior political rupture announced by the March 1947 Truman Doctrine. Responding to Britain’s withdrawal from Greece and Turkey—and shaped by George Kennan’s Long Telegram—Truman explicitly framed the globe as a permanent ideological clash between \"free peoples\" and \"totalitarian regimes\". By voting $400 million in military and economic aid and ending US isolationism, the Truman Doctrine established containment as an open political challenge to Moscow three months before Marshall ever spoke at Harvard.</p><p>Moreover, Soviet retaliation and prior expansion were equally vital in turning containment into a rigid continental split. Stalin had already built a communist buffer zone through salami tactics before 1947, and he replied to US initiatives not passively, but aggressively: creating Cominform in September 1947 to police satellite obedience and orchestrate Western strikes, then seizing Europe’s last eastern democracy in the February 1948 Prague coup.</p><p>Crucially, these policies acted as two halves of one strategy and one escalation cycle: the Truman Doctrine drew the ideological line, the Marshall Plan put $13 billion behind it, and Cominform and Comecon locked the eastern half shut in direct response.</p><p>Overall, while the Truman Doctrine fired the opening shot of US containment, the Marshall Plan did marginally more to make Europe’s division concrete and irreversible by 1949, turning competing ideas into two separate economic worlds—Western prosperity versus Soviet Comecon control.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -4662,7 +4664,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -4702,7 +4704,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_03_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_03_visual_story.html",
+        "num": "03"
       },
       "four_corners": {
         "prompt": "Which 1947–49 development did most to lock Europe into two rival camps?",
@@ -5785,7 +5788,7 @@ export default {
             ],
             "model": "<p>There is a compelling argument that the 1948–1949 Berlin Blockade and Airlift was the decisive turning point that locked Europe into the Cold War. Before June 1948, Germany technically remained four temporary occupation zones awaiting a final peace treaty. Stalin’s blockade of West Berlin—triggered by Western Marshall Aid and the Deutschmark—produced the first direct armed standoff between the superpowers. The eleven-month Allied Berlin Airlift proved Truman would neither retreat nor trigger nuclear war, forcing Stalin to back down in May 1949. Crucially, the siege destroyed the last hope of a united Germany, producing the democratic FRG and communist GDR, while terrifying twelve Western nations into creating NATO’s peacetime military alliance in April 1949.</p><p>However, treating Berlin as the sole turning point ignores how profoundly superpower trust had already broken in 1945. Deep ideological differences between capitalism and communism meant the Grand Alliance survived only while Nazi Germany fought. At Yalta and Potsdam in 1945, rows over Polish elections and German reparations had already stalled Allied cooperation, while America’s secret use of atomic bombs on Hiroshima and Nagasaki in August 1945 convinced Stalin he faced nuclear blackmail—prompting his rapid Soviet bomb project and tight grip on Eastern Europe.</p><p>Equally pivotal was 1947, when political and economic containment replaced wartime diplomacy altogether. Churchill’s March 1946 Iron Curtain speech sounded the warning, yet it was the March 1947 Truman Doctrine—ending US isolationism with $400 million for Greece and Turkey—and the $13 billion Marshall Plan that actively drew the battle lines. Those twin American moves provoked Stalin’s immediate retaliation through Cominform (1947), the February 1948 Prague coup, and Comecon (1949)—proving Europe was already splitting before Stalin closed Berlin’s roads.</p><p>Crucially, these events formed an escalating causal chain: 1945 broke trust, 1947 created rival economic and political doctrines, and 1948–49’s Berlin crisis tested Western resolve and turned economic rivalry into two separate German states and armed military pacts.</p><p>Overall, while 1945 and 1947 launched the ideological and economic Cold War, the Berlin Blockade and Airlift was the most decisive turning point by 1949 because it resolved the central German question through permanent partition and created NATO’s military confrontation across the Iron Curtain.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -6097,7 +6100,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -6137,7 +6140,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_04_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_04_visual_story.html",
+        "num": "04"
       },
       "four_corners": {
         "prompt": "What was the single greatest consequence of the 1948–49 Berlin Blockade and Airlift?",
@@ -7095,7 +7099,7 @@ export default {
             ],
             "model": "<p>Mao Zedong’s October 1949 Communist Revolution in China was undeniably a seismic driver of Cold War tension across Asia. By driving Chiang Kai-shek’s US-backed Nationalists to Taiwan, Mao brought a quarter of humanity into the communist camp just weeks after the USSR tested its first atomic bomb. When Mao and Stalin signed the February 1950 Sino-Soviet Treaty of mutual defence, Washington felt confronted by a monolithic communist bloc stretching from central Europe to the Pacific. Fiercely criticised at home for \"losing China\", Truman became far less willing to tolerate any further communist expansion in Asia—and when UN troops threatened China’s Yalu River frontier in October 1950, Mao’s decision to launch Chinese entry turned Korea into a ferocious superpower-backed war.</p><p>Nevertheless, Mao’s revolution did not automatically cause war on its own; superpower and Korean decisions in 1950 pulled the trigger. North Korean leader Kim Il-sung desperately pressed Stalin for weapons and permission to reunite Korea by force, exploiting Secretary Acheson’s omission of South Korea from America’s Pacific defence perimeter. Stalin’s reluctant approval of Soviet tanks and advisers made the June 1950 North Korean invasion possible, while Moscow’s UN Security Council boycott handed Truman the legal path for UN intervention.</p><p>Equally decisive was America’s rapid shift toward global military containment. Even before June 1950, Truman’s advisers drafted NSC-68 calling for massive rearmament to resist communism everywhere. By turning North Korea’s attack into a test of UN credibility and approving General MacArthur’s advance past the 38th Parallel after Inchon, Washington expanded a civil war into an international crisis that only ended with the July 1953 Panmunjom armistice.</p><p>Crucially, these forces interacted: Mao’s 1949 victory gave Kim Il-sung and Stalin confidence to gamble in Korea while simultaneously persuading Truman that America could not afford a second Asian defeat.</p><p>Overall, while Korean ambitions and US containment ignited the actual fighting in June 1950, Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty were the deeper structural turning points that globalised the Cold War beyond Europe and forced America to commit permanently to defending East Asia.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -7407,7 +7411,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -7447,7 +7451,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_05_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_05_visual_story.html",
+        "num": "05"
       },
       "four_corners": {
         "prompt": "What was the biggest turning point in the Asian Cold War between 1949 and 1953?",
@@ -7623,8 +7628,8 @@ export default {
           "question": "Why did growing US military power struggle to defeat the Vietcong?",
           "questionHeading": "Why did growing US military power struggle to defeat the Vietcong?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission escalated after Kennedy’s 1963 death into full-scale American combat deployment by 1965, showing how Domino Theory fears pulled the USA into a quagmire.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission escalated after Kennedy’s 1963 death into full-scale American combat deployment by 1965, showing how Domino Theory fears pulled the USA into a quagmire.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission grew under Kennedy to 16,300 US military personnel by November 1963, trapping Washington inside an escalating guerrilla conflict.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission grew under Kennedy to 16,300 US military personnel by November 1963, trapping Washington inside an escalating guerrilla conflict.</p>",
           "level_4": "Fighting a guerrilla war from underground tunnels and blending into villages, the Vietcong treated US troops like France’s earlier colonial occupiers, trapping subsequent presidents in escalating war by 1965–68.",
           "prose_hash": "62ad25b07b",
           "concept_widget": {
@@ -7733,7 +7738,7 @@ export default {
         {
           "stage": 5,
           "step": 5,
-          "date": "1961–1968",
+          "date": "1961–1963",
           "para_ref": "[5.1–5.2]",
           "title": "Why Guerrilla War Trapped US Power",
           "question": "Why did growing US military power struggle to defeat the Vietcong?",
@@ -7743,7 +7748,7 @@ export default {
           "trigger": "Vietcong guerrilla tunnels and local support neutralised high-tech American firepower.",
           "desc": "Vietcong guerrilla warfare • tunnels • nationalism • limits of containment",
           "connective": "Exposed how Asian nationalism frustrated superior American wealth and weapons.",
-          "prose_hash": "62ad25b07b",
+          "prose_hash": "d6237fb380",
           "heading": "Why did growing US military power struggle to defeat the Vietcong?"
         }
       ],
@@ -7805,7 +7810,7 @@ export default {
           },
           {
             "step": 5,
-            "date": "1961–1968",
+            "date": "1961–1963",
             "para_ref": "[5.1–5.2]",
             "title": "Why Guerrilla War Trapped US Power",
             "actor": "Vietcong Guerrillas & US Forces",
@@ -7814,7 +7819,7 @@ export default {
             "desc": "Vietcong guerrilla warfare • tunnels • nationalism • limits of containment",
             "connective": "Exposed how Asian nationalism frustrated superior American wealth and weapons.",
             "question": "Why did growing US military power struggle to defeat the Vietcong?",
-            "prose_hash": "62ad25b07b"
+            "prose_hash": "d6237fb380"
           }
         ]
       },
@@ -7913,13 +7918,13 @@ export default {
           "citation": "Official US Army Signal Corps photograph from jungle operations in South Vietnam.",
           "question_badge": "Human Cost & Limits",
           "question_type": "Human Cost & Limits",
-          "question": "What does Source E show about how US involvement in Vietnam had changed by the mid-1960s?",
-          "model_answer": "Source E captures American soldiers bleeding in dense jungle combat rather than merely advising Saigon from offices, showing how Kennedy’s advisory build-up escalated into costly American ground fighting.",
-          "context": "Escalating American casualties and television coverage later eroded support inside the United States, encouraging President Nixon to seek détente.",
-          "source_context": "Escalating American casualties and television coverage later eroded support inside the United States, encouraging President Nixon to seek détente.",
+          "question": "What does Source E show about how US involvement in Vietnam had changed by 1963?",
+          "model_answer": "Source E captures American combat personnel bleeding in dense jungle operations rather than advising Saigon from offices, showing how Kennedy’s build-up dragged Americans into active fighting by 1963.",
+          "context": "Deepening US involvement left 16,300 American personnel risking jungle combat in South Vietnam by late 1963, turning Eisenhower’s early advisory aid into direct military commitment.",
+          "source_context": "Deepening US involvement left 16,300 American personnel risking jungle combat in South Vietnam by late 1963, turning Eisenhower’s early advisory aid into direct military commitment.",
           "teacher_notes": {
-            "source_context": "Escalating American casualties and television coverage later eroded support inside the United States, encouraging President Nixon to seek détente. **Class Discussion:** How did rising American casualties in Vietnam affect US willingness to negotiate with Moscow and Beijing by 1972?",
-            "class_discussion": "How did rising American casualties in Vietnam affect US willingness to negotiate with Moscow and Beijing by 1972?"
+            "source_context": "Deepening US involvement left 16,300 American personnel risking jungle combat in South Vietnam by late 1963, turning Eisenhower’s early advisory aid into direct military commitment. **Class Discussion:** How did growing American casualties and advisory commitments between 1954 and 1963 make withdrawal politically harder for US presidents?",
+            "class_discussion": "How did growing American casualties and advisory commitments between 1954 and 1963 make withdrawal politically harder for US presidents?"
           },
           "image": "/images/aqa_cold_war/l06_s3_vietnam_medic.jpg",
           "src": "/images/aqa_cold_war/l06_s3_vietnam_medic.jpg",
@@ -8357,17 +8362,17 @@ export default {
         {
           "id": "aqa_cold_war_l6_q20",
           "stage": 5,
-          "question": "How did US involvement under Eisenhower and Kennedy set the stage for wider war after 1963?",
-          "q": "How did US involvement under Eisenhower and Kennedy set the stage for wider war after 1963?",
+          "question": "How did US involvement under Eisenhower and Kennedy trap Washington by late 1963?",
+          "q": "How did US involvement under Eisenhower and Kennedy trap Washington by late 1963?",
           "options": [
-            "It escalated into full-scale American combat deployment by 1965",
+            "Advisory aid grew to over 16,300 US personnel after Diem’s fall",
             "America withdrew cleanly from Asia in 1963",
             "Vietnam reunited peacefully under UN troops",
-            "France returned to rule Saigon in 1964"
+            "France returned to rule Saigon in 1963"
           ],
-          "answer": "It escalated into full-scale American combat deployment by 1965",
-          "a": "It escalated into full-scale American combat deployment by 1965",
-          "explanation": "Each US commitment raised the political cost of retreat, leading to mass troop escalation from 1965."
+          "answer": "Advisory aid grew to over 16,300 US personnel after Diem’s fall",
+          "a": "Advisory aid grew to over 16,300 US personnel after Diem’s fall",
+          "explanation": "Each commitment raised the political cost of retreat, leaving over 16,300 American advisers entangled in Vietnam by November 1963."
         }
       ],
       "exam_practice": {
@@ -8469,7 +8474,7 @@ export default {
             ],
             "model": "<p>Fear of the Domino Theory was undoubtedly the intellectual foundation driving American involvement in Vietnam between 1954 and 1963. Having recently absorbed the shocks of Mao Zedong’s 1949 Communist Revolution in China and three years of bloody stalemate in Korea, US leaders refused to view Vietnam as a local anti-colonial struggle. As President Eisenhower warned in April 1954, if Indochina fell first, neighbouring Laos, Cambodia, Thailand, and vital Western ally Japan would topple next like a row of dominoes. That core belief explains why Washington first paid eighty per cent of France’s war bill and then backed Ngo Dinh Diem in blocking the 1956 Geneva elections.</p><p>However, Domino Theory alone does not explain why American intervention escalated from dollars into 16,300 US military advisers by 1963. Equally decisive was the vacuum left by France’s crushing May 1954 defeat at Dien Bien Phu and the Geneva Accords dividing Vietnam at the 17th Parallel. Once French troops withdrew, no European power remained to contain Ho Chi Minh’s Soviet- and Chinese-backed movement, compelling Washington to shoulder direct responsibility for South Vietnam’s survival.</p><p>Moreover, events inside South Vietnam constantly pulled America deeper than Eisenhower or Kennedy originally intended. Ngo Dinh Diem’s ruthless persecution of peasants, failed Strategic Hamlets, and refusal to reform created fertile ground for the Vietcong guerrilla insurgency from 1960. Because Diem’s army kept losing to Vietcong tunnels and Ho Chi Minh Trail supplies, Kennedy expanded Green Berets and helicopter support—and backed Diem’s 1963 overthrow—largely to protect American Cold War credibility after humiliating setbacks at the Bay of Pigs and Berlin.</p><p>Crucially, these pressures locked together: Domino Theory justified intervention in principle, while French collapse and Diem’s failure dictated the scale of escalation on the ground.</p><p>Overall, while Dien Bien Phu created the opening and Diem’s incompetence forced repeated military bailouts, fear of the Domino Theory was the primary underlying reason Washington refused to walk away—turning a regional post-colonial conflict into an escalating American Cold War commitment.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -8732,10 +8737,10 @@ export default {
           {
             "badge": "Stage 5",
             "heading": "Why Guerrilla War Trapped US Power",
-            "date": "1961–1968",
+            "date": "1961–1963",
             "img": "/images/aqa_cold_war/l06_banner_dien_bien_phu_1954.jpg",
             "mode": "caviglioli_svg",
-            "stat": "1954–1963+ • Guerrillas Trap Containment",
+            "stat": "1954–1963 • Guerrillas Trap Containment",
             "html": "Guerrilla tunnels and rural hostility toward US-backed Saigon locked America into an escalating war against the <strong>Vietcong</strong>.",
             "spoken": "Why Guerrilla War Trapped US Power. Guerrilla tunnels and rural hostility toward US-backed Saigon locked America into an escalating war against the Vietcong .",
             "question": "Why did growing US military power struggle to defeat the Vietcong?",
@@ -8788,7 +8793,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -8798,8 +8803,8 @@ export default {
             "spoken": "Exam Link for KT 2.2. Link French Indochina & Domino Theory through to Why Guerrilla War Trapped US Power with precise dates and source provenance."
           }
         ],
-        "takeaway": "Across 1945–1963, Fighting a guerrilla war from underground tunnels and blending into villages, the Vietcong treated US troops like France’s earlier colonial occupiers, trapping subsequent presidents in escalating war by 1965–68.",
-        "spokenTakeaway": "Across 1945–1963, Fighting a guerrilla war from underground tunnels and blending into villages, the Vietcong treated US troops like France’s earlier colonial occupiers, trapping subsequent presidents in escalating war by 1965–68.",
+        "takeaway": "Across 1945–1963, Vietcong guerrillas fought from underground tunnels and blended into villages, trapping Eisenhower and Kennedy inside an escalating war by 1963.",
+        "spokenTakeaway": "Across 1945–1963, Vietcong guerrillas fought from underground tunnels and blended into villages, trapping Eisenhower and Kennedy inside an escalating war by 1963.",
         "vocab": [
           {
             "term": "French Indochina",
@@ -8828,7 +8833,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_06_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_06_visual_story.html",
+        "num": "06"
       },
       "four_corners": {
         "prompt": "What pulled the United States deepest into Vietnam between 1954 and 1963?",
@@ -9841,7 +9847,7 @@ export default {
             ],
             "model": "<p>There is strong evidence that the nuclear Arms Race and Space Race sharply intensified Cold War tension between 1949 and 1969. Once the USSR tested its first atomic bomb in August 1949, both superpowers poured fortunes into ever deadlier weapons: thermonuclear hydrogen bombs in 1952–53, the 15-megaton Castle Bravo blast in 1954, and the rival 1955 Warsaw Pact facing a rearmed West Germany inside NATO. When Moscow launched Sputnik in October 1957 atop an R-7 ICBM, American cities suddenly faced 30-minute missile strikes rather than hours of bomber warning. Yuri Gagarin’s April 1961 spaceflight compounded Washington’s panic, driving Kennedy’s $25 billion Apollo pledge and forcing civilians across Europe and America into fallout drills and blast bunkers.</p><p>However, claiming the Arms Race only increased tension overlooks the stabilising paradox of nuclear deterrence. Once Soviet ICBMs and American submerged Polaris submarines (1960) guaranteed unstoppable second-strike survival, both Washington and Moscow became trapped in Mutually Assured Destruction (MAD). Knowing nuclear war meant guaranteed national suicide deterred Soviet and American armies from ever firing directly on one another in Europe—even during acute standoffs over Hungary in 1956, Berlin in 1961, and Czechoslovakia in 1968.</p><p>Moreover, the staggering financial and scientific costs of the Arms and Space Races eventually created shared incentives for cooperation. By the time NASA’s Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon in July 1969, twenty-five billion dollars in Apollo spending and thousands of nuclear warheads were straining both economies—especially Soviet consumer living standards—directly paving the way for the 1963 Limited Test Ban Treaty and 1972 SALT I arms limits.</p><p>Crucially, technological breakthroughs acted as a double-edged sword: every leap like Sputnik or Polaris initially spiked fear of a \"missile gap\", yet ultimately convinced leaders that survival required rules.</p><p>Overall, while the Arms and Space Races unquestionably spiked public terror, propaganda clashes, and military alliances throughout the 1950s and early 1960s, their deeper long-term consequence was creating a \"balance of terror\" (MAD) that kept the Cold War cold and forced cautious arms control by 1972.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -10132,7 +10138,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -10172,7 +10178,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_07_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_07_visual_story.html",
+        "num": "07"
       },
       "four_corners": {
         "prompt": "Which technological or military milestone between 1949 and 1969 changed the Cold War most?",
@@ -11213,7 +11220,7 @@ export default {
             ],
             "model": "<p>There is a strong argument that the May 1960 U-2 Crisis dealt the fatal blow to Khrushchev’s policy of peaceful coexistence. Between 1955 and 1959, genuine diplomatic progress had occurred: Soviet troops left Austria, leaders met at Geneva, and Khrushchev smiled warmly alongside Eisenhower at Camp David in September 1959 to arrange the crucial May 1960 Paris Peace Summit. When Soviet missiles downed CIA pilot Gary Powers on 1 May 1960—and Moscow caught Washington lying about a lost weather plane—Khrushchev suffered fierce humiliation before Kremlin generals and Chinese critics. Eisenhower’s refusal to apologise in Paris forced Khrushchev’s walkout, ending the 1950s ‘Thaw’ overnight.</p><p>However, blaming failure solely on the 1960 U-2 incident ignores how brutally Khrushchev’s own actions in the 1956 Hungarian Uprising had already shattered illusions about his Thaw. Although Khrushchev’s February 1956 Secret Speech preached de-Stalinisation and peaceful competition, he sent 200,000 troops and 4,000 Soviet tanks into Budapest on 4 November 1956 the moment Imre Nagy threatened to hold free elections and leave the Warsaw Pact. Executing Nagy and killing over 2,500 Hungarians horrified Western opinion and proved peaceful coexistence meant keeping Eastern Europe’s satellite empire locked tight.</p><p>Moreover, structural military and territorial rivalries never stopped beneath the smiling summits. Throughout the \"Thaw\", both superpowers accelerated hydrogen bomb testing, built 30-minute ICBMs after Sputnik (1957), and formed the 1955 Warsaw Pact. Even more dangerously, Khrushchev issued a six-month ultimatum in November 1958 demanding Western troops leave West Berlin—showing Moscow still used crisis pressure whenever it suited Kremlin goals.</p><p>Crucially, underlying ideological suspicion meant neither side ever disarmed or trusted the other’s motives: Washington spied with U-2s because it feared secret Soviet missiles, while Moscow crushed Hungary because it feared NATO encirclement.</p><p>Overall, while the May 1960 U-2 Crisis pulled the trigger on the collapse of the Paris Peace Summit, peaceful coexistence had already been hollowed out since 1956 by Soviet tank repression in Hungary, relentless missile rivalry, and unresolved tension over Berlin.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -11504,7 +11511,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -11544,7 +11551,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_08_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_08_visual_story.html",
+        "num": "08"
       },
       "four_corners": {
         "prompt": "What revealed the true limits of Khrushchev’s ‘Thaw’ between 1956 and 1960?",
@@ -12615,7 +12623,7 @@ export default {
             ],
             "model": "<p>There is persuasive evidence that building the Berlin Wall in August 1961 heightened superpower hostility, especially in the immediate aftermath and in global propaganda. Overnight on 13 August 1961, barbed wire and concrete severed streets, split families, and created a shoot-to-kill death strip. Tension surged dramatically on 27 October 1961 when a dispute over US diplomatic papers brought American and Soviet battle tanks within one hundred yards of each other at Checkpoint Charlie for sixteen hours. Visually, the Wall handed the West a devastating moral weapon: President Kennedy’s June 1963 \"Ich bin ein Berliner\" speech rallied cheering crowds by mocking communism’s need to lock its own people inside.</p><p>However, in crucial strategic terms, the Berlin Wall actually reduced the risk of direct European war between Washington and Moscow. Before August 1961, East Germany’s catastrophic loss of 2.7 million refugees had driven Khrushchev to issue dangerous six-month ultimatums threatening Western access to West Berlin. Once concrete walls plugged the escape route, East Germany’s economy stabilised and Khrushchev quietly abandoned his peace-treaty deadline. Privately, Kennedy recognised this stabilising effect immediately, remarking that \"a wall is a hell of a lot better than a war.\"</p><p>Moreover, the Wall’s major long-term impact was shifting East–West rivalry away from Central Europe rather than blowing up Berlin itself. With Berlin’s boundary physically settled, both sides understood the European status quo could not be altered without nuclear suicide—leaving Khrushchev searching elsewhere, notably in Cuba by 1962, for ways to counter American strategic advantage.</p><p>Crucially, short-term public anger and long-term diplomatic stability pulled in opposite directions: Berliners suffered tragic personal division, yet superpower armies stood down from constant German crisis alerts after autumn 1961.</p><p>Overall, while the Berlin Wall sharpened ideological hostility and provoked the tense Checkpoint Charlie standoff, its deeper consequence was stabilising Europe’s most dangerous border rather than continuously raising superpower war tension.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -12906,7 +12914,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -12946,7 +12954,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_09_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_09_visual_story.html",
+        "num": "09"
       },
       "four_corners": {
         "prompt": "What mattered most about the building of the Berlin Wall in August 1961?",
@@ -13999,7 +14008,7 @@ export default {
             ],
             "model": "<p>There is a compelling case that improved superpower crisis-management was the single most important consequence of the October 1962 Cuban Missile Crisis. Having come within minutes of nuclear war during \"Black Saturday\"—when telegrams took twelve hours to translate and submarine officer Vasili Arkhipov narrowly stopped a nuclear torpedo launch—Kennedy and Khrushchev realised uncontrolled brinkmanship meant suicide. Almost immediately, Washington and Moscow installed the 1963 Hotline teleprinter link for instant leader-to-leader contact. Months later, in August 1963, both powers joined Britain in signing the Limited Test Ban Treaty banning atmospheric, space, and underwater nuclear blasts—the first meaningful nuclear arms agreement of the Cold War.</p><p>However, arguing simply that superpower relations warmed ignores serious setbacks inside Moscow and an accelerating arms race. Because Washington kept the withdrawal of its Turkey Jupiter missiles secret, the world saw Khrushchev climb down publicly while dismantling Soviet pads in Cuba. Humiliated Kremlin hardliners and Mao Zedong accused Khrushchev of capitulating to imperialism, contributing directly to his ousting in October 1964. Determined never again to back down from nuclear inferiority, Leonid Brezhnev’s new Soviet leadership poured vast resources into building thousands of ICBMs to reach strategic parity by the late 1960s.</p><p>Furthermore, safer direct communication did not stop fierce ideological and proxy rivalry elsewhere. In Cuba itself, Fidel Castro survived under US economic embargo and Soviet subsidy, while Washington escalated deeper into Vietnam to prove containment remained firm, and Moscow later crushed Czechoslovakia in 1968.</p><p>Crucially, these two outcomes were linked: Cuba forced superpowers to establish guardrails against accidental nuclear war precisely because intense geopolitical rivalry across Asia, Berlin, and space remained alive.</p><p>Overall, while Cuba never ended the Cold War or halted missile production, its decisive consequence was transforming superpower behaviour—replacing reckless nuclear brinkmanship with permanent crisis guardrails like the Hotline and Test Ban Treaty that paved the way toward 1970s Détente.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -14272,7 +14281,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -14312,7 +14321,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_10_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_10_visual_story.html",
+        "num": "10"
       },
       "four_corners": {
         "prompt": "Who won the Cuban Missile Crisis of October 1962?",
@@ -15384,7 +15394,7 @@ export default {
             ],
             "model": "<p>Alexander Dubček’s abolition of press, radio, and television censorship in April 1968 was unquestionably the immediate trigger convincing Leonid Brezhnev to launch the August 1968 invasion. Unlike Imre Nagy in 1956, Dubček repeatedly promised Czechoslovakia would remain a loyal member of the Warsaw Pact. Yet removing censorship shattered Communist Party control over public ideas almost overnight. Open debates exposed past Stalinist crimes, independent political clubs emerged, and writer Ludvík Vaculík published the explosive <em>Two Thousand Words</em> manifesto urging citizens to oust hardliners. To Brezhnev and Kremlin generals, losing monopoly over the press meant sliding irreversibly toward Western multi-party democracy.</p><p>However, censorship mattered so intensely to Moscow mainly because of wider fears for the entire Warsaw Pact alliance. Neighbouring dictators Walter Ulbricht in East Germany and Władysław Gomułka in Poland terrified Brezhnev throughout summer 1968 by warning that free Czech broadcasts and tourists would spark strikes inside their own fragile states. Strategically, Czechoslovakia also sat right on democratic West Germany’s border, forming the central military corridor of Soviet defence; Brezhnev feared NATO espionage or German Ostpolitik pulling Prague westward.</p><p>Moreover, deep ideological determination inside the Kremlin left little patience for national experiments. Having watched Khrushchev’s 1956 \"Secret Speech\" nearly lose Hungary, Brezhnev insisted one-party socialism was non-negotiable anywhere in Eastern Europe—a principle formally enshrined weeks later as the Brezhnev Doctrine.</p><p>Crucially, these factors fed one another: ending censorship turned local economic reforms into a perceived bloc-wide security emergency along West Germany’s frontier.</p><p>Overall, while Dubček’s abolition of censorship was the clearest visible spark frightening Moscow by summer 1968, the fundamental reason Brezhnev sent 500,000 tanks was protecting one-party communist survival and Warsaw Pact control across Eastern Europe.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -15675,7 +15685,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -15715,7 +15725,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_11_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_11_visual_story.html",
+        "num": "11"
       },
       "four_corners": {
         "prompt": "Why did Leonid Brezhnev crush the Prague Spring in August 1968 even though Dubček kept Czechoslovakia inside the Warsaw Pact?",
@@ -16799,7 +16810,7 @@ export default {
             ],
             "model": "<p>Economic strain inside both the United States and the Soviet Union was undoubtedly a fundamental long-term driver behind Détente and the May 1972 SALT I agreements. By 1969, America’s massive Vietnam War spending had triggered inflation, budget deficits, and furious anti-war protests at home, persuading President Richard Nixon and Henry Kissinger that capping nuclear budgets would free desperately needed domestic resources. On the Soviet side, Leonid Brezhnev’s economy was even more squeezed: pouring a fifth of national income into tanks and rockets starved Soviet farms and shops, leaving Moscow eager to purchase American grain and import Western technology to raise living standards.</p><p>However, economic trouble alone does not explain why agreement happened specifically in May 1972 rather than earlier. Equally decisive were shifting nuclear and geopolitical realities. Once the Soviet Union achieved rough nuclear parity around 1969–70, Moscow could negotiate with Washington as an equal rather than from humiliation, while both capitals recognised that expensive anti-ballistic missile (ABM) shields threatened to spark a pointless new arms spiral.</p><p>Moreover, skilful diplomacy broke twenty-year logjams in Europe and Asia. West German Chancellor Willy Brandt’s <em>Ostpolitik</em> settled border disputes with Poland and secured the September 1971 Four-Power Berlin Agreement, calming Europe’s oldest flashpoint. Above all, following violent 1969 Sino-Soviet border clashes, Nixon’s sensational February 1972 trip to Beijing to meet Mao Zedong terrified Brezhnev with the nightmare of an American–Chinese alliance—giving Nixon decisive leverage to clinch SALT I in Moscow three months later.</p><p>Crucially, economics and geopolitics reinforced one another: budget fatigue supplied the motive for compromise, while nuclear parity, <em>Ostpolitik</em>, and the China card supplied the leverage and diplomatic safe space to sign.</p><p>Overall, while Nixon’s China visit and nuclear parity provided the critical timing and strategic trigger for SALT I in May 1972, underlying economic strain in both superpowers remained the strongest continuous force driving Détente.</p>",
             "scaffolding": {
-              "acronym": "Named Factor + 2 Other Factors + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
+              "acronym": "Named factor + alternative factor(s) in depth + Inter-Factor Links + Verdict + 4 SPaG • 24 mins",
               "button_label": "Starters & Connectives",
               "sentence_starters": [
                 "There is strong evidence supporting the statement because...",
@@ -17090,7 +17101,7 @@ export default {
                 },
                 {
                   "label": "Q4 (16+4)",
-                  "sub1": "3+ Factors",
+                  "sub1": "Linked Factors",
                   "sub2": "Sustained verdict"
                 }
               ]
@@ -17130,7 +17141,8 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_12_visual_story.html"
+        "htmlUrl": "/units/aqa_cold_war/visual_sheets/lesson_12_visual_story.html",
+        "num": "12"
       },
       "four_corners": {
         "prompt": "What mattered most in bringing Nixon and Brezhnev together for SALT I in May 1972?",
@@ -17155,4 +17167,4 @@ export default {
       }
     }
   ]
-}
+};

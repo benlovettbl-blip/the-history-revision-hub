@@ -127,7 +127,7 @@ const MOCK_PAPERS = [
         '<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> and the later Jesuit mission were immediately important because they turned religious loyalty into a test of political treason. By excommunicating Elizabeth as a heretic and ordering Catholics to disobey her laws, the Papal Bull followed directly on the heels of the 1569 Northern Rebellion—convincing William Cecil and Parliament that English Catholics could no longer safely maintain quiet dual loyalty to both Rome and the Queen.</p><p>Across the 1580s, covert seminary priests from Douai and Jesuits like Edmund Campion—who printed secret tracts before his 1581 execution—sharpened government repression into lasting statute law. Fear of foreign-backed assassination during the Throckmorton and Babington Plots prompted Parliament to raise recusancy fines to £20 per month (1581), make harbouring Catholic priests high treason (1585), and pass the 1593 Five-Mile Act restricting recusants’ movement—permanently reducing active English Catholicism to a small guarded gentry minority.</p>',
     },
     q3: {
-      stem: 'Write an account of the ways in which poverty increased and government responses changed between 1558 and 1601.',
+      stem: 'Write an account of the ways in which poverty increased and government responses changed between 1568 and 1601.',
       model:
         '<p>Poverty deepened steadily after 1558 as demographic and economic shocks overwhelmed older monastic and parish charity. Rapid population growth outpaced grain supplies and jobs, wages lagged behind inflation, cloth trade slumps hit urban weavers, and landlords enclosed common fields to graze profitable sheep. Mid-reign harvest failures—culminating in four catastrophic wet summers between 1594 and 1597—pushed thousands onto roads in search of bread, while pamphlets such as Thomas Harman’s 1567 <em>Caveat for Common Cursitors</em> fuelled magistrate fear of violent ‘sturdy beggars’.</p><p>Government policy consequently evolved from harsh punishment toward structured national welfare. The 1572 Vagabonds Act ordered idle beggars whipped and bored through the ear, yet progressive towns led by Norwich (1570 census and compulsory spinning tax) and Ipswich proved local classification worked far better than whipping alone. Adopting urban lessons nationally, Parliament passed the landmark 1601 Elizabethan Poor Law—appointing parish Overseers of the Poor to raise compulsory rates supporting the impotent poor, setting able-bodied unemployed to work, and sending persistent vagrants to Houses of Correction.</p>',
     },
@@ -161,7 +161,7 @@ const MOCK_PAPERS = [
         '<p>Sir Francis Drake’s voyages were immediately important for financing Elizabeth’s fragile treasury and boosting Protestant morale without raising taxes. Completing England’s first circumnavigation aboard the <em>Golden Hind</em> (1577–80) brought home plundered Spanish Pacific silver worth over £400,000, delivering investors a 4,700% return and earning Drake a public knighthood at Deptford in defiance of King Philip II of Spain.</p><p>In the longer term, Drake reshaped European diplomacy and naval warfare. His fierce 1585–86 Caribbean raids, coupled with his bold April 1587 strike on Cadiz—destroying thirty ships and seasoned barrel staves—crippled Philip II’s Armada logistics by a year and forced open war into England’s favour. Alongside John Hawkins’s dark early entry into the transatlantic slave trade (1562–69), Walter Raleigh’s Roanoke ventures, and the 1600 East India Company charter, Drake’s seamanship forged English ocean-going confidence and laid foundations for global empire.</p>',
     },
     q3: {
-      stem: 'Write an account of how Elizabeth I’s government responded to the Puritan challenge between 1559 and 1593.',
+      stem: 'Write an account of how Elizabeth I’s government responded to the Puritan challenge between 1568 and 1593.',
       model:
         '<p>Conflict with Puritans grew out of dissatisfaction with Elizabeth’s 1559 Religious Settlement and hardened gradually into decisive royal suppression. Early Puritan clergy returning from Protestant Geneva pushed for further reform, resisting ornate surplices during the 1560s Vestments Controversy under Archbishop Matthew Parker and forming local preaching ‘prophesyings’. When moderate Archbishop Edmund Grindal refused Elizabeth’s 1576 order to ban prophesyings, the Queen suspended Grindal from office—demonstrating zero tolerance for clerical defiance of her royal supremacy.</p><p>Following Grindal’s death in 1583, Elizabeth’s firm backing for hardline Archbishop John Whitgift decisively broke Puritan organisation. Whitgift’s Three Articles forced ministers to endorse bishops and the Book of Common Prayer or lose their parishes, driving several hundred out of office. When radical Presbyterian MPs failed in Parliament and the anonymous 1588–89 Marprelate Tracts alienated moderate gentry with abusive satire, Parliament’s 1593 Seditious Sectaries Act crushed stubborn Separatists via imprisonment and execution of leaders like Henry Barrow—neutralising the Puritan political threat by 1603.</p>',
     },
@@ -388,7 +388,7 @@ function buildMockQuestionBookletHtml(mock) {
     9,
     `
     <div class="q-banner"><span>QUESTION 04</span><span>${esc(mock.q4.siteName.toUpperCase())} (0 SPaG)</span></div>
-    <div class="q-stem"><strong>0 4</strong> &nbsp;&nbsp;${esc(mock.q4.stem)} Explain your answer using your knowledge of the site and the historical context.</div>
+    <div class="q-stem"><strong>0 4</strong> &nbsp;&nbsp;${esc(mock.q4.stem)} Explain your answer. You should refer to ${esc(mock.q4.siteName)} and your contextual knowledge.</div>
     <div class="q-marks">[16 marks]</div>
     <div class="ruled-wrap">${renderRuledLines(23)}</div>`,
     true,
@@ -465,7 +465,7 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="card">
     <div class="q-head"><span class="q-title">Question 01 &bull; How Convincing Is Interpretation A?</span><span class="marks">8 Marks (AO4 &bull; 0 Provenance)</span></div>
     <div class="stem">${esc(mock.q1.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Explains convincing/unconvincing aspects with simple knowledge. <strong>Level 3 (5–6m):</strong> Detailed testing of claims inside Interpretation A against accurate knowledge. <strong>Level 4 (7–8m):</strong> Complex evaluation weighing accurate and exaggerated/omitted points inside Interpretation A with crisp contextual judgement (STRICTLY zero provenance).</div>
+    <div class="ladder"><strong>Level 2 (3–4m):</strong> Simple one-sided explanation using content OR basic knowledge (no sustained evaluation). <strong>Level 3 (5–6m):</strong> Detailed testing of claims inside Interpretation A against accurate knowledge. <strong>Level 4 (7–8m):</strong> Complex evaluation weighing accurate and exaggerated/omitted points inside Interpretation A with crisp contextual judgement (STRICTLY zero provenance).</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q1.model}</div>
   </div>
 
@@ -479,7 +479,7 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="card">
     <div class="q-head"><span class="q-title">Question 03 &bull; Write an Account</span><span class="marks">8 Marks (AO1/AO2)</span></div>
     <div class="stem">${esc(mock.q3.stem)}</div>
-    <div class="ladder"><strong>Level 2 (3–4m):</strong> Sequence of accurate events with simple links. <strong>Level 3 (5–6m):</strong> Developed analytical narrative linking causes and outcomes. <strong>Level 4 (7–8m):</strong> Complex causal account tracing turning points and cumulative change across the period.</div>
+    <div class="ladder"><strong>Level 2 (3–4m):</strong> Chronological narrative capped at max 4/8 without developed causal links. <strong>Level 3 (5–6m):</strong> Developed analytical narrative linking causes and outcomes. <strong>Level 4 (7–8m):</strong> Complex causal account tracing turning points and cumulative change across the period.</div>
     <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>${mock.q3.model}</div>
   </div>
 

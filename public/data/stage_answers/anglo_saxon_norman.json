@@ -4,22 +4,12 @@
     "lesson_1": [
       {
         "stage": 1,
+        "prose_hash": "b988dc277a",
+        "question_hash": "7f11d7f9bb",
         "passage": [
           {
-            "hint": "Anglo-Saxon society",
-            "bullet": "Anglo-Saxon society → Five-Hide Land Threshold, allowing rich ceorls to rise into thegns"
-          },
-          {
-            "hint": "social system",
-            "bullet": "social system → Around 1060, Anglo-Saxon society held roughly two million people within a clear, flexible social system"
-          },
-          {
-            "hint": "earls",
-            "bullet": "earls → Below the king stood a handful of mighty earls who governed vast regions, followed by four to five"
-          },
-          {
-            "hint": "thegns",
-            "bullet": "thegns → Bound two million people through lordship oaths while fixing every social rank with a legal blood-price"
+            "hint": "Key point 1",
+            "bullet": "Below the king stood a handful of mighty earls who governed vast regions, followed by four to five thousand local warrior landholders called thegns"
           }
         ],
         "context": [
@@ -34,22 +24,20 @@
         ],
         "stems": [
           {
-            "badge": "CAUSAL DRIVER",
-            "stem": "Driven by ____________, ____________ acted to"
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
           },
           {
-            "badge": "KEY MECHANISM",
-            "stem": "Through ____________ and ____________, royal or noble power"
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
           },
           {
-            "badge": "DIRECT IMPACT",
-            "stem": "Consequently, ____________ shifted control toward"
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
           }
         ],
-        "watch_out": "Stay within c1060 and tie Anglo-Saxon society directly to the question without drifting into other Key Topics",
-        "prose_hash": "0b6fecd629",
-        "prose_fp": "7413066d",
-        "question_hash": "3f8bf504e4"
+        "watch_out": "Link facts directly to the question: Bound two million people through lordship oaths while fixing every social rank with a legal blood-price.",
+        "prose_fp": "2d900af6"
       },
       {
         "stage": 2,
@@ -194,8 +182,8 @@
           }
         ],
         "watch_out": "Stay within c1060 and tie legal system directly to the question without drifting into other Key Topics",
-        "prose_hash": "1d03c62cdd",
-        "prose_fp": "281f1753",
+        "prose_hash": "ec8c7549dd",
+        "prose_fp": "a721f24f",
         "question_hash": "367a245ada"
       },
       {

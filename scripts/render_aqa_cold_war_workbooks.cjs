@@ -391,7 +391,7 @@ function renderFrontCover() {
     ['Q1 &bull; Source Analysis', '4m', '#0369a1', '#e0f2fe', 'Explain how Source A supports or opposes a view using detail + knowledge.'],
     ['Q2 &bull; Utility of B &amp; C', '12m', '#0f766e', '#ccfbf1', 'Evaluate Content, Provenance &amp; Own Knowledge on BOTH sources + verdict.'],
     ['Q3 &bull; Write an Account', '8m', '#b45309', '#fef3c7', 'Write 2–3 linked causal phases explaining how an event became a crisis.'],
-    ['Q4 &bull; Statement Essay', '16m + 4 SPaG', '#991b1b', '#fee2e2', 'Weigh named factor vs 2+ others, link causes &amp; sustain a clear verdict.'],
+    ['Q4 &bull; Statement Essay', '16m + 4 SPaG', '#991b1b', '#fee2e2', 'Weigh named factor vs alternative factor(s), link causes &amp; sustain a clear verdict.'],
   ]
     .map(
       ([title, m, col, bg, desc]) => `
@@ -1174,7 +1174,7 @@ function renderBackCover(lessons) {
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; font-family: 'Inter', sans-serif; font-size: 7.55pt; color: #0f172a; line-height: 1.18;">
           <div><strong>1. Cartoons (Q1 &amp; Q2):</strong> Never call cartoons “just biased”. Decode symbols and judge sources strictly at their date.</div>
           <div><strong>2. Q2 Utility (12m):</strong> Cover Content + Provenance + Own Knowledge on BOTH B and C, plus a comparative verdict.</div>
-          <div><strong>3. Q3 &amp; Q4 (8m / 16+4):</strong> Trace 2–3 escalating phases for Q3; weigh 3+ linked factors + 4/4 SPaG terms for Q4.</div>
+          <div><strong>3. Q3 &amp; Q4 (8m / 16+4):</strong> Trace 2–3 escalating phases for Q3; evaluate linked factors in depth + 4/4 SPaG terms for Q4.</div>
           <div><strong>4. Anchor Dates (1945–72):</strong> Aug 45 Hiroshima &bull; Jun 48 Airlift &bull; Oct 49 China &bull; Aug 61 Wall &bull; Oct 62 Cuba &bull; Aug 68 Prague &bull; May 72 SALT I.</div>
         </div>
       </div>

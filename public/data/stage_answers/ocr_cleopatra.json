@@ -1908,8 +1908,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "c8073ca45f",
-        "prose_fp": "754f3c83",
+        "prose_hash": "4010a8d818",
         "question_hash": "dc691d9c7b",
         "passage": [
           {
@@ -1933,19 +1932,20 @@
         ],
         "stems": [
           {
-            "badge": "DUAL PERSPECTIVE",
-            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of 32–31 bc: assembling fleets and armies across greece was ____________, which led to..."
           },
           {
-            "badge": "DECISIVE OUTCOME",
-            "stem": "As a direct result of ____________, ____________ secured..."
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
           },
           {
-            "badge": "LONGER-TERM LINK",
-            "stem": "Connecting this to ____________ highlights why..."
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
           }
         ],
-        "watch_out": "Anchor every claim in specific names and dates: Short of trained oarsmen, Antony’s sluggish giant galleys press-ganged Greek civilians."
+        "watch_out": "Link facts directly to the question: Short of trained oarsmen, Antony’s sluggish giant galleys press-ganged Greek civilians.",
+        "prose_fp": "d23d5dc6"
       },
       {
         "stage": 3,
@@ -2404,8 +2404,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "7b398ce1de",
-        "prose_fp": "fd9a1d72",
+        "prose_hash": "2d05f80a46",
+        "prose_fp": "55b9c19f",
         "question_hash": "fa875c5b75",
         "passage": [
           {
@@ -2445,8 +2445,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "769a29605c",
-        "prose_fp": "2611eff0",
+        "prose_hash": "a45825b653",
+        "prose_fp": "0ff49f78",
         "question_hash": "9a665bc010",
         "passage": [
           {

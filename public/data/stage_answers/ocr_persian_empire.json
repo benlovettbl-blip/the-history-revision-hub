@@ -452,18 +452,16 @@
       },
       {
         "stage": 3,
+        "prose_hash": "6a6d0ec862",
+        "question_hash": "adad61f4ce",
         "passage": [
           {
-            "hint": "Three architectural traditions",
-            "bullet": "Cyrus’ white limestone tomb fused a six-tier Mesopotamian-Elamite stepped plinth, an Iranian gabled house chamber, and Lydian-Ionian mouldings"
+            "hint": "Key point 1",
+            "bullet": "Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity"
           },
           {
-            "hint": "Respecting sacred elements",
-            "bullet": "Elevating the stone burial chamber eleven metres above the plain prevented a dead corpse from polluting sacred earth or sacred fire"
-          },
-          {
-            "hint": "Golden coffin and modest epitaph",
-            "bullet": "Arrian records that inside lay Cyrus’ golden coffin, Babylonian tapestries, and an inscription asking visitors not to begrudge him that small monument"
+            "hint": "Key point 2",
+            "bullet": "Built six stepped tiers off the ground—respecting Zoroastrian earth purity—ancient accounts described a golden coffin and short Persian inscription asking visitors not to begrudge Cyrus his small memorial"
           }
         ],
         "context": [
@@ -474,35 +472,33 @@
         ],
         "stems": [
           {
-            "badge": "HYBRID DESIGN",
-            "stem": "Built of white limestone, the Tomb of Cyrus blended a six-tiered ____________ plinth with an Iranian gabled chamber and..."
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of six white limestone steps and a modest epitaph was ____________, which led to..."
           },
           {
-            "badge": "RELIGIOUS PURITY",
-            "stem": "Raising the burial chamber high on stone steps respected Persian beliefs against defiling sacred ____________ while housing Cyrus’..."
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
           }
         ],
-        "watch_out": "Link the tomb’s architecture directly to OCR’s Consistent Theme on royal architecture and religion: austere dignity rather than pharaonic pyramid excess.",
-        "prose_hash": "9486d3556b",
-        "prose_fp": "9b0b6aff",
-        "question_hash": "adad61f4ce"
+        "watch_out": "",
+        "prose_fp": "78bb8699"
       },
       {
         "stage": 4,
-        "prose_hash": "a39873fbae",
+        "prose_hash": "ba4249aed8",
         "question_hash": "ac9416cebb",
         "passage": [
           {
-            "hint": "Herodotus’ Tomyris epic",
-            "bullet": "Herodotus 1.214 depicts Queen Tomyris of the Massagetae routing Cyrus and plunging his head into a wineskin of blood → warns Greek readers against imperial hubris"
+            "hint": "Key point 1",
+            "bullet": "What happened next sparked fierce ancient debate over the circumstances of Cyrus’ death"
           },
           {
-            "hint": "Competing written accounts",
-            "bullet": "Court doctor Ctesias blamed a javelin wound fighting the Derbices while Xenophon’s Cyropaedia invented a peaceful palace deathbed → exposes rival literary aims"
-          },
-          {
-            "hint": "Intact tomb at Pasargadae",
-            "bullet": "Cyrus’ white limestone tomb at Pasargadae housed an intact body in a golden coffin → contradicts Herodotus’ claim of unburied mutilation on the steppe"
+            "hint": "Key point 2",
+            "bullet": "Tomyris then crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\""
           }
         ],
         "context": [
@@ -513,16 +509,20 @@
         ],
         "stems": [
           {
-            "badge": "COMPETING TRADITIONS",
-            "stem": "While Herodotus claimed Queen ____________ of the Massagetae killed Cyrus in revenge, rival writers such as ____________ and ____________ instead..."
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
           },
           {
-            "badge": "ARCHAEOLOGICAL CHECK",
-            "stem": "Cyrus’ stepped limestone tomb at ____________ challenges Herodotus’ blood-wineskin climax because it held..."
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
           }
         ],
-        "watch_out": "Remember all writers agree Cyrus secured the steppe frontier enough to pass power peacefully to Cambyses II in 530 BC with zero revolts.",
-        "prose_fp": "153f8d80"
+        "watch_out": "",
+        "prose_fp": "89adfe2e"
       },
       {
         "stage": 5,
@@ -976,7 +976,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "279870f68c",
+        "prose_hash": "fdddefc905",
         "question_hash": "a4fedd3f1a",
         "passage": [
           {
@@ -1013,7 +1013,7 @@
           }
         ],
         "watch_out": "Never treat Herodotus' moral tale of divine punishment for the Apis bull as proven fact—compare it against Ctesias' version and Darius' cryptic Bisitun wording.",
-        "prose_fp": "8535178a"
+        "prose_fp": "1c63100e"
       },
       {
         "stage": 3,
@@ -2252,8 +2252,8 @@
           }
         ],
         "watch_out": "Mention Callisthenes’ scepticism inside Plutarch Cimon 13—examiners love candidates who know \"the famous peace\" is historically debated!",
-        "prose_hash": "d7a7f41499",
-        "prose_fp": "f3127751",
+        "prose_hash": "7e3079c0e7",
+        "prose_fp": "7a279e8b",
         "question_hash": "3f0e33325a"
       }
     ]

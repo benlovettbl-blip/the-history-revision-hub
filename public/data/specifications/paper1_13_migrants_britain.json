@@ -12,7 +12,7 @@
     "total_marks": 52,
     "duration_minutes": 80,
     "weighting": "30% of total GCSE",
-    "overview": "Section A tests the Historic Environment site (16 marks, 25 mins). Section B tests the Thematic Study across 4 eras (36 marks, 55 mins) plus 4 marks for SPaG.",
+    "overview": "Section A tests the Historic Environment (Notting Hill, 16 marks: Q1(a)/(b) 2+2m, Q2(a) 8m, Q2(b) 4m). Section B tests the Thematic Study across 4 eras (36 marks total = 4m Q3 + 12m Q4 + 16m Q5/6 + 4 marks SPaG). Paper total: 52 marks in 80 minutes.",
     "sections": [
       {
         "id": "section_a",

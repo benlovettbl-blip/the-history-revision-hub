@@ -35,8 +35,8 @@ function formatProseHtml(text) {
 function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
   const isEval16 = lesson.extended.type === 'evaluative_16';
   const extRubric = isEval16
-    ? `<strong>Edexcel Paper 2 Option B1 Q4(c) Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit balance (capped at 8/16 without own knowledge beyond stimulus) &bull; Level 3 (9–12m): Balanced explanation with own knowledge &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong>`
-    : `<strong>Edexcel Paper 2 Option B1 Q4(b) Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m, capped at 8/12 without own knowledge beyond stimulus): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong>`;
+    ? `<strong>Edexcel Paper 2 Option B1 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (old stimulus cap abolished June 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects of content</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong>`
+    : `<strong>Edexcel Paper 2 Option B1 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong>`;
 
   const q1BodyHtml =
     Array.isArray(lesson.q1.options) && lesson.q1.options.length >= 2
@@ -63,7 +63,7 @@ function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Page ${rightPage} &bull; Question 4(a): Describe Two Features [4 Marks]</span>
+          <span>Page ${rightPage} &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
           <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
         </div>
         <div class="stem-line">${lesson.q1.question}</div>
@@ -159,7 +159,7 @@ function renderWorkoutKeySection(booklet) {
     <div class="q-card" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
-        <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;Q4(a) Drills: 8m)</span>
+        <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;Q1 Drills: 8m)</span>
       </div>
       <div class="q-title">${wk.titleLeft}</div>
       <div class="clue-box"><strong>Task A Quick-Mark Order (1 &rarr; 8):</strong> ${seqSummary}</div>
@@ -182,7 +182,7 @@ function renderWorkoutKeySection(booklet) {
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Page 13 &bull; Q4(a) Two-Features Drill 1 [4 Marks]</span>
+          <span>Page 13 &bull; Q1 Features Drill 1 [4 Marks]</span>
           <span class="tariff-chip">4 Marks (2 &times; 2m)</span>
         </div>
         <div class="stem-line">${wk.drill1.question}</div>
@@ -192,7 +192,7 @@ function renderWorkoutKeySection(booklet) {
         </div>
 
         <div class="sub-q-header">
-          <span>Page 13 &bull; Q4(a) Two-Features Drill 2 [4 Marks]</span>
+          <span>Page 13 &bull; Q1 Features Drill 2 [4 Marks]</span>
           <span class="tariff-chip">4 Marks (2 &times; 2m)</span>
         </div>
         <div class="stem-line">${wk.drill2.question}</div>
@@ -216,12 +216,12 @@ function renderColdMiniMockKeySection(booklet) {
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Page 14 &bull; Question 4(a): Describe Two Features [4 Marks — 2 &times; 2m]</span>
+          <span>Page 14 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks — 2 &times; 2m]</span>
           <span class="tariff-chip">Mark Each Feature Independently out of 2</span>
         </div>
-        <div class="stem-line">4(a) &nbsp;${mm.q4a.stem}</div>
+        <div class="stem-line">1(a)/(b) &nbsp;${mm.q4a.stem}</div>
         <div class="clue-box">
-          <strong>Pearson Edexcel Paper 2 B1 Q4(a) Marking Rule:</strong> Award 1 mark for identifying a valid feature and 1 mark for accurate supporting historical detail across each of the two features.
+          <strong>Pearson Edexcel Paper 2 B1 Q1(a)/(b) Marking Rule:</strong> Award 1 mark for identifying a valid feature and 1 mark for accurate supporting historical detail across each of the two features.
         </div>
         <div class="model-box">
           <div class="wagoll-label">Feature 1 — Grade 9 Model Answer (2 / 2 Marks):</div>
@@ -236,7 +236,7 @@ function renderColdMiniMockKeySection(booklet) {
           <span>Page 15 &bull; ${mm.q4b.tariff} (Unscaffolded)</span>
           <span class="tariff-chip">12 Marks (AO1: 6 + AO2: 6)</span>
         </div>
-        <div class="stem-line">4(b) &nbsp;${mm.q4b.stem}</div>
+        <div class="stem-line">2 &nbsp;${mm.q4b.stem}</div>
         ${
           Array.isArray(mm.q4b.stimulus) && mm.q4b.stimulus.length >= 2
             ? `<div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; ${mm.q4b.stimulus[0]} &bull; ${mm.q4b.stimulus[1]}</div>`

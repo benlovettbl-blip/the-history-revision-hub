@@ -418,7 +418,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
         : [],
       prompt: 'Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.',
       examiner_tip:
-        'AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date (zero anachronistic criticism) and never dismiss cartoons as "just funny"!',
+        'AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!',
       model: ep.q1.tier_l4,
       scaffolding: {
         acronym: 'Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins',
@@ -476,7 +476,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
       question: `Q2. ${ep.q2.question}`,
       prompt: 'Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.',
       examiner_tip:
-        'AQA Paper 2A Q2 (8m) Top Band (~240–280w): Show clearly how significance CHANGED or deepened over time—do not simply tell a biography!',
+        'AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!',
       model: ep.q2.tier_l4,
       scaffolding: {
         acronym: 'Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins',
@@ -517,7 +517,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
     });
   }
 
-  // Q3: AQA 2A Q3 (8m) — Explain two ways in which X and Y were similar / different
+  // Q3: AQA 2A Q3 (8m) — Compare X and Y. In what ways were they similar?
   if (ep.q3) {
     questions.push({
       id: `aqa_health_people_l${idx + 1}_q3`,
@@ -534,14 +534,14 @@ function buildExamPracticeBlock(rawLesson, idx) {
       question: `Q3. ${ep.q3.question}`,
       prompt: 'Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.',
       examiner_tip:
-        'AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside each paragraph—never write two disconnected descriptions!',
+        'AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!',
       model: ep.q3.tier_l4,
       scaffolding: {
         acronym: '2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins',
         button_label: 'Starters & Connectives',
         sentence_starters: [
-          'One major similarity / difference lay in..., shown in the earlier era by...',
-          'By contrast / Similarly, in the later period...',
+          'One clear comparison between both periods lay in..., shown in the earlier era by...',
+          'In the later period, similarly (or by contrast), evidence shows...',
           'In the broader historical context of both periods, this mattered because...',
         ],
         connectives_label: 'Comparison Connectives',
@@ -552,7 +552,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
         tier_2m: {
           title: '2/8 Simple Comparison',
           score: '2 / 8 Marks',
-          level: 'Level 1 (Basic Difference/Similarity)',
+          level: 'Level 1 (Simple Comparison)',
           text: `<p>${ep.q3.tier_l1}</p>`,
           verdict: 'Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context.',
         },
@@ -590,12 +590,12 @@ function buildExamPracticeBlock(rawLesson, idx) {
       workbook_badge: `In Printed Era Workbook • Part ${partNum} (pp. 13–14 Dedicated Essay Spread)`,
       provenance_pill: '★ High-Yield Forecast',
       question: `Q4. ${ep.q4.question}`,
-      prompt: 'Evaluate the named factor + AT LEAST 2 other AQA factors across 3+ eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).',
+      prompt: 'Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).',
       examiner_tip:
-        'AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Never treat factors in silos—explicitly explain how Science, Government, War, and Individuals enabled each other!',
+        'AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!',
       model: ep.q4.tier_l4,
       scaffolding: {
-        acronym: 'Named Factor + 2+ Other AQA Factors • 3+ Eras • Factor Interaction + Verdict • 25 mins',
+        acronym: 'Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins',
         button_label: 'Starters & Connectives',
         sentence_starters: [
           'The named factor played a major role across British medical history, seen clearly when...',
@@ -603,7 +603,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
           'In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because...',
         ],
         connectives_label: 'Evaluative Connectives',
-        connectives_bank: ['Crucially, however', 'Interlocking with this', 'Across three eras', 'Without this foundation', 'In conclusion'],
+        connectives_bank: ['Crucially, however', 'Interlocking with this', 'Across these eras', 'Without this foundation', 'In conclusion'],
         vocab_bank: rawLesson.vocab.map((v) => v.term),
       },
       model_tiers: {
@@ -619,7 +619,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
           score: '10 / 16 + 3 SPaG',
           level: 'Level 3 (Developed Evaluation)',
           text: `<p>${ep.q4.tier_l2}</p>`,
-          verdict: 'Level 3 (10/16) — Evaluates three+ factors across eras with named evidence, needing sharper analysis of how factors enabled each other.',
+          verdict: 'Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other.',
         },
         tier_16m: {
           title: '16/16 + 4 SPaG Grade 9 ★',
@@ -627,7 +627,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
           level: 'Level 4 (AQA 16+4 Benchmark)',
           badge: 'Printed Workbook WAGOLL',
           text: ep.q4.tier_l4,
-          verdict: 'Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 3+ eras demonstrating factor interaction and a decisive, precisely written verdict.',
+          verdict: 'Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict.',
         },
       },
     });

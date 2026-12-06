@@ -147,7 +147,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "a0a1fc39c7",
+        "prose_hash": "cdff2a03b2",
         "question_hash": "ce5b26ad97",
         "passage": [
           {
@@ -192,7 +192,7 @@
           }
         ],
         "watch_out": "Parliament did not meet permanently in Tudor England—Elizabeth summoned it only thirteen times in forty-five years, chiefly when she needed emergency war taxes.",
-        "prose_fp": "051ec554"
+        "prose_fp": "ed787a43"
       },
       {
         "stage": 5,
@@ -2605,7 +2605,7 @@
     "lesson_3_4": [
       {
         "stage": 1,
-        "prose_hash": "1bfe5ac14f",
+        "prose_hash": "765e6fcee3",
         "question_hash": "df54594d4d",
         "passage": [
           {
@@ -2646,11 +2646,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Raleigh obtained a 1584 royal patent and sent scouts to prepare England’s first Virginia colony.",
-        "prose_fp": "59fb9bab"
+        "prose_fp": "1b453b7e"
       },
       {
         "stage": 2,
-        "prose_hash": "c7a0862b99",
+        "prose_hash": "b7684fe851",
         "question_hash": "aeb165abf7",
         "passage": [
           {
@@ -2695,7 +2695,7 @@
           }
         ],
         "watch_out": "Do not blame only Native hostility for the 1585 colony’s failure—Raleigh’s flawed recruitment of soldiers instead of farmers doomed the fort’s food supply from the start.",
-        "prose_fp": "b0ef5fc5"
+        "prose_fp": "5e8d5cbb"
       },
       {
         "stage": 3,
@@ -2742,8 +2742,8 @@
           }
         ],
         "watch_out": "The flagship Tiger was flooded on a sandbar, not sunk to the seabed—losing its dry seed corn and salt crippled the colony's self-sufficiency.",
-        "prose_hash": "668176a5b2",
-        "prose_fp": "5a9fbdea",
+        "prose_hash": "55fa3ee38f",
+        "prose_fp": "77c7eede",
         "question_hash": "185a99c09e"
       },
       {
@@ -2797,7 +2797,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "db10c34cae",
+        "prose_hash": "9000ffca69",
         "question_hash": "5af7977b28",
         "passage": [
           {
@@ -2842,7 +2842,7 @@
           }
         ],
         "watch_out": "The word CROATOAN carved on a post had no Maltese cross beside it—White’s pre-arranged distress signal—suggesting the settlers may have moved peacefully to live with nearby Croatoan people.",
-        "prose_fp": "af150caf"
+        "prose_fp": "e69bf50c"
       }
     ]
   }

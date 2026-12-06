@@ -131,8 +131,12 @@
         "question_hash": "477ad24c3a",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Hardrada was a towering, battle-scarred veteran who had served as royal bodyguard in Constantinople"
+            "hint": "Key evidence from paragraph [4.1]",
+            "bullet": "Hardrada was a towering, battle-scarred veteran who had served as royal bodyguard in Constantinople."
+          },
+          {
+            "hint": "Causal mechanism from [4.2]",
+            "bullet": "His claim rested on a tangled 1042 agreement between his nephew Magnus and Harthacnut, England’s last Danish ruler."
           }
         ],
         "context": [
@@ -147,19 +151,19 @@
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "ROOT TRIGGER",
+            "stem": "Harald Hardrada: The Fierce Viking Claim emerged first because ____________ left ____________ exposed."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "DECISIVE PRESSURE",
+            "stem": "Matters escalated rapidly once ____________ used ____________ to ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "WIDER CONSEQUENCE",
+            "stem": "Ultimately this proved decisive for ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Forced Harold to split England’s southern coastal watch and march north right as Normandy awaited fair winds.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Forced Harold to split England’s southern coastal watch and march north right as Normandy awaited fair winds.",
         "prose_fp": "01e87924"
       },
       {
@@ -168,8 +172,12 @@
         "question_hash": "69d0dc7ce2",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Distantly related to Edward the Confessor through Queen Emma, William insisted Edward had promised him the English crown back in 1051"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Distantly related to Edward the Confessor through Queen Emma, William insisted Edward had promised him the English crown back in 1051."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "He argued Harold himself had sworn on hidden saintly bones in 1064 to honour that succession."
           }
         ],
         "context": [
@@ -180,19 +188,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting William of Normandy’s Claim & Papal Blessing to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Transformed a disputed family promise into an international expedition poised to cross the English Channel.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Transformed a disputed family promise into an international expedition poised to cross the English Channel.",
         "prose_fp": "b6bd7465"
       }
     ],
@@ -367,8 +375,12 @@
         "question_hash": "d5f6decdac",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Four Norman knights fought their way through to Harold’s golden dragon banner, killing the king alongside his brothers Gyrth and Leofwine"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Four Norman knights fought their way through to Harold’s golden dragon banner, killing the king alongside his brothers Gyrth and Leofwine."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "Whether struck down by an arrow near his eye or hacked by cavalry swords, Harold’s fall broke English resistance."
           }
         ],
         "context": [
@@ -379,19 +391,19 @@
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "ROOT TRIGGER",
+            "stem": "Death of Harold & Decisive Norman Victory emerged first because ____________ left ____________ exposed."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "DECISIVE PRESSURE",
+            "stem": "Matters escalated rapidly once ____________ used ____________ to ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "WIDER CONSEQUENCE",
+            "stem": "Ultimately this proved decisive for ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Shattered the Anglo-Saxon royal house in a single evening, leaving survivors unable to rally another national army.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Shattered the Anglo-Saxon royal house in a single evening, leaving survivors unable to rally another national army.",
         "prose_fp": "80ec1065"
       }
     ],
@@ -443,8 +455,12 @@
         "question_hash": "80ea4240a9",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "On the Welsh frontier, English thegn Eadric the Wild raided Hereford"
+            "hint": "Key evidence from paragraph [2.1]",
+            "bullet": "On the Welsh frontier, English thegn Eadric the Wild raided Hereford."
+          },
+          {
+            "hint": "Causal mechanism from [2.2]",
+            "bullet": "Soon Harold’s elderly mother, Gytha Thorkelsdóttir, rallied citizens behind the Roman walls of Exeter in early 1068, refusing royal tribute."
           }
         ],
         "context": [
@@ -459,19 +475,19 @@
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting Early Revolts: Exeter, Edwin and Morcar to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Showed William combined sudden military sieges with smart mercy whenever rebels lacked national coordination.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Showed William combined sudden military sieges with smart mercy whenever rebels lacked national coordination.",
         "prose_fp": "38a8d5d0"
       },
       {
@@ -720,7 +736,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "30e3304503",
+        "prose_hash": "2a30db282c",
         "question_hash": "13b8ce5f25",
         "passage": [
           {
@@ -757,7 +773,7 @@
           }
         ],
         "watch_out": "Tie specific evidence squarely to the enquiry: Proved William II survived his first crisis by promising ordinary English subjects fair laws and lower taxes.",
-        "prose_fp": "813ceb3d"
+        "prose_fp": "948525a8"
       },
       {
         "stage": 5,
@@ -1089,8 +1105,12 @@
         "question_hash": "d7986270ae",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Eventually royal forests covered nearly a third of the realm, led by Hampshire’s New Forest near Winchester"
+            "hint": "Key evidence from paragraph [3.1]",
+            "bullet": "Eventually royal forests covered nearly a third of the realm, led by Hampshire’s New Forest near Winchester."
+          },
+          {
+            "hint": "Causal mechanism from [3.2]",
+            "bullet": "Their purpose combined personal leisure and royal revenue through heavy woodland fines."
           }
         ],
         "context": [
@@ -1105,19 +1125,19 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of forest laws: purpose, impact & social anger was ____________, which led to..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting Forest Laws: Purpose, Impact & Social Anger to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Provoked deep English resentment by stripping poor villagers of firewood, grazing, and meat to indulge royal hunting.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Provoked deep English resentment by stripping poor villagers of firewood, grazing, and meat to indulge royal hunting.",
         "prose_fp": "c547d046"
       },
       {
@@ -1167,8 +1187,12 @@
         "question_hash": "8a501cf864",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Economically, commissioners spotted under-taxed manors immediately—enabling William and William II Rufus to squeeze every penny of Danegeld and feudal relief without letting barons hide hidden revenues"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Economically, commissioners spotted under-taxed manors immediately—enabling William and William II Rufus to squeeze every penny of Danegeld and feudal relief without letting barons hide hidden revenues."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "Politically and legally, English people nicknamed it \"Domesday\"—Day of Final Judgement—because no appeal existed against its verdict."
           }
         ],
         "context": [
@@ -1179,19 +1203,19 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of domesday’s significance for royal control was ____________, which led to..."
+            "badge": "EVIDENCE POINT",
+            "stem": "A crucial feature of Domesday’s Significance for Royal Control was ____________, shown when ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "STRATEGIC EFFECT",
+            "stem": "This strengthened ____________ and weakened ____________ because ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "EVALUATION",
+            "stem": "Therefore, Domesday’s Significance for Royal Control demonstrates that ____________ mattered most when..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Completed the conquest on parchment by locking tax dues, knight quotas, and Norman titles permanently under royal authority.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Completed the conquest on parchment by locking tax dues, knight quotas, and Norman titles permanently under royal authority.",
         "prose_fp": "fbb913c9"
       }
     ],
@@ -1243,8 +1267,12 @@
         "question_hash": "15edee1181",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Men ploughed, ditched, and hedged from sunrise to dusk"
+            "hint": "Key evidence from paragraph [2.1]",
+            "bullet": "Men ploughed, ditched, and hedged from sunrise to dusk."
+          },
+          {
+            "hint": "Causal mechanism from [2.2]",
+            "bullet": "Meanwhile women spun wool, milked cows, tended geese, brewed ale, and joined summer reaping beside children scaring crows off newly sown seed."
           }
         ],
         "context": [
@@ -1259,19 +1287,19 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of peasant work, food & seasonal hardship was ____________, which led to..."
+            "badge": "CONQUEST CONTEXT",
+            "stem": "Between 1066 and c1100, ____________ shaped Peasant Work, Food & Seasonal Hardship through ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "TURN & CONSEQUENCE",
+            "stem": "Once ____________ occurred, ordinary villagers / elites faced ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "SYNTHESIS",
+            "stem": "Linking this stage to wider Norman rule reveals how ____________ sustained..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Proved peasant survival depended on gruelling family labour and simple grain-and-vegetable diets before and after 1066.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Proved peasant survival depended on gruelling family labour and simple grain-and-vegetable diets before and after 1066.",
         "prose_fp": "0e694536"
       },
       {
@@ -1280,8 +1308,12 @@
         "question_hash": "289f9c775c",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Families built low one- or two-room cottages using local oak frames filled with woven hazel sticks plastered in sticky mud, dung, and straw beneath steep thatched roofs"
+            "hint": "Key evidence from paragraph [3.1]",
+            "bullet": "Families built low one- or two-room cottages using local oak frames filled with woven hazel sticks plastered in sticky mud, dung, and straw beneath steep thatched roofs."
+          },
+          {
+            "hint": "Causal mechanism from [3.2]",
+            "bullet": "Without glass windows or stone chimneys, wood smoke from a central hearth drifted thickly through roof thatch."
           }
         ],
         "context": [
@@ -1296,19 +1328,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "CONTINUITY ANCHOR",
+            "stem": "In Peasant Housing & Village Church Life, ____________ largely endured because ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "SHIFT & MECHANISM",
+            "stem": "Under Norman rule, ____________ reshaped ____________ by ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "OVERALL JUDGEMENT",
+            "stem": "Weighing both sides, ____________ outweighed ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Left peasant cottages almost unchanged in timber and thatch while Norman lords gradually rebuilt village churches in stone.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Left peasant cottages almost unchanged in timber and thatch while Norman lords gradually rebuilt village churches in stone.",
         "prose_fp": "cf3a7467"
       },
       {
@@ -1354,12 +1386,16 @@
       },
       {
         "stage": 5,
-        "prose_hash": "5e70ab60c4",
+        "prose_hash": "dbe8dff1f5",
         "question_hash": "da51748f12",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Imagine an Anglo-Saxon ploughman falling asleep in 1060 and waking in 1095 inside a peaceful Hampshire or Cambridgeshire hamlet"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Imagine an Anglo-Saxon ploughman falling asleep in 1066 and waking in 1095 inside a peaceful Hampshire or Cambridgeshire hamlet."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "He would still recognise open strips, ox teams, barley bread, vegetable pottage, smoky wattle-and-daub cottages, and familiar English speech."
           }
         ],
         "context": [
@@ -1370,26 +1406,26 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of weighing continuity vs change in rural england was ____________, which led to..."
+            "badge": "CONTINUITY ANCHOR",
+            "stem": "In Weighing Continuity vs Change in Rural England, ____________ largely endured because ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "SHIFT & MECHANISM",
+            "stem": "Under Norman rule, ____________ reshaped ____________ by ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "OVERALL JUDGEMENT",
+            "stem": "Weighing both sides, ____________ outweighed ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Revealed that rural England kept its ancient farming bedrock while bowing to steeper feudal demands.",
-        "prose_fp": "cbf7e539"
+        "watch_out": "Tie specific evidence squarely to the enquiry: Revealed that rural England kept its ancient farming bedrock while bowing to steeper feudal demands.",
+        "prose_fp": "43268fbf"
       }
     ],
     "lesson_8": [
       {
         "stage": 1,
-        "prose_hash": "5241cae6f5",
+        "prose_hash": "0d6fb12406",
         "question_hash": "00d67493ee",
         "passage": [
           {
@@ -1426,7 +1462,7 @@
           }
         ],
         "watch_out": "Tie specific evidence squarely to the enquiry: Turned old Saxon garrison burhs and quiet castle gates into bustling French-and-English commercial hubs.",
-        "prose_fp": "73ef76ff"
+        "prose_fp": "01d9d75e"
       },
       {
         "stage": 2,
@@ -1434,8 +1470,12 @@
         "question_hash": "26e547a124",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Towns such as Bury St Edmunds, Boston, and Southampton gained vibrant plazas where rural villagers sold surplus butter, grain, and fleece for silver coins"
+            "hint": "Key evidence from paragraph [2.1]",
+            "bullet": "Towns such as Bury St Edmunds, Boston, and Southampton gained vibrant plazas where rural villagers sold surplus butter, grain, and fleece for silver coins."
+          },
+          {
+            "hint": "Causal mechanism from [2.2]",
+            "bullet": "Internationally, linking England to Normandy permanently redirected trade and commerce."
           }
         ],
         "context": [
@@ -1450,19 +1490,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting Markets, Cross-Channel Trade & Commerce to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Boosted English east-and-south coast ports into wealthy gateways exporting raw wool for Flemish cloth and French wine.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Boosted English east-and-south coast ports into wealthy gateways exporting raw wool for Flemish cloth and French wine.",
         "prose_fp": "8fc8f8cf"
       },
       {
@@ -1553,8 +1593,12 @@
         "question_hash": "b28f7a07e9",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Economically, England’s silver flowed toward Normandy’s wars and continental trade"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Economically, England’s silver flowed toward Normandy’s wars and continental trade."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "Meanwhile, booming wool exports and stone building enriched port burgesses, French artisans, and royal treasurers while squeezing rural villeins."
           }
         ],
         "context": [
@@ -1565,19 +1609,19 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of language & wide social consequences of conquest was ____________, which led to..."
+            "badge": "KEY FACTOR",
+            "stem": "During Language & Wide Social Consequences of Conquest, ____________ became central because ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "CAUSAL LINK",
+            "stem": "As a direct result of ____________, ____________ transformed ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "LONG-TERM SIGNIFICANCE",
+            "stem": "Beyond the immediate clash, this shaped ____________ down to c1100 by..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Revealed how conquest reshaped culture and daily speech into the divided roots of modern English.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Revealed how conquest reshaped culture and daily speech into the divided roots of modern English.",
         "prose_fp": "98a414a9"
       }
     ],
@@ -1752,8 +1796,12 @@
         "question_hash": "18e062f225",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "From 1075 onward, Lanfranc shifted those cathedral seats straight into major fortified towns: Lincoln, Thetford, Old Sarum, Chichester, and Chester"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "From 1075 onward, Lanfranc shifted those cathedral seats straight into major fortified towns: Lincoln, Thetford, Old Sarum, Chichester, and Chester."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "Putting cathedrals beside royal castles bound bishop and sheriff into twin pillars of urban authority."
           }
         ],
         "context": [
@@ -1764,19 +1812,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting Urban Sees & Canterbury Primacy Over York to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Centralised English Church authority in Canterbury while partnering smoothly with King William I until 1087.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Centralised English Church authority in Canterbury while partnering smoothly with King William I until 1087.",
         "prose_fp": "c7863d54"
       }
     ],
@@ -1906,7 +1954,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "26f1c61860",
+        "prose_hash": "e498042cb4",
         "question_hash": "427caa4442",
         "passage": [
           {
@@ -1943,7 +1991,7 @@
           }
         ],
         "watch_out": "Tie specific evidence squarely to the enquiry: Extended Church oversight straight down from cathedral thrones into every village altar and tithe barn.",
-        "prose_fp": "013dc4b7"
+        "prose_fp": "cc2e092e"
       },
       {
         "stage": 5,
@@ -1990,8 +2038,12 @@
         "question_hash": "46279ebfbc",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops, and freeing the Church completely from royal taxes"
+            "hint": "Key evidence from paragraph [1.1]",
+            "bullet": "In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops, and freeing the Church completely from royal taxes."
+          },
+          {
+            "hint": "Causal mechanism from [1.2]",
+            "bullet": "In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome."
           }
         ],
         "context": [
@@ -2006,24 +2058,24 @@
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting William I & Pope Gregory VII: Firm Royal Boundaries to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Established clear royal control over English bishops and papal letters long before Rufus inherited the throne.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Established clear royal control over English bishops and papal letters long before Rufus inherited the throne.",
         "prose_fp": "d6e932d1"
       },
       {
         "stage": 2,
-        "prose_hash": "1f586420fd",
+        "prose_hash": "daa1d0f7fa",
         "question_hash": "551243e32b",
         "passage": [
           {
@@ -2060,7 +2112,7 @@
           }
         ],
         "watch_out": "Tie specific evidence squarely to the enquiry: Turned royal-Church cooperation into angry financial extortion, shocking monks and provoking confrontation with Rome.",
-        "prose_fp": "1ed35269"
+        "prose_fp": "f842bc56"
       },
       {
         "stage": 3,
@@ -2068,8 +2120,12 @@
         "question_hash": "d3a60cdabe",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Fearing eternal damnation for robbing churches, Rufus vowed reform—forcing weeping Italian scholar Archbishop Anselm of Bec Abbey to take Canterbury as bishops jammed the pastoral staff into his fist"
+            "hint": "Key evidence from paragraph [3.1]",
+            "bullet": "Fearing eternal damnation for robbing churches, Rufus vowed reform—forcing weeping Italian scholar Archbishop Anselm of Bec Abbey to take Canterbury as bishops jammed the pastoral staff into his fist."
+          },
+          {
+            "hint": "Causal mechanism from [3.2]",
+            "bullet": "Anselm warned he was a weak old sheep yoked to an untamed young bull."
           }
         ],
         "context": [
@@ -2084,19 +2140,19 @@
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "ROOT TRIGGER",
+            "stem": "Anselm Becomes Reluctant Archbishop of Canterbury emerged first because ____________ left ____________ exposed."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "DECISIVE PRESSURE",
+            "stem": "Matters escalated rapidly once ____________ used ____________ to ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "WIDER CONSEQUENCE",
+            "stem": "Ultimately this proved decisive for ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Paired an unyielding Gregorian reformer against an arrogant warrior king—making a clash inevitable.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Paired an unyielding Gregorian reformer against an arrogant warrior king—making a clash inevitable.",
         "prose_fp": "51ed5cf5"
       },
       {
@@ -2146,8 +2202,12 @@
         "question_hash": "d8f2f8bdd4",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Though Rufus quietly recognised Urban II to obtain the pallium himself, he soon hauled Anselm into court claiming his Canterbury knights in Wales were poorly equipped"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Tired of constant bullying and empty abbeys, Anselm sailed into voluntary exile in 1097."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "Rufus promptly reclaimed Canterbury’s income and rewarded Flambard with Durham in 1099."
           }
         ],
         "context": [
@@ -2158,19 +2218,19 @@
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "ROOT TRIGGER",
+            "stem": "Anselm’s Exile & The Investiture Controversy emerged first because ____________ left ____________ exposed."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "DECISIVE PRESSURE",
+            "stem": "Matters escalated rapidly once ____________ used ____________ to ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "WIDER CONSEQUENCE",
+            "stem": "Ultimately this proved decisive for ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Turned a personal English quarrel into part of Europe’s widest struggle over whether kings or popes chose bishops.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Turned a personal English quarrel into part of Europe’s widest struggle over whether kings or popes chose bishops.",
         "prose_fp": "b01d31c8"
       }
     ],
@@ -2222,8 +2282,12 @@
         "question_hash": "408cc367b4",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Haunted by guilt over Hastings bloodshed, king and barons sought prayers to save their souls from purgatory"
+            "hint": "Key evidence from paragraph [2.1]",
+            "bullet": "Haunted by guilt over Hastings bloodshed, king and barons sought prayers to save their souls from purgatory."
+          },
+          {
+            "hint": "Causal mechanism from [2.2]",
+            "bullet": "They founded grand new Benedictine houses like Battle Abbey and turned cathedrals like Durham into monasteries."
           }
         ],
         "context": [
@@ -2238,19 +2302,19 @@
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "ROOT TRIGGER",
+            "stem": "Growth of Benedictine Houses & Cluniac Orders emerged first because ____________ left ____________ exposed."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "DECISIVE PRESSURE",
+            "stem": "Matters escalated rapidly once ____________ used ____________ to ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "WIDER CONSEQUENCE",
+            "stem": "Ultimately this proved decisive for ____________ because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Multiplied English monastic numbers dramatically while tying English priories straight to French mother abbeys.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Multiplied English monastic numbers dramatically while tying English priories straight to French mother abbeys.",
         "prose_fp": "283b1716"
       },
       {
@@ -2462,8 +2526,12 @@
         "question_hash": "4177be1d0b",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "William I ordered the fortress around 1078 under monk-architect Bishop Gundulf of Rochester"
+            "hint": "Key evidence from paragraph [3.1]",
+            "bullet": "William I ordered the fortress around 1078 under monk-architect Bishop Gundulf of Rochester."
+          },
+          {
+            "hint": "Causal mechanism from [3.2]",
+            "bullet": "Rising 27 metres beside the south-east Roman wall, the keep watched both Thames shipping and restless London citizens."
           }
         ],
         "context": [
@@ -2478,19 +2546,19 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of 2028 specified site: the white tower, london was ____________, which led to..."
+            "badge": "KEY FACTOR",
+            "stem": "During 2028 Specified Site: The White Tower, London, ____________ became central because ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "CAUSAL LINK",
+            "stem": "As a direct result of ____________, ____________ transformed ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "LONG-TERM SIGNIFICANCE",
+            "stem": "Beyond the immediate clash, this shaped ____________ down to c1100 by..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Showcases how thick walls, first-floor doors, and St John’s Chapel broadcast irreversible Norman rule over London.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Showcases how thick walls, first-floor doors, and St John’s Chapel broadcast irreversible Norman rule over London.",
         "prose_fp": "9e0a1539"
       },
       {
@@ -2540,8 +2608,12 @@
         "question_hash": "7bf8182ea2",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2"
+            "hint": "Key evidence from paragraph [5.1]",
+            "bullet": "Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2."
+          },
+          {
+            "hint": "Causal mechanism from [5.2]",
+            "bullet": "Always tie site-specific physical evidence directly to wider Norman power, society, or faith."
           }
         ],
         "context": [
@@ -2552,19 +2624,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "PRACTICAL ACTION",
+            "stem": "Applying ____________ across ____________ enabled Norman rulers to ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "SOCIAL & POLITICAL REACH",
+            "stem": "Consequently, ____________ shifted while enforcing ____________ over..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "WIDER NORMAN LINK",
+            "stem": "Connecting Answering Paper 2B Question 4 & Launching the Studio to ____________ shows that power rested on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below.",
+        "watch_out": "Tie specific evidence squarely to the enquiry: Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below.",
         "prose_fp": "9177f2b8"
       }
     ]

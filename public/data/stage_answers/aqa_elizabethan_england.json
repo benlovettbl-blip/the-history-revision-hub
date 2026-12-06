@@ -41,7 +41,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "dd1586f8c0",
+        "prose_hash": "df8e5884a1",
         "question_hash": "49bec120a5",
         "passage": [
           {
@@ -74,7 +74,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Bound ambitious landowners directly to the Queen’s goodwill in London and across English counties.",
-        "prose_fp": "9d6766b7"
+        "prose_fp": "a9e48efb"
       },
       {
         "stage": 3,
@@ -976,7 +976,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "76d2a4a2ca",
+        "prose_hash": "d7e54b7b72",
         "question_hash": "e78f532de7",
         "passage": [
           {
@@ -1009,7 +1009,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Turned roaming street players into wealthy shareholders running commercial stages for thousands daily.",
-        "prose_fp": "5a6bc73d"
+        "prose_fp": "9dc47ad6"
       },
       {
         "stage": 3,
@@ -1126,7 +1126,7 @@
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "460bc14b78",
+        "prose_hash": "1dda200542",
         "question_hash": "c36808354f",
         "passage": [
           {
@@ -1159,7 +1159,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Left more mouths competing for fewer jobs while weekly farm wages bought half as much bread.",
-        "prose_fp": "362645b9"
+        "prose_fp": "edde4fb5"
       },
       {
         "stage": 2,
@@ -1200,7 +1200,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "d122409c71",
+        "prose_hash": "4099543c2c",
         "question_hash": "dc6ec8b0de",
         "passage": [
           {
@@ -1233,7 +1233,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Separated deserving poor widows and orphans from idle vagabonds whipped under the 1572 Vagabonds Act.",
-        "prose_fp": "57885308"
+        "prose_fp": "a2da9781"
       },
       {
         "stage": 4,
@@ -2098,7 +2098,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "4e4696ccb8",
+        "prose_hash": "13aadefee4",
         "question_hash": "9989d20e15",
         "passage": [
           {
@@ -2131,7 +2131,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Sabotaged Spain’s food barrels and forced cautious, seasick Medina Sidonia into flawed Channel command.",
-        "prose_fp": "ef9f72b9"
+        "prose_fp": "89d9be6e"
       },
       {
         "stage": 3,

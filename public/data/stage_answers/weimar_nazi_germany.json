@@ -921,7 +921,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "a147c1ad7a",
+        "prose_hash": "f88e88642c",
         "question_hash": "70d78e0bda",
         "passage": [
           {
@@ -962,7 +962,7 @@
           }
         ],
         "watch_out": "Weimar’s Golden Twenties culture did not unite Germany—modern Berlin thrilled international audiences while alienating millions of traditionalist voters.",
-        "prose_fp": "a0c08f55"
+        "prose_fp": "642402e2"
       }
     ],
     "lesson_2_1": [
@@ -2292,8 +2292,8 @@
           }
         ],
         "watch_out": "German courts were not abolished altogether—instead, existing judges and the new People's Court twisted legal procedures into weapons of Nazi terror.",
-        "prose_hash": "2708eb5cc7",
-        "prose_fp": "30883d55",
+        "prose_hash": "66e4c83e8e",
+        "prose_fp": "0fa077fc",
         "question_hash": "120e385b71"
       },
       {

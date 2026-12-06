@@ -83,8 +83,8 @@
               "lessonIndex": 0,
               "recallPrompt": "Why did medieval people link illness to God and astrology?",
               "facts": [
-                null,
-                null,
+                "Medieval Britons believed God sent disease to punish sin and test faith, while physicians used astrology and Zodiac Man charts to check whether planetary alignments made treatments safe.",
+                "Hippocrates rejected supernatural causes and argued the body contained Four Humours—blood, phlegm, yellow bile, and black bile—which caused illness whenever they fell out of balance.",
                 "Specification focus: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness Four Humours, miasma, astrology, God."
               ],
               "examLens": {
@@ -113,9 +113,9 @@
               "lessonIndex": 0,
               "recallPrompt": "How were medieval doctors trained, and how did they diagnose illness?",
               "facts": [
-                null,
-                null,
-                "undefined (Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery Rhazes, Avicenna, Abulcasis)."
+                "Galen developed the Theory of Opposites and believed one Creator designed the body, so the Christian Church approved his books, while bad smells called miasma seemed to match filthy streets.",
+                "Medieval doctors studied Galen and Hippocrates in Latin at universities like Oxford for seven years without practical experiments, diagnosing wealthy patients through urine charts, pulse checks, and star charts.",
+                "Medieval doctors prescribed bloodletting with lancets, leeches, or heated cups, purging with emetics and laxative clysters, and complex herbal mixtures like theriac to force excess humours out. (Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery Rhazes, Avicenna, Abulcasis)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -130,7 +130,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -155,8 +155,8 @@
               "lessonIndex": 1,
               "recallPrompt": "Why was Islamic medicine under Rhazes and Avicenna so important?",
               "facts": [
-                null,
-                null,
+                "Islamic hospitals treated all patients for free, Rhazes distinguished smallpox from measles and tested Galen clinically, and Avicenna’s Canon of Medicine became the core European textbook for centuries.",
+                "Abulcasis invented over 200 illustrated surgical instruments and dissolving catgut stitches in Al-Tasrif, while trade, the Crusades, and translators in Spain and Salerno carried Arabic texts into Latin Europe.",
                 "Specification focus: Surgery in medieval times: ideas and techniques barber-surgeons, John of Arderne, cauterisation, wound men."
               ],
               "examLens": {
@@ -185,9 +185,9 @@
               "lessonIndex": 1,
               "recallPrompt": "Why was John of Arderne such an unusual and successful medieval surgeon?",
               "facts": [
-                null,
-                null,
-                "undefined (Role of apothecaries, wise women, and herbal remedies)."
+                "Barber-surgeons trained through apprenticeships, used Wound Man charts, wine as a mild antiseptic, and hot iron cauterisation to stop bleeding, but pain, blood loss, and infection barred deep operations.",
+                "John of Arderne gained battlefield skill in the Hundred Years’ War, invented a painkilling ointment and specialist fistula operation achieving over 50% survival, and founded the Guild of Surgeons.",
+                "Apothecaries mixed affordable herbal remedies and spices in town shops, while village wise women and midwives delivered babies and treated everyday ailments using effective plants like honey, willow bark, and garlic. (Role of apothecaries, wise women, and herbal remedies)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -202,7 +202,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -227,8 +227,8 @@
               "lessonIndex": 2,
               "recallPrompt": "In what ways did Christianity both help and hinder medieval medicine?",
               "facts": [
-                null,
-                null,
+                "Christianity helped by preserving medical manuscripts, founding universities, and funding hospitals, yet hindered progress by promoting Galen’s authority, banning routine human dissection, and arresting critics like Roger Bacon.",
+                "Over 1,100 Christian hospitals such as St Bartholomew’s and St Leonard’s offered warm beds, clean linen, wholesome food, and daily prayers—focused on care rather than medical cure—while separate lazar houses isolated lepers.",
                 "Specification focus: Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems."
               ],
               "examLens": {
@@ -257,9 +257,9 @@
               "lessonIndex": 2,
               "recallPrompt": "What sanitation problems did medieval towns face, and how did they respond?",
               "facts": [
-                null,
-                null,
-                "undefined (Limits of medieval town councils and king’s ordinances on street cleanliness)."
+                "Monasteries were wealthy, isolated beside fast rivers, and followed strict rules linking cleanliness to godliness, building lead conduits, settling tanks, lavatorium wash-basins, and flushing rere-dorter latrines.",
+                "Medieval towns suffered from unpaved muddy streets, butchers’ offal, leaking cesspits beside drinking wells, and fouled rivers, though councils did build conduits and hire rakers and gong farmers.",
+                "Although town councils issued fines and king’s ordinances like the 1388 Statute of Cambridge banned dumping dung in rivers, low tax income, few officials, and ignorance of germs meant streets stayed filthy. (Limits of medieval town councils and king’s ordinances on street cleanliness)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -274,7 +274,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -299,8 +299,8 @@
               "lessonIndex": 3,
               "recallPrompt": "How did the Black Death reach Britain, and what symptoms terrified victims?",
               "facts": [
-                null,
-                null,
+                "Carried along trade routes to Melcombe Regis in Dorset in June 1348, the Black Death struck in bubonic form (painful swollen buboes) and airborne pneumonic form, killing victims within days.",
+                "Medieval Britons blamed the Black Death on God punishing human sin, a rare 1345 alignment of planets, poisonous miasma air, and unbalanced Four Humours—never suspecting fleas or bacteria.",
                 "Specification focus: Beliefs about causes of the Black Death God, planets, miasma, humours."
               ],
               "examLens": {
@@ -329,9 +329,9 @@
               "lessonIndex": 3,
               "recallPrompt": "What medical treatments and prevention attempts were used against the plague?",
               "facts": [
-                null,
-                null,
-                "undefined (Treatments, prevention attempts flagellants, quarantine, herbal posies, and social/public health impact)."
+                "Priests led fasting, prayers, and candlelit processions, people wore charms and lit huge church candles, and bands of flagellants marched from town to town whipping themselves to beg God’s forgiveness.",
+                "Doctors tried bloodletting, lancing buboes, and strapping plucked chickens to sores, while prevention included carrying herbal posies, lighting sweet fires against miasma, and early quarantine of ships and sick houses.",
+                "Killing around 40% of Britain’s population caused severe labour shortages, higher peasant wages, the 1351 Statute of Labourers, the 1381 Peasants’ Revolt, and temporary royal clean-up laws—yet medical beliefs barely changed. (Treatments, prevention attempts flagellants, quarantine, herbal posies, and social/public health impact)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -346,7 +346,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -380,8 +380,8 @@
               "lessonIndex": 4,
               "recallPrompt": "How did the printing press and Royal Society encourage new medical ideas?",
               "facts": [
-                null,
-                null,
+                "The printing press spread accurate, cheap medical books and diagrams beyond Church control, while the Royal Society (1660) promoted the scientific method—testing claims through experiments and publishing Philosophical Transactions.",
+                "Andreas Vesalius dissected executed criminals himself at Padua and published On the Fabric of the Human Body (1543), proving Galen wrong on the jawbone, breastbone, and heart septum.",
                 "Specification focus: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey."
               ],
               "examLens": {
@@ -410,9 +410,9 @@
               "lessonIndex": 4,
               "recallPrompt": "How did William Harvey prove that blood circulates around the body?",
               "facts": [
-                null,
-                null,
-                "undefined (Role of the printing press, Royal Society, and scientific method in spreading ideas)."
+                "During war in 1536, Ambroise Paré ran out of boiling oil by chance and used a soothing ointment of egg yolk, rose oil, and turpentine that healed soldiers far better, later replacing cautery with silk ligatures.",
+                "William Harvey studied Padua’s vein valves, dissected cold-blooded animals, calculated how much blood the heart pumped, and proved in De Motu Cordis (1628) that the heart pumps one continuous supply of blood in a closed loop.",
+                "Conservative physicians mocked Harvey and patients left him, doctors still lacked germ theory or anaesthetics and kept prescribing bloodletting, and capillaries remained unseen until Malpighi’s microscope in 1661. (Role of the printing press, Royal Society, and scientific method in spreading ideas)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -427,7 +427,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -452,8 +452,8 @@
               "lessonIndex": 5,
               "recallPrompt": "How did new remedies and Thomas Sydenham begin to change treatment in the 1600s?",
               "facts": [
-                null,
-                null,
+                "While bloodletting continued, global trade brought new remedies like Peruvian cinchona bark for malaria, and Thomas Sydenham championed bedside observation, iron for anaemia, and cool therapy instead of heavy bleeding.",
+                "With licensed doctors expensive and no laws regulating drugs, travelling quacks used newspapers and showmanship to sell patent medicines like Daffy’s Elixir laced with alcohol or opium that numbed pain without curing disease.",
                 "Specification focus: Traditional and new methods of treatments; quackery and patent medicines."
               ],
               "examLens": {
@@ -482,9 +482,9 @@
               "lessonIndex": 5,
               "recallPrompt": "How did London’s 1665 Lord Mayor’s orders go further than 1348 rules?",
               "facts": [
-                null,
-                null,
-                "undefined (The Great Plague of London 1665: beliefs about causes, plague doctors, and Lord Mayor’s orders)."
+                "Killing up to 100,000 Londoners, the 1665 Great Plague revealed strong continuity with 1348: people still blamed God, planets, and miasma, and hired plague doctors wearing herb-stuffed beak masks while still missing fleas.",
+                "The Lord Mayor’s orders enforced strict 40-day house quarantine marked by red crosses and armed watchmen, employed female searchers of the dead, banned theatres and funerals, burned street fires, and culled stray animals.",
+                "Funded by wealthy donors, voluntary hospitals like Guy’s (1724) and Thomas Coram’s Foundling Hospital (1741) replaced closed monastic hospices, employed doctors to cure the sick, and became teaching centres. (The Great Plague of London 1665: beliefs about causes, plague doctors, and Lord Mayor’s orders)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -499,7 +499,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -524,8 +524,8 @@
               "lessonIndex": 6,
               "recallPrompt": "How did the training and status of surgeons and physicians change in the 1700s?",
               "facts": [
-                null,
-                null,
+                "In 1745 surgeons split from barbers to form the Company of Surgeons (later Royal College of Surgeons, 1800), requiring hospital ward training and formal exams, while Edinburgh and London hospitals modernised medical study.",
+                "Scottish pioneer John Hunter applied experiments to battlefield wounds and anatomy, famously proving in 1785 that tying an artery above a knee aneurysm saved a coachman’s leg without risky amputation.",
                 "Specification focus: Changes to the training and status of surgeons and physicians; founding of voluntary hospitals e.g. Guy’s, Foundling Hospital."
               ],
               "examLens": {
@@ -554,9 +554,9 @@
               "lessonIndex": 6,
               "recallPrompt": "How did Hunter influence the training of future British surgeons?",
               "facts": [
-                null,
-                null,
-                "undefined (Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons)."
+                "Hunter built an anatomical collection of nearly 14,000 human and animal specimens to teach pathology and surgery, though strict limits on legal corpses forced London anatomy schools to buy bodies from grave-robbing resurrection men.",
+                "As surgeon to King George III and teacher at St George’s Hospital, Hunter trained hundreds of British surgeons—including Edward Jenner—urging \"Don’t think, try\" and publishing influential books on wounds, teeth, and blood.",
+                "Without anaesthetics or germ theory, operations remained agonisingly fast races against shock and infection, while male colleges excluded women and man-midwives pushed traditional female midwives aside. (Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -571,7 +571,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -596,8 +596,8 @@
               "lessonIndex": 7,
               "recallPrompt": "How did Lady Mary Montagu bring inoculation to Britain, and why was it risky?",
               "facts": [
-                null,
-                null,
+                "Having survived smallpox herself, Lady Mary Wortley Montagu witnessed Turkish variolation in 1717 and brought smallpox inoculation to London in 1721, yet scratching live smallpox pus into arms could still kill patients or spark fresh outbreaks.",
+                "In May 1796, Gloucestershire doctor Edward Jenner infected eight-year-old James Phipps with cowpox pus from milkmaid Sarah Nelmes, then proved six weeks later that live smallpox could no longer infect him, publishing his Inquiry in 1798.",
                 "Specification focus: Smallpox inoculation Lady Mary Wortley Montagu and Edward Jenner’s 1796 cowpox vaccination."
               ],
               "examLens": {
@@ -626,9 +626,9 @@
               "lessonIndex": 7,
               "recallPrompt": "How did the Royal Jennerian Society and Parliament help vaccination spread?",
               "facts": [
-                null,
-                null,
-                "undefined (Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act)."
+                "Opposition came from inoculators fearing lost income, clergy calling animal pus ungodly, cartoons like Gillray’s (1802) mocking cow-sprouting victims, poor storage ruining samples, and the Royal Society doubting Jenner because he could not explain how it worked.",
+                "Parliament awarded Jenner £30,000 in grants, the Royal Jennerian Society (1803) vaccinated 12,000 Londoners in eighteen months, Napoleon vaccinated his army, and the 1840 Vaccination Act banned risky inoculation and funded free vaccines.",
+                "The 1853 compulsory Vaccination Act made infant vaccination mandatory for the first time, breaking laissez-faire; despite Anti-Vaccination League protests, stricter 1871 enforcement slashed UK deaths and launched global eradication (1980). (Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -643,7 +643,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -664,78 +664,6 @@
           "id": "kt3_1",
           "code": "3.1",
           "title": "The development of Germ Theory and its impact on Britain",
-          "dateFence": "c1800–c1900",
-          "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
-          "linkedLessonIndices": [
-            8
-          ],
-          "anchors": [
-            {
-              "id": "kt3_1_a1",
-              "title": "Three Surgical Barriers & Early Anaesthetics & Simpson, Chloroform, Greener & Victoria",
-              "dateTag": "1800–1846",
-              "lessonIndex": 8,
-              "recallPrompt": "Why did early anaesthetics like nitrous oxide and ether have major flaws?",
-              "facts": [
-                null,
-                null,
-                "Specification focus: Louis Pasteur’s Germ Theory 1861 and its challenge to spontaneous generation and miasma."
-              ],
-              "examLens": {
-                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
-                "points": [
-                  {
-                    "label": "Q1 Source Utility (8m)",
-                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on three surgical barriers & early anaesthetics."
-                  },
-                  {
-                    "label": "Q2 Explain Significance (8m)",
-                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
-                  },
-                  {
-                    "label": "Q3 Compare Two Periods (8m)",
-                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
-                  }
-                ]
-              },
-              "questionSearchTerm": "anaesthetics"
-            },
-            {
-              "id": "kt3_1_a2",
-              "title": "Joseph Lister & Carbolic Acid Antiseptics, Opposition to Joseph Lister’s Methods & Aseptic Operating Theatres & Women Doctors",
-              "dateTag": "1867–1880",
-              "lessonIndex": 8,
-              "recallPrompt": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
-              "facts": [
-                null,
-                null,
-                "undefined (Robert Koch’s microbe hunting anthrax, TB, cholera, Paul Ehrlich’s magic bullets, and British vaccines)."
-              ],
-              "examLens": {
-                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
-                "points": [
-                  {
-                    "label": "Q1 Utility Trap",
-                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
-                  },
-                  {
-                    "label": "Q3 Cross-Era Bridge",
-                    "text": "Link c1800–c1900 directly to another era to prove thematic mastery."
-                  },
-                  {
-                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
-                  }
-                ]
-              },
-              "questionSearchTerm": "black period of surgery"
-            }
-          ]
-        },
-        {
-          "id": "kt3_2",
-          "code": "3.2",
-          "title": "A revolution in surgery: anaesthetics and antiseptics",
           "dateFence": "1861–1909",
           "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
           "linkedLessonIndices": [
@@ -743,15 +671,15 @@
           ],
           "anchors": [
             {
-              "id": "kt3_2_a1",
+              "id": "kt3_1_a1",
               "title": "Louis Pasteur’s Germ Theory (1861) & Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
               "dateTag": "1857–1861",
               "lessonIndex": 9,
               "recallPrompt": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
               "facts": [
-                null,
-                null,
-                "Specification focus: Anaesthetics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler."
+                "Asked why French beer soured, Louis Pasteur boiled broth inside curved swan-neck flasks (1861) proving sealed broth stayed sterile until air-borne microbes entered—smashing spontaneous generation and miasma.",
+                "Driven by Franco-German rivalry and funded by Germany’s government, Robert Koch grew pure bacteria on solid agar dishes and stained them with dyes to identify the exact germs causing anthrax (1876), TB (1882), and cholera (1883).",
+                "Specification focus: Louis Pasteur’s Germ Theory 1861 and its challenge to spontaneous generation and miasma."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -773,15 +701,15 @@
               "questionSearchTerm": "germ theory"
             },
             {
-              "id": "kt3_2_a2",
+              "id": "kt3_1_a2",
               "title": "New Vaccines & Acceptance in Britain, Paul Ehrlich & the First Magic Bullet & Why Germ Theory Was a Turning Point — & Its Limits",
               "dateTag": "1890–1909",
               "lessonIndex": 9,
               "recallPrompt": "How did Paul Ehrlich and Sahachiro Hata create the first magic bullet (1909)?",
               "facts": [
-                null,
-                null,
-                "undefined (Antiseptics and aseptic surgery: Joseph Lister carbolic acid, 1865, opposition to Lister, and aseptic operating theatres)."
+                "By chance in 1879, Pasteur’s assistant injected weakened chicken cholera germs that gave immunity, unlocking anthrax (1881) and rabies (1885) vaccines; in Britain, John Tyndall and Lister overcame Dr Henry Bastian’s opposition, inspiring British vaccines for typhoid and diphtheria.",
+                "Realising chemical dyes stained specific germs, Paul Ehrlich searched for a chemical \"magic bullet\" to kill bacteria inside blood; in 1909 Japanese bacteriologist Sahachiro Hata tested compound 606—Salvarsan 606—curing deadly syphilis.",
+                "Germ Theory overturned 2,000 years of humours and miasma, proved why Lister’s surgery and Snow’s clean water worked, and launched vaccines and Salvarsan 606—yet doctors still lacked safe antibiotics for most everyday bacterial infections until the 1930s–1940s. (Robert Koch’s microbe hunting anthrax, TB, cholera, Paul Ehrlich’s magic bullets, and British vaccines)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -796,11 +724,83 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
               "questionSearchTerm": "swan-neck flask"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "A revolution in surgery: anaesthetics and antiseptics",
+          "dateFence": "c1800–c1900",
+          "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Three Surgical Barriers & Early Anaesthetics & Simpson, Chloroform, Greener & Victoria",
+              "dateTag": "1800–1846",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did early anaesthetics like nitrous oxide and ether have major flaws?",
+              "facts": [
+                "Although Humphry Davy noticed nitrous oxide in 1799 and Robert Liston used ether in London in 1846, nitrous oxide was too weak for major operations while ether burned patients’ lungs and exploded near oil lamps.",
+                "James Simpson discovered chloroform in 1847; after Hannah Greener’s 1848 overdose, John Snow’s inhaler regulated doses and Queen Victoria’s 1853 royal birth ended opposition—yet deeper operations caused the deadly Black Period of Surgery.",
+                "Specification focus: Anaesthetics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on three surgical barriers & early anaesthetics."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "anaesthetics"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Joseph Lister & Carbolic Acid Antiseptics, Opposition to Joseph Lister’s Methods & Aseptic Operating Theatres & Women Doctors",
+              "dateTag": "1867–1880",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
+              "facts": [
+                "Reading Pasteur’s Germ Theory, Joseph Lister soaked bandages, instruments, and wounds in carbolic acid to save eleven-year-old Jamie Greenlees in 1865 and slashed Glasgow ward mortality from 46% to 15%.",
+                "Surgeons opposed Lister because carbolic acid burned and cracked their hands, the spray stung eyes and slowed operations, Lister kept changing his methods, and many senior doctors still refused to believe invisible germs existed.",
+                "Building on Lister, German and American pioneers developed aseptic operating theatres using steam autoclaves (1886), boiled gowns, masks, and Halsted’s rubber gloves (1889) to keep germs out completely, while Elizabeth Garrett Anderson broke barriers for women doctors. (Antiseptics and aseptic surgery: Joseph Lister carbolic acid, 1865, opposition to Lister, and aseptic operating theatres)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1800–c1900 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "black period of surgery"
             }
           ]
         },
@@ -821,8 +821,8 @@
               "lessonIndex": 10,
               "recallPrompt": "Why did public health worsen sharply in Britain’s 19th-century industrial towns?",
               "facts": [
-                null,
-                null,
+                "Rapid factory migration caused extreme overcrowding in cheap, damp back-to-back housing with no sewers, dozens sharing one overflowing privy, and water drawn from rivers and wells soaked in raw sewage.",
+                "Cholera struck in 1831–32, 1848–49, and 1853–54 killing rich and poor alike in hours, yet Victorian governments clung to laissez-faire attitudes—believing the state should not raise taxes or meddle with landlords’ property.",
                 "Specification focus: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes."
               ],
               "examLens": {
@@ -851,9 +851,9 @@
               "lessonIndex": 10,
               "recallPrompt": "Why did the 1848 Public Health Act have only limited impact across Britain?",
               "facts": [
-                null,
-                null,
-                "undefined (Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery)."
+                "Edwin Chadwick’s 1842 Report used grim statistics to prove dirty slums caused disease and early deaths among breadwinners—pushing families onto workhouse poor rates—so building clean water supplies and sewers would save taxpayers money.",
+                "Passed amid the 1848 cholera panic, the 1848 Public Health Act set up a Central Board of Health, yet remained voluntary for most towns; greedy \"Dirty Party\" ratepayers blocked spending and forced Chadwick out in 1854.",
+                "Mapping Soho deaths around the Broad Street pump and spotting unaffected brewery and workhouse staff, John Snow removed the handle, found a leaking cesspit beside the well, and ran his Grand Experiment—yet doctors stuck to miasma until Germ Theory. (Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -868,7 +868,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -893,8 +893,8 @@
               "lessonIndex": 11,
               "recallPrompt": "Why did the Great Stink of 1858 force Parliament to act after years of delay?",
               "facts": [
-                null,
-                null,
+                "During the scorching summer of 1858, raw sewage baking on the Thames outside Westminster choked MPs despite lime-soaked curtains; fearing miasma and mocked by Punch’s Father Thames cartoon, Parliament approved £3 million for sewers in eighteen days.",
+                "Chief engineer Joseph Bazalgette built 83 miles of double-width brick interceptor sewers, 1,100 miles of street sewers, huge pumping stations at Abbey Mills and Crossness, and Thames Embankments—carrying sewage safely downriver and ending London cholera permanently.",
                 "Specification focus: The Great Stink 1858 and Joseph Bazalgette’s London sewer network."
               ],
               "examLens": {
@@ -923,9 +923,9 @@
               "lessonIndex": 11,
               "recallPrompt": "What did the compulsory 1875 Public Health Act force British councils to provide?",
               "facts": [
-                null,
-                null,
-                "undefined (The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire)."
+                "Pasteur’s 1861 Germ Theory proved dirty water directly bred killer microbes, removing scientific excuses, while the 1867 Reform Act gave skilled urban working-class men the vote—forcing MPs to promise sanitary reform to win elections.",
+                "Passed by Benjamin Disraeli’s government, the compulsory 1875 Public Health Act legally forced every town council to provide clean water, proper sewers, rubbish collection, street lighting, public toilets, and a paid Medical Officer of Health.",
+                "The 1875 Act marked the end of laissez-faire because Parliament accepted a permanent legal duty to regulate housing, water, food, and sewers—slashing typhoid and cholera deaths and opening the path to 1906–11 Liberal Reforms. (The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -940,7 +940,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -974,8 +974,8 @@
               "lessonIndex": 12,
               "recallPrompt": "How did Fleming find penicillin in 1928, and why was it ignored for ten years?",
               "facts": [
-                null,
-                null,
+                "Returning from holiday in 1928, Alexander Fleming spotted Penicillium mould killing Staphylococcus bacteria on an unwashed dish; yet because he could not purify pure penicillin or win funding, his 1929 paper lay ignored for ten years.",
+                "Oxford scientists Howard Florey, Ernst Chain, and Norman Heatley purified penicillin in makeshift bedpans, proved it saved four infected mice in 1940, and saw policeman Albert Alexander recover in 1941 before supplies ran out.",
                 "Specification focus: Discovery and development of penicillin: Alexander Fleming 1928, Howard Florey, Ernst Chain, and US wartime mass production."
               ],
               "examLens": {
@@ -1004,9 +1004,9 @@
               "lessonIndex": 12,
               "recallPrompt": "How did the pharmaceutical industry grow, and what changed after thalidomide?",
               "facts": [
-                null,
-                null,
-                "undefined (Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments)."
+                "Because bombed British factories were busy making weapons, Florey flew to the USA in 1941; after Pearl Harbor, US government funding backed Pfizer and Merck to mass-produce 2.3 million doses in deep tanks for D-Day (1944).",
+                "Following Prontosil (1932), penicillin, and streptomycin for TB (1943), a global pharmaceutical industry produced hundreds of vaccines and antibiotics—yet the 1957–61 thalidomide birth-defect tragedy forced strict testing under the 1968 Medicines Act.",
+                "Over-prescribing and unfinished pill courses bred antibiotic resistance such as MRSA superbugs, while fears of chemical side-effects and stress led many Britons to try alternative treatments like acupuncture and herbalism alongside NHS care. (Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -1021,7 +1021,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -1046,8 +1046,8 @@
               "lessonIndex": 13,
               "recallPrompt": "What medical advances did WWI spark in X-rays, blood, and shell shock?",
               "facts": [
-                null,
-                null,
+                "WWI deployed mobile X-rays to locate shrapnel, used Landsteiner’s blood groups and sodium citrate in Robertson’s 1917 blood banks to conquer blood loss, adopted the Thomas Splint, and forced doctors to treat shell shock at hospitals like Craiglockhart.",
+                "In WWI, Harold Gillies pioneered tubed pedicle skin grafts for shattered faces at Sidcup; in WWII, his cousin Archibald McIndoe used saline baths, skin grafts, and the \"Guinea Pig Club\" to rebuild burned RAF pilots’ faces and confidence at East Grinstead.",
                 "Specification focus: First and Second World Wars: plastic surgery Harold Gillies, Archibald McIndoe, blood transfusions, X-rays, and shell shock."
               ],
               "examLens": {
@@ -1076,9 +1076,9 @@
               "lessonIndex": 13,
               "recallPrompt": "How have CT/MRI scanners and radiation therapy transformed diagnosis and care?",
               "facts": [
-                null,
-                null,
-                "undefined (Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics)."
+                "Building on Rosalind Franklin’s X-ray images, Crick and Watson discovered the DNA double helix in 1953; mapping human genes in the Human Genome Project (1990–2003) enabled genetic screening for cystic fibrosis and breast-cancer risk.",
+                "Godfrey Hounsfield’s CT scanner (1971), MRI magnetic scanners, ultrasound, and fibre-optic endoscopes let doctors inspect internal organs cleanly without cutting, while targeted radiation therapy and chemotherapy destroy tumours precisely.",
+                "Following Christiaan Barnard’s 1967 heart transplant and 1980s anti-rejection drugs like cyclosporine, kidney, liver, and heart transplants became routine, while keyhole and robotic surgery cut through tiny incisions to slash infection and recovery times. (Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -1093,7 +1093,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -1118,8 +1118,8 @@
               "lessonIndex": 14,
               "recallPrompt": "Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?",
               "facts": [
-                null,
-                null,
+                "Charles Booth found 30% of Londoners in poverty and Seebohm Rowntree proved 28% in York fell below the poverty line through low pay, illness, or old age—not laziness—while 40% of Boer War recruits failed army medicals, sparking a national fitness panic.",
+                "Driven by David Lloyd George and Winston Churchill, the Liberal government introduced Free School Meals (1906), School Medical Inspections (1907), and Old Age Pensions (1908) paying five shillings weekly to over-70s outside the workhouse.",
                 "Specification focus: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms 1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance."
               ],
               "examLens": {
@@ -1148,9 +1148,9 @@
               "lessonIndex": 14,
               "recallPrompt": "How did the Second World War transform British attitudes towards state welfare?",
               "facts": [
-                null,
-                null,
-                "undefined (Impact of the Second World War, the 1942 Beveridge Report Five Giants, and changing expectations of state welfare)."
+                "Under the 1911 National Insurance Act (\"ninepence for fourpence\"), workers paid 4d, employers 3d, and the state 2d for free GP visits and 10s weekly sick pay—yet it excluded wives, children, hospital stays, and the long-term unemployed.",
+                "WWII evacuation shocked middle-class hosts by exposing slum children’s lice and rickets, rationing improved working-class nutrition, the Emergency Medical Service ran hospitals nationally, and shared Blitz sacrifice built huge demand for universal state welfare.",
+                "Sir William Beveridge’s 1942 Report sold 600,000 copies by declaring war on Five Giants—Want, Disease, Ignorance, Squalor, and Idleness—proposing cradle-to-the-grave social security and a free National Health Service for all. (Impact of the Second World War, the 1942 Beveridge Report Five Giants, and changing expectations of state welfare)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -1165,7 +1165,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },
@@ -1190,8 +1190,8 @@
               "lessonIndex": 15,
               "recallPrompt": "Why did the BMA oppose Bevan’s NHS plans before July 1948?",
               "facts": [
-                null,
-                null,
+                "The BMA feared doctors would lose income and independence as state employees, voting 90% against Bevan; he overcame opposition by allowing private pay-beds and generous consultant merit awards—launching the NHS on 5 July 1948.",
+                "The NHS gave working-class women, children, and families free GPs, hospitals, maternity care, dentists, and spectacles for the first time—unleashing massive demand that forced modest 1951 prescription and dental charges while life expectancy jumped.",
                 "Specification focus: Creation of the National Health Service 1948 under Aneurin Bevan and opposition from the BMA."
               ],
               "examLens": {
@@ -1220,9 +1220,9 @@
               "lessonIndex": 15,
               "recallPrompt": "How have modern public health campaigns fought smoking, obesity, and epidemics?",
               "facts": [
-                null,
-                null,
-                "undefined (Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns smoking, obesity, epidemics)."
+                "Medical triumphs created an ageing population needing decades of chronic care for dementia, arthritis, and heart disease, while advanced CT/MRI scanners, cancer drugs, and keyhole robots sent rising healthcare costs soaring past £180 billion yearly.",
+                "Following Richard Doll’s 1950 lung-cancer proof, governments banned tobacco ads, outlawed indoor smoking (2007), and introduced plain packs; they fought obesity via the 2018 sugar tax and Change4Life, and met HIV/AIDS and COVID-19 with mass warnings and vaccines.",
+                "No single factor worked alone: Science & Technology unlocked core breakthroughs (Germ Theory, DNA), Individuals pioneered them (Jenner, Lister, Bevan), Communication spread them, War and Chance accelerated them, Religion shifted from dominant to limited, and Government scaled them nationwide. (Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns smoking, obesity, epidemics)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
@@ -1237,7 +1237,7 @@
                   },
                   {
                     "label": "Q4 Factor Essay (16m + 4 SPaG)",
-                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                    "text": "Weigh the named AQA factor against alternative factor(s) across 2+ chronological eras with explicit factor links and a sustained verdict."
                   }
                 ]
               },

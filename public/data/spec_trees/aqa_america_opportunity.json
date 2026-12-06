@@ -113,7 +113,7 @@
               "facts": [
                 "Republican policies combined protective tariffs (Fordney-McCumber 1922), tax cuts for the rich, and laissez-faire hands-off regulation, boosting corporate profits and tempting millions into a reckless stock market boom.",
                 "When European farms recovered after WWI, American farmers suffered severe overproduction and falling prices, while old industries—coal, textiles, and railways—lost markets to oil, rayon, and motor lorries.",
-                "Despite rising national income, stark inequalities of wealth left the richest 5% holding a third of all personal income while 42% of American families—especially rural, Black, and old-industry households—lived below the poverty line. (Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways)."
+                "Despite rising national income, stark inequalities of wealth left the richest 5% holding a third of all personal income while 42% of American families—especially rural, Black, and old-industry households—lived below the poverty line. (Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways; Hire purchase consumer credit, agricultural overproduction, and uneven prosperity of the boom)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -149,7 +149,7 @@
               "facts": [
                 "Black musicians carried jazz from New Orleans to Chicago and Harlem, while Hollywood’s silent films and 1927 sound talkies drew over 100 million weekly cinema tickets by 1929.",
                 "Over 600 radio stations broadcast live sport and jazz into 10 million living rooms, turning stars like Babe Ruth into national idols, while the affordable motor car gave teenagers and families unprecedented weekend freedom.",
-                "Specification focus: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car."
+                "Specification focus: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -178,8 +178,8 @@
               "recallPrompt": "How did ‘flappers’ challenge traditional expectations of women in cities?",
               "facts": [
                 "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s.",
-                "Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—tripling divorce rates by 1929.",
-                "While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery. (Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality)."
+                "Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—doubling divorce rates compared with 1914.",
+                "While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery. (African-American culture and the Harlem Renaissance)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -209,7 +209,7 @@
             {
               "id": "kt1_3_a1",
               "title": "The 18th Amendment, Volstead Act & Reasons for Prohibition & Speakeasies, Bootleggers & Homemade Moonshine",
-              "dateTag": "1919–1920",
+              "dateTag": "1920",
               "lessonIndex": 2,
               "recallPrompt": "Why did moral reformers win Prohibition in January 1920?",
               "facts": [
@@ -275,7 +275,7 @@
             {
               "id": "kt1_4_a1",
               "title": "The Red Scare & Palmer Raids & Closing the Door: 1921 & 1924 Immigration Restrictions",
-              "dateTag": "1919–1921",
+              "dateTag": "1920–1921",
               "lessonIndex": 3,
               "recallPrompt": "What sparked the 1919–1920 Red Scare and how did authorities respond?",
               "facts": [
@@ -318,7 +318,7 @@
                 "points": [
                   {
                     "label": "Q5 In What Ways (8m)",
-                    "text": "Trace contrasting impacts across race, class, region, or gender during 1915–1929."
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1920–1929."
                   },
                   {
                     "label": "Strict Period Fence",
@@ -386,7 +386,7 @@
               "facts": [
                 "Without federal dole payments, jobless families relied on charity breadlines for soup and bread, sold apples on street corners, and built scrap-wood shanty towns nicknamed Hoovervilles after the President they blamed.",
                 "Already weakened in the 1920s, farmers saw wheat and cotton prices collapse below harvest costs while over-ploughed plains suffered severe drought, creating the Dust Bowl that buried crops and displaced 2.5 million people.",
-                "Herbert Hoover trusted \"rugged individualism\" and charity over direct relief, then ordered tanks and tear gas to clear twenty thousand peaceful Bonus Army veterans in 1932, handing Franklin D. Roosevelt a sweeping landslide election win. (Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election)."
+                "Herbert Hoover trusted \"rugged individualism\" and charity over direct relief, then ordered tanks and tear gas to clear twenty thousand peaceful Bonus Army veterans in 1932, handing Franklin D. Roosevelt a sweeping landslide election win. (Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election; Buying 'on the margin', agricultural overproduction, bank failures, and 1933 mass unemployment)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -695,7 +695,7 @@
               "facts": [
                 "Thurgood Marshall’s NAACP victory in Brown v. Board of Education (1954) banned segregated schools, though southern states resisted fiercely; in 1955, an all-white jury’s acquittal of fourteen-year-old Emmett Till’s killers shocked the nation.",
                 "Rosa Parks’s 1955 arrest launched the 381-day Montgomery Bus Boycott led by Martin Luther King Jr. until courts banned bus segregation; in 1957, Governor Faubus blocked nine Black teenagers at Little Rock Central High, forcing Eisenhower to send paratroopers.",
-                "Specification focus: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957."
+                "Specification focus: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -725,7 +725,7 @@
               "facts": [
                 "Starting in Greensboro in 1960, seventy thousand students joined non-violent Sit-Ins that desegregated lunch counters in over one hundred cities; in 1961, CORE Freedom Riders braved Klan firebombs in Alabama until Washington enforced integrated interstate travel.",
                 "In spring 1963, Birmingham police chief Bull Connor turned fire hoses and dogs on non-violent child marchers on live TV; that August, 250,000 people joined the March on Washington where Martin Luther King Jr. delivered \"I Have a Dream\".",
-                "Signed by Lyndon B. Johnson in July 1964, the Civil Rights Act banned segregation in public places and workplaces; after violent beatings during 1965 Selma marches, the Voting Rights Act banned literacy tests and tripled Black voter registration in the South. (Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965)."
+                "Signed by Lyndon B. Johnson in July 1964, the Civil Rights Act banned segregation in public places and workplaces; after violent beatings during 1965 Selma marches, the Voting Rights Act banned literacy tests and tripled Black voter registration in the South. (Freedom Rides CORE and Diane Nash and assassination of Martin Luther King Jr. 1968)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -827,7 +827,7 @@
               "facts": [
                 "John F. Kennedy’s \"New Frontier\" raised the minimum wage, funded slum clearance, created the Peace Corps, and sparked the Apollo space race; however, southern Democrats and Republicans blocked his Medicare and education bills until his 1963 assassination.",
                 "Winning a huge 1964 landslide, Lyndon B. Johnson launched the Great Society and War on Poverty: 1965 laws created Medicare (health insurance for over-65s) and Medicaid (medical cover for the poor), cutting overall US poverty from 22% to 12%.",
-                "Specification focus: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty."
+                "Specification focus: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
@@ -851,13 +851,13 @@
             {
               "id": "kt3_4_a2",
               "title": "Head Start, Education & Limits of the Great Society, Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW & The Equal Rights Amendment, Roe v. Wade (1973) & Limits",
-              "dateTag": "1963–1970",
+              "dateTag": "1970–1973",
               "lessonIndex": 11,
               "recallPrompt": "How did Betty Friedan, Equal Pay, and NOW launch feminism?",
               "facts": [
                 "Johnson’s 1965 Education Act sent $1 billion to poor schools, Head Start prepared deprived toddlers, and Pell grants widened university entry; however, rising overseas military costs squeezed anti-poverty budgets and conservatives claimed welfare created dependency.",
                 "In 1963, Congress passed the Equal Pay Act while Betty Friedan’s \"The Feminine Mystique\" exposed suburban boredom as \"the problem that has no name\"; in 1966 she co-founded NOW to fight job discrimination and win childcare and equality.",
-                "Congress passed the Equal Rights Amendment in 1972 and Title IX barred college sex bias, though Phyllis Schlafly’s STOP ERA campaign stalled ratification; in January 1973, the Supreme Court’s Roe v. Wade ruling legalised first-trimester abortion nationwide. (Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973)."
+                "Congress passed the Equal Rights Amendment in 1972 and Title IX barred college sex bias, though Phyllis Schlafly’s STOP ERA campaign stalled ratification; in January 1973, the Supreme Court’s Roe v. Wade ruling legalised first-trimester abortion nationwide. (Women's Liberation Movement, Title IX 1972, Phyllis Schlafly, and STOP ERA)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec A (8145/1A/D)",

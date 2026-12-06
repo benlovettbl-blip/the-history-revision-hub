@@ -527,7 +527,7 @@ export function normalizeExamTariff(qObj = {}) {
     ((rawTariff.match(/(\d+)/) || [])[1] ? parseInt(rawTariff.match(/(\d+)/)[1], 10) : 0);
 
   const hasSpag =
-    Boolean(qObj.spagMarks || qObj.spag_marks) ||
+    Boolean(qObj.spagMarks || qObj.spag_marks || qObj.spag) ||
     /spag|16\s*\+\s*4|20\s*\+\s*5/.test(combined);
 
   // OCR J198 20-mark Essay (Period Study +5 SPaG OR Depth Study Set-Sources Essay)
@@ -633,15 +633,16 @@ export function normalizeExamTariff(qObj = {}) {
         family: 'aqa_historic_env_16',
       };
     }
-    if (rawType.includes('aqa_factors_16_spag') || rawType.includes('aqa_essay_16_spag')) {
+    if (rawType.includes('aqa_factors_16_spag') || rawType.includes('aqa_factor_16') || rawType.includes('aqa_essay_16_spag')) {
+      const isFactors = rawType.includes('factor');
       return {
         marks: 16,
         rawMarks: 16,
         spagMarks: 4,
         tariffKey: '16m',
-        badgeLabel: rawType.includes('factors') ? '16m (+4 SPaG) Factors Essay' : '16m (+4 SPaG) Essay',
-        minsSuggested: 24,
-        family: rawType.includes('factors') ? 'aqa_factors_16_spag' : 'aqa_essay_16_spag',
+        badgeLabel: isFactors ? '16m (+4 SPaG) Factors Essay' : '16m (+4 SPaG) Essay',
+        minsSuggested: 25,
+        family: isFactors ? 'aqa_factors_16_spag' : 'aqa_essay_16_spag',
       };
     }
     if (rawType.includes('aqa_utility_12')) {
@@ -666,7 +667,7 @@ export function normalizeExamTariff(qObj = {}) {
         family: 'aqa_two_bullets_12',
       };
     }
-    if (rawType.includes('aqa_interp_convincing_8')) {
+    if (rawType.includes('aqa_interp_convincing_8') || rawType.includes('aqa_interpretation_8')) {
       return {
         marks: 8,
         rawMarks: 8,
@@ -718,7 +719,7 @@ export function normalizeExamTariff(qObj = {}) {
             : fam === 'aqa_importance_8'
               ? '8m Importance'
               : fam === 'aqa_compare_8'
-                ? '8m Similarity / Difference'
+                ? '8m Similarity'
                 : '8m In What Ways',
         minsSuggested: 10,
         family: fam,
@@ -987,6 +988,31 @@ function parseLessonKeyTopicMeta(unitId, lesson, lessonIndex, groupings = []) {
     ktNum = parseInt(titleKtMatch[1], 10) || 1;
     lessonCode = `KT ${titleKtMatch[1]}.${titleKtMatch[2]}`;
     cleanTitle = titleKtMatch[3].trim();
+  } else if (qInfo.family === 'aqa_in_what_ways_8') {
+    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+      },
+      {
+        id: 'conc_causes',
+        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
+        isBest: false,
+        feedback:
+          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
+        isBest: false,
+        feedback:
+          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+      },
+    ];
   } else {
     const idKtMatch = lessonId.match(/lesson_(\d+)_(\d+)/i);
     if (idKtMatch) {
@@ -1042,8 +1068,8 @@ function parseMockSourceExtract(rawHtml = '') {
 
   return parts.map((chunk, idx) => {
     const plain = stripHtml(chunk);
-    const isInterp = /\binterpretation\s*[12]\b/i.test(plain);
-    const labelMatch = plain.match(/^(Source\s+[A-E]|Interpretation\s+[12])\s*[:–-]?\s*([^\n.]*)/i);
+    const isInterp = /\binterpretation\s*[12AB]\b/i.test(plain);
+    const labelMatch = plain.match(/^(Source\s+[A-E]|Interpretation\s+[12AB])\s*[:–-]?\s*([^\n.]*)/i);
     let label = labelMatch ? labelMatch[1] : isInterp ? `Interpretation ${idx + 1}` : `Source ${String.fromCharCode(65 + idx)}`;
     let provenance = '';
     let body = plain;
@@ -1053,7 +1079,7 @@ function parseMockSourceExtract(rawHtml = '') {
     if (headerDivMatch) {
       provenance = stripHtml(headerDivMatch[1]);
       body = stripHtml(headerDivMatch[2]);
-      const pMatch = provenance.match(/^(Source\s+[A-E]|Interpretation\s+[12])\s*[:–-]?\s*(.*)$/i);
+      const pMatch = provenance.match(/^(Source\s+[A-E]|Interpretation\s+[12AB])\s*[:–-]?\s*(.*)$/i);
       if (pMatch) {
         label = pMatch[1];
         provenance = pMatch[2].trim();
@@ -1191,6 +1217,7 @@ function resolveQuestionStimulusAndSources(qObj, lesson, epContainer, siblingQue
   if (needsInterps) {
     const interpPool =
       (Array.isArray(qObj.interpretations) && qObj.interpretations.length > 0 && qObj.interpretations) ||
+      (Array.isArray(qObj.source_stimuli) && qObj.source_stimuli.length > 0 && qObj.source_stimuli) ||
       (Array.isArray(epContainer?.interpretations) &&
         epContainer.interpretations.length > 0 &&
         epContainer.interpretations) ||
@@ -1301,7 +1328,7 @@ function extractModelHtmlAndPlain(qObj) {
     '';
 
   if (!rawModel && qObj.model_tiers) {
-    const tierKeys = ['tier_16m', 'tier_12m', 'tier_8m', 'tier_4m', 'tier_2m'];
+    const tierKeys = ['tier_20m', 'tier_16m', 'tier_12m', 'tier_8m', 'tier_4m', 'tier_2m'];
     for (const tk of tierKeys) {
       if (qObj.model_tiers[tk]?.text) {
         rawModel = qObj.model_tiers[tk].text;
@@ -1459,7 +1486,32 @@ function buildWagollSegments(modelHtml, vocabChips, family) {
       if (prev && prev.paraIndex === pIdx && prev.role === role) {
         prev.text = `${prev.text} ${sent}`;
         prev.html = wrapActiveRecallTokensInHtml(escapeHtml(prev.text), vocabChips);
-      } else {
+      } else if (qInfo.family === 'aqa_in_what_ways_8') {
+    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+      },
+      {
+        id: 'conc_causes',
+        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
+        isBest: false,
+        feedback:
+          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
+        isBest: false,
+        feedback:
+          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+      },
+    ];
+  } else {
         segments.push({
           paraIndex: pIdx,
           role,
@@ -1587,7 +1639,32 @@ function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages 
       sentences.push(`Specifically, key historical evidence from ${topicFocus || 'this period'} demonstrates how rapidly events developed.`);
     } else if (sentences.length === 2) {
       sentences.push('Consequently, this directly reshaped the political and social situation at the time.');
-    } else {
+    } else if (qInfo.family === 'aqa_in_what_ways_8') {
+    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+      },
+      {
+        id: 'conc_causes',
+        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
+        isBest: false,
+        feedback:
+          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
+        isBest: false,
+        feedback:
+          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+      },
+    ];
+  } else {
       sentences.push(`Therefore, this was a decisive turning point in ${topicFocus.slice(0, 70) || 'the period'}.`);
     }
   }
@@ -1754,9 +1831,14 @@ function buildPlanDrill(qInfo, lesson, unitLessons = []) {
   const selectedStrong = strongFactors.slice(0, targetCount);
 
   // Pull 2 plausible off-topic distractors from distant lessons in the same course
+  // Skip distant-era lesson distractors for thematic AQA essays spanning 1000 years (e.g. Health & the People Q3/Q4)
+  const isCrossEraThematic =
+    qInfo.family === 'aqa_factors_16_spag' ||
+    qInfo.family === 'aqa_compare_8' ||
+    /\bsince\s+c\.?\d{4}\b|\bfrom\s+medieval\b/i.test(qInfo.question || '');
   const distractors = [];
   const totalLessons = unitLessons.length;
-  if (totalLessons > 2) {
+  if (!isCrossEraThematic && totalLessons > 2) {
     const farIndices = [
       (qInfo.lessonIndex + Math.floor(totalLessons / 2)) % totalLessons,
       (qInfo.lessonIndex + Math.max(2, totalLessons - 2)) % totalLessons,
@@ -1879,6 +1961,31 @@ function buildPlanDrill(qInfo, lesson, unitLessons = []) {
           'Examiner trap: sweeping generalisation with zero specific mechanism tying X to Y.',
       },
     ];
+  } else if (qInfo.family === 'aqa_in_what_ways_8') {
+    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+      },
+      {
+        id: 'conc_causes',
+        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
+        isBest: false,
+        feedback:
+          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
+        isBest: false,
+        feedback:
+          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+      },
+    ];
   } else {
     conclusions = [
       {
@@ -1923,6 +2030,8 @@ function buildExaminerDrill(rawQObj, qInfo) {
 
   if (tiers && typeof tiers === 'object') {
     const preferredOrder = [
+      'tier_10m',
+      'tier_8m',
       'tier_6m',
       'tier_5m',
       'tier_4m',
@@ -1934,6 +2043,10 @@ function buildExaminerDrill(rawQObj, qInfo) {
     for (const key of preferredOrder) {
       if (qInfo.marks <= 4 && key === 'tier_4m') continue;
       if (qInfo.rawMarks === 2 && key === 'tier_2m') continue;
+      if (typeof tiers[key] === 'string' && tiers[key].trim()) {
+        pickedTier = { title: key.replace(/^tier_/, '').toUpperCase(), text: tiers[key] };
+        break;
+      }
       if (tiers[key] && tiers[key].text) {
         pickedTier = tiers[key];
         break;
@@ -1949,6 +2062,31 @@ function buildExaminerDrill(rawQObj, qInfo) {
     attemptBadge = `${pickedTier.title || 'Mid-Level Attempt'} · ${pickedTier.score || attemptBadge}`;
     studentPlain = stripHtml(pickedTier.text);
     examinerVerdict = stripHtml(pickedTier.verdict || pickedTier.critique || '');
+  } else if (qInfo.family === 'aqa_in_what_ways_8') {
+    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+      },
+      {
+        id: 'conc_causes',
+        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
+        isBest: false,
+        feedback:
+          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
+        isBest: false,
+        feedback:
+          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+      },
+    ];
   } else {
     // Synthesize a realistic descriptive student paragraph from the opening topic without causal explanation
     const firstSentences = splitSentencesSafe(qInfo.plainModelText);
@@ -1975,6 +2113,31 @@ function buildExaminerDrill(rawQObj, qInfo) {
     /unbalanced|one-sided|criteria|sustained\s+judgement|both\s+interpretations/.test(vLower)
   ) {
     correctId = 'flaw_judgement';
+  } else if (qInfo.family === 'aqa_in_what_ways_8') {
+    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+      },
+      {
+        id: 'conc_causes',
+        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
+        isBest: false,
+        feedback:
+          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
+        isBest: false,
+        feedback:
+          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+      },
+    ];
   } else {
     correctId = 'flaw_causal';
   }
@@ -2141,6 +2304,37 @@ function defaultExaminerTipForFamily(family, marks) {
     case 'interp_verdict':
     case 'verdict':
       return `Evaluate arguments FOR and AGAINST the statement across 3 paragraphs using own knowledge${family === 'interp_verdict' ? ' and BOTH interpretations' : ''}, finishing every body paragraph with a mini-judgement linking back to the statement before delivering a sustained criteria-led verdict.`;
+    case 'aqa_interp_diff_4':
+      return 'Compare ONLY what Interpretations A and B say (content difference, backed by brief quotes). Save author, date, and purpose strictly for Q2.';
+    case 'aqa_interp_why_4':
+      return 'Focus 100% on provenance: explain WHY the authors’ backgrounds, dates, audiences, or purposes led them to reach different views.';
+    case 'aqa_interp_convincing_8':
+      return 'Test BOTH Interpretations A and B against accurate contextual knowledge (omitting own knowledge caps at Level 2, max 4/8; zero provenance marks).';
+    case 'aqa_describe_4':
+      return 'Point-marked (2 × 2m): write two distinct points (1m identification + 1m precise supporting knowledge each) in 5 minutes.';
+    case 'aqa_in_what_ways_8':
+      return 'Explain EFFECTS (not causes!) on contrasting social groups or across time with precise factual evidence for Level 4 Complexity.';
+    case 'aqa_two_bullets_12':
+      return 'Evaluate BOTH printed bullet points in depth (ignoring either caps at Level 2, max 6/12), show how they interacted, and reach a sustained comparative verdict (0 SPaG).';
+    case 'aqa_source_know_4':
+      return 'Pair one specific visual or written detail from Source A directly with accurate contextual knowledge (0 provenance marks in Q1).';
+    case 'aqa_utility_12':
+      return 'Judge BOTH Sources B and C on Content + Provenance + Contextual Knowledge, judging each strictly at its date and concluding with a comparative judgement.';
+    case 'aqa_utility_8':
+      return 'Evaluate Source A’s Content and Provenance (author, date, purpose) against contextual knowledge at its exact date (avoid dismissing cartoons as merely biased).';
+    case 'aqa_account_8':
+      return 'Trace 2–3 chronologically sequenced phases showing explicitly how and why one event triggered wider crisis escalation (not just storytelling).';
+    case 'aqa_significance_8':
+      return 'Explain two aspects of significance across short-term impact and longer-term legacy using precise named evidence.';
+    case 'aqa_importance_8':
+      return 'Develop two clear paragraphs explaining WHY the event/person was important, backed by exact historical detail.';
+    case 'aqa_compare_8':
+      return 'Compare two named periods/events explicitly side-by-side on thematic similarities (causes, methods, impact, or government response) with evidence from both.';
+    case 'aqa_essay_16_spag':
+    case 'aqa_factors_16_spag':
+      return 'Evaluate the named factor against alternative factor(s) in depth (2+ eras on Health & the People), link factors explicitly, sustain a clear judgement, and write accurately for +4 SPaG marks.';
+    case 'aqa_historic_env_16':
+      return 'Connect concrete physical features of the historic site directly to wider Elizabethan/Norman context and weigh the named factor against alternatives (0 SPaG).';
     default:
       return `Support every analytical point with accurate dates and terminology tailored to this ${marks}-mark question.`;
   }
@@ -2437,6 +2631,7 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
         const examinerTip = stripHtml(
           rawQ.examiner_tip ||
             rawQ.examinerTips ||
+            (Array.isArray(rawQ.tips) ? rawQ.tips.join(' ') : rawQ.tips) ||
             rawQ?.scaffolding?.guidance ||
             defaultExaminerTipForFamily(tariffMeta.family, tariffMeta.marks),
         );

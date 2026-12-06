@@ -108,7 +108,7 @@ const MOCK_PAPERS = [
         letter: 'Option B',
         stem: 'The importance of Joseph McCoy and Abilene for the development of the cattle industry (1867–72).',
         model:
-          'First, Joseph McCoy’s establishment of Abilene, Kansas in 1867 solved the fatal quarantine deadlock blocking Texas ranchers from rich northern beef markets. Because Missouri and eastern Kansas farmers armed themselves to block tick-carrying Texas Longhorns that spread deadly "Texas fever", $4 steers were trapped in Texas until McCoy built 3,000-head pine stockyards, scales, and the Drovers Cottage beside the Kansas Pacific Railroad west of quarantine zones.<br><br>Second, McCoy’s marketing turned the Chisholm Trail Long Drive into a national "Beef Bonanza" while creating the classic frontier cow town. Advertising safe trails to Texas drovers and refrigerated rail links to Chicago meatpackers, Abilene shipped over three million cattle between 1867 and 1871 ($4 steers fetching $40 north), attracting eastern and British investors into Plains ranching while sparking rowdy cowboy lawlessness that forced gun bans under Thomas Smith and Wild Bill Hickok.',
+          'First, Joseph McCoy’s establishment of Abilene, Kansas in 1867 solved the fatal quarantine deadlock blocking Texas ranchers from rich northern beef markets. Because Missouri and eastern Kansas farmers armed themselves to block tick-carrying Texas Longhorns that spread deadly "Texas fever", $4 steers were trapped in Texas until McCoy built 3,000-head pine stockyards, scales, and the Drovers Cottage beside the Kansas Pacific Railroad west of quarantine zones.<br><br>Second, McCoy’s marketing turned the Chisholm Trail Long Drive into a national "Beef Bonanza" while creating the classic frontier cow town. Advertising safe trails to Texas drovers and refrigerated rail links to Chicago meatpackers, Abilene shipped over 1.5 million cattle between 1867 and 1872 ($4 steers fetching $40 north), attracting eastern and British investors into Plains ranching while sparking rowdy cowboy lawlessness that forced gun bans under Thomas Smith and Wild Bill Hickok.',
       },
       {
         letter: 'Option C',
@@ -694,7 +694,7 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="q-card">
     <div class="radar-tag">${esc(mock.q2.tag)}</div>
     <div class="q-title">2. ${esc(mock.q2.stem)} [8 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks) &amp; AO2 (4 marks). Candidates must deploy own knowledge beyond the two stimulus bullets; cap at Level 2 (max 4 marks) if relying solely on stimulus.</div>
+    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks) &amp; AO2 (4 marks). Paper 2 Period Study (0 SPaG). 2024+ Three-Aspects Rule: the old 4/8 stimulus cap was abolished in June 2024, but answers covering fewer than 3 distinct aspects of content are capped at Level 2 (max 5/8).</div>
     <table class="level-table">
       <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
       <tr><td>Level 3</td><td>6–8</td><td>Cohesive chronological account analysing beginning, middle developments, and outcome with explicit causal links and rich own knowledge.</td></tr>

@@ -184,9 +184,9 @@ const KT1_LESSONS = [
         caption: 'Reference Map: Regional divide between the northern Boom Belt, the Midwest Farm Belt, old industries, and the Jim Crow South (1920–1929).',
         vss_stat: 'Top 5% = 33% of Income • 42% Below Poverty Line',
         vss_html:
-          'Stark <strong>inequalities of wealth</strong> left 42% of families near poverty by 1929, exposing the brittle limits of the Roaring Twenties.',
+          'Stark <strong>inequalities of wealth</strong>, agricultural overproduction, and uneven prosperity of the boom left 42% of families near poverty by 1929.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> By 1929, glaring <strong>inequalities of wealth</strong> split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.',
+          '<span class="para-ref">[5.1]</span> By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.',
           '<span class="para-ref">[5.2]</span> African American sharecroppers in the South, Black newcomers crowded into northern tenements during the Great Migration, and recent immigrants in steel towns earned the lowest pay and faced constant layoffs. By autumn 1929, factories were turning out more cars and radios than cash-strapped workers could ever afford to buy, leaving the glittering boom resting on fragile credit.',
         ],
       },
@@ -331,7 +331,7 @@ const KT1_LESSONS = [
           'A second problem was crippling bank debt and foreclosures. Farmers who had borrowed heavily during the war to buy tractors and land could not repay mortgages, forcing six hundred thousand families off their farms.',
       },
       q5: {
-        question: 'In what ways were the lives of Americans affected by the 1920s economic ‘boom’? [8 marks]',
+        question: 'In what ways were the lives of Americans affected by the 1920s economic ‘boom’? Explain your answer. [8 marks]',
         tier_l1:
           'Many Americans bought cars, radios, and electric fridges on credit because factories made them cheaply. However, farmers and coal miners stayed poor.',
         tier_l2:
@@ -510,7 +510,7 @@ const KT1_LESSONS = [
           'Shattered Victorian dress and courtship rules in big cities while provoking outrage from rural churches.',
         question: 'How did ‘flappers’ challenge traditional expectations of women in cities?',
         level_4:
-          'Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—tripling divorce rates by 1929.',
+          'Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—doubling divorce rates compared with 1914.',
         image: '/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg',
         image_alt: '1927 studio portrait of Hollywood star Clara Bow with short bobbed hair and evening dress, iconic symbol of the 1920s flapper',
         caption: 'Hollywood actress Clara Bow (1927), whose films popularised the bold, independent ‘flapper’ look across urban America (Public Domain).',
@@ -770,7 +770,7 @@ const KT1_LESSONS = [
     stages: [
       {
         stage: 1,
-        date: '1919–1920',
+        date: '1920',
         title: 'The 18th Amendment, Volstead Act & Reasons for Prohibition',
         tag: '🚫 THE NOBLE EXPERIMENT',
         actor: 'Anti-Saloon League, Protestant Churches & Congress',
@@ -1102,7 +1102,7 @@ const KT1_LESSONS = [
           'A second reason was hopelessly weak and corrupt enforcement. Only 1,500 to 3,000 low-paid federal agents guarded 18,700 miles of border, and bootleg bribes corrupted police, mayors, and one in twelve agents.',
       },
       q5: {
-        question: 'In what ways was American society affected by Prohibition between 1920 and 1933? [8 marks]',
+        question: 'In what ways was American society affected by Prohibition between 1920 and 1933? Explain your answer. [8 marks]',
         tier_l1:
           'Prohibition made alcohol illegal so people went to secret speakeasies. Gangsters like Al Capone got very rich selling bootleg drink and fighting rival gangs.',
         tier_l2:
@@ -1159,7 +1159,7 @@ const KT1_LESSONS = [
     stages: [
       {
         stage: 1,
-        date: '1919–1921',
+        date: '1920–1921',
         title: 'The Red Scare & Palmer Raids',
         tag: '🚩 FEAR OF REVOLUTION',
         actor: 'Attorney General A. Mitchell Palmer, Trade Unionists & Immigrants',
@@ -1279,15 +1279,15 @@ const KT1_LESSONS = [
         caption: 'Harlem, New York in 1921: the Great Migration built vibrant Black communities in the North even as housing discrimination persisted (CC BY-SA 4.0).',
         vss_stat: '400+ Lynchings (1920s) • 1.5m Moved North',
         vss_html:
-          'Bitter <strong>racial tension</strong> persisted under southern <strong>Jim Crow laws</strong>, <strong>segregation</strong>, and mob <strong>lynching</strong>, driving the <strong>Great Migration</strong> north.',
+          'Despite the <strong>Harlem Renaissance</strong>, <strong>racial tension</strong> persisted under <strong>Jim Crow laws</strong>, <strong>segregation</strong>, and <strong>lynching</strong>, driving the <strong>Great Migration</strong> north.',
         paragraphs: [
           '<span class="para-ref">[4.1]</span> Severe <strong>racial tension</strong> scarred every region of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black facilities chronically underfunded. Poll taxes and rigged literacy tests blocked most African Americans from voting, while all-white juries denied them justice.',
-          '<span class="para-ref">[4.2]</span> Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Even in Chicago and Harlem, Black families faced cramped segregated housing and deadly 1919 race riots.',
+          '<span class="para-ref">[4.2]</span> Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Over in New York’s Harlem, Black writers and musicians sparked the <strong>Harlem Renaissance</strong>, though Black families still faced cramped segregated housing and 1919 race riots.',
         ],
       },
       {
         stage: 5,
-        date: '1915–1929',
+        date: '1920–1929',
         title: 'Revival of the Ku Klux Klan',
         tag: '🔥 FIVE MILLION MEMBERS',
         actor: 'William Simmons, D.C. Stephenson & 1920s KKK Chapters',

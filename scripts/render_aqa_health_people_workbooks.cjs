@@ -145,7 +145,7 @@ const ERA_WORKBOOKS = [
       { date: 'c1025', event: 'Avicenna’s Canon of Medicine compiled; later used at Oxford' },
       { date: '1123', event: 'St Bartholomew’s Hospital founded in London ("care, not cure")' },
       { date: 'c1165', event: 'Canterbury Priory lead waterworks & flushing rere-dorters plan' },
-      { date: 'Jun 1348', event: 'Black Death lands at Melcombe Regis; kills 30–40% of Britain' },
+      { date: 'Jun 1348', event: 'Black Death lands at Melcombe Regis; kills around 40% of Britain' },
       { date: '1376', event: 'John of Arderne writes English surgical manual Practica (50%+ survival)' },
       { date: '1388', event: 'Statute of Cambridge fines river dumping; weak local enforcement' },
     ],
@@ -196,7 +196,7 @@ const ERA_WORKBOOKS = [
     q4Other1: 'Science & Technology',
     q4Other2: 'Government / Communication',
     q4SourceLessonIdx: 7,
-    q3CloseQuestion: 'Explain two ways in which reactions to the Great Plague of London (1665) and the Black Death (1348) were different.',
+    q3CloseQuestion: 'Compare reactions to the Black Death (1348) and the Great Plague of London (1665). In what ways were they similar?',
     q3SourceLessonIdx: 5,
     anchorDates: [
       { date: '1543', event: 'Vesalius’s Fabric of the Human Body exposes 300+ Galenic errors' },
@@ -253,7 +253,7 @@ const ERA_WORKBOOKS = [
     q4Other1: 'Role of the Individual',
     q4Other2: 'Government / War',
     q4SourceLessonIdx: 11,
-    q3CloseQuestion: 'Explain two ways in which nineteenth-century antiseptic surgery under Joseph Lister and modern surgery were different.',
+    q3CloseQuestion: 'Compare medieval urban public health and industrial nineteenth-century public health before 1875. In what ways were they similar?',
     q3SourceLessonIdx: 9,
     anchorDates: [
       { date: '1842 & 1848', event: 'Chadwick’s Sanitary Report leads to Britain’s voluntary 1848 Health Act' },
@@ -536,7 +536,7 @@ function renderPage1Cover(era) {
             </div>
           </div>
         </div>
-        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.9pt; color: #0f284e; padding: 2.5px 8px; border-top: 1.4px solid #0f284e; background: #ffffff;">
+        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f284e; padding: 2px 8px; border-top: 1.4px solid #0f284e; background: #ffffff;">
           <span><em>${esc(era.coverCaption)}</em></span>
           <span style="font-weight: 700; color: #475569;">${esc(era.coverArchive)}</span>
         </div>
@@ -559,7 +559,7 @@ function renderPage1Cover(era) {
               <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; color: #0369a1;">10m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.6pt; font-weight: 900; color: #0f172a; line-height: 1.12; margin-bottom: 2.5px;">Source Utility</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.1pt; line-height: 1.28; color: #1e293b;">Content, exact-date provenance &amp; own knowledge.</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24; color: #1e293b;">Content, exact-date provenance &amp; own knowledge.</div>
           </div>
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.5px solid #2563eb; border-radius: 3px; padding: 5px 6px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
@@ -567,7 +567,7 @@ function renderPage1Cover(era) {
               <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; color: #1d4ed8;">10m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.6pt; font-weight: 900; color: #0f172a; line-height: 1.12; margin-bottom: 2.5px;">Significance</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.1pt; line-height: 1.28; color: #1e293b;">Weigh short-term &amp; long-term impact across time.</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24; color: #1e293b;">Weigh short-term &amp; long-term impact across time.</div>
           </div>
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.5px solid #d97706; border-radius: 3px; padding: 5px 6px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
@@ -575,7 +575,7 @@ function renderPage1Cover(era) {
               <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; color: #b45309;">10m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.6pt; font-weight: 900; color: #0f172a; line-height: 1.12; margin-bottom: 2.5px;">Compare Eras</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.1pt; line-height: 1.28; color: #1e293b;">Two explicit links grounded in wider context.</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24; color: #1e293b;">Two explicit links grounded in wider context.</div>
           </div>
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 5px 6px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
@@ -583,7 +583,7 @@ function renderPage1Cover(era) {
               <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; color: #b91c1c;">25m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.6pt; font-weight: 900; color: #0f172a; line-height: 1.12; margin-bottom: 2.5px;">7-Factor Essay</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.1pt; line-height: 1.28; color: #1e293b;">Named + 2+ factors across 3+ eras + verdict.</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24; color: #1e293b;">Named + alternative factor(s) across 2+ eras + verdict.</div>
           </div>
         </div>
       </div>
@@ -997,7 +997,7 @@ function renderPages13To14Q4Spread(era) {
       <!-- Compact 3-Era x 3-Factor Planning Matrix (Zero Content Giveaways) -->
       <div style="margin-bottom: 5px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">
-          3-Minute Essay Plan: Map evidence across 3+ eras &amp; link how factors enabled one another
+          3-Minute Essay Plan: Map evidence across 2+ eras &amp; link how factors enabled one another
         </div>
         <table style="width: 100%; border-collapse: collapse; border: 1.2px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.0pt;">
           <thead>
@@ -1053,7 +1053,7 @@ function renderPages13To14Q4Spread(era) {
 
       <!-- Concise SPaG & Verdict Checklist -->
       <div style="border-top: 1.3px solid #000000; padding-top: 3px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 700; display: flex; justify-content: space-between; flex-shrink: 0;">
-        <span>&#9744; Named factor + 2+ other AQA factors &nbsp; &#9744; 3+ eras covered &nbsp; &#9744; Factors linked directly &nbsp; &#9744; Clear final verdict &nbsp; &#9744; SPaG proofread</span>
+        <span>&#9744; Named factor + alternative AQA factor(s) &nbsp; &#9744; 2+ eras covered &nbsp; &#9744; Factors linked directly &nbsp; &#9744; Clear final verdict &nbsp; &#9744; SPaG proofread</span>
         <span>Total: ___ / 20</span>
       </div>
 
@@ -1157,7 +1157,7 @@ function renderPage16BackCover(era) {
   const anchorDatesHtml = era.anchorDates
     .map(
       (d) => `
-      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.24;">
+      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.22;">
         <span style="background: #f1f5f9; border: 0.9px solid #0f284e; color: #0f284e; font-weight: 900; font-size: 6.7pt; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${esc(d.date)}</span>
         <span style="color: #1e293b; font-weight: 600;">${esc(d.event)}</span>
       </div>`,
@@ -1176,7 +1176,7 @@ function renderPage16BackCover(era) {
         <!-- Editorial Header Masthead -->
         <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
           <div>
-            <div style="font-size: 7.2pt; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
+            <div style="font-size: 7.5pt; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
               Part ${era.partNum} (${esc(era.period)}) &bull; Progress, Homework &amp; Home Revision
             </div>
             <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; color: #0f284e; margin: 0; line-height: 1.06;">
@@ -1187,7 +1187,7 @@ function renderPage16BackCover(era) {
             <div style="font-size: 9.8pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">
               <span class="school-brand-target">The History Department</span>
             </div>
-            <div style="font-size: 7.2pt; font-weight: 600; color: #475569;">
+            <div style="font-size: 7.5pt; font-weight: 600; color: #475569;">
               The History Revision Hub &bull; AQA GCSE (8145/2A/A)
             </div>
           </div>
@@ -1206,7 +1206,7 @@ function renderPage16BackCover(era) {
           <h2 style="font-size: 8.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.55px; color: #0f284e; margin: 0;">
             Lesson Progress &amp; Home Quiz Tracker
           </h2>
-          <span style="font-size: 7.2pt; font-weight: 600; color: #475569;">
+          <span style="font-size: 7.5pt; font-weight: 600; color: #475569;">
             Scan any QR on a phone for a 2-minute 10-question quiz &amp; Quick Story
           </span>
         </div>
@@ -1221,28 +1221,28 @@ function renderPage16BackCover(era) {
           <span style="font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase;">
             Whole-Topic Teacher Feedback &amp; Green-Pen Action (DIRT)
           </span>
-          <div style="display: flex; gap: 14px; font-size: 7.4pt; font-weight: 800;">
+          <div style="display: flex; gap: 14px; font-size: 7.5pt; font-weight: 800;">
             <span>Q4 Essay: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 20</span>
             <span>Q3 Check: <span style="display: inline-block; width: 8mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 8</span>
             <span>Grade: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span></span>
           </div>
         </div>
-        <div style="padding: 7px 10px; display: flex; flex-direction: column; justify-content: flex-start; gap: 8px; flex: 1; min-height: 0;">
+        <div style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: flex-start; gap: 6px; flex: 1; min-height: 0;">
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
             <div>
-              <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
+              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
               ${openLines(3)}
             </div>
             <div>
-              <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
+              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
               ${openLines(3)}
             </div>
           </div>
           <div>
-            <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (How I will sharpen my next AQA Paper 2A answer)</div>
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (How I will sharpen my next AQA Paper 2A answer)</div>
             ${openLines(4)}
           </div>
-          <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 5px; border-top: 1px dashed #cbd5e1; font-size: 7.2pt; font-weight: 800; color: #334155; text-transform: uppercase;">
+          <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 4px; border-top: 1px dashed #cbd5e1; font-size: 7.5pt; font-weight: 800; color: #334155; text-transform: uppercase;">
             <div style="display: flex; align-items: baseline; gap: 5px;"><span>Teacher:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
             <div style="display: flex; align-items: baseline; gap: 5px;"><span>Parent / Carer Sign:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
             <div style="display: flex; align-items: baseline; gap: 5px;"><span>Date:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
@@ -1255,7 +1255,7 @@ function renderPage16BackCover(era) {
         <div style="border-top: 1.8px solid #0f284e; padding: 5px 0 4px 0; margin-bottom: 6px;">
           <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e; margin-bottom: 4.5px; display: flex; justify-content: space-between; align-items: baseline;">
             <span>Part ${era.partNum} (${esc(era.period)}) &bull; Six Anchor Dates to Know Cold</span>
-            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 6.9pt;">Cover the events and test yourself from the dates</span>
+            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 7.5pt;">Cover the events and test yourself from the dates</span>
           </div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             ${anchorDatesHtml}
@@ -1266,11 +1266,11 @@ function renderPage16BackCover(era) {
         <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #f8fafc; border: 1.2px solid #0f284e; border-left: 4px solid #b91c1c; border-radius: 3.5px; padding: 5.5px 10px; margin-bottom: 4px;">
           <div style="flex: 1;">
             <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1.5px;">How Parents &amp; Carers Can Help in 5 Minutes a Week</div>
-            <p style="font-size: 7.0pt; line-height: 1.3; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>Quick Story sheet</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Independent resource aligned to AQA 8145/2A/A &bull; <strong>Not endorsed by AQA</strong>.</p>
+            <p style="font-size: 7.5pt; line-height: 1.26; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>Quick Story sheet</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Independent resource aligned to AQA 8145/2A/A &bull; <strong>Not endorsed by AQA</strong>.</p>
           </div>
           <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0; padding-left: 10px; border-left: 1px solid #cbd5e1;">
-            <div style="text-align: right; font-size: 6.6pt; line-height: 1.24; color: #0f284e;">
-              <strong style="display: block; font-size: 7.2pt; text-transform: uppercase;">Full Course Hub</strong>
+            <div style="text-align: right; font-size: 7.5pt; line-height: 1.2; color: #0f284e;">
+              <strong style="display: block; font-size: 7.5pt; text-transform: uppercase;">Full Course Hub</strong>
               Stories &bull; Sources &bull; Quizzes<br/>
               historyrevisionhub.co.uk
             </div>
