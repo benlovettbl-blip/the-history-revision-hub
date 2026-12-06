@@ -13,6 +13,7 @@ import {
   getCanonicalGcsePaperCode,
   getNonDuplicateExtraMockQuestions,
 } from './lesson_exam_practice_panel.js';
+import { buildBoardExaminerDrillOverride } from './examiner_cap_rules.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 
@@ -1328,7 +1329,7 @@ function extractModelHtmlAndPlain(qObj) {
     '';
 
   if (!rawModel && qObj.model_tiers) {
-    const tierKeys = ['tier_20m', 'tier_16m', 'tier_12m', 'tier_8m', 'tier_4m', 'tier_2m'];
+    const tierKeys = ['tier_top', 'tier_20m', 'tier_16m', 'tier_12m', 'tier_8m', 'tier_4m', 'tier_2m'];
     for (const tk of tierKeys) {
       if (qObj.model_tiers[tk]?.text) {
         rawModel = qObj.model_tiers[tk].text;
@@ -1486,32 +1487,7 @@ function buildWagollSegments(modelHtml, vocabChips, family) {
       if (prev && prev.paraIndex === pIdx && prev.role === role) {
         prev.text = `${prev.text} ${sent}`;
         prev.html = wrapActiveRecallTokensInHtml(escapeHtml(prev.text), vocabChips);
-      } else if (qInfo.family === 'aqa_in_what_ways_8') {
-    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
-      },
-      {
-        id: 'conc_causes',
-        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
-        isBest: false,
-        feedback:
-          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
-        isBest: false,
-        feedback:
-          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
-      },
-    ];
-  } else {
+      } else {
         segments.push({
           paraIndex: pIdx,
           role,
@@ -1639,32 +1615,7 @@ function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages 
       sentences.push(`Specifically, key historical evidence from ${topicFocus || 'this period'} demonstrates how rapidly events developed.`);
     } else if (sentences.length === 2) {
       sentences.push('Consequently, this directly reshaped the political and social situation at the time.');
-    } else if (qInfo.family === 'aqa_in_what_ways_8') {
-    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
-      },
-      {
-        id: 'conc_causes',
-        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
-        isBest: false,
-        feedback:
-          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
-        isBest: false,
-        feedback:
-          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
-      },
-    ];
-  } else {
+    } else {
       sentences.push(`Therefore, this was a decisive turning point in ${topicFocus.slice(0, 70) || 'the period'}.`);
     }
   }
@@ -2027,28 +1978,60 @@ function buildPlanDrill(qInfo, lesson, unitLessons = []) {
 function buildExaminerDrill(rawQObj, qInfo) {
   const tiers = rawQObj?.model_tiers || null;
   let pickedTier = null;
+  let pickedTierKey = '';
 
   if (tiers && typeof tiers === 'object') {
-    const preferredOrder = [
-      'tier_10m',
-      'tier_8m',
-      'tier_6m',
-      'tier_5m',
-      'tier_4m',
-      'tier_3m',
-      'tier_2m',
-      'tier_1m',
-    ];
-    // Do not pick tier_4m on a 4-mark question (that's the full-mark answer!)
+    const tierKeys = Object.keys(tiers);
+    const lastKey = tierKeys.length >= 2 ? tierKeys[tierKeys.length - 1] : '';
+    const isAqa = String(qInfo.unitId || '').startsWith('aqa_');
+    const isOcr = String(qInfo.unitId || '').startsWith('ocr_');
+
+    const preferredOrder = isAqa
+      ? [
+          'tier_l2',
+          'tier_4m',
+          'tier_6m',
+          'tier_2m',
+          'tier_1m',
+          'tier_10m',
+          'tier_8m',
+          'tier_5m',
+          'tier_3m',
+          'tier_mid',
+          'tier_low',
+        ]
+      : isOcr
+        ? qInfo.marks >= 20
+          ? ['tier_low', 'tier_mid', 'tier_l2', 'tier_10m', 'tier_8m', 'tier_6m', 'tier_5m', 'tier_4m', 'tier_3m', 'tier_2m', 'tier_1m']
+          : ['tier_mid', 'tier_low', 'tier_l2', 'tier_10m', 'tier_8m', 'tier_6m', 'tier_5m', 'tier_4m', 'tier_3m', 'tier_2m', 'tier_1m']
+        : [
+            'tier_l2',
+            'tier_11m',
+            'tier_10m',
+            'tier_8m',
+            'tier_6m',
+            'tier_5m',
+            'tier_4m',
+            'tier_3m',
+            'tier_2m',
+            'tier_1m',
+            'tier_mid',
+            'tier_low',
+          ];
+
     for (const key of preferredOrder) {
-      if (qInfo.marks <= 4 && key === 'tier_4m') continue;
+      if (!tiers[key] || key === 'tier_top' || key === lastKey) continue;
+      const tierNumMatch = key.match(/^tier_(\d+)m$/i);
+      if (tierNumMatch && parseInt(tierNumMatch[1], 10) >= qInfo.marks) continue;
       if (qInfo.rawMarks === 2 && key === 'tier_2m') continue;
       if (typeof tiers[key] === 'string' && tiers[key].trim()) {
         pickedTier = { title: key.replace(/^tier_/, '').toUpperCase(), text: tiers[key] };
+        pickedTierKey = key;
         break;
       }
       if (tiers[key] && tiers[key].text) {
         pickedTier = tiers[key];
+        pickedTierKey = key;
         break;
       }
     }
@@ -2062,31 +2045,6 @@ function buildExaminerDrill(rawQObj, qInfo) {
     attemptBadge = `${pickedTier.title || 'Mid-Level Attempt'} · ${pickedTier.score || attemptBadge}`;
     studentPlain = stripHtml(pickedTier.text);
     examinerVerdict = stripHtml(pickedTier.verdict || pickedTier.critique || '');
-  } else if (qInfo.family === 'aqa_in_what_ways_8') {
-    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
-      },
-      {
-        id: 'conc_causes',
-        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
-        isBest: false,
-        feedback:
-          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
-        isBest: false,
-        feedback:
-          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
-      },
-    ];
   } else {
     // Synthesize a realistic descriptive student paragraph from the opening topic without causal explanation
     const firstSentences = splitSentencesSafe(qInfo.plainModelText);
@@ -2098,67 +2056,63 @@ function buildExaminerDrill(rawQObj, qInfo) {
       'Identifies a valid point on the topic, but drifts into general description without precise supporting facts or explicit causal explanation.';
   }
 
-  const vLower = `${examinerVerdict} ${qInfo.family}`.toLowerCase();
-  let correctId = 'flaw_causal';
+  const boardOverride = buildBoardExaminerDrillOverride({
+    unitId: qInfo.unitId,
+    family: qInfo.family,
+    qType: rawQObj?.type || '',
+    questionText: qInfo.question,
+    marks: qInfo.marks,
+    qCode: rawQObj?.qCode || rawQObj?.q_number || '',
+    pickedTier,
+    pickedTierKey,
+  });
 
-  if (
-    qInfo.family === 'inference' ||
-    /unsupported|quotation|quote\s+from\s+the\s+source|omits\s+supporting|zero\s+specific|lacks\s+specific|add\s+one\s+specific\s+fact/.test(
-      vLower,
-    )
-  ) {
-    correctId = 'flaw_detail';
-  } else if (
-    (qInfo.family === 'verdict' || qInfo.family === 'interp_verdict') &&
-    /unbalanced|one-sided|criteria|sustained\s+judgement|both\s+interpretations/.test(vLower)
-  ) {
-    correctId = 'flaw_judgement';
-  } else if (qInfo.family === 'aqa_in_what_ways_8') {
-    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
-    conclusions = [
+  let options;
+  if (boardOverride) {
+    if (!pickedTier && boardOverride.fallbackScript) {
+      studentPlain = boardOverride.fallbackScript;
+      attemptBadge = boardOverride.fallbackBadge || attemptBadge;
+    }
+    options = boardOverride.options;
+    examinerVerdict = boardOverride.examinerVerdict;
+  } else {
+    const vLower = `${examinerVerdict} ${qInfo.family}`.toLowerCase();
+    let correctId = 'flaw_causal';
+
+    if (
+      qInfo.family === 'inference' ||
+      /unsupported|quotation|quote\s+from\s+the\s+source|omits\s+supporting|zero\s+specific|lacks\s+specific|add\s+one\s+specific\s+fact/.test(
+        vLower,
+      )
+    ) {
+      correctId = 'flaw_detail';
+    } else if (
+      (qInfo.family === 'verdict' || qInfo.family === 'interp_verdict') &&
+      /unbalanced|one-sided|criteria|sustained\s+judgement|both\s+interpretations/.test(vLower)
+    ) {
+      correctId = 'flaw_judgement';
+    } else {
+      correctId = 'flaw_causal';
+    }
+
+    options = [
       {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
+        id: 'flaw_causal',
+        label: 'Describes events chronologically instead of explaining causation, consequence, or significance',
+        isCorrect: correctId === 'flaw_causal',
       },
       {
-        id: 'conc_causes',
-        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
-        isBest: false,
-        feedback:
-          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
+        id: 'flaw_detail',
+        label: 'Makes a general assertion without precise dates, specialist terms, or supporting source evidence',
+        isCorrect: correctId === 'flaw_detail',
       },
       {
-        id: 'conc_vague',
-        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
-        isBest: false,
-        feedback:
-          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
+        id: 'flaw_judgement',
+        label: 'Lacks balanced evaluation across arguments and has no sustained judgement criteria',
+        isCorrect: correctId === 'flaw_judgement',
       },
     ];
-  } else {
-    correctId = 'flaw_causal';
   }
-
-  const options = [
-    {
-      id: 'flaw_causal',
-      label: 'Describes events chronologically instead of explaining causation, consequence, or significance',
-      isCorrect: correctId === 'flaw_causal',
-    },
-    {
-      id: 'flaw_detail',
-      label: 'Makes a general assertion without precise dates, specialist terms, or supporting source evidence',
-      isCorrect: correctId === 'flaw_detail',
-    },
-    {
-      id: 'flaw_judgement',
-      label: 'Lacks balanced evaluation across arguments and has no sustained judgement criteria',
-      isCorrect: correctId === 'flaw_judgement',
-    },
-  ];
 
   // Extract a crisp Grade 9 upgrade snippet
   const upgradeParas = String(qInfo.modelHtml || '')
