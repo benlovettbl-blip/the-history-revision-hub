@@ -795,118 +795,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Aeneas and Romulus foundation myths • Origin of historical evidence for this period and geographical issues",
         "title": "Aeneas, Romulus and Archaeological Origins (c. 1000–753 BC)",
         "spokenTitle": "Aeneas, Romulus and Archaeological Origins (c. 1000–753 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_aeneas_anchises_amphora.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+        "provenanceNote": "Bronze Capitoline She-Wolf & Twins · Capitoline Bronze Detail · Aeneas, Anchises & Ascanius fleeing Troy · She-Wolf, Shepherds & Tiber Relief · Titus Livius · Ab Urbe Condita · Rock-Cut Iron Age Hut Foundations",
         "bridges": [
-          "Foundation Myth",
-          "Source Check",
-          "Material Reality"
+          "Led to Vultures and",
+          "Led to The Seven-Hundred-Year",
+          "Led to Palatine Huts",
+          "Led to Tiber Island",
+          "Led to Legend, Late"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Aeneas, Lavinium and Alba Longa",
-            "date": "Mythic c. 1184 BC",
+            "heading": "Aeneas and Alba Longa",
+            "date": "c. 1184–753 BC",
             "img": "/images/ocr_ancient/rome_aeneas_anchises_amphora.jpg",
             "mode": "contain",
-            "stat": "Trojan Lineage",
-            "html": "Trojan refugee Aeneas married Latinus' daughter Lavinia to found Lavinium, while Ascanius founded Alba Longa to bridge 400 years down to 753 BC.",
-            "spoken": "The Aeneas myth linked Rome to Homer's Troy through Lavinium and Ascanius' royal dynasty at Alba Longa.",
-            "paired_prose_hash": "a076d78093"
+            "stat": "AENEAS FROM TROY",
+            "html": "Lavinium & Alba Longa: Ascanius founded <strong>Alba Longa</strong> to bridge <strong>400 years</strong>. Merged Two Myths: Linked fierce Italian roots to <strong>Homer’s Troy</strong>.",
+            "spoken": "Long before Romulus, legend looked east to burning Troy. Prince Aeneas fled carrying his father Anchises, married princess Lavinia in Latium, and his son Ascanius built Alba Longa to bridge four centuries down to Rome."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "She-Wolf, Vultures and Remus",
-            "date": "Trad. 753 BC",
-            "img": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+            "heading": "Vultures and Remus’ Death",
+            "date": "21 April 753 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c01_ostia_romulus_altar.jpg",
             "mode": "contain",
-            "stat": "Romulus, Remus and Palatine Augury",
-            "html": "Saved by a she-wolf and Faustulus, Mars' twins disputed six Aventine versus twelve Palatine vultures before Romulus slew Remus for leaping his wall.",
-            "spoken": "Romulus claimed twelve vultures on the Palatine Hill and killed Remus after Remus mocked and leaped the new city wall.",
-            "paired_prose_hash": "13cf7d9533"
+            "stat": "FATAL RIFT",
+            "html": "12 vs 6 Vultures (Romulus claimed Palatine augury over Remus) — Blood on the Wall: Remus leaped the furrow and was <strong>struck dead</strong>.",
+            "spoken": "Raised by shepherd Faustulus, the twins overthrew usurper Amulius before quarrelling over rival hills. Remus spotted six vultures on the Aventine, Romulus twelve on the Palatine — and when Remus mocked his low wall, Romulus killed him."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Palatine Huts Versus Late Texts",
-            "date": "c. 1000–700 BC",
-            "img": "/images/ocr_ancient/rome_palatine_huts.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "8th-Century Soil",
-            "html": "Livy and Dionysius wrote 700 years later; Villanovan hut urns and Palatine post-holes prove hilltop villages merged gradually around the Forum.",
-            "spoken": "While Livy and Dionysius wrote seven centuries later, Palatine post-holes and Villanovan urns show Iron Age villages merging gradually.",
-            "paired_prose_hash": "2d4af1df97",
-            "svgConfig": {
-              "type": "balance",
-              "ariaLabel": "Archaeological evidence versus late literary texts",
-              "leftHeader": "8TH-C ARCHAEOLOGY",
-              "leftItems": [
-                {
-                  "title": "Villanovan Urns",
-                  "sub": "Early cremation graves"
-                },
-                {
-                  "title": "Palatine Post-Holes",
-                  "sub": "Villages merged slowly"
-                }
-              ],
-              "rightHeader": "✗ LATE TEXT LIMITS",
-              "rightItems": [
-                {
-                  "title": "700-Year Gap",
-                  "sub": "Livy & Dionysius wrote"
-                },
-                {
-                  "title": "Single-Day Myth",
-                  "sub": "Dramatic 753 BC tale"
-                }
-              ]
-            }
+            "heading": "The Seven-Hundred-Year Gap",
+            "date": "c. 30 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c01_livy_manuscript_1479.jpg",
+            "mode": "contain",
+            "stat": "700 Years",
+            "html": "Livy and Dionysius wrote centuries after 753 BC. Flags Poetic Tales: Admitted early myths held <strong>more poetry</strong> than proof; Greeks in Disguise: Claimed early Romans had <strong>Greek origins</strong>.",
+            "spoken": "How reliable is this dramatic tale? Roman historian Livy and Greek writer Dye-oh-niss-ee-us wrote under Augustus, seven hundred years after 753 BC. Livy honestly warns that early legends sound more poetic than proven, while Dye-oh-niss-ee-us flattered Greek readers."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Tiber Ford and Via Salaria",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Palatine Huts and Villanovan Urns",
+            "date": "c. 1000–700 BC",
+            "img": "/images/ocr_ancient/rome_palatine_huts.jpg",
+            "mode": "contain",
+            "stat": "PALATINE POST-HOLES",
+            "html": "Thatched Oval Huts: Rock-cut <strong>drainage channels</strong> & hearth ashes. Bronze Hut Urns: Villages merged <strong>gradually</strong>, not in one day.",
+            "spoken": "Spades in Roman soil tell a slower truth. Post-holes carved into Palatine bedrock and bronze Villanovan hut urns reveal thatched Iron Age villages here around 800 BC — proving Rome grew slowly as hilltop hamlets merged."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Tiber Island and Salt Roads",
             "date": "8th Century BC",
-            "img": "/images/ocr_ancient/rome_tiber_island.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Italian Crossroads",
-            "html": "Volcanic hills, springs, the Tiber Island ford between Etruria and Latium, and the Via Salaria salt trade turned Rome into a regional hub.",
-            "spoken": "Defensible volcanic hills overlooking the Tiber Island ford and the Via Salaria salt road gave early Rome decisive geographical advantages.",
-            "paired_prose_hash": "1d69f6fd56",
-            "svgConfig": {
-              "type": "flow",
-              "ariaLabel": "Geographic advantages turning Rome into a regional hub",
-              "kicker": "GEOGRAPHY → ITALIAN CROSSROADS",
-              "steps": [
-                {
-                  "label": "Volcanic Hills",
-                  "sub1": "Steep defences",
-                  "sub2": "& fresh springs",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
-                },
-                {
-                  "label": "Tiber Ford",
-                  "sub1": "Island crossing",
-                  "sub2": "Etruria–Latium",
-                  "fill": "#ffffff",
-                  "stroke": "#94a3b8"
-                },
-                {
-                  "label": "Via Salaria",
-                  "sub1": "Salt trade makes",
-                  "sub2": "Rome a hub",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                }
-              ]
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c01_seven_hills_map_met.jpg",
+            "mode": "contain",
+            "stat": "Tiber Ford",
+            "html": "Geography explains why <strong>hilltop villages</strong> grew rich: <strong>Volcanic hills</strong> offered steep, dry refuges above floods; <strong>Tiber Island</strong> let merchants ford between Etruria and Latium; <strong>Via Salaria</strong> carried prized coastal salt inland.",
+            "spoken": "Geography explains why those huts prospered. Steep volcanic hills offered fresh springs and natural fortresses above marshy floods, while Tiber Island bridged trade between Etruria and Latium along the prized Vee-ah Sah-lah-ree-ah salt road."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Legend, Late Texts and Soil",
+            "date": "c. 1000–753 BC",
+            "img": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg",
+            "mode": "contain",
+            "stat": "Three Lenses",
+            "html": "<strong>Aeneas & Romulus</strong> (Explained Rome’s <strong>Trojan prestige</strong> & martial spirit) · <strong>Livy & Dionysius</strong> (Wrote <strong>700 years later</strong> using lost annalists) · <strong>Huts, Urns & Salt Ford</strong> (Proves <strong>gradual union</strong> around the Tiber crossing).",
+            "spoken": "Compare our three kinds of evidence side by side: epic myths gave Rome proud Trojan and Martian identity, Livy preserved poetic memory across seven centuries, while hut urns and Palatine post-holes prove gradual Iron Age growth."
           }
         ],
-        "takeaway": "While the Aeneas and Romulus foundation myths gave Augustan writers Livy and Dionysius heroic Trojan and Martian origins, Iron Age Palatine post-holes, Villanovan hut urns, and the Tiber Island crossing show Rome grew gradually from hilltop villages commanding central Italy's river and salt routes.",
+        "takeaway": "While the Aeneas and Romulus myths gave Rome Trojan and divine prestige, Palatine hut post-holes, Villanovan urns, and Tiber geography prove hilltop villages merged gradually.",
         "vocab": [
           [
             "Aeneas",
@@ -1827,90 +1793,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Romulus' political, religious and military initiatives • Relationship with the Sabines • Organisation of the Roman army and conflicts with neighbouring communities",
         "title": "Romulus' Institutions, Sabines, Senate and Army (753–716 BC)",
         "spokenTitle": "Romulus' Institutions, Sabines, Senate and Army (753–716 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c02_cortona_sabines.jpg",
+        "provenanceNote": "Pietro da Cortona · Consualia Scene · Romulus & Consualia Harvest Games · Cesare Maccari · Senate Chamber · Lucius Titurius Sabinus Mint Issue · Mars of Todi Warrior Statue · Villa Giulia Museum · Phalanx Combat",
         "bridges": [
-          "Civic and Sabine Union",
-          "Army and Sacred War",
-          "Storm and Senate"
+          "Led to Sabine War",
+          "Led to Tribes, Curiae",
+          "Led to Spolia Opima",
+          "Led to Storm at",
+          "Led to Senate, Sabines"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
             "heading": "Asylum, Lictors and the Senate",
-            "date": "Trad. 753 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "100 Patres",
-            "html": "Romulus grew Rome via the Capitoline Asylum, adopted twelve Etruscan lictors, and appointed 100 patres to form the advisory Senate.",
-            "spoken": "Romulus populated Rome through the Capitoline Asylum, walked behind twelve Etruscan lictors, and created a Senate of one hundred patres.",
-            "paired_prose_hash": "4e9177ad46",
-            "svgConfig": {
-              "type": "gauge",
-              "ariaLabel": "Romulus appoints 100 patres to the Senate",
-              "percent": 100,
-              "statText": "100",
-              "gaugeLabel": "PATRES",
-              "ringColor": "#0284c7",
-              "fromTitle": "CAPITOLINE ASYLUM",
-              "fromSub": "Refugees & newcomers swell Rome",
-              "toTitle": "ROYAL ORDER & SENATE",
-              "toSub": "12 lictors & 100 patres advise"
-            }
+            "date": "c. 753 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c02_maccari_roman_senate.jpg",
+            "mode": "contain",
+            "stat": "CAPITOLINE ASYLUM",
+            "html": "Debtors & Runaways: Welcomed <strong>landless men</strong> to fill empty walls. Patricians & Senate: Royal council + <strong>rods and axes</strong> of authority.",
+            "spoken": "Manpower came first. Romulus opened an Asylum on the Capitoline for debtors and runaways — whom Dye-oh-niss-ee-us politely called Greek exiles. He appointed twelve Etruscan-style lictors and one hundred fathers, pah-trays, whose descendants became patricians."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Hersilia and the Sabine Peace",
-            "date": "Trad. c. 750 BC",
-            "img": "/images/ocr_ancient/rome_sabine_denarius.jpg",
+            "heading": "Sabine War and Hersilia’s Peace",
+            "date": "c. 750 BC",
+            "img": "/images/ocr_ancient/rome_sabine_denarius_rev.jpg",
             "mode": "contain",
-            "stat": "Sabine Merger",
-            "html": "After Consualia abductions and Titus Tatius seizing the Capitol, Hersilia and Sabine mothers stepped between the lines to forge dual rule.",
-            "spoken": "Hersilia and the Sabine mothers stepped bravely between fathers and husbands in the Forum, uniting Romans and Sabines under joint kingship.",
-            "paired_prose_hash": "2d915dcd21"
+            "stat": "HERSILIA PEACE",
+            "html": "Tatius’ Attack (Sabine king captured the Capitoline after Consualia) — Dual Kingship & Quirites: Sabine wives <strong>halted battle</strong>, uniting <strong>two peoples</strong>.",
+            "spoken": "Enraged Sabine King Titus Tatius bribed Tar-pay-ah to seize Rome’s citadel. Yet as fathers and husbands clashed, Her-sil-ee-ah and the Sabine wives rushed between flying spears, winning peace and joint rule over united citizens called Kwi-ree-tays."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Tribes, Legion and Spolia Opima",
-            "date": "Trad. 745–720 BC",
+            "heading": "Tribes, Curiae and Celeres",
+            "date": "753–716 BC",
             "img": "/images/ocr_ancient/rome_mars_of_todi.jpg",
             "mode": "contain",
-            "stat": "30 Curiae",
-            "html": "Three tribes and 30 curiae raised a legion and 300 Celeres; Romulus dedicated Acron's spolia opima to Jupiter Feretrius and beat Fidenae and Veii.",
-            "spoken": "Organising three tribes, thirty curiae, and three hundred Celeres, Romulus won the first spolia opima and defeated Fidenae and Veii.",
-            "paired_prose_hash": "eafbaeda88"
+            "stat": "3 Tribes · 30 Curiae",
+            "html": "Civic wards doubled directly as military units. 3,000 Foot Soldiers: Drawn from <strong>Ramnes, Tities</strong> and <strong>Luceres</strong> tribes; 300 Royal Cavalry: Guarded the king in <strong>peace and war</strong>.",
+            "spoken": "Civic order powered Rome’s army. Romulus divided citizens into three tribes — Ram-nays, Tih-tee-ays, and Loo-ker-ays — and thirty voting kyoo-ree-ay. Each tribe supplied infantry for a three-thousand-strong legion alongside three hundred mounted royal guards, the Kell-eh-rays."
           },
           {
-            "badge": "Outcome",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Spolia Opima and Neighbours",
+            "date": "753–716 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_chigi_vase_hoplites.jpg",
+            "mode": "contain",
+            "stat": "JUPITER FERETRIUS",
+            "html": "First Spolia Opima: Hung <strong>King Acron’s armour</strong> on sacred Capitol oak. Border Ambush & Land: Took <strong>salt beds</strong> & granted 100-year truce.",
+            "spoken": "Religion marched beside every spear. Slaying King Acron of Ky-nee-nah in single combat, Romulus dedicated the first spoh-lee-ah oh-pee-mah spoils at Jupiter Feh-reh-tree-us’ shrine. He then ambushed Fih-dee-ny and forced Vay-ee to cede riverside salt flats."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Storm at the Goat’s Marsh",
+            "date": "716 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c02_forum_panorama_1870.jpg",
+            "mode": "contain",
+            "stat": "Two Versions",
+            "html": "Disappeared during a <strong>military review</strong> on Campus Martius: <strong>God Quirinus:</strong> Proculus Julius claimed Romulus rose to heaven; <strong>Dark Rumour:</strong> Resentful <strong>senators</strong> tore the king apart in mist; <strong>Interregnum:</strong> Senators shared five-day turns for <strong>one year</strong>.",
+            "spoken": "In 716 BC, while reviewing troops near the Goat’s Marsh, a thundercloud hid the king and Romulus vanished. Proculus Julius swore Romulus rose as god Kwi-ree-nus — yet dark whispers claimed jealous senators murdered him, ruling via rotating five-day inter-reg-nah."
+          },
+          {
+            "badge": "⚡ Outcome",
             "isOutcome": true,
-            "heading": "Quirinus Storm and Interregnum",
-            "date": "Trad. 716 BC",
-            "img": "/images/ocr_ancient/rome_tiber_island.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Spolia Opima and Etruscan Border Wars",
-            "html": "Vanishing in a storm, Romulus was hailed as Quirinus (or rumoured murdered by senators), triggering a one-year senatorial interregnum.",
-            "spoken": "Romulus vanished in a storm—hailed as divine Quirinus or rumoured murdered by senators—before a turbulent one-year senatorial interregnum.",
-            "paired_prose_hash": "00f67b3de8",
-            "svgConfig": {
-              "type": "pact",
-              "ariaLabel": "Competing traditions on Romulus vanishing in 716 BC",
-              "leftTitle": "Divine Quirinus",
-              "leftRole": "Public Tradition",
-              "leftNeed": "Vanishes in storm",
-              "leftGive": "Hailed as war god",
-              "rightTitle": "Dark Rumour",
-              "rightRole": "Senatorial Suspects",
-              "rightNeed": "Resent lone rule",
-              "rightGive": "Killed in the mist",
-              "centerLabel": "716 BC",
-              "bottomNote": "Result: 1-year Senatorial Interregnum before Numa chosen"
-            }
+            "heading": "Senate, Sabines and Army",
+            "date": "753–716 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c02_hersilia_shield_david.jpg",
+            "mode": "contain",
+            "stat": "Three Pillars",
+            "html": "<strong>Senate & Patron Ties</strong> (Turned <strong>outcasts</strong> & <strong>Sabines</strong> into Roman Quirites) · <strong>Auspices & Spolia Opima</strong> (Bound <strong>Jupiter Feretrius</strong> to battlefield victory) · <strong>Senate vs King</strong> (716 BC storm exposed <strong>elite hostility</strong> to autocracy).",
+            "spoken": "Notice how three Romulan traditions endured for centuries: one hundred senators advised magistrates, Her-sil-ee-ah’s Sabine peace established Rome’s habit of absorbing defeated neighbours as citizens, and tribal wards organised both voting and military levy."
           }
         ],
-        "takeaway": "Through Romulus' political initiatives, Rome's relationship with the Sabines, the role of the Senate, Romulus' religious initiatives, and Romulus' organisation of the Roman army during conflicts with neighbouring communities, Rome grew strong before Romulus' death.",
+        "takeaway": "Romulus built manpower through his Asylum, 100-man Senate, Sabine peace under Hersilia, three tribes, thirty curiae, and early warfare before vanishing at the Goat’s Marsh.",
         "vocab": [
           [
             "Asylum",
@@ -2815,103 +2775,83 @@ export default {
         "title": "Numa, Tullus Hostilius and Ancus Marcius (715–616 BC)",
         "spokenTitle": "Numa, Tullus Hostilius and Ancus Marcius (715–616 BC)",
         "thumbUrl": "/images/ocr_ancient/rome_temple_vesta.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "provenanceNote": "Sacred Hearth Founded by Numa · Eternal Flame & Vestal Precinct · Bronze Coin Showing Closed Janus Doors · Cavalier d’Arpino · Horatii vs Curiatii · David · Oath of the Horatii · Denarius of Tiberius Veturius",
         "bridges": [
-          "Peace to War",
-          "Law and Citizenship",
-          "Across the Tiber"
+          "Led to Tullus and",
+          "Led to Horatia’s Murder",
+          "Led to Ancus’ Oak",
+          "Led to Bridging Tiber",
+          "Led to Peace, War"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Numa's Priesthoods and Janus",
+            "heading": "Numa’s Priesthoods and Closed Jan",
             "date": "715–673 BC",
-            "img": "/images/ocr_ancient/rome_temple_vesta.jpg",
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_nero_janus_sestertius.jpg",
             "mode": "contain",
-            "stat": "43 Years Peace",
-            "html": "Sabine Numa instituted the Pontifex Maximus, Vestals, flamines, Salii, and 12-month calendar while keeping the Temple of Janus shut.",
-            "spoken": "Chosen after the interregnum, Sabine King Numa Pompilius created Rome's state priesthoods and kept the Temple of Janus closed for forty-three years.",
-            "paired_prose_hash": "d82b0a2967"
+            "stat": "CLOSED JANUS DOORS",
+            "html": "43 Years Without War: Guided by nymph <strong>Egeria</strong> & 12-month calendar. Pontifex, Flamines & Salii: Bound treaties & harvests to <strong>sacred law</strong>.",
+            "spoken": "Claiming midnight counsel from nymph Eh-jer-ee-ah, Numa created Rome’s twelve-month calendar, Pontifex Maximus, flah-mee-nays priests, and leaping Sah-lee-ee dancers. He shut the bronze doors of Janus — signalling forty-three years of unbroken peace and careful neighbourly diplomacy."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Tullus Razing Alba Longa",
+            "heading": "Tullus and Alba Longa",
             "date": "673–642 BC",
-            "img": "/images/ocr_ancient/rome_alba_longa_lake.jpg",
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_horatii_curiatii_arpino.jpg",
             "mode": "contain",
-            "stat": "Triplet Duel",
-            "html": "Publius Horatius slew Alba's Curiatii triplets; after Mettius' betrayal, Tullus razed Alba, settled Albans on the Caelian, and built Curia Hostilia.",
-            "spoken": "Under Tullus Hostilius, Publius Horatius defeated Alba's Curiatii triplets before Tullus razed Alba Longa and doubled Rome's citizenry.",
-            "paired_prose_hash": "1ad53d0560"
+            "stat": "TREACHERY",
+            "html": "Horatii vs Curiatii (Triplet duel decided Rome-Alba supremacy) — Alba Longa Razed: Tullus tore <strong>Mettius apart</strong> & doubled Rome’s Senate.",
+            "spoken": "Fierce third king Tullus Host-il-ee-us revived war against mother-city Alba Longa. Rome’s surviving Hor-ay-shus triplet won the champion duel, and when Alban leader Mettius Foo-feh-shus later plotted betrayal, Tullus tore Mettius apart, razed Alba, and resettled Albans on Rome’s Ky-lee-an Hill."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Horatius Trial and Appeal",
-            "date": "c. 670 BC",
-            "img": "/images/ocr_ancient/rome_rostra_forum.jpg",
-            "mode": "caviglioli_svg",
+            "heading": "Horatia’s Murder and Provocatio",
+            "date": "c. 660 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_david_oath_horatii.jpg",
+            "mode": "contain",
             "stat": "Provocatio",
-            "html": "Condemned by duumviri judges for killing his weeping sister Horatia, Publius Horatius won acquittal by appealing (provocatio) to the people.",
-            "spoken": "Tried for murdering his weeping sister Horatia, Publius Horatius established provocatio—the Roman citizen's right of appeal to the people.",
-            "paired_prose_hash": "78a64dc77a",
-            "svgConfig": {
-              "type": "flow",
-              "ariaLabel": "Trial of Publius Horatius and first citizen appeal",
-              "kicker": "FIRST CITIZEN APPEAL (PROVOCATIO)",
-              "steps": [
-                {
-                  "label": "Duumviri Rule",
-                  "sub1": "Condemn Horatius",
-                  "sub2": "for sister slain",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
-                },
-                {
-                  "label": "Provocatio",
-                  "sub1": "Tullus permits",
-                  "sub2": "popular appeal",
-                  "fill": "#ffffff",
-                  "stroke": "#94a3b8"
-                },
-                {
-                  "label": "Acquitted",
-                  "sub1": "People spare",
-                  "sub2": "Alba champion",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                }
-              ]
-            }
+            "html": "First citizen appeal from death sentence to the people. Condemned for Treason: Judges sentenced <strong>Publius Horatius</strong> to hang; Father Pleaded in Forum: Citizens spared him, creating <strong>legal appeal</strong>.",
+            "spoken": "Victory turned dark at Rome’s gate. Hor-ay-shus stabbed his weeping sister Hor-ay-shuh for mourning her slain Alban fiancé. Special doo-um-wih-ree judges condemned him to death, yet Tullus allowed an appeal to the Roman people — creating Rome’s prized legal right, prov-oh-kah-tee-oh."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Ancus' Fetials, Bridge and Port",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Ancus’ Oak Boards and Fetials",
             "date": "642–616 BC",
-            "img": "/images/ocr_ancient/rome_tiber_island.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Bridge to Ostia",
-            "html": "Ancus Marcius introduced 33-day fetial 'just war' rites, settled Latins on the Aventine, bridged the Janiculum, and founded Ostia's salt port.",
-            "spoken": "Ancus Marcius blended fetial just-war rites with conquering Politorium, bridging the Tiber to the Janiculum, and founding Ostia.",
-            "paired_prose_hash": "9857e31eca",
-            "svgConfig": {
-              "type": "gauge",
-              "ariaLabel": "Ancus Marcius fetial rites and expansion to Ostia",
-              "percent": 82,
-              "statText": "33d",
-              "gaugeLabel": "FETIALS",
-              "ringColor": "#0d9488",
-              "fromTitle": "FETIAL JUST WAR RITES",
-              "fromSub": "33-day border redress warning",
-              "toTitle": "BRIDGE TO OSTIA PORT",
-              "toSub": "Aventine Latins & Janiculum"
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_veturius_oath_denarius.jpg",
+            "mode": "contain",
+            "stat": "ANCUS MARCIUS",
+            "html": "Oak-Board Rituals: Posted <strong>Numa’s laws</strong> publicly in the Forum. Just-War Procedure: Demanded <strong>33-day redress</strong> before hurling spear.",
+            "spoken": "In 642 BC, Ancus Mar-kee-us blended Numa’s piety with Tullus’ grit. He posted sacred laws on whitewashed oak boards and instituted Feh-tee-al priests, demanding thirty-three days’ redress before hurling a charred spear into enemy soil to declare just war."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Bridging Tiber to Ostia",
+            "date": "642–616 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c01_tiber_broken_bridge_vanvitelli.jpg",
+            "mode": "contain",
+            "stat": "Bridge & Port",
+            "html": "Linked <strong>Aventine plebs</strong>, west bank & sea trade: <strong>Janiculum Hill</strong> fortified across Tiber against Etruscans; <strong>Pons Sublicius</strong> spanned the river on wooden piles; <strong>Ostia</strong> founded at Tiber’s mouth for <strong>salt pans</strong> & sea.",
+            "spoken": "Ancus settled conquered Latins on the Aventine Hill, built Rome’s timber-roofed Mamertine prison, and fortified the west-bank Jah-nik-yoo-lum Hill. Spanning the Tiber via the wooden Pons Soo-blich-ee-us, he pushed downriver to found Ostia and command coastal salt pans."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Peace, War and Expansion",
+            "date": "715–616 BC",
+            "img": "/images/ocr_ancient/rome_alba_longa_lake.jpg",
+            "mode": "contain",
+            "stat": "Three Kings",
+            "html": "<strong>Religion & Calendar</strong> (Created <strong>Vestals, Pontiffs</strong> & closed <strong>Janus</strong> doors) · <strong>War & Legal Appeal</strong> (Absorbed <strong>Alba Longa</strong> & birthed <strong>provocatio</strong>) · <strong>Fetials, Bridge & Ostia</strong> (Unified <strong>piety, iron arms</strong> & sea-salt commerce).",
+            "spoken": "See how each king answered a different need: Numa’s closed Janus gave Rome sacred law, Tullus’ triumph doubled Rome’s hills by absorbing Alba Longa, and Ancus’ Tiber bridge plus Ostia transformed Rome into a maritime gateway."
           }
         ],
-        "takeaway": "From the succession of Numa and Numa's diplomacy, religious policies, and religious reforms to the legal system in the reign of Tullus Hostilius, his conflict with Alba Longa, and Ancus Marcius' expansion of Rome, three kings shaped early Rome.",
+        "takeaway": "Numa’s religious calendar, Tullus Hostilius’ destruction of Alba Longa and provocatio trial, and Ancus Marcius’ Tiber bridge and Ostia port balanced peace, war, and expansion.",
         "vocab": [
           [
             "Numa Pompilius",
@@ -3815,106 +3755,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Manner in which each monarch gained and adopted methods to secure power • Importance of personal wealth in popularity • Economic victories",
         "title": "Tarquinius Priscus, Urban Rome and Etruscan Power (616–579 BC)",
         "spokenTitle": "Tarquinius Priscus, Urban Rome and Etruscan Power (616–579 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c04_tarquinia_leopards_fresco.jpg",
+        "provenanceNote": "Tomb of the Leopards Banquet Fresco · Elite Etruscan Banquet Culture · Etruscan Sarcophagus of the Spouses · Lictors Bearing Rods & Axes · Rijksmuseum · Great Sewer Outfall · Archival Temple Reconstruction",
         "bridges": [
-          "Outsider Crown",
-          "Monumental City",
-          "Plunder and Limits"
+          "Led to Packing the",
+          "Led to Cloaca Maxima",
+          "Led to Apiolae Booty",
+          "Led to Attus Navius",
+          "Led to Wealth, Engineering"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Tanaquil, Eagle Omen and Wealth",
+            "heading": "Tanaquil’s Omen and Election",
             "date": "616 BC",
             "img": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
             "mode": "contain",
-            "stat": "Lucumo, Tanaquil and the Eagle Omen",
-            "html": "Half-Corinthian Lucumo and Etruscan Tanaquil followed the Janiculum eagle omen, won plebs via inherited wealth (ambitus), and packed 100 patres minores.",
-            "spoken": "Guided by Tanaquil's eagle omen and Corinthian wealth, Tarquinius Priscus won election in 616 BC and added one hundred patres minores to the Senate.",
-            "paired_prose_hash": "3cb79e5c90"
+            "stat": "TANAQUIL’S PROPHECY",
+            "html": "Eagle & Felt Cap Omen: Prophetic wife urged <strong>Lucumo</strong> toward Rome’s throne. Generous Spending & Tact: Sent <strong>Ancus’ sons</strong> hunting & won popular vote.",
+            "spoken": "Barred from office in Tar-kwin-ee-ee, Loo-koo-moh obeyed his prophetic Etruscan wife Tan-ah-kwil. When an eagle lifted and replaced his cap on the Jah-nik-yoo-lum, she foretold royalty — and renamed Tar-kwin-ee-us Prisk-us won the crown by lavishing personal wealth while sending Ancus’ sons hunting."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Cloaca Maxima and Circus Maximus",
-            "date": "c. 610–590 BC",
-            "img": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
+            "heading": "Packing the Senate and Fasces",
+            "date": "616–579 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c07_brutus_lictors_denarius.jpg",
             "mode": "contain",
-            "stat": "Urban Boom",
-            "html": "Priscus drained the swampy Forum via the Cloaca Maxima, built Forum shops, expanded Vestals to six, and laid out the Circus Maximus.",
-            "spoken": "Etruscan engineering drained the marshy Forum through the Cloaca Maxima while Priscus laid out the Circus Maximus for the Roman Games.",
-            "paired_prose_hash": "2ba38c47ad"
+            "stat": "ETRUSCAN REGALIA",
+            "html": "100 Patres Minores (Packed the Senate with loyal supporters) — Fasces, Purple & Ivory: Adopted <strong>curule chair</strong>, purple toga & <strong>twelve axes</strong>.",
+            "spoken": "To secure power against hostile old patricians, Prisk-us packed the Senate with one hundred loyal pah-trays mih-noh-rays. Etruscan regalia soon dazzled the Forum: the ivory kyoo-rool chair, gold-embroidered purple robes, and twelve axe-bearing lictors walking ahead of the king."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Apiolae, Collatia and Sabines",
-            "date": "c. 600–585 BC",
-            "img": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "War Plunder",
-            "html": "Apiolae booty paid for games, burning rafts routed Sabines, Collatia surrendered via deditio, and Priscus vowed the great Capitoline Jupiter temple.",
-            "spoken": "Victories over Apiolae, Collatia, and the Sabines funded lavish games, stone walls, and the vow for the great Capitoline Temple.",
-            "paired_prose_hash": "b0e1f363b0",
-            "svgConfig": {
-              "type": "flow",
-              "ariaLabel": "Priscus wars fund games and Capitoline vow",
-              "kicker": "WAR PLUNDER → MONUMENTAL ROME",
-              "steps": [
-                {
-                  "label": "Apiolae Booty",
-                  "sub1": "Latin spoils pay",
-                  "sub2": "for grand games",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
-                },
-                {
-                  "label": "Collatia Won",
-                  "sub1": "Fire-rafts rout",
-                  "sub2": "Sabines; deditio",
-                  "fill": "#ffffff",
-                  "stroke": "#94a3b8"
-                },
-                {
-                  "label": "Temple Vowed",
-                  "sub1": "Capitoline Hill",
-                  "sub2": "Jupiter shrine",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                }
-              ]
-            }
+            "heading": "Cloaca Maxima and Circus Maximus",
+            "date": "c. 600 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c04_cloaca_maxima_piranesi.jpg",
+            "mode": "contain",
+            "stat": "Cloaca Maxima",
+            "html": "Etruscan engineering drained the flooded Forum valley. Paved Civic Heart: Built dry <strong>colonnades</strong> & merchant stalls; Chariots & Boxers: Staged annual <strong>Roman Games</strong> for spectators.",
+            "spoken": "Etruscan engineering physically remade Rome. Stone drains — the early Cloh-ah-kah Mak-sim-ah — emptied the swampy Forum basin into the Tiber, creating paved shops and market colonnades. Nearby, Prisk-us marked out wooden stands for chariot races at the Circus Maximus."
           },
           {
-            "badge": "Outcome",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Apiolae Booty and Capitoline Vow",
+            "date": "c. 600–580 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c06_capitoline_temple_model.jpg",
+            "mode": "contain",
+            "stat": "APIOLAE & COLLATIA",
+            "html": "Plunder Paid for Stones: War booty funded <strong>Circus</strong> & <strong>Capitoline</strong> vow. All-or-Nothing Formula: Collatia surrendered <strong>people, altars & walls</strong>.",
+            "spoken": "Military victories paid for these stones. Booty from storming Latin Ah-pee-oh-ly funded the annual Roman Games, while Collatia signed a total day-dee-tee-oh surrender. Fighting the Sabines, Prisk-us vowed a colossal Capitoline Temple to Jupiter, Juno, and Minerva."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Attus Navius and 579 BC Murder",
+            "date": "579 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c02_forum_panorama_1870.jpg",
+            "mode": "contain",
+            "stat": "Whetstone & Axe",
+            "html": "Religious checks clashed with <strong>royal ambition</strong>: <strong>Attus Navius</strong> sliced a whetstone with a razor to guard augury; Priscus <strong>doubled</strong> Rome’s cavalry without renaming tribes; <strong>Ancus’ bitter sons</strong> hired two shepherds to axe him dead.",
+            "spoken": "Yet royal ambition hit limits. When augur Attus Nah-vee-us blocked renaming Romulus’ cavalry tribes — slicing a whetstone clean with a razor — Prisk-us merely doubled cavalry numbers. In 579 BC, Ancus’ resentful sons hired two shepherds to split his skull."
+          },
+          {
+            "badge": "⚡ Outcome",
             "isOutcome": true,
-            "heading": "Attus Navius and Palace Murder",
-            "date": "585–579 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "1,800 Equites",
-            "html": "Checked by augur Attus Navius' razor-cut whetstone, Priscus doubled existing equites centuries to 1,800 before Ancus' sons had him axed in 579 BC.",
-            "spoken": "After augur Attus Navius checked him, Priscus doubled Rome's cavalry to eighteen hundred before shepherds hired by Ancus' sons murdered him.",
-            "paired_prose_hash": "a3d590b364",
-            "svgConfig": {
-              "type": "pact",
-              "ariaLabel": "Clash between King Priscus and augur Attus Navius",
-              "leftTitle": "King Priscus",
-              "leftRole": "Etruscan Monarch",
-              "leftNeed": "Wants new tribes",
-              "leftGive": "Doubles to 1,800",
-              "rightTitle": "Attus Navius",
-              "rightRole": "Chief Roman Augur",
-              "rightNeed": "Cuts stone w/ razor",
-              "rightGive": "Protects auspices",
-              "centerLabel": "CLASH",
-              "bottomNote": "579 BC: Sons of Ancus hire assassins to axe Priscus"
-            }
+            "heading": "Wealth, Engineering and Conquests",
+            "date": "616–579 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c04_cloaca_maxima_piranesi.jpg",
+            "mode": "contain",
+            "stat": "Etruscan Shift",
+            "html": "<strong>Wealth Won Election</strong> (Corinthian & <strong>Tarquinian riches</strong> bought support) · <strong>Drain, Forum & Circus</strong> (Sixth-century paving confirms <strong>urban leap</strong>) · <strong>Palace Bloodshed</strong> (Bypassed <strong>Ancus’ heirs</strong> struck back in 579 BC).",
+            "spoken": "See how three achievements interlock: Tan-ah-kwil and Dem-ah-rah-tus’ wealth bought senatorial allies, the Cloh-ah-kah Mak-sim-ah drained Rome’s centre into paved public space, and Ah-pee-oh-ly war plunder funded the Circus Maximus — confirming archaeology’s sixth-century urban leap."
           }
         ],
-        "takeaway": "Combining Demaratus' Greco-Etruscan fortune, Tanaquil's prophetic ambition, 100 new patres minores, and plunder from Apiolae, Collatia, and Sabine wars, Tarquinius Priscus transformed Rome via the Cloaca Maxima, Forum shops, Circus Maximus, and doubled equites—confirmed archaeologically by sixth-century urban paving and temple foundations.",
+        "takeaway": "Backed by Tanaquil and Demaratus’ Greco-Etruscan fortune, Tarquinius Priscus won power in 616 BC, packed the Senate, drained the Forum via the Cloaca Maxima, and built the Circus Maximus.",
         "vocab": [
           [
             "Demaratus of Corinth",
@@ -4826,102 +4744,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Omens ascribed to Servius Tullius, constitutional reforms and army reorganisation • Economic significance of victories",
         "title": "Servius Tullius: Omens, Reforms and Army (578–535 BC)",
         "spokenTitle": "Servius Tullius: Omens, Reforms and Army (578–535 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c05_census_altar_louvre.jpg",
+        "provenanceNote": "Altar of Domitius Ahenobarbus · Registration of Wealth & Arms · Tanaquil’s Window Stratagem · 578 BC · Archaic Italic Crested Helmet · Mediterranean Hoplite Formation · Eastern Urban Expansion Site",
         "bridges": [
-          "Fiery Accession",
-          "Census and Hoplites",
-          "Walls and Mastarna"
+          "Led to The 193-Century",
+          "Led to Reorganising the",
+          "Led to Urban Tribes,",
+          "Led to Veii and",
+          "Led to Census, Hoplites"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Cradle Flames and Tanaquil's Plot",
-            "date": "579–578 BC",
+            "heading": "Sleeping Flames and Tanaquil’s Co",
+            "date": "578 BC",
             "img": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Cradle Flames and Tanaquil's Coup",
-            "html": "Marked by harmless sleeping flames, Servius took power when Tanaquil hid Priscus' murder from an upper window without a popular vote.",
-            "spoken": "Guided by childhood flame omens, Queen Tanaquil hid Priscus' death and installed Servius Tullius without a citizen election.",
-            "paired_prose_hash": "a6b24987a8",
-            "svgConfig": {
-              "type": "balance",
-              "ariaLabel": "Divine omens versus unconstitutional accession of Servius",
-              "leftHeader": "DIVINE & ROYAL AID",
-              "leftItems": [
-                {
-                  "title": "Cradle Flames",
-                  "sub": "Harmless fire marks boy"
-                },
-                {
-                  "title": "Palace Protege",
-                  "sub": "Backed by Queen Tanaquil"
-                }
-              ],
-              "rightHeader": "✗ UNVOTED SEIZURE",
-              "rightItems": [
-                {
-                  "title": "Murder Concealed",
-                  "sub": "Window speech tricks all"
-                },
-                {
-                  "title": "No Popular Vote",
-                  "sub": "Rules without election"
-                }
-              ]
-            }
+            "mode": "contain",
+            "stat": "CRADLE FLAMES OMEN",
+            "html": "Crown of Harmless Fire: Tanaquil read divine sign over <strong>sleeping boy</strong>. Window Stratagem: Ruled <strong>without Senate vote</strong>, backed by Tanaquil.",
+            "spoken": "Servius’ rise began inside the palace. Harmless flames once crowned his sleeping boy’s head — convincing Tan-ah-kwil of royal destiny. When assassins struck Prisk-us in 578 BC, she barred the gates, lied from a window that he lived, and installed Servius unvoted."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Census, Hoplites and Rich Votes",
-            "date": "c. 570–550 BC",
-            "img": "/images/ocr_ancient/rome_mars_of_todi.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "193 Centuries",
-            "html": "Five wealth classes equipped a bronze hoplite phalanx; in the Comitia Centuriata, 18 equites plus 80 Class I centuries held a 98-vote majority.",
-            "spoken": "Servius' Census graded citizens into a bronze hoplite phalanx while giving rich cavalry and First Class centuries a ninety-eight-vote majority.",
-            "paired_prose_hash": "95af44c3f5",
-            "svgConfig": {
-              "type": "gauge",
-              "ariaLabel": "98-vote wealthy majority out of 193 centuries",
-              "percent": 51,
-              "statText": "98",
-              "gaugeLabel": "OF 193",
-              "ringColor": "#7c3aed",
-              "fromTitle": "5 WEALTH CLASSES",
-              "fromSub": "Citizens fund bronze phalanx",
-              "toTitle": "RICH VOTING BLOC (98)",
-              "toSub": "18 equites + 80 Class I decide"
-            }
+            "heading": "The 193-Century Voting Trap",
+            "date": "6th Century BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_italic_bronze_helmet_met.jpg",
+            "mode": "contain",
+            "stat": "193 VOTES TOTAL",
+            "html": "98 Rich Centuries (Equites plus Class I held an instant majority) — Outwitted the Poor: Dionysius noted <strong>poor masses</strong> rarely even voted.",
+            "spoken": "Servius’ new Coh-mee-tee-ah Ken-too-ree-ah-tah divided citizens into five wealth classes and 193 block-voting centuries. Because the wealthiest knights and Class One landowners held ninety-eight centuries — more than half — Dye-oh-niss-ee-us observed they outvoted thousands of poorer citizens before low classes ever stepped forward."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Agger Wall and Diana's Heifer",
-            "date": "c. 560–540 BC",
-            "img": "/images/ocr_ancient/rome_servian_wall.jpg",
+            "heading": "Reorganising the Hoplite Phalanx",
+            "date": "6th Century BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_chigi_vase_hoplites.jpg",
             "mode": "contain",
-            "stat": "4 Urban Tribes",
-            "html": "Servius created four residential urban tribes, built the eastern earth agger, and led Latium via Diana's Aventine temple and heifer omen.",
-            "spoken": "Four geographic urban tribes, an eastern earth rampart, and the federal Aventine Temple of Diana expanded Rome's security and Latin primacy.",
-            "paired_prose_hash": "f48d8195e4"
+            "stat": "Five Classes",
+            "html": "Wealth decided shield, helmet, and battle-line place. Bronze Hoplite Kit: Class I wore <strong>helmets, greaves, cuirass</strong> & round shield; Slings & Javelins: Poorer classes threw <strong>stones</strong>; proletarii exempted.",
+            "spoken": "Heavy voting rights matched heavy frontline duty. Replacing noble clan warbands, Servius built a Greek-style hoplite phalanx. Wealthy Class One citizens bought bronze helmets, greaves, kwee-rass-iz, and round shields, while poorer tiers slung stones or stood tax-exempt as proh-leh-tah-ree-ee."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Veii Land Grants and Mastarna",
-            "date": "550–535 BC",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Urban Tribes, Agger and Diana",
+            "date": "c. 550 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_servian_wall_agger.jpg",
+            "mode": "contain",
+            "stat": "FOUR URBAN TRIBES",
+            "html": "Residence & Agger Wall: Fortified <strong>Quirinal, Viminal & Esquiline</strong> flatland. Sabine Heifer Trick: Roman priest sacrificed heifer, claiming <strong>Italian leadership</strong>.",
+            "spoken": "Inside Rome, Servius created four urban tribes based on home district rather than clan birth, expanding across the Kwi-ree-nal, Wim-ee-nal, and Es-kwi-line behind an Agger rampart. On the Aventine, a Roman priest tricked a Sabine into sacrificing a giant heifer for Rome’s supremacy."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Veii and Etruscan Mastarna",
+            "date": "578–535 BC",
             "img": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
             "mode": "contain",
-            "stat": "Macstrna",
-            "html": "Beating Veii let Servius share farmland with poor citizens and win popular ratification, while Vulci's tomb fresco remembers warlord Mastarna.",
-            "spoken": "Victory over Veii funded citizen land grants and popular ratification, while Vulci's François Tomb links Servius to Etruscan warlord Mastarna.",
-            "paired_prose_hash": "3e97af4b0d"
+            "stat": "Lyon Tablet",
+            "html": "Etruscan murals & Emperor <strong>Claudius</strong> challenge Livy: <strong>Veii defeated:</strong> Land grants won popular Assembly ratification; <strong>François Tomb:</strong> Shows Etruscan warrior <strong>Macstrna</strong> freeing Vibenna; <strong>Claudius’ Speech (AD 48):</strong> Identified Servius as <strong>Etruscan Mastarna</strong>.",
+            "spoken": "Victory over Vay-ee silenced aristocratic doubts when Servius distributed conquered land to poor Romans and won popular assembly approval. Yet Wool-kee’s François Tomb and Emperor Claudius’ Lyon Tablet preserve an Etruscan tradition: Servius was actually warlord Mah-star-nah, seizing Rome by force."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Census, Hoplites and Mastarna",
+            "date": "578–535 BC",
+            "img": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
+            "mode": "contain",
+            "stat": "Three Engines",
+            "html": "<strong>98 of 193 Centuries</strong> (Shifted power from <strong>birth</strong> to <strong>property</strong>) · <strong>Bronze Front Line</strong> (Locked <strong>civic voting</strong> directly to military gear) · <strong>Vulci Tomb & Claudius</strong> (Proves sixth-century <strong>Etruscan warbands</strong> shaped Rome).",
+            "spoken": "Compare three windows onto Servius’ reign: the Census relief shows wealth defining civic duty, the Key-gee phalanx shows Mediterranean bronze infantry tactics, and Wool-kee’s François Tomb proves Etruscan cities remembered him as warlord Mak-strnah rather than a peaceful Roman reformer."
           }
         ],
-        "takeaway": "Placed on Rome's throne by Tanaquil and fiery omens (or Etruscan warband force as Mastarna), Servius Tullius reorganised Rome around assessed wealth rather than birth alone—building a bronze hoplite phalanx, 193-century Comitia Centuriata, four urban tribes, eastern earth defences, Aventine Diana leadership, and Veientine land grants.",
+        "takeaway": "Crowned via fiery omens and Tanaquil’s window coup—or remembered in Vulci’s François Tomb as Etruscan warlord Mastarna—Servius Tullius built Rome’s wealth-based Census, 193 centuries, hoplite phalanx, urban tribes, and Agger defences.",
         "vocab": [
           [
             "Census",
@@ -5847,118 +5747,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Tyranny of Superbus and impact of his military record • Origin of historical evidence for this period including both literary and archaeological sources",
         "title": "Tyranny of Superbus and Etruscan-Era Evidence (534–509 BC)",
         "spokenTitle": "Tyranny of Superbus and Etruscan-Era Evidence (534–509 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c06_piranesi_forum_romanum.jpg",
+        "provenanceNote": "Statens Museum for Kunst · 1757 Etching · Capitoline Slope & Forum Axis · Maccari · Curia & Royal Terror · Piranesi · Stone Vaulted Sewer · Alban Hills & Frontier Hegemony · Vulca of Veii · Great Tufa Podium",
         "bridges": [
-          "Bloody Seizure",
-          "Conquest and Toil",
-          "Stones vs Texts"
+          "Led to Ferentina and",
+          "Led to Suessa Pometia",
+          "Led to Capitoline Jupiter",
+          "Led to Stones and",
+          "Led to Tropes, Temples"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Vicus Sceleratus and Bodyguards",
+            "heading": "Blood on the Curia Steps",
             "date": "534 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Vicus Sceleratus and Unchecked Terror",
-            "html": "Hurling Servius down the Curia steps as Tullia drove over him, Superbus refused burial, kept armed bodyguards, and purged the Senate.",
-            "spoken": "With Tullia driving over her murdered father, Tarquinius Superbus seized Rome without election, kept armed bodyguards, and side-lined the Senate.",
-            "paired_prose_hash": "f64b6e1d7f",
-            "svgConfig": {
-              "type": "flow",
-              "ariaLabel": "Superbus coup of 534 BC and Senate purge",
-              "kicker": "534 BC • COUP & TYRANNICAL TERROR",
-              "steps": [
-                {
-                  "label": "Curia Murder",
-                  "sub1": "Servius hurled;",
-                  "sub2": "Tullia drives on",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
-                },
-                {
-                  "label": "Burial Denied",
-                  "sub1": "Armed bodyguards",
-                  "sub2": "replace consent",
-                  "fill": "#ffffff",
-                  "stroke": "#94a3b8"
-                },
-                {
-                  "label": "Senate Purged",
-                  "sub1": "Lone trials &",
-                  "sub2": "seized estates",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                }
-              ]
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c02_maccari_roman_senate.jpg",
+            "mode": "contain",
+            "stat": "SUPERBUS TERROR",
+            "html": "Curia Steps (Aged Servius hurled down; Tullia’s chariot drove over him) — Crushed the Senate: Armed <strong>bodyguards</strong>, zero elections, secret executions.",
+            "spoken": "Soo-per-bus seized power in 534 BC without election or Senate vote. Spurred by ruthless Tullia — whose chariot drove over her murdered father Servius along Wicked Street — he surrounded himself with armed bodyguards, executed rich rivals, and starved the Senate of seats."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Ferentina, Gabii and Cloaca Toil",
-            "date": "c. 530–510 BC",
-            "img": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "War and Sewers",
-            "html": "Superbus framed Turnus Herdonius, stormed Suessa Pometia, took Gabii via Sextus' poppies, planted Signia and Circeii, and drove plebs into sewers.",
-            "spoken": "Superbus framed Turnus Herdonius, captured Suessa Pometia and Gabii, founded Signia and Circeii, and forced plebeians to vault the Cloaca Maxima.",
-            "paired_prose_hash": "1b53a3889b",
-            "svgConfig": {
-              "type": "balance",
-              "ariaLabel": "Superbus Latin expansion versus domestic forced labour",
-              "leftHeader": "LATIN HEGEMONY",
-              "leftItems": [
-                {
-                  "title": "Ferentina & Gabii",
-                  "sub": "Turnus trap & Sextus spy"
-                },
-                {
-                  "title": "Signia & Circeii",
-                  "sub": "Garrison colonies set"
-                }
-              ],
-              "rightHeader": "✗ PLEBEIAN TOIL",
-              "rightItems": [
-                {
-                  "title": "Forced Labour",
-                  "sub": "Gruelling Cloaca ditches"
-                },
-                {
-                  "title": "Citizen Anger",
-                  "sub": "Warriors made diggers"
-                }
-              ]
-            }
+            "heading": "Ferentina and Forced Sewer Labour",
+            "date": "c. 530–515 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c04_cloaca_maxima_piranesi.jpg",
+            "mode": "contain",
+            "stat": "Framed & Drowned",
+            "html": "Superbus hid swords in critic Turnus Herdonius’ room. Cowed Latin League: Subordinated Latins into <strong>mixed Roman-Latin units</strong>; Drained Citizens’ Energy: Kept angry plebs <strong>digging sewers</strong> underground.",
+            "spoken": "Across Latium, Soo-per-bus framed Latin critic Turnus Her-doh-nee-us at Feh-ren-tee-nah by hiding swords in his inn and drowning him under rocks. At home, he exhausted restless plebeians with harsh, unpaid underground toil vaulting the Cloh-ah-kah Mak-sim-ah."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Capitoline Jupiter and Sibyl Books",
-            "date": "c. 520–509 BC",
-            "img": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg",
+            "heading": "Suessa Pometia and Gabii’s Poppies",
+            "date": "c. 525–510 BC",
+            "img": "/images/ocr_ancient/rome_alba_longa_lake.jpg",
             "mode": "contain",
-            "stat": "62m × 53m",
-            "html": "Funded by Volscian spoils and Etruscan craftsmen (Vulca), the vast tufa Capitoline podium housed Jupiter's shrine and three Sibylline Books.",
-            "spoken": "Using Volscian plunder and Etruscan craftsmen, Superbus erected the colossal Capitoline Temple podium and bought three Sibylline Books.",
-            "paired_prose_hash": "1e3bc38452"
+            "stat": "SUESSA POMETIA & GABII",
+            "html": "40 Talents & Tallest Poppies: Sextus infiltrated <strong>Gabii</strong>; oxhide shield kept treaty. Signia & Circeii: Planted outposts guarding <strong>Latium’s sea & hills</strong>.",
+            "spoken": "Yet militarily, Soo-per-bus excelled. He stormed rich Vol-skee-an Swess-ah Poh-meh-tee-ah and planted colonies at Sig-nee-ah and Kir-kay-ee. At Gah-bee-ee, prince Sextus pretended defection — and after Soo-per-bus silently lopped off the garden’s tallest poppies, Sextus executed Gah-bee-ee’s leaders, sealing an oxhide-shield treaty."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Testing Texts With Stones and Gold",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Capitoline Jupiter and Sibyl Books",
+            "date": "c. 520–509 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c06_capitoline_temple_model.jpg",
+            "mode": "contain",
+            "stat": "CAPITOLINE JUPITER",
+            "html": "Colossal Etruscan Temple: Volscian plunder hired <strong>Vulca of Veii</strong> for Jupiter. Bought Three Scrolls: Stored in <strong>Capitoline vault</strong> after prophetess burned six.",
+            "spoken": "Forty talents of Swess-ah Poh-meh-tee-ah plunder funded Rome’s largest temple — the Temple of Capitoline Jupiter — crafted by Etruscan master Wul-kah of Vay-ee over a sixty-metre tufa podium, where Rome guarded the three prophetic Sib-il-leen Books."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Stones and Gold Test Texts",
             "date": "c. 570–500 BC",
             "img": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
             "mode": "contain",
-            "stat": "RECEI and Pyrgi",
-            "html": "Poppy-heads borrow Herodotus, yet the Capitoline podium, Sant'Omobono, Gabii's oxhide shield, Lapis Niger, and Pyrgi Tablets prove royal grandeur.",
-            "spoken": "While literary tales borrow Greek tyrant tropes, the Capitoline podium, Lapis Niger, Gabii shield, and Pyrgi Gold Tablets confirm real sixth-century kingship.",
-            "paired_prose_hash": "15c0aa7726"
+            "stat": "Gold & Tufa",
+            "html": "Contemporary <strong>epigraphy</strong> separates legend from fact: <strong>Greek Tropes:</strong> Gabii’s poppies mirror Herodotus’ tyrant tale; <strong>Pyrgi Gold Tablets (c. 500 BC):</strong> Prove Etruscan-Carthaginian power; <strong>Lapis Niger (c. 570 BC):</strong> Archaic Forum stone names sacred <strong>RECEI</strong>.",
+            "spoken": "How do historians test these tales? Gah-bee-ee’s poppies borrow straight from Greek writer Herodotus’ tyrant stories. Yet archaeology confirms true sixth-century grandeur: Peer-gee’s gold tablets prove Etruscan-Carthaginian diplomacy, while the Forum’s Lah-pis Nee-ger stone names an archaic king, spelled R E C E I."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Tropes, Temples and Inscriptions",
+            "date": "534–509 BC",
+            "img": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+            "mode": "contain",
+            "stat": "Evidence Verdict",
+            "html": "<strong>Greek Tyrant Storytelling</strong> (Bodyguards & <strong>poppies</strong> borrowed from <strong>Greek historians</strong>) · <strong>Vast Tufa Podium</strong> (Capitoline & <strong>Cloaca</strong> confirm sixth-century scale) · <strong>Pyrgi & Lapis Niger</strong> (Prove real <strong>Etruscan kingship</strong> & regional treaties).",
+            "spoken": "Compare three pillars of evidence for the Etruscan era: the Capitoline temple confirms vast sixth-century building wealth, Peer-gee’s bilingual gold proves international alliances, and the archaic Lah-pis Nee-ger proves real kingship despite later Greek tyrant storytelling."
           }
         ],
-        "takeaway": "Weighing the tyranny of Tarquinius Superbus against the impact of Tarquinius Superbus' military record requires testing the nature and origin of the historical evidence for this period, including both the literary and archaeological sources.",
+        "takeaway": "Tarquinius Superbus seized Rome by murder and ruled without the Senate, yet sixth-century architecture, Pyrgi Gold Tablets, and the Lapis Niger prove monumental Etruscan-era power alongside Greek tyrant tropes.",
         "vocab": [
           [
             "Tullia",
@@ -6832,104 +6698,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate",
         "title": "Expulsion of Superbus and Birth of the Republic (509 BC)",
         "spokenTitle": "Expulsion of Superbus and Birth of the Republic (509 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_rostra_forum.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c07_botticelli_lucretia.jpg",
+        "provenanceNote": "Forum Uprising After Lucretia’s Death · Brutus Rallying Armed Citizens · Piranesi · Civic Assembly Space · First Consul Walking with Lictors · Brutus Placing Republic Above Kin · Coin Celebrating Citizen Appeal",
         "bridges": [
-          "Revolutionary Spark",
-          "Constitutional Design",
-          "Testing Liberty"
+          "Led to Twin Consuls",
+          "Led to Collatinus and",
+          "Led to Publicola and",
+          "Led to Lapis Satricanus",
+          "Led to Oath, Consuls"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Lucretia and Expelling Superbus",
+            "heading": "Lucretia and Expelling the Tarqui",
             "date": "509 BC",
-            "img": "/images/ocr_ancient/rome_rostra_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Collatia Oath and Barring Rome",
-            "html": "After Sextus Tarquinius assaulted Lucretia and she took her own life, Junius Brutus rallied the Forum and Ardea camp to achieve the removal of Tarquinius Superbus.",
-            "spoken": "In 509 BC, Sextus Tarquinius’ crime against Lucretia prompted Lucius Junius Brutus to rally Rome and the Ardea army to expel Tarquinius Superbus.",
-            "paired_prose_hash": "0ee4f504d2",
-            "svgConfig": {
-              "type": "flow",
-              "ariaLabel": "509 BC expulsion of Tarquinius Superbus",
-              "kicker": "509 BC • EXPULSION OF SUPERBUS",
-              "steps": [
-                {
-                  "label": "Collatia Oath",
-                  "sub1": "Brutus vows end",
-                  "sub2": "after Lucretia",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
-                },
-                {
-                  "label": "Gates Barred",
-                  "sub1": "Forum assembly",
-                  "sub2": "banishes Tarquin",
-                  "fill": "#ffffff",
-                  "stroke": "#94a3b8"
-                },
-                {
-                  "label": "Ardea Defects",
-                  "sub1": "Army backs coup;",
-                  "sub2": "monarchy ended",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                }
-              ]
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c06_piranesi_forum_romanum.jpg",
+            "mode": "contain",
+            "stat": "OATH TO EXILE",
+            "html": "Sextus’ Crime (Assaulted virtuous Lucretia at sword-point in Collatia) — Gates Barred to Tarquins: Brutus used <strong>Celeres command</strong> to rally Rome’s <strong>Forum</strong>.",
+            "spoken": "During Ar-day-ah’s long siege, Prince Sextus Tar-kwin-ee-us assaulted virtuous Loo-kree-shah at sword-point in Collatia. Summoning father, husband Collatinus, Valerius, and Brutus, she demanded vengeance and took her life — so Brutus, commanding the royal Kell-eh-rays guard, barred Rome’s gates against Soo-per-bus."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Consulship and Restored Senate",
+            "heading": "Twin Consuls and Senate",
             "date": "509 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Dual Consuls and 300 Senators",
-            "html": "Citizens swore never to allow regnum, electing two annual consuls with mutual veto power, appointing a Rex Sacrorum, and enrolling conscripti for a 300-member Senate.",
-            "spoken": "Rome replaced kingship with two annual consuls holding mutual veto power, a powerless Rex Sacrorum for sacrifices, and a rebuilt Senate of three hundred.",
-            "paired_prose_hash": "8d8e0b3b49",
-            "svgConfig": {
-              "type": "gauge",
-              "ariaLabel": "Restored 300-member Republican Senate and dual consuls",
-              "percent": 100,
-              "statText": "300",
-              "gaugeLabel": "SENATE",
-              "ringColor": "#1d4ed8",
-              "fromTitle": "ONE KING FOR LIFE",
-              "fromSub": "Unchecked regnum & purged seats",
-              "toTitle": "2 CONSULS & 300 SENATE",
-              "toSub": "Annual veto, Rex & conscripti"
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c07_brutus_lictors_denarius.jpg",
+            "mode": "contain",
+            "stat": "Two Consuls",
+            "html": "Annual shared magistrates replaced lifelong monarchy. Brutus & Collatinus: Twelve <strong>fasces</strong> alternated monthly; either could block; Rex Sacrorum & 300: Priests took rites; <strong>new senators</strong> joined the council.",
+            "spoken": "Determined to crush one-man rule, Romans split royal power. The Coh-mee-tee-ah Ken-too-ree-ah-tah elected two equal annual Consuls — first Brutus and Collatinus — holding alternating monthly fass-kays and mutual veto. A lifetime Reks Sak-roh-rum inherited royal sacrifices while fresh members restored the 300-seat Senate."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
             "heading": "Collatinus and Brutus’ Sons",
             "date": "509 BC",
-            "img": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+            "img": "/images/ocr_foundations_of_rome/cinema/c07_david_brutus_sons.jpg",
             "mode": "contain",
-            "stat": "Vindicius Exposes Royalist Plot",
-            "html": "Collatinus resigned peacefully over his Tarquin surname, and after enslaved witness Vindicius uncovered a royalist plot, Brutus executed his own sons Titus and Tiberius.",
-            "spoken": "Collatinus resigned over his royal name, and after enslaved Vindicius exposed a plot to restore Tarquin, Brutus executed his own traitor sons.",
-            "paired_prose_hash": "b17f922274"
+            "stat": "COLLATINUS EXILED",
+            "html": "Feared the Tarquin Name: Co-liberator resigned peacefully to <strong>Lavinium</strong>. State Above Kinship: Slave <strong>Vindicius</strong> exposed plot; Brutus watched executions.",
+            "spoken": "Freedom bred harsh paranoia. Citizens pressured Co-Consul Tar-kwin-ee-us Collatinus into peaceful exile simply for sharing the royal surname. Soon, enslaved witness Win-dik-ee-us exposed a conspiracy to sneak Soo-per-bus back — forcing Consul Brutus to watch lictors execute his own traitor sons."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Publicola and Provocatio Appeal",
-            "date": "509–497 BC",
-            "img": "/images/ocr_ancient/rome_temple_saturn.jpg",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Publicola and Citizen Appeal",
+            "date": "509 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_provocatio_denarius.jpg",
             "mode": "contain",
-            "stat": "Lowered Fasces and Appeal Law",
-            "html": "Publius Valerius Publicola moved his Velian house downhill, lowered his fasces without axes inside Rome, granted citizen provocatio appeal, and established Saturn’s treasury.",
-            "spoken": "Publius Valerius Publicola demolished his high house, dipped his fasces before the assembly, and passed the provocatio right of citizen appeal.",
-            "paired_prose_hash": "a59662a452"
+            "stat": "VALERIUS PUBLICOLA",
+            "html": "Tore Down Hilltop House: Built humbly below & <strong>lowered fasces</strong> to voters. Provocatio Safeguard: Granted appeal from <strong>consular axes</strong> inside city walls.",
+            "spoken": "Replacing Collatinus, Publius Valerius sparked rumours of tyranny by building a hilltop stone mansion. Overnight he demolished it, lowered his lictors’ fass-kays before voters, removed execution axes inside Rome, and passed the Lex Valeria granting citizens prov-oh-kah-tee-oh appeal — earning the name Pub-lik-oh-lah."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Lapis Satricanus and Reality",
+            "date": "c. 500 BC",
+            "img": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+            "mode": "contain",
+            "stat": "Lapis Satricanus",
+            "html": "Contemporary <strong>inscription</strong> names Valerius’ armed band: <strong>509 BC inscription:</strong> Mentions *Popliosio Valesiosio suodales*; <strong>Proves Valerius:</strong> Confirms real <strong>6th-century clan warbands</strong>; <strong>Coup reality:</strong> Patricians likely planned <strong>anti-Tarquin revolt</strong>.",
+            "spoken": "Was Pub-lik-oh-lah mere Augustan legend? This carved sandstone block from Sah-trik-um, dated around 500 BC, records a dedication by the swod-ah-lays — armed companions — of Publius Valerius. It anchors Valerius in genuine sixth-century history, hinting that aristocratic warbands helped topple Tarquin rule."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Oath, Consuls and Sacrifice",
+            "date": "509 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c07_brutus_lictors_denarius.jpg",
+            "mode": "contain",
+            "stat": "509 BC Shift",
+            "html": "<strong>Lucretia & Dagger Oath</strong> (Turned private <strong>royal abuse</strong> into public revolution) · <strong>Two Annual Consuls</strong> (Replaced <strong>lifelong rex</strong> with <strong>one-year colleagues</strong>) · <strong>Vindicius & Publicola</strong> (Fixed <strong>state loyalty</strong> & citizen <strong>provocatio</strong> appeal).",
+            "spoken": "Trace how 509 BC reshaped Roman values: Loo-kree-shah’s tragedy sparked the oath ending kingship, twin annual consuls replaced lifelong monarchy with shared fass-kays, and Brutus’ execution of his sons defined Roman duty to the Republic above family."
           }
         ],
-        "takeaway": "In 509 BC, Sextus Tarquinius’ assault on Lucretia enabled Lucius Junius Brutus to lead the removal of Tarquinius Superbus and oversee the creation of the early Republic, dividing royal power between two annual consuls, a Rex Sacrorum, and a 300-strong Senate while Publicola guaranteed citizen provocatio appeal.",
+        "takeaway": "In 509 BC, Lucretia’s tragic testimony rallied Lucius Junius Brutus to expel Tarquinius Superbus, divide royal power between twin annual Consuls and a 300-strong Senate, execute his own treacherous sons, and secure provocatio appeal under Valerius Publicola.",
         "vocab": [
           [
             "Lucretia",
@@ -7804,104 +7650,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus",
         "title": "Defending the Early Republic: Silva Arsia to Regillus (509–493 BC)",
         "spokenTitle": "Defending the Early Republic: Silva Arsia to Regillus (509–493 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_mars_of_todi.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c08_lebrun_horatius_bridge.jpg",
+        "provenanceNote": "Horatius Cocles at the Tiber Bridge · Battle at the Pons Sublicius · Vulci Fresco · Etruscan vs Roman Combat · Carlone · Altar Fire Defiance · Pyrgi Tablets & Clusian Power · Castor & Pollux Denarius · c. 96 BC",
         "bridges": [
-          "Etruscan Invasion",
-          "Myth vs Surrender",
-          "Dictatorship and Treaty"
+          "Led to Porsena, Scaevola",
+          "Led to Did Porsena",
+          "Led to Dictator and",
+          "Led to Cumae and",
+          "Led to Bridge, Hostages"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "The Battle of Silva Arsia",
+            "heading": "Silva Arsia and Brutus’ Death",
             "date": "509 BC",
-            "img": "/images/ocr_ancient/rome_mars_of_todi.jpg",
+            "img": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
             "mode": "contain",
-            "stat": "Brutus and Arruns Slain",
-            "html": "Backed by Veii and Tarquinii, Arruns Tarquinius and Consul Junius Brutus speared each other dead at Silva Arsia before Rome claimed a narrow frontier victory.",
-            "spoken": "At the 509 BC Battle of Silva Arsia, Consul Junius Brutus and Arruns Tarquinius killed each other in single combat against Veii and Tarquinii.",
-            "paired_prose_hash": "e11f8529d8"
+            "stat": "VEII & TARQUINII",
+            "html": "Brutus vs Arruns: Mutual lance blow felled <strong>Brutus</strong> & Tarquin’s son. One Etruscan More Fallen: Matrons mourned Brutus <strong>a full year</strong> as father.",
+            "spoken": "First, Soo-per-bus rallied Vay-ee and Tar-kwin-ee-ee in 509 BC at Silva Arsia. Consul Brutus and prince Arruns Tar-kwin-ee-us spotted each other, spurred forward, and speared each other dead — before a midnight forest voice declared Etruria lost one extra man, giving Valerius victory."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Invasion of Lars Porsena",
+            "heading": "Porsena, Scaevola and Cloelia",
             "date": "c. 508 BC",
-            "img": "/images/ocr_ancient/rome_tiber_island.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Cocles, Scaevola, and Cloelia",
-            "html": "When Lars Porsena of Clusium seized the Janiculum, Livy credits Horatius at the bridge, Mucius’ burned hand, and Cloelia swimming the Tiber with winning peace.",
-            "spoken": "During the invasion of Lars Porsena of Clusium, Livy celebrates Horatius at the bridge, Mucius Scaevola’s right hand, and hostage Cloelia swimming the Tiber.",
-            "paired_prose_hash": "339eb86d35",
-            "svgConfig": {
-              "type": "pact",
-              "ariaLabel": "Lars Porsena siege versus Roman defenders in Livy",
-              "leftTitle": "Lars Porsena",
-              "leftRole": "King of Clusium",
-              "leftNeed": "Seizes Janiculum",
-              "leftGive": "Presses siege",
-              "rightTitle": "Roman Heroes",
-              "rightRole": "Cocles & Scaevola",
-              "rightNeed": "Defend Tiber span",
-              "rightGive": "Cloelia swims home",
-              "centerLabel": "PEACE",
-              "bottomNote": "Livy: Etruscan king admires Roman courage & withdraws"
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c08_carlone_mucius_scaevola.jpg",
+            "mode": "contain",
+            "stat": "TACITUS VS LIVY",
+            "html": "Horatius · Scaevola · Cloelia (Swam the Tiber, burned hand in brazier, defied Clusium) — Surrender & Iron Ban?: Tacitus says Rome <strong>yielded</strong>; Pliny quotes <strong>no-iron</strong> pact.",
+            "spoken": "Next, King Lars Por-seh-nah of Kloo-zee-um stormed the Jah-nik-yoo-lum around 508 BC. Livy celebrates Roman grit: Hor-ay-shus swimming safe, Moo-kee-us Sky-woh-lah burning his right hand before Por-seh-nah, and young hostage Kloy-lee-ah swimming women back across the Tiber — impressing Por-seh-nah into peace."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Did Porsena Conquer Rome?",
-            "date": "508–504 BC",
+            "heading": "Did Porsena Actually Conquer Rome?",
+            "date": "c. 508–504 BC",
             "img": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Tacitus, Pliny, and Aricia",
-            "html": "Tacitus and Pliny record Rome surrendering and losing iron weapons to Porsena until Latins and Aristodemus of Cumae crushed Porsena’s son Arruns at Aricia.",
-            "spoken": "Tacitus and Pliny reveal Rome surrendered and surrendered iron weapons until Latins and Cumaean Greeks defeated Porsena’s son at Aricia.",
-            "paired_prose_hash": "fb91193afa",
-            "svgConfig": {
-              "type": "balance",
-              "ariaLabel": "Aricia relief versus Tacitus and Pliny surrender tradition",
-              "leftHeader": "ARICIA VICTORY",
-              "leftItems": [
-                {
-                  "title": "Latins & Cumae",
-                  "sub": "Aristodemus aids allies"
-                },
-                {
-                  "title": "Arruns Defeated",
-                  "sub": "Breaks Clusium’s grip"
-                }
-              ],
-              "rightHeader": "✗ SURRENDER SIGNS",
-              "rightItems": [
-                {
-                  "title": "Tacitus’ Record",
-                  "sub": "Rome yielded to Porsena"
-                },
-                {
-                  "title": "Pliny’s Treaty",
-                  "sub": "Iron banned save ploughs"
-                }
-              ]
-            }
+            "mode": "contain",
+            "stat": "509–504 BC",
+            "html": "Alternative sources overturn Livy’s happy ending. Horatius Drowned: Earlier Greek source says he sank <strong>in heavy armour</strong>; Latin & Cumae Victory: Aristodemus smashed <strong>Porsena’s son</strong>, freeing Rome.",
+            "spoken": "Other Roman writers tell a far bleaker story. Earlier Greek historian Poh-lib-ee-us says Hor-ay-shus drowned in heavy armour. Tass-ih-tus admits Rome surrendered to Por-seh-nah, and Pliny quotes a treaty banning iron except for farming — until Kyoo-my and Latins smashed Etruscans at Ah-rik-ee-ah."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Lake Regillus and Latin Peace",
-            "date": "c. 496–493 BC",
-            "img": "/images/ocr_ancient/rome_castor_pollux.jpg",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Dictator and Battle of Lake Regil",
+            "date": "c. 499/496 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c08_lake_regillus_denarius.jpg",
             "mode": "contain",
-            "stat": "Postumius and Foedus Cassianum",
-            "html": "Six-month Dictator Aulus Postumius defeated Octavius Mamilius at Lake Regillus, Superbus died at Cumae (495 BC), and Spurius Cassius signed the 493 BC Foedus Cassianum.",
-            "spoken": "Dictator Aulus Postumius crushed the Latin League at Lake Regillus, Tarquin died at Cumae, and Spurius Cassius sealed the 493 BC Foedus Cassianum.",
-            "paired_prose_hash": "b872ecd35d"
+            "stat": "EMERGENCY DICTATOR",
+            "html": "Aulus Postumius (6 Months): 24 axes <strong>above appeal</strong> vs 30 Latin cities. Twin Horsemen Vision: Watered horses at <strong>Juturna’s spring</strong> after victory.",
+            "spoken": "Soo-per-bus next united thirty Latin cities under son-in-law Mah-mil-ee-us. In crisis, Rome created the emergency six-month Dictator above citizen appeal. At bloody Lake Regillus, Dictator Aw-lus Post-yoo-mee-us rallied knights and vowed a Forum temple to Castor and Pollux — winning decisive victory."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Cumae and the 493 BC Treaty",
+            "date": "495–493 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_veturius_oath_denarius.jpg",
+            "mode": "contain",
+            "stat": "Foedus Cassianum",
+            "html": "Superbus died at <strong>Cumae (495 BC)</strong> before Latin pact: <strong>Equal mutual defence:</strong> Rome and Latins split <strong>war booty</strong>; <strong>Shared shield:</strong> Checked fierce <strong>Volscian & Aequian</strong> hill raids; <strong>Pyrgi & Polybius (509 BC):</strong> Carthaginian treaty confirms Rome’s <strong>regional reach</strong>.",
+            "spoken": "Aged Soo-per-bus died exiled at Greek Kyoo-my in 495 BC. With Vol-skee-an and Eye-kwee-an raiders pressing both sides, Consul Spurius Cassius forged the 493 BC Foy-dus Cass-ee-ah-num — uniting Rome and the Latin League as equal allies sharing plunder and defence."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Bridge, Hostages and Dioscuri",
+            "date": "509–493 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c08_cloelia_tiber_met.jpg",
+            "mode": "contain",
+            "stat": "Three Challenges",
+            "html": "<strong>Brutus Fell Fighting</strong> (Checked <strong>Veii & Tarquinii</strong> in brutal first war) · <strong>Myth vs Surrender</strong> (Heroic tales masked <strong>humiliating treaty</strong> until Aricia) · <strong>Dictator & Latin Pact</strong> (Postumius won; <strong>Foedus Cassianum</strong> secured Latium).",
+            "spoken": "Compare how Rome survived sixteen perilous years: Hor-ay-shus and Kloy-lee-ah became patriotic emblems shielding memories of Por-seh-nah’s siege, while the Temple of Castor and the 493 BC Latin treaty anchored real sixth- and fifth-century diplomacy."
           }
         ],
-        "takeaway": "Between 509 and 493 BC, Rome weathered fierce military challenges: losing Brutus at Silva Arsia, surviving Lars Porsena’s invasion (whether through Cocles, Scaevola, and Cloelia or Latin victory at Aricia), appointing six-month Dictator Aulus Postumius to win Lake Regillus, and sealing the 493 BC Foedus Cassianum.",
+        "takeaway": "Between 509 and 493 BC, Rome survived Silva Arsia, Lars Porsena’s invasion (whether through Horatius, Scaevola, and Cloelia or humiliating surrender at Aricia), and the Dictator-led victory at Lake Regillus before sealing the Foedus Cassianum.",
         "vocab": [
           [
             "Silva Arsia",
@@ -8776,104 +8602,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Impact upon the patrician and plebeian class, in particular tensions developing between the two groups • Origin of evidence for this period",
         "title": "Patricians, Plebeians and Early Evidence (509–494 BC)",
         "spokenTitle": "Patricians, Plebeians and Early Evidence (509–494 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_servian_wall.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c09_tabularium_forum.jpg",
+        "provenanceNote": "Civic Archive & Forum Precinct · Republican Law & Senate Precinct · Patrician Grip on Office & Priesthoods · Pre-Coinage Economy & Farm Ruin · Servilius vs Appius Claudius · 390 BC Gallic Sack & Late Echoes",
         "bridges": [
-          "Economic Bondage",
-          "495 BC Crisis",
-          "Testing the Sources"
+          "Led to Unpaid Campaigns",
+          "Led to The Scarred",
+          "Led to Literary Evidence",
+          "Led to Fasti, Temples",
+          "Led to Power, Debt"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Patrician Power Monopoly",
-            "date": "509–495 BC",
-            "img": "/images/ocr_ancient/rome_servian_wall.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Consuls, Senate, and Auspices",
-            "html": "Hereditary patricians closed ranks to monopolise consulships, the Senate, divine auspices, and unwritten creditor courts while plebeians fought unpaid summer wars.",
-            "spoken": "After 509 BC, hereditary patricians monopolised consulships, the Senate, divine auspices, and unwritten law while plebeians fought unpaid frontier wars.",
-            "paired_prose_hash": "4b6af92ad7",
-            "svgConfig": {
-              "type": "balance",
-              "ariaLabel": "Patrician power monopoly versus plebeian war and debt burden",
-              "leftHeader": "PATRICIAN MONOPOLY",
-              "leftItems": [
-                {
-                  "title": "Consuls & Senate",
-                  "sub": "Offices closed by birth"
-                },
-                {
-                  "title": "Auspices & Courts",
-                  "sub": "Unwritten creditor law"
-                }
-              ],
-              "rightHeader": "✗ PLEBEIAN BURDEN",
-              "rightItems": [
-                {
-                  "title": "Unpaid Campaigns",
-                  "sub": "Summer wars ruin farms"
-                },
-                {
-                  "title": "Tributum & Nexum",
-                  "sub": "War tax leads to chains"
-                }
-              ]
-            }
+            "heading": "Patrician Monopoly After 509 BC",
+            "date": "509–494 BC",
+            "img": "/images/ocr_ancient/rome_rostra_forum.jpg",
+            "mode": "contain",
+            "stat": "REMOVING KINGS",
+            "html": "No Royal Protector Left: Patricians gained <strong>sole grip</strong> on Senate & auspices. Birth Excluded Plebeians: Commoners barred from <strong>consular office</strong> & sacred lore.",
+            "spoken": "Under kings like Servius Tullius, monarchs sometimes shielded smallholders against greedy nobles. Removing kingship handed unchecked power to hereditary patrician clans — who locked down the consulship, the Senate, priesthoods, and private knowledge of unwritten Roman law."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Servilius vs Appius Claudius",
-            "date": "495 BC",
-            "img": "/images/ocr_ancient/rome_rostra_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Scarred Centurion and Nexum",
-            "html": "After Tarquin died at Cumae, raided farms and tributum pushed veterans into nexum chains; Servilius paused arrests against Volsci, but Appius Claudius re-chained them.",
-            "spoken": "In 495 BC a scarred veteran exposed nexum debt bondage in the Forum; Consul Servilius paused arrests to beat the Volsci, but Appius Claudius re-chained returning soldiers.",
-            "paired_prose_hash": "fd616a02ba",
-            "svgConfig": {
-              "type": "pact",
-              "ariaLabel": "495 BC clash between consuls Servilius and Appius Claudius",
-              "leftTitle": "Publius Servilius",
-              "leftRole": "Moderate Consul",
-              "leftNeed": "Pauses debt jails",
-              "leftGive": "Rallies Volsci war",
-              "rightTitle": "Appius Claudius",
-              "rightRole": "Hardline Consul",
-              "rightNeed": "Blocks debt relief",
-              "rightGive": "Re-chains veterans",
-              "centerLabel": "CLASH",
-              "bottomNote": "495 BC: Scarred centurion’s plight sparks plebeian fury"
-            }
+            "heading": "Unpaid Campaigns and Nexum Debt",
+            "date": "509–495 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c03_aes_grave_janus_prow.jpg",
+            "mode": "contain",
+            "stat": "495 BC FLASHPOINT",
+            "html": "Tributum & Nexum (Unpaid farm soldiers taxed while raiders burned crops) — Dungeon & Whip-Marks: Defaulting debtors chained <strong>without trial</strong> in private cells.",
+            "spoken": "While exiled Soo-per-bus lived, patricians wooed commoners with cheap salt and grain. Once he died in 495 BC, nobles turned ruthless. Plebeian soldiers marched unpaid, paid emergency trib-yoo-tum war taxes, and pledged their bodies into nek-sum debt bondage when raiders burned farms."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Limits of Literary Evidence",
-            "date": "c. 200–25 BC",
-            "img": "/images/ocr_ancient/rome_temple_saturn.jpg",
+            "heading": "The Scarred Centurion of 495 BC",
+            "date": "495 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_italic_bronze_helmet_met.jpg",
             "mode": "contain",
-            "stat": "Annalists and Gracchan Echoes",
-            "html": "Writing nearly 500 years later, Livy and Dionysius relied on annalists who used biased Valerian and Claudian family traditions and projected 133 BC Gracchan strife backward.",
-            "spoken": "Livy and Dionysius wrote centuries later using annalists shaped by noble family eulogies and second-century Gracchan land conflicts.",
-            "paired_prose_hash": "1a9a98fea8"
+            "stat": "Two Consuls Split",
+            "html": "A chained veteran of 28 battles shocked Rome’s Forum. Temporary Debt Shield: Promised freedom for <strong>enlisting</strong>, angering nobles; Re-Chained Veterans: Enforced <strong>harsh creditor rulings</strong> once Volsci fled.",
+            "spoken": "In 495 BC, a ragged veteran of twenty-eight battles burst into the Forum showing battle scars on his chest and fresh whip-marks across his back. Moderate consul Ser-wil-ee-us shielded enlistees from debt seizure — yet hardline co-consul Appius Claudius promptly re-chained veterans once fighting ended."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Archaeology and Lapis Satricanus",
-            "date": "c. 500–484 BC",
-            "img": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Literary Evidence Problems",
+            "date": "c. 390 BC–AD 17",
+            "img": "/images/ocr_foundations_of_rome/cinema/c01_livy_manuscript_1479.jpg",
             "mode": "contain",
-            "stat": "Poplios Valesios at Satricum",
-            "html": "Early plebeian Fasti names, Saturn and Ceres temple foundations (497–493 BC), and the c. 500 BC Lapis Satricanus naming Publius Valerius’ suodales anchor real upheaval.",
-            "spoken": "Early Fasti names, Saturn and Ceres temples, and the 500 BC Lapis Satricanus stone naming Publius Valerius confirm real early Republican upheaval.",
-            "paired_prose_hash": "7af3710d05"
+            "stat": "LATE ANNALISTS & FIRE",
+            "html": "390 BC Gallic Sack: Destroyed early <strong>archives</strong>; fasti & dates muddled. 133 BC Debt Projections: Later writers read <strong>late-Republic politics</strong> into 495 BC.",
+            "spoken": "How far can we trust Livy and Dye-oh-niss-ee-us here? Writing five centuries later, both admitted the 390 BC Gallic fire burned early archives, scrambling consul dates. Even the centurion’s dramatic Forum speech likely echoes first-century BC Grak-kan debt battles."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Fasti, Temples and Satricum Stone",
+            "date": "509–484 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c09_fasti_consularii_capitolini.jpg",
+            "mode": "contain",
+            "stat": "Three Anchors",
+            "html": "Inscriptions & temples prove real <strong>5th-century turmoil</strong>: <strong>Fasti Consulares:</strong> Show mixed <strong>plebeian-sounding names</strong> before 485 BC; <strong>Forum Temples:</strong> <strong>Saturn (497)</strong>, <strong>Ceres (493)</strong> & <strong>Castor (484)</strong> dated by archaeology; <strong>Lapis Satricanus (c. 500 BC):</strong> Confirms <strong>Valerius’ archaic warband</strong>.",
+            "spoken": "Yet hard anchors prove genuine fifth-century upheaval. Early Fast-ee Con-soo-lah-rays include non-patrician names before 485 BC, showing nobility closed its ranks gradually. Dated temples of Saturn in 497, Keh-rays in 493, and Castor in 484 alongside Sah-trik-um’s stone confirm famine, trade loss, and fierce crisis."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Power, Debt and Epigraphy",
+            "date": "509–494 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c09_fasti_consularii_capitolini.jpg",
+            "mode": "contain",
+            "stat": "Early Divide",
+            "html": "<strong>Patrician Grip Tightened</strong> (Closed offices & <strong>auspices</strong> after Superbus died) · <strong>Unpaid War & Nexum</strong> (495 BC <strong>scarred centurion</strong> exposed debtor misery) · <strong>Fasti, Temples & Stone</strong> (Confirm real <strong>490s tension</strong> despite late prose bias).",
+            "spoken": "See how three pieces fit together: patricians locked away magistracies around the Forum, unpaid war and nek-sum debt pushed soldier-farmers to breaking point, and temple dates plus early Fast-ee confirm real economic strain despite later rhetorical speeches."
           }
         ],
-        "takeaway": "The impact of the foundation of the Republic upon the plebeian and patrician class—in particular the tensions developing between the two groups—must be weighed against the nature and origin of the historical evidence for this period.",
+        "takeaway": "After 509 BC, patricians monopolised consuls, Senate, and priesthoods while unpaid campaigns, tributum taxes, and nexum debt chains crushed plebeians—a crisis tested cautiously against Gracchan echoes, Fasti, and temples.",
         "vocab": [
           [
             "Patricians",
@@ -9742,104 +9548,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Plebeian influence on government, lives, relative patrician power and problems facing the plebeian class • Military implications and soldiers in those revolts upon Roman politics",
         "title": "Sicinius, Mons Sacer and Plebeian Tribunes (494–491 BC)",
         "spokenTitle": "Sicinius, Mons Sacer and Plebeian Tribunes (494–491 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_mars_of_todi.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c10_vasi_monte_sacro.jpg",
+        "provenanceNote": "River Anio Crossing Outside Rome · Three Miles Northeast of Rome · Louvre · Armed Citizen Infantry · Sicinius & Menenius Agrippa · Sacrosanct Tribunes & Aediles · Veturia Halts the Volscian Advance",
         "bridges": [
-          "Soldier Walkout",
-          "Sacred Bargain",
-          "Change vs Continuity"
+          "Led to Sicinius and",
+          "Led to Sacrosanct Tribunes",
+          "Led to Famine and",
+          "Led to Orderly Soldiers",
+          "Led to Walkout, Tribunes"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Broken Debt Promises and War",
+            "heading": "Valerius’ Broken Pledge",
             "date": "494 BC",
-            "img": "/images/ocr_ancient/rome_mars_of_todi.jpg",
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_census_altar_louvre.jpg",
             "mode": "contain",
-            "stat": "Valerius Resigns in Disgust",
-            "html": "After ten plebeian legions defeated Sabines, Volsci, and Aequi under Dictator Manius Valerius, hardline senators blocked debt relief, proving only soldier strikes forced change.",
-            "spoken": "When senators blocked Dictator Manius Valerius’ promised debt relief after victory in 494 BC, citizen-hoplites turned their military service into political leverage.",
-            "paired_prose_hash": "0583f84415"
+            "stat": "DICTATOR MANIUS VALERIUS",
+            "html": "40,000 Men Enlisted: Trusted <strong>Valerius’ promise</strong> of debt reform after victory. Valerius Resigned in Anger: Armed troops stayed <strong>camped outside</strong> under oath.",
+            "spoken": "When Sabines, Vol-skee, and Eye-kwee attacked Rome in 494 BC, plebeians refused enlistment until popular Dictator Mah-nee-us Valerius promised post-war debt relief. Forty thousand soldiers crushed the invaders — yet when the Senate blocked Valerius’ bill, he resigned, leaving armed troops furious."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Sicinius and Mons Sacer",
+            "heading": "Sicinius and Menenius Agrippa",
             "date": "494 BC",
-            "img": "/images/ocr_ancient/rome_mons_sacer_bridge.jpg",
+            "img": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
             "mode": "contain",
-            "stat": "Walkout Beyond River Anio",
-            "html": "Lucius Sicinius Vellutus seized the legionary standards and led the army peacefully to Mons Sacer until Menenius Agrippa’s Belly-and-Limbs fable opened negotiations.",
-            "spoken": "Lucius Sicinius Vellutus led the legions peacefully to Mons Sacer until envoy Menenius Agrippa told his Fable of the Belly and the Limbs.",
-            "paired_prose_hash": "b38eaeb2f8"
+            "stat": "BELLY & LIMBS",
+            "html": "Sicinius’ Strike (Seized standards and fortified Mons Sacer peacefully) — Menenius Agrippa’s Fable: Body starves if <strong>hands</strong> stop feeding the <strong>Senate belly</strong>.",
+            "spoken": "Refusing to murder consuls tied to their military oath, soldier Lucius Sih-kin-ee-us led the legions peacefully out to Mons Sah-ker. Inside paralysed Rome, shops shuttered — forcing senators to send Meh-nee-nee-us Agrippa, whose fable of the Belly and Limbs persuaded both Orders to compromise."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Sacrosanct Plebeian Tribunes",
+            "heading": "Sacrosanct Tribunes and Aediles",
             "date": "494 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Auxilium, Veto, Lex Sacrata",
-            "html": "Plebeians won elected Tribunes of the Plebs wielding auxilium rescue and intercessio veto power, shielded from harm by a sworn lex sacrata alongside two Aventine Aediles.",
-            "spoken": "The settlement created sacrosanct Tribunes of the Plebs armed with auxilium and veto power, protected by a collective lex sacrata oath.",
-            "paired_prose_hash": "8ef6abe293",
-            "svgConfig": {
-              "type": "pact",
-              "ariaLabel": "494 BC creation of Plebeian Tribunes and Aediles",
-              "leftTitle": "Plebeian Tribunes",
-              "leftRole": "Sacrosanct Office",
-              "leftNeed": "Auxilium rescue",
-              "leftGive": "Intercessio veto",
-              "rightTitle": "Plebeian Aediles",
-              "rightRole": "Two Assistants",
-              "rightNeed": "Guard Ceres temple",
-              "rightGive": "Keep pleb archives",
-              "centerLabel": "494 BC",
-              "bottomNote": "Lex Sacrata oath makes harming a Tribune cursed to gods"
-            }
+            "img": "/images/ocr_ancient/rome_temple_vesta.jpg",
+            "mode": "contain",
+            "stat": "Plebeian Tribunes",
+            "html": "Untouchable defenders created by sacred plebeian oath. Auxilium & Intercessio: Rescued <strong>plebs physically</strong> & <strong>vetoed</strong> patrician bills; Ceres Temple Archives: Guarded <strong>Aventine grain</strong> & <strong>plebeian decrees</strong>.",
+            "spoken": "By sacred Lex Sah-krah-tah oath, plebeians won annual Tribunes of the Plebs — beginning with Sih-kin-ee-us — closed to patricians. Though holding no royal fass-kays, Tribunes were untouchable, wielding owk-sil-ee-um to rescue citizens and in-ter-kess-ee-oh veto, alongside Plebeian Eye-dee-lays guarding grain and records."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Shield Won Yet Limits Remain",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Famine and Coriolanus, 493–491 BC",
             "date": "493–491 BC",
-            "img": "/images/ocr_ancient/rome_temple_saturn.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Famine, Coriolanus, and Land",
-            "html": "Tribunes indicted arrogant Marcius Coriolanus during the 491 BC famine, yet patricians kept consulships, unwritten courts, nexum chains, and conquered ager publicus.",
-            "spoken": "Although Tribunes put Coriolanus on trial during the 491 BC famine, patricians still controlled consulships, unwritten law, debt contracts, and public land.",
-            "paired_prose_hash": "b250ad218c",
-            "svgConfig": {
-              "type": "balance",
-              "ariaLabel": "Plebeian shield won versus patrician powers retained",
-              "leftHeader": "✓ PLEBEIAN SHIELD",
-              "leftItems": [
-                {
-                  "title": "Tribune Rescue",
-                  "sub": "Blocks arbitrary arrest"
-                },
-                {
-                  "title": "Coriolanus Tried",
-                  "sub": "Indicted in 491 famine"
-                }
-              ],
-              "rightHeader": "✗ LIMITS REMAIN",
-              "rightItems": [
-                {
-                  "title": "Consuls & Courts",
-                  "sub": "Kept by patrician clans"
-                },
-                {
-                  "title": "Nexum & Land",
-                  "sub": "Debt chains & ager held"
-                }
-              ]
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c10_poussin_coriolanus.jpg",
+            "mode": "contain",
+            "stat": "492–491 BC FAMINE",
+            "html": "Coriolanus’ Grain Blackmail: Urged starving <strong>plebs</strong> to trade Tribunes for bread. Veturia Saved Rome: Mother’s rebuke turned <strong>exiled Coriolanus</strong> back.",
+            "spoken": "Yet patrician land, debt, and consular power endured. Unploughed fields sparked famine in 492 BC, when arrogant patrician Cor-ee-oh-lah-nus tried trading Sicilian grain for abolishing Tribunes. Exiled by plebeian trial, Cor-ee-oh-lah-nus marched Vol-skee-an armies onto Rome until his mother Veh-too-ree-ah’s rebuke stopped him."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Orderly Soldiers or Desperate Mob?",
+            "date": "494 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c01_seven_hills_map_met.jpg",
+            "mode": "contain",
+            "stat": "Two Portraits",
+            "html": "Ancient writers clashed over <strong>soldier discipline</strong>: <strong>Dionysius:</strong> Painted a calm, Greek-style <strong>orderly camp</strong>; <strong>Livy:</strong> Emphasised <strong>desperate debt anger</strong> and near-mutiny; <strong>Real leverage:</strong> <strong>Volscian & Aequian wars</strong> forced patrician concessions.",
+            "spoken": "Compare how ancient writers framed that walkout: Greek Dye-oh-niss-ee-us praised Sih-kin-ee-us’ soldiers as calm, disciplined citizens keeping strict peace, whereas Livy stressed desperate debt rage. Either way, enemy pressure on Rome’s borders proved decisive — soldier strikes transformed Roman politics."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Walkout, Tribunes and Continuity",
+            "date": "494–491 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
+            "mode": "contain",
+            "stat": "494–491 BC",
+            "html": "<strong>Walkout to Mons Sacer</strong> (Sicinius kept <strong>sacramentum</strong> unbroken without slaughter) · <strong>Sacrosanct Tribunes</strong> (Won <strong>auxilium</strong> & <strong>veto</strong> against consular abuse) · <strong>Land & Consuls Held</strong> (Patricians kept <strong>public land</strong>, courts & <strong>monopoly</strong>).",
+            "spoken": "Balance change against continuity: crossing the Anio gave plebeians untouchable Tribunes armed with personal rescue and veto, yet Cor-ee-oh-lah-nus’ grain crisis proved patricians still held the consulship, public farmland, and wealth — setting up fiercer struggles ahead."
           }
         ],
-        "takeaway": "In 494 BC, after senators broke Dictator Manius Valerius’ debt pledge, citizen-soldiers led by Lucius Sicinius Vellutus staged the First Secession to Mons Sacer, forcing the Senate (via Menenius Agrippa) to recognise sacrosanct Tribunes of the Plebs—a vital defensive shield, though patrician political and land dominance endured.",
+        "takeaway": "After the Senate broke Dictator Valerius’ debt promise in 494 BC, armed soldiers under Sicinius walked out to Mons Sacer, forcing the Senate via Menenius Agrippa to recognise sacrosanct Tribunes of the Plebs—though patrician land and consular dominance continued.",
         "vocab": [
           [
             "Secessio",
@@ -10708,89 +10494,83 @@ export default {
         "title": "Volero Publilius and the Claudian Feud (486–470 BC)",
         "spokenTitle": "Volero Publilius and the Claudian Feud (486–470 BC)",
         "thumbUrl": "/images/ocr_ancient/rome_rostra_forum.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "provenanceNote": "Heart of Early Plebeian Assemblies · Forum Confrontation Ground · Land Strife & Tribune Murder · Volero Publilius Resists Demotion · Residential Tribes & Concilium Plebis · Appius Claudius vs Titus Quinctius",
         "bridges": [
-          "Lictor Defied",
-          "471 BC Voting Law",
-          "Claudian Backlash"
+          "Led to Volero Defies",
+          "Led to The 471",
+          "Led to The Appius",
+          "Led to Passive Mutiny",
+          "Led to Riot, Law"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Land Strife and Volero’s Spark",
+            "heading": "Spurius Cassius and Genucius",
             "date": "486–473 BC",
-            "img": "/images/ocr_ancient/rome_rostra_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Cassius Slain, Lictor Thrown Off",
-            "html": "After Spurius Cassius was executed over ager publicus and Tribune Genucius died mysteriously in 473 BC, former centurion Volero Publilius defied lictors’ rods and won the tribunate.",
-            "spoken": "After Spurius Cassius’ execution and Tribune Genucius’ mysterious death in 473 BC, former centurion Volero Publilius threw off consular lictors and won election as Tribune.",
-            "paired_prose_hash": "f5e610a0f4",
-            "svgConfig": {
-              "type": "pact",
-              "ariaLabel": "473 BC clash between Volero Publilius and patrician lictors",
-              "leftTitle": "Senatorial Rule",
-              "leftRole": "Consuls & Lictors",
-              "leftNeed": "Cassius executed",
-              "leftGive": "Send rods on Volero",
-              "rightTitle": "Volero Publilius",
-              "rightRole": "Former Centurion",
-              "rightNeed": "Defies lictor rods",
-              "rightGive": "Elected Tribune",
-              "centerLabel": "473 BC",
-              "bottomNote": "After Genucius’ death, crowd shields Volero from arrest"
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c05_servian_wall_agger.jpg",
+            "mode": "contain",
+            "stat": "NOBLE BACKLASH",
+            "html": "Spurius Cassius (486 BC) (Proposed sharing conquered ager publicus with plebs and Latins) — Executed & Genucius Slain: Cassius hurled down <strong>Tarpeian Rock</strong>; tribune found <strong>dead (473)</strong>.",
+            "spoken": "After Mons Sah-ker, rich patricians fenced off conquered ah-ger pub-lik-us land. In 486 BC, Consul Spurius Cassius proposed sharing land among plebs and Latins — only to be executed for seeking kingship. When Tribune Geh-noo-kee-us tried prosecuting consuls in 473 BC, he was found murdered."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Reforms of 471: Lex Publilia",
-            "date": "471 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Tribal Assembly and 5 Tribunes",
-            "html": "Backed by Gaius Laetorius, Volero’s 471 BC Lex Publilia moved Tribune (raised to five) and Aedile elections from clan-packed curiae to the patrician-free Concilium Plebis.",
-            "spoken": "Volero Publilius’ 471 BC Lex Publilia transferred tribune elections to the geographic Concilium Plebis, freeing votes from patrician clients.",
-            "paired_prose_hash": "c1a8bc16e1",
-            "svgConfig": {
-              "type": "gauge",
-              "ariaLabel": "471 BC Lex Publilia raises Tribunes to 5 in Concilium Plebis",
-              "percent": 100,
-              "statText": "5",
-              "gaugeLabel": "TRIBUNES",
-              "ringColor": "#0284c7",
-              "fromTitle": "CURIATE ASSEMBLY",
-              "fromSub": "Patricians sway client votes",
-              "toTitle": "CONCILIUM PLEBIS (471)",
-              "toSub": "Tribal vote elects 5 Tribunes"
-            }
+            "heading": "Volero Defies the Lictors",
+            "date": "473–472 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
+            "mode": "contain",
+            "stat": "One Centurion",
+            "html": "Threw off lictors in the Forum and ran for Tribune. Flung Lictor Aside: Plebs smashed <strong>consular rods</strong> & drove magistrates back; Structural Reform Bill: Attacked rigged <strong>patrician-packed Comitia Curiata</strong>.",
+            "spoken": "Terrified tribunes fell silent — until consuls drafted ex-centurion Woh-leh-roh Pub-lil-ee-us as a lowly private in 473 BC. Woh-leh-roh shoved the lictor away, rallied furious plebeians to snap the consuls’ rods, and won election as Tribune without seeking petty revenge."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Impact of the Claudian Family",
-            "date": "495 & 471 BC",
-            "img": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+            "heading": "The 471 BC Lex Publilia",
+            "date": "471 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c12_bronze_law_tablet.jpg",
             "mode": "contain",
-            "stat": "Father (495) and Son (471)",
-            "html": "Echoing his father’s 495 BC harshness, Consul Appius Claudius tried to arrest Tribune Laetorius in 471 BC until moderate co-consul Titus Quinctius averted bloodshed.",
-            "spoken": "Like his father in 495 BC, Consul Appius Claudius confronted Tribune Laetorius in 471 BC until moderate co-consul Titus Quinctius calmed the Senate.",
-            "paired_prose_hash": "ce91961e9c"
+            "stat": "OLD CURIAE TRAP",
+            "html": "Patrician Clients Rigged Votes: Noble dependents outvoted free <strong>plebeians</strong>. Concilium Plebis (471 BC): Barred patricians & <strong>auspices</strong>; lifted Tribunes to five.",
+            "spoken": "Instead, Woh-leh-roh struck at rigged voting. Previously, the clan-packed Coh-mee-tee-ah Kyoo-ree-ah-tah let patricians sway tribune elections through dependent clients. Woh-leh-roh’s 471 BC Lex Pub-lil-ee-ah moved elections into the Kon-kill-ee-um Pleh-bis by geographic tribes — barring patricians, blocking priestly delays, and expanding tribunes to five."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Decimation and Appius’ Death",
-            "date": "471–470 BC",
-            "img": "/images/ocr_ancient/rome_mons_sacer_bridge.jpg",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "The Appius Claudius Family",
+            "date": "495–471 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c09_tabularium_forum.jpg",
             "mode": "contain",
-            "stat": "Volscian Mutiny and Trial",
-            "html": "When resentful soldiers threw away battle against the Volsci, Appius executed every tenth man by decimation, before dying unbowed during his 470 BC tribunician trial.",
-            "spoken": "After his embittered soldiers passively surrendered the field against the Volsci, Appius inflicted decimation and died defiant during his 470 BC prosecution.",
-            "paired_prose_hash": "1f369460d9"
+            "stat": "APPIUS CLAUDIUS FAMILY",
+            "html": "Generational Hardliners: 495 BC debt chains; <strong>son insulted Forum crowds (471)</strong>. Titus Quinctius Capitolinus: Gentle consensus saved <strong>consular authority</strong> in 471 BC.",
+            "spoken": "One aristocratic clan inflamed every crisis. Just as Appius Claudius Sabinus re-chained debtors in 495 BC, his son stood as Consul in 471 BC swearing never to yield. Only mild co-consul Titus Kwink-tee-us rescued Appius from Forum violence and let the law pass."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Passive Mutiny and Decimation",
+            "date": "471–470 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c08_lake_regillus_denarius.jpg",
+            "mode": "contain",
+            "stat": "Decimation",
+            "html": "Troops refused to win <strong>hated Appius</strong> a triumph: <strong>Dropped standards:</strong> Appius’ soldiers fled Volsci rather than fight; <strong>Every tenth man:</strong> Executed fleeing centurions & <strong>decimated</strong> ranks; <strong>470 BC Trial:</strong> Defiant before plebeian accusers, died before verdict.",
+            "spoken": "Sent against the Vol-skee, Appius’ troops staged a passive mutiny — dropping standards and fleeing rather than win him a triumph, while Kwink-tee-us’ affectionate soldiers triumphed. Appius answered with brutal decimation, executing every tenth soldier, before dying ahead of his 470 BC trial."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Riot, Law and Claudian Clash",
+            "date": "486–470 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c12_bronze_law_tablet.jpg",
+            "mode": "contain",
+            "stat": "486–470 BC",
+            "html": "<strong>Cassius & Genucius Slain</strong> (Land hunger & <strong>tribune murder</strong> fired 473 BC fury) · <strong>Concilium Plebis</strong> (Freed <strong>tribune elections</strong> from patrician clientela) · <strong>Mutiny & Decimation</strong> (Appius’ arrogance broke <strong>army loyalty</strong> against Volsci).",
+            "spoken": "Trace the turning point from 473 to 470 BC: Woh-leh-roh’s Forum defiance sparked institutional reform rather than mere vengeance, the Lex Pub-lil-ee-ah freed plebeian assemblies from noble clients, and Appius Claudius’ decimation revealed the danger of unchecked consular power."
           }
         ],
-        "takeaway": "Following Spurius Cassius’ execution (485 BC) and Tribune Genucius’ mysterious death (473 BC), former centurion Volero Publilius passed the 471 BC Lex Publilia moving tribune elections to the client-free Concilium Plebis—overcoming fierce obstruction from the younger Appius Claudius, whose harshness provoked passive army mutiny, decimation, and his 470 BC trial.",
+        "takeaway": "After agrarian bloodshed over Spurius Cassius and Genucius, former centurion Volero Publilius defied consular lictors and passed the 471 BC Lex Publilia moving tribune elections to the Concilium Plebis—provoking younger Appius Claudius into passive army mutiny, decimation, and trial.",
         "vocab": [
           [
             "Spurius Cassius",
@@ -11660,104 +11440,84 @@ export default {
         "topicLabel": "OCR J198/02 Section A • Decemvirates, Second Secession, Twelve Tables and Valerio-Horatian laws • Origin of historical evidence for this period",
         "title": "Twelve Tables, Second Secession and 440s (462–440 BC)",
         "spokenTitle": "Twelve Tables, Second Secession and 440s (462–440 BC)",
-        "thumbUrl": "/images/ocr_ancient/rome_rostra_forum.jpg",
-        "provenanceNote": "British Museum, Louvre, Vatican Museums, Ashmolean and Wikimedia Commons (Zero AI Imagery)",
+        "thumbUrl": "/images/ocr_foundations_of_rome/cinema/c12_camuccini_death_virginia.jpg",
+        "provenanceNote": "Appius Crassus & Verginia in Forum · Appius Claudius Crassus & Lictors · Envoys to Athens & Ten Tables · Lucretia & Verginia Moral Echo · Aventine Hill & Mons Sacer · Valerio-Horatian Laws & Consular Tribunes",
         "bridges": [
-          "Second Decemvirate",
-          "Second Secession",
-          "449–440 BC Reforms"
+          "Led to Ten Tarquins",
+          "Led to Second Secession",
+          "Led to Valerio-Horatian and",
+          "Led to Real Statutes",
+          "Led to Code, Secession"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "First Decemvirate and Law Code",
+            "heading": "Terentilius and First Decemvirate",
             "date": "462–451 BC",
-            "img": "/images/ocr_ancient/rome_rostra_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Terentilius, Athens, Ten Tables",
-            "html": "After Terentilius Harsa’s 462 BC campaign and a 454 BC embassy to Athens, the 451 BC First Decemvirate suspended consuls and tribunes to publish Ten Tables fairly.",
-            "spoken": "Following Terentilius Harsa’s demand for written law and an embassy to Athens, the 451 BC First Decemvirate published Ten Tables fairly.",
-            "paired_prose_hash": "2b927309c1",
-            "svgConfig": {
-              "type": "gauge",
-              "ariaLabel": "451 BC First Decemvirate publishes Ten Tables",
-              "percent": 83,
-              "statText": "10",
-              "gaugeLabel": "TABLES",
-              "ringColor": "#d97706",
-              "fromTitle": "UNWRITTEN CLAN LAW",
-              "fromSub": "Terentilius & 454 Athens trip",
-              "toTitle": "451 BC DECEMVIRATE",
-              "toSub": "Offices paused; 10 Tables set"
-            }
+            "img": "/images/ocr_foundations_of_rome/cinema/c12_bronze_law_tablet.jpg",
+            "mode": "contain",
+            "stat": "TERENTILIUS HARSA",
+            "html": "Envoys to Athens (454 BC): Demanded <strong>written limits</strong> on consular courts. Ten Bronze Tablets (451 BC): Ten men suspended consuls & <strong>codified fair rules</strong>.",
+            "spoken": "In 462 BC, Tribune Teh-ren-til-ee-us Har-sah demanded written laws to curb arbitrary consuls. After lifting tribunes to ten and sending envoys to study Greek laws at Athens, Rome suspended consuls in 451 BC — and Appius’ First Decemvirate fairly drafted ten bronze tablets."
           },
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Appius Crassus and Secession",
-            "date": "450–449 BC",
-            "img": "/images/ocr_ancient/rome_mons_sacer_bridge.jpg",
+            "heading": "Ten Tarquins and Verginia",
+            "date": "462–440 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c07_botticelli_lucretia.jpg",
             "mode": "contain",
-            "stat": "Table XI, Verginia, Mons Sacer",
-            "html": "Appius Claudius Crassus ruled with 120 lictors, banned intermarriage in Table XI, and seized Verginia; centurion Verginius stabbed her and led both armies to Mons Sacer.",
-            "spoken": "When Appius Claudius Crassus banned intermarriage and claimed Verginia as a slave, her father stabbed her to save her freedom and led the 449 BC Second Secession.",
-            "paired_prose_hash": "0e7d460524"
+            "stat": "509 VS 449 ECHO",
+            "html": "Table XI & Verginia (Banned intermarriage; Appius Crassus tried enslaving a free woman) — Lucius Verginius’ Knife: Slew daughter at <strong>Cloacina’s shrine</strong> to save her liberty.",
+            "spoken": "In 450 BC, Appius packed a Second Decemvirate of ten Tarquins marching behind 120 axes, adding Table Eleven to ban patrician-plebeian marriage. When Appius’ client falsely claimed plebeian girl Wer-gin-ee-ah as a slave, her centurion father slew her to preserve her freedom."
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Valerio-Horatian and 440s Laws",
-            "date": "449–440 BC",
-            "img": "/images/ocr_ancient/rome_curia_iulia_forum.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "Appeal, Marriage, New Offices",
-            "html": "Consuls Valerius and Horatius restored provocatio, sacrosanctity, binding plebiscita, and Twelve Tables (449 BC), followed by Lex Canuleia (445 BC), Consular Tribunes, and Censors.",
-            "spoken": "The 449 BC Valerio-Horatian Laws restored appeal and binding plebiscita, followed in the 440s by intermarriage under Canuleius, Consular Tribunes, and Censors.",
-            "paired_prose_hash": "7a93530731",
-            "svgConfig": {
-              "type": "flow",
-              "ariaLabel": "449 to 440 BC Valerio-Horatian and Canuleian reforms",
-              "kicker": "449–440 BC • CONSTITUTIONAL REFORMS",
-              "steps": [
-                {
-                  "label": "449 BC Laws",
-                  "sub1": "Appeal, tribunes",
-                  "sub2": "& 12 Tables set",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
-                },
-                {
-                  "label": "Lex Canuleia",
-                  "sub1": "445 BC legalises",
-                  "sub2": "intermarriage",
-                  "fill": "#ffffff",
-                  "stroke": "#94a3b8"
-                },
-                {
-                  "label": "New Offices",
-                  "sub1": "444–443 Tribunes",
-                  "sub2": "& new Censors",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                }
-              ]
-            }
+            "heading": "Second Secession of 449 BC",
+            "date": "449 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c10_vasi_monte_sacro.jpg",
+            "mode": "contain",
+            "stat": "Aventine & Mons Sacer",
+            "html": "Two frontier armies marched home to topple the Decemvirs. Verginius’ Bloody Hands: Occupied <strong>Aventine Hill</strong>; Sabine camp joined under <strong>Icilius</strong>; Appius Died in Prison: Decemvirs resigned; <strong>Duillius</strong> restored <strong>provocatio</strong>.",
+            "spoken": "Galloping back to Mount Al-gid-us with blood-stained hands, Wer-gin-ee-us roused the legions. Two armies abandoned their generals, seized the Aventine and Mons Sah-ker in the Second Secession, and forced the Decemvirs out — leaving Appius Claudius Crassus to die in prison."
           },
           {
-            "badge": "Outcome",
-            "isOutcome": true,
-            "heading": "Testing Fifth-Century Evidence",
-            "date": "451–440 BC",
-            "img": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+            "badge": "Stage 4",
+            "isOutcome": false,
+            "heading": "Valerio-Horatian and 440s Reforms",
+            "date": "449–443 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c09_fasti_consularii_capitolini.jpg",
             "mode": "contain",
-            "stat": "Archaic Clauses vs Lucretia Echo",
-            "html": "Archaic Twelve Tables Latin preserved by Cicero and Gellius proves real codification, whereas Verginia mirroring 509 BC Lucretia exposes late annalistic literary shaping.",
-            "spoken": "Surviving archaic Twelve Tables fragments prove genuine fifth-century lawmaking, even though Verginia’s tragedy consciously mirrors 509 BC Lucretia.",
-            "paired_prose_hash": "d25b09ec24"
+            "stat": "440s Reforms",
+            "html": "Valerio-Horatian Laws & <strong>new magistracies</strong> reshaped Rome: <strong>Valerio-Horatian (449 BC):</strong> Plebiscites binding, <strong>provocatio</strong> sacred, Ceres archive; <strong>Lex Canuleia (445 BC):</strong> Repealed <strong>Table XI</strong> marriage ban; <strong>444–443 BC:</strong> <strong>Consular Tribunes</strong> (plebs eligible) & patrician <strong>Censors</strong>.",
+            "spoken": "Restored consuls passed the 449 BC Valerio-Horatian Laws, making pleb-iss-kee-tah binding, shielding tribunes by statute, and protecting prov-oh-kah-tee-oh appeal. Soon, 445 BC’s Lex Kan-oo-lay-ah repealed Table Eleven’s marriage ban, while 444 BC opened Consular Tribunes to plebeians — though patricians created Censors in 443 BC."
+          },
+          {
+            "badge": "Stage 5",
+            "isOutcome": false,
+            "heading": "Real Statutes vs Literary Drama",
+            "date": "451–440 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c06_lapis_niger_cippus.jpg",
+            "mode": "contain",
+            "stat": "GENUINE STATUTES",
+            "html": "Archaic Twelve Tables: Terse Latin on <strong>30-day debt</strong> & eye-for-eye survived fire. Lucretia & Verginia Echoes: 509 BC vs <strong>449 BC</strong> shaped into twin moral dramas.",
+            "spoken": "How reliable is our 450s evidence? Even though the 390 BC Gallic fire destroyed original bronzes, schoolboys like Cicero memorised the Twelve Tables’ blunt archaic clauses — proving real fifth-century law — even if Livy shaped Wer-gin-ee-ah’s tragedy to mirror Loo-kree-shah’s."
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Code, Secession and 440s Gains",
+            "date": "462–440 BC",
+            "img": "/images/ocr_foundations_of_rome/cinema/c12_bronze_law_tablet.jpg",
+            "mode": "contain",
+            "stat": "462–440 BC",
+            "html": "<strong>Public Written Law</strong> (Exposed rules for all, yet <strong>Table XI</strong> divided Orders) · <strong>Ten Tarquins Toppled</strong> (Armies forced <strong>Valerio-Horatian</strong> protections) · <strong>Marriage & Office Gains</strong> (<strong>Canuleia (445)</strong> & <strong>Consular Tribunes (444)</strong> broke walls).",
+            "spoken": "Compare three milestones from 462 to 440 BC: the Twelve Tables replaced secret consular custom with public law, the Second Secession toppled Decemvir tyranny, and the 440s laws secured binding plebiscites, intermarriage, and Consular Tribunes."
           }
         ],
-        "takeaway": "Between 462 and 440 BC, Rome codified law in the Twelve Tables, overthrew Appius Claudius Crassus’ tyrannical Second Decemvirate via Verginius’ 449 BC Second Secession, enacted the Valerio-Horatian Laws, repealed Table XI’s marriage ban (445 BC), and created Consular Tribunes (444 BC) and Censors (443 BC)—combining authentic archaic statutes with dramatic Lucretia-style storytelling.",
+        "takeaway": "Between 462 and 440 BC, Rome codified law in the Twelve Tables, toppled Appius Claudius Crassus’ tyrannical Second Decemvirate via the 449 BC Second Secession, enacted the Valerio-Horatian Laws, repealed Table XI’s marriage ban (445 BC), and created Consular Tribunes (444 BC) and Censors (443 BC).",
         "vocab": [
           [
             "Gaius Terentilius Harsa",

@@ -7,7 +7,13 @@
     "shortsPlaylist": "60-Second GCSE History Source Tours",
     "unitUrl": "https://historyrevisionhub.co.uk/weimar-nazi-germany/",
     "hashtags": "#GCSEHistory #EdexcelHistory #AQAHistory #WeimarGermany #HistoryRevision",
-    "examCodes": "Pearson Edexcel 1HI0/31 & AQA 8145/1A/B"
+    "examCodes": "Pearson Edexcel 1HI0/31 & AQA 8145/1A/B",
+    "keyTopics": {
+      "1": "The Weimar Republic, 1918–1929",
+      "2": "Hitler’s Rise to Power, 1919–1933",
+      "3": "Nazi Control and Dictatorship, 1933–1939",
+      "4": "Life in Nazi Germany, 1933–1939"
+    }
   },
   "aqa_germany": {
     "keyStage": "GCSE",
@@ -35,7 +41,7 @@
     "titleSuffix": "Edexcel GCSE History: Medicine Through Time",
     "playlist": "Edexcel GCSE History: Medicine Through Time (c1250–Present)",
     "shortsPlaylist": "60-Second GCSE History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/medicine-through-time/",
+    "unitUrl": "https://historyrevisionhub.co.uk/edexcel-medicine/",
     "hashtags": "#GCSEHistory #EdexcelHistory #MedicineThroughTime #HistoryRevision",
     "examCodes": "Pearson Edexcel 1HI0/11"
   },
@@ -47,7 +53,9 @@
     "shortsPlaylist": "60-Second GCSE History Source Tours",
     "unitUrl": "https://historyrevisionhub.co.uk/early-elizabethan-england/",
     "hashtags": "#GCSEHistory #EdexcelHistory #AQAHistory #ElizabethanEngland #HistoryRevision",
-    "examCodes": "Pearson Edexcel 1HI0/B4 & AQA 8145/2B/C"
+    "examCodes": "Pearson Edexcel 1HI0/B4 & AQA 8145/2B/C",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/cipher-of-fotheringhay-elizabethan-england/",
+    "escapeRoomTitle": "The Cipher of Fotheringhay (Zero-Login Escape Room)"
   },
   "gcse_cold_war": {
     "keyStage": "GCSE",
@@ -87,7 +95,9 @@
     "shortsPlaylist": "60-Second GCSE History Source Tours",
     "unitUrl": "https://historyrevisionhub.co.uk/conflict-in-the-middle-east/",
     "hashtags": "#GCSEHistory #EdexcelHistory #MiddleEastHistory #HistoryRevision",
-    "examCodes": "Pearson Edexcel 1HI0/P5"
+    "examCodes": "Pearson Edexcel 1HI0/P5",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/courtyard-of-two-keys-conflict-middle-east/",
+    "escapeRoomTitle": "Courtyard of Two Keys (Zero-Login Escape Room)"
   },
   "american_west": {
     "keyStage": "GCSE",
@@ -95,9 +105,11 @@
     "titleSuffix": "Edexcel GCSE History: The American West",
     "playlist": "Edexcel GCSE History: The American West (c1835–c1895)",
     "shortsPlaylist": "60-Second GCSE History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/american-west/",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-american-west-1835-1895/",
     "hashtags": "#GCSEHistory #EdexcelHistory #AmericanWest #HistoryRevision",
-    "examCodes": "Pearson Edexcel 1HI0/P3"
+    "examCodes": "Pearson Edexcel 1HI0/P3",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/frontier-chronicle-american-west-1849-1890/",
+    "escapeRoomTitle": "The Frontier Chronicle (Zero-Login Escape Room)"
   },
   "anglo_saxon_norman": {
     "keyStage": "GCSE",
@@ -105,9 +117,11 @@
     "titleSuffix": "GCSE History: Anglo-Saxon & Norman England",
     "playlist": "GCSE History: Anglo-Saxon & Norman England (c1060–88)",
     "shortsPlaylist": "60-Second GCSE History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/anglo-saxon-norman-england/",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-anglo-saxon-norman-england-1060-1088/",
     "hashtags": "#GCSEHistory #EdexcelHistory #NormanEngland #HistoryRevision",
-    "examCodes": "Pearson Edexcel 1HI0/B1 & AQA"
+    "examCodes": "Pearson Edexcel 1HI0/B1 & AQA",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/domesday-audit-1086-norman-conquest/",
+    "escapeRoomTitle": "Escape the 1086 Domesday Audit (Zero-Login Escape Room)"
   },
   "henry_viii_ministers": {
     "keyStage": "GCSE",
@@ -115,7 +129,7 @@
     "titleSuffix": "Edexcel GCSE History: Henry VIII & His Ministers",
     "playlist": "Edexcel GCSE History: Henry VIII & His Ministers (1509–40)",
     "shortsPlaylist": "60-Second GCSE History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/henry-viii-and-his-ministers/",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-henry-viii-and-his-ministers-1509-1540/",
     "hashtags": "#GCSEHistory #EdexcelHistory #HenryVIII #Tudors #HistoryRevision",
     "examCodes": "Pearson Edexcel 1HI0/B3"
   },
@@ -125,9 +139,107 @@
     "titleSuffix": "GCSE History: Migrants in Britain",
     "playlist": "GCSE History: Migrants in Britain & Notting Hill",
     "shortsPlaylist": "60-Second GCSE History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/migrants-in-britain/",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-migrants-in-britain-notting-hill/",
     "hashtags": "#GCSEHistory #EdexcelHistory #MigrantsInBritain #HistoryRevision",
     "examCodes": "Pearson Edexcel 1HI0/13"
+  },
+  "russia_soviet_union": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: Russia & the Soviet Union",
+    "playlist": "Edexcel GCSE History: Russia & the Soviet Union (1917–41)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/russia-and-the-soviet-union/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #RussiaHistory #SovietUnion #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/30"
+  },
+  "richard_and_john": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: Richard I & King John",
+    "playlist": "Edexcel GCSE History: King Richard I & King John (1189–1216)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-richard-i-and-king-john-1189-1216/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #RichardAndJohn #MagnaCarta #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/B2"
+  },
+  "warfare_british_society": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: Warfare & British Society",
+    "playlist": "Edexcel GCSE History: Warfare & British Society (c1250–Present)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-warfare-and-british-society-london-ww2/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #WarfareThroughTime #LondonWW2 #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/12",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/home-front-escape-ww2-1939-1945/",
+    "escapeRoomTitle": "Home Front Escape (Zero-Login Escape Room)"
+  },
+  "aqa_elizabethan_england": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • AQA (8145)",
+    "titleSuffix": "AQA GCSE History: Elizabethan England",
+    "playlist": "AQA GCSE History (8145): Elizabethan England c1568–1603",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/aqa-gcse-elizabethan-england-c1568-1603/",
+    "hashtags": "#GCSEHistory #AQAHistory #ElizabethanEngland #SpanishArmada #HistoryRevision",
+    "examCodes": "AQA 8145/2B/C (incl. 2027 Spanish Armada)",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/cipher-of-fotheringhay-elizabethan-england/",
+    "escapeRoomTitle": "The Cipher of Fotheringhay (Zero-Login Escape Room)",
+    "keyTopics": {
+      "1": "Elizabeth’s Court and Parliament, c1568–1603",
+      "2": "Life in Elizabethan Times",
+      "3": "Troubles at Home and Abroad",
+      "4": "The Historic Environment (2027 Spanish Armada)"
+    }
+  },
+  "aqa_norman_england": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • AQA (8145)",
+    "titleSuffix": "AQA GCSE History: Norman England",
+    "playlist": "AQA GCSE History (8145): Norman England c1066–c1100",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/aqa-gcse-norman-england-1066-1100/",
+    "hashtags": "#GCSEHistory #AQAHistory #NormanEngland #BattleOfHastings #HistoryRevision",
+    "examCodes": "AQA 8145/2B/A (incl. 2027 Battle of Hastings)",
+    "escapeRoomUrl": "https://historyrevisionhub.co.uk/escape-rooms/domesday-audit-1086-norman-conquest/",
+    "escapeRoomTitle": "Escape the 1086 Domesday Audit (Zero-Login Escape Room)",
+    "keyTopics": {
+      "1": "Conquest and Control, 1066–c1100",
+      "2": "Life under the Normans",
+      "3": "The Norman Church and Monasticism",
+      "4": "The Historic Environment (2027 Battle of Hastings)"
+    }
+  },
+  "aqa_cold_war": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • AQA (8145)",
+    "titleSuffix": "AQA GCSE History: The Cold War",
+    "playlist": "AQA GCSE History (8145): Conflict & Tension 1945–1972",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/aqa-gcse-cold-war-1945-1972/",
+    "hashtags": "#GCSEHistory #AQAHistory #ColdWarHistory #HistoryRevision",
+    "examCodes": "AQA 8145/1B/B"
+  },
+  "aqa_health_people": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • AQA (8145)",
+    "titleSuffix": "AQA GCSE History: Health & the People",
+    "playlist": "AQA GCSE History (8145): Britain: Health and the People",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/aqa-gcse-health-and-the-people-c1000-present/",
+    "hashtags": "#GCSEHistory #AQAHistory #HealthAndThePeople #HistoryRevision",
+    "examCodes": "AQA 8145/2A/A"
+  },
+  "aqa_conflict_interwar": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • AQA (8145)",
+    "titleSuffix": "AQA GCSE History: Inter-War Years 1918–39",
+    "playlist": "AQA GCSE History (8145): Conflict & Tension 1918–1939",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/aqa-gcse-conflict-interwar-1918-1939/",
+    "hashtags": "#GCSEHistory #AQAHistory #InterwarYears #HistoryRevision",
+    "examCodes": "AQA 8145/1B/A"
   },
   "ocr_alexander": {
     "keyStage": "GCSE",
@@ -135,7 +247,7 @@
     "titleSuffix": "OCR GCSE Ancient History: Alexander the Great",
     "playlist": "OCR GCSE Ancient History (J198): Alexander the Great",
     "shortsPlaylist": "60-Second Ancient History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "unitUrl": "https://historyrevisionhub.co.uk/ocr-alexander-the-great/",
     "hashtags": "#AncientHistory #OCRAncientHistory #AlexanderTheGreat #GCSEHistory",
     "examCodes": "OCR J198/01"
   },
@@ -145,7 +257,7 @@
     "titleSuffix": "OCR GCSE Ancient History: Cleopatra",
     "playlist": "OCR GCSE Ancient History (J198): Cleopatra",
     "shortsPlaylist": "60-Second Ancient History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "unitUrl": "https://historyrevisionhub.co.uk/ocr-cleopatra/",
     "hashtags": "#AncientHistory #OCRAncientHistory #Cleopatra #GCSEHistory",
     "examCodes": "OCR J198/02"
   },
@@ -155,7 +267,7 @@
     "titleSuffix": "OCR GCSE Ancient History: Foundations of Rome",
     "playlist": "OCR GCSE Ancient History (J198): Foundations of Rome",
     "shortsPlaylist": "60-Second Ancient History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "unitUrl": "https://historyrevisionhub.co.uk/ocr-foundations-of-rome/",
     "hashtags": "#AncientHistory #OCRAncientHistory #AncientRome #GCSEHistory",
     "examCodes": "OCR J198/02"
   },
@@ -165,7 +277,7 @@
     "titleSuffix": "OCR GCSE Ancient History: The Persian Empire",
     "playlist": "OCR GCSE Ancient History (J198): The Persian Empire",
     "shortsPlaylist": "60-Second Ancient History Source Tours",
-    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "unitUrl": "https://historyrevisionhub.co.uk/ocr-persian-empire/",
     "hashtags": "#AncientHistory #OCRAncientHistory #PersianEmpire #GCSEHistory",
     "examCodes": "OCR J198/01"
   }

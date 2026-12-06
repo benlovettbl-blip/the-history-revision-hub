@@ -8,6 +8,9 @@
  * Usage:
  *   node scripts/upload_youtube_api.mjs --auth
  *   node scripts/upload_youtube_api.mjs --list-playlists
+ *   node scripts/upload_youtube_api.mjs --list-videos
+ *   node scripts/upload_youtube_api.mjs --get-video <videoId>
+ *   node scripts/upload_youtube_api.mjs --update-metadata <videoId> [--title "..."] [--description-file path] [--dry-run]
  *   node scripts/upload_youtube_api.mjs --set-thumbnail <videoId> <imagePath>
  *   node scripts/upload_youtube_api.mjs --upload-lesson <unit_id> <lessonFolder> [--start-date YYYY-MM-DD] [--time 16:00] [--privacy scheduled|unlisted|private] [--dry-run]
  */
@@ -211,6 +214,73 @@ async function addVideoToPlaylist(accessToken, playlistId, videoId) {
   return data;
 }
 
+async function listChannelVideos(accessToken, maxResults = 50) {
+  const chRes = await fetch(
+    'https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true',
+    { headers: { Authorization: `Bearer ${accessToken}` } }
+  );
+  const chData = await chRes.json();
+  if (!chRes.ok || !chData.items?.length) {
+    throw new Error(`Failed to load channel uploads playlist: ${JSON.stringify(chData)}`);
+  }
+  const uploadsId = chData.items[0].contentDetails.relatedPlaylists.uploads;
+  const plRes = await fetch(
+    `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,status,contentDetails&playlistId=${encodeURIComponent(uploadsId)}&maxResults=${maxResults}`,
+    { headers: { Authorization: `Bearer ${accessToken}` } }
+  );
+  const plData = await plRes.json();
+  if (!plRes.ok) throw new Error(`Failed to list uploads: ${JSON.stringify(plData)}`);
+  return plData.items || [];
+}
+
+async function getVideoDetails(accessToken, videoId) {
+  const res = await fetch(
+    `https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id=${encodeURIComponent(videoId)}`,
+    { headers: { Authorization: `Bearer ${accessToken}` } }
+  );
+  const data = await res.json();
+  if (!res.ok || !data.items?.length) {
+    throw new Error(`Video ${videoId} not found: ${JSON.stringify(data)}`);
+  }
+  return data.items[0];
+}
+
+async function updateVideoMetadata(accessToken, videoId, { title, description, categoryId, dryRun = false }) {
+  const current = await getVideoDetails(accessToken, videoId);
+  const nextSnippet = {
+    ...current.snippet,
+    title: title ? title.slice(0, 100) : current.snippet.title,
+    description: description !== undefined ? description : current.snippet.description,
+    categoryId: categoryId || current.snippet.categoryId || '27',
+  };
+  delete nextSnippet.localized;
+
+  if (dryRun) {
+    console.log(`\n[DRY RUN] Would update https://youtu.be/${videoId}`);
+    console.log(`  Old title: ${current.snippet.title}`);
+    console.log(`  New title: ${nextSnippet.title}`);
+    console.log(`  Category:  ${current.snippet.categoryId} -> ${nextSnippet.categoryId}`);
+    console.log(`  Description length: ${current.snippet.description.length} -> ${nextSnippet.description.length} chars`);
+    return current;
+  }
+
+  const res = await fetch(
+    'https://www.googleapis.com/youtube/v3/videos?part=snippet',
+    {
+      method: 'PUT',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+      body: JSON.stringify({ id: videoId, snippet: nextSnippet }),
+    }
+  );
+  const updated = await res.json();
+  if (!res.ok) throw new Error(`Failed to update ${videoId}: ${JSON.stringify(updated)}`);
+  console.log(`✅ Updated https://youtu.be/${videoId} -> "${updated.snippet.title}"`);
+  return updated;
+}
+
 async function setThumbnail(accessToken, videoId, imagePath) {
   const abs = path.resolve(imagePath);
   if (!fs.existsSync(abs)) throw new Error(`Thumbnail file not found: ${abs}`);
@@ -342,6 +412,48 @@ async function main() {
     const playlists = await listPlaylists(token);
     console.log('\n📋 Channel Playlists:');
     for (const p of playlists) console.log(`  - ${p.snippet.title} (${p.id})`);
+    return;
+  }
+
+  if (flags['list-videos']) {
+    const token = await getAccessToken();
+    const vids = await listChannelVideos(token, 50);
+    console.log(`\n🎬 Channel Videos (${vids.length}):`);
+    for (const v of vids) {
+      const vid = v.contentDetails?.videoId || v.snippet?.resourceId?.videoId;
+      const priv = v.status?.privacyStatus || '?';
+      console.log(`  - [${vid}] (${priv}) ${v.snippet.title}`);
+    }
+    return;
+  }
+
+  if (flags['get-video']) {
+    const videoId = flags['get-video'];
+    const token = await getAccessToken();
+    const v = await getVideoDetails(token, videoId);
+    console.log(JSON.stringify({
+      id: v.id,
+      privacyStatus: v.status?.privacyStatus,
+      publishAt: v.status?.publishAt || null,
+      duration: v.contentDetails?.duration,
+      title: v.snippet?.title,
+      categoryId: v.snippet?.categoryId,
+      description: v.snippet?.description,
+    }, null, 2));
+    return;
+  }
+
+  if (flags['update-metadata']) {
+    const videoId = flags['update-metadata'];
+    const title = typeof flags.title === 'string' ? flags.title : undefined;
+    const categoryId = typeof flags['category-id'] === 'string' ? flags['category-id'] : undefined;
+    const descPath = typeof flags['description-file'] === 'string' ? flags['description-file'] : undefined;
+    const description = descPath ? fs.readFileSync(path.resolve(descPath), 'utf8').trim() : undefined;
+    if (!videoId || (title === undefined && description === undefined && categoryId === undefined)) {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --update-metadata <videoId> [--title "..."] [--description-file path] [--category-id 27] [--dry-run]');
+    }
+    const token = await getAccessToken();
+    await updateVideoMetadata(token, videoId, { title, description, categoryId, dryRun: Boolean(flags['dry-run']) });
     return;
   }
 

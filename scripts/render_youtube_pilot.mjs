@@ -854,7 +854,16 @@ async function main() {
     // --- A. 16:9 Quick Story ---
     const slideEntries = [];
     const audioWavs = [];
+    const chapterMarkers = [];
+    let chapterCursorSec = 0;
     let savedPhotoPreview = false;
+
+    const formatChapterTime = (sec) => {
+      const s = Math.max(0, Math.round(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    };
 
     for (let i = 0; i < vs.cards.length; i++) {
       const mp3 = path.join(audioDir, `l${lPad}_s${i + 1}.mp3`);
@@ -874,6 +883,9 @@ async function main() {
       const dur = getAudioDuration(mp3) + 0.45;
       const wavPath = path.join(tmpDir, `l${lPad}_aud_${i + 1}.wav`);
       runFfmpeg(['-i', mp3, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,apad', '-t', dur.toFixed(3), '-ar', '44100', '-ac', '2', wavPath]);
+      const cardDate = vs.cards[i].date ? ` (${vs.cards[i].date})` : '';
+      chapterMarkers.push({ startSec: chapterCursorSec, dur, label: `Stage ${i + 1}: ${vs.cards[i].heading}${cardDate}` });
+      chapterCursorSec += dur;
       slideEntries.push({ png: slidePng, dur });
       audioWavs.push(wavPath);
     }
@@ -885,6 +897,10 @@ async function main() {
       const dur = getAudioDuration(takeawayMp3) + 0.6;
       const tkWav = path.join(tmpDir, `l${lPad}_aud_takeaway.wav`);
       runFfmpeg(['-i', takeawayMp3, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,apad', '-t', dur.toFixed(3), '-ar', '44100', '-ac', '2', tkWav]);
+      if (dur + 6.5 >= 10) {
+        chapterMarkers.push({ startSec: chapterCursorSec, dur: dur + 6.5, label: 'Key Exam Takeaway' });
+      }
+      chapterCursorSec += dur;
       slideEntries.push({ png: tkPng, dur });
       audioWavs.push(tkWav);
     }
@@ -958,8 +974,8 @@ Learn the complete story of ${lesson.title} in under 3 minutes — clear, chrono
 👉 Interactive lessons, primary sources, 20-question quizzes & workbooks:
 ${SEO.unitUrl}
 
-STAGES COVERED:
-${vs.cards.map((c, i) => `• Stage ${i + 1}: ${c.heading} (${c.date || ''})`).join('\n')}
+CHAPTERS:
+${chapterMarkers.map((c) => `${formatChapterTime(c.startSec)} ${c.label}`).join('\n')}
 
 KEY EXAM TAKEAWAY:
 ${vs.takeaway}
@@ -987,6 +1003,9 @@ Quick GCSE Recall Check: ${pinnedQuestion}
     for (const t of orderedTours) {
       const mp3 = path.join(ROOT, 'public', 'audio', 'source_tours', `${t.id}.mp3`);
       if (!fs.existsSync(mp3)) continue;
+      if (/CC\s*BY-SA/i.test(String(t.credit || ''))) {
+        console.warn(`⚠️  [YouTube Rights Advisory] Tour ${t.id} credits CC BY-SA imagery ("${t.credit}") — prefer PD / CC0 / CC BY / OGL v3.0 for monetised YouTube edits.`);
+      }
       shortIdx++;
       const hookPreview = makeShortHookTitle(t);
       const shortFileName = `L${lPad}_Short${shortIdx} - ${safeFileSlug(hookPreview, 48)} - ${safeFileSlug(SHORT_TOPIC, 22)}.mp4`;

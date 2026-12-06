@@ -205,12 +205,38 @@ export const AMERICAN_WEST_CHARACTER_VOICES = {
   },
 };
 
+export const YOUTUBE_REVISION_VOICES = {
+  yt_teacher_male: {
+    key: 'yt_teacher_male',
+    display_name: 'HRH YouTube History Teacher — Modern British',
+    label: 'YouTube History Teacher (Modern British)',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A seasoned, engaging UK secondary History teacher in his early 40s with a warm, modern neutral Southern British accent—never stiff or archaic RP—speaking briskly and crisply with sharp consonant clarity, natural conversational cadence, and authoritative exam-room confidence.',
+    style:
+      'warm, brisk, authoritative 40-year-old UK History teacher speaking clearly at a lively revision pace with sharp consonants',
+  },
+  yt_examiner_female: {
+    key: 'yt_examiner_female',
+    display_name: 'HRH YouTube Senior Examiner — Crisp British',
+    label: 'YouTube Senior Examiner (Crisp British)',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'A sharp, articulate UK senior History examiner in her early 40s with a clear modern neutral British accent—never archaic RP—speaking crisply and directly for high-impact 15-to-20-second exam-technique tips with clean diction and poised authority.',
+    style:
+      'crisp, sharp, decisive UK senior GCSE History examiner delivering an urgent mark-scheme warning',
+  },
+};
+
 export const ALL_STUDIO_VOICES = {
   ...HOUSE_VOICES,
   ...WW1_CHARACTER_VOICES,
   ...DOMESDAY_CHARACTER_VOICES,
   ...TUDOR_CHARACTER_VOICES,
   ...AMERICAN_WEST_CHARACTER_VOICES,
+  ...YOUTUBE_REVISION_VOICES,
 };
 
 /**
