@@ -2395,7 +2395,7 @@ export async function openExtensionSheetModal(slug, options = {}) {
 
     dialog.querySelectorAll('[data-ext-share]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        shareCurrentPage(btn, { includeStaffSeed: false });
+        shareCurrentPage(btn);
       });
     });
 

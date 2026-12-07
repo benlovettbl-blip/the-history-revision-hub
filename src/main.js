@@ -362,7 +362,6 @@ export function syncStaffUiState() {
       b.style.display = 'none';
     });
   }
-  if (typeof syncStaffAddressBarSeed === 'function') syncStaffAddressBarSeed();
   applySchoolBrandingAndNavGuards();
 }
 
@@ -455,89 +454,22 @@ if (typeof window !== 'undefined') {
   window.toggleGlobalStaffMode = toggleGlobalStaffMode;
 }
 
-const SILENT_PUPIL_PASS_DIGESTS = new Set([
-  '758389736dfb9975c2b44d6065ceb6a5b8b7424ce6215a6b403ce25be0c4477a',
-  '704e0f0a489214d1c02423d8557f3a8fbe977fea0c617e02d76d48dfb6edf80b',
-]);
-
-function getStaffPupilSeedToken() {
-  return String.fromCharCode(55, 52, 57, 50);
-}
-
-function syncStaffAddressBarSeed() {
-  if (typeof window === 'undefined' || !window.history || !window.history.replaceState) return;
-  const host = window.location.hostname;
-  const isProdDomain = host === 'historyrevisionhub.co.uk' || host === 'www.historyrevisionhub.co.uk';
-  if (!isProdDomain || !isStaffModeActive()) return;
-  try {
-    const u = new URL(window.location.href);
-    const seed = getStaffPupilSeedToken();
-    if (u.searchParams.get('s') !== seed) {
-      u.searchParams.set('s', seed);
-      window.__bypassStaffHistoryHook = true;
-      window.history.replaceState(window.history.state || {}, '', u);
-      window.__bypassStaffHistoryHook = false;
-    }
-  } catch (e) {
-    window.__bypassStaffHistoryHook = false;
-  }
-}
-
-function installStaffHistoryUrlAutoSeeder() {
-  if (typeof window === 'undefined' || !window.history || window.__staffHistoryHookInstalled) return;
-  window.__staffHistoryHookInstalled = true;
-
-  const wrap = (origFn) =>
-    function (stateObj, unused, urlArg) {
-      let nextUrl = urlArg;
-      const host = window.location.hostname;
-      const isProdDomain =
-        host === 'historyrevisionhub.co.uk' || host === 'www.historyrevisionhub.co.uk';
-      if (!window.__bypassStaffHistoryHook && isProdDomain && isStaffModeActive() && urlArg) {
-        try {
-          const parsed = new URL(String(urlArg), window.location.origin);
-          if (parsed.origin === window.location.origin) {
-            parsed.searchParams.set('s', getStaffPupilSeedToken());
-            nextUrl = parsed.pathname + parsed.search + parsed.hash;
-          }
-        } catch (e) {}
-      }
-      return origFn.call(this, stateObj, unused, nextUrl);
-    };
-
-  window.history.pushState = wrap(window.history.pushState);
-  window.history.replaceState = wrap(window.history.replaceState);
-}
-
 if (typeof window !== 'undefined') {
-  window.getStaffPupilSeedToken = getStaffPupilSeedToken;
   window.copyStaffClassLink = function (btnEl) {
-    return shareCurrentPage(btnEl, { includeStaffSeed: isStaffModeActive() });
+    return shareCurrentPage(btnEl);
   };
 }
 
-function initSilentPupilPassPreseed() {
+function stripLegacyPupilSeedParams() {
   try {
-    installStaffHistoryUrlAutoSeeder();
+    if (typeof window === 'undefined' || !window.history || !window.history.replaceState) return;
     const params = new URLSearchParams(window.location.search);
-    const raw = (params.get('s') || params.get('access') || '').trim().toLowerCase();
-    if (raw && typeof staffAuthModule.sha256HexSync === 'function') {
-      const digest = staffAuthModule.sha256HexSync('hrh_pupil_pass_v1:' + raw);
-      if (SILENT_PUPIL_PASS_DIGESTS.has(digest)) {
-        localStorage.setItem(
-          'hh_school_pupil_licence_v1',
-          JSON.stringify({ digest, scope: 'all', ts: Date.now() }),
-        );
-        // Strip ?s= from pupil/public address bar; keep it in Staff Mode on live domain for effortless Ctrl+C
-        if (!isStaffModeActive() && window.history && window.history.replaceState) {
-          const cleanUrl = new URL(window.location.href);
-          cleanUrl.searchParams.delete('s');
-          cleanUrl.searchParams.delete('access');
-          window.history.replaceState(window.history.state || {}, '', cleanUrl);
-        }
-      }
+    if (params.has('s') || params.has('access')) {
+      const cleanUrl = new URL(window.location.href);
+      cleanUrl.searchParams.delete('s');
+      cleanUrl.searchParams.delete('access');
+      window.history.replaceState(window.history.state || {}, '', cleanUrl);
     }
-    syncStaffAddressBarSeed();
   } catch (e) {}
 }
 
@@ -623,7 +555,7 @@ const bootHistoryHubApp = async () => {
   initSpeech();
   initGlossaryPopover();
   initTeacherMode();
-  initSilentPupilPassPreseed();
+  stripLegacyPupilSeedParams();
 
   initData();
 

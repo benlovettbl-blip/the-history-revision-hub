@@ -108,28 +108,18 @@ export function buildResearchLabShareUrl(lab = 'evidence-audit', caseId = '') {
   return urlObj.toString();
 }
 
-export function buildCurrentPageShareUrl({ includeStaffSeed = false } = {}) {
+export function buildCurrentPageShareUrl() {
   if (typeof window === 'undefined') return SITE_ORIGIN;
   const current = new URL(window.location.href);
   const isLocal = current.hostname === 'localhost' || current.hostname === '127.0.0.1';
-  const baseOrigin = includeStaffSeed
-    ? isLocal
-      ? SITE_ORIGIN
-      : current.origin
-    : isLocal
-      ? current.origin
-      : SITE_ORIGIN;
+  const isHubHost =
+    current.hostname === 'historyrevisionhub.co.uk' ||
+    current.hostname.endsWith('.historyrevisionhub.co.uk');
+  const baseOrigin = isLocal || isHubHost ? current.origin : SITE_ORIGIN;
   const shareUrl = new URL(current.pathname + current.search + current.hash, baseOrigin);
-  if (includeStaffSeed) {
-    ['preview', 'staff', 'passkey', '_v'].forEach((p) => shareUrl.searchParams.delete(p));
-    if (typeof window.getStaffPupilSeedToken === 'function') {
-      shareUrl.searchParams.set('s', window.getStaffPupilSeedToken());
-    }
-  } else {
-    ['s', 'access', 'staff', 'teacher', 'passkey', 'preview', 'portal', '_v'].forEach((p) =>
-      shareUrl.searchParams.delete(p),
-    );
-  }
+  ['s', 'access', 'staff', 'teacher', 'passkey', 'preview', 'portal', '_v'].forEach((p) =>
+    shareUrl.searchParams.delete(p),
+  );
   return shareUrl.toString();
 }
 
@@ -287,8 +277,8 @@ export function shareResearchLabCase({
   });
 }
 
-export function shareCurrentPage(btnEl = null, { includeStaffSeed = false } = {}) {
-  const url = buildCurrentPageShareUrl({ includeStaffSeed });
+export function shareCurrentPage(btnEl = null) {
+  const url = buildCurrentPageShareUrl();
   const title =
     (typeof document !== 'undefined' && document.title) || 'The History Revision Hub';
   return triggerShareOrCopy({
@@ -297,9 +287,7 @@ export function shareCurrentPage(btnEl = null, { includeStaffSeed = false } = {}
     url,
     btnEl,
     copiedBtnLabel: 'Copied!',
-    toastMsg: includeStaffSeed
-      ? 'Direct link copied (includes class pass) — ready for Google Classroom, Teams, or WhatsApp!'
-      : 'Direct link copied — ready for Google Classroom, Teams, or WhatsApp!',
+    toastMsg: 'Direct link copied — ready for Google Classroom, Teams, or WhatsApp!',
   });
 }
 
