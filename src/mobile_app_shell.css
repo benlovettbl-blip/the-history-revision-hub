@@ -2591,8 +2591,9 @@ body[data-active-view='rankings'] #header-accessibility-bar {
     padding: 4px 10px !important;
   }
 
+  /* Single-layer bottom clearance for Rankings (avoid triple-stacking .app-body + #main-content + .wsr-page) */
   body[data-active-view='rankings'].hh-has-bottom-nav:not(.hh-arcade-playing) .app-body,
   body[data-active-view='rankings'].hh-has-bottom-nav:not(.hh-arcade-playing) #main-content {
-    padding-bottom: calc(148px + env(safe-area-inset-bottom, 0px)) !important;
+    padding-bottom: 0 !important;
   }
 }

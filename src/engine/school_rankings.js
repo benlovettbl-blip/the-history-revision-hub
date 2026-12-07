@@ -1799,7 +1799,7 @@ function buildResultsRegionHtml(
                     ${
                       masked
                         ? `<span class="wsr-stealth-name">Mystery Scholar</span>${isMe ? '<span class="wsr-me-tag">You (Stealth)</span>' : ''}`
-                        : `<button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}`
+                        : `<button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}`
                     }
                   </div>
                   <div class="wsr-rank-meta-line">
@@ -1819,6 +1819,7 @@ function buildResultsRegionHtml(
                 <div class="wsr-rank-score">
                   <div class="wsr-rank-pts">${metricDisplay}${metricUnit ? ` <span>${metricUnit}</span>` : ''}</div>
                   ${cumulSubline}
+                  ${quickLoginBtn}
                 </div>
               </div>
             `;
@@ -1854,7 +1855,7 @@ function buildStickyMeBarHtml(board, isKs2, staffOn, passport, allMatches, activ
           <span class="wsr-sticky-guest-icon" aria-hidden="true">🎭</span>
           <div class="wsr-sticky-me-text">
             <strong>Join the School Rankings</strong>
-            <span>Pick an anonymous Callsign &amp; House to save your points</span>
+            <span>Save points with a Callsign &amp; House</span>
           </div>
         </div>
         <button type="button" class="wsr-action-btn primary wsr-sticky-cta" onclick="window.wsrOpenPassportEditor();">
@@ -2213,7 +2214,10 @@ function renderSchoolRankingsPageDOM() {
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
           <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How Half-Term Prizes, House Cup &amp; Points Work</span>
-          <span class="wsr-guide-toggle">Tap to expand ▾</span>
+          <span class="wsr-guide-toggle" aria-hidden="true">
+            <span class="wsr-guide-toggle-closed">Expand ▾</span>
+            <span class="wsr-guide-toggle-open">Hide ▴</span>
+          </span>
         </summary>
         <div class="wsr-guide-grid">
           <div class="wsr-guide-item">
