@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "last_updated": "2026-12-07",
-  "purpose": "Permanent Examiner Calibration Memory Bank combining official Pearson Edexcel 1HI0 marking/standardisation principles with senior examiner real-world timed-exam calibration. Feeds (1) automated GCSE/KS3 model-answer audit gates and (2) live AI Coach rubric diagnosis & feedback in functions/api/coach_feedback.js.",
+  "purpose": "Permanent Examiner Calibration Memory Bank combining official Pearson Edexcel 1HI0, AQA 8145, and OCR J198 marking/standardisation principles with senior examiner real-world timed-exam calibration. Feeds (1) automated GCSE/KS3 model-answer audit gates and (2) live AI Coach rubric diagnosis & feedback in functions/api/coach_feedback.js.",
   "confidentiality_note": "Contains strictly generic, abstracted exam-board methodology and word-count envelopes. Zero live exam paper text, candidate script quotes, or personal examiner details.",
   "standardisation_protocol": {
     "cadence": "Pause for a quick single-sample standardisation check whenever a new question stem, exam board (AQA 8145 / OCR J198), or Key Stage band (KS3 Y7-Y9) is introduced or drifts out of envelope.",
@@ -218,6 +218,436 @@
       ],
       "ai_coach_feedback_hooks": [
         "If a pupil evaluates both interpretations with good own knowledge but never mentions HOW each author conveys their view (tone, emphasis, or chosen details), praise their balanced analysis and coach them to add 1-2 short observations on each historian's emphasis or tone to unlock top Level 4."
+      ]
+    }
+  },
+  "aqa_stems": {
+    "aqa_interp_diff_4": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1A Q1 (4m)"],
+      "timed_exam_minutes": 5,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO4a, AO4b — content differences only)",
+      "word_budget": {
+        "top_tier": { "min": 50, "max": 70, "note": "1 tight paragraph contrasting the underlying clash of author views with one short quote/paraphrase from each." },
+        "mid_tier": { "min": 35, "max": 50 },
+        "low_tier": { "min": 20, "max": 35 }
+      },
+      "examiner_rules": [
+        "0 marks for provenance commentary on 1A Q1 — focus strictly on WHAT the interpretations say differently.",
+        "Do not summarise Interpretation A and B in isolation without drawing an explicit contrast."
+      ]
+    },
+    "aqa_interp_why_4": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1A Q2 (4m)"],
+      "timed_exam_minutes": 5,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO4a, AO4c — provenance reasons)",
+      "word_budget": {
+        "top_tier": { "min": 50, "max": 70, "note": "1 compact paragraph tying each author's specific role, date, audience, or purpose directly to their viewpoint." },
+        "mid_tier": { "min": 35, "max": 50 },
+        "low_tier": { "min": 20, "max": 35 }
+      },
+      "examiner_rules": [
+        "Focus 100% on WHY authors differ (background, time, place, purpose, audience + context), not repeating content differences from Q1.",
+        "Avoid generic 'biased' labels without linking specific origin to opinion."
+      ]
+    },
+    "aqa_interp_convincing_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1A Q3 (8m)"],
+      "timed_exam_minutes": 11,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO4a, AO4d — contextual testing only)",
+      "word_budget": {
+        "top_tier": { "min": 120, "max": 150, "note": "3 tight paragraphs: test Interpretation A, test Interpretation B, then analyse their relationship + sustained judgement." },
+        "mid_tier": { "min": 80, "max": 120 },
+        "low_tier": { "min": 40, "max": 70 }
+      },
+      "examiner_rules": [
+        "Provenance is NOT credited on 1A Q3 (June 2022 Examiner Report warns provenance impairs credit beyond Level 1).",
+        "Evaluating only one interpretation caps at Level 2 (4/8); either A or B can win full marks with substantiated contextual knowledge."
+      ]
+    },
+    "aqa_describe_4": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1A Q4 (4m)"],
+      "timed_exam_minutes": 5,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1a, AO1b)",
+      "word_budget": {
+        "top_tier": { "min": 60, "max": 80, "note": "2 short signposted mini-paragraphs identifying two distinct problems/features with concrete factual detail." },
+        "mid_tier": { "min": 40, "max": 60 },
+        "low_tier": { "min": 20, "max": 40 }
+      },
+      "examiner_rules": [
+        "Hard cap at Level 1 (max 2/4) if only one problem or feature is discussed."
+      ]
+    },
+    "aqa_in_what_ways_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1A Q5 (8m)"],
+      "timed_exam_minutes": 11,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:4, AO2:4)",
+      "word_budget": {
+        "top_tier": { "min": 130, "max": 170, "note": "2-3 focused paragraphs covering 2+ distinct impact areas plus complexity across sub-groups, time, or unintended consequences." },
+        "mid_tier": { "min": 90, "max": 130 },
+        "low_tier": { "min": 45, "max": 80 }
+      },
+      "examiner_rules": [
+        "Tests change and impact ('how lives were affected'); writing purely about causes scores 0 marks.",
+        "Covering only one change caps at Level 2 (max 4/8); respect stem date boundaries."
+      ]
+    },
+    "aqa_two_bullets_12": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1A Q6 (12m)"],
+      "timed_exam_minutes": 18,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:6, AO2:6 — 0 SPaG)",
+      "word_budget": {
+        "top_tier": { "min": 210, "max": 280, "note": "3 tightly linked paragraphs evaluating Bullet 1, Bullet 2 compared directly against Bullet 1, and their relationship + sustained yardstick judgement." },
+        "mid_tier": { "min": 140, "max": 210 },
+        "low_tier": { "min": 70, "max": 130 }
+      },
+      "examiner_rules": [
+        "0 SPaG marks on 1A Q6.",
+        "Covering only one printed bullet caps at Level 2; avoid formulaic summary conclusions (June 2025 1A Report p. 20) — analyse how the two bullets interacted."
+      ]
+    },
+    "aqa_source_know_4": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1B Q1 (4m)"],
+      "timed_exam_minutes": 5,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO3a — content and/or provenance + contextual knowledge)",
+      "word_budget": {
+        "top_tier": { "min": 50, "max": 70, "note": "1 crisp paragraph linking specific detail and/or provenance from Source A to exact contextual knowledge." },
+        "mid_tier": { "min": 35, "max": 50 },
+        "low_tier": { "min": 20, "max": 35 }
+      },
+      "examiner_rules": [
+        "Provenance IS explicitly credited alongside content ('content and/or provenance' in June 2025 8145/1B/B MS) when backed by contextual knowledge.",
+        "Pure surface description without contextual knowledge caps at Level 1 (max 2/4)."
+      ]
+    },
+    "aqa_utility_12": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1B Q2 (12m)"],
+      "timed_exam_minutes": 15,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO3a, AO3b)",
+      "word_budget": {
+        "top_tier": { "min": 160, "max": 200, "note": "3 structured paragraphs: Source B (Content+Context+Provenance), Source C (Content+Context+Provenance), and Pair Evaluation (L4 lock)." },
+        "mid_tier": { "min": 110, "max": 160 },
+        "low_tier": { "min": 50, "max": 100 }
+      },
+      "examiner_rules": [
+        "Level 4 requires BOTH content AND specific provenance/motive tied to contextual knowledge across Sources B and C, rewarding evaluating them as a pair.",
+        "Focus on positive utility (why even propaganda/biased speeches are valuable evidence of contemporary motives)."
+      ]
+    },
+    "aqa_account_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1B Q3 (8m)", "AQA 8145 Paper 2B Q3 (8m)"],
+      "timed_exam_minutes": 10,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:4, AO2:4 — analytical causal sequence)",
+      "word_budget": {
+        "top_tier": { "min": 120, "max": 150, "note": "2 chronologically linked analytical paragraphs showing how Stage 1 triggered Stage 2 and escalated the wider crisis/change." },
+        "mid_tier": { "min": 80, "max": 120 },
+        "low_tier": { "min": 40, "max": 75 }
+      },
+      "examiner_rules": [
+        "'Write an account' requires cause-and-consequence escalation across 2+ developed stages, NOT flat storytelling."
+      ]
+    },
+    "aqa_essay_16_spag": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 1B Q4 (16+4 SPaG)"],
+      "timed_exam_minutes": 25,
+      "spag_marks": 4,
+      "marking_mode": "Level of Response (AO1:8, AO2:8 + 4 SPaG)",
+      "word_budget": {
+        "top_tier": { "min": 300, "max": 380, "note": "4 paragraphs: Named factor + limits, Alternative factor 1, Alternative factor 2/bridge, Sustained Judgement linking causes." },
+        "mid_tier": { "min": 200, "max": 300 },
+        "low_tier": { "min": 90, "max": 180 }
+      },
+      "examiner_rules": [
+        "Carries +4 SPaG marks.",
+        "Level 4 requires analysing how causes overlapped or triggered each other to reach a sustained judgement."
+      ]
+    },
+    "aqa_utility_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2A Q1 (8m)"],
+      "timed_exam_minutes": 10,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO3a, AO3b)",
+      "word_budget": {
+        "top_tier": { "min": 100, "max": 140, "note": "2 paragraphs: Content + Context, then Provenance/purpose + balanced overall judgement." },
+        "mid_tier": { "min": 70, "max": 105 },
+        "low_tier": { "min": 35, "max": 65 }
+      },
+      "examiner_rules": [
+        "Level 4 requires BOTH content AND specific provenance linked to wider contextual knowledge (never dismiss cartoons as 'just funny')."
+      ]
+    },
+    "aqa_significance_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2A Q2 (8m)"],
+      "timed_exam_minutes": 10,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:2, AO2:6 — 75% analytical significance)",
+      "word_budget": {
+        "top_tier": { "min": 120, "max": 150, "note": "2 analytical paragraphs: short-term turning point at the time + long-term impact across other medical areas." },
+        "mid_tier": { "min": 80, "max": 120 },
+        "low_tier": { "min": 40, "max": 75 }
+      },
+      "examiner_rules": [
+        "Weighted AO1:2 / AO2:6 — avoid chronological biography; explain 2+ aspects of significance and how they linked over time."
+      ]
+    },
+    "aqa_compare_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2A Q3 (8m)"],
+      "timed_exam_minutes": 10,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:4, AO2:4)",
+      "word_budget": {
+        "top_tier": { "min": 120, "max": 150, "note": "2 clearly signposted paragraphs, each pairing X and Y directly on a shared theme + broader historical context." },
+        "mid_tier": { "min": 80, "max": 120 },
+        "low_tier": { "min": 40, "max": 75 }
+      },
+      "examiner_rules": [
+        "Hard cap at Level 2 (max 4/8) if only one similarity or difference is developed (June 2023 2A Report)."
+      ]
+    },
+    "aqa_factors_16_spag": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2A Q4 (16+4 SPaG)"],
+      "timed_exam_minutes": 25,
+      "spag_marks": 4,
+      "marking_mode": "Level of Response (AO1:8, AO2:8 + 4 SPaG)",
+      "word_budget": {
+        "top_tier": { "min": 300, "max": 380, "note": "3-4 paragraphs covering the named factor + 1-2 rival spec factors across >=2 of the 4 chronological eras, weaving interactions throughout." },
+        "mid_tier": { "min": 200, "max": 300 },
+        "low_tier": { "min": 90, "max": 180 }
+      },
+      "examiner_rules": [
+        "Carries +4 SPaG marks.",
+        "Two factors over two themes with examples from >=2 of the 4 specification parts (Medieval, Early Modern, 19th c., Modern) suffice for full Level 4 when factor links are woven throughout."
+      ]
+    },
+    "aqa_interpretation_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2B Q1 (8m)"],
+      "timed_exam_minutes": 10,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO4a, AO4d — contextual testing only)",
+      "word_budget": {
+        "top_tier": { "min": 100, "max": 140, "note": "2 paragraphs: two claims tested as convincing with exact context, then limits/exaggeration + overall verdict." },
+        "mid_tier": { "min": 70, "max": 105 },
+        "low_tier": { "min": 35, "max": 65 }
+      },
+      "examiner_rules": [
+        "0 marks for provenance on 2B Q1; testing only 1 aspect caps at Level 2 (4/8)."
+      ]
+    },
+    "aqa_importance_8": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2B Q2 (8m)"],
+      "timed_exam_minutes": 10,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:4, AO2:4 — consequences)",
+      "word_budget": {
+        "top_tier": { "min": 120, "max": 150, "note": "2 analytical paragraphs explaining 2+ concrete consequences + tie to broader context of the reign." },
+        "mid_tier": { "min": 80, "max": 120 },
+        "low_tier": { "min": 40, "max": 75 }
+      },
+      "examiner_rules": [
+        "Focus strictly on consequences ('what difference it made') rather than factual description; 1 consequence caps at Level 2 (4/8)."
+      ]
+    },
+    "aqa_historic_env_16": {
+      "status": "LOCKED",
+      "applies_to": ["AQA 8145 Paper 2B Q4 (16m, 0 SPaG)"],
+      "timed_exam_minutes": 24,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:8, AO2:8 — 0 SPaG)",
+      "word_budget": {
+        "top_tier": { "min": 290, "max": 370, "note": "4 paragraphs integrating specific Historic Environment site details (design, location, function, people, culture) into each factor + substantiated judgement." },
+        "mid_tier": { "min": 190, "max": 290 },
+        "low_tier": { "min": 90, "max": 180 }
+      },
+      "examiner_rules": [
+        "0 SPaG marks on 2B Q4.",
+        "Sparse site-specific knowledge caps at Level 1; conclusion judgement must grow directly out of preceding site-integrated points."
+      ]
+    }
+  },
+  "ocr_stems": {
+    "ocr_discrete_4": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Paper 1/2 Sec A Period Study Q1(a)-(c) (4m)"],
+      "timed_exam_minutes": 4,
+      "spag_marks": 0,
+      "marking_mode": "Point-marked (AO1:4 — 1 mark per valid fact)",
+      "word_budget": {
+        "top_tier": { "min": 20, "max": 45, "note": "Crisp, verified factual lines across sub-questions (1+1+2 or 1+2+1) with zero extra guessed details." },
+        "mid_tier": { "min": 15, "max": 25 },
+        "low_tier": { "min": 5, "max": 15 }
+      },
+      "examiner_rules": [
+        "Recognisable phonetic spellings accepted (Bisitun/Behistun, Smerdis/Gaumata/Bardiya).",
+        "Contradictory Response trap: adding a guessed wrong detail cancels an otherwise correct mark (e.g. naming Athos Canal for Darius)."
+      ]
+    },
+    "ocr_outline_6": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Paper 1/2 Sec A Period Study Q2 (6m)"],
+      "timed_exam_minutes": 7,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:6 — L1 1-2, L2 3-4, L3 5-6)",
+      "word_budget": {
+        "top_tier": { "min": 90, "max": 120, "note": "Continuous prose covering three developed, relevant features with concrete supporting detail tied directly to the prompt focus." },
+        "mid_tier": { "min": 60, "max": 85 },
+        "low_tier": { "min": 25, "max": 55 }
+      },
+      "examiner_rules": [
+        "Must be continuous prose — bullet-point lists cap below Level 3.",
+        "Three clear, developed features tied directly to the prompt focus secure 6/6 (Summer 2025 J198/01 Exemplar 1); zero AO3 reliability."
+      ]
+    },
+    "ocr_passage_10": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Paper 1/2 Sec A Period Study Q3 (10m)"],
+      "timed_exam_minutes": 12,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:5, AO3:5 Limb 1 only)",
+      "word_budget": {
+        "top_tier": { "min": 150, "max": 190, "note": "3 tight integrated paragraphs pulling short quotes from start, middle, and end of Passage A directly expanded with exact AO1 knowledge." },
+        "mid_tier": { "min": 100, "max": 140 },
+        "low_tier": { "min": 50, "max": 90 }
+      },
+      "examiner_rules": [
+        "No requirement to evaluate Passage A reliability or provenance — 5 AO1 + 5 AO3 Limb 1 only.",
+        "Never split into separate 'source paragraph' vs 'knowledge paragraph'; weave Passage A quotes and AO1 inside every paragraph."
+      ]
+    },
+    "ocr_passage_15": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Paper 1/2 Sec A Period Study Q4 (15m)"],
+      "timed_exam_minutes": 17,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:5, AO2:5, AO3:5 Limb 1 only)",
+      "word_budget": {
+        "top_tier": { "min": 220, "max": 280, "note": "3 thematic analytical paragraphs integrating start/middle/end Passage A details + exact AO1 + explicit AO2 mini-judgements on second-order concept + 2-3 sentence verdict." },
+        "mid_tier": { "min": 150, "max": 210 },
+        "low_tier": { "min": 80, "max": 140 }
+      },
+      "examiner_rules": [
+        "CRITICAL FIREWALL: Period Study Q4 is NOT a reliability/usefulness question — assesses second-order concepts (similarity/difference, change/continuity, causation).",
+        "Candidates may reuse Passage A details from Q3 without penalty (Summer 2025 J198/01); avoid king caricatures."
+      ]
+    },
+    "ocr_period_essay_20": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Paper 1/2 Sec A Period Study Q5* (20m + 5 SPaG)"],
+      "timed_exam_minutes": 26,
+      "spag_marks": 5,
+      "marking_mode": "Level of Response (AO1:10, AO2:10, AO3:0 + 5 SPaG)",
+      "word_budget": {
+        "top_tier": { "min": 320, "max": 420, "note": "2-3 sentence intro defining judgement criteria + 3 thematic two-sided paragraphs weighing kings/eras + 3-4 sentence substantiated conclusion." },
+        "mid_tier": { "min": 220, "max": 310 },
+        "low_tier": { "min": 100, "max": 200 }
+      },
+      "examiner_rules": [
+        "ONLY OCR J198 question carrying +5 SPaG marks (drill Herodotus, Cambyses, Xerxes, Egypt, Ahuramazda, Tarquinius Superbus, Decemvirate, plebeians).",
+        "Comparing deeply against 1-2 other rulers reaches Level 5; avoid chronological narration."
+      ]
+    },
+    "ocr_discrete_5": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Depth Study Q6/11/16 (5m)"],
+      "timed_exam_minutes": 5,
+      "spag_marks": 0,
+      "marking_mode": "Point-marked (AO1:5 across short sub-questions)",
+      "word_budget": {
+        "top_tier": { "min": 25, "max": 55, "note": "One crisp, verified historical fact per available mark across 1-3m sub-questions; stop without speculating." },
+        "mid_tier": { "min": 20, "max": 35 },
+        "low_tier": { "min": 10, "max": 20 }
+      },
+      "examiner_rules": [
+        "Contradictory Response trap: adding an inaccurate guessed detail (e.g. wrong manner of death) cancels an earned mark.",
+        "0 SPaG marks."
+      ]
+    },
+    "ocr_source_learn_5": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Depth Study Q7/12/17 (5m)"],
+      "timed_exam_minutes": 7,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO3:5 Limb 1 only — AO1:0, AO2:0)",
+      "word_budget": {
+        "top_tier": { "min": 75, "max": 100, "note": "1 focused paragraph with 2-3 explicit inference chains drawn from multiple parts of the written or visual source." },
+        "mid_tier": { "min": 50, "max": 70 },
+        "low_tier": { "min": 25, "max": 45 }
+      },
+      "examiner_rules": [
+        "Pure AO3 Limb 1 from stimulus only — avoid literal image description or paraphrasing without historical inference.",
+        "Do not spend time evaluating reliability here (tested on Q8/13/18)."
+      ]
+    },
+    "ocr_source_accuracy_5": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Depth Study Q8/13/18 (5m)"],
+      "timed_exam_minutes": 7,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO3:5 Limb 2 only — contextual reliability/accuracy)",
+      "word_budget": {
+        "top_tier": { "min": 85, "max": 115, "note": "Two short balanced mini-paragraphs weighing strengths and limitations via medium/genre/date/purpose + cross-checking prescribed sources + 1-sentence verdict." },
+        "mid_tier": { "min": 55, "max": 80 },
+        "low_tier": { "min": 25, "max": 50 }
+      },
+      "examiner_rules": [
+        "Ban generic clichés ('Augustan propaganda', 'later Roman bias', 'all Romans xenophobic'); distinguish literary vs archaeological sources.",
+        "Alexander Sarcophagus was NOT Alexander's tomb — made near his lifetime for an unknown patron."
+      ]
+    },
+    "ocr_depth_explain_10": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Depth Study Q9/14/19 (10m)"],
+      "timed_exam_minutes": 11,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (AO1:5, AO2:5, AO3:0)",
+      "word_budget": {
+        "top_tier": { "min": 150, "max": 190, "note": "3 tight analytical paragraphs directly tied to prompt wording, each explaining exact AO1 details and explicit impact/comparison." },
+        "mid_tier": { "min": 100, "max": 140 },
+        "low_tier": { "min": 50, "max": 90 }
+      },
+      "examiner_rules": [
+        "0 marks for AO3 source reliability on Q9/14/19; 3 developed areas linked to prompt wording earn full Level 5 (Summer 2025 J198/01 Exemplar 3).",
+        "Stop strictly at 11 minutes so the 20-mark essay receives its full 24 minutes."
+      ]
+    },
+    "ocr_depth_essay_20": {
+      "status": "LOCKED",
+      "applies_to": ["OCR J198 Depth Study Q10/15/20* (20m, 0 SPaG)"],
+      "timed_exam_minutes": 24,
+      "spag_marks": 0,
+      "marking_mode": "Level of Response (1:1:2 locked ratio — AO1:5, AO2:5, AO3:10, 0 SPaG)",
+      "word_budget": {
+        "top_tier": { "min": 300, "max": 400, "note": "2-3 sentence intro + 3 balanced thematic paragraphs weaving AO1 + AO2 + contextual evaluation comparing >=2 prescribed ancient sources from memory in every paragraph + 3-4 sentence conclusion." },
+        "mid_tier": { "min": 200, "max": 290 },
+        "low_tier": { "min": 100, "max": 190 }
+      },
+      "examiner_rules": [
+        "0 SPaG marks on Depth Study Q10/15/20*.",
+        "Half of the marks (10/20) are AO3: omitting contextual source comparison/evaluation caps scripts in Level 2/3.",
+        "Ban 'Augustan propaganda' / 'all Romans xenophobic', Alexander battle mix-ups, and feature-film myths; tie Octavian's commemoration of Actium / source genres directly to argument."
       ]
     }
   }

@@ -12,11 +12,13 @@
  */
 
 import {
+  detectAqaStem,
   detectEdexcelStem,
+  detectOcrStem,
   getCoachCalibrationGuidance,
 } from './examiner_calibration_bank.js';
 
-export { detectEdexcelStem, getCoachCalibrationGuidance };
+export { detectAqaStem, detectEdexcelStem, detectOcrStem, getCoachCalibrationGuidance };
 
 const DECISIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/decisions';
 const INTERACTIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1/interactions';
@@ -250,6 +252,10 @@ export function buildDecisionQuestions(payload) {
   };
 
   const isUtility = /\buseful\b/i.test(payload.questionText || '');
+  const ocrStem = detectOcrStem(payload);
+  const needsProvenanceCheck =
+    (isUtility && ocrStem !== 'ocr_passage_10' && ocrStem !== 'ocr_passage_15') ||
+    ocrStem === 'ocr_source_accuracy_5';
 
   if (payload.questionType === 'gcse_exam' && payload.isSourceOrInterp) {
     questions.uses_source_detail = {
@@ -259,7 +265,7 @@ export function buildDecisionQuestions(payload) {
     };
   }
 
-  if (payload.questionType === 'gcse_exam' && isUtility) {
+  if (payload.questionType === 'gcse_exam' && needsProvenanceCheck) {
     questions.evaluates_provenance = {
       type: 'noul',
       instructions:
@@ -409,7 +415,10 @@ function describeCoachingMove(move, payload) {
     case 'add_causal_link':
       return 'Praise their historical fact, then nudge them to add ONE short "because" or "this meant that" sentence explaining why or how it mattered.';
     case 'add_second_point':
-      if (/\buseful\b/i.test(payload.questionText || '')) {
+      if (/\buseful\b/i.test(payload.questionText || '') && !detectOcrStem(payload)) {
+        if (payload.questionType === 'gcse_exam' && payload.marks === 12) {
+          return 'Celebrate that they hit the Sweet Spot on this source (combining source details, own knowledge, and provenance)! Then invite them to evaluate the other source in the same way and briefly show how both sources fit together as a pair.';
+        }
         return 'Celebrate that they hit the Sweet Spot on this source (combining source details, own knowledge, and provenance)! Then invite them to move on to their second paragraph and repeat that exact same pattern on the other source (without writing it for them or asking for a comparison/conclusion).';
       }
       if (payload.questionType === 'gcse_exam' && payload.marks === 12) {

@@ -15,7 +15,9 @@ import {
   sanitizeCoachResponse,
   buildHydrogenInput,
   buildHydrogenSystemInstruction,
+  detectAqaStem,
   detectEdexcelStem,
+  detectOcrStem,
   getCoachCalibrationGuidance,
   handleCoachFeedbackRequest,
 } from '../functions/api/coach_feedback.js';
@@ -605,6 +607,143 @@ await runTest('Examiner calibration bank detects all 12 Edexcel stems, injects g
 
   // Ensure system instruction enforces Zero AI Sheen rule
   assert.match(buildHydrogenSystemInstruction(p12), /ZERO AI SHEEN/i);
+});
+
+await runTest('AQA 8145 calibration bank detects core AQA stems, injects guidance, and contains zero banned patterns', () => {
+  const aqaCases = [
+    [{ marks: 4, questionText: 'How does Interpretation B differ from Interpretation A about why Imperial Germany collapsed in 1918?' }, 'aqa_interp_diff_4'],
+    [{ marks: 4, questionText: 'Why might the authors of Interpretations A and B have a different interpretation about the boom?' }, 'aqa_interp_why_4'],
+    [{ marks: 8, questionText: 'Which interpretation gives the more convincing opinion about the lives of American women in the 1920s?' }, 'aqa_interp_convincing_8'],
+    [{ marks: 4, questionText: 'Describe two problems faced by American farmers during the 1920s.' }, 'aqa_describe_4'],
+    [{ marks: 8, questionText: 'In what ways were the lives of people in Germany affected by rapid industrialisation?' }, 'aqa_in_what_ways_8'],
+    [{ marks: 12, questionText: 'Which of the following was the more important reason for the 1920s economic boom: mass production or credit?' }, 'aqa_two_bullets_12'],
+    [{ marks: 4, questionText: 'Source A shows cooperation between the Big Three in 1945. How do you know?' }, 'aqa_source_know_4'],
+    [{ marks: 12, questionText: 'How useful are Sources B and C to a historian studying reactions to the Treaty of Versailles?' }, 'aqa_utility_12'],
+    [{ marks: 8, questionText: 'Write an account of how the Yalta and Potsdam Conferences led to a breakdown in superpower trust.' }, 'aqa_account_8'],
+    [{ marks: 16, questionLabel: 'aqa_cold_war', questionText: 'The main reason superpower trust broke down was the atomic bomb. How far do you agree?' }, 'aqa_essay_16_spag'],
+    [{ marks: 8, questionText: 'How useful is Source B to a historian studying medieval medical treatments?' }, 'aqa_utility_8'],
+    [{ marks: 8, questionText: 'Explain the significance of Hippocrates and Galen in the development of medicine.' }, 'aqa_significance_8'],
+    [{ marks: 8, questionText: 'Compare public health in medieval monasteries and medieval towns. In what ways were they similar?' }, 'aqa_compare_8'],
+    [{ marks: 16, questionText: 'Has religion been the main factor in the development of medicine in Britain since c1000?' }, 'aqa_factors_16_spag'],
+    [{ marks: 8, questionText: 'How convincing is Interpretation A about Queen Elizabeth I control over her court?' }, 'aqa_interpretation_8'],
+    [{ marks: 8, questionText: 'Explain what was important about patronage and royal progresses in Elizabethan England.' }, 'aqa_importance_8'],
+    [{ marks: 16, questionText: 'Historic Environment: How far does a study of Hardwick Hall support this statement?' }, 'aqa_historic_env_16'],
+  ];
+
+  for (const [opts, expectedStem] of aqaCases) {
+    const p = normalizeCoachPayload({
+      keyStage: 'GCSE',
+      questionType: 'gcse_exam',
+      pupilAnswer: 'Sample pupil draft text for AQA testing.',
+      ...opts,
+    });
+    assert.equal(detectAqaStem(p), expectedStem, `Expected ${expectedStem} for ${opts.questionText}`);
+  }
+
+  // Verify Hydrogen input injects AQA guidance cleanly
+  const pAqa12 = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 12,
+    isSourceOrInterp: true,
+    questionText: 'How useful are Sources B and C to a historian studying the Treaty of Versailles?',
+    pupilAnswer: 'Source B is useful because it shows German anger in 1919.',
+  });
+  const hAqa12 = buildHydrogenInput(pAqa12, 'add_second_point');
+  assert.match(hAqa12, /EXAMINER_CALIBRATION_GUIDANCE \(stem: aqa_utility_12\):/);
+
+  // Verify zero banned pupil patterns across all 17 AQA stems
+  const bannedPatterns = [
+    /\b\d{1,2}\s*\/\s*\d{1,2}\s*(?:marks?)?\b/i,
+    /\blevel\s*[1-4]\b/i,
+    /\bgrade\s*[1-9]\b/i,
+    /\b(?:failed|failure|wrong|incorrect|weak|poor|terrible|awful|badly|rubbish)\b/i,
+    /\bhinge(?:\s+question)?\b/i,
+  ];
+  for (const [stemKey, entry] of Object.entries(EXAMINER_CALIBRATION_BANK.aqaStems)) {
+    for (const rx of bannedPatterns) {
+      assert.equal(rx.test(entry.coachingNotes), false, `Banned pattern ${rx} found in ${stemKey}`);
+    }
+  }
+});
+
+await runTest('OCR J198 calibration bank detects all 10 OCR stems, enforces Period Q4 vs Depth AO3 firewall, and contains zero banned patterns', () => {
+  const ocrCases = [
+    [{ marks: 4, questionLabel: 'ocr_persian_empire', questionText: 'Name the Persian king who conquered Egypt in 525 BC.' }, 'ocr_discrete_4'],
+    [{ marks: 6, questionLabel: 'ocr_persian_empire', questionText: 'Outline how Darius organised the Persian Empire using satrapies.' }, 'ocr_outline_6'],
+    [{ marks: 10, questionLabel: 'ocr_persian_empire', isSourceOrInterp: true, questionText: 'Using details from Passage A and your own knowledge, what can we learn about Cyrus?' }, 'ocr_passage_10'],
+    [{ marks: 15, questionLabel: 'ocr_foundations_of_rome', isSourceOrInterp: true, questionText: 'Using details from Passage A and your own knowledge, explain why Roman foundation myths are useful and significant.' }, 'ocr_passage_15'],
+    [{ marks: 20, questionLabel: 'ocr_persian_empire', questionText: '"Xerxes was a far less successful ruler than Darius." How far do you agree?' }, 'ocr_period_essay_20'],
+    [{ marks: 5, questionLabel: 'ocr_alexander', questionText: 'Name two battles fought between Alexander and Darius III.' }, 'ocr_discrete_5'],
+    [{ marks: 5, questionLabel: 'ocr_alexander', isSourceOrInterp: true, questionText: 'What can we learn from Passage A about Alexander and his troops?' }, 'ocr_source_learn_5'],
+    [{ marks: 5, questionLabel: 'ocr_cleopatra', isSourceOrInterp: true, questionText: 'How accurate is Passage A in portraying Cleopatra at the Battle of Actium?' }, 'ocr_source_accuracy_5'],
+    [{ marks: 10, questionLabel: 'ocr_cleopatra', questionText: 'Explain why Cleopatra faced serious challenges at the start of her reign.' }, 'ocr_depth_explain_10'],
+    [{ marks: 20, questionLabel: 'ocr_alexander', questionText: '"Olympias had a far greater influence than Philip II on Alexander." How far do you agree?' }, 'ocr_depth_essay_20'],
+  ];
+
+  for (const [opts, expectedStem] of ocrCases) {
+    const p = normalizeCoachPayload({
+      keyStage: 'GCSE',
+      questionType: 'gcse_exam',
+      pupilAnswer: 'Sample pupil draft text for OCR testing.',
+      ...opts,
+    });
+    assert.equal(detectOcrStem(p), expectedStem, `Expected ${expectedStem} for ${opts.questionText}`);
+  }
+
+  // Firewall: Period Q4 must inject ocr_passage_15 WITHOUT asking for provenance/reliability, and NOT trigger evaluates_provenance
+  const pOcrQ4 = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 15,
+    isSourceOrInterp: true,
+    questionLabel: 'ocr_foundations_of_rome',
+    questionText: 'Using details from Passage A and your own knowledge, explain why Roman myths are still useful for historians.',
+    pupilAnswer: 'Passage A shows that Romans valued bravery.',
+  });
+  const qOcrQ4 = buildDecisionQuestions(pOcrQ4);
+  assert.equal(qOcrQ4.evaluates_provenance, undefined);
+  const hOcrQ4 = buildHydrogenInput(pOcrQ4, 'add_second_point');
+  assert.match(hOcrQ4, /EXAMINER_CALIBRATION_GUIDANCE \(stem: ocr_passage_15\):/);
+  assert.match(hOcrQ4, /Never ask to evaluate source reliability/);
+
+  // Depth Q8/13/18 (ocr_source_accuracy_5) MUST enable evaluates_provenance
+  const pOcrAcc = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 5,
+    isSourceOrInterp: true,
+    questionLabel: 'ocr_cleopatra',
+    questionText: 'How accurate is Passage A about Cleopatra at Actium?',
+    pupilAnswer: 'Virgil wrote epic poetry to praise Octavian after Actium.',
+  });
+  const qOcrAcc = buildDecisionQuestions(pOcrAcc);
+  assert.ok(qOcrAcc.evaluates_provenance);
+
+  // Depth essay Q10/15/20* injects ocr_depth_essay_20 guidance
+  const pOcr20 = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 20,
+    questionLabel: 'ocr_alexander',
+    questionText: '"Olympias shaped Alexander more than Philip II." How far do you agree?',
+    pupilAnswer: 'Plutarch describes how Olympias inspired Alexander with Achilles stories.',
+  });
+  assert.match(buildHydrogenInput(pOcr20, 'add_second_point'), /EXAMINER_CALIBRATION_GUIDANCE \(stem: ocr_depth_essay_20\):/);
+
+  // Zero banned patterns (including Level 1-5) across all 10 OCR stems
+  const bannedPatterns = [
+    /\b\d{1,2}\s*\/\s*\d{1,2}\s*(?:marks?)?\b/i,
+    /\blevel\s*[1-5]\b/i,
+    /\bgrade\s*[1-9]\b/i,
+    /\b(?:failed|failure|wrong|incorrect|weak|poor|terrible|awful|badly|rubbish)\b/i,
+    /\bhinge(?:\s+question)?\b/i,
+  ];
+  for (const [stemKey, entry] of Object.entries(EXAMINER_CALIBRATION_BANK.ocrStems)) {
+    for (const rx of bannedPatterns) {
+      assert.equal(rx.test(entry.coachingNotes), false, `Banned pattern ${rx} found in ${stemKey}`);
+    }
+  }
 });
 
 // Optional live smoke test

@@ -761,19 +761,19 @@ const AQA_RULES = {
   aqa_source_know_4: {
     capScore: 2,
     cappedLine:
-      'Capped at 2/4 (Level 1): described Source A on the surface without linking a specific detail directly to own knowledge (provenance earns 0 marks on Q1).',
+      'Capped at 2/4 (Level 1): described Source A on the surface without linking specific content and/or provenance to own contextual knowledge.',
     watchLine:
-      'Surface description without own knowledge caps you at 2/4 (Level 1) — provenance earns 0 marks on Q1.',
+      'Surface description without contextual knowledge caps you at 2/4 (Level 1) — link specific content and/or provenance to own knowledge for 3–4/4.',
     drillOptions: [
       {
         id: 'cap_aqa_1b_q1',
         label:
-          'Described what Source A shows without linking a specific detail to own contextual knowledge (author provenance earns 0 marks on Q1)',
+          'Described what Source A shows on the surface without linking specific content and/or provenance to own contextual knowledge (caps at 2/4)',
         isCorrect: true,
       },
       {
-        id: 'trap_aqa_1b_q1_prov',
-        label: 'Forgot to evaluate the cartoonist’s bias, audience, and reliability',
+        id: 'trap_aqa_1b_q1_conc',
+        label: 'Forgot to write a separate conclusion judging which side was right overall',
         isCorrect: false,
       },
       {
@@ -783,7 +783,7 @@ const AQA_RULES = {
       },
     ],
     drillVerdict:
-      'Capped at 2/4 (Level 1): AQA 1B Q1 awards 0 marks for author provenance. Pair one specific visual or written detail from Source A directly with accurate own knowledge explaining how you know.',
+      'Capped at 2/4 (Level 1): AQA 1B Q1 explicitly rewards content and/or provenance supported by accurate contextual knowledge. Avoid surface description — explain how a concrete detail or origin proves the stance.',
   },
 
   aqa_utility_12: {
@@ -1204,12 +1204,12 @@ const OCR_PERIOD_RULES = {
     cappedLine:
       'Capped at 7/15 (Level 2): repeated Passage A descriptively without using own knowledge to analyse the second-order concept.',
     watchLine:
-      'Repeating Passage A descriptively caps you at 7/15 (Level 2); combine passage details + provenance + wider knowledge in a balanced judgement for 12–15/15.',
+      'Repeating Passage A descriptively caps you at 7/15 (Level 2); weave start/middle/end Passage A details with exact own knowledge and explicit mini-judgements on the second-order concept (no reliability needed).',
     drillOptions: [
       {
         id: 'cap_ocr_p_q4',
         label:
-          'Repeated Passage A descriptively without combining source evaluation and wider knowledge to answer the concept question (caps at 7/15)',
+          'Repeated Passage A descriptively or omitted own knowledge/explicit second-order judgement instead of combining Passage A + AO1 + AO2 analysis (caps at 7/15)',
         isCorrect: true,
       },
       {
@@ -1224,7 +1224,7 @@ const OCR_PERIOD_RULES = {
       },
     ],
     drillVerdict:
-      'Capped at 7/15 (Level 2): Q4 balances 5 AO1 + 5 AO2 + 5 AO3 — evaluate Passage A’s usefulness/reliability alongside precise own knowledge to reach a clear judgement.',
+      'Capped at 7/15 (Level 2): Q4 balances 5 AO1 + 5 AO2 + 5 AO3 (Limb 1 only — extracting details from Passage A). There is no requirement to analyse source reliability; combine start/middle/end Passage A examples with wider knowledge and explicit judgements on the second-order concept.',
     fallbackScript:
       'Passage A explains that these events happened and shows one side of the story, which was important for how people reacted at the time.',
     fallbackBadge: 'Level 2 Descriptive · 6 / 15 Marks',
@@ -1255,7 +1255,7 @@ const OCR_PERIOD_RULES = {
       },
     ],
     drillVerdict:
-      'Capped at 10/20 (Level 2): OCR Period Study Q5* carries 8 AO1 + 12 AO2 + 5 SPaG — weigh both sides across multiple rulers/eras (minimum two eras on Foundations of Rome) with a sustained judgement.',
+      'Capped at 10/20 (Level 2): OCR Period Study Q5* carries 10 AO1 + 10 AO2 + 5 SPaG — weigh both sides across multiple rulers/eras (minimum two eras on Foundations of Rome) with a sustained judgement.',
     fallbackScript:
       'Overall, the early rulers made big changes that helped Rome/Persia grow stronger, and there were many famous battles and reforms during this period.',
     fallbackBadge: 'Level 2 One-Sided · 8 / 20 Marks',

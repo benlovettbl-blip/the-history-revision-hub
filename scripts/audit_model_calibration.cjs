@@ -39,6 +39,23 @@ const EDEXCEL_UNITS = [
   ...PAPER3_UNITS,
 ];
 
+const AQA_UNITS = [
+  'aqa_germany',
+  'aqa_america_opportunity',
+  'aqa_conflict_interwar',
+  'aqa_cold_war',
+  'aqa_health_people',
+  'aqa_elizabethan_england',
+  'aqa_norman_england',
+];
+
+const OCR_UNITS = [
+  'ocr_persian_empire',
+  'ocr_foundations_of_rome',
+  'ocr_alexander',
+  'ocr_cleopatra',
+];
+
 const AI_SHEEN_PATTERNS = [
   { label: 'etiology', rx: /\betiology\b/i },
   { label: 'manifestations', rx: /\bmanifestations?\b/i },
@@ -90,14 +107,95 @@ function splitParagraphs(str) {
 function parseMarks(q, ep) {
   if (typeof q.marks === 'number' && Number.isFinite(q.marks)) return q.marks;
   const raw = String(q.marks || q.tariff || ep?.tariff || q.type || '');
-  const m = raw.match(/\b(2|4|6|8|12|16)\b/);
+  const m = raw.match(/\b(2|4|5|6|8|10|12|15|16|20)\b/);
   return m ? Number(m[1]) : 0;
 }
 
-function detectStem(q, ep) {
+function detectStem(q, ep, unitId = '') {
   const marks = parseMarks(q, ep);
   const text = String(q.question || q.prompt || '');
-  const qType = String(q.type || '').toLowerCase();
+  const qType = String(q.type || q.question_type || '').toLowerCase();
+
+  if (String(unitId).startsWith('ocr_')) {
+    const ocrKnown = new Set([
+      'ocr_discrete_4',
+      'ocr_outline_6',
+      'ocr_passage_10',
+      'ocr_passage_15',
+      'ocr_period_essay_20',
+      'ocr_discrete_5',
+      'ocr_source_learn_5',
+      'ocr_source_accuracy_5',
+      'ocr_depth_explain_10',
+      'ocr_depth_essay_20',
+    ]);
+    if (ocrKnown.has(qType)) return qType;
+    if (marks === 4) return 'ocr_discrete_4';
+    if (marks === 6) return 'ocr_outline_6';
+    if (marks === 15) return 'ocr_passage_15';
+    if (marks === 5) {
+      if (/how\s+(?:accurate|reliable|useful)/i.test(text)) return 'ocr_source_accuracy_5';
+      if (/what\s+can\s+(?:we|you|historians?)\s+learn/i.test(text)) return 'ocr_source_learn_5';
+      return 'ocr_discrete_5';
+    }
+    if (marks === 10) {
+      if (/passage\s+a/i.test(text) || /what\s+can\s+we\s+learn/i.test(text)) return 'ocr_passage_10';
+      return 'ocr_depth_explain_10';
+    }
+    if (marks === 20) {
+      return unitId === 'ocr_alexander' || unitId === 'ocr_cleopatra' ? 'ocr_depth_essay_20' : 'ocr_period_essay_20';
+    }
+    return null;
+  }
+
+  if (String(unitId).startsWith('aqa_')) {
+    const aqaKnown = new Set([
+      'aqa_interp_diff_4',
+      'aqa_interp_why_4',
+      'aqa_interp_convincing_8',
+      'aqa_describe_4',
+      'aqa_in_what_ways_8',
+      'aqa_two_bullets_12',
+      'aqa_source_know_4',
+      'aqa_utility_12',
+      'aqa_account_8',
+      'aqa_essay_16_spag',
+      'aqa_utility_8',
+      'aqa_significance_8',
+      'aqa_compare_8',
+      'aqa_factors_16_spag',
+      'aqa_interpretation_8',
+      'aqa_importance_8',
+      'aqa_historic_env_16',
+    ]);
+    if (aqaKnown.has(qType)) return qType;
+    if (marks === 4) {
+      if (/differ/i.test(text)) return 'aqa_interp_diff_4';
+      if (/why\s+might/i.test(text)) return 'aqa_interp_why_4';
+      if (/how\s+do\s+you\s+know/i.test(text)) return 'aqa_source_know_4';
+      return 'aqa_describe_4';
+    }
+    if (marks === 8) {
+      if (/more\s+convincing/i.test(text)) return 'aqa_interp_convincing_8';
+      if (/how\s+convincing/i.test(text)) return 'aqa_interpretation_8';
+      if (/in\s+what\s+ways\s+were\s+the\s+lives/i.test(text)) return 'aqa_in_what_ways_8';
+      if (/write\s+an\s+account/i.test(text)) return 'aqa_account_8';
+      if (/\buseful\b/i.test(text)) return 'aqa_utility_8';
+      if (/significance/i.test(text)) return 'aqa_significance_8';
+      if (/compare|similar|different/i.test(text)) return 'aqa_compare_8';
+      if (/important\s+about/i.test(text)) return 'aqa_importance_8';
+    }
+    if (marks === 12) {
+      return /\buseful\b/i.test(text) ? 'aqa_utility_12' : 'aqa_two_bullets_12';
+    }
+    if (marks >= 16) {
+      if (/historic\s+environment|study\s+of/i.test(text)) return 'aqa_historic_env_16';
+      if (/main\s+factor/i.test(text)) return 'aqa_factors_16_spag';
+      return 'aqa_essay_16_spag';
+    }
+    return null;
+  }
+
   const isInterp = /\binterpretation/i.test(text) || qType.includes('interp');
 
   if ((marks === 2 || marks === 4 || marks === 6) && (/\bfeatures?\b/i.test(text) || qType.includes('feature'))) {
@@ -148,6 +246,8 @@ function parseArgs(argv) {
   }
   let units = PAPER1_UNITS;
   if (positional.length > 0) units = positional;
+  else if (flags.has('--ocr')) units = OCR_UNITS;
+  else if (flags.has('--aqa')) units = AQA_UNITS;
   else if (flags.has('--edexcel')) units = EDEXCEL_UNITS;
   else if (flags.has('--paper3')) units = PAPER3_UNITS;
   else if (flags.has('--paper2')) units = PAPER2_UNITS;
@@ -200,19 +300,22 @@ function main() {
           totalQ++;
           grandTotal++;
 
-          const stem = detectStem(q, ep);
+          const stem = detectStem(q, ep, unitId);
           const marks = parseMarks(q, ep);
           const qRef = `${lesson.id} Q${qIdx + 1}`;
           const issues = [];
+          const spec =
+            (memoryBank.stems && memoryBank.stems[stem]) ||
+            (memoryBank.aqa_stems && memoryBank.aqa_stems[stem]) ||
+            (memoryBank.ocr_stems && memoryBank.ocr_stems[stem]);
 
-          if (!stem || !memoryBank.stems[stem]) {
+          if (!stem || !spec) {
             unclassified++;
             issues.push(`unclassified_stem(marks=${marks})`);
             sampleIssues.push({ qRef, stem: stem || 'unknown', issues });
             continue;
           }
 
-          const spec = memoryBank.stems[stem];
           const budget = spec.word_budget || {};
           const ordered = getOrderedTiers(q.model_tiers);
 
@@ -244,26 +347,30 @@ function main() {
             issues.push('scholar_tier');
           }
 
-          if (ordered.length > 0) {
-            const lowTier = ordered[0];
-            const topTier = ordered[ordered.length - 1];
+          const rootModelText = String(q.model || q.model_answer || '');
+          const hasRootFallback = ordered.length === 0 && countWords(rootModelText) > 0;
+
+          if (ordered.length > 0 || hasRootFallback) {
+            const lowTier = ordered.length > 0 ? ordered[0] : null;
+            const topTier = ordered.length > 0 ? ordered[ordered.length - 1] : null;
             const midTier = ordered.length >= 3 ? ordered[Math.floor(ordered.length / 2)] : null;
 
-            const topText = topTier.val?.text || '';
-            const midText = midTier ? midTier.val?.text || '' : '';
-            const lowText = lowTier.val?.text || '';
+            const extractTierText = (t) => (typeof t?.val === 'string' ? t.val : t?.val?.text || '');
+            const topText = ordered.length > 0 ? extractTierText(topTier) : rootModelText;
+            const midText = midTier ? extractTierText(midTier) : '';
+            const lowText = lowTier ? extractTierText(lowTier) : '';
 
             const topW = countWords(topText);
             const midW = midTier ? countWords(midText) : null;
-            const lowW = countWords(lowText);
-            const rootW = countWords(q.model || q.model_answer || '');
+            const lowW = lowTier ? countWords(lowText) : null;
+            const rootW = countWords(rootModelText);
 
             bucket.topWc.push(topW);
             if (midW !== null) bucket.midWc.push(midW);
-            bucket.lowWc.push(lowW);
+            if (lowW !== null) bucket.lowWc.push(lowW);
 
-            // Top/root model parity check
-            if (rootW === 0 || Math.abs(rootW - topW) > 5) {
+            // Top/root model parity check (when tiers exist)
+            if (ordered.length > 0 && (rootW === 0 || Math.abs(rootW - topW) > 5)) {
               tierOrParityFails++;
               issues.push(`model_parity(root=${rootW}w vs top=${topW}w)`);
             }
@@ -290,7 +397,7 @@ function main() {
               midEnv = { min: 50, max: 90 };
               lowEnv = { min: 28, max: 50 };
             }
-            bucket.targetTop = `${topEnv.min}-${topEnv.max}w`;
+            if (topEnv) bucket.targetTop = `${topEnv.min}-${topEnv.max}w`;
             if (midEnv) bucket.targetMid = `${midEnv.min}-${midEnv.max}w`;
 
             if (topEnv && (topW < topEnv.min || topW > topEnv.max)) {
@@ -303,7 +410,7 @@ function main() {
                 issues.push(`mid_wc(${midW}w vs ${midEnv.min}-${midEnv.max}w)`);
               }
             }
-            if (ordered.length >= 2 && lowEnv) {
+            if (ordered.length >= 2 && lowW !== null && lowEnv) {
               if (lowW < lowEnv.min || lowW > lowEnv.max) {
                 lowWcFails++;
                 issues.push(`low_wc(${lowW}w vs ${lowEnv.min}-${lowEnv.max}w)`);
@@ -320,7 +427,20 @@ function main() {
             // AI sheen check on top tier
             const plainTop = stripHtml(topText);
             const sheenMatches = AI_SHEEN_PATTERNS.filter((p) => p.rx.test(plainTop)).map((p) => p.label);
-            if (stem !== 'edexcel_utility_8' && stem !== 'edexcel_interp_verdict_16') {
+            const allowOwnKnowledgeMeta = new Set([
+              'edexcel_utility_8',
+              'edexcel_interp_verdict_16',
+              'aqa_source_know_4',
+              'aqa_utility_12',
+              'aqa_utility_8',
+              'aqa_interp_convincing_8',
+              'aqa_interpretation_8',
+              'ocr_passage_10',
+              'ocr_passage_15',
+              'ocr_source_accuracy_5',
+              'ocr_depth_essay_20',
+            ]);
+            if (!allowOwnKnowledgeMeta.has(stem)) {
               const ownKnowRx = /\bfrom\s+(?:my\s+|our\s+)?own\s+knowledge\b/i;
               if (ownKnowRx.test(plainTop) || ownKnowRx.test(stripHtml(midText))) {
                 sheenMatches.push('own_knowledge_meta');
@@ -329,6 +449,30 @@ function main() {
             if (sheenMatches.length > 0) {
               aiSheenHits++;
               issues.push(`ai_sheen(${sheenMatches.join(',')})`);
+            }
+
+            // AQA SPaG placement check (SPaG +4 ONLY on 1B Q4 & 2A Q4; 0 on 1A Q6 & 2B Q4)
+            if (String(unitId).startsWith('aqa_') && typeof spec.spag_marks === 'number') {
+              const hasSpagField = typeof q.spag_marks === 'number';
+              if (spec.spag_marks === 0 && ((hasSpagField && q.spag_marks > 0) || /\+\s*4\s*SPaG/i.test(String(q.tariff || '')))) {
+                structFails++;
+                issues.push('aqa_unexpected_spag');
+              } else if (spec.spag_marks === 4 && hasSpagField && q.spag_marks !== 4) {
+                structFails++;
+                issues.push('aqa_missing_spag');
+              }
+            }
+
+            // OCR SPaG placement check (SPaG +5 ONLY on ocr_period_essay_20; 0 on ocr_depth_essay_20 & all others)
+            if (String(unitId).startsWith('ocr_') && typeof spec.spag_marks === 'number') {
+              const hasSpagField = typeof q.spag_marks === 'number';
+              if (spec.spag_marks === 0 && ((hasSpagField && q.spag_marks > 0) || /\+\s*5\s*SPaG/i.test(String(q.tariff || '')))) {
+                structFails++;
+                issues.push('ocr_unexpected_spag');
+              } else if (spec.spag_marks === 5 && (!hasSpagField || q.spag_marks !== 5)) {
+                structFails++;
+                issues.push('ocr_missing_spag');
+              }
             }
 
             // Structural checks on top tier
@@ -364,6 +508,48 @@ function main() {
                 structFails++;
                 issues.push('8m_utility_unneeded_comparison');
               }
+            } else if (stem === 'ocr_outline_6') {
+              if (/<(?:ul|ol|li)\b/i.test(topText) || /^\s*[-•*]\s+/m.test(plainTop)) {
+                structFails++;
+                issues.push('ocr_outline_bullet_cap');
+              }
+            } else if (stem === 'ocr_passage_10' || stem === 'ocr_passage_15') {
+              const hasPassageRef = /\bPassage\s+A\b/i.test(plainTop) || /[“"][^”"]{6,}[”"]/.test(plainTop);
+              if (!hasPassageRef) {
+                structFails++;
+                issues.push('ocr_missing_passage_a');
+              }
+            } else if (stem === 'ocr_depth_essay_20') {
+              const prescribedList =
+                unitId === 'ocr_alexander'
+                  ? [
+                      /\bArrian\b/i,
+                      /\bPlutarch\b/i,
+                      /\bDiodorus\b/i,
+                      /\bCallisthenes\b/i,
+                      /\bPtolemy\b/i,
+                      /\bAristobulus\b/i,
+                      /\bRoyal\s+Journals\b/i,
+                      /\b(?:Tetradrachm|Lysimachus|coin)\b/i,
+                      /\bSarcophagus\b/i,
+                      /\b(?:Issus|Pompeii)\s+Mosaic\b/i,
+                    ]
+                  : [
+                      /\bPlutarch\b/i,
+                      /\bSuetonius\b/i,
+                      /\b(?:Cassius\s+)?Dio\b/i,
+                      /\bCicero\b/i,
+                      /\bVelleius(?:\s+Paterculus)?\b/i,
+                      /\bVirgil\b/i,
+                      /\bHorace\b/i,
+                      /\bDendera\b/i,
+                      /\b(?:coin|aureus|denarius|tetradrachm|bust|statue)\b/i,
+                    ];
+              const sourceHits = prescribedList.filter((rx) => rx.test(plainTop)).length;
+              if (sourceHits < 2) {
+                structFails++;
+                issues.push(`ocr_depth_sources_lt2(${sourceHits})`);
+              }
             }
           }
 
@@ -397,7 +583,7 @@ function main() {
   }
 
   console.log('\n==========================================================================================');
-  console.log('EDEXCEL CALIBRATION AUDIT SUMMARY (against data/calibration/examiner_memory_bank.json)');
+  console.log('GCSE CALIBRATION AUDIT SUMMARY (against data/calibration/examiner_memory_bank.json)');
   console.log('==========================================================================================');
   console.log(
     'Unit'.padEnd(25),

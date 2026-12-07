@@ -1417,7 +1417,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is highly useful to a historian studying medieval treatments because its content directly illustrates how systematically <strong>Galenic bloodletting</strong> was organised. The woodcut maps dozens of exact phlebotomy points across the head, arms, torso, and legs, showing that practitioners did not cut patients randomly. From contextual knowledge, medieval physicians followed Hippocrates’s theory of the <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, believing that draining excess blood with lancets, leeches, or heated cups restored physical balance and cured fevers. Alongside vein charts, doctors checked folding Zodiac Man almanacs to ensure planetary positions were safe before cutting.</p><p>The provenance of Source B strengthens its utility. Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494—the very end of the medieval period—its purpose was to serve as an authoritative reference guide for educated physicians and barber-surgeons across Europe. The fact that a printed medical compendium still centred on phlebotomy in 1494 confirms how deeply Galenic treatments endured across five centuries without serious challenge. However, a historian must recognise Source B’s limitations at its date: it reflects elite, book-based university medicine and tells us nothing about purging with emetics, expensive theriac mixtures, supernatural pilgrimages to saints’ shrines, or the everyday herbal cures provided by wise women to ordinary English villagers who could never afford a physician.</p><p>Overall, Source B is very useful for revealing the structured, rule-bound nature of late medieval Galenic bloodletting, provided a historian balances it with evidence of religious healing and popular domestic remedies.</p>",
+          "model": "<p>Source B is very useful for showing how systematically medieval <strong>Galenic bloodletting</strong> was organised. The 1494 woodcut maps exact phlebotomy points across the head, arms, torso, and legs, proving practitioners did not cut patients randomly. Medieval physicians followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, using lancets, leeches, or heated cups to drain excess blood and cure fevers after checking Zodiac Man astrology charts.</p><p>Its provenance strengthens this utility: published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> (1494) as a European training manual, it confirms phlebotomy remained dominant at the end of the Middle Ages. However, at its 1494 date, it reflects elite book-based medicine and omits purging, expensive theriac, religious pilgrimages, and herbal remedies used by poorer villagers. Overall, Source B is highly useful for elite treatments if paired with popular and religious evidence.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -1450,7 +1450,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because it shows a man with lines pointing to lots of places on his body where doctors cut veins to let blood out. Medieval doctors did bloodletting a lot.</p>",
+              "text": "<p>Source B is useful because it shows a medieval \"Vein Man\" diagram with lines pointing to lots of places on the body where doctors cut veins to let blood out. Medieval doctors used bloodletting to balance the Four Humours and it was drawn at the time in 1494.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -1465,7 +1465,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is highly useful to a historian studying medieval treatments because its content directly illustrates how systematically <strong>Galenic bloodletting</strong> was organised. The woodcut maps dozens of exact phlebotomy points across the head, arms, torso, and legs, showing that practitioners did not cut patients randomly. From contextual knowledge, medieval physicians followed Hippocrates’s theory of the <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, believing that draining excess blood with lancets, leeches, or heated cups restored physical balance and cured fevers. Alongside vein charts, doctors checked folding Zodiac Man almanacs to ensure planetary positions were safe before cutting.</p><p>The provenance of Source B strengthens its utility. Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494—the very end of the medieval period—its purpose was to serve as an authoritative reference guide for educated physicians and barber-surgeons across Europe. The fact that a printed medical compendium still centred on phlebotomy in 1494 confirms how deeply Galenic treatments endured across five centuries without serious challenge. However, a historian must recognise Source B’s limitations at its date: it reflects elite, book-based university medicine and tells us nothing about purging with emetics, expensive theriac mixtures, supernatural pilgrimages to saints’ shrines, or the everyday herbal cures provided by wise women to ordinary English villagers who could never afford a physician.</p><p>Overall, Source B is very useful for revealing the structured, rule-bound nature of late medieval Galenic bloodletting, provided a historian balances it with evidence of religious healing and popular domestic remedies.</p>",
+              "text": "<p>Source B is very useful for showing how systematically medieval <strong>Galenic bloodletting</strong> was organised. The 1494 woodcut maps exact phlebotomy points across the head, arms, torso, and legs, proving practitioners did not cut patients randomly. Medieval physicians followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, using lancets, leeches, or heated cups to drain excess blood and cure fevers after checking Zodiac Man astrology charts.</p><p>Its provenance strengthens this utility: published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> (1494) as a European training manual, it confirms phlebotomy remained dominant at the end of the Middle Ages. However, at its 1494 date, it reflects elite book-based medicine and omits purging, expensive theriac, religious pilgrimages, and herbal remedies used by poorer villagers. Overall, Source B is highly useful for elite treatments if paired with popular and religious evidence.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -1485,7 +1485,7 @@ export default {
           "question": "Q2. Explain the significance of Hippocrates and Galen in the development of medicine in Britain. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>Hippocrates and Galen were hugely significant in the development of British medicine, though their impact shifted sharply from an early positive foundation to a long-term barrier to progress. In the short term, both ancient physicians helped move educated medicine away from purely supernatural explanations. Hippocrates established the principle of <strong>clinical observation</strong>—recording patients’ symptoms carefully—alongside the natural theory of the <strong>Four Humours</strong> and the ethical Hippocratic Oath. Galen expanded these ideas into a comprehensive system through the <strong>Theory of Opposites</strong>, giving medieval British doctors trained at Oxford and Cambridge a logical, consistent framework for diagnosis via urine charts and treatments like bloodletting and purging.</p><p>Yet across the medieval centuries (c1000–c1500), their significance turned increasingly restrictive. Because Galen wrote that one Creator designed the human body, the medieval Christian Church endorsed his books and monasteries copied them faithfully. As a result, university professors read Galen aloud while barbers carried out rare dissections, treating his animal-based anatomical errors—such as holes in the heart’s septum and a two-part human jawbone—as sacred truth. Questioning Galen risked looking like heresy.</p><p>In the longer term, overcoming Galenic authority became the defining catalyst of the Renaissance revolution. Andreas Vesalius (1543) proved Galen’s anatomy wrong through human dissection, and William Harvey (1628) overturned Galen’s claim that the liver constantly made blood. Even then, Hippocrates’s method of bedside observation inspired Thomas Sydenham in the 1600s and still underpins modern clinical medicine today, proving their significance evolved across a thousand years.</p>",
+          "model": "<p>Hippocrates and Galen were deeply significant in British medicine, shifting from an early natural foundation into a long-term barrier to progress. In the short term, Hippocrates replaced pure superstition with bedside <strong>clinical observation</strong> and the <strong>Four Humours</strong>, while Galen’s <strong>Theory of Opposites</strong> gave medieval British doctors trained at Oxford and Cambridge a logical system for urine diagnosis, bloodletting, and purging.</p><p>Across c1000–c1500, however, their unchecked authority held medicine back. Because Galen wrote that one Creator designed the body, the Christian Church endorsed his books, leaving universities to read them uncritically while barbers dissected. Yet overcoming Galen’s animal-based errors later drove Renaissance breakthroughs by Vesalius (1543) and Harvey (1628), while Hippocratic clinical observation inspired Thomas Sydenham and remains vital today—showing their significance evolved across a millennium.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -1518,14 +1518,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Hippocrates invented the Four Humours and Galen made the Theory of Opposites. Medieval doctors read their books for a long time and used bloodletting.</p>",
+              "text": "<p>Hippocrates invented the Four Humours and taught doctors to watch patients’ symptoms carefully. Later, Galen created the Theory of Opposites to treat illnesses, such as giving cool cucumber for a hot fever. Medieval doctors read their books for hundreds of years and used bloodletting and purging because the Church liked Galen’s ideas.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>Hippocrates and Galen were significant in the short term because they replaced pure superstition with natural theories—the Four Humours and Theory of Opposites—and taught bedside observation. In the medieval era, the Christian Church backed Galen’s writings so they formed the entire basis of seven-year university training. However, in the long term their unchecked authority slowed progress because doctors refused to question Galen’s animal-dissection mistakes until Renaissance pioneers like Vesalius and Harvey challenged them.</p>",
+              "text": "<p>In the short term, Hippocrates and Galen were significant because they moved educated medicine away from pure superstition towards natural causes. Hippocrates taught clinical observation and the Four Humours, while Galen added the Theory of Opposites. Medieval doctors spent seven to ten years studying their Latin texts at Oxford and Cambridge to diagnose illness with urine charts.</p><p>In the longer term, however, Galen slowed medical progress. Because he wrote that one Creator designed the body, the Christian Church backed his books and banned challenges. Doctors copied his pig and ape dissection errors for over a thousand years until Renaissance pioneers disproved him.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -1533,7 +1533,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Hippocrates and Galen were hugely significant in the development of British medicine, though their impact shifted sharply from an early positive foundation to a long-term barrier to progress. In the short term, both ancient physicians helped move educated medicine away from purely supernatural explanations. Hippocrates established the principle of <strong>clinical observation</strong>—recording patients’ symptoms carefully—alongside the natural theory of the <strong>Four Humours</strong> and the ethical Hippocratic Oath. Galen expanded these ideas into a comprehensive system through the <strong>Theory of Opposites</strong>, giving medieval British doctors trained at Oxford and Cambridge a logical, consistent framework for diagnosis via urine charts and treatments like bloodletting and purging.</p><p>Yet across the medieval centuries (c1000–c1500), their significance turned increasingly restrictive. Because Galen wrote that one Creator designed the human body, the medieval Christian Church endorsed his books and monasteries copied them faithfully. As a result, university professors read Galen aloud while barbers carried out rare dissections, treating his animal-based anatomical errors—such as holes in the heart’s septum and a two-part human jawbone—as sacred truth. Questioning Galen risked looking like heresy.</p><p>In the longer term, overcoming Galenic authority became the defining catalyst of the Renaissance revolution. Andreas Vesalius (1543) proved Galen’s anatomy wrong through human dissection, and William Harvey (1628) overturned Galen’s claim that the liver constantly made blood. Even then, Hippocrates’s method of bedside observation inspired Thomas Sydenham in the 1600s and still underpins modern clinical medicine today, proving their significance evolved across a thousand years.</p>",
+              "text": "<p>Hippocrates and Galen were deeply significant in British medicine, shifting from an early natural foundation into a long-term barrier to progress. In the short term, Hippocrates replaced pure superstition with bedside <strong>clinical observation</strong> and the <strong>Four Humours</strong>, while Galen’s <strong>Theory of Opposites</strong> gave medieval British doctors trained at Oxford and Cambridge a logical system for urine diagnosis, bloodletting, and purging.</p><p>Across c1000–c1500, however, their unchecked authority held medicine back. Because Galen wrote that one Creator designed the body, the Christian Church endorsed his books, leaving universities to read them uncritically while barbers dissected. Yet overcoming Galen’s animal-based errors later drove Renaissance breakthroughs by Vesalius (1543) and Harvey (1628), while Hippocratic clinical observation inspired Thomas Sydenham and remains vital today—showing their significance evolved across a millennium.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -2384,9 +2384,69 @@ export default {
       "vocab_cloze_text": "While [Islamic medicine] thrived through Baghdad hospitals and Avicenna’s [Canon of Medicine], European surgery remained hazardous. Apprentice-trained [Barber-surgeons] consulted [Wound Man] charts and stopped bleeding with painful [Cauterisation]. In England, [John of Arderne] raised surgical standards with painkilling ointments, while town [Apothecaries] and village [Wise women] provided affordable herbal care for ordinary families.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "What did the medieval Christian Church teach was a major supernatural cause of sickness?",
+            "answer": "God punishing sin or testing faith",
+            "explanation": "Medieval Christianity taught that God controlled health and sent disease to punish sin or test faith."
+          },
+          {
+            "stage": 2,
+            "question": "Which ancient Greek doctor rejected supernatural myths in favour of natural explanations?",
+            "answer": "Hippocrates",
+            "explanation": "Around 400 BC, Hippocrates argued that illness came from physical changes inside the body."
+          },
+          {
+            "stage": 3,
+            "question": "Which treatment method did Roman physician Claudius Galen add to humoral medicine?",
+            "answer": "The Theory of Opposites",
+            "explanation": "Galen’s Theory of Opposites treated a humour with its opposite quality, such as hot pepper for cold phlegm."
+          },
+          {
+            "stage": 4,
+            "question": "How long did university training for a medieval physician typically last?",
+            "answer": "Seven to ten years",
+            "explanation": "Licensed physicians studied Latin texts at universities like Oxford or Bologna for seven to ten years."
+          },
+          {
+            "stage": 5,
+            "question": "Which Galenic remedy was the most common treatment for removing excess blood?",
+            "answer": "Bloodletting",
+            "explanation": "Bloodletting with lancets, leeches, or heated cups was the most widespread humoral remedy."
+          },
+          {
+            "stage": 1,
+            "question": "Why did sick medieval pilgrims travel to holy shrines?",
+            "answer": "To pray to saints for a miracle cure",
+            "explanation": "Believing God caused illness, sick pilgrims visited shrines, fasted, and prayed for miraculous healing."
+          },
+          {
+            "stage": 2,
+            "question": "What were the Four Humours in Hippocratic medicine?",
+            "answer": "Blood, phlegm, yellow bile, and black bile",
+            "explanation": "Hippocratic theory held that the body contained blood, phlegm, yellow bile, and black bile."
+          },
+          {
+            "stage": 3,
+            "question": "Why did the medieval Christian Church approve and promote Galen’s textbooks?",
+            "answer": "Galen believed one Creator designed the body",
+            "explanation": "Galen’s belief in one intelligent Creator matched Christian teaching, so monks copied and protected his books."
+          },
+          {
+            "stage": 4,
+            "question": "What happened during a rare medieval university dissection?",
+            "answer": "A barber cut while the professor read Galen",
+            "explanation": "Professors read Galen aloud from a high desk while a barber cut, discouraging new discoveries."
+          },
+          {
+            "stage": 5,
+            "question": "What three tools were commonly used to carry out medieval bloodletting?",
+            "answer": "Lancets, live leeches, and heated cups",
+            "explanation": "Barber-surgeons opened veins with lancets, applied leeches, or used heated glass cups on scratched skin."
+          }
+        ]
       },
       "quiz": [
         {
@@ -2717,7 +2777,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is very useful to a historian studying the importance of Islamic medicine because both its visual content and its European provenance demonstrate how deeply Arabic scholarship shaped medieval medicine. Inside the illuminated initial, <strong>Rhazes</strong> (Al-Razi) stands attentively at a patient’s bedside, taking the man’s pulse with one hand while examining a glass urine flask with the other. From contextual knowledge, this accurately reflects Rhazes’s insistence on careful clinical observation rather than blind dogma: he wrote over 150 books, was the first doctor to distinguish smallpox from measles, and even questioned anatomical errors in Galen. Alongside Rhazes, Islamic medicine flourished through clean public <em>bimaristan</em> hospitals in Baghdad and Cairo, <strong>Avicenna’s</strong> million-word <em>Canon of Medicine</em>, and <strong>Abulcasis’s</strong> illustrated encyclopaedia of over two hundred surgical instruments.</p><p>The provenance of Source A makes it especially valuable. Created around 1250 inside Gerard of Cremona’s Latin translation of Rhazes’s works, it proves that Christian scholars in centres like Toledo and Salerno actively translated Islamic medical treatises so Western universities such as Oxford could study them. Notice that the European artist even dressed Rhazes in Western scholarly robes—reflecting how respected Islamic authorities had become by 1250, rather than being rejected as foreign. Naturally, at its date, Source A has limitations: a single illuminated miniature cannot show the scale of Baghdad’s hospitals or Abulcasis’s catgut stitches, and Europeans largely absorbed Islamic textbooks that reinforced Galen rather than adopting Rhazes’s sceptical questioning.</p><p>Overall, Source A is highly useful as direct physical proof that Islamic scholarship preserved, expanded, and transmitted vital medical knowledge into medieval Christian Europe.</p>",
+          "model": "<p>Source A is highly useful because both its content and provenance show how deeply Islamic scholarship shaped medieval medicine. Inside the illuminated initial, <strong>Rhazes</strong> (Al-Razi) takes a patient’s pulse while inspecting a glass urine flask. This reflects his emphasis on clinical observation: he wrote over 150 books, separated smallpox from measles, and even questioned Galen, alongside Baghdad’s <em>bimaristan</em> hospitals, <strong>Avicenna’s</strong> <em>Canon of Medicine</em>, and <strong>Abulcasis’s</strong> 200 surgical tools.</p><p>Its provenance is equally revealing. Drawn around 1250 in Gerard of Cremona’s Latin translation, it proves European centres like Toledo and Salerno translated Arabic books for universities such as Oxford, even dressing Rhazes in Western scholarly robes. Yet one miniature omits Islamic hospital wards and catgut surgery, and Europeans mostly copied texts that fitted Galen. Overall, it is strong proof of Arabic knowledge reaching Europe.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -2750,7 +2810,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because it shows Rhazes checking a sick man in bed with a urine bottle. This shows Islamic doctors treated sick patients.</p>",
+              "text": "<p>Source A is useful because it shows the famous Islamic doctor Rhazes standing beside a sick man in bed and holding up a glass urine bottle. This shows Islamic doctors checked patients’ urine and pulse carefully, and it was drawn in a medieval book.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -2765,7 +2825,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is very useful to a historian studying the importance of Islamic medicine because both its visual content and its European provenance demonstrate how deeply Arabic scholarship shaped medieval medicine. Inside the illuminated initial, <strong>Rhazes</strong> (Al-Razi) stands attentively at a patient’s bedside, taking the man’s pulse with one hand while examining a glass urine flask with the other. From contextual knowledge, this accurately reflects Rhazes’s insistence on careful clinical observation rather than blind dogma: he wrote over 150 books, was the first doctor to distinguish smallpox from measles, and even questioned anatomical errors in Galen. Alongside Rhazes, Islamic medicine flourished through clean public <em>bimaristan</em> hospitals in Baghdad and Cairo, <strong>Avicenna’s</strong> million-word <em>Canon of Medicine</em>, and <strong>Abulcasis’s</strong> illustrated encyclopaedia of over two hundred surgical instruments.</p><p>The provenance of Source A makes it especially valuable. Created around 1250 inside Gerard of Cremona’s Latin translation of Rhazes’s works, it proves that Christian scholars in centres like Toledo and Salerno actively translated Islamic medical treatises so Western universities such as Oxford could study them. Notice that the European artist even dressed Rhazes in Western scholarly robes—reflecting how respected Islamic authorities had become by 1250, rather than being rejected as foreign. Naturally, at its date, Source A has limitations: a single illuminated miniature cannot show the scale of Baghdad’s hospitals or Abulcasis’s catgut stitches, and Europeans largely absorbed Islamic textbooks that reinforced Galen rather than adopting Rhazes’s sceptical questioning.</p><p>Overall, Source A is highly useful as direct physical proof that Islamic scholarship preserved, expanded, and transmitted vital medical knowledge into medieval Christian Europe.</p>",
+              "text": "<p>Source A is highly useful because both its content and provenance show how deeply Islamic scholarship shaped medieval medicine. Inside the illuminated initial, <strong>Rhazes</strong> (Al-Razi) takes a patient’s pulse while inspecting a glass urine flask. This reflects his emphasis on clinical observation: he wrote over 150 books, separated smallpox from measles, and even questioned Galen, alongside Baghdad’s <em>bimaristan</em> hospitals, <strong>Avicenna’s</strong> <em>Canon of Medicine</em>, and <strong>Abulcasis’s</strong> 200 surgical tools.</p><p>Its provenance is equally revealing. Drawn around 1250 in Gerard of Cremona’s Latin translation, it proves European centres like Toledo and Salerno translated Arabic books for universities such as Oxford, even dressing Rhazes in Western scholarly robes. Yet one miniature omits Islamic hospital wards and catgut surgery, and Europeans mostly copied texts that fitted Galen. Overall, it is strong proof of Arabic knowledge reaching Europe.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -2785,7 +2845,7 @@ export default {
           "question": "Q2. Explain the significance of Islamic medicine and surgery in the development of medicine. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>Islamic medicine and surgery were profoundly significant both in the medieval world and across later centuries of European medical development. In the short term (c850–c1250), while Western Europe struggled after the fall of Rome, Islamic civilisation preserved Greek texts at centres like Baghdad’s House of Wisdom and pushed practical care far ahead. Caliphs funded public <strong>bimaristan</strong> hospitals with separate infectious wards and bedside training for students. Individual pioneers transformed diagnosis and surgery: <strong>Rhazes</strong> first distinguished smallpox from measles and dared to question Galen through clinical evidence, <strong>Avicenna</strong> compiled 760 drugs in his <em>Canon of Medicine</em>, and <strong>Abulcasis</strong> in Córdoba illustrated over two hundred surgical tools alongside dissolving catgut stitches and silk ligatures.</p><p>In the medium term, Islamic scholarship reshaped Christian Europe through communication and trade. Translators at Toledo and Salerno—alongside Crusades contact—turned Arabic texts into Latin during the twelfth and thirteenth centuries. Without Islamic preservation and translation, much of Hippocrates and Galen would have been lost to Britain. Avicenna’s <em>Canon</em> quickly became a core textbook at Oxford, Cambridge, and Paris, directly raising medical literacy across medieval Europe.</p><p>Over the longer term, however, Islamic medicine’s impact in Europe became double-edged. While European universities relied on Avicenna until the seventeenth century, Christian scholars often adopted Islamic summaries as rigid authority rather than embracing Rhazes’s experimental spirit. Even so, Abulcasis’s instruments and silk ligatures anticipated Renaissance breakthroughs by Ambroise Paré, proving Islamic medicine served as the indispensable bridge between ancient Greece and modern science.</p>",
+          "model": "<p>Islamic medicine and surgery were profoundly significant, both in advancing medieval care and in preserving knowledge that later transformed Europe. In the short term (c850–c1250), Islamic caliphs funded clean <em>bimaristan</em> hospitals with infectious wards and bedside training. Pioneers surpassed Europe: <strong>Rhazes</strong> separated smallpox from measles and questioned Galen, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and <strong>Abulcasis</strong> illustrated over 200 surgical instruments alongside dissolving catgut stitches and silk ligatures.</p><p>In the longer term, translations at Toledo and Salerno transmitted Greek and Islamic texts into Latin, making Avicenna’s <em>Canon</em> standard reading at Oxford and Cambridge until the 1600s. Although European universities often treated Islamic texts as rigid authority rather than adopting Rhazes’s scepticism, Abulcasis’s silk ligatures anticipated Ambroise Paré—making Islamic scholarship the vital bridge between ancient Greece and Renaissance science.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -2818,14 +2878,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Islamic doctors like Rhazes, Avicenna, and Abulcasis wrote important books and invented surgical tools that helped medieval Europe.</p>",
+              "text": "<p>Islamic medicine and surgery were significant because doctors like Rhazes, Avicenna, and Abulcasis wrote major medical books and improved treatments. Rhazes spotted the difference between smallpox and measles, Avicenna wrote the Canon of Medicine listing 760 drugs, and Abulcasis drew over 200 surgical tools. Their books were translated into Latin for European universities.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>Islamic medicine was significant at the time because Baghdad and Cairo built free bimaristan hospitals with separate wards while Rhazes separated smallpox from measles and Abulcasis invented 200 surgical tools and catgut stitches. In the longer term, Latin translations of Avicenna’s Canon of Medicine preserved lost Greek knowledge and formed the foundation of European university training until the 1600s, although Western doctors later copied them too uncritically.</p>",
+              "text": "<p>In the short term, Islamic medicine made major practical advances while Western Europe lost Roman texts. Caliphs built clean <em>bimaristan</em> hospitals in Baghdad and Cairo with separate infectious wards. Rhazes separated smallpox from measles, Avicenna listed 760 drugs in his <em>Canon of Medicine</em>, and Abulcasis in Spain illustrated over 200 surgical instruments, catgut stitches, and silk ligatures.</p><p>In the longer term, scholars at Toledo and Salerno translated these Arabic texts into Latin after trade and Crusades contact. Avicenna’s <em>Canon</em> became a standard textbook at Oxford and Cambridge until the 1600s, preserving ancient Greek learning for later European doctors.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -2833,7 +2893,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Islamic medicine and surgery were profoundly significant both in the medieval world and across later centuries of European medical development. In the short term (c850–c1250), while Western Europe struggled after the fall of Rome, Islamic civilisation preserved Greek texts at centres like Baghdad’s House of Wisdom and pushed practical care far ahead. Caliphs funded public <strong>bimaristan</strong> hospitals with separate infectious wards and bedside training for students. Individual pioneers transformed diagnosis and surgery: <strong>Rhazes</strong> first distinguished smallpox from measles and dared to question Galen through clinical evidence, <strong>Avicenna</strong> compiled 760 drugs in his <em>Canon of Medicine</em>, and <strong>Abulcasis</strong> in Córdoba illustrated over two hundred surgical tools alongside dissolving catgut stitches and silk ligatures.</p><p>In the medium term, Islamic scholarship reshaped Christian Europe through communication and trade. Translators at Toledo and Salerno—alongside Crusades contact—turned Arabic texts into Latin during the twelfth and thirteenth centuries. Without Islamic preservation and translation, much of Hippocrates and Galen would have been lost to Britain. Avicenna’s <em>Canon</em> quickly became a core textbook at Oxford, Cambridge, and Paris, directly raising medical literacy across medieval Europe.</p><p>Over the longer term, however, Islamic medicine’s impact in Europe became double-edged. While European universities relied on Avicenna until the seventeenth century, Christian scholars often adopted Islamic summaries as rigid authority rather than embracing Rhazes’s experimental spirit. Even so, Abulcasis’s instruments and silk ligatures anticipated Renaissance breakthroughs by Ambroise Paré, proving Islamic medicine served as the indispensable bridge between ancient Greece and modern science.</p>",
+              "text": "<p>Islamic medicine and surgery were profoundly significant, both in advancing medieval care and in preserving knowledge that later transformed Europe. In the short term (c850–c1250), Islamic caliphs funded clean <em>bimaristan</em> hospitals with infectious wards and bedside training. Pioneers surpassed Europe: <strong>Rhazes</strong> separated smallpox from measles and questioned Galen, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and <strong>Abulcasis</strong> illustrated over 200 surgical instruments alongside dissolving catgut stitches and silk ligatures.</p><p>In the longer term, translations at Toledo and Salerno transmitted Greek and Islamic texts into Latin, making Avicenna’s <em>Canon</em> standard reading at Oxford and Cambridge until the 1600s. Although European universities often treated Islamic texts as rigid authority rather than adopting Rhazes’s scepticism, Abulcasis’s silk ligatures anticipated Ambroise Paré—making Islamic scholarship the vital bridge between ancient Greece and Renaissance science.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -3690,9 +3750,69 @@ export default {
       "vocab_cloze_text": "Medieval abbeys achieved impressive [Monastic hygiene] by piping filtered water to the [Lavatorium] and flushing sewage from the [Rere-dorter], while charitable [Leper houses] separated contagious patients. Crowded towns struggled with leaking [Cesspits] despite hiring [Rakers] and night-time [Gong farmers]. Even strict [King’s ordinances] like the 1388 Statute of Cambridge failed to enforce lasting cleanliness without taxes or germ knowledge.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "What were the clean public hospitals funded across Baghdad and Cairo called?",
+            "answer": "Bimaristans",
+            "explanation": "Islamic bimaristans separated infectious wards, treated rich and poor alike, and trained student doctors."
+          },
+          {
+            "stage": 2,
+            "question": "How many surgical instruments did Abulcasis illustrate in his encyclopaedia Al-Tasrif?",
+            "answer": "Over two hundred surgical instruments",
+            "explanation": "Abulcasis illustrated over 200 instruments including forceps, scalpels, bone saws, and syringes."
+          },
+          {
+            "stage": 3,
+            "question": "How did medieval barber-surgeons learn their trade?",
+            "answer": "Through practical apprenticeships",
+            "explanation": "Barber-surgeons learned hands-on through apprenticeships rather than university lectures."
+          },
+          {
+            "stage": 4,
+            "question": "Where did English surgeon John of Arderne gain his early surgical experience?",
+            "answer": "As an army surgeon in the Hundred Years’ War",
+            "explanation": "John of Arderne gained vital practical trauma skill serving during the Hundred Years’ War."
+          },
+          {
+            "stage": 5,
+            "question": "Who compounded spices, tree resins, and local plants in medieval town shops?",
+            "answer": "Apothecaries",
+            "explanation": "Guild-trained apothecaries mixed affordable syrups, poultices, and ointments for ordinary townspeople."
+          },
+          {
+            "stage": 1,
+            "question": "Which two diseases did Islamic physician Rhazes first distinguish clearly?",
+            "answer": "Smallpox and measles",
+            "explanation": "Rhazes relied on bedside observation to distinguish smallpox from measles and even questioned Galen."
+          },
+          {
+            "stage": 2,
+            "question": "What dissolving stitching material did Abulcasis pioneer for closing wounds?",
+            "answer": "Animal catgut",
+            "explanation": "Abulcasis pioneered dissolving catgut stitches and silk ligatures centuries before Western Europe."
+          },
+          {
+            "stage": 3,
+            "question": "What diagram did medieval military surgeons consult to treat battlefield injuries?",
+            "answer": "Wound men diagrams",
+            "explanation": "Wound men diagrams illustrated every arrow, sword, and club injury soldiers suffered in battle."
+          },
+          {
+            "stage": 4,
+            "question": "Which painful condition did John of Arderne famously cure with custom probes?",
+            "answer": "Anal fistulas",
+            "explanation": "Arderne achieved over 50% survival operating on painful anal fistulas suffered by knights on horseback."
+          },
+          {
+            "stage": 5,
+            "question": "Who provided nearly all everyday medical care and childbirth help in medieval villages?",
+            "answer": "Mothers, midwives, and local wise women",
+            "explanation": "Barred from universities, women handed down practical herbal remedies and delivered almost every baby."
+          }
+        ]
       },
       "quiz": [
         {
@@ -4023,7 +4143,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source E is highly useful to a historian studying medieval public health because it overturns the stereotype that medieval kings ignored urban filth while simultaneously revealing the scientific limits of their response. The content clearly describes dung and refuse piling up across London’s streets, confirming contextual knowledge of overcrowded medieval towns choked by butchers’ offal, roaming pigs, and overflowing cesspits. Crucially, Edward III blames this filth for making \"the air... greatly corrupted and infected,\" giving direct proof that medieval authorities acted out of fear of <strong>miasma</strong> (bad smells) rather than any knowledge of waterborne germs leaking from cesspits into neighbourhood wells.</p><p>The provenance of Source E adds major analytical value. Issued as an official Royal Writ (King’s Ordinance) by Edward III to London’s Mayor and Sheriffs in 1349—at the devastating height of the Black Death—its purpose was to force urgent local action under threat of royal penalty. It demonstrates that English monarchs tried to intervene during emergencies, paving the way for the national <strong>1388 Statute of Cambridge</strong>. Yet its 1349 crisis context also reveals a limitation: royal orders were reactive and hard to sustain once epidemics eased, because medieval town councils lacked regular local taxes or permanent inspectors to police compliance. Nor does Source E reflect the much higher standards of <strong>monastic hygiene</strong> achieved at wealthy abbeys like Canterbury Priory with lead conduits and flushing rere-dorters.</p><p>Overall, Source E is very useful for showing both the genuine efforts and the ideological and financial limits of medieval urban public health.</p>",
+          "model": "<p>Source E is very useful for showing both royal action in medieval public health and its scientific limits. Edward III’s writ describes dung and filth piling up in London, matching contextual knowledge of butchers’ offal, roaming pigs, and overflowing cesspits. Blaming \"corrupted and infected\" air confirms authorities feared <strong>miasma</strong> (bad smells) rather than invisible germs seeping from cesspits into wells.</p><p>Its provenance is equally revealing: issued as an official Royal Writ to London’s Mayor during the 1349 Black Death, it aimed to force urgent street cleaning under heavy penalty, paving the way for the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 crisis date shows councils struggled to enforce orders without taxes or inspectors once plague faded, and it omits cleaner <strong>monastic hygiene</strong> at Canterbury Priory. Overall, it is strong proof of reactive urban controls.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -4056,7 +4176,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source E is useful because it shows London streets were full of dung and rubbish in 1349 and King Edward III told the Mayor to clean them up.</p>",
+              "text": "<p>Source E is useful because King Edward III says London’s streets are full of dung and filth making the air \"corrupted and infected\" in 1349. He tells the Mayor to clean the streets quickly so people do not get sick.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -4071,7 +4191,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source E is highly useful to a historian studying medieval public health because it overturns the stereotype that medieval kings ignored urban filth while simultaneously revealing the scientific limits of their response. The content clearly describes dung and refuse piling up across London’s streets, confirming contextual knowledge of overcrowded medieval towns choked by butchers’ offal, roaming pigs, and overflowing cesspits. Crucially, Edward III blames this filth for making \"the air... greatly corrupted and infected,\" giving direct proof that medieval authorities acted out of fear of <strong>miasma</strong> (bad smells) rather than any knowledge of waterborne germs leaking from cesspits into neighbourhood wells.</p><p>The provenance of Source E adds major analytical value. Issued as an official Royal Writ (King’s Ordinance) by Edward III to London’s Mayor and Sheriffs in 1349—at the devastating height of the Black Death—its purpose was to force urgent local action under threat of royal penalty. It demonstrates that English monarchs tried to intervene during emergencies, paving the way for the national <strong>1388 Statute of Cambridge</strong>. Yet its 1349 crisis context also reveals a limitation: royal orders were reactive and hard to sustain once epidemics eased, because medieval town councils lacked regular local taxes or permanent inspectors to police compliance. Nor does Source E reflect the much higher standards of <strong>monastic hygiene</strong> achieved at wealthy abbeys like Canterbury Priory with lead conduits and flushing rere-dorters.</p><p>Overall, Source E is very useful for showing both the genuine efforts and the ideological and financial limits of medieval urban public health.</p>",
+              "text": "<p>Source E is very useful for showing both royal action in medieval public health and its scientific limits. Edward III’s writ describes dung and filth piling up in London, matching contextual knowledge of butchers’ offal, roaming pigs, and overflowing cesspits. Blaming \"corrupted and infected\" air confirms authorities feared <strong>miasma</strong> (bad smells) rather than invisible germs seeping from cesspits into wells.</p><p>Its provenance is equally revealing: issued as an official Royal Writ to London’s Mayor during the 1349 Black Death, it aimed to force urgent street cleaning under heavy penalty, paving the way for the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 crisis date shows councils struggled to enforce orders without taxes or inspectors once plague faded, and it omits cleaner <strong>monastic hygiene</strong> at Canterbury Priory. Overall, it is strong proof of reactive urban controls.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -4091,7 +4211,7 @@ export default {
           "question": "Q3. Compare public health in medieval monasteries and medieval towns. In what ways were they similar? [8 marks]",
           "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
           "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One fundamental similarity between public health in medieval monasteries and medieval towns lay in their <strong>shared reliance on natural waterways and pre-scientific explanations of disease</strong>. Both Christ Church Priory in Canterbury (with its 1165 waterworks) and growing chartered towns like London and York operated centuries before Germ Theory, leaving both monasteries and town councils convinced that fouled air (<strong>miasma</strong>) and God’s judgement caused deadly epidemics. Equally, neither community possessed pressurised pumping engines or chemical disinfection; both depended heavily on gravity, stone drains, and adjacent rivers—whether diverted past a monastic <em>rere-dorter</em> or flowing beneath London Bridge—to flush away human sewage and household filth.</p><p>A second clear similarity lay in the <strong>influence of Christian ideas and practical rule-making</strong> on hygiene standards. Across medieval Britain, monastic founders and town aldermen alike connected clean living with spiritual order and moral duty. Abbey rules ordered monks to wash before meals at the <em>lavatorium</em> and separate sick brothers in infirmaries, while London mayors and Parliament (through King Edward III’s 1349 writ and the <strong>1388 Statute of Cambridge</strong>) likewise issued sanitary laws banning river dumping and commanding lepers and waste to be removed from streets. In the broader context of c1000–c1500, even though wealthy abbeys enforced those rules far more successfully than cash-strapped boroughs, both institutions worked within the same medieval scientific and religious horizons.</p>",
+          "model": "<p>One major similarity between public health in medieval monasteries and medieval towns was their <strong>shared reliance on natural waterways and pre-scientific ideas</strong>. Both Christ Church Priory in Canterbury (with its 1165 waterworks) and crowded towns like London and York operated centuries before Germ Theory, leaving monks and aldermen convinced that foul air (<strong>miasma</strong>) spread epidemics. Neither had chemical disinfection or powered pumps; both relied on gravity and nearby rivers to flush waste away from drinking supplies.</p><p>A second similarity lay in <strong>Christian rules linking morality with cleanliness</strong>. Monastic rules required washing at the <em>lavatorium</em> and isolating sick brothers, just as London mayors and Parliament (through Edward III’s 1349 writ and the <strong>1388 Statute of Cambridge</strong>) fined river-dumpers and isolated lepers. In the wider context of c1000–c1500, although rich abbeys enforced hygiene better than tax-poor towns, both worked within identical limits.</p>",
           "scaffolding": {
             "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
             "button_label": "Starters & Connectives",
@@ -4124,14 +4244,14 @@ export default {
               "title": "2/8 Simple Comparison",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Both medieval monasteries and medieval towns lacked knowledge of germs, believed miasma caused disease, and had to manage human waste near water supplies.</p>",
+              "text": "<p>Medieval monasteries and medieval towns were similar because neither knew about germs and both believed bad smells called miasma caused disease. Also, both used nearby rivers to get water and wash away human waste, though monasteries were cleaner because they had more money and fewer people living in them.</p>",
               "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
             },
             "tier_5m": {
               "title": "5/8 Developed Comparison",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, public health in both monasteries and towns rested on the same pre-scientific ideas: both lacked knowledge of bacteria and believed bad smells (miasma) carried plague, while monks and civic leaders alike linked physical cleanliness with Christian morality. Secondly, both relied on nearby rivers and gravity-fed channels to remove waste rather than modern chemical treatment, meaning both communities remained vulnerable whenever plague epidemics struck medieval Britain.</p>",
+              "text": "<p>Firstly, both monasteries and towns relied on the same pre-scientific ideas about disease. Neither understood bacteria; both monks and town councils believed poisonous smells (miasma) carried plague, and both linked physical cleanliness with Christian morality and order.</p><p>Secondly, both communities depended on natural rivers and gravity-fed channels to manage water and waste. Canterbury Priory used spring water and diverted waste downstream, while London and York used conduits, rivers, and stone drains alongside rules like the 1388 Statute of Cambridge banning river dumping. However, monasteries enforced these measures far better than towns.</p>",
               "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
             },
             "tier_8m": {
@@ -4139,7 +4259,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One fundamental similarity between public health in medieval monasteries and medieval towns lay in their <strong>shared reliance on natural waterways and pre-scientific explanations of disease</strong>. Both Christ Church Priory in Canterbury (with its 1165 waterworks) and growing chartered towns like London and York operated centuries before Germ Theory, leaving both monasteries and town councils convinced that fouled air (<strong>miasma</strong>) and God’s judgement caused deadly epidemics. Equally, neither community possessed pressurised pumping engines or chemical disinfection; both depended heavily on gravity, stone drains, and adjacent rivers—whether diverted past a monastic <em>rere-dorter</em> or flowing beneath London Bridge—to flush away human sewage and household filth.</p><p>A second clear similarity lay in the <strong>influence of Christian ideas and practical rule-making</strong> on hygiene standards. Across medieval Britain, monastic founders and town aldermen alike connected clean living with spiritual order and moral duty. Abbey rules ordered monks to wash before meals at the <em>lavatorium</em> and separate sick brothers in infirmaries, while London mayors and Parliament (through King Edward III’s 1349 writ and the <strong>1388 Statute of Cambridge</strong>) likewise issued sanitary laws banning river dumping and commanding lepers and waste to be removed from streets. In the broader context of c1000–c1500, even though wealthy abbeys enforced those rules far more successfully than cash-strapped boroughs, both institutions worked within the same medieval scientific and religious horizons.</p>",
+              "text": "<p>One major similarity between public health in medieval monasteries and medieval towns was their <strong>shared reliance on natural waterways and pre-scientific ideas</strong>. Both Christ Church Priory in Canterbury (with its 1165 waterworks) and crowded towns like London and York operated centuries before Germ Theory, leaving monks and aldermen convinced that foul air (<strong>miasma</strong>) spread epidemics. Neither had chemical disinfection or powered pumps; both relied on gravity and nearby rivers to flush waste away from drinking supplies.</p><p>A second similarity lay in <strong>Christian rules linking morality with cleanliness</strong>. Monastic rules required washing at the <em>lavatorium</em> and isolating sick brothers, just as London mayors and Parliament (through Edward III’s 1349 writ and the <strong>1388 Statute of Cambridge</strong>) fined river-dumpers and isolated lepers. In the wider context of c1000–c1500, although rich abbeys enforced hygiene better than tax-poor towns, both worked within identical limits.</p>",
               "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
             }
           }
@@ -4995,9 +5115,69 @@ export default {
       "vocab_cloze_text": "When the [Black Death] reached Britain in 1348, victims suffered painful [Buboes] or deadly airborne [Pneumonic plague]. Desperate [Flagellants] whipped themselves in public, while citizens carried [Herbal posies] against miasma and ports tried early [Quarantine]. Killing over a third of Britons, the plague triggered the 1351 [Statute of Labourers] and helped spark the 1381 [Peasants’ Revolt].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "How did medieval monasteries preserve ancient Greek and Arabic medical texts?",
+            "answer": "Monks copied manuscripts by hand in abbey libraries",
+            "explanation": "Before printing, monastic scriptoria preserved classical and Islamic books by copying them by hand."
+          },
+          {
+            "stage": 2,
+            "question": "Roughly how many Christian hospitals existed across England by 1500?",
+            "answer": "Over 1,100 hospitals",
+            "explanation": "Between 1000 and 1500, religious orders and charities founded more than 1,100 English hospitals."
+          },
+          {
+            "stage": 3,
+            "question": "Which abbey’s surviving 1165 plan maps lead water pipes and separate sewage drains?",
+            "answer": "Christ Church Priory in Canterbury",
+            "explanation": "The 1165 Canterbury Priory waterworks plan documents lead conduits, settling tanks, and drains."
+          },
+          {
+            "stage": 4,
+            "question": "Which two polluting medieval urban trades frequently dumped waste into streets and streams?",
+            "answer": "Butchers and tanners",
+            "explanation": "Butchers dumped blood and guts into gutters while tanners poured toxic chemicals into town streams."
+          },
+          {
+            "stage": 5,
+            "question": "What did King Edward III order the Mayor of London to do in 1349?",
+            "answer": "Clear rotting refuse from London’s streets",
+            "explanation": "Alarmed by stench and plague, Edward III’s 1349 royal ordinance ordered streets cleaned."
+          },
+          {
+            "stage": 1,
+            "question": "Why did the medieval Christian Church restrict routine human dissection?",
+            "answer": "It taught bodies must stay intact for Judgement Day",
+            "explanation": "Church teaching on resurrection and respect for Galen severely restricted human dissection."
+          },
+          {
+            "stage": 2,
+            "question": "What two major medieval English hospitals were founded in London and York?",
+            "answer": "St Bartholomew’s and St Leonard’s",
+            "explanation": "St Bartholomew’s in London (1123) and St Leonard’s in York were among England’s largest medieval hospitals."
+          },
+          {
+            "stage": 3,
+            "question": "What were the flushing communal latrines inside a medieval monastery called?",
+            "answer": "Rere-dorters",
+            "explanation": "Monasteries built rere-dorter latrine blocks over diverted streams to flush waste downstream."
+          },
+          {
+            "stage": 4,
+            "question": "Why did medieval town cesspits pose a hidden health danger?",
+            "answer": "Sewage seeped underground into nearby drinking wells",
+            "explanation": "Cesspits were dug close to shallow wells, allowing human waste to contaminate drinking water."
+          },
+          {
+            "stage": 5,
+            "question": "What landmark anti-pollution law did Parliament pass in 1388?",
+            "answer": "The Statute of Cambridge",
+            "explanation": "The 1388 Statute of Cambridge fined anyone dumping animal guts or filth into town ditches and rivers."
+          }
+        ]
       },
       "quiz": [
         {
@@ -5328,7 +5508,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is extremely useful to a historian studying the social and economic consequences of the Black Death because it captures both devastating local mortality and the sudden shift in class power. Henry Knighton records over 380 deaths in a single Leicester parish alongside untended sheep and cattle wandering through unharvested corn. From contextual knowledge, this matches wider England, where thirty to forty per cent of the population—roughly 1.5 to 2 million people—died between 1348 and 1350. Crucially, Knighton documents how acute labour shortages empowered surviving peasants to refuse work \"except for double wages,\" directly explaining why fearful landowners pushed Parliament to pass the <strong>1351 Statute of Labourers</strong> and why rising class anger eventually exploded in the <strong>1381 Peasants’ Revolt</strong>.</p><p>The provenance of Source B adds deep historical insight. Written by an Augustinian canon living at wealthy Leicester Abbey, Knighton was a contemporary eyewitness in the Midlands, making his local detail authentic. Even his obvious bias—dismissing surviving peasants as \"proud and stubborn\"—increases the source’s utility by exposing the genuine shock and hostility of medieval landlords watching feudal control crack. At its date, however, Source B has clear limits: it represents an elite monastic landowner’s viewpoint rather than the struggles of grieving peasant families, and this extract focuses on rural disruption rather than royal public health ordinances such as Edward III’s 1349 street-cleaning writ or the 1388 Statute of Cambridge.</p><p>Overall, Source B is highly useful for proving how demographic catastrophe transformed English wages and class relations after 1349.</p>",
+          "model": "<p>Source B is highly useful for showing both the Black Death’s demographic shock and its economic fallout. Henry Knighton records over 380 deaths in one Leicester parish and untended livestock wandering through unharvested corn, matching wider England where 30 to 40 per cent of people died in 1348–1350. Crucially, noting that labourers refused work \"except for double wages\" explains why landlords pushed Parliament to pass the <strong>1351 Statute of Labourers</strong> and why tensions later fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Its provenance deepens its value: written by an Augustinian canon at Leicester Abbey, Knighton was a Midlands eyewitness. Even his bias—calling peasants \"proud and stubborn\"—usefully exposes landlords’ panic as feudal control cracked. Yet this extract omits peasant suffering and royal sanitary writs like 1349. Overall, it is strong evidence of post-plague social upheaval.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -5361,7 +5541,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because Henry Knighton says lots of people died in Leicester and workers asked for double wages.</p>",
+              "text": "<p>Source B is useful because Henry Knighton says lots of people died in Leicester during the Black Death, with 380 dying in one parish. He also says sheep wandered in fields and workers demanded double wages afterwards.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -5376,7 +5556,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is extremely useful to a historian studying the social and economic consequences of the Black Death because it captures both devastating local mortality and the sudden shift in class power. Henry Knighton records over 380 deaths in a single Leicester parish alongside untended sheep and cattle wandering through unharvested corn. From contextual knowledge, this matches wider England, where thirty to forty per cent of the population—roughly 1.5 to 2 million people—died between 1348 and 1350. Crucially, Knighton documents how acute labour shortages empowered surviving peasants to refuse work \"except for double wages,\" directly explaining why fearful landowners pushed Parliament to pass the <strong>1351 Statute of Labourers</strong> and why rising class anger eventually exploded in the <strong>1381 Peasants’ Revolt</strong>.</p><p>The provenance of Source B adds deep historical insight. Written by an Augustinian canon living at wealthy Leicester Abbey, Knighton was a contemporary eyewitness in the Midlands, making his local detail authentic. Even his obvious bias—dismissing surviving peasants as \"proud and stubborn\"—increases the source’s utility by exposing the genuine shock and hostility of medieval landlords watching feudal control crack. At its date, however, Source B has clear limits: it represents an elite monastic landowner’s viewpoint rather than the struggles of grieving peasant families, and this extract focuses on rural disruption rather than royal public health ordinances such as Edward III’s 1349 street-cleaning writ or the 1388 Statute of Cambridge.</p><p>Overall, Source B is highly useful for proving how demographic catastrophe transformed English wages and class relations after 1349.</p>",
+              "text": "<p>Source B is highly useful for showing both the Black Death’s demographic shock and its economic fallout. Henry Knighton records over 380 deaths in one Leicester parish and untended livestock wandering through unharvested corn, matching wider England where 30 to 40 per cent of people died in 1348–1350. Crucially, noting that labourers refused work \"except for double wages\" explains why landlords pushed Parliament to pass the <strong>1351 Statute of Labourers</strong> and why tensions later fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Its provenance deepens its value: written by an Augustinian canon at Leicester Abbey, Knighton was a Midlands eyewitness. Even his bias—calling peasants \"proud and stubborn\"—usefully exposes landlords’ panic as feudal control cracked. Yet this extract omits peasant suffering and royal sanitary writs like 1349. Overall, it is strong evidence of post-plague social upheaval.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -5396,7 +5576,7 @@ export default {
           "question": "Q4. Has religion been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to religion and other factors. [16 marks + 4 SPaG]",
           "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
           "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p>Religion was undoubtedly a dominant factor shaping British medicine during the Middle Ages (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the single main driver of modern medical transformation. In the medieval era, religion acted as a powerful double-edged force. Positively, Christian teachings on charity inspired the founding of over 1,100 English hospitals such as St Bartholomew’s (1123) and St Leonard’s, while monastic scriptoria preserved ancient texts and wealthy abbeys engineered clean lead water conduits and flushing <em>rere-dorters</em>. Across the Islamic world, religious duty similarly encouraged Baghdad’s <em>bimaristan</em> hospitals and scholars like Rhazes, Avicenna, and Abulcasis. Negatively, however, Christian orthodoxy held British medicine back for centuries: because Galen’s belief in one Creator suited Church doctrine, universities taught his flawed animal-based anatomy unchallenged, restricted human dissection, and imprisoned critics like Roger Bacon. During the 1348 Black Death, religious fatalism drove flagellants and prayer processions rather than scientific investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the engine of breakthrough. Gutenberg’s printing press enabled Andreas Vesalius (1543) to circulate accurate human dissections and William Harvey (1628) to prove blood circulation, shattering Galenic authority. In the nineteenth century, improved microscopes allowed Louis Pasteur to prove <strong>Germ Theory (1861)</strong> and Robert Koch to isolate the microbes causing anthrax, tuberculosis, and cholera. Science directly unlocked practical breakthroughs: Joseph Lister applied Pasteur’s work to carbolic antiseptic surgery (1865), Paul Ehrlich created Salvarsan 606 (1909), and twentieth-century genetics, X-rays, and CT/MRI scanners transformed diagnosis. Crucially, individuals like Edward Jenner (1796) and James Simpson (1847) still had to overcome conservative religious opposition—including clergy objecting to cowpox vaccination and childbirth chloroform.</p><p>Even scientific breakthroughs, however, depended upon <strong>Government</strong> and <strong>War</strong> to deliver national impact. Scientific proof alone did not clean industrial slums: it took the 1858 Great Stink, the 1867 Reform Act, and Parliament’s compulsory <strong>1875 Public Health Act</strong> to end <em>laissez-faire</em> and fund Joseph Bazalgette’s London sewers. Likewise, while Alexander Fleming discovered penicillin by chance in 1928, it was the urgency of the Second World War and massive US government funding that allowed Howard Florey and Ernst Chain’s team to mass-produce 2.3 million doses for D-Day. Similarly, wartime social solidarity paved the way for the 1942 Beveridge Report and Aneurin Bevan’s <strong>National Health Service (1948)</strong>, giving every British citizen free access to modern science.</p><p>In conclusion, religion was the defining factor in medieval Britain—preserving learning and charity while freezing theory—but it has not been the main factor since c1000. Instead, <strong>Science and Technology</strong> produced the decisive breakthroughs in understanding and curing disease, while <strong>Government</strong> (often spurred by War and reforming individuals) proved the essential factor that turned laboratory discoveries into nationwide health for the British people.</p>",
+          "model": "<p>Religion deeply shaped British medicine during the Middle Ages (c1000–c1500), yet across the full millennium since c1000 it was neither consistently progressive nor the main driver of modern medical transformation. Positively, Christian charity inspired over 1,100 English hospitals such as St Bartholomew’s in London (1123) and St Leonard’s in York, monastic scriptoria preserved ancient texts, and wealthy abbeys like Canterbury engineered lead water conduits and <em>rere-dorters</em>—while Islamic faith encouraged Baghdad’s <em>bimaristan</em> hospitals and scholars like Rhazes and Avicenna. Negatively, Church support for Galen’s belief in one Creator froze anatomical theory, restricted human dissection, and saw critics like Roger Bacon imprisoned, leaving people turning to flagellants and prayer processions during the 1348 Black Death.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong> and <strong>Communication</strong>—overtook religion as the engine of breakthrough. Gutenberg’s printing press enabled Andreas Vesalius (1543) and William Harvey (1628) to dismantle Galenic mistakes through direct observation and experiment. In the nineteenth century, stronger microscopes and industrial chemical dyes allowed Louis Pasteur to prove <strong>Germ Theory (1861)</strong> and Robert Koch to isolate anthrax, tuberculosis, and cholera microbes—unlocking Joseph Lister’s carbolic antiseptics (1865) and Paul Ehrlich’s Salvarsan 606 (1909), even when individuals like Edward Jenner (1796) and James Simpson (1847) still overcame lingering religious objections.</p><p>Yet scientific discoveries rarely transformed national health until <strong>Government</strong> and <strong>War</strong> intervened. Dr John Snow’s 1854 cholera proof was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended laissez-faire and funded Joseph Bazalgette’s London sewers. Similarly, Alexander Fleming’s chance 1928 penicillin discovery required Second World War urgency and $80 million in US government loans for Howard Florey and Ernst Chain’s team to reach D-Day (1944), while wartime solidarity led to the 1942 Beveridge Report and Aneurin Bevan’s free <strong>NHS (1948)</strong>.</p><p>Overall, religion defined medieval hospital care and preservation while freezing theory, but it was not the main factor since c1000. Instead, <strong>Science and Technology</strong> supplied the decisive cures and understanding, while <strong>Government</strong>—often spurred by Individuals and War—delivered them nationwide.</p>",
           "scaffolding": {
             "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
             "button_label": "Starters & Connectives",
@@ -5429,14 +5609,14 @@ export default {
               "title": "4/16 Basic Factor List",
               "score": "4 / 16 + 1 SPaG",
               "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Religion was very important in medieval medicine because the Church ran hospitals and copied books, but it also stopped people questioning Galen. Later science like Pasteur and government like the NHS were more important.</p>",
+              "text": "<p>Religion was a major factor in medieval medicine because the Christian Church ran over 1,100 hospitals in England and monks copied ancient medical books in monasteries. People also believed God sent the Black Death in 1348 to punish sin, so flagellants whipped themselves and towns held prayer processions.</p><p>However, religion also held medicine back because the Church backed Galen’s books and stopped people dissecting human bodies or questioning old ideas, even imprisoning Roger Bacon. Later, other factors became much more important than religion. Scientists like Louis Pasteur discovered Germ Theory in 1861, and Joseph Lister used carbolic acid in surgery. Governments also passed laws like the 1875 Public Health Act and created the NHS in 1948, so science and government mattered more overall.</p>",
               "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
             },
             "tier_10m": {
               "title": "10/16 Multi-Factor Analysis",
               "score": "10 / 16 + 3 SPaG",
               "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Religion shaped medieval medicine deeply by funding over 1,100 hospitals and preserving ancient manuscripts, while Islamic faith encouraged Rhazes and Avicenna. However, the Christian Church slowed progress by backing Galen and restricting dissection. Other factors later overtook religion: Individuals like Vesalius, Jenner, and Lister broke old theories; Science and Technology brought microscopes and Pasteur’s 1861 Germ Theory; and Government funding created the 1875 Public Health Act and 1948 NHS. Overall, religion dominated medieval medicine, but Science and Government drove modern breakthroughs.</p>",
+              "text": "<p>Religion was the strongest factor in medieval British medicine (c1000–c1500), working in both positive and negative ways. Christian charity inspired over 1,100 English hospitals such as St Bartholomew’s (1123), where nuns offered clean linen, food, and prayer, while monastic libraries preserved Greek and Arabic texts and abbeys like Canterbury built clean water systems. Across the Islamic world, faith also inspired clean <em>bimaristan</em> hospitals and scholars like Rhazes and Avicenna. However, the Christian Church restricted human dissection, imprisoned critics like Roger Bacon, and backed Galen’s animal-based anatomy because it fitted belief in one Creator, leaving doctors helpless in the 1348 Black Death.</p><p>From the Renaissance onwards, other factors overtook religion. The printing press spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation (1628). In the nineteenth century, Science and Technology delivered improved microscopes, enabling Louis Pasteur’s Germ Theory (1861) and Robert Koch’s microbe discoveries for anthrax, TB, and cholera. These directly unlocked Joseph Lister’s carbolic antiseptics (1865) and Paul Ehrlich’s Salvarsan 606 (1909), even though pioneers like Edward Jenner and James Simpson still faced some religious objections.</p><p>Government also became crucial once laissez-faire ended. Parliament funded Joseph Bazalgette’s London sewers after the 1858 Great Stink, passed the compulsory 1875 Public Health Act, and built the free NHS in 1948. Overall, religion dominated the Middle Ages, but Science and Technology and Government were more important in modern medicine.</p>",
               "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
             },
             "tier_16m": {
@@ -5444,7 +5624,7 @@ export default {
               "score": "16 / 16 + 4 SPaG",
               "level": "Level 4 (AQA 16+4 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Religion was undoubtedly a dominant factor shaping British medicine during the Middle Ages (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the single main driver of modern medical transformation. In the medieval era, religion acted as a powerful double-edged force. Positively, Christian teachings on charity inspired the founding of over 1,100 English hospitals such as St Bartholomew’s (1123) and St Leonard’s, while monastic scriptoria preserved ancient texts and wealthy abbeys engineered clean lead water conduits and flushing <em>rere-dorters</em>. Across the Islamic world, religious duty similarly encouraged Baghdad’s <em>bimaristan</em> hospitals and scholars like Rhazes, Avicenna, and Abulcasis. Negatively, however, Christian orthodoxy held British medicine back for centuries: because Galen’s belief in one Creator suited Church doctrine, universities taught his flawed animal-based anatomy unchallenged, restricted human dissection, and imprisoned critics like Roger Bacon. During the 1348 Black Death, religious fatalism drove flagellants and prayer processions rather than scientific investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the engine of breakthrough. Gutenberg’s printing press enabled Andreas Vesalius (1543) to circulate accurate human dissections and William Harvey (1628) to prove blood circulation, shattering Galenic authority. In the nineteenth century, improved microscopes allowed Louis Pasteur to prove <strong>Germ Theory (1861)</strong> and Robert Koch to isolate the microbes causing anthrax, tuberculosis, and cholera. Science directly unlocked practical breakthroughs: Joseph Lister applied Pasteur’s work to carbolic antiseptic surgery (1865), Paul Ehrlich created Salvarsan 606 (1909), and twentieth-century genetics, X-rays, and CT/MRI scanners transformed diagnosis. Crucially, individuals like Edward Jenner (1796) and James Simpson (1847) still had to overcome conservative religious opposition—including clergy objecting to cowpox vaccination and childbirth chloroform.</p><p>Even scientific breakthroughs, however, depended upon <strong>Government</strong> and <strong>War</strong> to deliver national impact. Scientific proof alone did not clean industrial slums: it took the 1858 Great Stink, the 1867 Reform Act, and Parliament’s compulsory <strong>1875 Public Health Act</strong> to end <em>laissez-faire</em> and fund Joseph Bazalgette’s London sewers. Likewise, while Alexander Fleming discovered penicillin by chance in 1928, it was the urgency of the Second World War and massive US government funding that allowed Howard Florey and Ernst Chain’s team to mass-produce 2.3 million doses for D-Day. Similarly, wartime social solidarity paved the way for the 1942 Beveridge Report and Aneurin Bevan’s <strong>National Health Service (1948)</strong>, giving every British citizen free access to modern science.</p><p>In conclusion, religion was the defining factor in medieval Britain—preserving learning and charity while freezing theory—but it has not been the main factor since c1000. Instead, <strong>Science and Technology</strong> produced the decisive breakthroughs in understanding and curing disease, while <strong>Government</strong> (often spurred by War and reforming individuals) proved the essential factor that turned laboratory discoveries into nationwide health for the British people.</p>",
+              "text": "<p>Religion deeply shaped British medicine during the Middle Ages (c1000–c1500), yet across the full millennium since c1000 it was neither consistently progressive nor the main driver of modern medical transformation. Positively, Christian charity inspired over 1,100 English hospitals such as St Bartholomew’s in London (1123) and St Leonard’s in York, monastic scriptoria preserved ancient texts, and wealthy abbeys like Canterbury engineered lead water conduits and <em>rere-dorters</em>—while Islamic faith encouraged Baghdad’s <em>bimaristan</em> hospitals and scholars like Rhazes and Avicenna. Negatively, Church support for Galen’s belief in one Creator froze anatomical theory, restricted human dissection, and saw critics like Roger Bacon imprisoned, leaving people turning to flagellants and prayer processions during the 1348 Black Death.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong> and <strong>Communication</strong>—overtook religion as the engine of breakthrough. Gutenberg’s printing press enabled Andreas Vesalius (1543) and William Harvey (1628) to dismantle Galenic mistakes through direct observation and experiment. In the nineteenth century, stronger microscopes and industrial chemical dyes allowed Louis Pasteur to prove <strong>Germ Theory (1861)</strong> and Robert Koch to isolate anthrax, tuberculosis, and cholera microbes—unlocking Joseph Lister’s carbolic antiseptics (1865) and Paul Ehrlich’s Salvarsan 606 (1909), even when individuals like Edward Jenner (1796) and James Simpson (1847) still overcame lingering religious objections.</p><p>Yet scientific discoveries rarely transformed national health until <strong>Government</strong> and <strong>War</strong> intervened. Dr John Snow’s 1854 cholera proof was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended laissez-faire and funded Joseph Bazalgette’s London sewers. Similarly, Alexander Fleming’s chance 1928 penicillin discovery required Second World War urgency and $80 million in US government loans for Howard Florey and Ernst Chain’s team to reach D-Day (1944), while wartime solidarity led to the 1942 Beveridge Report and Aneurin Bevan’s free <strong>NHS (1948)</strong>.</p><p>Overall, religion defined medieval hospital care and preservation while freezing theory, but it was not the main factor since c1000. Instead, <strong>Science and Technology</strong> supplied the decisive cures and understanding, while <strong>Government</strong>—often spurred by Individuals and War—delivered them nationwide.</p>",
               "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
             }
           }
@@ -6285,9 +6465,69 @@ export default {
       "vocab_cloze_text": "During the [Renaissance], the [Printing press] and London’s [Royal Society] championed the [Scientific method] over blind obedience to Galen. [Andreas Vesalius] rebuilt human anatomy in 1543, [Ambroise Paré] replaced red-hot irons with silk [Ligatures], and [William Harvey] proved in 1628 that the heart pumps blood in one continuous circuit.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "At which Dorset port did the Black Death first land in England in June 1348?",
+            "answer": "Melcombe Regis",
+            "explanation": "A trading ship from France brought plague rats and fleas into Melcombe Regis in June 1348."
+          },
+          {
+            "stage": 2,
+            "question": "What supernatural cause did bishops and villagers blame most widely for the Black Death?",
+            "answer": "God punishing human sin",
+            "explanation": "Most medieval Britons believed an angry God sent the plague to punish pride, greed, and sin."
+          },
+          {
+            "stage": 3,
+            "question": "Who marched from town to town whipping themselves publicly to beg God’s forgiveness?",
+            "answer": "Flagellants",
+            "explanation": "Flagellants whipped their own backs with iron-studded scourges hoping public penance would stop the plague."
+          },
+          {
+            "stage": 4,
+            "question": "What ineffective Galenic treatments did doctors try on plague victims?",
+            "answer": "Bloodletting and lancing swollen buboes",
+            "explanation": "Doctors bled patients, lanced buboes, and applied poultices or live chickens, often speeding up death."
+          },
+          {
+            "stage": 5,
+            "question": "What proportion of Britain’s population was killed by the Black Death by 1350?",
+            "answer": "Between thirty and forty per cent",
+            "explanation": "The Black Death killed around 40% of Britain’s people—around 1.5 to 2 million lives."
+          },
+          {
+            "stage": 1,
+            "question": "How did the bubonic form of the Black Death actually spread?",
+            "answer": "Via fleas living on black rats",
+            "explanation": "Unknown to medieval Britons, fleas living on black rats transmitted the bubonic plague bacterium."
+          },
+          {
+            "stage": 2,
+            "question": "What astrological event of March 1345 did Paris University professors blame?",
+            "answer": "An alignment of Saturn, Jupiter, and Mars",
+            "explanation": "Paris professors blamed a rare March 1345 alignment of Saturn, Jupiter, and Mars for corrupting the air."
+          },
+          {
+            "stage": 3,
+            "question": "What religious measures did archbishops order across English parishes in 1348–1349?",
+            "answer": "Fasting, special Masses, and barefoot processions",
+            "explanation": "Church leaders organised fasting, prayers, relic processions, and tall votive candles to ask God’s mercy."
+          },
+          {
+            "stage": 4,
+            "question": "Why did medieval citizens carry sweet-smelling herbal posies and pomanders?",
+            "answer": "To block miasma using lavender and herbs",
+            "explanation": "Believing bad smells spread disease, people carried lavender and herb posies to ward off miasma."
+          },
+          {
+            "stage": 5,
+            "question": "How did massive population loss immediately affect surviving English farmworkers?",
+            "answer": "Peasants demanded double wages and better food",
+            "explanation": "With crops unharvested and workers scarce, surviving labourers demanded double wages and better conditions."
+          }
+        ]
       },
       "quiz": [
         {
@@ -6607,7 +6847,7 @@ export default {
           "question": "Q2. Explain the significance of William Harvey’s work in the development of medicine in Britain. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>William Harvey’s work was hugely significant in British medicine, even though its immediate impact on everyday patient survival was limited compared with its revolutionary long-term legacy. In the short term, Harvey delivered the decisive blow against ancient <strong>Galenic physiology</strong>. By dissecting cold-blooded animals, measuring blood volume pumped by the heart, and demonstrating one-way valves inside forearm veins in <em>De Motu Cordis</em> (1628), he proved the heart operated as a mechanical pump circulating one continuous blood supply. This directly disproved Galen’s fourteen-century claim that the liver constantly manufactured fresh blood. Crucially, however, Harvey’s immediate clinical impact remained restricted: conservative physicians ridiculed him as \"crack-brained,\" his private practice shrank, microscopes were too weak to reveal capillaries until Marcello Malpighi saw them in 1661, and doctors kept prescribing bloodletting because they still lacked Germ Theory.</p><p>Across later centuries, Harvey’s significance grew enormously in two major ways. First, his rigorous <strong>scientific method</strong>—testing claims through measurement, repeatable forearm experiments, and mathematical calculation rather than quoting ancient authority—inspired the <strong>Royal Society (1660)</strong> and eighteenth-century scientific surgeons like John Hunter. Second, understanding blood circulation laid the indispensable foundation for modern surgery and emergency care. Without knowing how arteries, veins, and a closed circulatory system functioned, Karl Landsteiner’s blood groups (1901), Oswald Robertson’s WWI stored blood banks (1917), and Christiaan Barnard’s heart transplants (1967) would have been impossible. Thus Harvey’s significance shifted from a controversial theoretical challenge in 1628 into a cornerstone of modern medicine.</p>",
+          "model": "<p>William Harvey’s work was hugely significant in British medicine, shifting from limited immediate clinical impact into a foundational pillar of modern healthcare. In the short term, <em>De Motu Cordis</em> (1628) shattered fourteen centuries of <strong>Galenic physiology</strong>: measuring blood flow and testing one-way forearm vein valves proved the heart pumped one fixed blood supply in a closed circuit, rather than the liver burning fresh blood. Even so, everyday care barely changed at once—doctors called him \"crack-brained,\" capillaries remained unseen until 1661, and lacking Germ Theory, physicians bled Charles II in 1685.</p><p>In the longer term, Harvey transformed both scientific method and clinical surgery. His repeatable experiments inspired the <strong>Royal Society (1660)</strong> and John Hunter’s scientific surgery. Above all, mapping circulation later unlocked Karl Landsteiner’s ABO blood groups (1901), Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant—proving Harvey’s discovery underpinned twentieth-century survival.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -6640,14 +6880,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>William Harvey discovered that the heart pumps blood around the body in 1628. This proved Galen was wrong about the liver making blood.</p>",
+              "text": "<p>William Harvey was significant because he discovered that the heart pumps blood around the body in one direction through veins and arteries. He published his book De Motu Cordis in 1628 after studying animal hearts and testing veins. This proved Galen was wrong about the liver making new blood all the time, though many doctors did not believe him at first.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, William Harvey’s 1628 book De Motu Cordis shattered Galen’s 1,400-year-old physiology by proving the heart pumped one fixed blood supply through one-way vein valves, though conservative doctors mocked him and everyday bloodletting continued. In the long term, Harvey’s experimental scientific method became the model for British medicine and later made life-saving blood transfusions and heart surgery possible.</p>",
+              "text": "<p>In the short term, William Harvey’s 1628 book <em>De Motu Cordis</em> was significant because it disproved Galen’s 1,400-year-old theory that the liver constantly manufactured fresh blood. Through animal dissections, measuring pumped blood, and forearm vein experiments, Harvey proved the heart worked like a mechanical pump in a closed circuit—though conservative doctors mocked him and bloodletting continued.</p><p>In the longer term, Harvey’s experimental method inspired the Royal Society (1660) and eighteenth-century surgeons like John Hunter. Understanding blood circulation also eventually made later blood transfusions and heart surgery possible.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -6655,7 +6895,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>William Harvey’s work was hugely significant in British medicine, even though its immediate impact on everyday patient survival was limited compared with its revolutionary long-term legacy. In the short term, Harvey delivered the decisive blow against ancient <strong>Galenic physiology</strong>. By dissecting cold-blooded animals, measuring blood volume pumped by the heart, and demonstrating one-way valves inside forearm veins in <em>De Motu Cordis</em> (1628), he proved the heart operated as a mechanical pump circulating one continuous blood supply. This directly disproved Galen’s fourteen-century claim that the liver constantly manufactured fresh blood. Crucially, however, Harvey’s immediate clinical impact remained restricted: conservative physicians ridiculed him as \"crack-brained,\" his private practice shrank, microscopes were too weak to reveal capillaries until Marcello Malpighi saw them in 1661, and doctors kept prescribing bloodletting because they still lacked Germ Theory.</p><p>Across later centuries, Harvey’s significance grew enormously in two major ways. First, his rigorous <strong>scientific method</strong>—testing claims through measurement, repeatable forearm experiments, and mathematical calculation rather than quoting ancient authority—inspired the <strong>Royal Society (1660)</strong> and eighteenth-century scientific surgeons like John Hunter. Second, understanding blood circulation laid the indispensable foundation for modern surgery and emergency care. Without knowing how arteries, veins, and a closed circulatory system functioned, Karl Landsteiner’s blood groups (1901), Oswald Robertson’s WWI stored blood banks (1917), and Christiaan Barnard’s heart transplants (1967) would have been impossible. Thus Harvey’s significance shifted from a controversial theoretical challenge in 1628 into a cornerstone of modern medicine.</p>",
+              "text": "<p>William Harvey’s work was hugely significant in British medicine, shifting from limited immediate clinical impact into a foundational pillar of modern healthcare. In the short term, <em>De Motu Cordis</em> (1628) shattered fourteen centuries of <strong>Galenic physiology</strong>: measuring blood flow and testing one-way forearm vein valves proved the heart pumped one fixed blood supply in a closed circuit, rather than the liver burning fresh blood. Even so, everyday care barely changed at once—doctors called him \"crack-brained,\" capillaries remained unseen until 1661, and lacking Germ Theory, physicians bled Charles II in 1685.</p><p>In the longer term, Harvey transformed both scientific method and clinical surgery. His repeatable experiments inspired the <strong>Royal Society (1660)</strong> and John Hunter’s scientific surgery. Above all, mapping circulation later unlocked Karl Landsteiner’s ABO blood groups (1901), Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant—proving Harvey’s discovery underpinned twentieth-century survival.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -6675,7 +6915,7 @@ export default {
           "question": "Q3. Compare medieval surgery and Renaissance surgery under Ambroise Paré. In what ways were they similar? [8 marks]",
           "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
           "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One striking similarity between medieval surgery and Renaissance surgery under <strong>Ambroise Paré</strong> lay in how <strong>battlefield trauma drove practical progress faster than university lectures</strong>. In the Middle Ages, English surgeons such as John of Arderne learned real wound care on Hundred Years’ War battlefields rather than inside Latin medical schools, just as Ambroise Paré served for decades as a French military barber-surgeon at engagements such as the 1536 Siege of Turin before printing his illustrated <em>Works on Surgery</em> (1575). In both eras, urgent wartime amputations and shattered bones forced hands-on practitioners to improvise practical external techniques—from medieval wine dressings and opium sponges to Paré’s egg-yolk ointment and mechanical prosthetics.</p><p>A second fundamental similarity lay in the <strong>unconquered barriers of severe pain, shock, and fatal wound infection</strong>. Even though Paré stopped agonising cauterisation with hot irons and boiling oil, neither medieval surgeons nor Renaissance pioneers understood microorganisms or possessed safe general anaesthetics. Patients in 1575 screamed through amputations almost as painfully as patients in 1375, and Paré’s unwashed <strong>silk ligatures</strong> frequently carried lethal sepsis deep inside flesh—limiting surgery in both periods to fast external repairs until nineteenth-century chloroform and Germ Theory arrived.</p>",
+          "model": "<p>One clear similarity between medieval surgery and Renaissance surgery under <strong>Ambroise Paré</strong> was how <strong>battlefield trauma drove practical skill faster than university dogma</strong>. Medieval surgeons such as John of Arderne gained hands-on expertise during the Hundred Years’ War, developing painkilling ointments and probes—just as Paré learned on French battlefields like the 1536 Siege of Turin, replacing boiling oil with soothing egg-yolk ointment and tying arteries with silk ligatures in his 1575 <em>Works on Surgery</em>.</p><p>A second fundamental similarity was the <strong>unconquered barrier of pain, shock, and infection</strong>. Despite Paré’s humane methods, neither era possessed safe general anaesthetics or understood invisible microbes; unwashed silk ligatures still carried lethal sepsis deep inside wounds. In the wider context of pre-industrial medicine (c1000–c1600), surgery in both periods remained limited to quick external repairs until nineteenth-century chloroform (1847) and Germ Theory (1861) solved pain and sepsis.</p>",
           "scaffolding": {
             "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
             "button_label": "Starters & Connectives",
@@ -6708,14 +6948,14 @@ export default {
               "title": "2/8 Simple Comparison",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Both medieval surgeons and Ambroise Paré still had no real anaesthetics, did not know about germs, and saw many patients die from shock and infection.</p>",
+              "text": "<p>Medieval surgery and Renaissance surgery under Ambroise Paré were similar because both worked on battlefields treating soldiers with sword and gunshot wounds. Also, neither medieval surgeons nor Paré had proper anaesthetics to stop pain or knew about germs, so many patients still died from shock and wound infection after operations.</p>",
               "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
             },
             "tier_5m": {
               "title": "5/8 Developed Comparison",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, both medieval barber-surgeons and Ambroise Paré worked amid constant warfare—treating brutal battlefield wounds from arrows, swords, and artillery—and both pushed practical surgical craft ahead of university theory. Secondly, despite Paré’s soothing 1536 ointment and silk ligatures, both eras faced the exact same fatal barriers of unstopped surgical pain and invisible bacterial sepsis before Simpson (1847) and Lister (1865).</p>",
+              "text": "<p>Firstly, both medieval barber-surgeons and Ambroise Paré developed practical skills through warfare rather than university lectures. Medieval English surgeons like John of Arderne learned on Hundred Years’ War battlefields, just as Paré served as a French army surgeon at the 1536 Siege of Turin, where he improvised soothing egg-yolk ointment and used silk ligatures.</p><p>Secondly, both eras faced the same fatal surgical barriers. Neither medieval practitioners nor Paré had effective general anaesthetics or knew about bacteria, so agonising pain, shock, and deadly sepsis from unwashed silk threads continued killing patients in both periods.</p>",
               "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
             },
             "tier_8m": {
@@ -6723,7 +6963,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One striking similarity between medieval surgery and Renaissance surgery under <strong>Ambroise Paré</strong> lay in how <strong>battlefield trauma drove practical progress faster than university lectures</strong>. In the Middle Ages, English surgeons such as John of Arderne learned real wound care on Hundred Years’ War battlefields rather than inside Latin medical schools, just as Ambroise Paré served for decades as a French military barber-surgeon at engagements such as the 1536 Siege of Turin before printing his illustrated <em>Works on Surgery</em> (1575). In both eras, urgent wartime amputations and shattered bones forced hands-on practitioners to improvise practical external techniques—from medieval wine dressings and opium sponges to Paré’s egg-yolk ointment and mechanical prosthetics.</p><p>A second fundamental similarity lay in the <strong>unconquered barriers of severe pain, shock, and fatal wound infection</strong>. Even though Paré stopped agonising cauterisation with hot irons and boiling oil, neither medieval surgeons nor Renaissance pioneers understood microorganisms or possessed safe general anaesthetics. Patients in 1575 screamed through amputations almost as painfully as patients in 1375, and Paré’s unwashed <strong>silk ligatures</strong> frequently carried lethal sepsis deep inside flesh—limiting surgery in both periods to fast external repairs until nineteenth-century chloroform and Germ Theory arrived.</p>",
+              "text": "<p>One clear similarity between medieval surgery and Renaissance surgery under <strong>Ambroise Paré</strong> was how <strong>battlefield trauma drove practical skill faster than university dogma</strong>. Medieval surgeons such as John of Arderne gained hands-on expertise during the Hundred Years’ War, developing painkilling ointments and probes—just as Paré learned on French battlefields like the 1536 Siege of Turin, replacing boiling oil with soothing egg-yolk ointment and tying arteries with silk ligatures in his 1575 <em>Works on Surgery</em>.</p><p>A second fundamental similarity was the <strong>unconquered barrier of pain, shock, and infection</strong>. Despite Paré’s humane methods, neither era possessed safe general anaesthetics or understood invisible microbes; unwashed silk ligatures still carried lethal sepsis deep inside wounds. In the wider context of pre-industrial medicine (c1000–c1600), surgery in both periods remained limited to quick external repairs until nineteenth-century chloroform (1847) and Germ Theory (1861) solved pain and sepsis.</p>",
               "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
             }
           }
@@ -7550,9 +7790,69 @@ export default {
       "vocab_cloze_text": "While [Thomas Sydenham] promoted bedside care and imported [Cinchona bark], unregulated [Quackery] sold alcoholic [Patent medicines] to desperate buyers. During the 1665 Great Plague, [Plague doctors] wore beak masks while the [Lord Mayor’s orders] enforced strict house quarantine. By the 1700s, [Voluntary hospitals] such as Guy’s and Thomas Coram’s [Foundling Hospital] shifted British care towards curing patients.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "How did Johannes Gutenberg’s printing press transform medical communication?",
+            "answer": "It reproduced cheap, identical books with accurate diagrams",
+            "explanation": "Printing spread accurate diagrams cheaply across Europe outside Church scriptoria."
+          },
+          {
+            "stage": 2,
+            "question": "At which Italian university did Andreas Vesalius conduct hands-on human dissections?",
+            "answer": "The University of Padua",
+            "explanation": "At Padua, Vesalius climbed down from the lectern to dissect executed criminals himself."
+          },
+          {
+            "stage": 3,
+            "question": "What chance event happened to French army surgeon Ambroise Paré at Turin in 1536?",
+            "answer": "He ran out of boiling elderberry oil",
+            "explanation": "Running out of boiling oil forced Paré to improvise a soothing ointment for gunshot wounds."
+          },
+          {
+            "stage": 4,
+            "question": "What had ancient Roman physician Galen wrongly claimed about how blood worked?",
+            "answer": "The liver constantly made new blood that was burned up",
+            "explanation": "Galen taught that the liver continuously produced fresh blood consumed as bodily fuel."
+          },
+          {
+            "stage": 5,
+            "question": "How did many conservative doctors initially react to William Harvey’s 1628 discovery?",
+            "answer": "They attacked him as crack-brained and patients stopped hiring him",
+            "explanation": "Traditional doctors ridiculed Harvey and fearful patients left him; schools took decades to accept circulation."
+          },
+          {
+            "stage": 1,
+            "question": "In which year did King Charles II grant a royal charter to the Royal Society in London?",
+            "answer": "1660",
+            "explanation": "The Royal Society received its charter in 1660 to champion experimental science."
+          },
+          {
+            "stage": 2,
+            "question": "In what year did Andreas Vesalius publish On the Fabric of the Human Body?",
+            "answer": "1543",
+            "explanation": "Vesalius published De Humani Corporis Fabrica in 1543, transforming anatomical study."
+          },
+          {
+            "stage": 3,
+            "question": "What ingredients did Ambroise Paré mix into his soothing battlefield ointment?",
+            "answer": "Egg yolks, oil of roses, and turpentine",
+            "explanation": "Paré’s ointment of egg yolks, rose oil, and turpentine healed soldiers far more gently than boiling oil."
+          },
+          {
+            "stage": 4,
+            "question": "In what year did William Harvey publish De Motu Cordis proving blood circulation?",
+            "answer": "1628",
+            "explanation": "Harvey published De Motu Cordis in 1628, proving the heart pumped one fixed blood supply."
+          },
+          {
+            "stage": 5,
+            "question": "Which Italian scientist finally used a microscope in 1661 to spot the capillaries Harvey predicted?",
+            "answer": "Marcello Malpighi",
+            "explanation": "Weak lenses stopped Harvey seeing capillaries until Marcello Malpighi observed them in 1661."
+          }
+        ]
       },
       "quiz": [
         {
@@ -7883,7 +8183,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is very useful to a historian studying responses to the Great Plague of London (1665) because its nine contemporary panels capture both the social divide in escape and the organised civic emergency inside the city. The scenes show wealthy citizens fleeing London by horse-drawn coach and riverboat, matching contextual knowledge that King Charles II and rich families evacuated to the countryside while poor workers stayed trapped in crowded parishes. Other panels illustrate shrouded corpses piled onto night-time dead carts and buried in mass trenches, reflecting the staggering death toll of 70,000 to 100,000 Londoners recorded in the weekly <strong>Bills of Mortality</strong> and the strict burial rules imposed under the <strong>Lord Mayor’s orders</strong> (which banned large daytime funerals and plays).</p><p>The provenance of Source A adds strong value. Printed as a cheap public broadside in London in 1665 itself, its purpose was to inform terrified citizens, warn against sin (\"Lord Have Mercy Upon Us\"), and document the unfolding crisis as it happened. Its religious heading confirms strong continuity with 1348 beliefs that God punished sin through plague. At its 1665 date, however, Source A is selective: dramatic street scenes do not reveal private beliefs in <strong>miasma</strong>, the herb-stuffed beak masks worn by <strong>plague doctors</strong>, the 40-day red-cross house lock-ins enforced by watchmen, or the counterproductive slaughter of 40,000 dogs and 200,000 cats that let plague rats multiply.</p><p>Overall, Source A is highly useful visual evidence of panic, flight, and civic crisis management in 1665, best read alongside eyewitness diaries like Samuel Pepys and the Lord Mayor’s printed regulations.</p>",
+          "model": "<p>Source A is very useful for showing both the social divide in fleeing London and civic emergency action during the 1665 Great Plague. Its nine scenes depict wealthy citizens escaping by coach and riverboat—matching King Charles II’s evacuation while poor workers stayed behind—alongside night dead carts and mass burials reflecting the 70,000 to 100,000 deaths tallied in weekly <strong>Bills of Mortality</strong> under the <strong>Lord Mayor’s orders</strong>.</p><p>Its provenance adds strong value: printed as a cheap London broadside in 1665 (\"Lord Have Mercy Upon Us\"), it aimed to warn sinners and document the unfolding crisis, confirming continuing religious fear. Yet one broadside omits private <strong>miasma</strong> beliefs, herb-masked <strong>plague doctors</strong>, red-cross house watchmen, and the fatal slaughter of 40,000 dogs and 200,000 cats. Overall, it is vivid visual evidence best paired with Pepys’s diary.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -7916,7 +8216,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because it shows people running away from London in 1665 and carts carrying dead bodies to burial pits.</p>",
+              "text": "<p>Source A is useful because it shows nine pictures of the Great Plague in London in 1665. People are escaping by boat and coach while carts take dead bodies to big burial pits at night, which shows how scary the plague was.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -7931,7 +8231,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is very useful to a historian studying responses to the Great Plague of London (1665) because its nine contemporary panels capture both the social divide in escape and the organised civic emergency inside the city. The scenes show wealthy citizens fleeing London by horse-drawn coach and riverboat, matching contextual knowledge that King Charles II and rich families evacuated to the countryside while poor workers stayed trapped in crowded parishes. Other panels illustrate shrouded corpses piled onto night-time dead carts and buried in mass trenches, reflecting the staggering death toll of 70,000 to 100,000 Londoners recorded in the weekly <strong>Bills of Mortality</strong> and the strict burial rules imposed under the <strong>Lord Mayor’s orders</strong> (which banned large daytime funerals and plays).</p><p>The provenance of Source A adds strong value. Printed as a cheap public broadside in London in 1665 itself, its purpose was to inform terrified citizens, warn against sin (\"Lord Have Mercy Upon Us\"), and document the unfolding crisis as it happened. Its religious heading confirms strong continuity with 1348 beliefs that God punished sin through plague. At its 1665 date, however, Source A is selective: dramatic street scenes do not reveal private beliefs in <strong>miasma</strong>, the herb-stuffed beak masks worn by <strong>plague doctors</strong>, the 40-day red-cross house lock-ins enforced by watchmen, or the counterproductive slaughter of 40,000 dogs and 200,000 cats that let plague rats multiply.</p><p>Overall, Source A is highly useful visual evidence of panic, flight, and civic crisis management in 1665, best read alongside eyewitness diaries like Samuel Pepys and the Lord Mayor’s printed regulations.</p>",
+              "text": "<p>Source A is very useful for showing both the social divide in fleeing London and civic emergency action during the 1665 Great Plague. Its nine scenes depict wealthy citizens escaping by coach and riverboat—matching King Charles II’s evacuation while poor workers stayed behind—alongside night dead carts and mass burials reflecting the 70,000 to 100,000 deaths tallied in weekly <strong>Bills of Mortality</strong> under the <strong>Lord Mayor’s orders</strong>.</p><p>Its provenance adds strong value: printed as a cheap London broadside in 1665 (\"Lord Have Mercy Upon Us\"), it aimed to warn sinners and document the unfolding crisis, confirming continuing religious fear. Yet one broadside omits private <strong>miasma</strong> beliefs, herb-masked <strong>plague doctors</strong>, red-cross house watchmen, and the fatal slaughter of 40,000 dogs and 200,000 cats. Overall, it is vivid visual evidence best paired with Pepys’s diary.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -7951,7 +8251,7 @@ export default {
           "question": "Q3. Explain two ways in which reactions to the Black Death (1348–1349) and the Great Plague of London (1665) were similar or different. [8 marks]",
           "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
           "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One striking <strong>similarity</strong> between reactions to the Black Death (1348–1349) and the Great Plague of London (1665) was continuity in medical beliefs about causes and personal prevention. Despite three centuries separating the outbreaks—and Renaissance breakthroughs by Vesalius and Harvey—neither era understood germs, rats, or fleas. In 1348 bishops blamed God punishing sin, Paris professors cited a 1345 alignment of planets, and citizens carried herbal posies against poisonous <strong>miasma</strong>. In 1665 Londoners still prayed \"Lord have mercy upon us,\" blamed comets, burned smoky street fires, chewed tobacco (as Samuel Pepys noted), and hired <strong>plague doctors</strong> in herb-stuffed beak masks to filter bad air. In the broader context of pre-microbiology medicine, both epidemics show how little understanding of infectious disease had progressed.</p><p>However, one major <strong>difference</strong> lay in the scale and organisation of <strong>local government intervention</strong>. During the 1348–1349 Black Death, King Edward III issued clean-up writs and ports tried basic quarantine, yet medieval town councils lacked funds, records, and officials to enforce lasting controls—while religious flagellants marched freely through towns spreading pneumonic plague. By 1665, urban civic government was far more organised: London’s <strong>Lord Mayor’s orders</strong> appointed female \"searchers\" to tally parish deaths in printed weekly <strong>Bills of Mortality</strong>, nailed infected homes shut for forty days with painted red crosses and armed watchmen, banned theatres and daytime funerals, and ordered daily street sweeping. Even though misguided measures like killing 40,000 dogs and 200,000 cats backfired, 1665 marked a clear shift towards stronger municipal authority.</p>",
+          "model": "<p>One strong <strong>similarity</strong> between reactions to the Black Death (1348–1349) and the Great Plague (1665) was continuity in beliefs about causes and personal protection. Despite Renaissance anatomical advances, neither era understood rat-flea bacteria. In 1348, Britons blamed God’s anger, a 1345 planetary alignment, and <strong>miasma</strong>, carrying herbal posies; in 1665, Londoners still prayed, blamed comets, lit street fires, chewed tobacco, and hired beak-masked <strong>plague doctors</strong>—showing how slowly infectious-disease understanding progressed before microbiology.</p><p>However, a major <strong>difference</strong> lay in <strong>local government organisation</strong>. Medieval councils lacked funding and staff to sustain Edward III’s 1349 writs while flagellants spread infection. By 1665, London’s <strong>Lord Mayor’s orders</strong> employed female \"searchers\" for weekly <strong>Bills of Mortality</strong>, nailed red-cross homes shut for forty days under watchmen, and banned plays. In wider seventeenth-century context, although killing dogs and cats worsened rat numbers, 1665 showed far stronger municipal authority.</p>",
           "scaffolding": {
             "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
             "button_label": "Starters & Connectives",
@@ -7984,7 +8284,7 @@ export default {
               "title": "2/8 Simple Comparison",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Comparison)",
-              "text": "<p>In both 1348 and 1665 people blamed God and bad smells. However, in 1665 the Lord Mayor made much stricter rules with red crosses and watchmen.</p>",
+              "text": "<p>Reactions to the Black Death in 1348 and the Great Plague in 1665 were similar because in both outbreaks people thought God was punishing them and blamed bad smells called miasma. They were different because in 1665 London’s Lord Mayor made much stricter rules, putting red crosses on doors and hiring watchmen.</p>",
               "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
             },
             "tier_5m": {
@@ -7999,7 +8299,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One striking <strong>similarity</strong> between reactions to the Black Death (1348–1349) and the Great Plague of London (1665) was continuity in medical beliefs about causes and personal prevention. Despite three centuries separating the outbreaks—and Renaissance breakthroughs by Vesalius and Harvey—neither era understood germs, rats, or fleas. In 1348 bishops blamed God punishing sin, Paris professors cited a 1345 alignment of planets, and citizens carried herbal posies against poisonous <strong>miasma</strong>. In 1665 Londoners still prayed \"Lord have mercy upon us,\" blamed comets, burned smoky street fires, chewed tobacco (as Samuel Pepys noted), and hired <strong>plague doctors</strong> in herb-stuffed beak masks to filter bad air. In the broader context of pre-microbiology medicine, both epidemics show how little understanding of infectious disease had progressed.</p><p>However, one major <strong>difference</strong> lay in the scale and organisation of <strong>local government intervention</strong>. During the 1348–1349 Black Death, King Edward III issued clean-up writs and ports tried basic quarantine, yet medieval town councils lacked funds, records, and officials to enforce lasting controls—while religious flagellants marched freely through towns spreading pneumonic plague. By 1665, urban civic government was far more organised: London’s <strong>Lord Mayor’s orders</strong> appointed female \"searchers\" to tally parish deaths in printed weekly <strong>Bills of Mortality</strong>, nailed infected homes shut for forty days with painted red crosses and armed watchmen, banned theatres and daytime funerals, and ordered daily street sweeping. Even though misguided measures like killing 40,000 dogs and 200,000 cats backfired, 1665 marked a clear shift towards stronger municipal authority.</p>",
+              "text": "<p>One strong <strong>similarity</strong> between reactions to the Black Death (1348–1349) and the Great Plague (1665) was continuity in beliefs about causes and personal protection. Despite Renaissance anatomical advances, neither era understood rat-flea bacteria. In 1348, Britons blamed God’s anger, a 1345 planetary alignment, and <strong>miasma</strong>, carrying herbal posies; in 1665, Londoners still prayed, blamed comets, lit street fires, chewed tobacco, and hired beak-masked <strong>plague doctors</strong>—showing how slowly infectious-disease understanding progressed before microbiology.</p><p>However, a major <strong>difference</strong> lay in <strong>local government organisation</strong>. Medieval councils lacked funding and staff to sustain Edward III’s 1349 writs while flagellants spread infection. By 1665, London’s <strong>Lord Mayor’s orders</strong> employed female \"searchers\" for weekly <strong>Bills of Mortality</strong>, nailed red-cross homes shut for forty days under watchmen, and banned plays. In wider seventeenth-century context, although killing dogs and cats worsened rat numbers, 1665 showed far stronger municipal authority.</p>",
               "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
             }
           }
@@ -8847,9 +9147,69 @@ export default {
       "vocab_cloze_text": "After breaking from barbers in 1745 to form the [Company of Surgeons], [John Hunter] pioneered [Scientific surgery] by curing a coachman’s [Popliteal aneurysm] without amputation. To build his [Hunterian Museum], London schools bought corpses from illegal [Resurrection men] until the 1832 [Anatomy Act], while formal colleges favoured [Man-midwives] over experienced female healers.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "Which New World plant imported from Peru genuinely cured malaria fevers in the 1600s?",
+            "answer": "Cinchona bark",
+            "explanation": "Cinchona bark contained natural quinine and offered an effective imported cure for malaria."
+          },
+          {
+            "stage": 2,
+            "question": "Who were \"quacks\" in seventeenth- and eighteenth-century Britain?",
+            "answer": "Untrained salesmen hawking fake miracle cures",
+            "explanation": "Quacks dressed flamboyantly at fairs and in newspapers to sell unregulated miracle cure-alls."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how many Londoners died during the Great Plague of 1665?",
+            "answer": "Between 70,000 and 100,000 people",
+            "explanation": "The 1665 Great Plague killed almost a quarter of London’s population—70,000 to 100,000 people."
+          },
+          {
+            "stage": 4,
+            "question": "What words were painted beside a foot-tall red cross on quarantined London doors in 1665?",
+            "answer": "Lord have mercy upon us",
+            "explanation": "Under the Lord Mayor’s orders, infected homes were locked for forty days with red crosses and watchmen."
+          },
+          {
+            "stage": 5,
+            "question": "Why had almost all medieval English hospitals disappeared during the 1530s?",
+            "answer": "King Henry VIII closed England’s monasteries",
+            "explanation": "Henry VIII’s Dissolution of the Monasteries closed over a thousand monastic hospices overnight."
+          },
+          {
+            "stage": 1,
+            "question": "Which London physician became known as \"the English Hippocrates\" for championing bedside observation?",
+            "answer": "Thomas Sydenham",
+            "explanation": "Thomas Sydenham urged doctors to watch symptoms closely rather than rely blindly on old books."
+          },
+          {
+            "stage": 2,
+            "question": "Which branded cure-all was one of Britain’s most famous eighteenth-century patent medicines?",
+            "answer": "Daffy’s Elixir",
+            "explanation": "Daffy’s Elixir and Dr James’s Fever Powder were widely advertised commercial patent medicines."
+          },
+          {
+            "stage": 3,
+            "question": "What weekly printed sheets tallied London’s rising plague deaths parish by parish in 1665?",
+            "answer": "The Bills of Mortality",
+            "explanation": "Weekly printed Bills of Mortality tracked deaths across London’s parishes, peaking above 7,000 a week."
+          },
+          {
+            "stage": 4,
+            "question": "What job did elderly women called \"searchers\" perform under London’s 1665 orders?",
+            "answer": "Inspecting corpses to report plague deaths",
+            "explanation": "Parish searchers inspected bodies so clerks could compile weekly Bills of Mortality and lock up infected homes."
+          },
+          {
+            "stage": 5,
+            "question": "How were eighteenth-century voluntary hospitals such as Guy’s (1724) funded?",
+            "answer": "By wealthy private philanthropists and subscribers",
+            "explanation": "Rich merchants and subscribers funded voluntary hospitals like Westminster, Guy’s, and St George’s."
+          }
+        ]
       },
       "quiz": [
         {
@@ -9180,7 +9540,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is highly useful to a historian studying changes in eighteenth-century medical thinking because its content captures the very essence of the Enlightenment <strong>scientific method</strong> replacing blind reliance on ancient books. Writing about biological observations on hedgehogs, John Hunter challenges his former pupil: \"why think? Why not try the experiment?\" and urges him to \"repeat all the experiments\" to find proof. From contextual knowledge, this exact mindset defined Hunter’s <strong>scientific surgery</strong>—seen when he used anatomical experiments to tie a coachman’s thigh artery in 1785 rather than amputating—and directly inspired <strong>Edward Jenner</strong> to conduct his famous 1796 cowpox vaccination trials on James Phipps and twenty-three further cases before publishing in 1798.</p><p>The provenance of Source A makes it especially trustworthy. Written as a private, informal letter in August 1775 from Hunter in London to his trusted ex-student Jenner in Gloucestershire—never intended for public self-promotion—it offers unguarded evidence that experimental testing was a genuine daily habit among Britain’s leading scientific network, not mere rhetoric. However, at its 1775 date, Source A reflects only an elite scientific vanguard linked to the Royal Society and London’s voluntary hospitals. It does not reveal the continuing realities of eighteenth-century medicine for ordinary Britons: booming unregulated <strong>quackery</strong>, painful operations without anaesthetics, high hospital infection rates, or the exclusion of experienced female healers from male surgical colleges.</p><p>Overall, Source A is extraordinarily useful for illuminating the experimental spirit driving eighteenth-century scientific progress, provided historians balance it against slower everyday clinical realities.</p>",
+          "model": "<p>Source A is highly useful for capturing the experimental spirit transforming eighteenth-century British medical thinking. In the extract, <strong>John Hunter</strong> urges his former pupil Edward Jenner to stop guessing about hedgehog observations and \"repeat all the experiments\" for proof. This reflects Hunter’s own <strong>scientific surgery</strong>—such as tying a coachman’s thigh artery in 1785 instead of amputating—and directly inspired <strong>Jenner’s</strong> 1796 cowpox vaccination trials.</p><p>Its provenance makes it especially reliable: written as an unguarded 1775 private letter from London to Gloucestershire rather than for public fame, it proves experimental testing was genuine daily practice among Royal Society circles. Yet at 1775, it reflects only an elite scientific network, omitting unregulated <strong>quackery</strong>, painful operations without anaesthetics, hospital sepsis, and the exclusion of female midwives. Overall, it is invaluable evidence of Enlightenment methodology.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -9213,7 +9573,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because John Hunter tells Edward Jenner to stop just thinking and try the experiment instead.</p>",
+              "text": "<p>Source A is useful because John Hunter writes to Edward Jenner in 1775 saying \"why think? Why not try the experiment?\" This shows doctors in the eighteenth century were starting to do experiments instead of just reading old books.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -9228,7 +9588,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is highly useful to a historian studying changes in eighteenth-century medical thinking because its content captures the very essence of the Enlightenment <strong>scientific method</strong> replacing blind reliance on ancient books. Writing about biological observations on hedgehogs, John Hunter challenges his former pupil: \"why think? Why not try the experiment?\" and urges him to \"repeat all the experiments\" to find proof. From contextual knowledge, this exact mindset defined Hunter’s <strong>scientific surgery</strong>—seen when he used anatomical experiments to tie a coachman’s thigh artery in 1785 rather than amputating—and directly inspired <strong>Edward Jenner</strong> to conduct his famous 1796 cowpox vaccination trials on James Phipps and twenty-three further cases before publishing in 1798.</p><p>The provenance of Source A makes it especially trustworthy. Written as a private, informal letter in August 1775 from Hunter in London to his trusted ex-student Jenner in Gloucestershire—never intended for public self-promotion—it offers unguarded evidence that experimental testing was a genuine daily habit among Britain’s leading scientific network, not mere rhetoric. However, at its 1775 date, Source A reflects only an elite scientific vanguard linked to the Royal Society and London’s voluntary hospitals. It does not reveal the continuing realities of eighteenth-century medicine for ordinary Britons: booming unregulated <strong>quackery</strong>, painful operations without anaesthetics, high hospital infection rates, or the exclusion of experienced female healers from male surgical colleges.</p><p>Overall, Source A is extraordinarily useful for illuminating the experimental spirit driving eighteenth-century scientific progress, provided historians balance it against slower everyday clinical realities.</p>",
+              "text": "<p>Source A is highly useful for capturing the experimental spirit transforming eighteenth-century British medical thinking. In the extract, <strong>John Hunter</strong> urges his former pupil Edward Jenner to stop guessing about hedgehog observations and \"repeat all the experiments\" for proof. This reflects Hunter’s own <strong>scientific surgery</strong>—such as tying a coachman’s thigh artery in 1785 instead of amputating—and directly inspired <strong>Jenner’s</strong> 1796 cowpox vaccination trials.</p><p>Its provenance makes it especially reliable: written as an unguarded 1775 private letter from London to Gloucestershire rather than for public fame, it proves experimental testing was genuine daily practice among Royal Society circles. Yet at 1775, it reflects only an elite scientific network, omitting unregulated <strong>quackery</strong>, painful operations without anaesthetics, hospital sepsis, and the exclusion of female midwives. Overall, it is invaluable evidence of Enlightenment methodology.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -9248,7 +9608,7 @@ export default {
           "question": "Q2. Explain the significance of John Hunter in the development of British surgery. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>John Hunter was hugely significant in turning British surgery from an apprentice-run craft into a respected scientific profession, with an impact that deepened from his own lifetime into the nineteenth century. In the short term (1748–1793), Hunter replaced surgical habit with the <strong>scientific method</strong>. Drawing on battlefield experience in the Seven Years’ War and hundreds of dissections, he demonstrated that careful observation could save limbs and lives. Most famously, in 1785 he cured a coachman’s popliteal aneurysm by tying the main thigh artery rather than performing a deadly amputation—applying knowledge gained from animal experiments on deer antlers. Simultaneously, he assembled nearly 14,000 preserved specimens in his Leicester Square museum, giving British doctors an unprecedented comparative library of healthy and diseased anatomy. Even so, his immediate impact on survival had clear limits: without anaesthetics or antiseptics, up to half of hospital surgery patients still died of shock and infection.</p><p>In the longer term, Hunter’s greatest significance lay in institutional status and education. Following the 1745 split from barbers, Hunter’s election to the Royal Society, appointment as Surgeon to King George III, and published English treatises on blood, teeth, and gunshot wounds proved surgery required scientific intellect—paving the way for the <strong>Royal College of Surgeons (1800)</strong> and Parliament buying his Hunterian Museum. Crucially, at St George’s Hospital he trained hundreds of British and American surgeons, urging pupils like <strong>Edward Jenner</strong>: \"Why think? Why not try the experiment?\" That experimental mindset directly inspired Jenner’s 1796 smallpox vaccine and the nineteenth-century surgical revolution of Simpson and Lister.</p>",
+          "model": "<p>John Hunter was hugely significant in turning British surgery from an apprentice craft into an evidence-based science, with an impact extending far beyond his lifetime. In the short term (1748–1793), he replaced guesswork with the <strong>scientific method</strong>: studying Seven Years’ War gunshot wounds, assembling nearly 14,000 diseased and healthy specimens, and curing a coachman’s 1785 knee aneurysm by tying the thigh artery instead of amputating. Still, lacking anaesthetics and antiseptics, up to half of surgical patients continued dying from shock and infection.</p><p>In the longer term, Hunter transformed surgical status and education. Following the 1745 split from barbers, his Royal Society fellowship, royal appointments, and English treatises lifted surgeons beside physicians, leading to the <strong>Royal College of Surgeons (1800)</strong> and Parliament purchasing his museum. Training hundreds of students at St George’s Hospital—urging <strong>Edward Jenner</strong> \"Why not try the experiment?\"—directly inspired Jenner’s 1796 vaccine and nineteenth-century surgical pioneers.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -9281,14 +9641,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>John Hunter was important because he saved a man’s leg in 1785 without cutting it off, collected 14,000 specimens, and taught Edward Jenner.</p>",
+              "text": "<p>John Hunter was significant because he was a famous Scottish surgeon in London who dissected hundreds of bodies and collected nearly 14,000 specimens. In 1785 he saved a coachman’s leg by tying off a blood vessel instead of amputating it. He also trained hundreds of students at St George’s Hospital, including Edward Jenner.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, John Hunter promoted scientific surgery through careful experimentation—saving a coachman’s leg from a popliteal aneurysm in 1785 and proving surgeons should not probe deep gunshot wounds—while building a 14,000-specimen anatomical museum. In the long term, Hunter trained hundreds of British surgeons at St George’s Hospital (including Edward Jenner) with his motto \"Don’t think, try,\" transforming surgery from a rough trade into a respected scientific profession, even though pain and infection stayed unsolved until the 1800s.</p>",
+              "text": "<p>In the short term, John Hunter promoted scientific surgery through careful testing. After treating gunshot wounds in the Seven Years’ War, he saved a coachman’s leg from a popliteal aneurysm in 1785 by tying the thigh artery rather than amputating, using lessons from deer-antler experiments. He also built a 14,000-specimen museum in Leicester Square for anatomical study.</p><p>In the longer term, Hunter raised surgery’s professional status after the 1745 split from barbers, helping pave the way for the Royal College of Surgeons (1800). Teaching hundreds of pupils at St George’s Hospital—including Edward Jenner—spread his experimental mindset into nineteenth-century medicine.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -9296,7 +9656,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>John Hunter was hugely significant in turning British surgery from an apprentice-run craft into a respected scientific profession, with an impact that deepened from his own lifetime into the nineteenth century. In the short term (1748–1793), Hunter replaced surgical habit with the <strong>scientific method</strong>. Drawing on battlefield experience in the Seven Years’ War and hundreds of dissections, he demonstrated that careful observation could save limbs and lives. Most famously, in 1785 he cured a coachman’s popliteal aneurysm by tying the main thigh artery rather than performing a deadly amputation—applying knowledge gained from animal experiments on deer antlers. Simultaneously, he assembled nearly 14,000 preserved specimens in his Leicester Square museum, giving British doctors an unprecedented comparative library of healthy and diseased anatomy. Even so, his immediate impact on survival had clear limits: without anaesthetics or antiseptics, up to half of hospital surgery patients still died of shock and infection.</p><p>In the longer term, Hunter’s greatest significance lay in institutional status and education. Following the 1745 split from barbers, Hunter’s election to the Royal Society, appointment as Surgeon to King George III, and published English treatises on blood, teeth, and gunshot wounds proved surgery required scientific intellect—paving the way for the <strong>Royal College of Surgeons (1800)</strong> and Parliament buying his Hunterian Museum. Crucially, at St George’s Hospital he trained hundreds of British and American surgeons, urging pupils like <strong>Edward Jenner</strong>: \"Why think? Why not try the experiment?\" That experimental mindset directly inspired Jenner’s 1796 smallpox vaccine and the nineteenth-century surgical revolution of Simpson and Lister.</p>",
+              "text": "<p>John Hunter was hugely significant in turning British surgery from an apprentice craft into an evidence-based science, with an impact extending far beyond his lifetime. In the short term (1748–1793), he replaced guesswork with the <strong>scientific method</strong>: studying Seven Years’ War gunshot wounds, assembling nearly 14,000 diseased and healthy specimens, and curing a coachman’s 1785 knee aneurysm by tying the thigh artery instead of amputating. Still, lacking anaesthetics and antiseptics, up to half of surgical patients continued dying from shock and infection.</p><p>In the longer term, Hunter transformed surgical status and education. Following the 1745 split from barbers, his Royal Society fellowship, royal appointments, and English treatises lifted surgeons beside physicians, leading to the <strong>Royal College of Surgeons (1800)</strong> and Parliament purchasing his museum. Training hundreds of students at St George’s Hospital—urging <strong>Edward Jenner</strong> \"Why not try the experiment?\"—directly inspired Jenner’s 1796 vaccine and nineteenth-century surgical pioneers.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -10120,9 +10480,69 @@ export default {
       "vocab_cloze_text": "Before 1796, [Lady Mary Wortley Montagu] brought Turkish [Inoculation] to fight deadly [Smallpox], yet live pus remained risky. In 1796, [Edward Jenner] pioneered safe cowpox [Vaccination]. Supported by London’s [Royal Jennerian Society], Parliament passed the 1853 [Compulsory Vaccination Act], sparking protests from the [Anti-Vaccination League] before smallpox deaths plunged.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "In what year did London surgeons split away from barbers to form the Company of Surgeons?",
+            "answer": "1745",
+            "explanation": "London surgeons broke from barbers in 1745 and won a royal charter as the Royal College of Surgeons in 1800."
+          },
+          {
+            "stage": 2,
+            "question": "During which conflict did John Hunter gain crucial experience treating gunshot wounds?",
+            "answer": "The Seven Years’ War",
+            "explanation": "Serving as an army surgeon in the Seven Years’ War taught Hunter that probing deep bullets often did harm."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how many human and animal specimens did John Hunter preserve in his collection?",
+            "answer": "Nearly 14,000 specimens",
+            "explanation": "Hunter’s Leicester Square collection held nearly 14,000 specimens, later bought for the Hunterian Museum."
+          },
+          {
+            "stage": 4,
+            "question": "At which London voluntary hospital did John Hunter serve as surgeon and teacher from 1768?",
+            "answer": "St George’s Hospital",
+            "explanation": "Hunter taught hundreds of surgical pupils at St George’s Hospital alongside serving King George III."
+          },
+          {
+            "stage": 5,
+            "question": "Why did eighteenth-century surgeons still have to amputate limbs in under two minutes?",
+            "answer": "They had no safe anaesthetics to stop pain and shock",
+            "explanation": "Without anaesthetics, speed was the only way to limit agony and lethal surgical shock."
+          },
+          {
+            "stage": 1,
+            "question": "What title did the Company of Surgeons receive by royal charter in 1800?",
+            "answer": "The Royal College of Surgeons",
+            "explanation": "Becoming the Royal College of Surgeons in 1800 marked surgeons’ new professional status."
+          },
+          {
+            "stage": 2,
+            "question": "What condition behind a coachman’s knee did John Hunter famously cure in 1785?",
+            "answer": "A popliteal aneurysm",
+            "explanation": "Hunter tied the main thigh artery above the aneurysm so smaller vessels fed the leg, saving it."
+          },
+          {
+            "stage": 3,
+            "question": "Who were the \"resurrection men\" hired by eighteenth-century London anatomy schools?",
+            "answer": "Illegal grave-robbers supplying fresh corpses",
+            "explanation": "Because only executed murderers could legally be dissected, schools bought dug-up bodies from resurrection men."
+          },
+          {
+            "stage": 4,
+            "question": "What famous advice did John Hunter write to his former pupil Edward Jenner?",
+            "answer": "Why think? Why not try the experiment?",
+            "explanation": "Hunter’s motto \"Don’t think, try\" captured Enlightenment experimental science."
+          },
+          {
+            "stage": 5,
+            "question": "Why did up to half of hospital surgery patients still die after operations in the 1700s?",
+            "answer": "Dirty coats and unwashed knives caused deadly infection",
+            "explanation": "Without Germ Theory or antiseptics, blood-encrusted frock coats and dirty instruments spread sepsis."
+          }
+        ]
       },
       "quiz": [
         {
@@ -10453,7 +10873,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is highly useful to a historian studying public reactions to vaccination because it reveals both the fierce medical rivalry Jenner faced and how British opinion had started swinging in his favour by 1808. Visually, the print depicts <strong>Edward Jenner</strong> and two allies forcefully chasing away three panicked anti-vaccination doctors while corpses of smallpox victims lie underfoot—symbolising the claim that opponents were literally costing lives. From contextual knowledge, this accurately reflects how established London <strong>smallpox inoculators</strong> led bitter campaigns against cheap cowpox vaccination to protect their lucrative fees, alongside religious critics and early satirists like <strong>James Gillray</strong> (whose 1802 Cow-Pock cartoon showed patients sprouting cows).</p><p>The provenance of Source C is crucial to evaluating its utility. Published as a satirical etching by Isaac Cruikshank in London in 1808, it was never meant to be \"just funny\": its deliberate political and social purpose was to champion Jenner and ridicule conservative medical opponents as greedy and dangerous. Its 1808 date matches a real turning point: Parliament had awarded Jenner £30,000 in grants (1802 and 1807), and the <strong>Royal Jennerian Society</strong> (1803) had vaccinated over 12,000 Londoners in eighteen months, slashing capital deaths by two-thirds. Yet as a partisan 1808 print, Source C has clear limits: by portraying anti-vaccinators in total retreat, it understates how deeply public suspicion endured—because Jenner still could not explain how immunity worked before Germ Theory, and mass working-class opposition later erupted against the <strong>1853 compulsory Vaccination Act</strong>.</p><p>Overall, Source C is very useful for showing that by 1808 Jenner enjoyed powerful public champions countering earlier satire, provided historians recognise its pro-vaccination bias.</p>",
+          "model": "<p>Source C is very useful for showing both fierce medical rivalry over vaccination and shifting public support for Edward Jenner by 1808. Visually, Jenner and two allies chase away three panicked anti-vaccination doctors over corpses of smallpox victims, symbolising lives lost to opposition. In context, London <strong>smallpox inoculators</strong> attacked cheap cowpox to protect lucrative fees, alongside religious critics and James Gillray’s 1802 cow-sprouting satire.</p><p>Its provenance is vital: drawn by Isaac Cruikshank in 1808, this satirical print was not \"just funny\"—its deliberate purpose was to champion Jenner after Parliament granted him £30,000 (1802, 1807) and the <strong>Royal Jennerian Society</strong> slashed London deaths. Yet as partisan propaganda at 1808, it exaggerates total victory, overlooking enduring doubts before Germ Theory and later resistance to the <strong>1853 compulsory Vaccination Act</strong>. Overall, it is strong evidence of pro-Jenner campaigning.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -10486,7 +10906,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because it shows Edward Jenner chasing away three doctors who did not like his smallpox vaccine.</p>",
+              "text": "<p>Source C is useful because it is an 1808 cartoon showing Edward Jenner and two friends chasing away three anti-vaccination doctors while dead bodies lie on the floor. It shows some doctors opposed Jenner’s new vaccine in the early 1800s.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -10501,7 +10921,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is highly useful to a historian studying public reactions to vaccination because it reveals both the fierce medical rivalry Jenner faced and how British opinion had started swinging in his favour by 1808. Visually, the print depicts <strong>Edward Jenner</strong> and two allies forcefully chasing away three panicked anti-vaccination doctors while corpses of smallpox victims lie underfoot—symbolising the claim that opponents were literally costing lives. From contextual knowledge, this accurately reflects how established London <strong>smallpox inoculators</strong> led bitter campaigns against cheap cowpox vaccination to protect their lucrative fees, alongside religious critics and early satirists like <strong>James Gillray</strong> (whose 1802 Cow-Pock cartoon showed patients sprouting cows).</p><p>The provenance of Source C is crucial to evaluating its utility. Published as a satirical etching by Isaac Cruikshank in London in 1808, it was never meant to be \"just funny\": its deliberate political and social purpose was to champion Jenner and ridicule conservative medical opponents as greedy and dangerous. Its 1808 date matches a real turning point: Parliament had awarded Jenner £30,000 in grants (1802 and 1807), and the <strong>Royal Jennerian Society</strong> (1803) had vaccinated over 12,000 Londoners in eighteen months, slashing capital deaths by two-thirds. Yet as a partisan 1808 print, Source C has clear limits: by portraying anti-vaccinators in total retreat, it understates how deeply public suspicion endured—because Jenner still could not explain how immunity worked before Germ Theory, and mass working-class opposition later erupted against the <strong>1853 compulsory Vaccination Act</strong>.</p><p>Overall, Source C is very useful for showing that by 1808 Jenner enjoyed powerful public champions countering earlier satire, provided historians recognise its pro-vaccination bias.</p>",
+              "text": "<p>Source C is very useful for showing both fierce medical rivalry over vaccination and shifting public support for Edward Jenner by 1808. Visually, Jenner and two allies chase away three panicked anti-vaccination doctors over corpses of smallpox victims, symbolising lives lost to opposition. In context, London <strong>smallpox inoculators</strong> attacked cheap cowpox to protect lucrative fees, alongside religious critics and James Gillray’s 1802 cow-sprouting satire.</p><p>Its provenance is vital: drawn by Isaac Cruikshank in 1808, this satirical print was not \"just funny\"—its deliberate purpose was to champion Jenner after Parliament granted him £30,000 (1802, 1807) and the <strong>Royal Jennerian Society</strong> slashed London deaths. Yet as partisan propaganda at 1808, it exaggerates total victory, overlooking enduring doubts before Germ Theory and later resistance to the <strong>1853 compulsory Vaccination Act</strong>. Overall, it is strong evidence of pro-Jenner campaigning.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -10521,7 +10941,7 @@ export default {
           "question": "Q4. Has the role of the individual been the main factor in the prevention and treatment of disease in Britain since c1000? Explain your answer with reference to the role of the individual and other factors. [16 marks + 4 SPaG]",
           "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
           "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p>The <strong>Role of the Individual</strong> has repeatedly provided the creative spark behind Britain’s greatest medical breakthroughs since c1000, yet individuals could rarely transform national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> enabling and scaling their work. Across every era, determined individuals challenged stagnant dogma. In the Middle Ages, Islamic pioneers like Rhazes and English surgeon John of Arderne trusted bedside experience over blind authority. During the Renaissance and eighteenth century, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) shattered Galenic mistakes through direct dissection and experiment. Above all, country doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite fierce ridicule, while nineteenth-century individuals—John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), and Robert Koch (1876–83)—revolutionised disease prevention and surgery. In the twentieth century, Alexander Fleming spotted penicillin (1928) and Aneurin Bevan drove through the NHS (1948).</p><p>Nevertheless, individual genius repeatedly hit a wall until <strong>Science and Technology</strong> supplied vital tools and explanations. Harvey could not see blood capillaries until stronger microscopes arrived in 1661. Jenner’s 1796 vaccine remained a lucky one-off for eighty years because he had no idea microbes existed; only after microscope improvements enabled Pasteur’s <strong>Germ Theory (1861)</strong> and Koch’s agar plates and chemical stains could scientists develop systematic vaccines, Paul Ehrlich’s Salvarsan 606 (1909), and modern genetic screening, radiotherapy, and CT/MRI scanners. Without scientific technology, even brilliant individuals worked partially blind.</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned laboratory breakthroughs into everyday survival for millions. Jenner’s vaccine only slashed British deaths after Parliament granted £30,000, banned inoculation (1840), and passed the <strong>1853 compulsory Vaccination Act</strong>. John Snow’s 1854 Soho map was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em> and funded Joseph Bazalgette’s London sewers. Likewise, Fleming’s 1928 mould sat unused for a decade until the urgency of the Second World War led the US government to invest millions so Howard Florey and Ernst Chain’s team could mass-produce penicillin for D-Day—while wartime solidarity paved the way for the 1942 Beveridge Report and Britain’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, the Role of the Individual has been essential as the catalyst that questions orthodoxy and makes initial discoveries—from Jenner to Pasteur and Bevan—but it has not been the sole main factor since c1000. Rather, medical progress in Britain depended on an interlocking chain in which <strong>Individuals</strong> harnessed <strong>Science and Technology</strong>, while <strong>Government</strong> (often jolted by <strong>War</strong>) provided the funding and compulsory laws needed to protect the entire population.</p>",
+          "model": "<p>The <strong>Role of the Individual</strong> repeatedly provided the creative spark behind Britain’s greatest advances in disease prevention and treatment since c1000, yet individuals rarely transformed national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> enabling and scaling their work. Across eras, determined pioneers challenged accepted dogma: Rhazes and John of Arderne trusted bedside experience in the Middle Ages; Andreas Vesalius (1543), Ambroise Paré (1536), and William Harvey (1628) shattered Galenic errors; and Gloucestershire doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite fierce ridicule. In the modern era, John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), Robert Koch (1876–83), Alexander Fleming (1928), and Aneurin Bevan (1948) drove prevention and treatment forward.</p><p>Nevertheless, individual genius repeatedly hit barriers until <strong>Science and Technology</strong> supplied essential tools and explanations. Harvey could not spot blood capillaries until stronger lenses arrived in 1661, and Jenner’s 1796 vaccine remained an unexplained one-off for eighty years because microbes were invisible. Only stronger Victorian microscopes and industrial dyes enabled Pasteur to prove <strong>Germ Theory (1861)</strong> and Koch to isolate anthrax, tuberculosis, and cholera bacteria—unlocking weakened vaccines, Paul Ehrlich’s Salvarsan 606 (1909), and twentieth-century DNA screening, CT/MRI scanners, and radiotherapy.</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned individual discoveries into mass survival. Jenner’s vaccine slashed British deaths only after Parliament granted £30,000, banned inoculation (1840), and passed the compulsory <strong>1853 Vaccination Act</strong>. Snow’s 1854 Soho map was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended laissez-faire. Similarly, Fleming’s 1928 penicillin mould sat unused until Howard Florey and Ernst Chain met Second World War urgency and $80 million in US government loans to mass-produce doses for D-Day (1944)—while wartime solidarity brought the 1942 Beveridge Report and free <strong>NHS (1948)</strong>.</p><p>Overall, while Individuals initiated questioning and discovery, they were not the sole main factor since c1000. Progress depended on an interlocking chain where Individuals harnessed Science and Technology, and Government—often jolted by War—enforced and funded universal care.</p>",
           "scaffolding": {
             "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
             "button_label": "Starters & Connectives",
@@ -10554,14 +10974,14 @@ export default {
               "title": "4/16 Basic Factor List",
               "score": "4 / 16 + 1 SPaG",
               "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Individuals like Vesalius, Jenner, Pasteur, and Fleming made huge discoveries in medicine. However, government laws like the NHS and wars like WWII were also very important.</p>",
+              "text": "<p>The role of the individual was a very important factor in preventing and treating disease because brave people challenged old ideas. In the Renaissance, Andreas Vesalius dissected human bodies in 1543 and William Harvey discovered blood circulation in 1628. Most importantly, Edward Jenner tested cowpox on James Phipps in 1796 to prevent deadly smallpox.</p><p>In the nineteenth and twentieth centuries, Louis Pasteur discovered Germ Theory in 1861, Robert Koch found TB and cholera germs, and Alexander Fleming spotted penicillin in 1928. However, other factors also mattered. Science and Technology gave doctors better microscopes to see germs and scanners today. Government also passed important laws like the 1853 Vaccination Act and created the NHS in 1948, while War helped mass-produce penicillin in WWII.</p>",
               "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
             },
             "tier_10m": {
               "title": "10/16 Multi-Factor Analysis",
               "score": "10 / 16 + 3 SPaG",
               "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Individuals were crucial across every era: John of Arderne in medieval surgery, Vesalius, Paré, Harvey, and Edward Jenner (1796 smallpox vaccine) in the Renaissance/1700s, and Simpson, Lister, Pasteur, Koch, and Fleming in modern medicine. Yet individuals could never succeed alone. Science and Technology provided printing, microscopes, and CT/MRI scanners; Government funded Jenner (£30,000), passed the 1853 Vaccination Act, 1875 Public Health Act, and 1948 NHS; and War accelerated Paré’s surgery, WWI blood banks, and WWII penicillin mass production. Overall, individuals sparked breakthroughs, while Science and Government turned them into national progress.</p>",
+              "text": "<p>The Role of the Individual repeatedly sparked breakthroughs in preventing and treating disease since c1000. During the Renaissance and eighteenth century, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) replaced Galenic authority with observation and experiment. In 1796, Gloucestershire doctor Edward Jenner proved cowpox vaccination prevented smallpox despite fierce opposition from inoculators and satirists. Later, individuals such as John Snow (1854), Louis Pasteur (1861), Robert Koch (1876–83), Paul Ehrlich (1909), and Alexander Fleming (1928) transformed disease prevention and treatment.</p><p>However, individuals depended heavily on Science and Technology. Jenner could not explain how immunity worked for eighty years because microscopes were too weak to reveal bacteria. Only when stronger microscopes and chemical dyes arrived could Pasteur prove Germ Theory and Koch isolate anthrax, TB, and cholera, enabling systematic vaccines and magic bullets like Salvarsan 606, alongside twentieth-century DNA screening and radiotherapy.</p><p>Government and War were also essential to turn individual discoveries into nationwide survival. Parliament funded Jenner with £30,000, banned inoculation (1840), and passed the compulsory 1853 Vaccination Act. Likewise, Fleming’s penicillin required WWII urgency and US government funding for Florey and Chain’s mass production, before Aneurin Bevan launched the free NHS in 1948. Overall, individuals sparked change, while Science and Government made it succeed nationwide.</p>",
               "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
             },
             "tier_16m": {
@@ -10569,7 +10989,7 @@ export default {
               "score": "16 / 16 + 4 SPaG",
               "level": "Level 4 (AQA 16+4 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>The <strong>Role of the Individual</strong> has repeatedly provided the creative spark behind Britain’s greatest medical breakthroughs since c1000, yet individuals could rarely transform national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> enabling and scaling their work. Across every era, determined individuals challenged stagnant dogma. In the Middle Ages, Islamic pioneers like Rhazes and English surgeon John of Arderne trusted bedside experience over blind authority. During the Renaissance and eighteenth century, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) shattered Galenic mistakes through direct dissection and experiment. Above all, country doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite fierce ridicule, while nineteenth-century individuals—John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), and Robert Koch (1876–83)—revolutionised disease prevention and surgery. In the twentieth century, Alexander Fleming spotted penicillin (1928) and Aneurin Bevan drove through the NHS (1948).</p><p>Nevertheless, individual genius repeatedly hit a wall until <strong>Science and Technology</strong> supplied vital tools and explanations. Harvey could not see blood capillaries until stronger microscopes arrived in 1661. Jenner’s 1796 vaccine remained a lucky one-off for eighty years because he had no idea microbes existed; only after microscope improvements enabled Pasteur’s <strong>Germ Theory (1861)</strong> and Koch’s agar plates and chemical stains could scientists develop systematic vaccines, Paul Ehrlich’s Salvarsan 606 (1909), and modern genetic screening, radiotherapy, and CT/MRI scanners. Without scientific technology, even brilliant individuals worked partially blind.</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned laboratory breakthroughs into everyday survival for millions. Jenner’s vaccine only slashed British deaths after Parliament granted £30,000, banned inoculation (1840), and passed the <strong>1853 compulsory Vaccination Act</strong>. John Snow’s 1854 Soho map was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em> and funded Joseph Bazalgette’s London sewers. Likewise, Fleming’s 1928 mould sat unused for a decade until the urgency of the Second World War led the US government to invest millions so Howard Florey and Ernst Chain’s team could mass-produce penicillin for D-Day—while wartime solidarity paved the way for the 1942 Beveridge Report and Britain’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, the Role of the Individual has been essential as the catalyst that questions orthodoxy and makes initial discoveries—from Jenner to Pasteur and Bevan—but it has not been the sole main factor since c1000. Rather, medical progress in Britain depended on an interlocking chain in which <strong>Individuals</strong> harnessed <strong>Science and Technology</strong>, while <strong>Government</strong> (often jolted by <strong>War</strong>) provided the funding and compulsory laws needed to protect the entire population.</p>",
+              "text": "<p>The <strong>Role of the Individual</strong> repeatedly provided the creative spark behind Britain’s greatest advances in disease prevention and treatment since c1000, yet individuals rarely transformed national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> enabling and scaling their work. Across eras, determined pioneers challenged accepted dogma: Rhazes and John of Arderne trusted bedside experience in the Middle Ages; Andreas Vesalius (1543), Ambroise Paré (1536), and William Harvey (1628) shattered Galenic errors; and Gloucestershire doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite fierce ridicule. In the modern era, John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), Robert Koch (1876–83), Alexander Fleming (1928), and Aneurin Bevan (1948) drove prevention and treatment forward.</p><p>Nevertheless, individual genius repeatedly hit barriers until <strong>Science and Technology</strong> supplied essential tools and explanations. Harvey could not spot blood capillaries until stronger lenses arrived in 1661, and Jenner’s 1796 vaccine remained an unexplained one-off for eighty years because microbes were invisible. Only stronger Victorian microscopes and industrial dyes enabled Pasteur to prove <strong>Germ Theory (1861)</strong> and Koch to isolate anthrax, tuberculosis, and cholera bacteria—unlocking weakened vaccines, Paul Ehrlich’s Salvarsan 606 (1909), and twentieth-century DNA screening, CT/MRI scanners, and radiotherapy.</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned individual discoveries into mass survival. Jenner’s vaccine slashed British deaths only after Parliament granted £30,000, banned inoculation (1840), and passed the compulsory <strong>1853 Vaccination Act</strong>. Snow’s 1854 Soho map was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended laissez-faire. Similarly, Fleming’s 1928 penicillin mould sat unused until Howard Florey and Ernst Chain met Second World War urgency and $80 million in US government loans to mass-produce doses for D-Day (1944)—while wartime solidarity brought the 1942 Beveridge Report and free <strong>NHS (1948)</strong>.</p><p>Overall, while Individuals initiated questioning and discovery, they were not the sole main factor since c1000. Progress depended on an interlocking chain where Individuals harnessed Science and Technology, and Government—often jolted by War—enforced and funded universal care.</p>",
               "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
             }
           }
@@ -11388,9 +11808,69 @@ export default {
       "vocab_cloze_text": "James Simpson’s 1847 discovery of [Chloroform] introduced effective [Anaesthetics], yet deeper cuts with dirty tools triggered the deadly [Black Period of Surgery]. Applying Germ Theory in 1865, Joseph Lister pioneered [Antiseptic surgery] using [Carbolic acid], which evolved into germ-free [Aseptic surgery] using Ernst von Bergmann’s steam [Autoclave] while [Elizabeth Garrett Anderson] broke barriers for women doctors.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "Roughly what percentage of eighteenth-century victims did smallpox kill?",
+            "answer": "Roughly thirty per cent",
+            "explanation": "Smallpox killed around 30% of sufferers and left survivors severely scarred or blinded."
+          },
+          {
+            "stage": 2,
+            "question": "From which Gloucestershire milkmaid did Edward Jenner take cowpox pus on 14 May 1796?",
+            "answer": "Sarah Nelmes",
+            "explanation": "Jenner collected mild cowpox matter from blisters on milkmaid Sarah Nelmes’s hand."
+          },
+          {
+            "stage": 3,
+            "question": "Why did established London smallpox inoculators attack Edward Jenner fiercely?",
+            "answer": "Cheap cowpox threatened their profitable businesses",
+            "explanation": "Inoculators earned huge fees from wealthy families and feared losing their livelihood."
+          },
+          {
+            "stage": 4,
+            "question": "How much total grant money did Parliament award Edward Jenner between 1802 and 1807?",
+            "answer": "£30,000 in Parliamentary grants",
+            "explanation": "Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 to open a national vaccination clinic."
+          },
+          {
+            "stage": 5,
+            "question": "What did Britain’s 1853 compulsory Vaccination Act legally require for the first time?",
+            "answer": "Every British infant had to be vaccinated against smallpox",
+            "explanation": "The 1853 Act made infant vaccination compulsory under threat of fines, cracking Victorian laissez-faire."
+          },
+          {
+            "stage": 1,
+            "question": "Where did Lady Mary Wortley Montagu witness smallpox inoculation in 1717?",
+            "answer": "Constantinople",
+            "explanation": "Montagu watched elderly Turkish women safely performing variolation in Constantinople and brought it to London in 1721."
+          },
+          {
+            "stage": 2,
+            "question": "Who was the eight-year-old boy Edward Jenner vaccinated against smallpox in May 1796?",
+            "answer": "James Phipps",
+            "explanation": "Jenner infected James Phipps with cowpox, then proved six weeks later that live smallpox could not harm him."
+          },
+          {
+            "stage": 3,
+            "question": "Which famous 1802 cartoonist mocked vaccination by drawing patients sprouting tiny cows?",
+            "answer": "James Gillray",
+            "explanation": "James Gillray’s 1802 Cow-Pock cartoon captured religious and popular fears of animal matter."
+          },
+          {
+            "stage": 4,
+            "question": "How many Londoners did the Royal Jennerian Society (1803) vaccinate in its first eighteen months?",
+            "answer": "Over 12,000 people",
+            "explanation": "The Royal Jennerian Society vaccinated 12,000 people free in 18 months, cutting London smallpox deaths by two-thirds."
+          },
+          {
+            "stage": 5,
+            "question": "Which protest group opposed the compulsory Vaccination Acts as interference in family liberty?",
+            "answer": "The Anti-Vaccination League",
+            "explanation": "Protesters in the Anti-Vaccination League objected to state fines and prison terms for refusing vaccination."
+          }
+        ]
       },
       "quiz": [
         {
@@ -11721,7 +12201,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is exceptionally useful to a historian studying why surgery transformed after 1865 because it proves directly how laboratory microbiology unlocked clinical surgical breakthroughs. In the extract, <strong>Joseph Lister</strong> rejects the old belief that oxygen alone caused wound decay and explicitly attributes fatal inflammation in compound fractures to \"minute organisms suspended in the air,\" crediting \"the remarkable researches of M. Pasteur.\" From contextual knowledge, this captures the pivotal fusion of <strong>Science and Technology</strong> with <strong>Role of the Individual</strong>: having read Pasteur’s 1861 Germ Theory, Lister tested sewage-clearing <strong>carbolic acid</strong> on eleven-year-old Jamie Greenlees in August 1865, slashing Glasgow Royal Infirmary amputation mortality from 46% to 15% and overcoming the deadly infection crisis of the \"Black Period of Surgery.\"</p><p>The provenance of Source C adds major value. Published by Lister himself in <em>The Lancet</em>—Britain’s premier medical journal—on 16 March 1867, its purpose was to communicate verifiable evidence nationwide and persuade sceptical British surgeons to adopt antiseptic dressings. Naturally, judged strictly at its March 1867 date, Source C reflects Lister’s own confident advocacy and does not show the decade of stubborn <strong>opposition to Lister</strong> that followed, as conservative doctors rejected Germ Theory and hated stinging, skin-cracking carbolic mist. Nor, in 1867, could it anticipate how antiseptics would evolve after Koch’s 1878 proofs into steam-sterilised <strong>aseptic operating theatres</strong> and rubber gloves by 1900.</p><p>Overall, Source C is hugely useful primary proof that applying Germ Theory triggered the modern surgical revolution.</p>",
+          "model": "<p>Source C is exceptionally useful for explaining why surgery transformed after 1865 by showing microbiology driving hospital practice. In the extract, <strong>Joseph Lister</strong> rejects oxygen as the cause of wound decay and credits \"M. Pasteur\" for proving \"minute organisms suspended in the air\" caused compound-fracture inflammation. In context, applying Pasteur’s 1861 Germ Theory, Lister tested <strong>carbolic acid</strong> on Jamie Greenlees in August 1865, slashing Glasgow amputation deaths from 46% to 15% and ending the \"Black Period of Surgery.\"</p><p>Its provenance adds real weight: published by Lister in <em>The Lancet</em> (16 March 1867), its purpose was to persuade sceptical British doctors with clinical proof. Yet at 1867, it cannot show fierce 1870s opposition to stinging carbolic spray or 1890s <strong>aseptic theatres</strong> and rubber gloves. Overall, it is prime evidence of Germ Theory launching safe surgery.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -11754,7 +12234,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because Joseph Lister explains in 1867 that Louis Pasteur’s discovery of tiny organisms in the air caused wounds to get infected.</p>",
+              "text": "<p>Source C is useful because Joseph Lister wrote in 1867 that tiny organisms in the air caused wounds to get infected, not oxygen. He learned this from Louis Pasteur and used carbolic acid to stop surgical infections.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -11769,7 +12249,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is exceptionally useful to a historian studying why surgery transformed after 1865 because it proves directly how laboratory microbiology unlocked clinical surgical breakthroughs. In the extract, <strong>Joseph Lister</strong> rejects the old belief that oxygen alone caused wound decay and explicitly attributes fatal inflammation in compound fractures to \"minute organisms suspended in the air,\" crediting \"the remarkable researches of M. Pasteur.\" From contextual knowledge, this captures the pivotal fusion of <strong>Science and Technology</strong> with <strong>Role of the Individual</strong>: having read Pasteur’s 1861 Germ Theory, Lister tested sewage-clearing <strong>carbolic acid</strong> on eleven-year-old Jamie Greenlees in August 1865, slashing Glasgow Royal Infirmary amputation mortality from 46% to 15% and overcoming the deadly infection crisis of the \"Black Period of Surgery.\"</p><p>The provenance of Source C adds major value. Published by Lister himself in <em>The Lancet</em>—Britain’s premier medical journal—on 16 March 1867, its purpose was to communicate verifiable evidence nationwide and persuade sceptical British surgeons to adopt antiseptic dressings. Naturally, judged strictly at its March 1867 date, Source C reflects Lister’s own confident advocacy and does not show the decade of stubborn <strong>opposition to Lister</strong> that followed, as conservative doctors rejected Germ Theory and hated stinging, skin-cracking carbolic mist. Nor, in 1867, could it anticipate how antiseptics would evolve after Koch’s 1878 proofs into steam-sterilised <strong>aseptic operating theatres</strong> and rubber gloves by 1900.</p><p>Overall, Source C is hugely useful primary proof that applying Germ Theory triggered the modern surgical revolution.</p>",
+              "text": "<p>Source C is exceptionally useful for explaining why surgery transformed after 1865 by showing microbiology driving hospital practice. In the extract, <strong>Joseph Lister</strong> rejects oxygen as the cause of wound decay and credits \"M. Pasteur\" for proving \"minute organisms suspended in the air\" caused compound-fracture inflammation. In context, applying Pasteur’s 1861 Germ Theory, Lister tested <strong>carbolic acid</strong> on Jamie Greenlees in August 1865, slashing Glasgow amputation deaths from 46% to 15% and ending the \"Black Period of Surgery.\"</p><p>Its provenance adds real weight: published by Lister in <em>The Lancet</em> (16 March 1867), its purpose was to persuade sceptical British doctors with clinical proof. Yet at 1867, it cannot show fierce 1870s opposition to stinging carbolic spray or 1890s <strong>aseptic theatres</strong> and rubber gloves. Overall, it is prime evidence of Germ Theory launching safe surgery.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -11789,7 +12269,7 @@ export default {
           "question": "Q2. Explain the significance of anaesthetics and antiseptics in the development of nineteenth-century British surgery. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>Anaesthetics and antiseptics were extraordinarily significant because together they conquered two of surgery’s three historic killers—pain and infection—though their significance evolved dramatically across the nineteenth century. In the short term, <strong>anaesthetics</strong> solved surgical agony after centuries of terrifying speed-amputations. Following flawed trials of nitrous oxide and flammable ether (1846), <strong>James Simpson’s discovery of chloroform (1847)</strong>—made safer by <strong>John Snow’s inhaler</strong> after Hannah Greener’s 1848 death and socially accepted after <strong>Queen Victoria’s 1853 childbirth</strong>—finally let patients sleep through operations. Paradoxically, however, conquering pain alone temporarily <em>worsened</em> survival during the 1850s–1860s \"Black Period of Surgery\": freed from rushing, surgeons probed deeper into bodies with unwashed hands and blood-stiffened coats, causing post-operative sepsis to soar.</p><p>The true turning point arrived when <strong>Joseph Lister</strong> connected Louis Pasteur’s 1861 Germ Theory directly to surgery. By soaking wounds, bandages, and tools in <strong>carbolic acid (1865)</strong>—saving Jamie Greenlees’s crushed leg—Lister slashed amputation mortality at Glasgow Royal Infirmary from 46% to 15%. Although harsh chemical mist and disbelief in microbes provoked fierce opposition during the 1870s, Lister’s principle proved transformative in the longer term. Once Robert Koch confirmed wound bacteria (1878), Lister’s antiseptics evolved into germ-free <strong>aseptic operating theatres</strong> by 1900 using Ernst von Bergmann’s steam autoclaves (1886), white gowns, masks, and William Halsted’s rubber gloves (1889). Together, anaesthetics and antiseptics opened the door to safe abdominal, brain, and twentieth-century transplant and keyhole surgery.</p>",
+          "model": "<p>Anaesthetics and antiseptics were transformative because together they conquered two of surgery’s three historic killers—pain and infection—with a linked shift across the century. In the short term, after ether (1846) irritated lungs, <strong>James Simpson’s chloroform (1847)</strong>—regulated by John Snow’s inhaler after Hannah Greener’s 1848 death and endorsed by Queen Victoria (1853)—ended agonising speed-amputations. Paradoxically, conquering pain first worsened survival during the 1850s–1860s \"Black Period of Surgery,\" as surgeons cut deeper with dirty hands and blood-stiffened coats, driving sepsis higher.</p><p>In the longer term, <strong>Joseph Lister’s carbolic acid (1865)</strong>—applying Pasteur’s 1861 Germ Theory—resolved that crisis, cutting Glasgow amputation deaths from 46% to 15%. Despite 1870s opposition, Koch’s 1878 wound-germ proof helped antiseptics evolve into germ-free <strong>aseptic theatres</strong> with Bergmann’s steam autoclaves (1886) and Halsted’s rubber gloves (1889)—unlocking modern abdominal, cardiac, and transplant surgery.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -11822,14 +12302,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>James Simpson discovered chloroform in 1847 to stop pain and Joseph Lister used carbolic acid in 1865 to stop infection, making operations much safer.</p>",
+              "text": "<p>Anaesthetics and antiseptics were very significant in nineteenth-century surgery because they stopped patients dying from pain and infection. James Simpson discovered chloroform in 1847 so operations did not hurt, and Queen Victoria used it in 1853. Later, Joseph Lister used carbolic acid spray in 1865 to kill germs and make surgery much safer.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, James Simpson’s chloroform (1847), regulated by John Snow’s inhaler and endorsed by Queen Victoria (1853), conquered surgical pain—yet paradoxically sparked the \"Black Period of Surgery\" because deeper operations with dirty tools increased infection deaths. In the longer term, Joseph Lister’s carbolic acid antiseptic surgery (1865) slashed Glasgow mortality from 46% to 15% and evolved into 1890s aseptic operating theatres (steam autoclaves, gowns, rubber gloves), unlocking safe internal surgery for the twentieth century.</p>",
+              "text": "<p>In the short term, anaesthetics transformed patient experience by ending agonising speed-amputations. After flawed ether trials (1846), James Simpson discovered chloroform in 1847; John Snow’s inhaler made dosing safer after Hannah Greener’s 1848 death, and Queen Victoria’s 1853 use made it respectable. However, painless surgery caused the \"Black Period of Surgery\" (1850s–1860s) as unwashed surgeons cut deeper and infection deaths rose.</p><p>In the longer term, Joseph Lister’s carbolic acid antiseptic (1865), inspired by Pasteur’s Germ Theory, cut Glasgow mortality from 46% to 15%. By 1900, this evolved into aseptic operating theatres using steam autoclaves and rubber gloves, making internal surgery safe.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -11837,7 +12317,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Anaesthetics and antiseptics were extraordinarily significant because together they conquered two of surgery’s three historic killers—pain and infection—though their significance evolved dramatically across the nineteenth century. In the short term, <strong>anaesthetics</strong> solved surgical agony after centuries of terrifying speed-amputations. Following flawed trials of nitrous oxide and flammable ether (1846), <strong>James Simpson’s discovery of chloroform (1847)</strong>—made safer by <strong>John Snow’s inhaler</strong> after Hannah Greener’s 1848 death and socially accepted after <strong>Queen Victoria’s 1853 childbirth</strong>—finally let patients sleep through operations. Paradoxically, however, conquering pain alone temporarily <em>worsened</em> survival during the 1850s–1860s \"Black Period of Surgery\": freed from rushing, surgeons probed deeper into bodies with unwashed hands and blood-stiffened coats, causing post-operative sepsis to soar.</p><p>The true turning point arrived when <strong>Joseph Lister</strong> connected Louis Pasteur’s 1861 Germ Theory directly to surgery. By soaking wounds, bandages, and tools in <strong>carbolic acid (1865)</strong>—saving Jamie Greenlees’s crushed leg—Lister slashed amputation mortality at Glasgow Royal Infirmary from 46% to 15%. Although harsh chemical mist and disbelief in microbes provoked fierce opposition during the 1870s, Lister’s principle proved transformative in the longer term. Once Robert Koch confirmed wound bacteria (1878), Lister’s antiseptics evolved into germ-free <strong>aseptic operating theatres</strong> by 1900 using Ernst von Bergmann’s steam autoclaves (1886), white gowns, masks, and William Halsted’s rubber gloves (1889). Together, anaesthetics and antiseptics opened the door to safe abdominal, brain, and twentieth-century transplant and keyhole surgery.</p>",
+              "text": "<p>Anaesthetics and antiseptics were transformative because together they conquered two of surgery’s three historic killers—pain and infection—with a linked shift across the century. In the short term, after ether (1846) irritated lungs, <strong>James Simpson’s chloroform (1847)</strong>—regulated by John Snow’s inhaler after Hannah Greener’s 1848 death and endorsed by Queen Victoria (1853)—ended agonising speed-amputations. Paradoxically, conquering pain first worsened survival during the 1850s–1860s \"Black Period of Surgery,\" as surgeons cut deeper with dirty hands and blood-stiffened coats, driving sepsis higher.</p><p>In the longer term, <strong>Joseph Lister’s carbolic acid (1865)</strong>—applying Pasteur’s 1861 Germ Theory—resolved that crisis, cutting Glasgow amputation deaths from 46% to 15%. Despite 1870s opposition, Koch’s 1878 wound-germ proof helped antiseptics evolve into germ-free <strong>aseptic theatres</strong> with Bergmann’s steam autoclaves (1886) and Halsted’s rubber gloves (1889)—unlocking modern abdominal, cardiac, and transplant surgery.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -12686,9 +13166,69 @@ export default {
       "vocab_cloze_text": "In 1861, Louis Pasteur used a curved [Swan-neck flask] to prove [Germ Theory] and smash the old myth of [Spontaneous generation]. Using solid [Agar] plates and dyes, German rival [Robert Koch] identified the exact bacteria causing anthrax, TB, and cholera. Inspired by selective dyes, [Paul Ehrlich] hunted chemical [Magic bullets] and created [Salvarsan 606] with Sahachiro Hata in 1909.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "What were the three major barriers that made surgery deadly in 1800?",
+            "answer": "Pain, blood loss, and infection",
+            "explanation": "Until the Victorian era, surgical shock from pain, haemorrhage, and post-operative sepsis killed patients."
+          },
+          {
+            "stage": 2,
+            "question": "In what year did Edinburgh professor James Simpson discover chloroform?",
+            "answer": "1847",
+            "explanation": "James Simpson and two colleagues discovered chloroform’s knockout effect at his Edinburgh home in November 1847."
+          },
+          {
+            "stage": 3,
+            "question": "Which scientist’s 1861 discovery inspired Joseph Lister to tackle wound gangrene?",
+            "answer": "Louis Pasteur’s Germ Theory",
+            "explanation": "Reading Pasteur convinced Lister that invisible airborne microbes caused rotting flesh in surgical wards."
+          },
+          {
+            "stage": 4,
+            "question": "What unpleasant physical side-effect of carbolic acid angered Victorian surgeons and nurses?",
+            "answer": "It smelled foul, stung eyes, and cracked skin",
+            "explanation": "Harsh carbolic mist burned surgeons’ hands, irritated lungs, and made metal tools slippery."
+          },
+          {
+            "stage": 5,
+            "question": "How did aseptic surgery differ from Joseph Lister’s earlier antiseptic surgery?",
+            "answer": "It kept all germs out beforehand rather than spraying chemicals during surgery",
+            "explanation": "Aseptic surgery created a completely germ-free theatre before the first incision was made."
+          },
+          {
+            "stage": 1,
+            "question": "Which chemist noticed in 1799 that nitrous oxide (\"laughing gas\") numbed toothache?",
+            "answer": "Humphry Davy",
+            "explanation": "Humphry Davy discovered nitrous oxide eased pain, though it proved too weak for major amputations."
+          },
+          {
+            "stage": 2,
+            "question": "Who died tragically from a chloroform overdose during a toenail operation in 1848?",
+            "answer": "Fifteen-year-old Hannah Greener",
+            "explanation": "Hannah Greener’s 1848 death heightened fears about unmeasured chloroform overdoses."
+          },
+          {
+            "stage": 3,
+            "question": "What germ-killing chemical did Joseph Lister test on Jamie Greenlees’s crushed leg in August 1865?",
+            "answer": "Carbolic acid",
+            "explanation": "Knowing carbolic acid cleared sewage smells, Lister soaked bandages and wounds in it to save Jamie Greenlees."
+          },
+          {
+            "stage": 4,
+            "question": "Why did many senior British doctors reject Lister’s methods in the 1860s and 1870s?",
+            "answer": "They refused to believe invisible germs caused disease",
+            "explanation": "Many conservative doctors—even James Simpson—still doubted Pasteur’s Germ Theory."
+          },
+          {
+            "stage": 5,
+            "question": "What germ-killing machine did Ernst von Bergmann introduce in 1886 to sterilise metal instruments?",
+            "answer": "The steam steriliser (autoclave)",
+            "explanation": "Bergmann’s steam autoclave boiled steel instruments and dressings completely free of microbes."
+          }
+        ]
       },
       "quiz": [
         {
@@ -13008,7 +13548,7 @@ export default {
           "question": "Q2. Explain the significance of Louis Pasteur and Robert Koch in the development of medicine in Britain. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>Louis Pasteur and Robert Koch were arguably the most significant scientific partnership—and rivals—in the history of British medicine, transforming both immediate nineteenth-century practice and modern twentieth-century healthcare. In the short term (1861–1885), <strong>Louis Pasteur’s Germ Theory (1861)</strong> used curved swan-neck flasks to smash centuries-old beliefs in miasma and spontaneous generation, proving invisible airborne microbes caused decay. <strong>Robert Koch</strong> then turned Pasteur’s theory into precise human medicine through \"microbe hunting\": using solid agar plates and chemical dye-staining, he proved exact bacteria caused anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883). In Britain, despite early resistance from Dr Henry Bastian, their proof directly unlocked Joseph Lister’s antiseptic surgery (1865), converted sceptical surgeons, and scientifically vindicated Dr John Snow’s 1854 waterborne cholera findings.</p><p>Across the longer term, Pasteur and Koch’s significance multiplied into prevention, treatment, and public health. Pasteur’s chance 1879 chicken cholera breakthrough finally explained how Edward Jenner’s 1796 smallpox vaccine worked, triggering weakened vaccines for anthrax (1881), human rabies (1885), and British vaccines like Almroth Wright’s typhoid vaccine (1896). Simultaneously, Koch’s dye-staining method inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>—the first targeted chemical \"magic bullet\"—launching the pharmaceutical quest that yielded Prontosil (1932) and penicillin mass production in the 1940s. By replacing guesswork with proven microbiology, Pasteur and Koch created the scientific foundation of all modern medicine.</p>",
+          "model": "<p>Louis Pasteur and Robert Koch were profoundly significant in British medicine, overturning two millennia of false disease theories in the short term while creating modern immunology and drug therapy in the long term. Immediately (1861–1885), <strong>Pasteur’s Germ Theory (1861)</strong> disproved spontaneous generation and miasma, directly unlocking Joseph Lister’s antiseptic surgery (1865). <strong>Koch’s microbe hunting</strong>—using agar plates and chemical dyes—then proved exact bacteria caused anthrax (1876), wound sepsis (1878), TB (1882), and cholera (1883), overcoming British sceptics like Henry Bastian and vindicating John Snow’s 1854 water evidence.</p><p>Over the longer term, their Franco-German rivalry transformed prevention and treatment across medical fields. Pasteur’s 1879 chicken cholera discovery explained Jenner’s 1796 smallpox vaccine, yielding anthrax, rabies, and British typhoid (1896) vaccines—while Koch’s staining directly inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>, launching the pharmaceutical quest for Prontosil and penicillin.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -13041,14 +13581,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Louis Pasteur discovered Germ Theory in 1861 and Robert Koch found the germs for anthrax, TB, and cholera, which helped doctors make vaccines.</p>",
+              "text": "<p>Louis Pasteur and Robert Koch were very significant because Pasteur discovered Germ Theory in 1861 using swan-neck flasks to prove microbes caused decay. Robert Koch then used dyes and agar plates to find the specific bacteria causing anthrax, TB, and cholera. Their discoveries helped doctors create new vaccines and understand how diseases spread.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, Louis Pasteur’s Germ Theory (1861) used swan-neck flasks to disprove spontaneous generation and inspired Joseph Lister’s carbolic acid surgery (1865), while Robert Koch’s agar plates and chemical dyes identified anthrax (1876), TB (1882), and cholera (1883). In the longer term, their rivalry unlocked weakened vaccines (anthrax, rabies, British typhoid), ended laissez-faire public health excuses, and inspired Paul Ehrlich’s 1909 magic bullet Salvarsan 606 and twentieth-century antibiotics.</p>",
+              "text": "<p>In the short term, Louis Pasteur’s Germ Theory (1861) used swan-neck flasks to disprove spontaneous generation, proving invisible airborne microbes caused decay and directly inspiring Joseph Lister’s carbolic antiseptics (1865). Robert Koch then developed solid agar cultures and chemical dye-staining to prove specific bacteria caused anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883).</p><p>In the longer term, despite resistance from British doctors like Henry Bastian, Pasteur developed weakened vaccines for anthrax (1881) and rabies (1885). Their microbiology also laid the foundation for Paul Ehrlich’s Salvarsan 606 (1909) and later antibiotics.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -13056,7 +13596,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Louis Pasteur and Robert Koch were arguably the most significant scientific partnership—and rivals—in the history of British medicine, transforming both immediate nineteenth-century practice and modern twentieth-century healthcare. In the short term (1861–1885), <strong>Louis Pasteur’s Germ Theory (1861)</strong> used curved swan-neck flasks to smash centuries-old beliefs in miasma and spontaneous generation, proving invisible airborne microbes caused decay. <strong>Robert Koch</strong> then turned Pasteur’s theory into precise human medicine through \"microbe hunting\": using solid agar plates and chemical dye-staining, he proved exact bacteria caused anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883). In Britain, despite early resistance from Dr Henry Bastian, their proof directly unlocked Joseph Lister’s antiseptic surgery (1865), converted sceptical surgeons, and scientifically vindicated Dr John Snow’s 1854 waterborne cholera findings.</p><p>Across the longer term, Pasteur and Koch’s significance multiplied into prevention, treatment, and public health. Pasteur’s chance 1879 chicken cholera breakthrough finally explained how Edward Jenner’s 1796 smallpox vaccine worked, triggering weakened vaccines for anthrax (1881), human rabies (1885), and British vaccines like Almroth Wright’s typhoid vaccine (1896). Simultaneously, Koch’s dye-staining method inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>—the first targeted chemical \"magic bullet\"—launching the pharmaceutical quest that yielded Prontosil (1932) and penicillin mass production in the 1940s. By replacing guesswork with proven microbiology, Pasteur and Koch created the scientific foundation of all modern medicine.</p>",
+              "text": "<p>Louis Pasteur and Robert Koch were profoundly significant in British medicine, overturning two millennia of false disease theories in the short term while creating modern immunology and drug therapy in the long term. Immediately (1861–1885), <strong>Pasteur’s Germ Theory (1861)</strong> disproved spontaneous generation and miasma, directly unlocking Joseph Lister’s antiseptic surgery (1865). <strong>Koch’s microbe hunting</strong>—using agar plates and chemical dyes—then proved exact bacteria caused anthrax (1876), wound sepsis (1878), TB (1882), and cholera (1883), overcoming British sceptics like Henry Bastian and vindicating John Snow’s 1854 water evidence.</p><p>Over the longer term, their Franco-German rivalry transformed prevention and treatment across medical fields. Pasteur’s 1879 chicken cholera discovery explained Jenner’s 1796 smallpox vaccine, yielding anthrax, rabies, and British typhoid (1896) vaccines—while Koch’s staining directly inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>, launching the pharmaceutical quest for Prontosil and penicillin.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -13076,7 +13616,7 @@ export default {
           "question": "Q3. Compare medieval ideas and early nineteenth-century ideas about the causes of disease before 1861. In what ways were they similar? [8 marks]",
           "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
           "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One major similarity between medieval ideas and early nineteenth-century ideas about disease before 1861 lay in the <strong>continued dominance of miasma theory</strong>. Medieval towns blamed foul air rising from butchers’ gutters and cesspits for the 1348 Black Death—prompting King Edward III’s 1349 street-cleaning writ. Over five centuries later, during Britain’s 1831–54 cholera epidemics, leading Victorian reformers including <strong>Edwin Chadwick</strong> (in his 1842 Sanitary Report) and the General Board of Health still insisted that poisonous smells from slum drains caused fever and cholera, rather than invisible waterborne microbes. In both periods, therefore, people knew filth bred sickness yet misidentified smelly air as the killer.</p><p>A second clear similarity lay in <strong>institutional scepticism toward unconventional explanations before laboratory proof existed</strong>. Just as medieval university doctors clung to Galenic dogma and doubted experimental critics like Roger Bacon, the 1854 London Board of Health and established doctors ignored <strong>Dr John Snow’s Broad Street pump proof</strong> because he could not yet display cholera bacteria under a microscope. In both eras, entrenched orthodoxy delayed decisive life-saving action until <strong>Louis Pasteur’s 1861 Germ Theory</strong> and Robert Koch’s staining methods shattered miasma permanently.</p>",
+          "model": "<p>One major similarity between medieval ideas and early nineteenth-century ideas before 1861 was the <strong>enduring dominance of miasma theory</strong>. Medieval towns blamed foul smells from butchers’ gutters and cesspits for the 1348 Black Death, prompting Edward III’s 1349 street-cleaning writ. Over five centuries later, during Britain’s 1831–1854 cholera outbreaks, leading reformers like <strong>Edwin Chadwick</strong> (1842 Sanitary Report) and the General Board of Health still insisted sewer smells spread disease rather than waterborne germs—showing how both eras linked filth with sickness yet misidentified the killer.</p><p>A second clear similarity was <strong>institutional resistance to unconventional evidence before laboratory proof existed</strong>. Just as medieval universities protected Galenic dogma and jailed Roger Bacon, Victorian officials dismissed <strong>John Snow’s 1854 Broad Street pump map</strong> because he could not display cholera bacteria. In the wider pre-1861 context, entrenched orthodoxy delayed decisive change until Pasteur’s 1861 Germ Theory and Koch’s staining.</p>",
           "scaffolding": {
             "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
             "button_label": "Starters & Connectives",
@@ -13109,14 +13649,14 @@ export default {
               "title": "2/8 Simple Comparison",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Both medieval people and early nineteenth-century doctors before 1861 still blamed bad smells (miasma) for causing disease and had no proof of bacteria.</p>",
+              "text": "<p>Medieval ideas and early nineteenth-century ideas before 1861 were similar because people in both periods blamed bad smells called miasma for causing deadly diseases like the Black Death and cholera. Also, doctors in both periods did not know about bacteria and refused to listen to new ideas without clear proof.</p>",
               "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
             },
             "tier_5m": {
               "title": "5/8 Developed Comparison",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, both medieval physicians and early nineteenth-century reformers like Edwin Chadwick still blamed foul smells (miasma) from rotting filth for spreading epidemics such as the 1348 Black Death and Victorian cholera. Secondly, medical establishments in both eras resisted unfamiliar scientific evidence for decades—meaning doctors and governments before Pasteur’s 1861 Germ Theory struggled to target the true microbial causes of infection.</p>",
+              "text": "<p>Firstly, both medieval physicians and early nineteenth-century reformers blamed poisonous smells (miasma) from rotting filth for causing epidemics. In 1348 towns burned fires and cleaned streets to stop corrupted air during the Black Death, while in the 1840s and 1850s Edwin Chadwick’s Sanitary Report and the Board of Health insisted smells from slum drains caused cholera.</p><p>Secondly, medical authorities in both eras resisted unfamiliar evidence that challenged accepted beliefs. Medieval universities imprisoned Roger Bacon for urging experiments over Galen, just as Britain’s 1854 Board of Health rejected John Snow’s Broad Street pump proof before microscopes showed germs.</p>",
               "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
             },
             "tier_8m": {
@@ -13124,7 +13664,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One major similarity between medieval ideas and early nineteenth-century ideas about disease before 1861 lay in the <strong>continued dominance of miasma theory</strong>. Medieval towns blamed foul air rising from butchers’ gutters and cesspits for the 1348 Black Death—prompting King Edward III’s 1349 street-cleaning writ. Over five centuries later, during Britain’s 1831–54 cholera epidemics, leading Victorian reformers including <strong>Edwin Chadwick</strong> (in his 1842 Sanitary Report) and the General Board of Health still insisted that poisonous smells from slum drains caused fever and cholera, rather than invisible waterborne microbes. In both periods, therefore, people knew filth bred sickness yet misidentified smelly air as the killer.</p><p>A second clear similarity lay in <strong>institutional scepticism toward unconventional explanations before laboratory proof existed</strong>. Just as medieval university doctors clung to Galenic dogma and doubted experimental critics like Roger Bacon, the 1854 London Board of Health and established doctors ignored <strong>Dr John Snow’s Broad Street pump proof</strong> because he could not yet display cholera bacteria under a microscope. In both eras, entrenched orthodoxy delayed decisive life-saving action until <strong>Louis Pasteur’s 1861 Germ Theory</strong> and Robert Koch’s staining methods shattered miasma permanently.</p>",
+              "text": "<p>One major similarity between medieval ideas and early nineteenth-century ideas before 1861 was the <strong>enduring dominance of miasma theory</strong>. Medieval towns blamed foul smells from butchers’ gutters and cesspits for the 1348 Black Death, prompting Edward III’s 1349 street-cleaning writ. Over five centuries later, during Britain’s 1831–1854 cholera outbreaks, leading reformers like <strong>Edwin Chadwick</strong> (1842 Sanitary Report) and the General Board of Health still insisted sewer smells spread disease rather than waterborne germs—showing how both eras linked filth with sickness yet misidentified the killer.</p><p>A second clear similarity was <strong>institutional resistance to unconventional evidence before laboratory proof existed</strong>. Just as medieval universities protected Galenic dogma and jailed Roger Bacon, Victorian officials dismissed <strong>John Snow’s 1854 Broad Street pump map</strong> because he could not display cholera bacteria. In the wider pre-1861 context, entrenched orthodoxy delayed decisive change until Pasteur’s 1861 Germ Theory and Koch’s staining.</p>",
               "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
             }
           }
@@ -13948,9 +14488,69 @@ export default {
       "vocab_cloze_text": "Rapid industrial growth crammed workers into damp [Back-to-back housing] where recurring waves of deadly [Cholera] struck. Early MPs clung to [Laissez-faire] until [Edwin Chadwick] published his 1842 Sanitary Report, prompting the voluntary [1848 Public Health Act]—which the [Dirty Party] resisted. In 1854, Dr [John Snow] mapped Soho deaths to the polluted [Broad Street pump], proving cholera was waterborne.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "What mistaken pre-1861 theory claimed rotting matter magically created germs?",
+            "answer": "Spontaneous generation",
+            "explanation": "Before 1861, doctors believed germs appeared spontaneously from decay rather than causing it."
+          },
+          {
+            "stage": 2,
+            "question": "Which war sparked intense patriotic rivalry between France’s Pasteur and Germany’s Koch?",
+            "answer": "The Franco-Prussian War (1870–71)",
+            "explanation": "National rivalry after the 1870–71 Franco-Prussian War drove both governments to fund microbe hunting."
+          },
+          {
+            "stage": 3,
+            "question": "How did chance help Louis Pasteur discover how to make weakened germ vaccines in 1879?",
+            "answer": "His assistant left chicken cholera germs out over a holiday",
+            "explanation": "Injecting stale weakened germs protected chickens, revealing the scientific principle behind vaccines."
+          },
+          {
+            "stage": 4,
+            "question": "What laboratory observation gave Paul Ehrlich the idea for chemical \"magic bullets\"?",
+            "answer": "Chemical dyes attached to specific germs without staining healthy cells",
+            "explanation": "Watching dyes cling selectively to microbes inspired Ehrlich to hunt targeted germ-killing chemicals."
+          },
+          {
+            "stage": 5,
+            "question": "Which two ancient disease theories did Germ Theory finally overthrow?",
+            "answer": "The Four Humours and miasma",
+            "explanation": "Pasteur and Koch ended two millennia of guessing with humours, bad air, and spontaneous generation."
+          },
+          {
+            "stage": 1,
+            "question": "What practical French industry first asked Louis Pasteur why liquids turned sour?",
+            "answer": "French brewers and winemakers",
+            "explanation": "French brewers hired chemist Pasteur to find why beer and wine soured, sparking Germ Theory."
+          },
+          {
+            "stage": 2,
+            "question": "What solid jelly medium did Robert Koch use inside Petri dishes to grow pure bacterial colonies?",
+            "answer": "Agar",
+            "explanation": "Solid agar plates let Koch isolate pure single strains of bacteria cleanly for study."
+          },
+          {
+            "stage": 3,
+            "question": "Which two famous vaccines did Louis Pasteur develop between 1881 and 1885?",
+            "answer": "Anthrax (1881) and human rabies (1885)",
+            "explanation": "Pasteur created vaccines for sheep anthrax (1881) and saved Joseph Meister with his rabies vaccine (1885)."
+          },
+          {
+            "stage": 4,
+            "question": "Which Japanese bacteriologist re-tested compound 606 in Paul Ehrlich’s lab in 1909?",
+            "answer": "Sahachiro Hata",
+            "explanation": "Teamwork between Paul Ehrlich and Sahachiro Hata identified Salvarsan 606 in 1909."
+          },
+          {
+            "stage": 5,
+            "question": "Why could nineteenth-century scientists still not see viruses after 1883?",
+            "answer": "Viruses were too small for optical microscopes",
+            "explanation": "Viruses remained invisible until electron microscopes were invented in the 1930s."
+          }
+        ]
       },
       "quiz": [
         {
@@ -14281,7 +14881,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source D is extraordinarily useful to a historian studying Dr John Snow’s 1854–1855 cholera investigation because it reveals the full rigour of his scientific method beyond the famous Broad Street pump. The printed statistical table compares cholera mortality across South London households supplied by two rival water companies serving the exact same streets and breathing the exact same air: Southwark & Vauxhall customers suffered 315 deaths per 10,000 houses, whereas Lambeth Water customers suffered just 37. From contextual knowledge, Lambeth had moved its intake pipe upstream above London’s sewage while Southwark & Vauxhall still drew filthy tidal Thames water. Alongside Snow’s 1854 Soho spot map—where removing the Broad Street pump handle halted deaths after a cracked cesspit was uncovered one metre from the well—this \"Grand Experiment\" dismantled the <strong>miasma</strong> explanation logically.</p><p>The provenance of Source D strengthens its value. Published in the expanded second edition of Snow’s treatise <em>On the Mode of Communication of Cholera</em> in 1855, its deliberate purpose was to overwhelm conservative medical scepticism with hard numerical proof gathered at the height of Britain’s third cholera epidemic. Yet judged at its 1855 date, Source D also highlights a critical limitation of pre-microbiology medicine: impressive as Snow’s statistics were, he still could not display the invisible bacterium under a microscope. Consequently, the General Board of Health and laissez-faire MPs dismissed his table and clung to miasma until Louis Pasteur’s Germ Theory (1861) and Robert Koch’s isolation of the cholera microbe (1883) finally vindicated him.</p><p>Overall, Source D is highly useful evidence of pioneering epidemiology, demonstrating both Snow’s brilliance and why statistics alone could not defeat miasma before 1861.</p>",
+          "model": "<p>Source D is very useful for showing the epidemiological rigour of John Snow’s 1854–1855 cholera investigation beyond Soho. His statistical table compares South London streets breathing the same air yet served by rival firms: Southwark and Vauxhall suffered 315 deaths per 10,000 houses, versus 37 for Lambeth Water. In context, Lambeth had moved its intake pipe upstream above London’s sewage—confirming Snow’s 1854 Broad Street pump map, where a leaking cesspit stood beside the well.</p><p>Its provenance strengthens its value: published in Snow’s 1855 second edition of <em>On the Mode of Communication of Cholera</em>, it aimed to overcome medical scepticism with numerical proof. Yet at 1855, unable to show the invisible germ under a microscope, the Board of Health rejected his table until Pasteur (1861) and Koch (1883). Overall, it is prime proof of pioneering epidemiology.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -14314,14 +14914,14 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source D is useful because it is a table showing lots more people died from Southwark & Vauxhall water than Lambeth water.</p>",
+              "text": "<p>Source D is useful because it is a table from 1855 showing that 315 people per 10,000 houses died of cholera using Southwark and Vauxhall water, while only 37 died using Lambeth water. This shows dirty water caused cholera.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
               "title": "5/8 Developed Utility",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source D is useful because its statistics prove Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses versus just 37 for Lambeth Water—showing Snow tested his waterborne theory across whole South London neighbourhoods, not just Soho’s Broad Street pump. Published in his 1855 book, its purpose was to convince sceptical Victorian doctors to abandon miasma. However, it does not show why Parliament still rejected his proof before Germ Theory or explain how he removed the Broad Street pump handle.</p>",
+              "text": "<p>Source D is useful because its statistics prove Southwark and Vauxhall customers suffered 315 cholera deaths per 10,000 houses versus just 37 for Lambeth Water—showing Snow tested his waterborne theory across whole South London neighbourhoods, not just Soho’s Broad Street pump. Published in his 1855 book, its purpose was to convince sceptical Victorian doctors to abandon miasma. However, it does not show why Parliament still rejected his proof before Germ Theory or explain how he removed the Broad Street pump handle.</p>",
               "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
             },
             "tier_8m": {
@@ -14329,7 +14929,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source D is extraordinarily useful to a historian studying Dr John Snow’s 1854–1855 cholera investigation because it reveals the full rigour of his scientific method beyond the famous Broad Street pump. The printed statistical table compares cholera mortality across South London households supplied by two rival water companies serving the exact same streets and breathing the exact same air: Southwark & Vauxhall customers suffered 315 deaths per 10,000 houses, whereas Lambeth Water customers suffered just 37. From contextual knowledge, Lambeth had moved its intake pipe upstream above London’s sewage while Southwark & Vauxhall still drew filthy tidal Thames water. Alongside Snow’s 1854 Soho spot map—where removing the Broad Street pump handle halted deaths after a cracked cesspit was uncovered one metre from the well—this \"Grand Experiment\" dismantled the <strong>miasma</strong> explanation logically.</p><p>The provenance of Source D strengthens its value. Published in the expanded second edition of Snow’s treatise <em>On the Mode of Communication of Cholera</em> in 1855, its deliberate purpose was to overwhelm conservative medical scepticism with hard numerical proof gathered at the height of Britain’s third cholera epidemic. Yet judged at its 1855 date, Source D also highlights a critical limitation of pre-microbiology medicine: impressive as Snow’s statistics were, he still could not display the invisible bacterium under a microscope. Consequently, the General Board of Health and laissez-faire MPs dismissed his table and clung to miasma until Louis Pasteur’s Germ Theory (1861) and Robert Koch’s isolation of the cholera microbe (1883) finally vindicated him.</p><p>Overall, Source D is highly useful evidence of pioneering epidemiology, demonstrating both Snow’s brilliance and why statistics alone could not defeat miasma before 1861.</p>",
+              "text": "<p>Source D is very useful for showing the epidemiological rigour of John Snow’s 1854–1855 cholera investigation beyond Soho. His statistical table compares South London streets breathing the same air yet served by rival firms: Southwark and Vauxhall suffered 315 deaths per 10,000 houses, versus 37 for Lambeth Water. In context, Lambeth had moved its intake pipe upstream above London’s sewage—confirming Snow’s 1854 Broad Street pump map, where a leaking cesspit stood beside the well.</p><p>Its provenance strengthens its value: published in Snow’s 1855 second edition of <em>On the Mode of Communication of Cholera</em>, it aimed to overcome medical scepticism with numerical proof. Yet at 1855, unable to show the invisible germ under a microscope, the Board of Health rejected his table until Pasteur (1861) and Koch (1883). Overall, it is prime proof of pioneering epidemiology.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -14349,7 +14949,7 @@ export default {
           "question": "Q2. Explain the significance of Dr John Snow in the development of public health in Britain. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>Dr John Snow was profoundly significant in the development of British public health, even though his breakthrough was largely rejected during his own lifetime before becoming a cornerstone of modern medicine. In the short term (1854–1858), Snow challenged the dominant Victorian belief in <strong>miasma</strong> using pioneering epidemiological evidence. During the deadly August 1854 Soho outbreak, he mapped over 500 deaths clustering tightly around the <strong>Broad Street pump</strong>, investigated anomalies like unaffected Lion Brewery workers and workhouse inmates, had the pump handle removed, and exposed a leaking cesspit one metre from the well. He then reinforced his proof through his 1855 \"Grand Experiment,\" showing Southwark & Vauxhall water users died nearly nine times faster than Lambeth neighbours. Nevertheless, Snow’s immediate national impact was sharply limited: because 1850s microscopes could not identify invisible bacteria, the Board of Health rejected his findings and Snow died in 1858 believing his proof had failed.</p><p>Over the longer term, however, Snow’s significance transformed British and global public health. Just three years after his death, <strong>Louis Pasteur’s Germ Theory (1861)</strong>—followed by <strong>Robert Koch isolating the cholera bacillus (1883)</strong>—proved Snow had been completely right. His work destroyed scientific excuses for dirty water, reinforced the urgency behind Joseph Bazalgette’s London interceptor sewers and Parliament’s compulsory <strong>1875 Public Health Act</strong>, and permanently ended cholera epidemics in Britain. Moreover, Snow’s spot-mapping and controlled statistical comparisons founded the entire modern science of <strong>epidemiology</strong>, still used to trace twenty-first-century outbreaks today.</p>",
+          "model": "<p>Dr John Snow was profoundly significant in British public health, moving from short-term rejection during his lifetime to shaping modern sanitation and epidemiology. In the short term (1854–1858), Snow systematically challenged Victorian <strong>miasma</strong> beliefs: mapping over 500 Soho deaths around the <strong>Broad Street pump</strong>, explaining healthy Lion Brewery workers, removing the pump handle to expose a leaking cesspit, and showing Southwark and Vauxhall users died nearly nine times faster than Lambeth neighbours. Yet lacking a microscope powerful enough to display bacteria, the Board of Health dismissed his report before Snow died in 1858.</p><p>In the longer term, <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s cholera microbe (1883)</strong> proved Snow right—removing scientific excuses for foul water, reinforcing the urgency behind Joseph Bazalgette’s London sewers and the compulsory <strong>1875 Public Health Act</strong>, and founding modern <strong>epidemiology</strong> for tracing disease outbreaks today.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -14382,14 +14982,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>John Snow took the handle off the Broad Street pump in 1854 and stopped a cholera outbreak in Soho, proving bad water caused cholera.</p>",
+              "text": "<p>Dr John Snow was significant because in 1854 he made a spot map of cholera deaths in Soho and had the handle taken off the Broad Street water pump. When the street was dug up, a leaking cesspit was found beside the well. This proved cholera came from dirty drinking water instead of bad air.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, John Snow’s 1854 Soho spot map, removal of the Broad Street pump handle, and South London water-company comparison proved cholera spread through sewage-contaminated water rather than miasma—yet Parliament ignored him because he lacked microscopic proof. In the longer term, once Pasteur’s Germ Theory (1861) and Koch’s cholera microbe (1883) confirmed Snow’s work, his evidence directly underpinned Britain’s clean-water revolution, Bazalgette’s sewers, the compulsory 1875 Public Health Act, and modern epidemiology.</p>",
+              "text": "<p>In the short term, Dr John Snow challenged miasma during the August 1854 Soho cholera outbreak, which killed over 500 people in ten days. By plotting victims on a spot map, noting unaffected brewery workers, removing the Broad Street pump handle, and publishing his 1855 South London water-company comparison, he proved cholera was waterborne—though the Board of Health rejected his findings because he lacked microscopic proof.</p><p>In the longer term, once Pasteur’s Germ Theory (1861) and Koch’s 1883 cholera discovery confirmed Snow was right, his evidence underpinned Joseph Bazalgette’s sewers and the 1875 Public Health Act.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -14397,7 +14997,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Dr John Snow was profoundly significant in the development of British public health, even though his breakthrough was largely rejected during his own lifetime before becoming a cornerstone of modern medicine. In the short term (1854–1858), Snow challenged the dominant Victorian belief in <strong>miasma</strong> using pioneering epidemiological evidence. During the deadly August 1854 Soho outbreak, he mapped over 500 deaths clustering tightly around the <strong>Broad Street pump</strong>, investigated anomalies like unaffected Lion Brewery workers and workhouse inmates, had the pump handle removed, and exposed a leaking cesspit one metre from the well. He then reinforced his proof through his 1855 \"Grand Experiment,\" showing Southwark & Vauxhall water users died nearly nine times faster than Lambeth neighbours. Nevertheless, Snow’s immediate national impact was sharply limited: because 1850s microscopes could not identify invisible bacteria, the Board of Health rejected his findings and Snow died in 1858 believing his proof had failed.</p><p>Over the longer term, however, Snow’s significance transformed British and global public health. Just three years after his death, <strong>Louis Pasteur’s Germ Theory (1861)</strong>—followed by <strong>Robert Koch isolating the cholera bacillus (1883)</strong>—proved Snow had been completely right. His work destroyed scientific excuses for dirty water, reinforced the urgency behind Joseph Bazalgette’s London interceptor sewers and Parliament’s compulsory <strong>1875 Public Health Act</strong>, and permanently ended cholera epidemics in Britain. Moreover, Snow’s spot-mapping and controlled statistical comparisons founded the entire modern science of <strong>epidemiology</strong>, still used to trace twenty-first-century outbreaks today.</p>",
+              "text": "<p>Dr John Snow was profoundly significant in British public health, moving from short-term rejection during his lifetime to shaping modern sanitation and epidemiology. In the short term (1854–1858), Snow systematically challenged Victorian <strong>miasma</strong> beliefs: mapping over 500 Soho deaths around the <strong>Broad Street pump</strong>, explaining healthy Lion Brewery workers, removing the pump handle to expose a leaking cesspit, and showing Southwark and Vauxhall users died nearly nine times faster than Lambeth neighbours. Yet lacking a microscope powerful enough to display bacteria, the Board of Health dismissed his report before Snow died in 1858.</p><p>In the longer term, <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s cholera microbe (1883)</strong> proved Snow right—removing scientific excuses for foul water, reinforcing the urgency behind Joseph Bazalgette’s London sewers and the compulsory <strong>1875 Public Health Act</strong>, and founding modern <strong>epidemiology</strong> for tracing disease outbreaks today.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -15256,9 +15856,69 @@ export default {
       "vocab_cloze_text": "In 1858, the [Great Stink] choked Westminster and persuaded MPs to fund [Joseph Bazalgette] to build giant brick [Interceptor sewers]. After Pasteur’s Germ Theory and the [1867 Reform Act] gave urban workers the vote, Disraeli passed the compulsory [1875 Public Health Act]—requiring every council to hire a [Medical Officer of Health]—alongside the [Artisans’ Dwellings Act], marking the [End of laissez-faire].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "What cheap, poorly ventilated working-class houses were built tightly together in industrial cities?",
+            "answer": "Back-to-back housing",
+            "explanation": "Builders crammed workers into back-to-back houses sharing three walls with zero indoor plumbing."
+          },
+          {
+            "stage": 2,
+            "question": "At which north-eastern port did Britain’s first deadly cholera epidemic land in October 1831?",
+            "answer": "Sunderland",
+            "explanation": "Asiatic cholera arrived at Sunderland in October 1831 and swept across Britain."
+          },
+          {
+            "stage": 3,
+            "question": "In what year did Edwin Chadwick publish his Report on the Sanitary Condition of the Labouring Population?",
+            "answer": "1842",
+            "explanation": "Chadwick’s 1842 Sanitary Report sold over 10,000 copies and exposed shocking urban death rates."
+          },
+          {
+            "stage": 4,
+            "question": "What immediate crisis panicked Parliament into passing the 1848 Public Health Act?",
+            "answer": "A second cholera epidemic killing 53,000 people",
+            "explanation": "The deadly 1848–49 cholera outbreak finally forced MPs to act on Chadwick’s ideas."
+          },
+          {
+            "stage": 5,
+            "question": "How did Dr John Snow prove cholera centred on Soho’s Broad Street pump in 1854?",
+            "answer": "He plotted over 500 deaths on a street spot map",
+            "explanation": "Snow’s spot map showed deaths clustered tightly around the Broad Street pump while nearby brewery workers escaped."
+          },
+          {
+            "stage": 1,
+            "question": "How many houses often shared a single overflowing courtyard privy in early industrial slums?",
+            "answer": "Twenty or thirty houses",
+            "explanation": "Extreme overcrowding forced dozens of families to share one leaking courtyard privy beside drinking wells."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Victorian cholera terrify middle-class citizens even more than slum typhus?",
+            "answer": "It killed rich and poor alike within twenty-four hours",
+            "explanation": "Severe dehydration turned victims’ skin blue and killed swiftly across social classes."
+          },
+          {
+            "stage": 3,
+            "question": "What clever economic argument did Edwin Chadwick use to persuade wealthy taxpayers?",
+            "answer": "Clean water and drainage would cut disease and lower poor rates",
+            "explanation": "Chadwick argued preventing workers’ deaths would keep widows and orphans out of expensive workhouses."
+          },
+          {
+            "stage": 4,
+            "question": "What was the fatal flaw of the 1848 Public Health Act?",
+            "answer": "Taking action was voluntary for most local towns",
+            "explanation": "Because compliance was permissive rather than compulsory, most councils simply refused to spend money."
+          },
+          {
+            "stage": 5,
+            "question": "Why did workers at the Lion Brewery near Broad Street escape cholera in 1854?",
+            "answer": "They drank free brewed beer instead of pump water",
+            "explanation": "Boiling water during brewing killed the cholera bacteria, giving Snow a vital clue."
+          }
+        ]
       },
       "quiz": [
         {
@@ -15589,7 +16249,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is very useful to a historian studying London’s public health crisis in the 1850s because its visual details capture both the extreme pollution of the River Thames and growing scientific pressure for reform. The cartoon shows eminent British physicist <strong>Michael Faraday</strong> pinching his nose as he drops white visiting cards into the filthy river, where a bloated, rubbish-covered \"Father Thames\" floats alongside dead animals. From contextual knowledge, this refers directly to Faraday’s famous July 1855 letter to <em>The Times</em> warning that white cards vanished less than an inch beneath the Thames’s opaque \"fermenting sewer.\" This accurately reflects how rapid overcrowding, flushing toilets, and private water companies drawing tidal Thames water had fuelled deadly <strong>cholera epidemics</strong> (1848–49 and 1853–54)—just one year after Dr John Snow’s 1854 Broad Street pump proof.</p><p>The provenance of Source A adds crucial analytical depth. Published in the widely read Victorian satirical magazine <em>Punch</em> on 21 July 1855, this cartoon was far more than light entertainment: its deliberate purpose was to harness Faraday’s prestige and middle-class disgust to shame negligent MPs and London’s \"Dirty Party\" into building proper drainage. Crucially, evaluating Source A strictly at its 1855 date highlights a vital historical truth: even Faraday’s warning and <em>Punch’s</em> mockery failed to break parliamentary <strong>laissez-faire</strong> immediately (Edwin Chadwick had just been sacked in 1854). It took three more years—until the scorching <strong>Great Stink of 1858</strong> choked MPs inside Westminster itself—before Parliament finally approved £3 million for Joseph Bazalgette’s interceptor sewers.</p><p>Overall, Source A is highly useful evidence of both London’s sanitary crisis and how public campaigning built momentum years before Parliament acted.</p>",
+          "model": "<p>Source A is very useful for revealing both severe 1850s Thames pollution and growing scientific pressure on Parliament. Visually, physicist <strong>Michael Faraday</strong> holds his nose while dropping white cards beside a bloated \"Father Thames\" surrounded by dead animals. In context, this echoes Faraday’s July 1855 letter to <em>The Times</em> warning that cards vanished within an inch of the \"fermenting sewer,\" as flushing toilets and overcrowding fuelled 1848–49 and 1853–54 <strong>cholera epidemics</strong>.</p><p>Its provenance adds vital depth: published in <em>Punch</em> (21 July 1855), this political cartoon was not mere entertainment—its serious purpose was to use Faraday’s prestige to shame laissez-faire MPs into building drainage. Yet at 1855, Parliament stayed inactive until the <strong>1858 Great Stink</strong> choked Westminster itself, forcing £3 million for Bazalgette’s sewers. Overall, it captures rising reform pressure before 1858.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -15622,7 +16282,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because it shows Michael Faraday holding his nose at the dirty River Thames full of dead animals.</p>",
+              "text": "<p>Source A is useful because it shows scientist Michael Faraday holding his nose while looking at the dirty River Thames with dead animals floating in it. This shows London’s river was heavily polluted with sewage in the 1850s.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -15637,7 +16297,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is very useful to a historian studying London’s public health crisis in the 1850s because its visual details capture both the extreme pollution of the River Thames and growing scientific pressure for reform. The cartoon shows eminent British physicist <strong>Michael Faraday</strong> pinching his nose as he drops white visiting cards into the filthy river, where a bloated, rubbish-covered \"Father Thames\" floats alongside dead animals. From contextual knowledge, this refers directly to Faraday’s famous July 1855 letter to <em>The Times</em> warning that white cards vanished less than an inch beneath the Thames’s opaque \"fermenting sewer.\" This accurately reflects how rapid overcrowding, flushing toilets, and private water companies drawing tidal Thames water had fuelled deadly <strong>cholera epidemics</strong> (1848–49 and 1853–54)—just one year after Dr John Snow’s 1854 Broad Street pump proof.</p><p>The provenance of Source A adds crucial analytical depth. Published in the widely read Victorian satirical magazine <em>Punch</em> on 21 July 1855, this cartoon was far more than light entertainment: its deliberate purpose was to harness Faraday’s prestige and middle-class disgust to shame negligent MPs and London’s \"Dirty Party\" into building proper drainage. Crucially, evaluating Source A strictly at its 1855 date highlights a vital historical truth: even Faraday’s warning and <em>Punch’s</em> mockery failed to break parliamentary <strong>laissez-faire</strong> immediately (Edwin Chadwick had just been sacked in 1854). It took three more years—until the scorching <strong>Great Stink of 1858</strong> choked MPs inside Westminster itself—before Parliament finally approved £3 million for Joseph Bazalgette’s interceptor sewers.</p><p>Overall, Source A is highly useful evidence of both London’s sanitary crisis and how public campaigning built momentum years before Parliament acted.</p>",
+              "text": "<p>Source A is very useful for revealing both severe 1850s Thames pollution and growing scientific pressure on Parliament. Visually, physicist <strong>Michael Faraday</strong> holds his nose while dropping white cards beside a bloated \"Father Thames\" surrounded by dead animals. In context, this echoes Faraday’s July 1855 letter to <em>The Times</em> warning that cards vanished within an inch of the \"fermenting sewer,\" as flushing toilets and overcrowding fuelled 1848–49 and 1853–54 <strong>cholera epidemics</strong>.</p><p>Its provenance adds vital depth: published in <em>Punch</em> (21 July 1855), this political cartoon was not mere entertainment—its serious purpose was to use Faraday’s prestige to shame laissez-faire MPs into building drainage. Yet at 1855, Parliament stayed inactive until the <strong>1858 Great Stink</strong> choked Westminster itself, forcing £3 million for Bazalgette’s sewers. Overall, it captures rising reform pressure before 1858.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -15657,7 +16317,7 @@ export default {
           "question": "Q4. Has government been the main factor in improving public health in Britain since c1000? Explain your answer with reference to government and other factors. [16 marks + 4 SPaG]",
           "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
           "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p><strong>Government</strong> has ultimately been the most decisive factor in turning public health improvements into nationwide reality in Britain since c1000, because only the state possessed the tax revenue and legal compulsion needed to clean entire cities and guarantee universal healthcare—yet across a thousand years, government rarely acted until forced by <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>War</strong>. In medieval and early modern Britain, weak government intervention explained why urban sanitation lagged so far behind wealthy monasteries like Canterbury Priory (1165). Although Edward III issued a 1349 street-cleaning writ and Parliament passed the 1388 Statute of Cambridge, medieval councils lacked taxes and inspectors to enforce them. Local government grew tougher during the <strong>Great Plague of 1665</strong> through the Lord Mayor’s red-cross quarantine orders, yet during the early Industrial Revolution Victorian MPs clung to <strong>laissez-faire</strong>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government abandoned laissez-faire did Britain’s public health genuinely transform. Panicked by the <strong>1858 Great Stink</strong>, Parliament funded £3 million for Joseph Bazalgette’s London interceptor sewers. Following the <strong>1867 Reform Act</strong> (giving skilled urban working-class men the vote), Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong>, legally forcing every British council to provide clean water, underground sewers, rubbish collection, and paid Medical Officers of Health—eliminating British cholera forever. In the twentieth century, government intervention expanded from clean streets into direct personal welfare: the <strong>Liberal Social Reforms (1906–1911)</strong> introduced Free School Meals, Old Age Pensions, and National Insurance, before Clement Attlee’s Labour government and Aneurin Bevan launched the free <strong>National Health Service (1948)</strong> and later anti-smoking bans (2007).</p><p>Crucially, however, government did not act in a vacuum—other AQA factors repeatedly enabled and pushed state action. Without <strong>Individuals</strong> such as Edwin Chadwick (1842 Sanitary Report), Dr John Snow (1854 Broad Street pump), and poverty investigators Charles Booth (1889) and Seebohm Rowntree (1901), MPs would have lacked the evidence proving filth and low wages caused ill health. Without <strong>Science and Technology</strong>—especially Louis Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera microbe (1883), Portland cement, and steam pumping stations—governments would have kept fighting miasma blindly and lacked the tools to build modern sewers. Equally, <strong>War</strong> acted as a massive political catalyst: 40% of Boer War recruits failing army medicals sparked the 1906–11 Liberal Reforms, while Second World War evacuation, rationing, and the Emergency Medical Service created overwhelming public demand for the 1942 Beveridge Report and 1948 NHS.</p><p>In conclusion, while <strong>Individuals</strong> exposed crises, <strong>Science</strong> proved what caused disease, and <strong>War</strong> shattered political complacency, <strong>Government</strong> has been the main factor in improving public health since c1000. Scientific proofs like Snow’s 1854 map saved only one Soho street until government provided the £3 million, compulsory 1875 laws, and 1948 NHS funding required to transform health for every citizen in Britain.</p>",
+          "model": "<p><strong>Government</strong> has ultimately been the decisive factor in transforming British public health since c1000, because only the state held the tax revenue and legal power to enforce clean cities and universal care—yet governments rarely acted until forced by <strong>Individuals</strong>, <strong>Science and Technology</strong>, and <strong>War</strong>. In medieval and early industrial Britain, weak state authority left towns vulnerable: councils lacked money to enforce the 1388 Statute of Cambridge, and although London’s 1665 Lord Mayor enforced stricter quarantine, Victorian MPs clung to <strong>laissez-faire</strong>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government embraced compulsion did national health transform. Shocked by the <strong>1858 Great Stink</strong>, MPs voted £3 million in eighteen days for Joseph Bazalgette’s London interceptor sewers. After the <strong>1867 Reform Act</strong> gave urban working-class men the vote, Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong>, forcing every British council to supply clean water, underground sewers, rubbish collection, and Medical Officers of Health—ending British cholera permanently. In the twentieth century, the <strong>Liberal Social Reforms (1906–1911)</strong> and Clement Attlee and Aneurin Bevan’s free <strong>NHS (1948)</strong>—later backed by 2007 indoor smoking bans and the 2018 sugar tax—extended state action to personal welfare.</p><p>Crucially, however, government depended on other interlocking factors. <strong>Individuals</strong> like Edwin Chadwick (1842), Dr John Snow (1854), Charles Booth (1889), and Seebohm Rowntree (1901) supplied the evidence proving filth and poverty killed. Without <strong>Science and Technology</strong>—Louis Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera bacillus (1883), and waterproof Portland cement—MPs would have kept fighting miasma without engineering tools. Likewise, <strong>War</strong> broke political inertia: 40% of Boer War recruits failing medicals triggered 1906 Free School Meals, while WWII evacuation, rationing, and the 1942 Beveridge Report fuelled the 1948 NHS.</p><p>Overall, while Individuals exposed crises, Science revealed true causes, and War shattered complacency, <strong>Government</strong> remained the main factor because Snow’s map or Chadwick’s report changed little until the state provided compulsory laws and national funding.</p>",
           "scaffolding": {
             "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
             "button_label": "Starters & Connectives",
@@ -15690,14 +16350,14 @@ export default {
               "title": "4/16 Basic Factor List",
               "score": "4 / 16 + 1 SPaG",
               "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Government was very important because it passed the 1875 Public Health Act, the Liberal Reforms, and created the NHS in 1948. Science and individuals like John Snow also helped.</p>",
+              "text": "<p>Government was a very important factor in improving public health because only Parliament could pass compulsory laws and spend large amounts of tax money. In 1858, after the Great Stink choked Westminster, MPs voted £3 million for Joseph Bazalgette to build London’s sewers. Later, Disraeli passed the compulsory 1875 Public Health Act forcing councils to provide clean water, and in 1948 Labour created the free NHS.</p><p>However, other factors were also important. Individuals like Edwin Chadwick wrote the 1842 Sanitary Report and John Snow proved cholera came from dirty water in 1854. Science and Technology brought Pasteur’s 1861 Germ Theory, while wars like the Boer War and WWII pushed governments into introducing school meals, pensions, and the welfare state.</p>",
               "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
             },
             "tier_10m": {
               "title": "10/16 Multi-Factor Analysis",
               "score": "10 / 16 + 3 SPaG",
               "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Government played a decisive role across eras—moving from weak medieval ordinances (1388 Statute of Cambridge) and London’s 1665 Lord Mayor’s orders to the compulsory 1875 Public Health Act, Liberal Social Reforms (1906–11), and the 1948 NHS. However, government often acted slowly due to laissez-faire until forced by other factors: Individuals like Chadwick, Snow, Bazalgette, Booth, Rowntree, and Bevan exposed problems; Science and Technology supplied Pasteur’s Germ Theory (1861) and sewer engineering; and War (Boer War fitness crisis and WWII evacuation/Beveridge) reshaped expectations. Overall, government was the essential final factor that funded and enforced public health nationwide.</p>",
+              "text": "<p>Government played a central role in improving public health since c1000, though its action changed dramatically over time. Medieval kings issued weak orders such as Edward III’s 1349 London street-cleaning writ and Parliament’s 1388 Statute of Cambridge, which towns lacked taxes or inspectors to enforce, while London’s 1665 Lord Mayor’s orders enforced stricter 40-day red-cross quarantine. During the early Industrial Revolution, Victorian laissez-faire meant the 1848 Public Health Act stayed voluntary and Edwin Chadwick was sacked in 1854. Only after the 1858 Great Stink and 1867 Reform Act did Parliament vote £3 million for Joseph Bazalgette’s sewers and pass the compulsory 1875 Public Health Act, followed by the 1906–11 Liberal Reforms and 1948 NHS.</p><p>Other factors were essential in pushing and guiding government action. Individuals like Edwin Chadwick (1842 Sanitary Report), Dr John Snow (1854 Broad Street pump), and poverty investigators Charles Booth (1889) and Seebohm Rowntree (1901) exposed slum filth and malnutrition. Meanwhile, Science and Technology provided Louis Pasteur’s Germ Theory (1861), Robert Koch’s cholera microbe (1883), and waterproof Portland cement and steam pumps for sewer construction.</p><p>War also forced political urgency: 40% of Boer War volunteers failing army medicals sparked 1906 Free School Meals, while WWII evacuation and the 1942 Beveridge Report paved the way for Aneurin Bevan’s NHS. Overall, government was the crucial factor that turned warnings into nationwide laws.</p>",
               "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
             },
             "tier_16m": {
@@ -15705,7 +16365,7 @@ export default {
               "score": "16 / 16 + 4 SPaG",
               "level": "Level 4 (AQA 16+4 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p><strong>Government</strong> has ultimately been the most decisive factor in turning public health improvements into nationwide reality in Britain since c1000, because only the state possessed the tax revenue and legal compulsion needed to clean entire cities and guarantee universal healthcare—yet across a thousand years, government rarely acted until forced by <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>War</strong>. In medieval and early modern Britain, weak government intervention explained why urban sanitation lagged so far behind wealthy monasteries like Canterbury Priory (1165). Although Edward III issued a 1349 street-cleaning writ and Parliament passed the 1388 Statute of Cambridge, medieval councils lacked taxes and inspectors to enforce them. Local government grew tougher during the <strong>Great Plague of 1665</strong> through the Lord Mayor’s red-cross quarantine orders, yet during the early Industrial Revolution Victorian MPs clung to <strong>laissez-faire</strong>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government abandoned laissez-faire did Britain’s public health genuinely transform. Panicked by the <strong>1858 Great Stink</strong>, Parliament funded £3 million for Joseph Bazalgette’s London interceptor sewers. Following the <strong>1867 Reform Act</strong> (giving skilled urban working-class men the vote), Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong>, legally forcing every British council to provide clean water, underground sewers, rubbish collection, and paid Medical Officers of Health—eliminating British cholera forever. In the twentieth century, government intervention expanded from clean streets into direct personal welfare: the <strong>Liberal Social Reforms (1906–1911)</strong> introduced Free School Meals, Old Age Pensions, and National Insurance, before Clement Attlee’s Labour government and Aneurin Bevan launched the free <strong>National Health Service (1948)</strong> and later anti-smoking bans (2007).</p><p>Crucially, however, government did not act in a vacuum—other AQA factors repeatedly enabled and pushed state action. Without <strong>Individuals</strong> such as Edwin Chadwick (1842 Sanitary Report), Dr John Snow (1854 Broad Street pump), and poverty investigators Charles Booth (1889) and Seebohm Rowntree (1901), MPs would have lacked the evidence proving filth and low wages caused ill health. Without <strong>Science and Technology</strong>—especially Louis Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera microbe (1883), Portland cement, and steam pumping stations—governments would have kept fighting miasma blindly and lacked the tools to build modern sewers. Equally, <strong>War</strong> acted as a massive political catalyst: 40% of Boer War recruits failing army medicals sparked the 1906–11 Liberal Reforms, while Second World War evacuation, rationing, and the Emergency Medical Service created overwhelming public demand for the 1942 Beveridge Report and 1948 NHS.</p><p>In conclusion, while <strong>Individuals</strong> exposed crises, <strong>Science</strong> proved what caused disease, and <strong>War</strong> shattered political complacency, <strong>Government</strong> has been the main factor in improving public health since c1000. Scientific proofs like Snow’s 1854 map saved only one Soho street until government provided the £3 million, compulsory 1875 laws, and 1948 NHS funding required to transform health for every citizen in Britain.</p>",
+              "text": "<p><strong>Government</strong> has ultimately been the decisive factor in transforming British public health since c1000, because only the state held the tax revenue and legal power to enforce clean cities and universal care—yet governments rarely acted until forced by <strong>Individuals</strong>, <strong>Science and Technology</strong>, and <strong>War</strong>. In medieval and early industrial Britain, weak state authority left towns vulnerable: councils lacked money to enforce the 1388 Statute of Cambridge, and although London’s 1665 Lord Mayor enforced stricter quarantine, Victorian MPs clung to <strong>laissez-faire</strong>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government embraced compulsion did national health transform. Shocked by the <strong>1858 Great Stink</strong>, MPs voted £3 million in eighteen days for Joseph Bazalgette’s London interceptor sewers. After the <strong>1867 Reform Act</strong> gave urban working-class men the vote, Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong>, forcing every British council to supply clean water, underground sewers, rubbish collection, and Medical Officers of Health—ending British cholera permanently. In the twentieth century, the <strong>Liberal Social Reforms (1906–1911)</strong> and Clement Attlee and Aneurin Bevan’s free <strong>NHS (1948)</strong>—later backed by 2007 indoor smoking bans and the 2018 sugar tax—extended state action to personal welfare.</p><p>Crucially, however, government depended on other interlocking factors. <strong>Individuals</strong> like Edwin Chadwick (1842), Dr John Snow (1854), Charles Booth (1889), and Seebohm Rowntree (1901) supplied the evidence proving filth and poverty killed. Without <strong>Science and Technology</strong>—Louis Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera bacillus (1883), and waterproof Portland cement—MPs would have kept fighting miasma without engineering tools. Likewise, <strong>War</strong> broke political inertia: 40% of Boer War recruits failing medicals triggered 1906 Free School Meals, while WWII evacuation, rationing, and the 1942 Beveridge Report fuelled the 1948 NHS.</p><p>Overall, while Individuals exposed crises, Science revealed true causes, and War shattered complacency, <strong>Government</strong> remained the main factor because Snow’s map or Chadwick’s report changed little until the state provided compulsory laws and national funding.</p>",
               "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
             }
           }
@@ -16514,9 +17174,69 @@ export default {
       "vocab_cloze_text": "In 1928, [Alexander Fleming] spotted [Penicillin] mould by chance, yet it took [Howard Florey & Ernst Chain] at Oxford and US wartime [Mass production] to deliver millions of doses for D-Day. Afterwards, the global [Pharmaceutical industry] boomed—though the [Thalidomide] disaster forced strict 1968 testing laws—while modern doctors battle [Antibiotic resistance] alongside growing interest in [Alternative treatments].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "Why did the River Thames smell unbearably foul during the scorching summer of 1858?",
+            "answer": "Raw sewage from toilets baked in low river mud",
+            "explanation": "Flushing toilets had poured raw sewage into the Thames, which baked outside Westminster in the 1858 heatwave."
+          },
+          {
+            "stage": 2,
+            "question": "Who was the chief engineer who designed London’s vast brick sewer network (1858–1865)?",
+            "answer": "Sir Joseph Bazalgette",
+            "explanation": "Joseph Bazalgette of the Metropolitan Board of Works designed London’s gravity-fed interceptor sewers."
+          },
+          {
+            "stage": 3,
+            "question": "Which 1861 scientific discovery destroyed the \"Dirty Party’s\" excuses about harmless smells?",
+            "answer": "Louis Pasteur’s Germ Theory",
+            "explanation": "Germ Theory proved sewage-tainted water carried lethal microbes, validating clean-water reform."
+          },
+          {
+            "stage": 4,
+            "question": "Which Prime Minister passed the compulsory 1875 Public Health Act?",
+            "answer": "Benjamin Disraeli",
+            "explanation": "Disraeli’s Conservative government delivered compulsory nationwide public health legislation in 1875."
+          },
+          {
+            "stage": 5,
+            "question": "What major political shift did the 1875 reforms permanently mark in British public health?",
+            "answer": "The end of laissez-faire",
+            "explanation": "Parliament accepted a permanent state responsibility to protect citizens’ health over landlords’ wishes."
+          },
+          {
+            "stage": 1,
+            "question": "What did MPs soak Westminster’s curtains in during the 1858 Great Stink?",
+            "answer": "Chloride of lime",
+            "explanation": "MPs hung curtains soaked in chloride of lime yet still fled the chamber holding handkerchiefs."
+          },
+          {
+            "stage": 2,
+            "question": "How many miles of giant brick interceptor sewers and street drains did Bazalgette build?",
+            "answer": "83 miles of interceptor sewers and 1,100 miles of street drains",
+            "explanation": "Using 318 million bricks and Portland cement, Bazalgette built 83 miles of main tunnels and 1,100 miles of drains."
+          },
+          {
+            "stage": 3,
+            "question": "Who gained the right to vote under the 1867 Reform Act?",
+            "answer": "Over one million skilled urban working-class men",
+            "explanation": "The 1867 Reform Act doubled the electorate by enfranchising skilled working men in industrial towns."
+          },
+          {
+            "stage": 4,
+            "question": "What key difference made the 1875 Public Health Act far more effective than the 1848 Act?",
+            "answer": "It was legally compulsory on every local council",
+            "explanation": "Every British council was legally forced (\"shall\") to provide clean water, sewers, lighting, and rubbish collection."
+          },
+          {
+            "stage": 5,
+            "question": "Roughly how much did average British life expectancy rise between 1850 and 1900?",
+            "answer": "From roughly forty to nearly fifty years",
+            "explanation": "Clean water, sewers, and safer food helped push average British life expectancy towards fifty by 1900."
+          }
+        ]
       },
       "quiz": [
         {
@@ -16847,7 +17567,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is highly useful to a historian studying the development of penicillin because it visually demolishes the myth that Alexander Fleming solved antibiotics single-handedly, revealing instead the painstaking wartime laboratory struggle at Oxford. The photograph shows Norman Heatley’s improvised 1940 extraction setup cobbled together from milk churns, glass bottles, rubber tubing, and wooden bookshelves inside Oxford’s Dunn School of Pathology. From contextual knowledge, this accurately illustrates how <strong>Howard Florey, Ernst Chain, and Heatley</strong> rescued Fleming’s forgotten 1929 paper, brewed mould in ceramic bedpans, and proved purified penicillin saved four infected mice (May 1940). Crucially, the cramped, makeshift scale of Source B explains directly why their tiny hand-made supply ran out during policeman <strong>Albert Alexander’s</strong> tragic February 1941 trial—and why Florey flew to America in July 1941 to secure $80 million in US government loans for Pfizer and Merck’s deep-tank mass production.</p><p>The provenance of Source B strengthens its value. Taken as a genuine documentary photograph inside the Oxford laboratory in 1940—not staged for commercial advertising—it captures the raw wartime resource shortages facing British scientists during the Blitz. Naturally, judged strictly at its 1940 date, Source B captures only the crucial middle chapter of the story: it shows neither Fleming’s chance 1928 St Mary’s Hospital mould dish nor the giant American industrial fermentation tanks that later supplied 2.3 million doses for D-Day in June 1944.</p><p>Overall, Source B is exceptionally useful primary evidence proving that teamwork, biochemistry, and industrial scaling—not just Fleming’s chance discovery—made penicillin a medical revolution.</p>",
+          "model": "<p>Source B is highly useful for showing that teamwork and struggle—not just Fleming’s chance discovery—made penicillin work. The 1940 photograph shows Norman Heatley’s improvised extraction apparatus built from milk churns, glass jars, rubber tubing, and bookshelves at Oxford. In context, <strong>Howard Florey, Ernst Chain, and Heatley</strong> revived Fleming’s 1929 paper, brewed mould in ceramic bedpans, and saved infected mice (1940), while this tiny scale explains why supplies ran out for policeman <strong>Albert Alexander</strong> in 1941, sending Florey to America for $80 million loans.</p><p>Its provenance adds reliability: taken inside Oxford’s pathology lab during Blitz shortages, it gives unposed proof of Britain’s early purification hurdle. Strictly at 1940, it omits Fleming’s 1928 plate and US deep-tank factories supplying 2.3 million D-Day doses (1944). Overall, it is exceptional evidence of the Oxford stage.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -16880,7 +17600,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because it shows the bottles, tubes, and milk churns Florey and Chain used to make penicillin at Oxford in 1940.</p>",
+              "text": "<p>Source B is useful because it is a photograph from 1940 showing milk churns, jars, and rubber tubes on shelves at Oxford University. This shows Florey and Chain used makeshift equipment to make early penicillin during the war.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -16895,7 +17615,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is highly useful to a historian studying the development of penicillin because it visually demolishes the myth that Alexander Fleming solved antibiotics single-handedly, revealing instead the painstaking wartime laboratory struggle at Oxford. The photograph shows Norman Heatley’s improvised 1940 extraction setup cobbled together from milk churns, glass bottles, rubber tubing, and wooden bookshelves inside Oxford’s Dunn School of Pathology. From contextual knowledge, this accurately illustrates how <strong>Howard Florey, Ernst Chain, and Heatley</strong> rescued Fleming’s forgotten 1929 paper, brewed mould in ceramic bedpans, and proved purified penicillin saved four infected mice (May 1940). Crucially, the cramped, makeshift scale of Source B explains directly why their tiny hand-made supply ran out during policeman <strong>Albert Alexander’s</strong> tragic February 1941 trial—and why Florey flew to America in July 1941 to secure $80 million in US government loans for Pfizer and Merck’s deep-tank mass production.</p><p>The provenance of Source B strengthens its value. Taken as a genuine documentary photograph inside the Oxford laboratory in 1940—not staged for commercial advertising—it captures the raw wartime resource shortages facing British scientists during the Blitz. Naturally, judged strictly at its 1940 date, Source B captures only the crucial middle chapter of the story: it shows neither Fleming’s chance 1928 St Mary’s Hospital mould dish nor the giant American industrial fermentation tanks that later supplied 2.3 million doses for D-Day in June 1944.</p><p>Overall, Source B is exceptionally useful primary evidence proving that teamwork, biochemistry, and industrial scaling—not just Fleming’s chance discovery—made penicillin a medical revolution.</p>",
+              "text": "<p>Source B is highly useful for showing that teamwork and struggle—not just Fleming’s chance discovery—made penicillin work. The 1940 photograph shows Norman Heatley’s improvised extraction apparatus built from milk churns, glass jars, rubber tubing, and bookshelves at Oxford. In context, <strong>Howard Florey, Ernst Chain, and Heatley</strong> revived Fleming’s 1929 paper, brewed mould in ceramic bedpans, and saved infected mice (1940), while this tiny scale explains why supplies ran out for policeman <strong>Albert Alexander</strong> in 1941, sending Florey to America for $80 million loans.</p><p>Its provenance adds reliability: taken inside Oxford’s pathology lab during Blitz shortages, it gives unposed proof of Britain’s early purification hurdle. Strictly at 1940, it omits Fleming’s 1928 plate and US deep-tank factories supplying 2.3 million D-Day doses (1944). Overall, it is exceptional evidence of the Oxford stage.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -16915,7 +17635,7 @@ export default {
           "question": "Q2. Explain the significance of penicillin in the development of modern medicine. [8 marks]",
           "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
           "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>Penicillin was one of the most significant breakthroughs in the entire history of medicine, transforming both wartime survival in the 1940s and everyday global healthcare across the twentieth and twenty-first centuries. In the short term (1940–1945), penicillin overcame the great gap left by nineteenth-century Germ Theory: although Pasteur and Koch had proved bacteria caused disease, doctors still lacked a safe, broad-spectrum cure for infected wounds. Once Oxford scientists <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and <strong>US wartime mass production</strong> delivered 2.3 million doses for D-Day (June 1944), penicillin saved an estimated 15% of wounded Allied soldiers from gas gangrene and septicaemia who would otherwise have died.</p><p>In the longer term, penicillin’s significance reshaped modern medicine completely. Its wartime triumph sparked the rapid growth of the global <strong>pharmaceutical industry</strong>, directly inspiring further antibiotics such as streptomycin (1943, curing tuberculosis) and tetracycline. In peacetime Britain, free access to antibiotics through the <strong>NHS (1948)</strong> meant routine cuts, sore throats, childbirth infections, and pneumonia ceased to be killers, while preventing post-operative infection made complex organ transplants and open-heart surgery viable. Even in the twenty-first century, penicillin’s significance has evolved into an urgent new challenge: exactly as Fleming warned in his 1945 Nobel speech, overuse and unfinished courses have driven <strong>antibiotic resistance</strong> (such as MRSA superbugs), reminding modern doctors how vital—and fragile—the antibiotic era remains.</p>",
+          "model": "<p>Penicillin was one of modern medicine’s most significant breakthroughs, transforming wartime survival immediately before reshaping global peacetime healthcare. In the short term (1940–1945), it closed the treatment gap left by nineteenth-century Germ Theory: once <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and <strong>US wartime mass production</strong> supplied 2.3 million doses for D-Day (1944), penicillin saved around 15% of wounded Allied troops from fatal gangrene and septicaemia.</p><p>In the longer term, penicillin’s impact multiplied across medical fields. Its success launched the modern <strong>pharmaceutical industry</strong>, spurring further antibiotics like streptomycin (1943, curing TB) and safer vaccines. Delivered freely through the <strong>NHS (1948)</strong>, antibiotics eliminated routine infections as killers and made organ transplants and open-heart surgery viable—though, as Fleming warned in 1945, overuse has now created dangerous <strong>antibiotic resistance</strong> (such as MRSA), making its legacy both vital and fragile.</p>",
           "scaffolding": {
             "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
             "button_label": "Starters & Connectives",
@@ -16948,14 +17668,14 @@ export default {
               "title": "2/8 Basic Narrative",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Penicillin was very important because Alexander Fleming found it in 1928 and Florey and Chain made it into a drug that saved soldiers in WWII.</p>",
+              "text": "<p>Penicillin was significant because Alexander Fleming discovered the mould by chance in 1928, and Florey and Chain turned it into a medicine at Oxford in 1940. America mass-produced it for soldiers on D-Day in 1944, saving thousands of lives from wound infections. After the war, doctors used penicillin to cure many everyday bacterial illnesses.</p>",
               "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
             },
             "tier_5m": {
               "title": "5/8 Developed Significance",
               "score": "5 / 8 Marks",
               "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, once Florey and Chain purified Fleming’s 1928 mould and US wartime mass production delivered 2.3 million doses for D-Day (1944), penicillin saved roughly 15% of wounded Allied troops from deadly battlefield infections. In the long term, penicillin launched the global antibiotic revolution and modern pharmaceutical industry (leading to streptomycin for TB), making everyday cuts and complex transplant surgery safe—though overuse later created the modern crisis of antibiotic resistance (MRSA).</p>",
+              "text": "<p>In the short term, penicillin solved the major gap left by Germ Theory: doctors knew bacteria caused disease but lacked a safe cure for deep infections. After Howard Florey, Ernst Chain, and Norman Heatley purified Fleming’s 1928 mould in 1940, US wartime mass production delivered 2.3 million doses for D-Day (June 1944), saving roughly 15% of wounded Allied troops from gas gangrene.</p><p>In the longer term, penicillin triggered a global pharmaceutical industry producing streptomycin for TB and other antibiotics. Free NHS access meant simple cuts and chest infections stopped killing people, though overuse later caused MRSA antibiotic resistance.</p>",
               "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
             },
             "tier_8m": {
@@ -16963,7 +17683,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Penicillin was one of the most significant breakthroughs in the entire history of medicine, transforming both wartime survival in the 1940s and everyday global healthcare across the twentieth and twenty-first centuries. In the short term (1940–1945), penicillin overcame the great gap left by nineteenth-century Germ Theory: although Pasteur and Koch had proved bacteria caused disease, doctors still lacked a safe, broad-spectrum cure for infected wounds. Once Oxford scientists <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and <strong>US wartime mass production</strong> delivered 2.3 million doses for D-Day (June 1944), penicillin saved an estimated 15% of wounded Allied soldiers from gas gangrene and septicaemia who would otherwise have died.</p><p>In the longer term, penicillin’s significance reshaped modern medicine completely. Its wartime triumph sparked the rapid growth of the global <strong>pharmaceutical industry</strong>, directly inspiring further antibiotics such as streptomycin (1943, curing tuberculosis) and tetracycline. In peacetime Britain, free access to antibiotics through the <strong>NHS (1948)</strong> meant routine cuts, sore throats, childbirth infections, and pneumonia ceased to be killers, while preventing post-operative infection made complex organ transplants and open-heart surgery viable. Even in the twenty-first century, penicillin’s significance has evolved into an urgent new challenge: exactly as Fleming warned in his 1945 Nobel speech, overuse and unfinished courses have driven <strong>antibiotic resistance</strong> (such as MRSA superbugs), reminding modern doctors how vital—and fragile—the antibiotic era remains.</p>",
+              "text": "<p>Penicillin was one of modern medicine’s most significant breakthroughs, transforming wartime survival immediately before reshaping global peacetime healthcare. In the short term (1940–1945), it closed the treatment gap left by nineteenth-century Germ Theory: once <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and <strong>US wartime mass production</strong> supplied 2.3 million doses for D-Day (1944), penicillin saved around 15% of wounded Allied troops from fatal gangrene and septicaemia.</p><p>In the longer term, penicillin’s impact multiplied across medical fields. Its success launched the modern <strong>pharmaceutical industry</strong>, spurring further antibiotics like streptomycin (1943, curing TB) and safer vaccines. Delivered freely through the <strong>NHS (1948)</strong>, antibiotics eliminated routine infections as killers and made organ transplants and open-heart surgery viable—though, as Fleming warned in 1945, overuse has now created dangerous <strong>antibiotic resistance</strong> (such as MRSA), making its legacy both vital and fragile.</p>",
               "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
             }
           }
@@ -17786,9 +18506,69 @@ export default {
       "vocab_cloze_text": "During the First World War, chilled [Blood transfusions] conquered blood loss, hospitals began treating [Shell shock], and [Harold Gillies] pioneered facial skin grafts—work expanded on burned WWII pilots by [Archibald McIndoe]. Since 1953, the [DNA double helix], 3D [CT & MRI scanners], targeted [Radiation therapy], and minimally invasive [Keyhole surgery] have transformed modern survival.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "In what year did Alexander Fleming notice Penicillium mould killing bacteria on an unwashed dish?",
+            "answer": "1928",
+            "explanation": "Fleming spotted Penicillium notatum killing Staphylococcus at St Mary’s Hospital in September 1928."
+          },
+          {
+            "stage": 2,
+            "question": "Which two Oxford scientists led the team that purified penicillin from 1938?",
+            "answer": "Howard Florey and Ernst Chain",
+            "explanation": "Pathologist Howard Florey, biochemist Ernst Chain, and Norman Heatley purified pure penicillin powder."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Howard Florey fly to the United States in July 1941?",
+            "answer": "Bombed British factories could not mass-produce penicillin",
+            "explanation": "With British industry focused on war production under the Blitz, Florey sought American industrial backing."
+          },
+          {
+            "stage": 4,
+            "question": "Which 1932 sulphonamide drug discovered by Gerhard Domagk preceded penicillin?",
+            "answer": "Prontosil",
+            "explanation": "Domagk’s red dye Prontosil (1932) was the second magic bullet, curing blood poisoning."
+          },
+          {
+            "stage": 5,
+            "question": "What causes dangerous antibiotic resistance to evolve in bacteria?",
+            "answer": "Over-prescribing antibiotics and patients stopping courses early",
+            "explanation": "Under-dosing and unnecessary prescriptions let the toughest mutated bacteria survive and multiply."
+          },
+          {
+            "stage": 1,
+            "question": "Which deadly bacteria had dissolved around the blue-green mould on Fleming’s dish?",
+            "answer": "Staphylococcus bacteria",
+            "explanation": "A clear bacteria-free halo surrounded the mould where Staphylococcus germs had died."
+          },
+          {
+            "stage": 2,
+            "question": "What happened in the Oxford team’s landmark May 1940 test on eight infected mice?",
+            "answer": "All four treated mice lived while four untreated mice died",
+            "explanation": "The 1940 mouse trial proved purified penicillin cured deadly bacterial infections inside living bodies."
+          },
+          {
+            "stage": 3,
+            "question": "How much in interest-free loans did the US government offer firms like Pfizer and Merck?",
+            "answer": "$80 million in US government loans",
+            "explanation": "Following Pearl Harbor, US government loans scaled deep-tank fermentation rapidly."
+          },
+          {
+            "stage": 4,
+            "question": "Which 1943 antibiotic became the first effective cure for tuberculosis (TB)?",
+            "answer": "Streptomycin",
+            "explanation": "The post-war pharmaceutical boom produced streptomycin (1943), conquering deadly TB."
+          },
+          {
+            "stage": 5,
+            "question": "What well-known hospital \"superbug\" evolved resistance to standard penicillin?",
+            "answer": "MRSA",
+            "explanation": "MRSA resisted standard antibiotics, prompting strict NHS hygiene and careful prescribing."
+          }
+        ]
       },
       "quiz": [
         {
@@ -18119,7 +18899,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is very useful to a historian studying how the Second World War advanced British surgery because its rich visual details capture both high-tech aseptic surgical practice and specialist wartime burns reconstruction. The painting depicts <strong>Sir Archibald McIndoe</strong> and his surgical team wearing sterile caps, face masks, and gowns, working under a shadowless overhead lamp beside a modern gas-anaesthetic trolley inside Queen Victoria Hospital, East Grinstead. From contextual knowledge, WWII fighter-aircraft cockpit fires confronted surgeons with horrific burns on a brand-new scale; building on his cousin Harold Gillies’s WWI tubed pedicle grafts, McIndoe replaced painful tannic acid with gentle saline baths and delicate eyelid and hand reconstructions, backed by newly mass-produced <strong>penicillin</strong> (1944) and national blood transfusion services.</p><p>The provenance of Source C strengthens its reliability significantly. Painted in 1944 by official British War Artist <strong>Anna Zinkeisen</strong>—who served as a wartime St John Ambulance nurse herself—it records authentic clinical equipment and teamwork observed first-hand rather than romantic guesswork. At its 1944 wartime date, however, historians must recognise its official commission purpose: War Artist paintings aimed to document and boost British morale, showcasing calm heroic efficiency rather than the agonising months of repeated operations patients endured. Moreover, a single operating-room scene cannot show McIndoe’s pioneering psychological rehabilitation through the <strong>Guinea Pig Club</strong>, or wider WWII medical advances like the Emergency Medical Service.</p><p>Overall, Source C is highly useful visual evidence of specialist aseptic wartime surgery, best paired with burned airmen’s personal accounts.</p>",
+          "model": "<p>Source C is very useful for showing how the Second World War advanced specialist aseptic surgery. It depicts <strong>Sir Archibald McIndoe</strong> and his team in sterile caps, masks, and gowns under an overhead lamp beside a gas-anaesthetic trolley at Queen Victoria Hospital, East Grinstead. In context, cockpit fires caused severe RAF burns; building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced tannic acid with saline baths and delicate grafts, backed by 1944 <strong>penicillin</strong> and blood banks.</p><p>Its provenance adds strong credibility: painted from life in 1944 by official War Artist <strong>Anna Zinkeisen</strong> (a wartime nurse), clinical equipment is highly authentic. Yet as an official commission boosting morale, it emphasises calm efficiency over months of painful repeat operations and omits McIndoe’s <strong>Guinea Pig Club</strong> social rehabilitation. Overall, it is strong visual proof best paired with pilot accounts.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -18152,7 +18932,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because it shows Archibald McIndoe and nurses operating in a clean theatre during WWII.</p>",
+              "text": "<p>Source C is useful because it is a 1944 painting showing Sir Archibald McIndoe and nurses in clean gowns and masks operating on a patient under a bright light at East Grinstead hospital during the Second World War.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -18167,7 +18947,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is very useful to a historian studying how the Second World War advanced British surgery because its rich visual details capture both high-tech aseptic surgical practice and specialist wartime burns reconstruction. The painting depicts <strong>Sir Archibald McIndoe</strong> and his surgical team wearing sterile caps, face masks, and gowns, working under a shadowless overhead lamp beside a modern gas-anaesthetic trolley inside Queen Victoria Hospital, East Grinstead. From contextual knowledge, WWII fighter-aircraft cockpit fires confronted surgeons with horrific burns on a brand-new scale; building on his cousin Harold Gillies’s WWI tubed pedicle grafts, McIndoe replaced painful tannic acid with gentle saline baths and delicate eyelid and hand reconstructions, backed by newly mass-produced <strong>penicillin</strong> (1944) and national blood transfusion services.</p><p>The provenance of Source C strengthens its reliability significantly. Painted in 1944 by official British War Artist <strong>Anna Zinkeisen</strong>—who served as a wartime St John Ambulance nurse herself—it records authentic clinical equipment and teamwork observed first-hand rather than romantic guesswork. At its 1944 wartime date, however, historians must recognise its official commission purpose: War Artist paintings aimed to document and boost British morale, showcasing calm heroic efficiency rather than the agonising months of repeated operations patients endured. Moreover, a single operating-room scene cannot show McIndoe’s pioneering psychological rehabilitation through the <strong>Guinea Pig Club</strong>, or wider WWII medical advances like the Emergency Medical Service.</p><p>Overall, Source C is highly useful visual evidence of specialist aseptic wartime surgery, best paired with burned airmen’s personal accounts.</p>",
+              "text": "<p>Source C is very useful for showing how the Second World War advanced specialist aseptic surgery. It depicts <strong>Sir Archibald McIndoe</strong> and his team in sterile caps, masks, and gowns under an overhead lamp beside a gas-anaesthetic trolley at Queen Victoria Hospital, East Grinstead. In context, cockpit fires caused severe RAF burns; building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced tannic acid with saline baths and delicate grafts, backed by 1944 <strong>penicillin</strong> and blood banks.</p><p>Its provenance adds strong credibility: painted from life in 1944 by official War Artist <strong>Anna Zinkeisen</strong> (a wartime nurse), clinical equipment is highly authentic. Yet as an official commission boosting morale, it emphasises calm efficiency over months of painful repeat operations and omits McIndoe’s <strong>Guinea Pig Club</strong> social rehabilitation. Overall, it is strong visual proof best paired with pilot accounts.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -18187,7 +18967,7 @@ export default {
           "question": "Q4. Has war been the main factor in the development of surgery and treatment in Britain since c1000? Explain your answer with reference to war and other factors. [16 marks + 4 SPaG]",
           "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
           "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p><strong>War</strong> has repeatedly acted as a powerful accelerator of surgery and treatment in Britain since c1000—forcing governments to spend urgently and giving surgeons intense hands-on trauma experience—yet war was rarely the original creator of medical breakthroughs, which depended far more deeply on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, combat drove surgical adaptation. In the Middle Ages, battlefield wounds taught barber-surgeons and John of Arderne practical skills during the Hundred Years’ War. In the Renaissance, army surgeon <strong>Ambroise Paré</strong> ran out of boiling oil during the 1536 Siege of Turin, inspiring soothing wound ointment and silk ligatures. In the twentieth century, industrial total war transformed emergency care: the <strong>First World War</strong> scaled Röntgen’s mobile X-rays, adopted the Thomas Splint (slashing femur mortality from 80% to 20%), created Captain Oswald Robertson’s chilled 1917 blood banks, forced recognition of shell shock, and launched <strong>Harold Gillies’s</strong> tubed pedicle plastic surgery at Sidcup. In the <strong>Second World War</strong>, cockpit burns spurred <strong>Archibald McIndoe’s</strong> saline-bath reconstruction at East Grinstead, while wartime urgency prompted $80 million in US government loans to mass-produce 2.3 million doses of penicillin for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries that peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong> had already created. WWI blood banks and mobile X-rays were only possible because Karl Landsteiner discovered ABO blood groups in 1901 and Wilhelm Röntgen discovered X-rays in 1895. Similarly, WWII mass-produced penicillin only because Alexander Fleming spotted the mould in 1928 and Oxford scientists Howard Florey and Ernst Chain purified it in 1940. Even more strikingly, Britain’s greatest surgical revolution—conquering pain and infection—occurred entirely in peacetime: James Simpson discovered chloroform in 1847, Louis Pasteur proved Germ Theory in 1861, Joseph Lister applied carbolic acid in 1865, and Bergmann and Halsted created aseptic operating theatres (1886–1889). Likewise, since 1945, peacetime science and computing have produced the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiation therapy, organ transplants (1967), and robotic keyhole surgery.</p><p>Furthermore, <strong>Government</strong> and <strong>Communication</strong> were vital to sustain wartime lessons in peacetime. War also carried negative costs—destroying hospitals, diverting factories under the Blitz, and killing millions. It took peacetime governments funding universities, passing the 1968 Medicines Act, and building the tax-funded <strong>NHS (1948)</strong> to make penicillin, scanners, transplants, and blood transfusions freely available to every British family rather than solely to soldiers.</p><p>In conclusion, War has been an extraordinary short-term <em>catalyst</em> for surgery and mass production—especially between 1914 and 1945—but it has not been the main overall factor since c1000. <strong>Science and Technology</strong> (driven by pioneering Individuals and funded by Government) has been the true main factor, creating the underlying discoveries in anatomy, anaesthetics, Germ Theory, genetics, and scanning that war merely accelerated.</p>",
+          "model": "<p><strong>War</strong> repeatedly acted as a powerful catalyst for British surgery and treatment since c1000—forcing urgent state spending and intense trauma practice—yet war rarely created original breakthroughs, which depended far more on peacetime <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>Government</strong>. Across centuries, combat drove practical adaptation: English surgeon John of Arderne sharpened skills in the Hundred Years’ War, and Renaissance army surgeon <strong>Ambroise Paré</strong> improvised soothing egg-yolk ointment and silk ligatures at the 1536 Siege of Turin. Industrial total war transformed emergency care: the <strong>First World War</strong> deployed mobile X-rays, slashed broken-femur mortality from 80% to 20% with the Thomas Splint, created Oswald Robertson’s 1917 chilled blood banks, recognised shell shock at Craiglockhart, and launched <strong>Harold Gillies’s</strong> tubed pedicle plastic surgery at Sidcup. In the <strong>Second World War</strong>, <strong>Archibald McIndoe</strong> pioneered saline-bath burns care and his Guinea Pig Club at East Grinstead, while $80 million in US government loans mass-produced 2.3 million penicillin doses for D-Day (1944).</p><p>Crucially, however, war mainly scaled discoveries peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong> had already made. WWI X-rays and blood banks relied on Wilhelm Röntgen (1895) and Karl Landsteiner’s 1901 ABO blood groups; WWII penicillin scaled Alexander Fleming’s 1928 mould and Howard Florey and Ernst Chain’s 1940 Oxford purification. Britain’s core surgical revolution—James Simpson’s chloroform (1847), Louis Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic antiseptics (1865), and Bergmann and Halsted’s aseptic theatres (1886–1889)—occurred entirely in peacetime, as did the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine organ transplants, and robotic keyhole surgery.</p><p>Furthermore, war destroyed hospitals under the Blitz and disrupted civilian research; it took peacetime <strong>Government</strong>—passing the 1968 Medicines Act after thalidomide and funding the tax-funded <strong>NHS (1948)</strong>—to deliver penicillin, blood transfusions, and scanners permanently to ordinary British families.</p><p>Overall, War was an extraordinary accelerator, especially from 1914 to 1945, but not the main factor since c1000. <strong>Science and Technology</strong>, driven by pioneering Individuals and scaled by Government, supplied the decisive discoveries that war merely sped up.</p>",
           "scaffolding": {
             "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
             "button_label": "Starters & Connectives",
@@ -18220,14 +19000,14 @@ export default {
               "title": "4/16 Basic Factor List",
               "score": "4 / 16 + 1 SPaG",
               "level": "Level 1 (Simple Assertions)",
-              "text": "<p>War was very important because Ambroise Paré treated soldiers in 1536, and WWI and WWII brought X-rays, blood banks, plastic surgery, and penicillin. Science and individuals were also important.</p>",
+              "text": "<p>War was a very important factor in developing surgery and treatment in Britain since c1000 because surgeons had to treat huge numbers of injured soldiers. In 1536, Ambroise Paré ran out of boiling oil during a siege and discovered soothing wound ointment and silk ligatures. In the First World War, doctors used mobile X-rays, blood banks in 1917, and Harold Gillies developed plastic surgery.</p><p>In the Second World War, Archibald McIndoe treated burned pilots and America mass-produced penicillin for D-Day in 1944. However, Science and Technology was also vital, such as James Simpson’s chloroform (1847), Joseph Lister’s carbolic acid (1865), DNA (1953), and CT scanners (1971), alongside government funding like the NHS.</p>",
               "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
             },
             "tier_10m": {
               "title": "10/16 Multi-Factor Analysis",
               "score": "10 / 16 + 3 SPaG",
               "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>War repeatedly accelerated surgery across eras: John of Arderne gained skill in the Hundred Years’ War, Ambroise Paré invented gentle wound ointment in 1536, WWI scaled mobile X-rays, Robertson’s 1917 blood banks, and Gillies’s plastic surgery, and WWII drove McIndoe’s burns surgery and US penicillin mass production (1944). Yet war could also disrupt civilian research and depended heavily on peacetime Science & Technology (Vesalius, Simpson’s 1847 chloroform, Pasteur’s 1861 Germ Theory, Lister’s 1865 carbolic acid, 1953 DNA, 1971 CT scanners, keyhole surgery) and Government funding. Overall, Science & Technology produced the core breakthroughs while War acted as a powerful accelerator.</p>",
+              "text": "<p>War repeatedly accelerated surgical and medical treatment in Britain across eras. In the Middle Ages, John of Arderne gained skill during the Hundred Years’ War, while Renaissance army surgeon Ambroise Paré improvised soothing ointment and silk ligatures at the 1536 Siege of Turin. During the First World War, surgeons scaled mobile X-rays, used the Thomas Splint to cut femur deaths from 80% to 20%, built Oswald Robertson’s 1917 chilled blood banks, and launched Harold Gillies’s facial plastic surgery at Sidcup. In the Second World War, Archibald McIndoe pioneered saline-bath burns care and US loans mass-produced 2.3 million penicillin doses for D-Day (1944).</p><p>However, war rarely invented the underlying breakthroughs, which came mostly from peacetime Science and Technology and Individuals. WWI blood banks and X-rays depended on Wilhelm Röntgen (1895) and Karl Landsteiner’s ABO blood groups (1901), while WWII penicillin scaled Alexander Fleming’s 1928 mould and Florey and Chain’s 1940 Oxford purification. Britain’s greatest surgical transformation—Simpson’s chloroform (1847), Pasteur’s Germ Theory (1861), Lister’s carbolic acid (1865), and 1880s aseptic theatres—occurred in peacetime, as did DNA (1953), CT scanners (1971), and keyhole surgery.</p><p>Government funding also sustained progress via the 1948 NHS and 1968 Medicines Act. Overall, War was a powerful catalyst, but Science and Technology produced the core discoveries.</p>",
               "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
             },
             "tier_16m": {
@@ -18235,7 +19015,7 @@ export default {
               "score": "16 / 16 + 4 SPaG",
               "level": "Level 4 (AQA 16+4 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p><strong>War</strong> has repeatedly acted as a powerful accelerator of surgery and treatment in Britain since c1000—forcing governments to spend urgently and giving surgeons intense hands-on trauma experience—yet war was rarely the original creator of medical breakthroughs, which depended far more deeply on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, combat drove surgical adaptation. In the Middle Ages, battlefield wounds taught barber-surgeons and John of Arderne practical skills during the Hundred Years’ War. In the Renaissance, army surgeon <strong>Ambroise Paré</strong> ran out of boiling oil during the 1536 Siege of Turin, inspiring soothing wound ointment and silk ligatures. In the twentieth century, industrial total war transformed emergency care: the <strong>First World War</strong> scaled Röntgen’s mobile X-rays, adopted the Thomas Splint (slashing femur mortality from 80% to 20%), created Captain Oswald Robertson’s chilled 1917 blood banks, forced recognition of shell shock, and launched <strong>Harold Gillies’s</strong> tubed pedicle plastic surgery at Sidcup. In the <strong>Second World War</strong>, cockpit burns spurred <strong>Archibald McIndoe’s</strong> saline-bath reconstruction at East Grinstead, while wartime urgency prompted $80 million in US government loans to mass-produce 2.3 million doses of penicillin for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries that peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong> had already created. WWI blood banks and mobile X-rays were only possible because Karl Landsteiner discovered ABO blood groups in 1901 and Wilhelm Röntgen discovered X-rays in 1895. Similarly, WWII mass-produced penicillin only because Alexander Fleming spotted the mould in 1928 and Oxford scientists Howard Florey and Ernst Chain purified it in 1940. Even more strikingly, Britain’s greatest surgical revolution—conquering pain and infection—occurred entirely in peacetime: James Simpson discovered chloroform in 1847, Louis Pasteur proved Germ Theory in 1861, Joseph Lister applied carbolic acid in 1865, and Bergmann and Halsted created aseptic operating theatres (1886–1889). Likewise, since 1945, peacetime science and computing have produced the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiation therapy, organ transplants (1967), and robotic keyhole surgery.</p><p>Furthermore, <strong>Government</strong> and <strong>Communication</strong> were vital to sustain wartime lessons in peacetime. War also carried negative costs—destroying hospitals, diverting factories under the Blitz, and killing millions. It took peacetime governments funding universities, passing the 1968 Medicines Act, and building the tax-funded <strong>NHS (1948)</strong> to make penicillin, scanners, transplants, and blood transfusions freely available to every British family rather than solely to soldiers.</p><p>In conclusion, War has been an extraordinary short-term <em>catalyst</em> for surgery and mass production—especially between 1914 and 1945—but it has not been the main overall factor since c1000. <strong>Science and Technology</strong> (driven by pioneering Individuals and funded by Government) has been the true main factor, creating the underlying discoveries in anatomy, anaesthetics, Germ Theory, genetics, and scanning that war merely accelerated.</p>",
+              "text": "<p><strong>War</strong> repeatedly acted as a powerful catalyst for British surgery and treatment since c1000—forcing urgent state spending and intense trauma practice—yet war rarely created original breakthroughs, which depended far more on peacetime <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>Government</strong>. Across centuries, combat drove practical adaptation: English surgeon John of Arderne sharpened skills in the Hundred Years’ War, and Renaissance army surgeon <strong>Ambroise Paré</strong> improvised soothing egg-yolk ointment and silk ligatures at the 1536 Siege of Turin. Industrial total war transformed emergency care: the <strong>First World War</strong> deployed mobile X-rays, slashed broken-femur mortality from 80% to 20% with the Thomas Splint, created Oswald Robertson’s 1917 chilled blood banks, recognised shell shock at Craiglockhart, and launched <strong>Harold Gillies’s</strong> tubed pedicle plastic surgery at Sidcup. In the <strong>Second World War</strong>, <strong>Archibald McIndoe</strong> pioneered saline-bath burns care and his Guinea Pig Club at East Grinstead, while $80 million in US government loans mass-produced 2.3 million penicillin doses for D-Day (1944).</p><p>Crucially, however, war mainly scaled discoveries peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong> had already made. WWI X-rays and blood banks relied on Wilhelm Röntgen (1895) and Karl Landsteiner’s 1901 ABO blood groups; WWII penicillin scaled Alexander Fleming’s 1928 mould and Howard Florey and Ernst Chain’s 1940 Oxford purification. Britain’s core surgical revolution—James Simpson’s chloroform (1847), Louis Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic antiseptics (1865), and Bergmann and Halsted’s aseptic theatres (1886–1889)—occurred entirely in peacetime, as did the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine organ transplants, and robotic keyhole surgery.</p><p>Furthermore, war destroyed hospitals under the Blitz and disrupted civilian research; it took peacetime <strong>Government</strong>—passing the 1968 Medicines Act after thalidomide and funding the tax-funded <strong>NHS (1948)</strong>—to deliver penicillin, blood transfusions, and scanners permanently to ordinary British families.</p><p>Overall, War was an extraordinary accelerator, especially from 1914 to 1945, but not the main factor since c1000. <strong>Science and Technology</strong>, driven by pioneering Individuals and scaled by Government, supplied the decisive discoveries that war merely sped up.</p>",
               "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
             }
           }
@@ -19053,9 +19833,69 @@ export default {
       "vocab_cloze_text": "Surveys by [Charles Booth] and [Seebohm Rowntree], alongside the [Boer War fitness crisis], inspired the [Liberal Social Reforms]—bringing the 1908 [Old Age Pensions Act] and [1911 National Insurance]. During WWII, evacuation and the free [Emergency Medical Service] reshaped attitudes before the 1942 [Beveridge Report] laid the blueprint for Britain’s Welfare State.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "Which 1901 discovery made safe blood transfusions possible by matching donor and patient blood?",
+            "answer": "Karl Landsteiner’s ABO blood groups",
+            "explanation": "Landsteiner identified blood groups A, B, and O in 1901, stopping fatal clumping reactions."
+          },
+          {
+            "stage": 2,
+            "question": "What pioneering skin-graft technique did Harold Gillies invent at Queen’s Hospital, Sidcup?",
+            "answer": "The tubed pedicle skin graft",
+            "explanation": "Rolling skin into a living tube kept its own blood supply alive while moving grafts onto shattered faces."
+          },
+          {
+            "stage": 3,
+            "question": "In what year was the double-helix structure of DNA discovered at Cambridge?",
+            "answer": "1953",
+            "explanation": "Francis Crick and James Watson built the DNA double-helix model in 1953."
+          },
+          {
+            "stage": 4,
+            "question": "Which British engineer invented the CT scanner in 1971 by combining X-rays with computers?",
+            "answer": "Sir Godfrey Hounsfield",
+            "explanation": "Godfrey Hounsfield developed the first clinical CT brain scanner at EMI in 1971."
+          },
+          {
+            "stage": 5,
+            "question": "Who performed the world’s first human heart transplant in 1967?",
+            "answer": "Christiaan Barnard",
+            "explanation": "South African surgeon Christiaan Barnard carried out the first human heart transplant in 1967."
+          },
+          {
+            "stage": 1,
+            "question": "What chemical added to blood during WWI stopped it clotting in storage bottles?",
+            "answer": "Sodium citrate",
+            "explanation": "Adding sodium citrate stopped clotting, letting Captain Oswald Robertson chill stored blood at Cambrai (1917)."
+          },
+          {
+            "stage": 2,
+            "question": "Who treated horribly burned WWII RAF fighter pilots at Queen Victoria Hospital, East Grinstead?",
+            "answer": "Sir Archibald McIndoe",
+            "explanation": "Gillies’s cousin Archibald McIndoe pioneered burns reconstruction and psychological care at East Grinstead."
+          },
+          {
+            "stage": 3,
+            "question": "Whose sharp X-ray diffraction image (Photograph 51) was vital to uncovering DNA’s structure?",
+            "answer": "Rosalind Franklin",
+            "explanation": "Chemist Rosalind Franklin’s X-ray images at King’s College London gave essential proof of DNA’s double helix."
+          },
+          {
+            "stage": 4,
+            "question": "How do MRI scanners create detailed 3D images of soft brain and spinal tissue safely?",
+            "answer": "Using powerful magnets and radio waves without radiation",
+            "explanation": "MRI scanners image soft tissues sharply without exposing patients to X-ray radiation."
+          },
+          {
+            "stage": 5,
+            "question": "Which 1980s anti-rejection drug made routine organ transplants far more successful?",
+            "answer": "Cyclosporine",
+            "explanation": "Cyclosporine stopped patients’ immune systems rejecting donor kidneys, livers, and hearts."
+          }
+        ]
       },
       "quiz": [
         {
@@ -19386,7 +20226,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is useful to a historian studying why the Liberal government passed social reforms between 1906 and 1911 because it anchors the crucial <strong>Boer War fitness crisis</strong> in its real 1900 imperial setting. Depicting a British soldier tending a wounded comrade on the South African veld during the gruelling Second Boer War (1899–1902), Source B reminds historians how shocking it was that Britain struggled to defeat small Boer farming republics. From contextual knowledge, the war exposed an alarming domestic crisis: army medical officers rejected roughly forty per cent of working-class British volunteers from industrial towns due to rickets, poor eyesight, bad teeth, and stunted growth. Fearing Britain could not defend its empire against rivals like Germany, even conservative-minded politicians accepted state action—directly prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>However, evaluating Source B’s provenance and 1900 date reveals clear limits on its utility. Drawn by illustrator Lance Calkin in 1900 for a British wartime audience, its purpose was to portray patriotic comradeship on the battlefield—not to investigate domestic poverty back home in London or York. Consequently, Source B alone omits the equally decisive domestic triggers of the <strong>Liberal Social Reforms (1906–11)</strong>: Charles Booth’s 1889 London maps (30% in poverty) and Seebohm Rowntree’s 1901 York survey (28% below the poverty line), New Liberal compassion under David Lloyd George, and electoral pressure from the growing Labour Party that drove 1908 Old Age Pensions and 1911 National Insurance.</p><p>Overall, Source B is moderately useful for illuminating the imperial military shock of 1899–1902, provided it is combined with poverty surveys and political sources.</p>",
+          "model": "<p>Source B is useful for anchoring the 1906–1911 Liberal reforms in the imperial shock of the <strong>Boer War fitness crisis</strong>. Drawn in 1900, it depicts a British soldier tending a wounded comrade in South Africa, highlighting Britain’s unexpected struggle against small Boer republics. In context, army doctors rejected roughly 40% of working-class volunteers for rickets and malnutrition—alarming MPs about imperial defence and directly inspiring the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>However, its provenance limits its scope: illustrated by Lance Calkin in 1900 to show patriotic battlefield courage for British readers, it ignores domestic causes of the <strong>Liberal Social Reforms</strong>—including Charles Booth’s 1889 London maps, Seebohm Rowntree’s 1901 York survey, and Labour competition behind 1908 Pensions and 1911 National Insurance. Overall, it captures the military catalyst well alongside poverty surveys.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -19419,7 +20259,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because it shows British soldiers fighting in the Boer War in 1900, and lots of soldiers were too unhealthy to fight.</p>",
+              "text": "<p>Source B is useful because it shows British soldiers in the Boer War in 1900 helping a wounded friend. Many young British men who tried to join the army were turned away because they were too unhealthy and underfed.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -19434,7 +20274,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is useful to a historian studying why the Liberal government passed social reforms between 1906 and 1911 because it anchors the crucial <strong>Boer War fitness crisis</strong> in its real 1900 imperial setting. Depicting a British soldier tending a wounded comrade on the South African veld during the gruelling Second Boer War (1899–1902), Source B reminds historians how shocking it was that Britain struggled to defeat small Boer farming republics. From contextual knowledge, the war exposed an alarming domestic crisis: army medical officers rejected roughly forty per cent of working-class British volunteers from industrial towns due to rickets, poor eyesight, bad teeth, and stunted growth. Fearing Britain could not defend its empire against rivals like Germany, even conservative-minded politicians accepted state action—directly prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>However, evaluating Source B’s provenance and 1900 date reveals clear limits on its utility. Drawn by illustrator Lance Calkin in 1900 for a British wartime audience, its purpose was to portray patriotic comradeship on the battlefield—not to investigate domestic poverty back home in London or York. Consequently, Source B alone omits the equally decisive domestic triggers of the <strong>Liberal Social Reforms (1906–11)</strong>: Charles Booth’s 1889 London maps (30% in poverty) and Seebohm Rowntree’s 1901 York survey (28% below the poverty line), New Liberal compassion under David Lloyd George, and electoral pressure from the growing Labour Party that drove 1908 Old Age Pensions and 1911 National Insurance.</p><p>Overall, Source B is moderately useful for illuminating the imperial military shock of 1899–1902, provided it is combined with poverty surveys and political sources.</p>",
+              "text": "<p>Source B is useful for anchoring the 1906–1911 Liberal reforms in the imperial shock of the <strong>Boer War fitness crisis</strong>. Drawn in 1900, it depicts a British soldier tending a wounded comrade in South Africa, highlighting Britain’s unexpected struggle against small Boer republics. In context, army doctors rejected roughly 40% of working-class volunteers for rickets and malnutrition—alarming MPs about imperial defence and directly inspiring the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>However, its provenance limits its scope: illustrated by Lance Calkin in 1900 to show patriotic battlefield courage for British readers, it ignores domestic causes of the <strong>Liberal Social Reforms</strong>—including Charles Booth’s 1889 London maps, Seebohm Rowntree’s 1901 York survey, and Labour competition behind 1908 Pensions and 1911 National Insurance. Overall, it captures the military catalyst well alongside poverty surveys.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -19454,7 +20294,7 @@ export default {
           "question": "Q3. Explain two ways in which the 1911 National Insurance Act and the 1942 Beveridge Report proposals were different. [8 marks]",
           "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
           "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One major difference between the <strong>1911 National Insurance Act</strong> and the <strong>1942 Beveridge Report</strong> lay in <em>who</em> qualified for protection. Passed by David Lloyd George’s Liberal government at a time when Victorian laissez-faire resistance remained strong, the 1911 Act (\"ninepence for fourpence\") covered only insured low-paid wage-earners earning under £160 a year—predominantly working men. Their wives, children, self-employed workers, and elderly relatives remained excluded and still had to pay unaffordable doctors’ fees or endure untreated illness. By contrast, written during the shared national sacrifice of the Second World War, Sir William Beveridge’s 1942 Report proposed universal <strong>\"cradle to the grave\"</strong> protection covering every British citizen—men, women, and children regardless of income or employment status.</p><p>A second crucial difference lay in the <strong>depth of medical and social provision</strong>. The 1911 Act acted as a narrow safety net offering ten shillings weekly sick pay for twenty-six weeks and visits to a local \"panel\" GP, while failing to cover hospital stays, surgery, dental care, spectacles, or long-term 1930s unemployment (as seen during the Jarrow March). In the broader wartime context of 1942—after evacuation exposed slum misery and the Emergency Medical Service proved state-run hospitals worked—Beveridge proposed an ambitious coordinated attack on all <strong>Five Giants</strong> (Want, Disease, Ignorance, Squalor, and Idleness), directly inspiring Clement Attlee’s Labour government to create a comprehensive, tax-funded <strong>National Health Service (1948)</strong> free at the point of use.</p>",
+          "model": "<p>One major difference between the <strong>1911 National Insurance Act</strong> and the <strong>1942 Beveridge Report</strong> lay in <em>who</em> qualified for protection. Passed when Victorian laissez-faire opposition remained fierce, Lloyd George’s 1911 scheme (\"ninepence for fourpence\") covered only insured workers earning under £160 yearly—mostly working men—leaving wives, children, and elderly relatives paying unaffordable doctors’ fees. By contrast, drafted amid shared Second World War sacrifice, Beveridge proposed universal <strong>\"cradle to the grave\"</strong> welfare covering every British citizen regardless of income or employment.</p><p>A second difference lay in the <strong>breadth of care</strong>. The 1911 Act offered limited GP \"panel\" visits and twenty-six weeks’ sick pay, excluding hospital surgery, dentists, spectacles, and long-term 1930s unemployment. In the context of 1942—after evacuation exposed child poverty and the Emergency Medical Service proved state hospitals worked—Beveridge targeted all <strong>Five Giants</strong> (Want, Disease, Ignorance, Squalor, Idleness), directly inspiring the free <strong>NHS (1948)</strong>.</p>",
           "scaffolding": {
             "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
             "button_label": "Starters & Connectives",
@@ -19487,7 +20327,7 @@ export default {
               "title": "2/8 Simple Comparison",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Simple Comparison)",
-              "text": "<p>The 1911 Act only helped working men pay for a doctor, whereas the 1942 Beveridge Report wanted a free NHS for everyone.</p>",
+              "text": "<p>The 1911 National Insurance Act and the 1942 Beveridge Report were different because the 1911 Act only covered working men earning under £160 a year and left out their wives and children. In contrast, the 1942 Beveridge Report wanted a free National Health Service covering every citizen from cradle to grave.</p>",
               "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
             },
             "tier_5m": {
@@ -19502,7 +20342,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One major difference between the <strong>1911 National Insurance Act</strong> and the <strong>1942 Beveridge Report</strong> lay in <em>who</em> qualified for protection. Passed by David Lloyd George’s Liberal government at a time when Victorian laissez-faire resistance remained strong, the 1911 Act (\"ninepence for fourpence\") covered only insured low-paid wage-earners earning under £160 a year—predominantly working men. Their wives, children, self-employed workers, and elderly relatives remained excluded and still had to pay unaffordable doctors’ fees or endure untreated illness. By contrast, written during the shared national sacrifice of the Second World War, Sir William Beveridge’s 1942 Report proposed universal <strong>\"cradle to the grave\"</strong> protection covering every British citizen—men, women, and children regardless of income or employment status.</p><p>A second crucial difference lay in the <strong>depth of medical and social provision</strong>. The 1911 Act acted as a narrow safety net offering ten shillings weekly sick pay for twenty-six weeks and visits to a local \"panel\" GP, while failing to cover hospital stays, surgery, dental care, spectacles, or long-term 1930s unemployment (as seen during the Jarrow March). In the broader wartime context of 1942—after evacuation exposed slum misery and the Emergency Medical Service proved state-run hospitals worked—Beveridge proposed an ambitious coordinated attack on all <strong>Five Giants</strong> (Want, Disease, Ignorance, Squalor, and Idleness), directly inspiring Clement Attlee’s Labour government to create a comprehensive, tax-funded <strong>National Health Service (1948)</strong> free at the point of use.</p>",
+              "text": "<p>One major difference between the <strong>1911 National Insurance Act</strong> and the <strong>1942 Beveridge Report</strong> lay in <em>who</em> qualified for protection. Passed when Victorian laissez-faire opposition remained fierce, Lloyd George’s 1911 scheme (\"ninepence for fourpence\") covered only insured workers earning under £160 yearly—mostly working men—leaving wives, children, and elderly relatives paying unaffordable doctors’ fees. By contrast, drafted amid shared Second World War sacrifice, Beveridge proposed universal <strong>\"cradle to the grave\"</strong> welfare covering every British citizen regardless of income or employment.</p><p>A second difference lay in the <strong>breadth of care</strong>. The 1911 Act offered limited GP \"panel\" visits and twenty-six weeks’ sick pay, excluding hospital surgery, dentists, spectacles, and long-term 1930s unemployment. In the context of 1942—after evacuation exposed child poverty and the Emergency Medical Service proved state hospitals worked—Beveridge targeted all <strong>Five Giants</strong> (Want, Disease, Ignorance, Squalor, Idleness), directly inspiring the free <strong>NHS (1948)</strong>.</p>",
               "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
             }
           }
@@ -20358,9 +21198,69 @@ export default {
       "vocab_cloze_text": "On 5 July 1948, Health Minister [Aneurin Bevan] overcame fierce resistance from the [British Medical Association] to launch the [National Health Service]. Today the service faces [Rising healthcare costs] alongside Britain’s [Ageing population], prompting preventative campaigns like the 2007 [Smoking ban] and 2018 [Sugar tax]—bringing together all [Seven AQA factors].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
-        "items": []
+        "items": [
+          {
+            "stage": 1,
+            "question": "What percentage of Londoners did Charles Booth’s 1889–1903 survey find living in poverty?",
+            "answer": "Thirty per cent",
+            "explanation": "Booth’s colour-coded London maps proved 30% lived in poverty despite Victorian prosperity."
+          },
+          {
+            "stage": 2,
+            "question": "Which two leading New Liberal ministers drove the 1906–1911 Liberal Social Reforms?",
+            "answer": "David Lloyd George and Winston Churchill",
+            "explanation": "David Lloyd George and Winston Churchill led Britain’s first national welfare legislation."
+          },
+          {
+            "stage": 3,
+            "question": "What catchy slogan did David Lloyd George use to sell the 1911 National Insurance Act?",
+            "answer": "Ninepence for fourpence",
+            "explanation": "Workers paid 4d, employers 3d, and the state 2d—giving workers 9d of protection for 4d."
+          },
+          {
+            "stage": 4,
+            "question": "How did September 1939 wartime evacuation shock middle-class rural families?",
+            "answer": "City children arrived barefoot, undernourished, and with lice or rickets",
+            "explanation": "Housing 1.5 million urban evacuees exposed inner-city deprivation directly to middle-class Britain."
+          },
+          {
+            "stage": 5,
+            "question": "Who authored the bestselling December 1942 blueprint for Britain’s post-war Welfare State?",
+            "answer": "Sir William Beveridge",
+            "explanation": "Sir William Beveridge’s 1942 Report sold over 600,000 copies across wartime Britain."
+          },
+          {
+            "stage": 1,
+            "question": "In which city did Seebohm Rowntree conduct his 1901 poverty survey proving 28% fell below the poverty line?",
+            "answer": "York",
+            "explanation": "Rowntree proved poverty was nationwide, not confined to London, blaming low wages, sickness, and old age."
+          },
+          {
+            "stage": 2,
+            "question": "Which 1906 Liberal reform allowed local councils to feed hungry working-class schoolchildren?",
+            "answer": "The Free School Meals Act",
+            "explanation": "By 1914 councils were serving 14 million free school meals yearly to improve child nutrition."
+          },
+          {
+            "stage": 3,
+            "question": "What two main health benefits did the 1911 National Insurance Act give insured workers?",
+            "answer": "10s weekly sick pay and free visits to a panel doctor",
+            "explanation": "Insured workers received sick pay for 26 weeks, a maternity grant, and free GP consultations."
+          },
+          {
+            "stage": 4,
+            "question": "How did Second World War food rationing unexpectedly affect working-class children’s health?",
+            "answer": "Fair shares, cod-liver oil, and orange juice improved nutrition",
+            "explanation": "Equitable wartime rationing gave poor families healthier balanced diets than in the 1930s."
+          },
+          {
+            "stage": 5,
+            "question": "What were the \"Five Giants\" the 1942 Beveridge Report vowed to slay?",
+            "answer": "Want, Disease, Ignorance, Squalor, and Idleness",
+            "explanation": "Beveridge targeted poverty, illness, poor schooling, slum housing, and unemployment."
+          }
+        ]
       },
       "quiz": [
         {
@@ -20691,7 +21591,7 @@ export default {
           ],
           "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
           "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is highly useful to a historian studying modern public health challenges because it reveals the extraordinary cultural respectability and commercial power of smoking just as the NHS was born in 1948. Visually, the advertisement places a trustworthy, white-coated doctor holding a lit cigarette beneath the bold claim \"More Doctors Smoke Camels than any other cigarette.\" From contextual knowledge, over eighty per cent of British men smoked in 1948—and even after British epidemiologist <strong>Sir Richard Doll</strong> published landmark scientific proof linking smoking to lung cancer in 1950, powerful tobacco advertising and massive Treasury cigarette tax revenues delayed decisive government action for half a century. Only gradually did <strong>modern public health campaigns</strong> overcome this resistance through packet warnings (1971), banning tobacco adverts (2003), outlawing indoor public smoking (2007), and plain packaging (2016).</p><p>The provenance of Source C adds vital insight. Produced as a commercial 1948 magazine advertisement by a giant American tobacco manufacturer (R. J. Reynolds), its explicit purpose was to reassure anxious smokers and maximise sales by hijacking medical authority—making it biased as medical truth, yet extraordinarily authentic as evidence of the commercial obstacle public health campaigners faced. Evaluated strictly at its 1948 date, however, Source C cannot reveal how decisively public attitudes later shifted once science won out—or cover other major modern public health challenges such as rising <strong>obesity</strong> (tackled via the 2018 sugar tax), an <strong>ageing population</strong>, and twenty-first-century <strong>epidemics</strong> like HIV/AIDS and COVID-19.</p><p>Overall, Source C is very useful primary proof of why lifestyle diseases demanded sustained twentieth-century government intervention.</p>",
+          "model": "<p>Source C is highly useful for showing the cultural respectability and commercial power of smoking just as the NHS launched in 1948. A trustworthy white-coated doctor holds a lit cigarette beneath \"More Doctors Smoke Camels.\" In context, over 80% of British men smoked then; even after <strong>Sir Richard Doll</strong> proved smoking caused lung cancer in 1950, tobacco advertising and tax revenues delayed bans until packet warnings (1971), ad bans (2003), and indoor smoking bans (2007).</p><p>Its provenance is vital: published as a 1948 R. J. Reynolds magazine advert, its sales motive makes it unreliable medical advice yet authentic proof of the commercial obstacle public health faced. Strictly at 1948, it misses later challenges like <strong>obesity</strong> (2018 Sugar Tax), an <strong>ageing population</strong>, and <strong>epidemics</strong> (HIV/AIDS, COVID-19). Overall, it is prime evidence of lifestyle-disease obstacles.</p>",
           "scaffolding": {
             "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
             "button_label": "Starters & Connectives",
@@ -20724,7 +21624,7 @@ export default {
               "title": "2/8 Simple Description",
               "score": "2 / 8 Marks",
               "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because it shows an advert from 1948 saying doctors smoke Camel cigarettes, before people knew smoking caused cancer.</p>",
+              "text": "<p>Source C is useful because it is an old cigarette advert from 1948 claiming more doctors smoke Camels than any other brand. This shows people did not yet know smoking caused lung cancer and adverts used doctors to sell cigarettes.</p>",
               "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
             },
             "tier_5m": {
@@ -20739,7 +21639,7 @@ export default {
               "score": "8 / 8 Marks",
               "level": "Level 4 (AQA 8/8 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is highly useful to a historian studying modern public health challenges because it reveals the extraordinary cultural respectability and commercial power of smoking just as the NHS was born in 1948. Visually, the advertisement places a trustworthy, white-coated doctor holding a lit cigarette beneath the bold claim \"More Doctors Smoke Camels than any other cigarette.\" From contextual knowledge, over eighty per cent of British men smoked in 1948—and even after British epidemiologist <strong>Sir Richard Doll</strong> published landmark scientific proof linking smoking to lung cancer in 1950, powerful tobacco advertising and massive Treasury cigarette tax revenues delayed decisive government action for half a century. Only gradually did <strong>modern public health campaigns</strong> overcome this resistance through packet warnings (1971), banning tobacco adverts (2003), outlawing indoor public smoking (2007), and plain packaging (2016).</p><p>The provenance of Source C adds vital insight. Produced as a commercial 1948 magazine advertisement by a giant American tobacco manufacturer (R. J. Reynolds), its explicit purpose was to reassure anxious smokers and maximise sales by hijacking medical authority—making it biased as medical truth, yet extraordinarily authentic as evidence of the commercial obstacle public health campaigners faced. Evaluated strictly at its 1948 date, however, Source C cannot reveal how decisively public attitudes later shifted once science won out—or cover other major modern public health challenges such as rising <strong>obesity</strong> (tackled via the 2018 sugar tax), an <strong>ageing population</strong>, and twenty-first-century <strong>epidemics</strong> like HIV/AIDS and COVID-19.</p><p>Overall, Source C is very useful primary proof of why lifestyle diseases demanded sustained twentieth-century government intervention.</p>",
+              "text": "<p>Source C is highly useful for showing the cultural respectability and commercial power of smoking just as the NHS launched in 1948. A trustworthy white-coated doctor holds a lit cigarette beneath \"More Doctors Smoke Camels.\" In context, over 80% of British men smoked then; even after <strong>Sir Richard Doll</strong> proved smoking caused lung cancer in 1950, tobacco advertising and tax revenues delayed bans until packet warnings (1971), ad bans (2003), and indoor smoking bans (2007).</p><p>Its provenance is vital: published as a 1948 R. J. Reynolds magazine advert, its sales motive makes it unreliable medical advice yet authentic proof of the commercial obstacle public health faced. Strictly at 1948, it misses later challenges like <strong>obesity</strong> (2018 Sugar Tax), an <strong>ageing population</strong>, and <strong>epidemics</strong> (HIV/AIDS, COVID-19). Overall, it is prime evidence of lifestyle-disease obstacles.</p>",
               "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
             }
           }
@@ -20759,7 +21659,7 @@ export default {
           "question": "Q4. Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors. [16 marks + 4 SPaG]",
           "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
           "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p><strong>Science and Technology</strong> has been the single most decisive factor in unlocking medical breakthroughs in Britain since c1000—repeatedly turning blind guesswork into proven cures—yet across a thousand years scientific discoveries could only transform the nation’s health when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever science and technology stood still, medicine stagnated. Throughout the Middle Ages (c1000–c1500), lacking printing presses or microscopes, doctors clung to Hippocrates, Galen’s Four Humours, miasma, and astrology, leaving Britons helpless against the 1348 Black Death. Change began only when Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s 1543 dissections and William Harvey’s 1628 circulation proofs, alongside the Royal Society’s experimental scientific method (1660). Even then, Harvey could not spot capillaries until stronger lenses arrived in 1661, and Edward Jenner’s 1796 cowpox vaccine remained an unexplained one-off for eighty years.</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a complete revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing two millennia of miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), new vaccines, and Paul Ehrlich’s Salvarsan 606 (1909). Simultaneously, Portland cement and steam pumps made Joseph Bazalgette’s London sewers feasible. Since 1900, physics, biochemistry, and computing have transformed diagnosis and survival completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science and Technology never operated alone—it depended heavily on <strong>Government</strong>, <strong>Individuals</strong>, and <strong>War</strong> to reach ordinary Britons. Scientific proofs like John Snow’s 1854 Broad Street pump map were ignored until the 1858 Great Stink, 1867 Reform Act, and Benjamin Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Likewise, chance laboratory discoveries—such as Alexander Fleming’s 1928 penicillin mould—sat unused until Oxford teamwork (Florey and Chain) met the urgency of the <strong>Second World War</strong> and $80 million in US government mass-production loans for D-Day (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while Booth and Rowntree’s poverty surveys and WWII solidarity propelled Clement Attlee and Aneurin Bevan to launch the tax-funded <strong>National Health Service (1948)</strong>—guaranteeing working-class families free access to modern science and twenty-first-century anti-smoking and vaccination campaigns.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor in the development of medicine since c1000 because without microscopes, Germ Theory, chemistry, genetics, and scanners, even the wealthiest government could only fight disease in the dark. Nevertheless, Science achieved its full human triumph only because pioneering <strong>Individuals</strong> challenged orthodoxy, <strong>War</strong> accelerated innovation, and <strong>Government</strong> provided the compulsory laws and NHS funding needed to protect the entire British public.</p>",
+          "model": "<p><strong>Science and Technology</strong> has been the most decisive factor in unlocking medical breakthroughs in Britain since c1000—repeatedly turning blind guesswork into proven cures—yet scientific discoveries only transformed national health when partnered with <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong>. When technology stood still in the Middle Ages, doctors lacked printing presses or microscopes and clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s 1543 dissections and William Harvey’s 1628 circulation proofs, though Harvey still could not spot capillaries until stronger lenses arrived in 1661, and Edward Jenner’s 1796 cowpox vaccine remained unexplained for eighty years.</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a revolution. Stronger microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), shattering miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), steam autoclaves (1886), new vaccines, and Paul Ehrlich’s Salvarsan 606 (1909)—while Portland cement and steam pumps built Joseph Bazalgette’s London sewers. Since 1900, physics and genetics produced X-rays, 1901 blood groups, the <strong>1953 DNA double helix</strong> (Franklin, Crick, Watson), the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine transplants, and robotic keyhole surgery.</p><p>Crucially, however, science needed other interlocking factors to reach ordinary Britons. John Snow’s 1854 cholera proof was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended laissez-faire. Similarly, Alexander Fleming’s chance 1928 penicillin mould required Howard Florey and Ernst Chain’s teamwork, <strong>WWII</strong> urgency, and $80 million in US government loans for D-Day mass production (1944), while wartime solidarity propelled Clement Attlee and Aneurin Bevan’s tax-funded <strong>NHS (1948)</strong> and later anti-smoking and COVID-19 vaccination campaigns.</p><p>Overall, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, even wealthy governments fought disease blind—yet science succeeded nationwide only through pioneering Individuals, wartime urgency, and Government funding.</p>",
           "scaffolding": {
             "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
             "button_label": "Starters & Connectives",
@@ -20792,14 +21692,14 @@ export default {
               "title": "4/16 Basic Factor List",
               "score": "4 / 16 + 1 SPaG",
               "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Science and technology was very important because microscopes found germs, DNA was discovered in 1953, and CT scanners and keyhole surgery help patients today. Government and war were also important.</p>",
+              "text": "<p>Science and Technology has been a very important factor in British medicine because new inventions helped doctors understand and cure disease. In the Renaissance, the printing press spread Andreas Vesalius’s anatomy book (1543) and William Harvey’s circulation discovery (1628). Later, better microscopes helped Louis Pasteur prove Germ Theory in 1861 and Robert Koch identify the germs causing anthrax, TB, and cholera.</p><p>In the twentieth century, science brought X-rays, DNA (1953), CT and MRI scanners, and keyhole surgery. However, other factors also mattered. Individuals like Edward Jenner and Joseph Lister made big breakthroughs, Government passed the 1875 Public Health Act and created the NHS in 1948, and War helped develop blood banks, plastic surgery, and mass-produced penicillin.</p>",
               "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
             },
             "tier_10m": {
               "title": "10/16 Multi-Factor Analysis",
               "score": "10 / 16 + 3 SPaG",
               "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Science and Technology drove Britain’s biggest leaps: the printing press spread Vesalius and Harvey; Victorian microscopes enabled Pasteur’s Germ Theory (1861) and Koch’s microbes (1876–83), unlocking Lister’s antiseptics (1865) and Ehrlich’s Salvarsan 606 (1909); and modern physics and computing produced X-rays, DNA (1953), CT/MRI scanners (1971), and keyhole surgery. Yet Science depended on other factors: Government ended laissez-faire through the 1853 Vaccination Act, 1875 Public Health Act, and 1948 NHS; Individuals like Jenner, Snow, and Bevan drove change; and War accelerated Paré’s surgery, WWI blood banks, and WWII penicillin mass production. Overall, Science and Technology has been the main driver of breakthroughs, partnered closely with Government to deliver them.</p>",
+              "text": "<p>Science and Technology drove Britain’s biggest leaps in medical understanding and treatment since c1000. Without printing presses or microscopes, medieval doctors clung to Four Humours, astrology, and miasma during the 1348 Black Death. Progress accelerated once Gutenberg’s printing press spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation (1628). In the nineteenth century, stronger microscopes and industrial chemical dyes enabled Louis Pasteur’s Germ Theory (1861) and Robert Koch’s microbe discoveries for anthrax, tuberculosis, and cholera (1876–1883), unlocking Joseph Lister’s carbolic antiseptics (1865), vaccines, and Paul Ehrlich’s magic bullet Salvarsan 606 (1909), while steam pumps powered Joseph Bazalgette’s London sewers.</p><p>In the modern era, physics, biochemistry, and computing delivered Wilhelm Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Rosalind Franklin, Francis Crick, and James Watson’s 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine transplants, and robotic keyhole surgery—ending blind exploratory operations.</p><p>Yet science needed other factors to reach patients. Individuals like Edward Jenner, John Snow, and Alexander Fleming pioneered discoveries; Government ended laissez-faire with the 1853 compulsory Vaccination Act, 1875 Public Health Act, and free 1948 NHS; and War accelerated Ambroise Paré’s surgery, WWI blood banks, and WWII penicillin mass production. Overall, Science and Technology produced the core breakthroughs, partnered closely with Government.</p>",
               "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
             },
             "tier_16m": {
@@ -20807,7 +21707,7 @@ export default {
               "score": "16 / 16 + 4 SPaG",
               "level": "Level 4 (AQA 16+4 Benchmark)",
               "badge": "Printed Workbook WAGOLL",
-              "text": "<p><strong>Science and Technology</strong> has been the single most decisive factor in unlocking medical breakthroughs in Britain since c1000—repeatedly turning blind guesswork into proven cures—yet across a thousand years scientific discoveries could only transform the nation’s health when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever science and technology stood still, medicine stagnated. Throughout the Middle Ages (c1000–c1500), lacking printing presses or microscopes, doctors clung to Hippocrates, Galen’s Four Humours, miasma, and astrology, leaving Britons helpless against the 1348 Black Death. Change began only when Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s 1543 dissections and William Harvey’s 1628 circulation proofs, alongside the Royal Society’s experimental scientific method (1660). Even then, Harvey could not spot capillaries until stronger lenses arrived in 1661, and Edward Jenner’s 1796 cowpox vaccine remained an unexplained one-off for eighty years.</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a complete revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing two millennia of miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), new vaccines, and Paul Ehrlich’s Salvarsan 606 (1909). Simultaneously, Portland cement and steam pumps made Joseph Bazalgette’s London sewers feasible. Since 1900, physics, biochemistry, and computing have transformed diagnosis and survival completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science and Technology never operated alone—it depended heavily on <strong>Government</strong>, <strong>Individuals</strong>, and <strong>War</strong> to reach ordinary Britons. Scientific proofs like John Snow’s 1854 Broad Street pump map were ignored until the 1858 Great Stink, 1867 Reform Act, and Benjamin Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Likewise, chance laboratory discoveries—such as Alexander Fleming’s 1928 penicillin mould—sat unused until Oxford teamwork (Florey and Chain) met the urgency of the <strong>Second World War</strong> and $80 million in US government mass-production loans for D-Day (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while Booth and Rowntree’s poverty surveys and WWII solidarity propelled Clement Attlee and Aneurin Bevan to launch the tax-funded <strong>National Health Service (1948)</strong>—guaranteeing working-class families free access to modern science and twenty-first-century anti-smoking and vaccination campaigns.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor in the development of medicine since c1000 because without microscopes, Germ Theory, chemistry, genetics, and scanners, even the wealthiest government could only fight disease in the dark. Nevertheless, Science achieved its full human triumph only because pioneering <strong>Individuals</strong> challenged orthodoxy, <strong>War</strong> accelerated innovation, and <strong>Government</strong> provided the compulsory laws and NHS funding needed to protect the entire British public.</p>",
+              "text": "<p><strong>Science and Technology</strong> has been the most decisive factor in unlocking medical breakthroughs in Britain since c1000—repeatedly turning blind guesswork into proven cures—yet scientific discoveries only transformed national health when partnered with <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong>. When technology stood still in the Middle Ages, doctors lacked printing presses or microscopes and clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s 1543 dissections and William Harvey’s 1628 circulation proofs, though Harvey still could not spot capillaries until stronger lenses arrived in 1661, and Edward Jenner’s 1796 cowpox vaccine remained unexplained for eighty years.</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a revolution. Stronger microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), shattering miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), steam autoclaves (1886), new vaccines, and Paul Ehrlich’s Salvarsan 606 (1909)—while Portland cement and steam pumps built Joseph Bazalgette’s London sewers. Since 1900, physics and genetics produced X-rays, 1901 blood groups, the <strong>1953 DNA double helix</strong> (Franklin, Crick, Watson), the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine transplants, and robotic keyhole surgery.</p><p>Crucially, however, science needed other interlocking factors to reach ordinary Britons. John Snow’s 1854 cholera proof was ignored until the 1858 Great Stink, 1867 Reform Act, and compulsory <strong>1875 Public Health Act</strong> ended laissez-faire. Similarly, Alexander Fleming’s chance 1928 penicillin mould required Howard Florey and Ernst Chain’s teamwork, <strong>WWII</strong> urgency, and $80 million in US government loans for D-Day mass production (1944), while wartime solidarity propelled Clement Attlee and Aneurin Bevan’s tax-funded <strong>NHS (1948)</strong> and later anti-smoking and COVID-19 vaccination campaigns.</p><p>Overall, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, even wealthy governments fought disease blind—yet science succeeded nationwide only through pioneering Individuals, wartime urgency, and Government funding.</p>",
               "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
             }
           }
