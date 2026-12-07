@@ -5,6 +5,7 @@
 ## 📅 UPCOMING DATES & ACTIVE REMINDERS (Check First on Every New Chat)
 | Target Date | Task | Status / How to Trigger |
 | :--- | :--- | :--- |
+| **When AI Studio TTS Credit Resets** | **Gemini TTS API Backlog (`1` pending job)** | Check `.agents/tts_backlog.md` (currently `TTS-001`: 2 updated beats for `parallel_cme_1967_wall_and_bridge` + `npm run sync:audio:r2`) |
 | **13–14 Dec 2026** | **YouTube Next Round — `weimar_nazi_germany` Lessons 7–10** (current L3–L6 schedule runs daily at 16:00 UK through `13 Dec 2026`) | **Ready for 1-command hands-free run:** say *"Do Weimar Lessons 7–10 for YouTube"* (`render_youtube_pilot.mjs` v3 + `upload_youtube_api.mjs` OAuth already connected; see `exports/youtube/ROLLOUT_QUEUE.md`) |
 | **24 Dec 2026** | **Unfreeze & Rebuild `monarchy_religion_power` (5 → 7 Lessons)** | **Classroom Desk-Copy Freeze ends 24 Dec:** execute approved blueprint in `.agents/monarchy_religion_power_7_lesson_blueprint.md` |
 

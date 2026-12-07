@@ -6233,15 +6233,15 @@
       "title": "1967: The Wall & The Broken Bridge",
       "eyebrow": "Parallel Witness · Conflict in the Middle East (June 1967)",
       "stageBanner": "DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)",
-      "image": "/units/cme_new/assets/western_wall_1967.jpg",
-      "imageA": "/units/cme_new/assets/western_wall_1967.jpg",
+      "image": "/images/rabbi_goren_shofar_western_wall_1967.jpg",
+      "imageA": "/images/rabbi_goren_shofar_western_wall_1967.jpg",
       "labelA": "Lens 1 · Western Wall, East Jerusalem, 7 June 1967 — Relief & Awe",
-      "creditA": "David Rubinger, Israeli paratroopers at the Western Wall (7 June 1967) · Israel GPO (Public Domain)",
+      "creditA": "David Rubinger, IDF Chief Chaplain Rabbi Shlomo Goren blows the shofar at the Western Wall (7 June 1967) · Israel GPO D327-043 (CC BY-SA 4.0)",
       "imageB": "/images/cme_new/kt2/cme_parallel_allenby_bridge_1967.jpg",
       "labelB": "Lens 2 · Allenby Bridge, June 1967 — Flight & Al-Naksa",
       "creditB": "Palestinian refugees crossing the destroyed Allenby Bridge over the Jordan River (June 1967) · Wikimedia Commons / UNRWA (Public Domain)",
-      "credit": "Left: Western Wall, 7 June 1967 (David Rubinger / GPO, Public Domain) · Right: Allenby Bridge, June 1967 (Public Domain)",
-      "archivalPrompt": "June 1967. Look silently at both photographs taken in the same six-day war before pressing Listen — notice where the faces look on the left, and what families carry across the river on the right.",
+      "credit": "Left: Western Wall, 7 June 1967 (Israel GPO D327-043, CC BY-SA 4.0) · Right: Allenby Bridge, June 1967 (Public Domain)",
+      "archivalPrompt": "June 1967. Look silently at both photographs taken in the same six-day war before pressing Listen — notice the sacred objects held beside the soldiers on the left, and what families carry across the river on the right.",
       "visualDare": null,
       "classChallenge": {
         "verbal": {
@@ -6260,24 +6260,24 @@
         },
         "spotter": {
           "title": "Paired Evidence Spotter",
-          "prompt": "Drop 2 Spotter Pins: Pin 1 on the quiet physical gesture of relief at the Western Wall (left), and Pin 2 on the clearest detail showing perilous second displacement across the Allenby Bridge (right)."
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the shofar and Torah scroll held beneath the Western Wall (left), and Pin 2 on the clearest detail showing perilous second displacement across the Allenby Bridge (right)."
         }
       },
       "annotationHotspots": [
         {
           "num": 1,
           "frame": "A",
-          "x": 47,
-          "y": 50,
-          "cue": "Paratrooper Yitzhak Yifat",
-          "prompt": "Why does the bareheaded young soldier look stunned rather than triumphant on 7 June 1967?"
+          "x": 42,
+          "y": 58,
+          "cue": "Rabbi Shlomo Goren’s shofar",
+          "prompt": "Why did blowing the ram’s horn at the Western Wall carry such intense religious and national meaning on 7 June 1967?"
         },
         {
           "num": 2,
           "frame": "A",
-          "x": 61,
-          "y": 84,
-          "cue": "Netted helmet held tight",
+          "x": 65,
+          "y": 80,
+          "cue": "Torah scroll amid combat helmets",
           "prompt": "What had Israeli civilians and soldiers feared during the three-week crisis before 5 June 1967?"
         },
         {
@@ -6314,7 +6314,7 @@
         },
         {
           "id": "b1",
-          "label": "1. Three Paratroopers",
+          "label": "1. Shofar at the Wall",
           "targetFrame": "A",
           "voiceKey": "female_historian",
           "speaker": "Lens 1 · Western Wall",
@@ -6322,23 +6322,23 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
           "scale": 2.15,
-          "originX": 48,
-          "originY": 52,
-          "text": "Begin on the left on 7 June 1967. Photographer David Rubinger crouched in the narrow alley of Jerusalem’s Old City to capture three exhausted Israeli paratroopers gazing upward."
+          "originX": 42,
+          "originY": 58,
+          "text": "Begin on the left on 7 June 1967. In the narrow alley of Jerusalem’s Old City, IDF Chief Chaplain Rabbi Shlomo Goren raises a curved ram’s horn — the shofar — to his lips, surrounded by exhausted Israeli paratroopers."
         },
         {
           "id": "b2",
-          "label": "2. Helmet Against Chest",
+          "label": "2. Torah & Combat Helmets",
           "targetFrame": "A",
           "voiceKey": "female_historian",
           "speaker": "Lens 1 · Western Wall",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "scale": 2.4,
-          "originX": 60,
-          "originY": 85,
-          "text": "Look at the bareheaded soldier in the centre, Yitzhak Yifat, clutching his netted steel helmet tightly to his chest. After three weeks of dread as Arab armies mobilised and closed the Straits of Tiran, there is shock rather than boasting."
+          "scale": 2.35,
+          "originX": 65,
+          "originY": 80,
+          "text": "Look at his left arm cradling a Torah scroll right beside the soldiers’ netted steel helmets. After three weeks of dread as Arab armies mobilised and closed the Straits of Tiran, there is overwhelming relief and religious awe."
         },
         {
           "id": "b3",
@@ -6350,7 +6350,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.95,
           "scale": 2.15,
-          "originX": 46,
+          "originX": 52,
           "originY": 24,
           "text": "Above them rise the weathered stones of the Western Wall, Judaism’s holiest prayer site, inaccessible to Israelis under Jordanian rule since 1948. Overnight, existential fear turned into euphoria, strategic confidence, and a new movement demanding Jewish settlements across the captured land."
         },

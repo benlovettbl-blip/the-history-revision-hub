@@ -2169,14 +2169,14 @@ export const MASTERPIECES_DATA = [
     artistDates: '',
     date: 'June 1967',
     medium: 'Paired Archival Photographs',
-    location: 'Israel GPO & Wikimedia Commons / UNRWA (Public Domain)',
+    location: 'Israel GPO (CC BY-SA 4.0) & Wikimedia Commons / UNRWA (Public Domain)',
     dimensions: 'Archival Diptych',
-    image: '/units/cme_new/assets/western_wall_1967.jpg',
+    image: '/images/rabbi_goren_shofar_western_wall_1967.jpg',
     imageB: '/images/cme_new/kt2/cme_parallel_allenby_bridge_1967.jpg',
     isArtwork: false,
     curatorBadge: 'GCSE Conflict in the Middle East · Dual Perspectives',
     curatorHook:
-      'Six days in June 1967: stunned awe at the Western Wall alongside a second wave of Palestinian flight across the bombed Allenby Bridge.',
+      'Six days in June 1967: the shofar sounding beneath the Western Wall alongside a second wave of Palestinian flight across the bombed Allenby Bridge.',
     thematicLinks: [
       'The Six-Day War (5–10 June 1967) & East Jerusalem',
       'Al-Naksa (The Setback) & 300,000+ Displaced Palestinians',
@@ -2191,9 +2191,9 @@ export const MASTERPIECES_DATA = [
         color: '#94a3b8',
         icon: 'fa-magnifying-glass',
         question:
-          'Look silently at both June 1967 photographs: notice where people are looking on the left, and what they are carrying across the river on the right.',
+          'Look silently at both June 1967 photographs: notice the sacred objects held beside the soldiers on the left, and what families are carrying across the river on the right.',
         teacherHint:
-          'Point out the bareheaded paratrooper clutching his netted helmet at the Western Wall and the man carrying an elderly woman across planks over the bombed Allenby Bridge.',
+          'Point out Chief Chaplain Rabbi Shlomo Goren blowing the shofar while cradling a Torah scroll among helmeted paratroopers at the Western Wall, and the man carrying an elderly woman across planks over the bombed Allenby Bridge.',
       },
       {
         step: 2,
@@ -2223,9 +2223,9 @@ export const MASTERPIECES_DATA = [
     detectiveRiddle: {
       title: 'Paired Archival Focus',
       riddle:
-        'Look at the centre paratrooper’s hands on the left and the narrow wooden planks on the right: what emotion binds both frames to the same week?',
+        'Look at the two sacred objects in Rabbi Goren’s hands on the left and the narrow wooden planks on the right: what contrast binds both frames to the same week?',
       reveal:
-        'At the Western Wall, clutching a removed helmet captures stunned relief after weeks of dread; on the Allenby Bridge, wooden planks over bombed steel girders capture families forced into a second exile across the Jordan River.',
+        'At the Western Wall, the shofar and Torah scroll amid netted combat helmets capture religious awe and existential relief; on the Allenby Bridge, wooden planks over bombed steel girders capture families forced into a second exile across the Jordan River.',
     },
   },
   {
