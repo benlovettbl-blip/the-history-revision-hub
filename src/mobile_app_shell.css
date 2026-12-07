@@ -172,9 +172,15 @@
   }
 
   body.hh-has-bottom-nav #speech-floating-player,
-  body.hh-has-bottom-nav #hh-share-toast,
-  body.hh-has-bottom-nav .offline-status-pill {
+  body.hh-has-bottom-nav #hh-share-toast {
     bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  .offline-status-pill {
+    top: calc(14px + env(safe-area-inset-top, 0px));
+    bottom: auto !important;
+    white-space: nowrap;
+    max-width: calc(100vw - 24px);
   }
 
   /* Prevent iOS Safari < 16px auto-zoom on form controls */

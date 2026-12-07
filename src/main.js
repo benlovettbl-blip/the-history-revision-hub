@@ -1367,23 +1367,38 @@ const bootHistoryHubApp = async () => {
   }
 
   // Offline / Online Connectivity Indicator for Battlefield Tour
+  let offlineHideTimer = null;
+  let wasOffline = false;
   const updateNetworkStatus = () => {
     let offlinePill = document.getElementById('offline-status-pill');
     if (!navigator.onLine) {
+      if (offlineHideTimer) {
+        clearTimeout(offlineHideTimer);
+        offlineHideTimer = null;
+      }
+      wasOffline = true;
       if (!offlinePill) {
         offlinePill = document.createElement('div');
         offlinePill.id = 'offline-status-pill';
         offlinePill.className = 'offline-status-pill no-print';
-        offlinePill.innerHTML =
-          '<i class="fa-solid fa-plane-slash"></i> <span>Offline Mode · Field Guide Available</span>';
         document.body.appendChild(offlinePill);
       }
+      offlinePill.innerHTML =
+        '<i class="fa-solid fa-plane-slash"></i> <span>Offline Mode · Field Guide Available</span>';
+      offlinePill.style.background = '#b91c1c';
       offlinePill.style.display = 'flex';
-    } else if (offlinePill) {
+    } else if (wasOffline && offlinePill) {
+      wasOffline = false;
+      if (offlineHideTimer) {
+        clearTimeout(offlineHideTimer);
+        offlineHideTimer = null;
+      }
       offlinePill.innerHTML = '<i class="fa-solid fa-check"></i> <span>Online Reconnected</span>';
       offlinePill.style.background = '#059669';
-      setTimeout(() => {
+      offlinePill.style.display = 'flex';
+      offlineHideTimer = setTimeout(() => {
         if (offlinePill) offlinePill.style.display = 'none';
+        offlineHideTimer = null;
       }, 2500);
     }
   };
