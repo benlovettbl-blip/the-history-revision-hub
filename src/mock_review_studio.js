@@ -1434,6 +1434,11 @@ let activeMountId = 'ehub-review-mount';
 let activeTabPaper = 'p1';
 let toastTimer = null;
 let warnedMissingName = false;
+let lastRequestedExportFormat = 'pdf';
+
+async function loadPdfBuilder() {
+  return import('./utils/client_pdf_builder.js');
+}
 
 function esc(val) {
   return String(val ?? '')
@@ -1861,16 +1866,20 @@ function getScaledBoundaries(totalMax) {
 
 function computeGradeInfo(score, totalMax) {
   if (!totalMax || totalMax <= 0) {
-    return { indicativeGrade: '—', nextGrade: null, marksToNextGrade: 0 };
+    return { indicativeGrade: '—', nextGrade: null, marksToNextGrade: 0, lowerGrade: null, marksAboveLowerGrade: 0 };
   }
   const scaled = getScaledBoundaries(totalMax);
   let achieved = 'U';
   let nextGrade = scaled[scaled.length - 1]?.grade || 1;
   let nextMin = scaled[scaled.length - 1]?.min || 1;
+  let currentMin = 0;
+  let lowerGrade = null;
 
   for (let i = 0; i < scaled.length; i++) {
     if (score >= scaled[i].min) {
       achieved = String(scaled[i].grade);
+      currentMin = scaled[i].min;
+      lowerGrade = i + 1 < scaled.length ? String(scaled[i + 1].grade) : 'U';
       if (i > 0) {
         nextGrade = scaled[i - 1].grade;
         nextMin = scaled[i - 1].min;
@@ -1883,7 +1892,8 @@ function computeGradeInfo(score, totalMax) {
   }
 
   const marksToNextGrade = nextGrade ? Math.max(0, nextMin - score) : 0;
-  return { indicativeGrade: achieved, nextGrade, marksToNextGrade };
+  const marksAboveLowerGrade = lowerGrade ? Math.max(1, score - currentMin + 1) : 0;
+  return { indicativeGrade: achieved, nextGrade, marksToNextGrade, lowerGrade, marksAboveLowerGrade };
 }
 
 function getRowMaxTotal(qDef) {
@@ -1926,18 +1936,24 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
     ].includes(h),
   );
 
+  const otherSoundsLikeCram = Boolean(
+    otherText &&
+      /\b(cram|cramm\w*|last[\s-]?minute|didn['’]?t\s+(?:get|do|revise)|forgot\s+to\s+revise|no\s+revision|not\s+much\s+revision|barely\s+revised)\b/i.test(
+        otherText,
+      ),
+  );
+
   const strengths = [];
   if (hasVideoNotes) strengths.push('making notes from videos');
   if (hasFlashcards) strengths.push('making & testing flashcards');
   if (hasBlurt) strengths.push('Brain dumps / Blurt');
   if (hasQuizzes) strengths.push('Hub quizzes');
   if (hasTimed) strengths.push('timed exam questions');
-  if (otherText) strengths.push(`"${otherText}"`);
 
   let headline = '';
   if (hasNone) {
     headline = 'Start small and active: 15 minutes of closed-book recall beats hours of reading.';
-  } else if (hasCram) {
+  } else if (hasCram || otherSoundsLikeCram) {
     headline = 'Replace last-minute cramming with short spaced retrieval sessions across the week.';
   } else if (strengths.length > 0) {
     headline = `Good active foundation (${strengths.join(', ')}). Add these next-step methods to lock in top marks:`;
@@ -1982,7 +1998,7 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
   if (tips.length < 2) {
     tips.push({
       title: 'Generative Teach-Back & Causal Chains (Elaboration)',
-      why: 'Explaining *why* one event triggered the next without notes deepens causal understanding for 12-mark and 16-mark essays (Fiorella & Mayer, 2016).',
+      why: 'Explaining why one event triggered the next without notes deepens causal understanding for 12-mark and 16-mark essays (Fiorella & Mayer, 2016).',
       how: 'Explain a 5-step story aloud to someone else (or voice-note it) using "because", "consequently", and "therefore" — never just listing dates.',
     });
   }
@@ -2568,6 +2584,142 @@ function computeReadinessWarnings(st, satSlots, loadedSpecs, loadedMockIndices) 
   return warnings;
 }
 
+function normalizeCatalogLessonCode(lesson) {
+  let code = String(lesson?.lessonCode || '').trim();
+  // Strip leading "L19: " when followed by "KT..." (e.g. "L19: KT 5.3a" -> "KT 5.3a")
+  code = code.replace(/^L\d+:\s*(?=KT)/i, '').trim();
+  // Strip trailing " Case Study" suffix from codes like "KT 1.3 Case Study"
+  code = code.replace(/\s+Case Study$/i, '').trim();
+  // Convert bare "L1".."L16" into "KT X.Y" when lessonId is lesson_X_Y
+  if (/^L\d+$/i.test(code)) {
+    const m = String(lesson?.lessonId || '').match(/^lesson_(\d+)_(\d+)$/);
+    if (m) {
+      code = `KT ${m[1]}.${m[2]}`;
+    }
+  }
+  // Normalize "KT1.1" -> "KT 1.1"
+  code = code.replace(/^KT(\d)/i, 'KT $1');
+  return code || String(lesson?.lessonId || '');
+}
+
+function formatKtCardHeading(section, index) {
+  const title = String(section?.title || '').trim();
+  const ktMatch = title.match(/^Key topic\s*(\d+):\s*(.+)$/i);
+  if (ktMatch) {
+    let ktTitle = ktMatch[2].trim();
+    if (ktTitle.length > 56) {
+      ktTitle = ktTitle
+        .replace(/^Reactions to, and the end of,\s*/i, 'Reactions & end of ')
+        .replace(/\s*,\s*and the\s+/gi, ' & ');
+    }
+    return { ktBadge: `KT${ktMatch[1]}`, ktTitle };
+  }
+
+  if (section?.id === 'historic-environment' || /^Historic Environment:/i.test(title)) {
+    const stripped = title.replace(/^Historic Environment:\s*/i, '').trim();
+    const primary = (stripped.split(':')[0].trim() || stripped)
+      .replace(/^The British sector of the\s+/i, '')
+      .replace(/\band the Second World War\b/i, '& WWII');
+    return { ktBadge: 'Hist Env', ktTitle: primary };
+  }
+
+  if (String(section?.id || '').startsWith('thematic-era-')) {
+    const eraNum = String(section.id).replace('thematic-era-', '');
+    const datePrefix = (title.split(':')[0] || '').trim() || `Era ${eraNum}`;
+    return { ktBadge: `Era ${eraNum}`, ktTitle: datePrefix };
+  }
+
+  return { ktBadge: `KT${index + 1}`, ktTitle: title || section?.id || '' };
+}
+
+function cleanLaunchpadLessonTitle(rawTitle, isPaper1MultiEra) {
+  let t = String(rawTitle || '').trim();
+  if (isPaper1MultiEra) {
+    t = t
+      .replace(/\s*\(c?\.?\d{3,4}[–-](?:c?\.?\d{2,4}|present)\)\s*$/i, '')
+      .replace(/,\s*c\d{3,4}[–-](?:c?\d{3,4}|present)\s*$/i, '')
+      .replace(/^Case Study(?:\s*\d+)?\s*[—:-]\s*/i, 'CS: ')
+      .trim();
+  }
+  return t;
+}
+
+function buildPaperKtLessonGroups(opt, specJson, unitMockIndex, paperKtStats, paperPriorityLessons, origin) {
+  const sections = Array.isArray(specJson?.sections) ? specJson.sections : [];
+  if (sections.length === 0) return [];
+
+  const catalog = Array.isArray(unitMockIndex?.lessonCatalog) ? unitMockIndex.lessonCatalog : [];
+  const hasMultiKtSpec = sections.some((s) => s.id === 'key-topic-2');
+  const allCatalogTaggedKt1 = catalog.length > 0 && catalog.every((l) => l.ktId === 'key-topic-1');
+  const isPaper1MultiEra = sections.length >= 5;
+
+  return sections.map((section, idx) => {
+    const { ktBadge, ktTitle } = formatKtCardHeading(section, idx);
+    const st = paperKtStats.get(section.id);
+
+    let status = 'untested';
+    let statusLabel = 'NOT IN MOCK';
+    let lostMarks = 0;
+
+    if (st && st.testedCount > 0) {
+      lostMarks = Math.round(st.lostMarks || 0);
+      if (lostMarks === 0) {
+        status = 'strong';
+        statusLabel = 'STRONG';
+      } else if (lostMarks >= 4 || (st.maxMarks > 0 && st.earnedMarks / st.maxMarks < 0.65)) {
+        status = 'priority';
+        statusLabel = `GAP -${lostMarks}m`;
+      } else {
+        status = 'developing';
+        statusLabel = `POLISH -${lostMarks}m`;
+      }
+    }
+
+    const matchingLessons = catalog.filter((l) => {
+      let resolvedKt = l.ktId;
+      if (hasMultiKtSpec && allCatalogTaggedKt1) {
+        const m = String(l.lessonId || '').match(/^lesson_(\d+)_\d+$/);
+        if (m) resolvedKt = `key-topic-${m[1]}`;
+      }
+      return resolvedKt === section.id;
+    });
+
+    let lessons;
+    if (opt?.hasFullUnit && opt?.unitId && matchingLessons.length > 0) {
+      lessons = matchingLessons.map((l) => {
+        const pInfo = paperPriorityLessons.get(l.lessonId);
+        return {
+          lessonId: l.lessonId,
+          code: normalizeCatalogLessonCode(l),
+          title: cleanLaunchpadLessonTitle(l.cleanTitle, isPaper1MultiEra),
+          url: `${origin}/?view=lessons&unit=${encodeURIComponent(opt.unitId)}&lesson=${encodeURIComponent(l.lessonId)}`,
+          isPriority: Boolean(pInfo),
+          lostMarks: pInfo ? Math.round(pInfo.lostMarks || 0) : 0,
+        };
+      });
+    } else {
+      lessons = (section.topics || []).slice(0, 4).map((t, tIdx) => ({
+        lessonId: `${section.id}_${tIdx + 1}`,
+        code: `${ktBadge}.${tIdx + 1}`,
+        title: String(t.title || '').replace(/^\d+\.?\s*/, '').trim(),
+        url: `${origin}/?view=mock-review&spec=${encodeURIComponent(opt?.specId || '')}`,
+        isPriority: status === 'priority',
+        lostMarks: 0,
+      }));
+    }
+
+    return {
+      ktId: section.id,
+      ktBadge,
+      ktTitle,
+      status,
+      statusLabel,
+      lostMarks,
+      lessons,
+    };
+  });
+}
+
 export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMockIndices = mockIndexCache) {
   const origin = buildHubOrigin();
   const satSlots = ['p1', 'p2b', 'p2p', 'p3'].filter((s) => st.satPapers[s]);
@@ -2600,6 +2752,8 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
     let paperScore = 0;
     const paperMax = pMeta.maxMarks;
     const questionsOut = [];
+    const paperKtStats = new Map();
+    const paperPriorityLessons = new Map();
 
     for (const qDef of qDefs) {
       totalQuestionsCount += 1;
@@ -2636,6 +2790,32 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
         resolvedKtId && Array.isArray(unitMockIndex?.lessonCatalog)
           ? unitMockIndex.lessonCatalog.filter((l) => l.ktId === resolvedKtId)
           : [];
+
+      if (hasScore && resolvedKtId) {
+        if (!paperKtStats.has(resolvedKtId)) {
+          paperKtStats.set(resolvedKtId, { testedCount: 0, earnedMarks: 0, maxMarks: 0, lostMarks: 0 });
+        }
+        const ktEntry = paperKtStats.get(resolvedKtId);
+        ktEntry.testedCount += 1;
+        ktEntry.earnedMarks += total;
+        ktEntry.maxMarks += rowMax;
+        ktEntry.lostMarks += lostMarks;
+
+        if (lostMarks > 0) {
+          const targets =
+            Array.isArray(selectedMockQ?.lessonTargets) && selectedMockQ.lessonTargets.length > 0
+              ? selectedMockQ.lessonTargets
+              : clueMatch && clueMatch.matchedKtId === resolvedKtId && Array.isArray(clueMatch.matchedLessons)
+                ? clueMatch.matchedLessons.slice(0, 2)
+                : [];
+          targets.forEach((tl) => {
+            if (!tl?.lessonId) return;
+            const prev = paperPriorityLessons.get(tl.lessonId) || { lostMarks: 0 };
+            prev.lostMarks += lostMarks;
+            paperPriorityLessons.set(tl.lessonId, prev);
+          });
+        }
+      }
 
       const selectedReasonObjs = (resp.reasons || [])
         .map((rid) => qDef.reasons.find((r) => r.id === rid))
@@ -2728,11 +2908,13 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
           const topicKey = selectedMockQ
             ? `${opt.code}::q::${selectedMockQ.id}`
             : `${opt.code}::${resolvedKtId || 'general'}`;
+          const cleanClue = String(resp.topicClue || '').trim();
           const topicTitle = selectedMockQ
             ? `${resolvedKtObj?.title || opt.shortTitle} — “${selectedMockQ.stem.slice(0, 74)}${
                 selectedMockQ.stem.length > 74 ? '…' : ''
               }”`
-            : resolvedKtObj?.title || `${opt.shortTitle} (Pick Key Topic or add 1-word clue)`;
+            : resolvedKtObj?.title ||
+              (cleanClue ? `${opt.shortTitle} — ${cleanClue}` : `${opt.shortTitle} (General Topic Review)`);
           if (!topicBuckets.has(topicKey)) {
             topicBuckets.set(topicKey, {
               key: topicKey,
@@ -2824,6 +3006,8 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
       questionsOut.push({
         id: qDef.id,
         label: displayLabel,
+        skillKey: qDef.skillKey,
+        slotId,
         maxMarks: qDef.maxMarks,
         spagMax: qDef.spagMax || null,
         score: hasScore ? raw : 0,
@@ -2833,10 +3017,16 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
         lostMarks,
         choice: resp.choice || '',
         questionId: selectedMockQ?.id || '',
-        questionStem: selectedMockQ?.stem || '',
+        questionStem: selectedMockQ?.stem || String(resp.preservedStem || '').trim(),
         topicClue: String(resp.topicClue || '').trim(),
         keyTopicId: resolvedKtId,
         keyTopicTitle: resolvedKtObj?.title || (qDef.ktMode === 'none' ? 'Source / Interp Skill' : 'Not selected'),
+        wagollUrl,
+        wagollLabel: wagollTarget
+          ? 'Compare with Grade 9 Model Answer'
+          : opt.hasFullUnit
+            ? `View Grade 9 ${qDef.label} WAGOLLs`
+            : `View ${opt.code} Spec`,
         selectedReasons: selectedReasonObjs,
         spagReasons: Array.isArray(resp.spagReasons) ? [...resp.spagReasons] : [],
         note: String(resp.note || '').trim(),
@@ -2846,6 +3036,15 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
     totalScore += paperScore;
     totalMax += paperMax;
 
+    const ktLessonGroups = buildPaperKtLessonGroups(
+      opt,
+      specJson,
+      unitMockIndex,
+      paperKtStats,
+      paperPriorityLessons,
+      origin,
+    );
+
     papersOut.push({
       slot,
       paperLabel: pMeta.label,
@@ -2854,11 +3053,13 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
       shortTitle: opt.shortTitle,
       title: opt.fullTitle,
       unitId: opt.unitId,
+      hasFullUnit: Boolean(opt.hasFullUnit),
       specId: opt.specId,
       score: paperScore,
       maxMarks: paperMax,
       pct: paperMax > 0 ? Math.round((paperScore / paperMax) * 100) : 0,
       questions: questionsOut,
+      ktLessonGroups,
     });
   }
 
@@ -3022,6 +3223,8 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache, loadedMo
       indicativeGrade: gradeInfo.indicativeGrade,
       nextGrade: gradeInfo.nextGrade,
       marksToNextGrade: gradeInfo.marksToNextGrade,
+      lowerGrade: gradeInfo.lowerGrade,
+      marksAboveLowerGrade: gradeInfo.marksAboveLowerGrade,
       lostByCategory: roundedCats,
       patternCounts,
       coachingBand,
@@ -3112,9 +3315,13 @@ function renderDashboardAndShelvesHTML(analysis) {
     }
   }
 
-  const nextMsg = summary.nextGrade
-    ? `${summary.marksToNextGrade} mark${summary.marksToNextGrade === 1 ? '' : 's'} unlocks Grade ${summary.nextGrade}`
-    : 'Top Grade 9 band';
+  const lowerMsg = summary.lowerGrade
+    ? ` · ${summary.marksAboveLowerGrade} mark${summary.marksAboveLowerGrade === 1 ? '' : 's'} above Grade ${summary.lowerGrade}`
+    : '';
+  const nextMsg =
+    (summary.nextGrade
+      ? `${summary.marksToNextGrade} mark${summary.marksToNextGrade === 1 ? '' : 's'} unlocks Grade ${summary.nextGrade}`
+      : 'Top Grade 9 band') + lowerMsg;
 
   const deltaBadgeHtml = summary.mockDelta
     ? `<div class="mrs-delta-pill ${summary.mockDelta.diff >= 0 ? 'is-up' : 'is-down'}">${
@@ -4075,8 +4282,8 @@ function renderFullStudio(root, st) {
             </button>
             <span id="mrs-toast-slot"></span>
           </div>
-          <button type="button" class="mrs-btn mrs-btn-emerald" id="mrs-download-docx-top">
-            <i class="fa-solid fa-file-word"></i> Download My Mock Review (.docx)
+          <button type="button" class="mrs-btn mrs-btn-emerald" id="mrs-download-pdf-top">
+            <i class="fa-solid fa-file-pdf"></i> Download My Mock Review (.pdf)
           </button>
         </div>
       </section>
@@ -4123,14 +4330,17 @@ function renderFullStudio(root, st) {
       <div class="mrs-export-bar">
         <div class="mrs-export-copy">
           <h3>Finished Entering Your Mock?</h3>
-          <p>Download your Word plan with clickable Hub links &amp; upload it to your class Teams / OneDrive assignment.</p>
+          <p>Download your personalised PDF dossier with clickable Hub links &amp; upload it to your class Teams / OneDrive assignment.</p>
         </div>
         <div class="mrs-export-btns">
-          <button type="button" class="mrs-btn mrs-btn-emerald" id="mrs-download-docx-bottom">
-            <i class="fa-solid fa-file-word"></i> Download My Mock Review &amp; Revision Plan (.docx)
+          <button type="button" class="mrs-btn mrs-btn-emerald" id="mrs-download-pdf-bottom">
+            <i class="fa-solid fa-file-pdf"></i> Download My Mock Review (.pdf)
           </button>
           <button type="button" class="mrs-btn" id="mrs-print-btn">
-            <i class="fa-solid fa-print"></i> Print / Save PDF
+            <i class="fa-solid fa-print"></i> Open / Print PDF
+          </button>
+          <button type="button" class="mrs-btn" id="mrs-download-docx-bottom">
+            <i class="fa-solid fa-file-word"></i> Word (.docx)
           </button>
           <button type="button" class="mrs-btn" id="mrs-save-snapshot-btn">
             <i class="fa-solid fa-flag-checkered"></i> Save as Mock 1 &amp; Start New Mock
@@ -4146,7 +4356,9 @@ function renderFullStudio(root, st) {
   bindStudioEvents(root);
 }
 
-function handleDocxDownload(root, forceBypass = false) {
+async function handleExportDownload(root, format = 'pdf', forceBypass = false) {
+  lastRequestedExportFormat = format === 'docx' ? 'docx' : 'pdf';
+  await ensureSelectedSpecsLoaded(activeState);
   const nameInput = root.querySelector('#mrs-pupil-name');
   const nameWarn = root.querySelector('#mrs-name-warn');
   const trimmedName = String(activeState.pupilName || '').trim();
@@ -4176,14 +4388,24 @@ function handleDocxDownload(root, forceBypass = false) {
   if (nameWarn) nameWarn.style.display = 'none';
 
   saveState();
-  const blob = buildMockReviewDocxBlob(payload);
   const safeClass = (activeState.className || '')
     .replace(/[^a-z0-9]+/gi, '_')
     .replace(/^_+|_+$/g, '');
   const safeName =
     (activeState.pupilName || 'Pupil').replace(/[^a-z0-9]+/gi, '_').replace(/^_+|_+$/g, '') || 'Pupil';
   const datePart = new Date().toISOString().slice(0, 10);
-  const filename = `Mock_Review_${safeClass ? `${safeClass}_` : ''}${safeName}_${datePart}.docx`;
+
+  let blob;
+  let ext = 'pdf';
+  if (lastRequestedExportFormat === 'docx') {
+    blob = buildMockReviewDocxBlob(payload);
+    ext = 'docx';
+  } else {
+    const { buildMockReviewPdfBlob } = await loadPdfBuilder();
+    blob = await buildMockReviewPdfBlob(payload);
+    ext = 'pdf';
+  }
+  const filename = `Mock_Review_${safeClass ? `${safeClass}_` : ''}${safeName}_${datePart}.${ext}`;
 
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -4197,6 +4419,27 @@ function handleDocxDownload(root, forceBypass = false) {
     root,
     `Downloaded ${filename} — upload it to your class Teams / OneDrive assignment (or attach to email).`,
   );
+}
+
+async function handlePrintPdf(root) {
+  await ensureSelectedSpecsLoaded(activeState);
+  saveState();
+  const payload = buildReviewAnalysisPayload(activeState, specCache, mockIndexCache);
+  const { buildMockReviewPdfBlob } = await loadPdfBuilder();
+  const blob = await buildMockReviewPdfBlob(payload);
+  const url = URL.createObjectURL(blob);
+  const win = window.open(url, '_blank');
+  if (!win) {
+    const safeName =
+      (activeState.pupilName || 'Pupil').replace(/[^a-z0-9]+/gi, '_').replace(/^_+|_+$/g, '') || 'Pupil';
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Mock_Review_${safeName}.pdf`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
 }
 
 function bindStudioEvents(root) {
@@ -4435,18 +4678,23 @@ function bindStudioEvents(root) {
       return;
     }
 
-    if (e.target.closest('#mrs-download-docx-top') || e.target.closest('#mrs-download-docx-bottom')) {
-      handleDocxDownload(root, false);
+    if (e.target.closest('#mrs-download-pdf-top') || e.target.closest('#mrs-download-pdf-bottom')) {
+      handleExportDownload(root, 'pdf', false);
+      return;
+    }
+
+    if (e.target.closest('#mrs-download-docx-bottom')) {
+      handleExportDownload(root, 'docx', false);
       return;
     }
 
     if (e.target.closest('#mrs-download-anyway-btn')) {
-      handleDocxDownload(root, true);
+      handleExportDownload(root, lastRequestedExportFormat, true);
       return;
     }
 
     if (e.target.closest('#mrs-print-btn')) {
-      window.print();
+      handlePrintPdf(root);
       return;
     }
 

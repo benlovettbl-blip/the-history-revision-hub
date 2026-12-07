@@ -1744,19 +1744,18 @@ function attachTrainerDelegatedEvents(mainEl) {
 
 function highlightDeepLinkedCard(questionNum) {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
-  const urlParams = new URLSearchParams(window.location.search || '');
-  const hasUrlEq = Boolean(urlParams.get('eq') || urlParams.get('q'));
+  const qNum = parseInt(questionNum, 10);
+  const cards = Array.from(document.querySelectorAll('.met-question-card'));
+  const target = cards[(!isNaN(qNum) && qNum >= 1 ? qNum : 1) - 1] || cards[0];
 
-  if (hasUrlEq && typeof window.runPendingQuestionDeepLink === 'function') {
-    window.runPendingQuestionDeepLink();
+  if (!target) {
+    const urlParams = new URLSearchParams(window.location.search || '');
+    const hasUrlEq = Boolean(urlParams.get('eq') || urlParams.get('q'));
+    if (hasUrlEq && typeof window.runPendingQuestionDeepLink === 'function') {
+      window.runPendingQuestionDeepLink();
+    }
     return;
   }
-
-  const qNum = parseInt(questionNum, 10);
-  if (isNaN(qNum) || qNum < 1) return;
-  const cards = Array.from(document.querySelectorAll('.met-question-card'));
-  const target = cards[qNum - 1] || cards[0];
-  if (!target) return;
 
   setTimeout(() => {
     target.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -1813,7 +1812,7 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
   const directory = await buildUnitExamDirectory(resolvedUnitId);
   trainerState.directory = directory;
 
-  // Resolve incoming lessonIndex / questionNum deep-link options
+  // Resolve incoming lessonIndex / ?lesson= / questionNum deep-link options
   const urlParams =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
   const urlEq = urlParams ? parseInt(urlParams.get('eq') || '', 10) : NaN;
@@ -1824,12 +1823,32 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
         ? urlEq
         : null;
 
-  if (
+  let resolvedLessonIndex =
     typeof options.lessonIndex === 'number' &&
     options.lessonIndex >= 0 &&
     options.lessonIndex < directory.lessons.length
-  ) {
-    trainerState.selectedLessonIndex = options.lessonIndex;
+      ? options.lessonIndex
+      : null;
+
+  if (resolvedLessonIndex === null && urlParams) {
+    const rawUrlLesson = (urlParams.get('lesson') || '').trim().toLowerCase();
+    if (rawUrlLesson) {
+      const matchedLesson = directory.lessons.find(
+        (l) => String(l.lessonId || '').toLowerCase() === rawUrlLesson,
+      );
+      if (matchedLesson) {
+        resolvedLessonIndex = matchedLesson.lessonIndex;
+      } else if (/^\d+$/.test(rawUrlLesson)) {
+        const num = parseInt(rawUrlLesson, 10);
+        if (num >= 0 && num < directory.lessons.length) {
+          resolvedLessonIndex = num;
+        }
+      }
+    }
+  }
+
+  if (resolvedLessonIndex !== null) {
+    trainerState.selectedLessonIndex = resolvedLessonIndex;
     if (targetQuestionNum) {
       trainerState.activeTariff = 'all';
       trainerState.searchQuery = '';
@@ -1861,6 +1880,23 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
   } else if (options.weakLessonSet === null) {
     trainerState.weakLessonSet = null;
     trainerState.weakFilterLabel = '';
+  }
+
+  // Auto-open Grade 9 WAGOLL panel on deep-linked targets (from Mock Review PDF or slot buttons)
+  const urlSlot = urlParams?.get('slot') || '';
+  if (targetQuestionNum !== null && typeof trainerState.selectedLessonIndex === 'number') {
+    const lessonQs = directory.lessons[trainerState.selectedLessonIndex]?.questions || [];
+    const targetQ = lessonQs[targetQuestionNum - 1] || lessonQs[0];
+    if (targetQ) {
+      getOrCreateCardState(targetQ).openPanel = 'wagoll';
+    }
+  } else if ((urlSlot || Array.isArray(options.familyFilter)) && Array.isArray(trainerState.familyFilter) && trainerState.familyFilter.length > 0) {
+    const firstSlotMatch = directory.allQuestions.find((q) =>
+      trainerState.familyFilter.includes(q.familyKey),
+    );
+    if (firstSlotMatch) {
+      getOrCreateCardState(firstSlotMatch).openPanel = 'wagoll';
+    }
   }
 
   renderFullTrainerDOM();

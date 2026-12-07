@@ -165,6 +165,48 @@ function loadSpecsAndIndices() {
   return { loadedSpecs, loadedMockIndices };
 }
 
+function normalizeStemForMatch(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[‘’'“”"]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function resolveQuestionIdSafely(q, paper, unitMockIndex) {
+  const slotGroupMap = {
+    p1_q1a: 'p1_q1', p1_q1b: 'p1_q1', p1_q2a: 'p1_q2a', p1_q2b: 'p1_q2b', p1_q3: 'p1_q3', p1_q4: 'p1_q4', p1_q56: 'p1_q56',
+    p2p_q1a: 'p2p_q1', p2p_q1b: 'p2p_q1', p2p_q2: 'p2p_q2', p2p_q3a: 'p2p_q3', p2p_q3b: 'p2p_q3',
+    p2b_q1a: 'p2b_q1', p2b_q1b: 'p2b_q1', p2b_q2: 'p2b_q2', p2b_q34: 'p2b_q34',
+    p3_q1: 'p3_q1', p3_q2: 'p3_q2', p3_q3a: 'p3_q3a', p3_q3b: 'p3_q3b', p3_q3c: 'p3_q3c', p3_q3d: 'p3_q3d',
+  };
+  const slotGroup = slotGroupMap[q.id];
+  const candidates = (slotGroup && unitMockIndex?.questionsBySlot?.[slotGroup]) || [];
+  const origStemNorm = normalizeStemForMatch(q.questionStem || '');
+  const ktId = q.keyTopicId && q.keyTopicId !== 'Not selected' && q.keyTopicId !== 'general' ? q.keyTopicId : '';
+
+  if (origStemNorm) {
+    const prefix = origStemNorm.slice(0, 48);
+    const stemMatch = candidates.find((c) => {
+      const cNorm = normalizeStemForMatch(c.stem || '');
+      return cNorm === origStemNorm || (prefix.length >= 20 && cNorm.startsWith(prefix)) || (cNorm.length >= 20 && origStemNorm.startsWith(cNorm.slice(0, 48)));
+    });
+    if (stemMatch) {
+      return { questionId: stemMatch.id, ktId: ktId || stemMatch.ktId || '', preservedStem: stemMatch.stem };
+    }
+    return { questionId: '', ktId, preservedStem: q.questionStem || '' };
+  }
+
+  if (q.questionId) {
+    const byId = candidates.find((c) => c.id === q.questionId);
+    if (byId && (!ktId || !byId.ktId || byId.ktId === ktId)) {
+      return { questionId: byId.id, ktId: ktId || byId.ktId || '', preservedStem: '' };
+    }
+  }
+
+  return { questionId: '', ktId, preservedStem: '' };
+}
+
 function reconstructStateFromJson(origJson, manualHowIRevised, loadedMockIndices, p2pPresetId, p3TopicsMap) {
   const pupil = origJson.pupil || {};
   const papers = Array.isArray(origJson.papers) ? origJson.papers : [];
@@ -181,17 +223,25 @@ function reconstructStateFromJson(origJson, manualHowIRevised, loadedMockIndices
     if (paper.code) {
       selectedOptions[slot] = paper.code;
     }
+    const opt = EDEXCEL_OPTIONS.find((o) => o.code === selectedOptions[slot]);
+    const unitMockIndex = opt?.unitId ? loadedMockIndices.get(opt.unitId) || null : null;
 
     for (const q of paper.questions || []) {
       const hasScore = Boolean(q.entered);
-      const ktId = q.keyTopicId && q.keyTopicId !== 'general' ? q.keyTopicId : '';
+      const resolved = resolveQuestionIdSafely(q, paper, unitMockIndex);
+      const existingClue = String(q.topicClue || '').trim();
+      const stemAsClue = !existingClue && !resolved.questionId && resolved.preservedStem ? resolved.preservedStem : '';
       responses[q.id] = {
         score: hasScore ? Number(q.score ?? 0) : null,
         spagScore: typeof q.spagScore === 'number' ? q.spagScore : null,
+        notAttempted: Boolean(q.notAttempted),
         choice: q.choice || '',
-        ktId,
-        questionId: q.questionId || '',
+        ktId: resolved.ktId,
+        questionId: resolved.questionId,
+        preservedStem: resolved.preservedStem,
+        topicClue: existingClue || stemAsClue,
         reasons: Array.isArray(q.selectedReasons) ? q.selectedReasons.map((r) => r.id).filter(Boolean) : [],
+        spagReasons: Array.isArray(q.spagReasons) ? [...q.spagReasons] : [],
         note: String(q.note || ''),
       };
     }

@@ -115,6 +115,24 @@ function extractMockReviewFromDocx(filePath) {
   return { file: path.basename(filePath), data: parsed };
 }
 
+function extractMockReviewFromPdf(filePath) {
+  const raw = fs.readFileSync(filePath).toString('latin1');
+  const m = raw.match(/HH_MOCK_REVIEW_B64:([A-Za-z0-9+/=]+):END_HH/);
+  if (!m) {
+    throw new Error('No HH_MOCK_REVIEW_B64 metadata found inside .pdf');
+  }
+  const jsonStr = Buffer.from(m[1], 'base64').toString('utf8');
+  const parsed = JSON.parse(jsonStr);
+  return { file: path.basename(filePath), data: parsed };
+}
+
+function extractMockReview(filePath) {
+  if (/\.pdf$/i.test(filePath)) {
+    return extractMockReviewFromPdf(filePath);
+  }
+  return extractMockReviewFromDocx(filePath);
+}
+
 function csvCell(val) {
   const s = String(val ?? '');
   if (/[",\r\n]/.test(s)) {
@@ -130,22 +148,32 @@ function median(nums) {
   return sorted.length % 2 === 0 ? (sorted[mid - 1] + sorted[mid]) / 2 : sorted[mid];
 }
 
-function collectDocxFiles(targetPath) {
+function collectReviewFiles(targetPath) {
   const stat = fs.statSync(targetPath);
   if (stat.isFile()) {
     return [targetPath];
   }
-  const files = fs
+  const byStem = new Map();
+  const entries = fs
     .readdirSync(targetPath)
-    .filter((f) => f.toLowerCase().endsWith('.docx') && !f.startsWith('~$'))
-    .map((f) => path.join(targetPath, f));
-  return files;
+    .filter((f) => /\.(pdf|docx)$/i.test(f) && !f.startsWith('~$'))
+    .sort();
+  for (const f of entries) {
+    const stem = f.replace(/\.(pdf|docx)$/i, '').toLowerCase();
+    const full = path.join(targetPath, f);
+    const isPdf = /\.pdf$/i.test(f);
+    // Prefer .pdf over .docx when both exist with the same basename
+    if (!byStem.has(stem) || isPdf) {
+      byStem.set(stem, full);
+    }
+  }
+  return [...byStem.values()];
 }
 
 function run() {
   const args = process.argv.slice(2);
   if (args.length === 0 || args.includes('--help') || args.includes('-h')) {
-    console.log('Usage: node scripts/parse_mock_reviews.cjs <folder-or-docx> [--out <output-dir>]');
+    console.log('Usage: node scripts/parse_mock_reviews.cjs <folder-or-file> [--out <output-dir>]');
     process.exit(0);
   }
 
@@ -163,25 +191,25 @@ function run() {
     process.exit(1);
   }
 
-  const docxFiles = collectDocxFiles(targetPath);
-  if (docxFiles.length === 0) {
-    console.error(`No .docx files found in: ${targetPath}`);
+  const reviewFiles = collectReviewFiles(targetPath);
+  if (reviewFiles.length === 0) {
+    console.error(`No .pdf or .docx files found in: ${targetPath}`);
     process.exit(1);
   }
 
   const pupils = [];
   const errors = [];
 
-  for (const fp of docxFiles) {
+  for (const fp of reviewFiles) {
     try {
-      pupils.push(extractMockReviewFromDocx(fp));
+      pupils.push(extractMockReview(fp));
     } catch (err) {
       errors.push({ file: path.basename(fp), error: err.message });
     }
   }
 
   if (pupils.length === 0) {
-    console.error('Could not extract mock review data from any .docx file:', errors);
+    console.error('Could not extract mock review data from any .pdf or .docx file:', errors);
     process.exit(1);
   }
 

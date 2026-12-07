@@ -127,6 +127,7 @@
     "acorn": "^8.18.0",
     "acorn-walk": "^8.3.5",
     "jsdom": "^29.1.1",
+    "pdf-lib": "^1.17.1",
     "pptxgenjs": "^4.0.1",
     "qrcode": "^1.5.4",
     "sharp": "^0.35.3"
@@ -136,7 +137,6 @@
     "docx": "^9.7.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.4.1",
-    "pdf-lib": "^1.17.1",
     "pdf-parse": "^1.1.1",
     "prettier": "^3.9.6",
     "puppeteer": "^25.9.0",
