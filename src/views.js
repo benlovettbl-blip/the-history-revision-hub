@@ -383,6 +383,8 @@ export function renderDashboard() {
       ${schoolBannerHtml}
       <div class="hh-dash-layout">
         <div class="hh-dash-main">
+          <h1 class="visually-hidden">The History Revision Hub — UK KS2, KS3 &amp; GCSE History Courses</h1>
+          <h2 class="visually-hidden">Browse History Courses by Key Stage and Exam Board</h2>
           ${!isLockedKs2Dash ? parts.utilityStripHtml : ''}
           ${unpinnedPassportPromptHtml}
           ${!isLockedKs2Dash ? parts.resumeStripHtml : ''}
@@ -395,6 +397,7 @@ export function renderDashboard() {
     const rawTitle = unit.title || unit.id;
     const rawImageUrl = unit.homepage_background || unit.cover_image || '';
     const imageUrl = rawImageUrl ? getAssetUrl(rawImageUrl, unit.id) : '';
+    const thumbUrl = imageUrl ? getAssetUrl(`/images/thumbs/${unit.id}.webp`, unit.id) : '';
 
     const displayTitle = getCanonicalUnitTitle(unit.id, rawTitle);
 
@@ -412,7 +415,7 @@ export function renderDashboard() {
       monarchy_religion_power: 'center 12%',
       first_british_empire: 'center 35%',
       eee: 'center 10%',
-      crime_punishment: 'center 25%',
+      crime_punishment: '24% 38%',
       edexcel_medicine: 'center 32%',
       cme_new: 'center 20%',
       great_war_part2: 'center 18%',
@@ -450,14 +453,14 @@ export function renderDashboard() {
             ? 'border-top: 3.5px solid #4f46e5;'
             : 'border-top: 3.5px solid #2563eb;';
     const cardBadgeBg = isOcrAncient
-      ? 'rgba(154, 52, 18, 0.92)'
+      ? 'rgba(154, 52, 18, 0.95)'
       : isAqaGcse
-        ? 'rgba(107, 33, 168, 0.92)'
+        ? 'rgba(107, 33, 168, 0.95)'
         : isGcse
-          ? 'rgba(180, 83, 9, 0.92)'
+          ? 'rgba(146, 64, 14, 0.95)'
           : isKs2
-            ? (meta.badgeBg || 'rgba(67, 56, 202, 0.92)')
-            : 'rgba(30, 58, 138, 0.92)';
+            ? (meta.badgeBg || 'rgba(67, 56, 202, 0.95)')
+            : 'rgba(30, 58, 138, 0.95)';
     const launchColor = isOcrAncient
       ? '#9a3412'
       : isAqaGcse
@@ -468,14 +471,14 @@ export function renderDashboard() {
             ? '#4f46e5'
             : '#2563eb';
 
-    const isAboveFoldCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 6;
-    const isLcpHeroCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 3;
+    const isAboveFoldCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 3;
+    const isLcpHeroCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 2;
     const imgLoadingAttr = isLcpHeroCard
       ? ' fetchpriority="high" decoding="async"'
       : isAboveFoldCard
         ? ' decoding="async"'
         : ' loading="lazy" decoding="async"';
-    const bgLoadingAttr = isAboveFoldCard ? ' decoding="async"' : ' loading="lazy" decoding="async"';
+    const bgLoadingAttr = ' loading="lazy" decoding="async"';
     const hasOverture = UNITS_WITH_OVERTURES.has(unit.id);
     const isSolemnOverture = hasOverture && SOLEMN_ATROCITY_UNITS.has(unit.id);
     const trailerBadgeHtml = hasOverture
@@ -486,8 +489,8 @@ export function renderDashboard() {
     const cardImgHtml = imageUrl
       ? `
         <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
-          <img src="${imageUrl}" alt="" aria-hidden="true"${bgLoadingAttr} style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
-          <img src="${imageUrl}" alt="${displayTitle}"${imgLoadingAttr} onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
+          <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${bgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
+          <img src="${thumbUrl}" width="320" height="180" alt="${displayTitle}"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
           ${trailerBadgeHtml}
         </div>
       `
@@ -654,18 +657,18 @@ export function renderDashboard() {
   // Key Stage 2 Section (Unified Compact Card Grid — Primary Enquiries)
   if (ks2Units.length > 0) {
     const ks2Meta = {
-      ks2_stone_to_iron_age: { stage: 'ks2', eraBadge: 'KS2 • Prehistory', badgeBg: 'rgba(146, 64, 14, 0.92)' },
-      ks2_romans: { stage: 'ks2', eraBadge: 'KS2 • Roman Britain', badgeBg: 'rgba(180, 83, 9, 0.92)' },
-      ks2_anglo_saxons_vikings: { stage: 'ks2', eraBadge: 'KS2 • Early Medieval', badgeBg: 'rgba(6, 95, 70, 0.92)' },
-      ks2_ww2: { stage: 'ks2', eraBadge: 'KS2 • Modern Study', badgeBg: 'rgba(67, 56, 202, 0.92)' },
-      ks2_ancient_egypt: { stage: 'ks2', eraBadge: 'KS2 • Ancient Egypt', badgeBg: 'rgba(161, 98, 7, 0.92)' },
-      ks2_ancient_greece: { stage: 'ks2', eraBadge: 'KS2 • Ancient Greece', badgeBg: 'rgba(3, 105, 161, 0.92)' },
-      ks2_early_islamic_baghdad: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(15, 118, 110, 0.92)' },
-      ks2_maya_civilisation: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(21, 128, 61, 0.92)' },
-      ks2_kingdom_of_benin: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(154, 52, 18, 0.92)' },
-      ks2_victorian_britain: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Study', badgeBg: 'rgba(55, 48, 163, 0.92)' },
-      ks2_crime_and_punishment: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Theme', badgeBg: 'rgba(29, 78, 216, 0.92)' },
-      ks2_local_history_detective: { stage: 'ks2', eraBadge: 'KS2 • Local History', badgeBg: 'rgba(13, 148, 136, 0.92)' },
+      ks2_stone_to_iron_age: { stage: 'ks2', eraBadge: 'KS2 • Prehistory', badgeBg: 'rgba(146, 64, 14, 0.95)' },
+      ks2_romans: { stage: 'ks2', eraBadge: 'KS2 • Roman Britain', badgeBg: 'rgba(146, 64, 14, 0.95)' },
+      ks2_anglo_saxons_vikings: { stage: 'ks2', eraBadge: 'KS2 • Early Medieval', badgeBg: 'rgba(6, 95, 70, 0.95)' },
+      ks2_ww2: { stage: 'ks2', eraBadge: 'KS2 • Modern Study', badgeBg: 'rgba(67, 56, 202, 0.95)' },
+      ks2_ancient_egypt: { stage: 'ks2', eraBadge: 'KS2 • Ancient Egypt', badgeBg: 'rgba(133, 77, 14, 0.95)' },
+      ks2_ancient_greece: { stage: 'ks2', eraBadge: 'KS2 • Ancient Greece', badgeBg: 'rgba(3, 105, 161, 0.95)' },
+      ks2_early_islamic_baghdad: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(15, 118, 110, 0.95)' },
+      ks2_maya_civilisation: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(22, 101, 52, 0.95)' },
+      ks2_kingdom_of_benin: { stage: 'ks2', eraBadge: 'KS2 • World c. AD 900', badgeBg: 'rgba(154, 52, 18, 0.95)' },
+      ks2_victorian_britain: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Study', badgeBg: 'rgba(55, 48, 163, 0.95)' },
+      ks2_crime_and_punishment: { stage: 'ks2', eraBadge: 'KS2 • Post-1066 Theme', badgeBg: 'rgba(29, 78, 216, 0.95)' },
+      ks2_local_history_detective: { stage: 'ks2', eraBadge: 'KS2 • Local History', badgeBg: 'rgba(17, 94, 89, 0.95)' },
     };
 
     html += `
@@ -860,13 +863,18 @@ export function renderDashboard() {
   }
 
   let lastGalleryKs2State = null;
+  let galleryHydrated = false;
+  let pendingGalleryKs2Flag = initialKs2Calm;
+
   const hydrateGallerySpotlight = (ks2OnlyFlag) => {
     const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
     if (!gallerySpotRoot) return;
+    pendingGalleryKs2Flag = Boolean(ks2OnlyFlag);
     if (lastGalleryKs2State === Boolean(ks2OnlyFlag) && gallerySpotRoot.childElementCount > 0) {
       return;
     }
     lastGalleryKs2State = Boolean(ks2OnlyFlag);
+    galleryHydrated = true;
     import('./masterpiece_studio.js').then(
       ({ getHomepageGallerySpotlightHtml, attachHomepageGallerySpotlightEvents }) => {
         if (!document.body.contains(gallerySpotRoot)) return;
@@ -875,12 +883,34 @@ export function renderDashboard() {
       },
     );
   };
-  hydrateGallerySpotlight(initialKs2Calm);
+
+  const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
+  if (gallerySpotRoot) {
+    if (typeof IntersectionObserver === 'function') {
+      const obs = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            obs.disconnect();
+            hydrateGallerySpotlight(pendingGalleryKs2Flag);
+          }
+        },
+        { rootMargin: '250px' },
+      );
+      obs.observe(gallerySpotRoot);
+    } else {
+      hydrateGallerySpotlight(initialKs2Calm);
+    }
+  }
 
   // Attach Two-Tier Stage Filter interactivity + KS2 Safeguarding
   attachDashboardStageFilter(container, {
     isKs2OnlyPinned: parts.isKs2OnlyPinned,
-    onKs2ModeChange: hydrateGallerySpotlight,
+    onKs2ModeChange: (ks2OnlyFlag) => {
+      pendingGalleryKs2Flag = Boolean(ks2OnlyFlag);
+      if (galleryHydrated) {
+        hydrateGallerySpotlight(pendingGalleryKs2Flag);
+      }
+    },
   });
 }
 
@@ -3851,7 +3881,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 10px; flex-wrap: wrap; gap: 10px;">
           <div>
             <div style="font-size: 0.72rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #334155;">
-              THE HISTORY REVISION HUB &bull; ${specTitle}
+              THE HISTORY REVISION HUB &bull; INDEPENDENT PRACTICE FOR ${specTitle}
             </div>
             <h2 style="margin: 2px 0 0 0; font-size: 1.45rem; font-weight: 900; line-height: 1.2; font-family: 'Outfit', sans-serif; color: #000000;">
               Mastery &amp; Mock Examination Papers
@@ -3867,7 +3897,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           </div>
         </div>
         <p style="margin: 0; font-size: 0.84rem; color: #334155; max-width: 900px; line-height: 1.45;">
-          Original Hub exam-style practice papers featuring full source booklets, question papers, and teacher mark schemes calibrated for timed classroom mock conditions and A4 printing.
+          Original Hub exam-style practice papers featuring full source booklets, question papers, and teacher mark schemes calibrated for timed classroom mock conditions and A4 printing. Independent educational publisher — not affiliated with or endorsed by Pearson Education Ltd, AQA, or OCR.
         </p>
       </div>
 
@@ -3882,7 +3912,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
         ${
           ['edexcel_medicine', 'eee', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)
             ? `<button id="tab-btn-trend-radar" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
-          <i class="fa-solid fa-chart-line"></i> Topic Trend Matrix &amp; Overdue Radar (2018–2025)
+          <i class="fa-solid fa-chart-line"></i> Topic Frequency Heatmap &amp; Overdue Radar
         </button>`
             : ''
         }
@@ -3956,7 +3986,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           </div>
           <div>
             <div style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: #000000; letter-spacing: 1px;">Print Format</div>
-            <div style="font-size: 1.1rem; font-weight: 900; color: #000000; margin-top: 2px;">A4 Exam Replicas</div>
+            <div style="font-size: 1.1rem; font-weight: 900; color: #000000; margin-top: 2px;">A4 Exam-Style Practice</div>
           </div>
           <div>
             <div style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: #000000; letter-spacing: 1px;">Marking Support</div>
@@ -3989,7 +4019,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'migrants_britain' ||
       unitId === 'warfare_british_society' ||
       String(unitId || '').startsWith('aqa_') ||
-      (unitId === 'edexcel_medicine' && mock.id !== 'mock_2025_clone'),
+      unitId === 'edexcel_medicine',
     );
     const msFileName =
       mock.mark_scheme_url || `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`;
@@ -4033,7 +4063,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
             isRadarMock
               ? `
             <div style="font-size: 0.78rem; color: #000000; background: #f9fafb; border: 1.5px solid #000000; border-radius: 3px; padding: 8px 10px; margin-bottom: 12px; line-height: 1.45; font-style: italic;">
-              <strong>Topic Forecast:</strong> Target questions calibrated against unexamined syllabus criteria across 2018–2025.
+              <strong>Topic Forecast:</strong> Original Hub practice paper targeting high-priority syllabus topics based on historical topic coverage.
             </div>
           `
               : ''

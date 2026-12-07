@@ -146,14 +146,17 @@ if (typeof window !== 'undefined') {
       const ptsSuffix = seasonPts > 0 ? 'pts' : chessPts > 0 ? 'Chess XP' : 'XP';
 
       btn.classList.add('is-logged-in');
+      btn.removeAttribute('aria-label');
       btn.title = `Logged in as ${passport.callsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
       textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(passport.callsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}`;
     } else {
       btn.classList.remove('is-logged-in');
       if (gami.xp > 0 || gami.streak > 0) {
+        btn.removeAttribute('aria-label');
         btn.title = `Local progress: ${gami.xp} XP${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to Log In or Claim Handle for School Rankings`;
         textEl.innerHTML = `<span class="hh-hp-pts">${gami.xp.toLocaleString()}<span class="hh-hp-unit"> XP</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}<span class="hh-hp-callsign"> &middot; Log In</span>`;
       } else {
+        btn.setAttribute('aria-label', 'Log In — School Rankings and Pupil Handle');
         btn.title = 'Log in with your Historical Callsign & 4-digit PIN, or claim a new handle for School Rankings';
         textEl.innerHTML = `Log In<span class="hh-hp-callsign"> / Rankings</span>`;
       }
@@ -1358,9 +1361,16 @@ const bootHistoryHubApp = async () => {
       headerSearchEl.addEventListener('focus', warmSearchOnce, { passive: true });
     }
 
-    // Hydrate secondary popovers & atlas hotkeys right after first paint,
-    // yielding to the main thread between chunks so pupil taps stay under the 50ms INP budget.
-    setTimeout(async () => {
+    // Defer secondary hydrators & idle chunk warmups until first user interaction on cold homepage boot
+    // so mobile LCP / TTI never contend with offscreen atlases or lesson modules.
+    let deferredHydrationStarted = false;
+    const runDeferredHydration = async () => {
+      if (deferredHydrationStarted) return;
+      deferredHydrationStarted = true;
+      window.removeEventListener('pointerdown', runDeferredHydration);
+      window.removeEventListener('keydown', runDeferredHydration);
+      window.removeEventListener('scroll', runDeferredHydration);
+
       const secondaryHydrators = [
         () => import('./engine/narrative_annotator.js').then((m) => m.initDossierPopover?.()),
         () =>
@@ -1371,8 +1381,6 @@ const bootHistoryHubApp = async () => {
         () => import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.()),
         () => import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.()),
         () => import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.()),
-        () => import('./live_war_room.js').then((m) => m.registerLiveWarRoomGlobals?.()),
-        () => import('./live_thinking_lab.js').then((m) => m.registerLiveThinkingLabGlobals?.()),
         () => import('./ocr_prescribed_sources_vault.js'),
       ];
       let deadline = performance.now() + 50;
@@ -1385,35 +1393,48 @@ const bootHistoryHubApp = async () => {
           deadline = performance.now() + 50;
         }
       }
-    }, 150);
 
-    // Schedule lightweight UI tool chunks after page settles (never auto-downloads 20.7 MB database.json)
-    const runIdleWarmup = async () => {
-      const idleChunks = [
-        () => import('./engine/lesson_renderer.js'),
-        () => import('./infographic_viewer.js'),
-        () => import('./digital_textbook_reader.js'),
-        () => import('./engine/ks2_guidance.js'),
-        () => import('./langemarck_myth.js'),
-      ];
-      let deadline = performance.now() + 50;
-      for (const loadChunk of idleChunks) {
-        try {
-          await loadChunk();
-        } catch (_) {}
-        if (performance.now() >= deadline) {
-          await yieldToMain();
-          deadline = performance.now() + 50;
-        }
+      if (typeof navigator !== 'undefined' && navigator.connection && navigator.connection.saveData) {
+        return;
       }
-    };
-    setTimeout(() => {
+      const runIdleWarmup = async () => {
+        const idleChunks = [
+          () => import('./engine/lesson_renderer.js'),
+          () => import('./infographic_viewer.js'),
+          () => import('./digital_textbook_reader.js'),
+          () => import('./engine/ks2_guidance.js'),
+          () => import('./langemarck_myth.js'),
+        ];
+        let idleDeadline = performance.now() + 50;
+        for (const loadChunk of idleChunks) {
+          try {
+            await loadChunk();
+          } catch (_) {}
+          if (performance.now() >= idleDeadline) {
+            await yieldToMain();
+            idleDeadline = performance.now() + 50;
+          }
+        }
+      };
       if (typeof window.requestIdleCallback === 'function') {
         window.requestIdleCallback(runIdleWarmup, { timeout: 3000 });
       } else {
-        runIdleWarmup();
+        setTimeout(runIdleWarmup, 400);
       }
-    }, 1800);
+    };
+
+    const isDirectUnitOrSubView =
+      Boolean(new URLSearchParams(window.location.search || '').get('unit')) ||
+      (window.location.pathname || '/').replace(/\/+$/, '') !== '' ||
+      (window.currentView && window.currentView !== 'dashboard');
+
+    if (isDirectUnitOrSubView) {
+      setTimeout(runDeferredHydration, 150);
+    } else {
+      window.addEventListener('pointerdown', runDeferredHydration, { once: true, passive: true });
+      window.addEventListener('keydown', runDeferredHydration, { once: true, passive: true });
+      window.addEventListener('scroll', runDeferredHydration, { once: true, passive: true });
+    }
   });
 };
 

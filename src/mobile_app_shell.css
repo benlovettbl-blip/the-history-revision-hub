@@ -351,7 +351,15 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .ks3-tlab-pdf-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-laptop-toggle-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-laptop-mode,
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-laptop-mode-toggle {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-laptop-mode-toggle,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-thinking-lab-launcher,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-warroom-launcher,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-launch-tlab-host,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-tlab-banner,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-warroom-lesson-card,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) [onclick*='openLiveThinkingLabPupil'],
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) [onclick*='openLiveWarRoomJoin'] {
     display: none !important;
   }
 
@@ -366,7 +374,7 @@
   #btn-display-access {
     min-width: 34px !important;
     width: 34px !important;
-    height: 34px !important;
+    height: 38px !important;
     padding: 0 !important;
     justify-content: center !important;
     position: relative;
@@ -374,9 +382,10 @@
   #btn-copy-class-link {
     min-width: 34px !important;
     width: 34px !important;
-    height: 34px !important;
+    height: 38px !important;
     padding: 0 !important;
     justify-content: center !important;
+    position: relative;
   }
   #btn-display-access .hh-da-desktop-icon,
   #btn-display-access .hh-da-desktop-lbl,
@@ -417,10 +426,11 @@
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
+    position: relative;
     min-width: 32px !important;
     width: 32px !important;
-    min-height: 34px !important;
-    height: 34px !important;
+    min-height: 38px !important;
+    height: 38px !important;
     padding: 0 !important;
     border-radius: 9px !important;
     font-size: 0.9rem !important;
@@ -428,7 +438,7 @@
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-back-btn {
-    min-height: 34px !important;
+    min-height: 38px !important;
     padding: 5px 8px !important;
     border-radius: 9px !important;
     font-size: 0.76rem !important;
@@ -439,10 +449,11 @@
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar {
+    position: relative;
     min-width: 32px !important;
     width: 32px !important;
-    min-height: 34px !important;
-    height: 34px !important;
+    min-height: 38px !important;
+    height: 38px !important;
     padding: 0 !important;
     justify-content: center !important;
     border-radius: 9px !important;
@@ -462,29 +473,30 @@
     flex-shrink: 0 !important;
   }
 
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code {
-    min-width: 32px !important;
-    width: 32px !important;
-    min-height: 34px !important;
-    height: 34px !important;
-    padding: 0 !important;
-    justify-content: center !important;
-    overflow: hidden !important;
-  }
-
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code .btn-text,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-tool-btn:not(.hh-da-row-btn) .btn-text {
     display: none !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill {
     display: inline-flex !important;
-    min-height: 34px !important;
-    height: 34px !important;
+    position: relative;
+    min-height: 38px !important;
+    height: 38px !important;
     padding: 4px 7px !important;
     font-size: 0.7rem !important;
     gap: 3px !important;
     max-width: 102px !important;
+  }
+
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #sidebar-toggle-btn::after,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-mobile-dark-toggle::after,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar::after,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-display-access::after,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-copy-class-link::after,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill::after {
+    content: '';
+    position: absolute;
+    inset: -3px -3px;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill .hh-hp-callsign,
@@ -1889,7 +1901,22 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   padding: 1px 6px;
   border-radius: 999px;
   background: #f1f5f9;
-  color: #64748b;
+  color: #475569;
+}
+
+/* Reserve viewport height before dashboard hydration so footer never enters initial viewport (CLS = 0) */
+#main-content {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Defer offscreen layout & paint for below-the-fold curriculum blocks (never #block-gcse) */
+#block-aqa-gcse,
+#block-ocr-ancient,
+#block-ks3,
+#block-ks2 {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 1100px;
 }
 
 .hh-filter-tab[aria-selected='true'] .hh-tab-cnt {
@@ -2237,8 +2264,8 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   top: 7px;
   right: 7px;
   z-index: 12;
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
   border-radius: 999px;
   background: rgba(15, 23, 42, 0.65);
   color: rgba(255, 255, 255, 0.9);
@@ -2314,8 +2341,15 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
     font-size: 0.71rem;
   }
   .hh-util-btn {
-    padding: 4px 8px;
-    font-size: 0.71rem;
+    position: relative;
+    min-height: 36px;
+    padding: 6px 10px;
+    font-size: 0.72rem;
+  }
+  .hh-util-btn::before {
+    content: '';
+    position: absolute;
+    inset: -4px 0;
   }
   .hh-filter-tier1 {
     display: grid;
@@ -2357,11 +2391,11 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-mobile-dark-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-display-access,
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code {
-    min-width: 31px !important;
-    width: 31px !important;
-    min-height: 33px !important;
-    height: 33px !important;
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-copy-class-link {
+    min-width: 32px !important;
+    width: 32px !important;
+    min-height: 38px !important;
+    height: 38px !important;
   }
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-header-pupil-pill {
     padding: 4px 8px !important;

@@ -1306,7 +1306,7 @@ export default defineConfig({
             },
             {
               name: 'core-boot-utils',
-              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events))\.js/,
+              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
               priority: 98,
             },
             {
@@ -1316,7 +1316,7 @@ export default defineConfig({
             },
             {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:unit_resources_catalog|seo_routes|iconic_lesson_visuals)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils|hero_launchpad)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
+              test: /(?:src[\\/]data[\\/](?:unit_resources_catalog|seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {
@@ -1456,7 +1456,7 @@ export default defineConfig({
             },
             {
               name: 'ui-modals-tools',
-              test: /src[\\/](engine[\\/](modals|share_utils)|keyword_search|diagnostic_benchmark)\.js/,
+              test: /src[\\/](engine[\\/](modals|share_utils)|keyword_search|diagnostic_benchmark|school_controls_modal)\.js/,
               priority: 20,
             },
           ],
