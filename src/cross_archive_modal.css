@@ -427,11 +427,61 @@ dialog.hh-xarch-dialog::backdrop {
   border-radius: 999px;
 }
 
+.hh-xarch-provenance-strip,
 .hh-xarch-meta-badges {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
+}
+
+.hh-xarch-prov-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.hh-xarch-prov-pill.is-date {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+.hh-xarch-prov-pill.is-medium {
+  background: #f8fafc;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+.hh-xarch-prov-pill.is-pulse-clue,
+.hh-xarch-voice-pill.is-pulse-clue {
+  box-shadow: 0 0 0 2px #c2410c, 0 0 10px rgba(194, 65, 12, 0.32);
+  animation: hhXarchCluePulse 1.35s ease-in-out 2;
+}
+
+@keyframes hhXarchCluePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.hh-xarch-match-date-pill {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
 }
 
 .hh-xarch-ks-pill {
@@ -682,24 +732,235 @@ dialog.hh-xarch-dialog::backdrop {
   padding: 12px 14px;
   border-radius: 10px;
   background: #f0f9ff;
-  border: 1px solid #bae6fd;
+  border: 1.5px solid #bae6fd;
   color: #0c4a6e;
 }
 
+.hh-xarch-feedback-box.is-strongest {
+  background: #f0fdfa;
+  border-color: #5eead4;
+  color: #115e59;
+}
+
+.hh-xarch-feedback-box.is-defensible {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #92400e;
+}
+
+.hh-xarch-feedback-box.is-check {
+  background: #fff7ed;
+  border-color: #fdba74;
+  color: #9a3412;
+}
+
+.hh-xarch-feedback-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
 .hh-xarch-feedback-head {
-  font-size: 0.84rem;
+  font-size: 0.85rem;
   font-weight: 800;
-  margin-bottom: 5px;
   display: flex;
   align-items: center;
   gap: 6px;
 }
 
+.hh-xarch-change-claim-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  background: rgba(255, 255, 255, 0.85);
+  color: #334155;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hh-xarch-change-claim-btn:hover {
+  background: #ffffff;
+  color: #0f172a;
+}
+
 .hh-xarch-feedback-box p {
   margin: 0 0 8px;
   font-size: 0.83rem;
-  line-height: 1.5;
+  line-height: 1.52;
   color: #1e293b;
+}
+
+.hh-xarch-feedback-box p:last-child {
+  margin-bottom: 0;
+}
+
+.hh-xarch-trap-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.hh-xarch-iwb-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hh-xarch-iwb-toggle.is-active {
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.hh-xarch-iwb-hold-card {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #eff6ff;
+  border: 1.5px solid #93c5fd;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hh-xarch-iwb-hold-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.hh-xarch-iwb-hold-info strong {
+  display: block;
+  margin: 4px 0 2px;
+  font-size: 0.88rem;
+  color: #0f172a;
+}
+
+.hh-xarch-iwb-hold-info p {
+  margin: 0;
+  font-size: 0.79rem;
+  color: #334155;
+  line-height: 1.42;
+}
+
+.hh-xarch-step-badge {
+  display: inline-block;
+  font-size: 0.67rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.hh-xarch-step-badge.is-tap2 {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+/* Tap 2 Drawer ("Spot the Catch") */
+.hh-xarch-tap2-drawer {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+}
+
+.hh-xarch-tap2-head p {
+  margin: 5px 0 9px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hh-xarch-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hh-xarch-catch-chip {
+  appearance: none;
+  padding: 7px 11px;
+  border-radius: 999px;
+  border: 1.5px solid #94a3b8;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.hh-xarch-catch-chip:hover {
+  border-color: #0369a1;
+  background: #f0f9ff;
+}
+
+.hh-xarch-catch-chip.is-chip-best {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.hh-xarch-catch-chip.is-chip-defensible {
+  background: #d97706;
+  border-color: #d97706;
+  color: #ffffff;
+}
+
+.hh-xarch-catch-chip.is-chip-distractor {
+  background: #c2410c;
+  border-color: #c2410c;
+  color: #ffffff;
+}
+
+.hh-xarch-tap2-result {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-xarch-tap2-msg {
+  padding: 9px 11px;
+  border-radius: 8px;
+  font-size: 0.81rem;
+  line-height: 1.48;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+.hh-xarch-tap2-result.is-distractor .hh-xarch-tap2-msg {
+  background: #fff7ed;
+  border-color: #fdba74;
+  color: #9a3412;
+}
+
+.hh-xarch-strategy-tag {
+  color: #0f172a;
 }
 
 .hh-xarch-discuss-box {
@@ -1048,6 +1309,10 @@ dialog.hh-xarch-zoom-dialog::backdrop {
     width: 100%;
     justify-content: space-between;
     margin-left: 0;
+  }
+
+  .hh-xarch-iwb-toggle {
+    display: none;
   }
 
   .hh-xarch-mobile-tabs {

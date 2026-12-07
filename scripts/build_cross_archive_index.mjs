@@ -29,6 +29,7 @@ const OUT_PATH = path.join(PUBLIC_DIR, 'data', 'cross_archive_index.json');
 
 const DRY_RUN = process.argv.includes('--dry-run');
 const IF_KEY = process.argv.includes('--if-key');
+const REUSE_CACHE = process.argv.includes('--reuse-cache');
 const EMBED_MODEL = 'gemini-embedding-2';
 const EMBED_DIMS = 768;
 const CONCURRENCY = 6;
@@ -187,10 +188,10 @@ function classifyVoice(source, unitId) {
     return 'government_law';
   }
 
-  // 6. Official & Elite (monarchs, ministers, generals, doctors, bishops, speeches, portraits, inquiries)
+  // 6. Official & Elite (monarchs, ministers, generals, doctors, bishops, speeches, portraits, paintings, inquiries)
   if (
     type === 'portrait' ||
-    /\b(queen|king|emperor|tsar|kaiser|president|prime minister|chancellor|minister|secretary|ambassador|governor|duke|earl|lord|sir |bishop|pope|archbishop|general|admiral|commander|officer|surgeon|physician|doctor|dr\.|professor|royal society|royal college|parliament|house of commons|house of lords|reichstag|knesset|speech|address|dispatch|memorand|minute|report|inquiry|committee|portrait|coronation|cabinet|summit|conference|cecil|walsingham|hitler|goebbels|himmler|stalin|truman|churchill|kennedy|gorbachev|nasser|sadat|rabin|arafat|meir|sharon|kissinger|chadwick|jenner|lister|pasteur|koch|fleming|florey|harvey|vesalius|sydenham|galen|hippocrates|bevan|beveridge|nightingale)\b/i.test(
+    /\b(queen|king|emperor|tsar|kaiser|president|prime minister|chancellor|minister|secretary|ambassador|governor|duke|earl|lord|sir |bishop|pope|archbishop|general|admiral|commander|officer|surgeon|physician|doctor|dr\.|professor|royal society|royal college|parliament|house of commons|house of lords|reichstag|knesset|speech|address|dispatch|memorand|minute|report|inquiry|committee|portrait|painting|watercolour|watercolor|engraving|woodcut|coronation|cabinet|summit|conference|cecil|walsingham|hitler|goebbels|himmler|stalin|truman|churchill|kennedy|gorbachev|nasser|sadat|rabin|arafat|meir|sharon|kissinger|chadwick|jenner|lister|pasteur|koch|fleming|florey|harvey|vesalius|sydenham|galen|hippocrates|bevan|beveridge|nightingale|catlin|john white)\b/i.test(
       fullText,
     )
   ) {
@@ -203,33 +204,265 @@ function classifyVoice(source, unitId) {
 }
 
 // ---------------------------------------------------------------------------
-// 2. Plain-English Theme Tagger (for Research Lab browsing)
+// 2. Plain-English Theme Tagger, Medium Classifier & Chronological Extractor
 // ---------------------------------------------------------------------------
+const UNIT_TIMESCALE_META = {
+  american_west: { study_type: 'period', start: 1835, end: 1895, span: 60 },
+  anglo_saxon_norman: { study_type: 'depth', start: 1060, end: 1088, span: 28 },
+  aqa_america_opportunity: { study_type: 'period', start: 1920, end: 1973, span: 53 },
+  aqa_cold_war: { study_type: 'depth', start: 1945, end: 1972, span: 27 },
+  aqa_conflict_interwar: { study_type: 'depth', start: 1918, end: 1939, span: 21 },
+  aqa_elizabethan_england: { study_type: 'depth', start: 1568, end: 1603, span: 35 },
+  aqa_germany: { study_type: 'period', start: 1890, end: 1945, span: 55 },
+  aqa_health_people: { study_type: 'thematic', start: 1000, end: 2025, span: 1025 },
+  aqa_norman_england: { study_type: 'depth', start: 1066, end: 1100, span: 34 },
+  australia: { study_type: 'ks3_enquiry', start: 1770, end: 1901, span: 131 },
+  cme_new: { study_type: 'period', start: 1945, end: 1995, span: 50 },
+  cold_war: { study_type: 'ks3_enquiry', start: 1945, end: 1991, span: 46 },
+  crime_punishment: { study_type: 'thematic', start: 1000, end: 2025, span: 1025 },
+  edexcel_medicine: { study_type: 'thematic', start: 1250, end: 2025, span: 775 },
+  eee: { study_type: 'depth', start: 1558, end: 1588, span: 30 },
+  first_british_empire: { study_type: 'ks3_enquiry', start: 1600, end: 1838, span: 238 },
+  gcse_cold_war: { study_type: 'period', start: 1941, end: 1991, span: 50 },
+  great_war: { study_type: 'ks3_enquiry', start: 1871, end: 1914, span: 43 },
+  great_war_part2: { study_type: 'ks3_enquiry', start: 1914, end: 1919, span: 5 },
+  henry_viii_ministers: { study_type: 'depth', start: 1509, end: 1540, span: 31 },
+  industrialisation_and_empire: { study_type: 'ks3_enquiry', start: 1750, end: 1872, span: 122 },
+  medieval_england: { study_type: 'ks3_enquiry', start: 1066, end: 1485, span: 419 },
+  migrants_britain: { study_type: 'thematic', start: 800, end: 2025, span: 1225 },
+  monarchy_religion_power: { study_type: 'ks3_enquiry', start: 1517, end: 1689, span: 172 },
+  ocr_alexander: { study_type: 'depth', start: -356, end: -323, span: 33 },
+  ocr_cleopatra: { study_type: 'depth', start: -69, end: -30, span: 39 },
+  ocr_foundations_of_rome: { study_type: 'thematic', start: -753, end: -440, span: 313 },
+  ocr_persian_empire: { study_type: 'period', start: -559, end: -465, span: 94 },
+  post_war_britain: { study_type: 'ks3_enquiry', start: 1900, end: 2025, span: 125 },
+  richard_and_john: { study_type: 'depth', start: 1189, end: 1216, span: 27 },
+  russia_soviet_union: { study_type: 'depth', start: 1917, end: 1941, span: 24 },
+  second_british_empire: { study_type: 'ks3_enquiry', start: 1783, end: 1914, span: 131 },
+  the_shoah: { study_type: 'ks3_enquiry', start: 1933, end: 1945, span: 12 },
+  usa: { study_type: 'depth', start: 1954, end: 1975, span: 21 },
+  warfare_british_society: { study_type: 'thematic', start: 1250, end: 2025, span: 775 },
+  water_and_sanitation: { study_type: 'thematic', start: 100, end: 2025, span: 1925 },
+  weimar_nazi_germany: { study_type: 'depth', start: 1918, end: 1939, span: 21 },
+};
+
+function cleanUnitArchiveTitle(raw) {
+  return String(raw || '')
+    .replace(/^(?:OCR\s+Paper\s+\d+|Paper\s+\d+|KS3|GCSE|AQA|Edexcel)\s*:\s*/i, '')
+    .trim();
+}
+
+function getEraBucket(yr) {
+  if (typeof yr !== 'number' || Number.isNaN(yr)) return 'Historical Era';
+  if (yr < 500) return 'Ancient World';
+  if (yr <= 1485) return 'Medieval';
+  if (yr <= 1749) return 'Early Modern';
+  if (yr <= 1913) return 'Industrial & Imperial';
+  if (yr <= 1991) return '20th Century';
+  return 'Contemporary';
+}
+
+function formatYearDisplay(yr, approx = false) {
+  if (typeof yr !== 'number' || Number.isNaN(yr)) return '';
+  const prefix = approx ? 'c. ' : '';
+  if (yr < 0) return `${prefix}${Math.abs(yr)} BCE`;
+  return `${prefix}${yr}`;
+}
+
+function parseYearFromText(text, unitMeta) {
+  if (!text) return null;
+  const s = String(text);
+  const isAncientUnit = unitMeta && unitMeta.end < 0;
+
+  // 1. Explicit BCE / BC date
+  const bceMatch = s.match(/\b(c\.?\s*)?(\d{1,4})\s*(?:BCE|BC)\b/i);
+  if (bceMatch) {
+    const val = parseInt(bceMatch[2], 10);
+    if (val >= 1 && val <= 4000) {
+      return { yr: -val, yd: formatYearDisplay(-val, Boolean(bceMatch[1])) };
+    }
+  }
+
+  // 2. Explicit CE / AD date
+  const ceMatch = s.match(/\b(c\.?\s*)?(?:AD\s*)?(\d{2,4})\s*(?:CE|AD)\b/i);
+  if (ceMatch) {
+    const val = parseInt(ceMatch[2], 10);
+    if (val >= 1 && val <= 2026) {
+      return { yr: val, yd: formatYearDisplay(val, Boolean(ceMatch[1])) };
+    }
+  }
+
+  // 3. Decade expression like 1880s or 1560s
+  const decadeMatch = s.match(/\b(1\d{2}0|20[0-2]0)s\b/);
+  if (decadeMatch && !isAncientUnit) {
+    const base = parseInt(decadeMatch[1], 10);
+    return { yr: base + 5, yd: `${base}s` };
+  }
+
+  // 4. Four-digit or 3-digit year (e.g. 1585, c.1581, 878, 1066)
+  const candidates = [];
+  const yrRe = /\b(c\.?\s*)?(1\d{3}|20[0-2]\d|[5-9]\d{2})\b/g;
+  let m;
+  while ((m = yrRe.exec(s)) !== null) {
+    const val = parseInt(m[2], 10);
+    if (isAncientUnit) continue;
+    if (val >= 500 && val <= 2026) {
+      let penalty = 0;
+      if (unitMeta) {
+        if (val < unitMeta.start - 40 || val > unitMeta.end + 40) penalty += 1000;
+        if (val >= 1995 && unitMeta.end < 1990) penalty += 5000;
+      }
+      candidates.push({ yr: val, approx: Boolean(m[1]), penalty, idx: m.index });
+    }
+  }
+  if (candidates.length > 0) {
+    candidates.sort((a, b) => a.penalty - b.penalty || a.idx - b.idx);
+    const best = candidates[0];
+    if (best.penalty < 5000) {
+      return { yr: best.yr, yd: formatYearDisplay(best.yr, best.approx) };
+    }
+  }
+
+  // 5. Century hint (e.g. "16th century")
+  const centMatch = s.match(/\b(\d{1,2})(st|nd|rd|th)[\s-]century\b/i);
+  if (centMatch && !isAncientUnit) {
+    const c = parseInt(centMatch[1], 10);
+    if (c >= 6 && c <= 21) {
+      const yr = (c - 1) * 100 + 50;
+      return { yr, yd: `${c}${centMatch[2].toLowerCase()} c.` };
+    }
+  }
+
+  return null;
+}
+
+function extractYearAndDisplay(source, lessonTitle, unitMeta) {
+  const title = stripHtml(source.title || '');
+  const dateField = stripHtml(source.date || '');
+  const caption = stripHtml(source.caption || '');
+  const provenance = stripHtml(source.provenance || source.attribution || source.citation || '');
+  const extract = stripHtml(source.text || source.content || source.extract || '').slice(0, 360);
+
+  const found =
+    parseYearFromText(`${dateField} ${title}`, unitMeta) ||
+    parseYearFromText(`${caption} ${provenance}`, unitMeta) ||
+    parseYearFromText(lessonTitle, unitMeta) ||
+    parseYearFromText(extract, unitMeta);
+
+  if (found) {
+    return { yr: found.yr, yd: found.yd, era: getEraBucket(found.yr) };
+  }
+  if (unitMeta) {
+    const mid = Math.round((unitMeta.start + unitMeta.end) / 2);
+    return { yr: mid, yd: formatYearDisplay(mid, true), era: getEraBucket(mid) };
+  }
+  return { yr: null, yd: '', era: 'Historical Era' };
+}
+
+function classifyMedium(source, vc) {
+  const title = stripHtml(source.title || '');
+  const caption = stripHtml(source.caption || '');
+  const provenance = stripHtml(source.provenance || source.attribution || source.citation || '');
+  const type = String(source.type || '').toLowerCase();
+  const img = String(source.image || source.src || '').toLowerCase();
+  const header = `${title} ${caption} ${provenance} ${type}`.toLowerCase();
+
+  if (/\b(diary|journal|memoir|recollection|autobiography)\b/.test(header)) {
+    return { med: 'Diary / Memoir', mc: 'personal_private' };
+  }
+  if (/\b(letter|correspondence|writes to|postcard)\b/.test(header)) {
+    return { med: 'Letter', mc: 'personal_private' };
+  }
+  if (/\b(petition|grievance|appeal from|complaint on)\b/.test(header)) {
+    return { med: 'Petition', mc: 'personal_private' };
+  }
+  if (/\b(testimony|eyewitness|oral history|interview|survivor|account by|inquiry.*witness|coranderrk)\b/.test(header)) {
+    return { med: 'Testimony', mc: 'personal_private' };
+  }
+
+  if (type === 'map' || /\b(map|atlas|sea chart|plan of|waterworks plan|stowage plan)\b/.test(header) || /map|atlas/.test(img)) {
+    return { med: 'Map', mc: 'visual' };
+  }
+  if (/\b(cartoon|punch|gillray|cruikshank|illingworth|david low|satir|caricature)\b/.test(header) || /cartoon|punch|satire/.test(img)) {
+    return { med: 'Cartoon', mc: 'visual' };
+  }
+  if (/\b(poster|placard|broadside|billboard)\b/.test(header) || /poster/.test(img)) {
+    return { med: 'Poster', mc: 'visual' };
+  }
+  if (/\b(watercolour|watercolor)\b/.test(header)) {
+    return { med: 'Watercolour', mc: 'visual' };
+  }
+  if (type === 'portrait' || /\b(portrait|miniature)\b/.test(header)) {
+    return { med: 'Portrait', mc: 'visual' };
+  }
+  if (/\b(photograph|photo|daguerreotype|snapshot|aerial view|aerial photograph)\b/.test(header)) {
+    return { med: 'Photograph', mc: 'visual' };
+  }
+  if (/\b(woodcut|engraving|etching|lithograph|print|illustration|manuscript illumination|tapestry|fresco|mosaic)\b/.test(header)) {
+    return { med: 'Print / Engraving', mc: 'visual' };
+  }
+  if (/\b(painting|oil on canvas|canvas|sketch|drawing)\b/.test(header)) {
+    return { med: 'Painting', mc: 'visual' };
+  }
+  if (/\b(table|statistics|statistical|bill of mortality|coxcomb|diagram|chart|graph|election return)\b/.test(header)) {
+    return { med: 'Chart / Data', mc: 'visual' };
+  }
+  if (/\b(coin|medal|medallion|token|banknote|rupee|badge|armband|shackles|pipe|syringe|helmet|statue|bust|relief|inscription|stele|cylinder|tablet|artefact|artifact|object|astrolabe|milk can|bunker)\b/.test(header)) {
+    return { med: 'Artefact', mc: 'visual' };
+  }
+
+  if (/\b(act of|statute|decree|proclamation|ordinance|law |injunction|charter|treaty|accord|constitution|warrant|resolution|protocol|order|directive|edict)\b/.test(header)) {
+    return { med: 'Decree / Law', mc: 'official_public' };
+  }
+  if (/\b(leaflet|pamphlet|manifesto|flyer|tarnschrift|bayan)\b/.test(header)) {
+    return { med: 'Leaflet / Pamphlet', mc: 'official_public' };
+  }
+  if (/\b(newspaper|front page|gazette|times|al-ahram|observer|press|article)\b/.test(header)) {
+    return { med: 'Newspaper', mc: 'official_public' };
+  }
+  if (/\b(speech|address|sermon|broadcast|oration)\b/.test(header)) {
+    return { med: 'Speech', mc: 'official_public' };
+  }
+  if (/\b(chronicle|annals|histories|herodotus|plutarch|livy|arrian|tacitus|bede|holinshed)\b/.test(header)) {
+    return { med: 'Chronicle', mc: 'official_public' };
+  }
+  if (/\b(report|inquiry|committee|dispatch|memorand|minute|census|survey|register|record)\b/.test(header)) {
+    return { med: 'Official Report', mc: 'official_public' };
+  }
+
+  if (source.image && vc === 'propaganda_satire') return { med: 'Poster / Print', mc: 'visual' };
+  if (source.image && vc === 'map_data') return { med: 'Visual Record', mc: 'visual' };
+  if (vc === 'ordinary_eyewitness' || vc === 'dissent_resistance') return { med: 'Written Account', mc: 'personal_private' };
+  if (source.image) return { med: 'Archival Image', mc: 'visual' };
+  return { med: 'Official Record', mc: 'official_public' };
+}
+
 function assignThemes(source, unitId, lessonTitle) {
-  const blob = `${unitId} ${lessonTitle} ${stripHtml(source.title)} ${stripHtml(source.caption)} ${stripHtml(source.text || source.content || '').slice(0, 400)}`.toLowerCase();
+  const rawBlob = `${unitId} ${lessonTitle} ${stripHtml(source.title)} ${stripHtml(source.caption)} ${stripHtml(source.text || source.content || '').slice(0, 400)}`.toLowerCase();
+  const healthBlob = rawBlob.replace(/\bmedicine\s+(?:lodge|man|men|bundle|wheel|pipe|dance)\b/g, 'spiritual_ceremony');
   const themes = [];
-  if (/cholera|plague|black death|vaccin|smallpox|germ|sewer|sanitat|hospital|penicillin|surgeon|surgery|nhs|medicine|health|disease|miasma|humour|cancer|trench foot|medical/.test(blob)) {
+  if (/cholera|plague|black death|vaccin|smallpox|germ|sewer|sanitat|hospital|penicillin|surgeon|surgery|nhs|\bmedicine\b|health|disease|miasma|humour|cancer|trench foot|\bmedical\b/.test(healthBlob)) {
     themes.push('Public Health & Disease');
   }
-  if (/decree|statute|act |parliament|charter|constitution|warrant|police|gestapo|court|trial|law |treaty|monarch|king |queen |dictator|reichstag|enabling|nuremberg|censorship/.test(blob)) {
+  if (/decree|statute|act |parliament|charter|constitution|warrant|police|gestapo|court|trial|law |treaty|monarch|king |queen |dictator|reichstag|enabling|nuremberg|censorship|senate|pharaoh|satrap/.test(rawBlob)) {
     themes.push('State Power & Law');
   }
-  if (/protest|resist|rebel|uprising|strike|boycott|petition|leaflet|underground|abolition|maroon|intifada|suffrag|chartist|ludd|swing|tolpuddle|white rose|opposition|sopade/.test(blob)) {
+  if (/protest|resist|rebel|uprising|strike|boycott|petition|leaflet|underground|abolition|maroon|intifada|suffrag|chartist|ludd|swing|tolpuddle|white rose|opposition|sopade|civil rights|sit-in/.test(rawBlob)) {
     themes.push('Resistance & Protest');
   }
-  if (/propaganda|poster|cartoon|punch|radio|newspaper|broadside|leaflet|satire|censorship|rally|emblem|speech/.test(blob)) {
+  if (/propaganda|poster|cartoon|punch|radio|newspaper|broadside|leaflet|satire|censorship|rally|emblem|speech/.test(rawBlob)) {
     themes.push('Propaganda & Media');
   }
-  if (/empire|colon|slave|plantation|india|africa|australia|migrant|refugee|mandate|partition|windrush|kindertransport|virginia|roanoke|east india|scramble|displaced/.test(blob)) {
+  if (/empire|colon|slave|plantation|india|africa|australia|migrant|refugee|mandate|partition|windrush|kindertransport|virginia|roanoke|east india|scramble|displaced|indigenous|first nations|plains|sioux|lakota|mandan|algonquin|aboriginal|frontier/.test(rawBlob)) {
     themes.push('Empire, Borders & Migration');
   }
-  if (/war|battle|trench|armada|invasion|army|soldier|bomb|nuclear|missile|ghetto|camp|liberation|holocaust|shoah|blitz|suez|sinai|beirut|vietnam|korea/.test(blob)) {
+  if (/war|battle|trench|armada|invasion|army|soldier|bomb|nuclear|missile|ghetto|camp|liberation|holocaust|shoah|blitz|suez|sinai|beirut|vietnam|korea|legion|phalanx/.test(rawBlob)) {
     themes.push('War & Civilians');
   }
-  if (/poor|poverty|vagabond|slum|factory|child labour|unemployment|housing|wage|enclosure|welfare|workhouse|bread|grain|living standard/.test(blob)) {
+  if (/poor|poverty|vagabond|slum|factory|child labour|unemployment|housing|wage|enclosure|welfare|workhouse|bread|grain|living standard|homestead|cattle/.test(rawBlob)) {
     themes.push('Poverty & Everyday Life');
   }
-  if (/science|microscope|dna|x-ray|experiment|printing|royal society|steam|iron|industrial|rail|navigation|astrolabe/.test(blob)) {
+  if (/science|microscope|dna|x-ray|experiment|printing|royal society|steam|iron|industrial|rail|navigation|astrolabe/.test(rawBlob)) {
     themes.push('Science & Technology');
   }
   if (themes.length === 0) themes.push('Turning Points & Society');
@@ -269,10 +502,41 @@ function getBoardFamily(unitId) {
   if (unitId === 'anglo_saxon_norman' || unitId === 'aqa_norman_england') {
     return 'norman';
   }
-  if (unitId === 'cold_war' || unitId === 'gcse_cold_war') {
+  if (unitId === 'cold_war' || unitId === 'gcse_cold_war' || unitId === 'aqa_cold_war') {
     return 'cold_war';
   }
+  if (unitId === 'usa' || unitId === 'aqa_america_opportunity') {
+    return 'usa_modern';
+  }
   return unitId;
+}
+
+function titleTokens(str = '') {
+  return new Set(
+    String(str)
+      .toLowerCase()
+      .replace(/^(?:source|reference\s+map|map|diagram)\s+[a-g]\s*[:\-–—]?\s*/i, '')
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length > 2 && !['the', 'and', 'for', 'from', 'with', 'into', 'this', 'that'].includes(w)),
+  );
+}
+
+function isLikelySameArtifact(a, b) {
+  if (a.img && b.img && path.basename(a.img).toLowerCase() === path.basename(b.img).toLowerCase()) {
+    return true;
+  }
+  const ta = titleTokens(a.t);
+  const tb = titleTokens(b.t);
+  if (ta.size >= 2 && tb.size >= 2) {
+    let inter = 0;
+    for (const w of ta) if (tb.has(w)) inter++;
+    const union = ta.size + tb.size - inter;
+    const jaccard = union > 0 ? inter / union : 0;
+    const closeYear = a.yr !== null && b.yr !== null ? Math.abs(a.yr - b.yr) <= 3 : true;
+    if (jaccard >= 0.72 && closeYear) return true;
+  }
+  return false;
 }
 
 function resolveImageFile(imgPath) {
@@ -386,7 +650,7 @@ function buildMissingVoiceSummary(counts, total) {
 
 async function main() {
   const apiKey = resolveApiKey();
-  if (!DRY_RUN && !apiKey && !IF_KEY) {
+  if (!DRY_RUN && !REUSE_CACHE && !apiKey && !IF_KEY) {
     console.error('ERROR: GEMINI_API_KEY not found in .env.local or environment.');
     process.exit(1);
   }
@@ -407,7 +671,14 @@ async function main() {
     if (unitData.is_ks2 || String(unitData.keyStage || '').toUpperCase() === 'KS2') continue;
 
     const unitTitle = stripHtml(unitData.title || unitData.unit_title || unitId);
+    const cleanTitle = cleanUnitArchiveTitle(unitTitle);
     const keyStage = getKeyStage(unitId, unitData);
+    const tsMeta = UNIT_TIMESCALE_META[unitId] || {
+      study_type: keyStage === 'KS3' ? 'ks3_enquiry' : 'period',
+      start: 1700,
+      end: 1950,
+      span: 100,
+    };
     const unitCounts = {
       government_law: 0,
       official_elite: 0,
@@ -446,6 +717,8 @@ async function main() {
         const vc = classifyVoice(src, unitId);
         const vg = VOICE_TAXONOMY[vc].group;
         const themes = assignThemes(src, unitId, lessonTitle);
+        const { yr, yd, era } = extractYearAndDisplay(src, lessonTitle, tsMeta);
+        const { med, mc } = classifyMedium(src, vc);
 
         unitCounts[vc]++;
         lCounts[vc]++;
@@ -474,7 +747,7 @@ async function main() {
           uid,
           id: src.id || uid,
           u: unitId,
-          ut: unitTitle,
+          ut: cleanTitle,
           ks: keyStage,
           li: lessonIdx,
           lid: lessonId,
@@ -486,6 +759,11 @@ async function main() {
           vc,
           vg,
           th: themes,
+          yr,
+          yd,
+          era,
+          med,
+          mc,
           _embedText: embedText,
           _imgFile: resolvedImg,
           _hash: hash,
@@ -504,8 +782,14 @@ async function main() {
     const belowTotal = unitCounts.ordinary_eyewitness + unitCounts.dissent_resistance;
     unitSummaries[unitId] = {
       id: unitId,
-      title: unitTitle,
+      title: cleanTitle,
+      raw_title: unitTitle,
       ks: keyStage,
+      study_type: tsMeta.study_type,
+      start: tsMeta.start,
+      end: tsMeta.end,
+      span: tsMeta.span,
+      family: getBoardFamily(unitId),
       total: unitTotal,
       counts: unitCounts,
       auth_pct: unitTotal ? Math.round((authTotal / unitTotal) * 100) : 0,
@@ -540,9 +824,14 @@ async function main() {
     }
   }
 
-  const todo = records.filter((r) => !cache[r.uid] || cache[r.uid].hash !== r._hash);
+  const todo = REUSE_CACHE
+    ? []
+    : records.filter((r) => !cache[r.uid] || cache[r.uid].hash !== r._hash);
 
-  if (todo.length > 0 && !apiKey && IF_KEY) {
+  if (REUSE_CACHE) {
+    const cachedCount = records.filter((r) => cache[r.uid]?.vec).length;
+    console.log(`\n✅ [--reuse-cache] Rebuilding enriched metadata & matches from ${cachedCount}/${records.length} cached embeddings ($0.00).`);
+  } else if (todo.length > 0 && !apiKey && IF_KEY) {
     console.log(
       `\nℹ️  GEMINI_API_KEY unavailable — rebuilding Cross-Archive metadata & Missing-Voices stats from ${records.length - todo.length} cached embeddings ($0.00).`,
     );
@@ -601,6 +890,7 @@ async function main() {
 
     const crossCandidates = [];
     const sameUnitCandidates = [];
+    const sisterUnitCandidates = [];
 
     for (let j = 0; j < records.length; j++) {
       if (i === j) continue;
@@ -608,12 +898,17 @@ async function main() {
       if (!vj) continue;
       const score = dot(vi, vj);
       if (records[j].u === records[i].u) {
-        if (records[j].li !== records[i].li) {
+        if (records[j].li !== records[i].li && !isLikelySameArtifact(records[i], records[j])) {
           sameUnitCandidates.push([j, score]);
         }
+      } else if (records[j]._family === records[i]._family) {
+        // Sister-period unit (e.g. Edexcel vs AQA Elizabethan): enrich Tab 2 (Change Over Time / Within This Era)
+        // with non-duplicate complementary sources, while keeping Tab 1 strictly cross-era
+        if (!isLikelySameArtifact(records[i], records[j])) {
+          sisterUnitCandidates.push([j, score]);
+        }
       } else {
-        // Avoid trivial exact duplicate image across sibling exam boards (e.g. Edexcel vs AQA)
-        if (records[i].img && records[j].img && path.basename(records[i].img) === path.basename(records[j].img)) {
+        if (isLikelySameArtifact(records[i], records[j])) {
           continue;
         }
         crossCandidates.push([j, score]);
@@ -622,24 +917,50 @@ async function main() {
 
     crossCandidates.sort((a, b) => b[1] - a[1]);
     sameUnitCandidates.sort((a, b) => b[1] - a[1]);
+    sisterUnitCandidates.sort((a, b) => b[1] - a[1]);
 
-    // Enforce rich cross-era diversity: max 1 from same syllabus family, max 2 from any single target unit
+    // Tab 1 (Across History): strictly cross-family, max 2 from any single target unit
     const chosenCross = [];
     const unitCap = {};
-    let sameFamilyUsed = 0;
     for (const [j, sc] of crossCandidates) {
       if (chosenCross.length >= 6) break;
       const target = records[j];
-      if (target._family === records[i]._family) {
-        if (sameFamilyUsed >= 1) continue;
-        sameFamilyUsed++;
-      }
       unitCap[target.u] = (unitCap[target.u] || 0) + 1;
       if (unitCap[target.u] > 2) continue;
       chosenCross.push([target.uid, Number(sc.toFixed(3))]);
     }
 
-    const chosenSame = sameUnitCandidates.slice(0, 3).map(([j, sc]) => [records[j].uid, Number(sc.toFixed(3))]);
+    // Tab 2 (Within This Era / Change Over Time): up to 3 from home unit + up to 2 complementary sister-unit sources
+    const chosenSame = [];
+    const usedLessonKeys = new Set();
+    for (const [j, sc] of sameUnitCandidates) {
+      if (chosenSame.length >= 3) break;
+      const target = records[j];
+      const lKey = `${target.u}::${target.li}`;
+      if (usedLessonKeys.has(lKey) && sameUnitCandidates.length > 4) continue;
+      usedLessonKeys.add(lKey);
+      chosenSame.push([target.uid, Number(sc.toFixed(3))]);
+    }
+    let sisterAdded = 0;
+    for (const [j, sc] of sisterUnitCandidates) {
+      if (chosenSame.length >= 5 || sisterAdded >= 2) break;
+      const target = records[j];
+      const alreadyDup = chosenSame.some(([uid]) => {
+        const prev = records.find((r) => r.uid === uid);
+        return prev && isLikelySameArtifact(prev, target);
+      });
+      if (alreadyDup) continue;
+      chosenSame.push([target.uid, Number(sc.toFixed(3))]);
+      sisterAdded++;
+    }
+    if (sisterAdded === 0 && chosenSame.length < 4) {
+      for (const [j, sc] of sameUnitCandidates) {
+        if (chosenSame.length >= 4) break;
+        const target = records[j];
+        if (chosenSame.some(([uid]) => uid === target.uid)) continue;
+        chosenSame.push([target.uid, Number(sc.toFixed(3))]);
+      }
+    }
 
     records[i].xm = chosenCross;
     records[i].sm = chosenSame;

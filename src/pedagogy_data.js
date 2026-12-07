@@ -900,4 +900,47 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'wineburg_counsell_cross_archive_claim_complicate',
+    author: 'Sam Wineburg, Christine Counsell, Peter Seixas & Rachel Foster',
+    affiliation: 'Stanford History Education Group / Teaching History / EEF',
+    category: 'Disciplinary Source Comparison',
+    categoryBadge: 'badge-blue',
+    title: 'Two-Tap "Claim → Complicate" Cross-Archive Comparison',
+    subtitle:
+      'Replacing Passive Praise With Tiered Evidential Friction, Archival Silence Checks & Scale-Aware Timescales',
+    overview:
+      'In History, side-by-side primary source comparison rarely has one mechanical right answer, yet claims sit on a clear disciplinary spectrum from well-substantiated to over-claimed or anachronistic. Awarding every click a generic green tick operates at Hattie and Timperley’s weakest feedback level and leaves misconceptions untouched. Grounded in Wineburg’s sourcing heuristics, Trouillot’s archival silences, Seixas’s anti-presentism framework, Foster’s scale-aware change/continuity model, and EEF/Wiliam’s principle that feedback must cause thinking, the Cross-Archive Explorer uses a Two-Tap "Claim → Complicate" engine backed by deterministic provenance rules.',
+    analysisHeading: 'Why Generic Source-Comparison Prompts Mislead Pupils',
+    analysisText:
+      'Without deliberate provenance friction, adolescents default to reading portraits or decrees like transparent windows ("reading like phone books"), mistaking two elite sources for "different voices", equating a 2-year gap in a 30-year depth study with sweeping historical change, or flattening centuries of shifting power into decontextualised "vibe matching".',
+    evidenceHeading: 'Research & Formative Feedback Grounding',
+    evidenceText:
+      'Wineburg (1991) demonstrated that historians check authorship and context first 98% of the time while novices dive straight into content. Kluger and DeNisi (1996) and the EEF (2021) establish that feedback must target task processes and prompt an immediate second learner action rather than passive verification.',
+    applicationHeading: 'Departmental & Platform Implementation (Cross-Archive Research Lab)',
+    implementation: [
+      'Elevated Pre-Tap Provenance Strip: Renders Date, Voice, and Medium pills directly above every source heading and pulses the clashing clue pill whenever a claim triggers "Check the Evidence".',
+      'Tiered Deterministic Verdicts (Zero Live LLM): Scores claims as Strongest Fit, Defensible — if you prove…, or Check the Evidence — watch the trap using voice_group, medium_contrast, theme_overlap, and scale-calibrated date_gap_tier.',
+      'Scale-Aware Depth vs Thematic Adaptation: Automatically switches Tab 2 and Lens 2 between long-sweep Turning Point / Change (e.g. Medicine c.1250–Present) and Depth Study Escalation / Shift or Same Moment, Different Pressures (e.g. Elizabethan England 1558–88).',
+      'Tap 2 "Spot the Catch" & IWB Hold Verdict Toggle: Closes the EEF feedback loop with 3 tactile complication chips (1 strongest, 1 defensible, 1 metadata-contradicted distractor) plus a desktop teacher toggle that holds verdicts for oral class debate.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      '1. Switch on "IWB Hold Verdict" on the interactive whiteboard so pupils justify their Tap 1 claim aloud from the Date, Voice, and Medium pills before you reveal the check.',
+      '2. Use "Check the Evidence" traps constructively—ask pupils why two elite portraits 300 years apart still leave ordinary voices silent.',
+      '3. Close with Tap 2 ("Spot the Catch") and the Class Discussion prompt to connect archival limits directly to exam-style AO2/AO3 judgement.',
+    ],
+    citations: [
+      'Wineburg, S. (1991). "Historical problem solving: A study of the cognitive processes used in the evaluation of documentary and pictorial evidence", Journal of Educational Psychology, 83(1).',
+      'Foster, R. (2013) & Historical Association (2020). "What’s the Wisdom On… Change and Continuity", Teaching History, 179.',
+      'Education Endowment Foundation (EEF) (2021). Teacher Feedback to Improve Pupil Learning.',
+    ],
+    links: [
+      {
+        title: 'EEF Guidance Report: Teacher Feedback to Improve Pupil Learning',
+        url: 'https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback',
+        displayText: 'educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback',
+      },
+    ],
+  },
 ];

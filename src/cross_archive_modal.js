@@ -14,8 +14,16 @@ import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
+import {
+  derivePairSignals,
+  getLensOptions,
+  evaluateLens,
+  buildTap2Chips,
+} from './cross_archive_engine.js';
+import { getPatternFeedbackCopy, getTap2ChipFeedback } from './cross_archive_copy.js';
 
 const STORAGE_PREFIX = 'hh_xarch_explored_v1_';
+const IWB_HOLD_STORAGE_KEY = 'hh_xarch_iwb_hold_v1';
 const SOLEMN_UNITS = new Set([
   'the_shoah',
   'great_war_part2',
@@ -24,20 +32,21 @@ const SOLEMN_UNITS = new Set([
   'american_west',
 ]);
 
-// Cross-board twin units covering the same topic/era so "Across History" jumps genuinely across eras
-const CROSS_BOARD_TWIN_GROUPS = [
-  new Set(['eee', 'aqa_elizabethan_england']),
-  new Set(['edexcel_medicine', 'aqa_health_people']),
-  new Set(['weimar_nazi_germany', 'aqa_germany']),
-  new Set(['gcse_cold_war', 'aqa_cold_war', 'cold_war']),
-  new Set(['anglo_saxon_norman', 'aqa_norman_england']),
-  new Set(['usa', 'aqa_america_opportunity']),
-];
+function readInitialIwbHold() {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      return sessionStorage.getItem(IWB_HOLD_STORAGE_KEY) === '1';
+    }
+  } catch (_) {}
+  return false;
+}
 
-function isSameTopicTwinUnit(unitA, unitB) {
-  if (!unitA || !unitB) return false;
-  if (unitA === unitB) return true;
-  return CROSS_BOARD_TWIN_GROUPS.some((grp) => grp.has(unitA) && grp.has(unitB));
+function persistIwbHold(val) {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(IWB_HOLD_STORAGE_KEY, val ? '1' : '0');
+    }
+  } catch (_) {}
 }
 
 let indexCachePromise = null;
@@ -333,20 +342,19 @@ function cleanSourceTitle(raw) {
     .trim();
 }
 
-function resolveMatchList(pairs, indexData, { excludeTwinOfUnit = '' } = {}) {
+function resolveMatchList(pairs, indexData) {
   if (!Array.isArray(pairs)) return [];
   const out = [];
   for (const item of pairs) {
     if (!Array.isArray(item) || !item[0]) continue;
     const target = indexData.byUid.get(item[0]);
     if (!target || !isAllowedCrossArchiveSource(target)) continue;
-    if (excludeTwinOfUnit && isSameTopicTwinUnit(excludeTwinOfUnit, target.u)) continue;
     out.push({ source: target, score: Number(item[1] || 0) });
   }
   return out;
 }
 
-function buildVoiceBadgeHtml(voiceKey, taxonomy) {
+function buildVoiceBadgeHtml(voiceKey, taxonomy, pulseVoice = false) {
   const info = taxonomy?.[voiceKey] || {
     label: voiceKey || 'Archive Source',
     short: voiceKey || 'Source',
@@ -355,57 +363,25 @@ function buildVoiceBadgeHtml(voiceKey, taxonomy) {
     icon: 'fa-layer-group',
   };
   return `
-    <span class="hh-xarch-voice-pill" style="background:${escHtml(info.bg)};color:${escHtml(info.color)};">
+    <span class="hh-xarch-voice-pill ${pulseVoice ? 'is-pulse-clue' : ''}" data-xarch-pill="voice" style="background:${escHtml(info.bg)};color:${escHtml(info.color)};">
       <i class="fa-solid ${escHtml(info.icon)}" aria-hidden="true"></i>
       ${escHtml(info.label)}
     </span>
   `;
 }
 
-function buildConnectionFeedback({ anchor, echo, echoScore, lensKey, indexData }) {
-  const tax = indexData.voiceTaxonomy || {};
-  const anchorVoice = tax[anchor.vc] || { label: anchor.vc, group: anchor.vg };
-  const echoVoice = tax[echo.vc] || { label: echo.vc, group: echo.vg };
-  const sharedThemes = (anchor.th || []).filter((t) => (echo.th || []).includes(t));
-  const themeLine = sharedThemes.length
-    ? `Both records share the theme${sharedThemes.length > 1 ? 's' : ''} <strong>${sharedThemes.map(escHtml).join(' &amp; ')}</strong>`
-    : `Together these records connect <strong>${escHtml((anchor.th || ['Historical Change'])[0])}</strong> with <strong>${escHtml((echo.th || ['Historical Change'])[0])}</strong>`;
-  const pct = Math.round(echoScore * 100);
-  const sameUnit = anchor.u === echo.u;
-  const sameVoiceGroup = anchor.vg === echo.vg;
-
-  let headline = '';
-  let explanation = '';
-  let discussion = '';
-
-  if (lensKey === 'continuity') {
-    headline = `Shared Pattern Across ${sameUnit ? 'Time in This Course' : 'Eras'} (${pct}% Match)`;
-    const contextComparison = sameUnit
-      ? anchor.lt && echo.lt && anchor.lt !== echo.lt
-        ? `Even across different moments in this course (<em>${escHtml(anchor.lt)}</em> vs <em>${escHtml(echo.lt)}</em>)`
-        : `Even within <em>${escHtml(anchor.lt || anchor.ut)}</em>`
-      : `Even across different contexts (${escHtml(anchor.ut)} vs ${escHtml(echo.ut)})`;
-    explanation = `${themeLine}. ${contextComparison}, both sources show recurring human or political pressures — compare what stayed familiar in how people reacted or how power operated.`;
-    discussion = `Class Discussion: What specific detail in "${escHtml(cleanSourceTitle(echo.t))}" feels most familiar to "${escHtml(cleanSourceTitle(anchor.t))}"?`;
-  } else if (lensKey === 'change') {
-    headline = `Turning Point & Shift in Scale (${pct}% Match)`;
-    explanation = `${themeLine}, yet the historical setting shifted sharply between <em>${escHtml(anchor.lt)}</em> and <em>${escHtml(echo.lt)}</em>. Look at the tools, laws, or beliefs available in each era — what changed in how events played out?`;
-    discussion = `Class Discussion: Which single change between these two moments made the biggest difference to the outcome?`;
-  } else if (lensKey === 'voice_shift') {
-    headline = sameVoiceGroup
-      ? `Same Archival Lens (${escHtml(anchorVoice.label)} vs ${escHtml(echoVoice.label)})`
-      : `Contrasting Perspectives: ${escHtml(anchorVoice.label)} vs ${escHtml(echoVoice.label)}`;
-    explanation = sameVoiceGroup
-      ? `Notice that BOTH sources sit in the same "${escHtml(anchor.vg === 'authority' ? 'Authority / State' : anchor.vg === 'from_below' ? 'Ordinary / Resistance' : 'Visual / Cartographic')}" layer of the archive! Ask who is still missing from this pairing.`
-      : `${escHtml(anchor.ut)} speaks here through <strong>${escHtml(anchorVoice.label)}</strong>, while ${escHtml(echo.ut)} speaks through <strong>${escHtml(echoVoice.label)}</strong>. Comparing an official record against an eyewitness or visual artefact exposes what the other leaves out.`;
-    discussion = `Class Discussion: Whose voice is loudest in this pairing, and whose perspective would you add to balance the shelf?`;
-  } else {
-    headline = `Authority, Pressure & Everyday Experience (${pct}% Match)`;
-    explanation = `${themeLine}. Putting ${escHtml(anchorVoice.label)} evidence alongside ${escHtml(echoVoice.label)} evidence lets you test how decisions made at the top collided with — or were resisted by — people living through them.`;
-    discussion = `Class Discussion: Does the second source support, complicate, or challenge the impression left by the first?`;
+function getMediumIcon(med = '') {
+  const m = String(med).toLowerCase();
+  if (m.includes('map')) return 'fa-map';
+  if (m.includes('photo') || m.includes('portrait') || m.includes('paint') || m.includes('watercolour')) {
+    return 'fa-image';
   }
-
-  return { headline, explanation, discussion };
+  if (m.includes('cartoon') || m.includes('poster')) return 'fa-bullhorn';
+  if (m.includes('diary') || m.includes('letter') || m.includes('testimony') || m.includes('petition')) {
+    return 'fa-pen-nib';
+  }
+  if (m.includes('decree') || m.includes('law')) return 'fa-gavel';
+  return 'fa-file-lines';
 }
 
 function buildVoiceStatsBlockHtml(title, metaLabel, statsObj, taxonomy) {
@@ -459,7 +435,7 @@ function buildVoiceStatsBlockHtml(title, metaLabel, statsObj, taxonomy) {
   `;
 }
 
-function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, hydrated, taxonomy, isAnchor }) {
+function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, hydrated, taxonomy, isAnchor, pulsePills = [] }) {
   const imgPath = hydrated?.image || src.img || '';
   const imgUrl = imgPath ? getAssetUrl(imgPath, src.u) : '';
   const fullText = hydrated?.text || '';
@@ -467,6 +443,10 @@ function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, 
   const citationText = hydrated?.citation || '';
   const ksTag = String(src.ks || 'KS3').toUpperCase();
   const titleClean = cleanSourceTitle(src.t) || src.t;
+  const sourceCode = isAnchor ? 'Source A' : 'Source B';
+  const pulseSet = new Set(pulsePills);
+  const dateDisplay = src.yd || src.era || 'Undated';
+  const mediumDisplay = src.med || 'Archive Record';
 
   const themesHtml = (src.th || [])
     .map((th) => {
@@ -478,17 +458,26 @@ function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, 
   return `
     <article class="hh-xarch-source-card ${roleClass}">
       <div class="hh-xarch-card-top">
-        <span class="hh-xarch-role-tag">${escHtml(roleLabel)}</span>
+        <span class="hh-xarch-role-tag">${escHtml(sourceCode)} · ${escHtml(roleLabel)}</span>
         ${
           typeof score === 'number' && score > 0
-            ? `<span class="hh-xarch-score-pill">${Math.round(score * 100)}% Thematic Match</span>`
+            ? `<span class="hh-xarch-score-pill">${Math.round(score * 100)}% Match</span>`
             : `<span class="hh-xarch-meta-pill" style="background:#f1f5f9;color:#334155;">Lesson ${Number(src.li) + 1} · Source ${escHtml(src.ltr)}</span>`
         }
       </div>
 
-      <div class="hh-xarch-meta-badges">
+      <!-- Pre-Tap Sourcing Cue: Provenance Pills elevated above Source Heading & Body -->
+      <div class="hh-xarch-provenance-strip" aria-label="Source provenance cues">
+        <span class="hh-xarch-prov-pill is-date ${pulseSet.has('date') ? 'is-pulse-clue' : ''}" data-xarch-pill="date" title="${escHtml(src.era || '')}">
+          <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+          ${escHtml(dateDisplay)}
+        </span>
+        ${buildVoiceBadgeHtml(src.vc, taxonomy, pulseSet.has('voice'))}
+        <span class="hh-xarch-prov-pill is-medium ${pulseSet.has('medium') ? 'is-pulse-clue' : ''}" data-xarch-pill="medium">
+          <i class="fa-solid ${getMediumIcon(mediumDisplay)}" aria-hidden="true"></i>
+          ${escHtml(mediumDisplay)}
+        </span>
         <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
-        ${buildVoiceBadgeHtml(src.vc, taxonomy)}
       </div>
 
       <div>
@@ -535,39 +524,259 @@ function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, 
   `;
 }
 
+function getActivePulsePills(state, indexData) {
+  if (!state?.selectedLens || !state?.selectedEcho) return [];
+  if (state.iwbHold && !state.verdictRevealed) return [];
+  const signals = derivePairSignals({
+    anchor: state.anchor,
+    echo: state.selectedEcho,
+    score: state.selectedScore,
+    mode: state.mode,
+    units: indexData.units,
+  });
+  const ev = evaluateLens({ lensKey: state.selectedLens, signals, mode: state.mode });
+  return ev.tier === 'check' ? ev.pulsePills : [];
+}
+
 function buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData }) {
   const sharedThemes = new Set(
     echo ? (anchor.th || []).filter((t) => (echo.th || []).includes(t)) : [],
   );
   const anchorHydrated = hydratedMap.get(anchor.uid) || null;
   const echoHydrated = echo ? hydratedMap.get(echo.uid) || null : null;
+  const pulsePills = getActivePulsePills(state, indexData);
+  const anchorUnitMeta = indexData.units?.[anchor.u];
+  const echoRole =
+    state.mode === 'over_time'
+      ? anchorUnitMeta?.study_type === 'depth'
+        ? 'Within-Era Echo'
+        : 'Change-Over-Time Echo'
+      : 'Cross-History Echo';
 
   return `
     ${renderSourceCardHtml(anchor, {
-      roleLabel: 'Anchor Source',
+      roleLabel: 'Anchor',
       roleClass: 'is-anchor',
       score: null,
       sharedThemes,
       hydrated: anchorHydrated,
       taxonomy: indexData.voiceTaxonomy,
       isAnchor: true,
+      pulsePills,
     })}
     ${
       echo
         ? renderSourceCardHtml(echo, {
-            roleLabel:
-              state.mode === 'over_time'
-                ? 'Change-Over-Time Echo'
-                : 'Cross-History Echo',
+            roleLabel: echoRole,
             roleClass: 'is-echo',
             score: state.selectedScore,
             sharedThemes,
             hydrated: echoHydrated,
             taxonomy: indexData.voiceTaxonomy,
             isAnchor: false,
+            pulsePills,
           })
         : `<div class="hh-xarch-empty-matches">Select a matched source on the right to compare side by side.</div>`
     }
+  `;
+}
+
+function renderLabCardHtml({ anchor, echo, state, indexData }) {
+  if (!echo) return '';
+  const signals = derivePairSignals({
+    anchor,
+    echo,
+    score: state.selectedScore,
+    mode: state.mode,
+    units: indexData.units,
+  });
+  const lensOptions = getLensOptions(signals, state.mode);
+  const hasLens = Boolean(state.selectedLens);
+  const waitingForIwbReveal = Boolean(hasLens && state.iwbHold && !state.verdictRevealed);
+  const showVerdict = Boolean(hasLens && (!state.iwbHold || state.verdictRevealed));
+
+  const evaluation = showVerdict
+    ? evaluateLens({ lensKey: state.selectedLens, signals, mode: state.mode })
+    : null;
+  const feedbackCopy = evaluation
+    ? getPatternFeedbackCopy({
+        patternId: evaluation.patternId,
+        signals,
+        taxonomy: indexData.voiceTaxonomy,
+        keyStage: anchor.ks,
+      })
+    : null;
+
+  const isCheckNeedsDecision = Boolean(evaluation && evaluation.tier === 'check' && !state.heldGround);
+  const showTap2Drawer = Boolean(evaluation && (evaluation.tier !== 'check' || state.heldGround));
+  const showLensGrid = !showVerdict || isCheckNeedsDecision || waitingForIwbReveal;
+
+  const chosenLensObj = lensOptions.find((l) => l.key === state.selectedLens);
+
+  let tap1Html = '';
+  if (waitingForIwbReveal && chosenLensObj) {
+    tap1Html = `
+      <div class="hh-xarch-iwb-hold-card">
+        <div class="hh-xarch-iwb-hold-info">
+          <span class="hh-xarch-step-badge">Tap 1 · Class Claim Selected</span>
+          <strong>${escHtml(chosenLensObj.title)}</strong>
+          <p>Ask pupils to justify this claim aloud using the Date, Voice, and Medium pills above before revealing the check.</p>
+        </div>
+        <button type="button" class="hh-xarch-btn hh-xarch-btn-primary" data-xarch-reveal-verdict>
+          <i class="fa-solid fa-eye" aria-hidden="true"></i>
+          Reveal Evidence Check
+        </button>
+      </div>
+    `;
+  } else if (showVerdict && evaluation && feedbackCopy) {
+    const tierClass =
+      evaluation.tier === 'strongest'
+        ? 'is-strongest'
+        : evaluation.tier === 'defensible'
+          ? 'is-defensible'
+          : 'is-check';
+    const tierIcon =
+      evaluation.tier === 'strongest'
+        ? 'fa-circle-check'
+        : evaluation.tier === 'defensible'
+          ? 'fa-scale-balanced'
+          : 'fa-magnifying-glass-chart';
+
+    tap1Html = `
+      <div class="hh-xarch-feedback-box ${tierClass}">
+        <div class="hh-xarch-feedback-top">
+          <div class="hh-xarch-feedback-head">
+            <i class="fa-solid ${tierIcon}" aria-hidden="true"></i>
+            <span>${escHtml(feedbackCopy.headline)}</span>
+          </div>
+          ${
+            !showLensGrid
+              ? `<button type="button" class="hh-xarch-change-claim-btn" data-xarch-reset-claim>
+                   <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                   Change Claim
+                 </button>`
+              : ''
+          }
+        </div>
+        <p>${escHtml(feedbackCopy.explanation)}</p>
+        ${
+          isCheckNeedsDecision
+            ? `<div class="hh-xarch-trap-actions">
+                 <button type="button" class="hh-xarch-btn hh-xarch-btn-primary" data-xarch-reset-claim>
+                   <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+                   Try a stronger lens
+                 </button>
+                 <button type="button" class="hh-xarch-btn hh-xarch-btn-ghost" data-xarch-hold-ground>
+                   Hold my ground &rarr;
+                 </button>
+               </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+
+  let tap2Html = '';
+  if (showTap2Drawer && evaluation && feedbackCopy) {
+    const chips = buildTap2Chips({ lensKey: state.selectedLens, evaluation, signals });
+    const pickedChip = state.selectedCatch
+      ? chips.find((c) => c.id === state.selectedCatch) || null
+      : null;
+    const chipFeedback = pickedChip ? getTap2ChipFeedback(pickedChip, signals) : null;
+    const discussPrompt =
+      chipFeedback?.rank === 'distractor' && chipFeedback.discussion
+        ? chipFeedback.discussion
+        : feedbackCopy.discussion;
+
+    tap2Html = `
+      <div class="hh-xarch-tap2-drawer" role="region" aria-label="Step 2: Spot the Catch">
+        <div class="hh-xarch-tap2-head">
+          <span class="hh-xarch-step-badge is-tap2">Tap 2 · Spot the Catch</span>
+          <p>Every pairing leaves something out. What’s the biggest catch here?</p>
+        </div>
+        <div class="hh-xarch-chip-row" role="group" aria-label="Evidence complications">
+          ${chips
+            .map((ch) => {
+              const info = getTap2ChipFeedback(ch, signals);
+              const isSelected = state.selectedCatch === ch.id;
+              const rankClass = isSelected
+                ? ch.rank === 'best'
+                  ? 'is-chip-best'
+                  : ch.rank === 'defensible'
+                    ? 'is-chip-defensible'
+                    : 'is-chip-distractor'
+                : '';
+              return `
+                <button
+                  type="button"
+                  class="hh-xarch-catch-chip ${rankClass}"
+                  data-xarch-catch="${escHtml(ch.id)}"
+                  aria-pressed="${isSelected ? 'true' : 'false'}"
+                >
+                  ${escHtml(info.label)}
+                </button>
+              `;
+            })
+            .join('')}
+        </div>
+        ${
+          chipFeedback
+            ? `<div class="hh-xarch-tap2-result ${chipFeedback.rank === 'distractor' ? 'is-distractor' : 'is-confirmed'}">
+                 <div class="hh-xarch-tap2-msg">
+                   <strong class="hh-xarch-strategy-tag">${escHtml(chipFeedback.tag)}:</strong>
+                   ${escHtml(chipFeedback.message)}
+                 </div>
+                 <div class="hh-xarch-discuss-box">
+                   <strong>Class Discussion:</strong> ${escHtml(discussPrompt)}
+                 </div>
+               </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+
+  return `
+    <section class="hh-xarch-lab-card" aria-label="Claim and Complicate Evidence Lab">
+      <div class="hh-xarch-lab-head">
+        <div>
+          <h2>
+            <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+            ${showTap2Drawer ? 'Claim &amp; Complicate Check' : 'Tap 1 · Choose Your Main Claim'}
+          </h2>
+          ${
+            showLensGrid
+              ? `<p>Check the <strong>Date</strong>, <strong>Voice</strong>, and <strong>Medium</strong> pills above, then test which historical claim fits best:</p>`
+              : chosenLensObj
+                ? `<p>Your claim: <strong>${escHtml(chosenLensObj.title)}</strong></p>`
+                : ''
+          }
+        </div>
+      </div>
+      ${
+        showLensGrid
+          ? `<div class="hh-xarch-lens-grid" role="group" aria-label="Connection lenses">
+               ${lensOptions
+                 .map(
+                   (opt) => `
+                     <button
+                       type="button"
+                       class="hh-xarch-lens-btn"
+                       data-xarch-lens="${escHtml(opt.key)}"
+                       aria-pressed="${state.selectedLens === opt.key ? 'true' : 'false'}"
+                     >
+                       <span class="hh-xarch-lens-title">${escHtml(opt.title)}</span>
+                       <span class="hh-xarch-lens-desc">${escHtml(opt.desc)}</span>
+                     </button>
+                   `,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+      ${tap1Html}
+      ${tap2Html}
+    </section>
   `;
 }
 
@@ -580,7 +789,7 @@ function renderModal({ indexData, state, hydratedMap }) {
   const isSolemn = SOLEMN_UNITS.has(anchor.u) || (state.selectedEcho && SOLEMN_UNITS.has(state.selectedEcho.u));
   dlg.classList.toggle('is-solemn', isSolemn);
 
-  const crossMatches = resolveMatchList(anchor.xm, indexData, { excludeTwinOfUnit: anchor.u });
+  const crossMatches = resolveMatchList(anchor.xm, indexData);
   const sameUnitMatches = resolveMatchList(anchor.sm, indexData);
   const activeMatches = state.mode === 'over_time' ? sameUnitMatches : crossMatches;
 
@@ -598,40 +807,8 @@ function renderModal({ indexData, state, hydratedMap }) {
   const echo = state.selectedEcho;
   const exploredTotal = getExploredCrossArchiveCount();
   const anchorTitleClean = cleanSourceTitle(anchor.t) || anchor.t;
-
-  const lensOptions = [
-    {
-      key: 'continuity',
-      title: 'Shared Pattern / Continuity',
-      desc: 'Recurring pressures, methods, or reactions across eras',
-    },
-    {
-      key: 'change',
-      title: 'Turning Point / Change',
-      desc: 'Same theme, but shifted tools, scale, or ideas',
-    },
-    {
-      key: 'voice_shift',
-      title: 'Different Voices / Lenses',
-      desc: 'Authority vs ordinary eyewitness or resistance',
-    },
-    {
-      key: 'power_control',
-      title: 'State Power vs Everyday Life',
-      desc: 'How rule from above met lived experience',
-    },
-  ];
-
-  const feedback =
-    state.selectedLens && echo
-      ? buildConnectionFeedback({
-          anchor,
-          echo,
-          echoScore: state.selectedScore,
-          lensKey: state.selectedLens,
-          indexData,
-        })
-      : null;
+  const anchorUnitMeta = indexData.units?.[anchor.u];
+  const tab2Label = anchorUnitMeta?.study_type === 'depth' ? 'Within This Era' : 'Change Over Time';
 
   const compareLeftHtml =
     state.mode === 'voices'
@@ -672,48 +849,7 @@ function renderModal({ indexData, state, hydratedMap }) {
           ${buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData })}
         </div>
 
-        ${
-          echo
-            ? `<section class="hh-xarch-lab-card" aria-label="Spot the Historical Connection">
-                 <div class="hh-xarch-lab-head">
-                   <h2>
-                     <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
-                     Spot the Connection Across Time
-                   </h2>
-                   <p>Choose the historical lens that best explains why these two records echo each other:</p>
-                 </div>
-                 <div class="hh-xarch-lens-grid" role="group" aria-label="Connection lenses">
-                   ${lensOptions
-                     .map(
-                       (opt) => `
-                         <button
-                           type="button"
-                           class="hh-xarch-lens-btn"
-                           data-xarch-lens="${escHtml(opt.key)}"
-                           aria-pressed="${state.selectedLens === opt.key ? 'true' : 'false'}"
-                         >
-                           <span class="hh-xarch-lens-title">${escHtml(opt.title)}</span>
-                           <span class="hh-xarch-lens-desc">${escHtml(opt.desc)}</span>
-                         </button>
-                       `,
-                     )
-                     .join('')}
-                 </div>
-                 ${
-                   feedback
-                     ? `<div class="hh-xarch-feedback-box">
-                          <div class="hh-xarch-feedback-head">
-                            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                            ${escHtml(feedback.headline)}
-                          </div>
-                          <p>${feedback.explanation}</p>
-                          <div class="hh-xarch-discuss-box">${feedback.discussion}</div>
-                        </div>`
-                     : ''
-                 }
-               </section>`
-            : ''
-        }
+        ${renderLabCardHtml({ anchor, echo, state, indexData })}
       `;
 
   const matchesListHtml = activeMatches.length
@@ -743,6 +879,7 @@ function renderModal({ indexData, state, hydratedMap }) {
               <div class="hh-xarch-match-body">
                 <div class="hh-xarch-match-top">
                   <span class="hh-xarch-score-pill">${Math.round(score * 100)}% Match</span>
+                  ${m.yd ? `<span class="hh-xarch-match-date-pill">${escHtml(m.yd)}</span>` : ''}
                   <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
                   <span class="hh-xarch-voice-pill" style="background:${escHtml(vInfo.bg)};color:${escHtml(vInfo.color)};">
                     <i class="fa-solid ${escHtml(vInfo.icon)}" aria-hidden="true"></i>
@@ -804,7 +941,7 @@ function renderModal({ indexData, state, hydratedMap }) {
         </button>
         <button type="button" role="tab" class="hh-xarch-mode-btn ${state.mode === 'over_time' ? 'is-active' : ''}" aria-selected="${state.mode === 'over_time'}" data-xarch-mode="over_time">
           <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
-          Change Over Time
+          ${escHtml(tab2Label)}
           <span class="hh-xarch-mode-count">${sameUnitMatches.length}</span>
         </button>
         <button type="button" role="tab" class="hh-xarch-mode-btn ${state.mode === 'voices' ? 'is-active' : ''}" aria-selected="${state.mode === 'voices'}" data-xarch-mode="voices">
@@ -814,6 +951,16 @@ function renderModal({ indexData, state, hydratedMap }) {
       </div>
 
       <div class="hh-xarch-toolbar-right">
+        <button
+          type="button"
+          class="hh-xarch-iwb-toggle ${state.iwbHold ? 'is-active' : ''}"
+          data-xarch-iwb-toggle
+          aria-pressed="${state.iwbHold ? 'true' : 'false'}"
+          title="Whiteboard Hold Verdict: hold the automated check until pupils argue aloud"
+        >
+          <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+          <span>IWB Hold Verdict: ${state.iwbHold ? 'ON' : 'OFF'}</span>
+        </button>
         <span class="hh-xarch-progress-pill" title="Pairs compared in this browser">
           <i class="fa-solid fa-award" aria-hidden="true"></i>
           ${exploredTotal} Pair${exploredTotal === 1 ? '' : 's'} Explored
@@ -843,7 +990,7 @@ function renderModal({ indexData, state, hydratedMap }) {
         <div class="hh-xarch-pane-head">
           <h2 class="hh-xarch-pane-title">
             <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
-            ${state.mode === 'over_time' ? 'Change Over Time (Same Course)' : 'Similar Across History'}
+            ${state.mode === 'over_time' ? `${escHtml(tab2Label)} (Era Archive)` : 'Similar Across History'}
           </h2>
           <span class="hh-xarch-pane-sub">${activeMatches.length} ranked matches</span>
         </div>
@@ -877,10 +1024,23 @@ function renderModal({ indexData, state, hydratedMap }) {
       if (nextMode !== state.mode) {
         state.mode = nextMode;
         state.selectedLens = '';
+        state.verdictRevealed = false;
+        state.heldGround = false;
+        state.selectedCatch = '';
         if (nextMode === 'voices') state.mobilePane = 'compare';
         renderModal({ indexData, state, hydratedMap });
         hydrateVisiblePair({ state, hydratedMap, indexData });
       }
+      return;
+    }
+
+    if (e.target.closest('[data-xarch-iwb-toggle]')) {
+      state.iwbHold = !state.iwbHold;
+      persistIwbHold(state.iwbHold);
+      if (!state.iwbHold && state.selectedLens) {
+        state.verdictRevealed = true;
+      }
+      renderModal({ indexData, state, hydratedMap });
       return;
     }
 
@@ -903,6 +1063,9 @@ function renderModal({ indexData, state, hydratedMap }) {
         state.selectedEcho = picked.source;
         state.selectedScore = picked.score;
         state.selectedLens = '';
+        state.verdictRevealed = false;
+        state.heldGround = false;
+        state.selectedCatch = '';
         state.mobilePane = 'compare';
         if (state.mode === 'voices') state.mode = 'across';
         renderModal({ indexData, state, hydratedMap });
@@ -915,10 +1078,49 @@ function renderModal({ indexData, state, hydratedMap }) {
     if (lensBtn && echo) {
       const key = lensBtn.dataset.xarchLens;
       state.selectedLens = key;
-      recordExploredPair(anchor.uid, echo.uid, key);
+      state.verdictRevealed = !state.iwbHold;
+      state.heldGround = false;
+      state.selectedCatch = '';
       renderModal({ indexData, state, hydratedMap });
-      const fb = dlg.querySelector('.hh-xarch-feedback-box');
-      if (fb) fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      const targetEl = dlg.querySelector('.hh-xarch-tap2-drawer') || dlg.querySelector('.hh-xarch-feedback-box') || dlg.querySelector('.hh-xarch-iwb-hold-card');
+      if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+
+    if (e.target.closest('[data-xarch-reveal-verdict]')) {
+      state.verdictRevealed = true;
+      renderModal({ indexData, state, hydratedMap });
+      const targetEl = dlg.querySelector('.hh-xarch-feedback-box');
+      if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+
+    if (e.target.closest('[data-xarch-reset-claim]')) {
+      state.selectedLens = '';
+      state.verdictRevealed = false;
+      state.heldGround = false;
+      state.selectedCatch = '';
+      renderModal({ indexData, state, hydratedMap });
+      const lab = dlg.querySelector('.hh-xarch-lab-card');
+      if (lab) lab.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+
+    if (e.target.closest('[data-xarch-hold-ground]')) {
+      state.heldGround = true;
+      renderModal({ indexData, state, hydratedMap });
+      const tap2 = dlg.querySelector('.hh-xarch-tap2-drawer');
+      if (tap2) tap2.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+
+    const catchBtn = e.target.closest('[data-xarch-catch]');
+    if (catchBtn && echo) {
+      state.selectedCatch = catchBtn.dataset.xarchCatch || '';
+      recordExploredPair(anchor.uid, echo.uid, state.selectedLens);
+      renderModal({ indexData, state, hydratedMap });
+      const resBox = dlg.querySelector('.hh-xarch-tap2-result');
+      if (resBox) resBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       return;
     }
 
@@ -932,6 +1134,9 @@ function renderModal({ indexData, state, hydratedMap }) {
         state.selectedEcho = null;
         state.selectedScore = 0;
         state.selectedLens = '';
+        state.verdictRevealed = false;
+        state.heldGround = false;
+        state.selectedCatch = '';
         state.mode = 'across';
         state.mobilePane = 'compare';
         syncModalUrlAndTitle(nextAnchor, state.fromLesson, true);
@@ -949,6 +1154,9 @@ function renderModal({ indexData, state, hydratedMap }) {
         state.selectedEcho = null;
         state.selectedScore = 0;
         state.selectedLens = '';
+        state.verdictRevealed = false;
+        state.heldGround = false;
+        state.selectedCatch = '';
         state.mobilePane = 'compare';
         syncModalUrlAndTitle(prevAnchor, state.fromLesson, true);
         renderModal({ indexData, state, hydratedMap });
@@ -966,6 +1174,9 @@ function renderModal({ indexData, state, hydratedMap }) {
         state.selectedEcho = null;
         state.selectedScore = 0;
         state.selectedLens = '';
+        state.verdictRevealed = false;
+        state.heldGround = false;
+        state.selectedCatch = '';
         state.mode = 'across';
         state.mobilePane = 'compare';
         syncModalUrlAndTitle(picked, state.fromLesson, true);
@@ -1128,6 +1339,10 @@ export async function openCrossArchiveExplorer(
       selectedEcho: null,
       selectedScore: 0,
       selectedLens: '',
+      verdictRevealed: false,
+      heldGround: false,
+      selectedCatch: '',
+      iwbHold: readInitialIwbHold(),
       mode: 'across',
       mobilePane: 'compare',
       historyStack: [],
