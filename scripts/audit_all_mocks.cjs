@@ -33,9 +33,9 @@ const TARGETS = {
     type: 'Paper 2 British Depth Study (12p Booklet)'
   },
   edexcel_medicine: {
-    qp: ['mock_2025_clone_question_booklet.pdf', 'mock_a_2026_predict_question_booklet.pdf', 'mock_b_2026_predict_question_booklet.pdf', 'mock_c_2026_predict_question_booklet.pdf'],
-    sb: ['mock_2025_clone_sources_booklet.pdf', 'mock_a_2026_predict_sources_booklet.pdf', 'mock_b_2026_predict_sources_booklet.pdf', 'mock_c_2026_predict_sources_booklet.pdf'],
-    pack: ['mock_2025_clone.pdf', 'mock_a_2026_predict.pdf', 'mock_b_2026_predict.pdf', 'mock_c_2026_predict.pdf'],
+    qp: ['mock_a_2026_predict_question_booklet.pdf', 'mock_b_2026_predict_question_booklet.pdf', 'mock_c_2026_predict_question_booklet.pdf'],
+    sb: ['mock_a_2026_predict_sources_booklet.pdf', 'mock_b_2026_predict_sources_booklet.pdf', 'mock_c_2026_predict_sources_booklet.pdf'],
+    pack: ['mock_a_2026_predict.pdf', 'mock_b_2026_predict.pdf', 'mock_c_2026_predict.pdf'],
     type: 'Paper 1 (16p QP + 4p SB = 20p Pack)'
   },
   weimar_nazi_germany: {

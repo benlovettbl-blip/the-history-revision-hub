@@ -1,5 +1,6 @@
 {
   "unit_id": "great_war_part2",
+  "plain_english_verified": true,
   "lessons": {
     "lesson_1_enlistment": [
       {
@@ -42,7 +43,7 @@
           },
           {
             "badge": "URGENT APPEAL",
-            "stem": "To close the manpower gap quickly, Kitchener issued a national call for ____________ volunteers in August 1914."
+            "stem": "To quickly build up army numbers, Kitchener issued a national call for ____________ volunteers in August 1914."
           }
         ],
         "watch_out": "Britain did not force men to join in 1914—conscription only began in 1916 after volunteer numbers ran low."
@@ -63,7 +64,7 @@
           },
           {
             "hint": "Newspaper war appeal",
-            "bullet": "British newspapers called the war a righteous fight for small nations → inspired thousands to enlist"
+            "bullet": "British newspapers called the war a just fight for small nations → inspired thousands to enlist"
           }
         ],
         "context": [
@@ -87,7 +88,7 @@
           },
           {
             "badge": "MORAL CAUSE",
-            "stem": "British newspapers framed the war as a righteous fight to defend ____________ and protect ____________ nations."
+            "stem": "British newspapers called the war a just fight to defend ____________ and protect ____________ nations."
           }
         ],
         "watch_out": "Britain had no formal treaty forcing war for France—Germany's invasion of neutral Belgium brought Britain into the war."
@@ -145,7 +146,7 @@
         "passage": [
           {
             "hint": "Escaping harsh poverty",
-            "bullet": "Poor workers endured low pay, damp tenements, and twelve-hour factory shifts → army life looked much better"
+            "bullet": "Poor workers endured low pay, damp crowded flats, and twelve-hour factory shifts → army life looked much better"
           },
           {
             "hint": "Regular pay and kit",
@@ -163,7 +164,7 @@
           },
           {
             "hint": "Poor pre-war health",
-            "bullet": "Years of slum poverty harmed working-class health → army doctors turned away many undersized early volunteers"
+            "bullet": "Years of slum poverty harmed working-class health → army doctors turned away many small, unhealthy early volunteers"
           }
         ],
         "stems": [
@@ -421,7 +422,7 @@
           },
           {
             "hint": "Smarter artillery and planes",
-            "bullet": "Sound-ranging, spotter planes, and creeping barrages → located German guns and shielded advancing infantry"
+            "bullet": "Sound-tracking, spotter planes, and creeping barrages → located German guns and shielded advancing infantry"
           },
           {
             "hint": "1918 combined-arms win",
@@ -488,7 +489,7 @@
         "stems": [
           {
             "badge": "GLOBAL TROOPS",
-            "stem": "Across ____________ continents, Britain mobilised over ____________ colonial and dominion personnel for the war."
+            "stem": "Across ____________ continents, Britain called up over ____________ colonial and dominion soldiers for the war."
           },
           {
             "badge": "SUPPLY LIFELINE",
@@ -544,7 +545,7 @@
             "stem": "At Hollebeke, wounded ____________ fired his machine gun alone and became the first South Asian to win the ____________."
           }
         ],
-        "watch_out": "Every one of the 1.3 million Indian personnel in the Great War was a volunteer—conscription was never used in India."
+        "watch_out": "Every one of the 1.3 million Indian soldiers in the Great War was a volunteer—conscription was never used in India."
       },
       {
         "stage": 3,
@@ -634,7 +635,7 @@
             "stem": "Despite their sacrifice, British officers confined them in guarded ____________ camps and enforced strict racial ____________."
           }
         ],
-        "watch_out": "Even though they were classed as non-combat workers, Chinese Labour Corps men worked within shelling range and died from bombs, mines, and disease."
+        "watch_out": "Even as support workers behind the front line, Chinese Labour Corps men worked in shellfire and died from bombs, mines, and disease."
       },
       {
         "stage": 5,
@@ -922,11 +923,11 @@
           },
           {
             "hint": "Kiel sailors rebel",
-            "bullet": "Sailors at Kiel refused a suicidal final sea attack → sparked workers' strikes and uprisings across Germany"
+            "bullet": "Sailors at Kiel refused a hopeless final sea attack → sparked workers' strikes and uprisings across Germany"
           },
           {
             "hint": "Kaiser flees, ceasefire signed",
-            "bullet": "Kaiser Wilhelm fled to Holland → German envoys signed the Compiègne railway armistice on 11 November 1918"
+            "bullet": "Kaiser Wilhelm fled to Holland → German officials signed the Compiègne railway armistice on 11 November 1918"
           }
         ],
         "context": [
@@ -946,11 +947,11 @@
           },
           {
             "badge": "KIEL MUTINY",
-            "stem": "Refusing a suicidal final sea attack, sailors at ____________ mutinied and sparked ____________ across German cities."
+            "stem": "Refusing a hopeless final sea attack, sailors at ____________ mutinied and sparked ____________ across German cities."
           },
           {
             "badge": "11 NOVEMBER CEASEFIRE",
-            "stem": "After the Kaiser fled to ____________, German envoys signed the armistice inside Marshal Foch's ____________ at Compiègne."
+            "stem": "After the Kaiser fled to ____________, German officials signed the armistice inside Marshal Foch's ____________ at Compiègne."
           }
         ],
         "watch_out": "The 11 November 1918 Armistice only stopped the fighting—the formal peace treaty at Versailles was signed seven months later."
@@ -1008,7 +1009,7 @@
         "passage": [
           {
             "hint": "War Guilt and £6.6bn",
-            "bullet": "Article 231 forced sole war blame onto Germany → justified £6.6 billion in financial reparations"
+            "bullet": "Article 231 forced all war blame onto Germany → justified £6.6 billion in financial reparations"
           },
           {
             "hint": "Lost land and defences",
@@ -1032,7 +1033,7 @@
         "stems": [
           {
             "badge": "WAR GUILT CLAUSE",
-            "stem": "Forced by ____________ to accept sole blame for the war, Germany was ordered to pay ____________ in reparations."
+            "stem": "Forced by ____________ to accept all blame for the war, Germany was ordered to pay ____________ in reparations."
           },
           {
             "badge": "LAND AND ARMY CUTS",
@@ -1077,7 +1078,7 @@
         "stems": [
           {
             "badge": "KEYNES'S WARNING",
-            "stem": "Quitting the peace team, economist ____________ warned that a destructive ____________ peace would wreck European trade."
+            "stem": "Quitting the peace team, economist ____________ warned that a crushing ____________ peace would wreck European trade."
           },
           {
             "badge": "EXTREMIST DANGER",

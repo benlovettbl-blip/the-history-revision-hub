@@ -45,42 +45,8 @@ function esc(s) {
 }
 
 const BARCODE_SVG = `
-  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
-    <svg width="220" height="26" viewBox="0 0 220 26" xmlns="http://www.w3.org/2000/svg">
-      <rect x="0" y="0" width="220" height="26" fill="#ffffff"/>
-      <rect x="5" y="0" width="3" height="26" fill="#000000"/>
-      <rect x="11" y="0" width="2" height="26" fill="#000000"/>
-      <rect x="18" y="0" width="4" height="21" fill="#000000"/>
-      <rect x="25" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="31" y="0" width="5" height="21" fill="#000000"/>
-      <rect x="40" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="46" y="0" width="3" height="21" fill="#000000"/>
-      <rect x="54" y="0" width="5" height="21" fill="#000000"/>
-      <rect x="63" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="69" y="0" width="4" height="21" fill="#000000"/>
-      <rect x="78" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="84" y="0" width="5" height="21" fill="#000000"/>
-      <rect x="94" y="0" width="3" height="21" fill="#000000"/>
-      <rect x="101" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="108" y="0" width="4" height="21" fill="#000000"/>
-      <rect x="116" y="0" width="3" height="21" fill="#000000"/>
-      <rect x="124" y="0" width="5" height="21" fill="#000000"/>
-      <rect x="133" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="139" y="0" width="4" height="21" fill="#000000"/>
-      <rect x="148" y="0" width="3" height="21" fill="#000000"/>
-      <rect x="155" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="162" y="0" width="5" height="21" fill="#000000"/>
-      <rect x="171" y="0" width="3" height="21" fill="#000000"/>
-      <rect x="178" y="0" width="4" height="21" fill="#000000"/>
-      <rect x="186" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="193" y="0" width="5" height="21" fill="#000000"/>
-      <rect x="202" y="0" width="2" height="21" fill="#000000"/>
-      <rect x="208" y="0" width="2" height="26" fill="#000000"/>
-      <rect x="213" y="0" width="3" height="26" fill="#000000"/>
-    </svg>
-    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
-      H R H - 1 H I 0 - 1 2 - M O C K
-    </div>
+  <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
+    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
   </div>`;
 
 const MOCK_PAPERS = [
@@ -289,12 +255,6 @@ function buildMockQuestionBookletHtml(mock) {
 
   const renderInteriorPage = (pageNum, innerHtml, turnOver) => `
     <div class="page">
-      <div class="corner-reg-mark"></div>
-      <div class="scanner-margin-zone">
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-      </div>
       <div class="pearson-frame">${innerHtml}</div>
       <div class="pearson-page-footer">
         <div class="pearson-page-num">${pageNum}</div>
@@ -577,35 +537,7 @@ function buildMockQuestionBookletHtml(mock) {
       body { background: #fff; }
       .page { margin: 0; }
     }
-    .corner-reg-mark {
-      position: absolute;
-      top: 10mm;
-      left: 10mm;
-      width: 4.5mm;
-      height: 4.5mm;
-      background: #000;
-    }
-    .scanner-margin-zone {
-      position: absolute;
-      left: 0;
-      top: 25mm;
-      bottom: 25mm;
-      width: 14mm;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-around;
-      align-items: center;
-      pointer-events: none;
-    }
-    .scanner-text {
-      transform: rotate(-90deg);
-      white-space: nowrap;
-      font-size: 7pt;
-      font-weight: 800;
-      letter-spacing: 0.7px;
-      color: #3f3f46;
-    }
-    .pearson-frame {
+.pearson-frame {
       position: absolute;
       top: 14mm;
       left: 17mm;
@@ -707,11 +639,6 @@ function buildMockQuestionBookletHtml(mock) {
 <body>
   <!-- PAGE 1: OFFICIAL EXAM PAPER COVER -->
   <div class="page">
-    <div class="corner-reg-mark"></div>
-    <div class="scanner-margin-zone">
-      <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-      <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-    </div>
     <div class="pearson-frame" data-department-name="The History Department">
       <div class="cover-header">
         <div>
@@ -727,22 +654,13 @@ function buildMockQuestionBookletHtml(mock) {
         </div>
       </div>
 
-      <div class="candidate-box">
-        <div class="candidate-row">
-          <div class="candidate-cell">Surname<div style="height: 5mm;"></div></div>
-          <div class="candidate-cell">Other names<div style="height: 5mm;"></div></div>
-        </div>
-        <div class="candidate-row">
-          <div class="candidate-cell">
-            Centre Number
-            <div class="box-line">${'<span class="char-box"></span>'.repeat(5)}</div>
-          </div>
-          <div class="candidate-cell">
-            Candidate Number
-            <div class="box-line">${'<span class="char-box"></span>'.repeat(4)}</div>
-          </div>
-        </div>
-      </div>
+      <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9pt; background: #fff;">
+        <tr>
+          <td style="border: 1.5px solid #000; padding: 7px 10px; width: 52%;"><strong>Pupil Name:</strong></td>
+          <td style="border: 1.5px solid #000; padding: 7px 10px; width: 28%;"><strong>Class:</strong></td>
+          <td style="border: 1.5px solid #000; padding: 7px 10px; width: 20%;"><strong>Date:</strong></td>
+        </tr>
+      </table>
 
       <div class="paper-banner">
         <div>
@@ -763,12 +681,12 @@ function buildMockQuestionBookletHtml(mock) {
       <div class="instr-box">
         <div class="instr-title">Instructions</div>
         <ul style="margin: 0; padding-left: 18px;">
-          <li>Use black ink or ball-point pen.</li>
+          <li>Write clearly in black or blue pen.</li>
           <li>Fill in the boxes at the top of this page with your name and class details.</li>
           <li>There are two sections in this question paper:
             <strong>Answer ALL questions in Section A (Q1, Q2(a), Q2(b))</strong> and
             <strong>Answer Questions 3 and 4, and EITHER Question 5 OR Question 6 in Section B</strong>.</li>
-          <li>Answer the questions in the spaces provided &mdash; there may be more space than you need.</li>
+          <li>Write your responses on the lined spaces provided (continue on extra paper if required).</li>
         </ul>
       </div>
 
@@ -776,14 +694,14 @@ function buildMockQuestionBookletHtml(mock) {
         <div class="instr-title">Information</div>
         <ul style="margin: 0; padding-left: 18px;">
           <li>The total mark for this paper is <strong>56</strong> (52 marks + <strong>4 marks for SPaG</strong> on Question 5 or Question 6).</li>
-          <li>The marks for each question are shown in brackets &mdash; use this as a guide as to how much time to spend on each question (<strong>Section A: ~25 mins; Section B: ~55 mins</strong>).</li>
+          <li>Mark allocations are printed beside each question to help you pace your timing. (<strong>Section A: ~25 mins; Section B: ~55 mins</strong>).</li>
         </ul>
       </div>
 
       <div class="instr-box" style="margin-bottom: auto;">
         <div class="instr-title">Advice</div>
         <ul style="margin: 0; padding-left: 18px;">
-          <li>Read each question carefully before you start to answer it.</li>
+          <li>Read every prompt and source carefully before writing.</li>
           <li>Keep an eye on the time; leave 5 minutes to proofread your Section B extended essay for specialist military vocabulary and accurate SPaG.</li>
         </ul>
       </div>

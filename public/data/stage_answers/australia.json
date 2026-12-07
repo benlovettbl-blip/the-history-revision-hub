@@ -1,5 +1,6 @@
 {
   "unit_id": "australia",
+  "plain_english_verified": true,
   "lessons": {
     "lesson_1": [
       {
@@ -191,7 +192,7 @@
           },
           {
             "hint": "Empty land myth",
-            "bullet": "British lawyers declared the land terra nullius, land belonging to nobody → erased First Nations legal sovereignty"
+            "bullet": "British lawyers declared the land terra nullius, land belonging to nobody → erased First Nations land rights"
           },
           {
             "hint": "No treaties signed",
@@ -219,7 +220,7 @@
           },
           {
             "badge": "LASTING DISPOSSESSION",
-            "stem": "Consequently, Britain negotiated zero ____________ with clan elders and stripped First Nations peoples of ____________."
+            "stem": "As a result, Britain negotiated zero ____________ with clan elders and stripped First Nations peoples of ____________."
           }
         ],
         "watch_out": "Terra nullius did not mean the British saw zero people—it meant European law refused to recognise Indigenous land ownership.",
@@ -559,7 +560,7 @@
           },
           {
             "hint": "Double alienation",
-            "bullet": "Dismissed by later British officials yet estranged from traditional kin → left isolated between two cultures"
+            "bullet": "Dismissed by later British officials yet cut off from his own clan → left isolated between two cultures"
           }
         ],
         "context": [
@@ -586,7 +587,7 @@
             "stem": "Shunned by new ____________ and distanced from ____________, he spent his later years caught between two worlds."
           }
         ],
-        "watch_out": "Bennelong was not a passive collaborator—initially kidnapped by force, he used diplomacy strategically to navigate invasion.",
+        "watch_out": "Bennelong was not a willing helper—first kidnapped by force, he used clever diplomacy to deal with British invasion.",
         "prose_hash": "531548cc56",
         "prose_fp": "5253b9ea",
         "question_hash": "113d6ecf61"
@@ -610,7 +611,7 @@
         "context": [
           {
             "hint": "Asymmetric tactics",
-            "bullet": "Spears could not match musket volleys in open fields → hit-and-run bush ambushes neutralised British firepower"
+            "bullet": "Spears could not match musket volleys in open fields → hit-and-run bush ambushes got round British guns"
           },
           {
             "hint": "Rose Hill farms",
@@ -665,7 +666,7 @@
         "stems": [
           {
             "badge": "RESOURCE LOSS",
-            "stem": "Conflict intensified along the ____________ when British farms cut Dharug families off from vital ____________ and fishing waters."
+            "stem": "Fighting grew fiercer along the ____________ when British farms cut Dharug families off from vital ____________ and fishing waters."
           },
           {
             "badge": "RUTHLESS ORDERS",
@@ -676,7 +677,7 @@
             "stem": "Organised resistance collapsed in 1802 after ____________ was killed in an ambush and his head was sent to ____________."
           }
         ],
-        "watch_out": "Early Australian colonisation was never peaceful settlement—governors deployed redcoats and shoot-on-sight decrees in open frontier war.",
+        "watch_out": "Early Australian colonisation was never peaceful—governors sent redcoat soldiers and shoot-on-sight orders in open frontier war.",
         "prose_hash": "38bdfed701",
         "prose_fp": "5038afc2",
         "question_hash": "5d89d72063"
@@ -692,7 +693,7 @@
           },
           {
             "hint": "Midlands land seizure",
-            "bullet": "Pastoralists overran fertile Tasmanian Midlands grasslands with sheep → destroyed essential Palawa kangaroo hunting grounds"
+            "bullet": "Sheep farmers overran fertile Tasmanian Midlands grasslands → destroyed essential Palawa kangaroo hunting grounds"
           },
           {
             "hint": "Frontier atrocities",
@@ -736,7 +737,7 @@
             "bullet": "Palawa warriors knew rugged Tasmanian forests intimately → slipped silently through gaps in the cordon"
           },
           {
-            "hint": "Unwieldy military sweep",
+            "hint": "Clumsy army sweep",
             "bullet": "Rough terrain, thick scrub, and foul weather broke up the 2,200-man line → created wide openings"
           },
           {
@@ -756,8 +757,8 @@
         ],
         "stems": [
           {
-            "badge": "MASSIVE MOBILISATION",
-            "stem": "After declaring martial law in 1828, Governor Arthur deployed ____________ in October 1830 to sweep Palawa clans toward ____________."
+            "badge": "BLACK LINE SWEEP",
+            "stem": "After declaring martial law in 1828, Governor Arthur sent ____________ in October 1830 to push Palawa clans toward ____________."
           },
           {
             "badge": "TACTICAL FAILURE",
@@ -768,7 +769,7 @@
             "stem": "Despite spending ____________ over seven weeks, the operation captured only ____________, proving conventional sweeps ineffective."
           }
         ],
-        "watch_out": "Martial law in 1828 meant Palawa people—nominally claimed as British subjects—were legally treated as an enemy army to be shot.",
+        "watch_out": "Martial law in 1828 meant Palawa people—called British subjects on paper—were treated like an enemy army to be shot.",
         "prose_hash": "718d532084",
         "prose_fp": "ee06040a",
         "question_hash": "888a1d94d3"
@@ -837,11 +838,11 @@
         "context": [
           {
             "hint": "Meaning of squatter",
-            "bullet": "Australian squatters were rich pastoralists occupying Crown land illegally → later gained powerful political dominance"
+            "bullet": "Australian squatters were rich sheep farmers grabbing Crown land illegally → later gained huge political power"
           },
           {
             "hint": "Terra nullius engine",
-            "bullet": "Absence of Indigenous treaties let pastoralists claim open grasslands freely → rapidly widened mainland frontier wars"
+            "bullet": "Lack of Indigenous treaties let sheep farmers claim grasslands freely → quickly spread mainland frontier wars"
           }
         ],
         "stems": [
@@ -851,7 +852,7 @@
           },
           {
             "badge": "SEIZING COUNTRY",
-            "stem": "Crossing the Blue Mountains, pastoralists known as ____________ fenced off sacred ____________ and occupied vast inland runs."
+            "stem": "Crossing the Blue Mountains, sheep farmers known as ____________ fenced off sacred ____________ and seized huge inland runs."
           },
           {
             "badge": "ECOLOGICAL CONFLICT",
@@ -871,8 +872,8 @@
             "bullet": "Stockmen slaughtered twenty-eight peaceful Wirrayaraay elders, women, and children → burned bodies to hide evidence"
           },
           {
-            "hint": "Unprecedented executions",
-            "bullet": "Governor Gipps pursued two Sydney trials → seven white perpetrators were hanged for murdering Aboriginal people"
+            "hint": "Rare white executions",
+            "bullet": "Governor Gipps pursued two Sydney trials → seven white killers were hanged for murdering Aboriginal people"
           },
           {
             "hint": "Conspiracy of silence",
@@ -896,7 +897,7 @@
           },
           {
             "badge": "HISTORIC VERDICT",
-            "stem": "Backed by Governor ____________, a second Sydney trial ended with ____________ being executed—an unprecedented legal ruling."
+            "stem": "Backed by Governor ____________, a second Sydney trial ended with ____________ being hanged—a shock legal ruling."
           },
           {
             "badge": "DARK CONSEQUENCE",
@@ -1005,7 +1006,7 @@
         "passage": [
           {
             "hint": "Southern Cross oath",
-            "bullet": "Ballarat Reform League diggers built Eureka’s wooden palisade → swore allegiance beneath the Southern Cross flag"
+            "bullet": "Ballarat Reform League diggers built Eureka’s wooden stockade → swore allegiance beneath the Southern Cross flag"
           },
           {
             "hint": "Bloody dawn storming",
@@ -1013,7 +1014,7 @@
           },
           {
             "hint": "Public outrage & reform",
-            "bullet": "Melbourne juries acquitted rebel leaders → forced authorities to scrap licences and grant male suffrage"
+            "bullet": "Melbourne juries cleared rebel leaders → forced officials to scrap licences and give men the vote"
           }
         ],
         "context": [
@@ -1029,7 +1030,7 @@
         "stems": [
           {
             "badge": "ARMED STAND",
-            "stem": "Swearing an oath beneath the ____________, Ballarat Reform League miners erected a timber barricade at Eureka."
+            "stem": "Swearing an oath beneath the ____________, Ballarat Reform League miners built a wooden wall at Eureka."
           },
           {
             "badge": "MILITARY DEFEAT",
@@ -1050,7 +1051,7 @@
         "passage": [
           {
             "hint": "Economic jealousy",
-            "bullet": "Over 40,000 Chinese miners worked cooperatively on abandoned claims → sparked resentful white scapegoating"
+            "bullet": "Over 40,000 Chinese miners worked together on abandoned claims → sparked resentful white scapegoating"
           },
           {
             "hint": "Lambing Flat violence",
@@ -1068,21 +1069,21 @@
           },
           {
             "hint": "Rigged language test",
-            "bullet": "Officials gave dictation tests in unfamiliar European languages → ensured non-white applicants systematically failed"
+            "bullet": "Officials gave dictation tests in unfamiliar European languages → made sure non-white applicants always failed"
           }
         ],
         "stems": [
           {
             "badge": "GOLDFIELD SCAPEGOATING",
-            "stem": "Envying the cooperative success of over 40,000 ____________, European prospectors accused them of wasting water and undercutting wages."
+            "stem": "Envying the teamwork success of over 40,000 ____________, European miners accused them of wasting water and undercutting wages."
           },
           {
             "badge": "MOB VIOLENCE",
-            "stem": "Racial hatred erupted during the 1861 ____________, where white crowds violently ransacked Chinese diggings."
+            "stem": "Racial hatred erupted during the 1861 ____________, where white crowds smashed and looted Chinese camps."
           },
           {
             "badge": "NATIONAL EXCLUSION",
-            "stem": "At Federation in 1901, Parliament enshrined the ____________ through the ____________, using dictation tests to block non-European migrants."
+            "stem": "At Federation in 1901, Parliament put the ____________ into law through the ____________, using rigged tests to block non-European migrants."
           }
         ],
         "watch_out": "The 1901 dictation test was deliberately rigged—officials switched to obscure European languages so non-white migrants would fail.",
@@ -1095,7 +1096,7 @@
         "passage": [
           {
             "hint": "Post-Federation exclusion",
-            "bullet": "Federation denied Indigenous citizenship and enabled Stolen Generations child removals → entrenched systemic dispossession"
+            "bullet": "Federation denied Indigenous citizenship and enabled Stolen Generations child removals → locked in loss of land and rights"
           },
           {
             "hint": "Activist persistence",
@@ -1123,14 +1124,14 @@
           },
           {
             "badge": "LANDMARK JUDGMENT",
-            "stem": "Decades of campaigning culminated in 1992 when the High Court’s ____________ decision formally recognised Indigenous ____________."
+            "stem": "Years of campaigning paid off in 1992 when the High Court’s ____________ ruling finally recognised Indigenous ____________."
           },
           {
             "badge": "ENDING THE FICTION",
-            "stem": "By acknowledging pre-existing customary law, the court finally overturned ____________ after more than two hundred years."
+            "stem": "By recognising traditional Indigenous law, the court finally overturned ____________ after more than two hundred years."
           }
         ],
-        "watch_out": "Mabo did not grant new land from the Crown—the High Court recognised pre-existing Native Title that predated 1788.",
+        "watch_out": "Mabo did not give new Crown land away—the High Court recognised Native Title that existed long before 1788.",
         "prose_hash": "92795c78bd",
         "prose_fp": "7b5ca5f5",
         "question_hash": "06575fbb78"

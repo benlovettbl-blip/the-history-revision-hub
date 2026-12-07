@@ -51,7 +51,7 @@ const UNITS = [
     pdfDir: path.join(BASE_DIR, 'public', 'pdfs', 'mocks', 'edexcel_medicine'),
     htmlDir: path.join(BASE_DIR, 'public', 'units', 'edexcel_medicine'),
     rawDir: path.join(BASE_DIR, 'data', 'raw_mocks', 'edexcel_medicine'),
-    mocks: ['mock_2025_clone', 'mock_a_2026_predict', 'mock_b_2026_predict', 'mock_c_2026_predict'],
+    mocks: ['mock_a_2026_predict', 'mock_b_2026_predict', 'mock_c_2026_predict'],
     types: ['question_booklet', 'sources_booklet', 'complete_pack']
   },
   {

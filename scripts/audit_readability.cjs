@@ -30,6 +30,21 @@ const path = require('path');
 const DATA_DIR = path.resolve(__dirname, '..', 'data');
 const STAGE_ANSWERS_DIR = path.resolve(__dirname, '..', 'public', 'data', 'stage_answers');
 const MAX_SPOTLIGHT_HINT_WORDS = 7;
+const MAX_PLAIN_SPOTLIGHT_HINT_WORDS = 4;
+const MAX_PLAIN_SPOTLIGHT_BULLET_WORDS = 20;
+const MAX_PLAIN_SPOTLIGHT_WATCHOUT_WORDS = 25;
+
+const SPOTLIGHT_HTML_OR_MD_RE = /<\/?[a-z][^>]*>|\*\*[^*]+\*\*/i;
+const SPOTLIGHT_RUBRIC_META_RE =
+  /\b(AO[1-4]|Level\s*[1-4](?:–|-)[1-4]|Q[1-6]\b|top-level marks|mark scheme|Link facts directly to the question|Tie specific evidence squarely|Anchor (?:specific|exact) names|use causal connective|Connects back to|Leads to Stage|Key evidence from paragraph|paragraph \[\d+\.\d+\]|without Q1 provenance)\b/i;
+const SPOTLIGHT_GENERIC_STEM_RE =
+  /^(?:Driven by _{3,}|By deploying _{3,}|Consequently, _{3,}|Pressured by _{3,}|Rooted in _{3,}|Faced with serious challenges|Enforcing _{3,} across|As a result of _{3,}|Drawing on wider conditions|As a consequence of _{3,}|Connecting this to wider developments|A central feature of|A defining feature of|This proved decisive for|While (?:urban elites|elite groups|authorities|rulers) enjoyed|Although _{3,} (?:remained|banned)|Ultimately, _{3,} mattered most|For ordinary families|In a society shaped by)/i;
+const SPOTLIGHT_TITLE_EXEMPT_RE =
+  /\b(?:Acts?\s+of\s+Supremacy|Oath\s+of\s+Supremacy|Truman\s+Doctrine|Doctrine\s+of\s+Lapse|Brezhnev\s+Doctrine|Monroe\s+Doctrine|Two-Power\s+Standard|Pals\s+Battalions|Hindenburg\s+Line|White\s+Australia\s+Policy|Native\s+Title)\b/gi;
+const SPOTLIGHT_PLAIN_ENGLISH_RE =
+  /\b(deploy(?:ed|ing|ment)?|utilis(?:e|ed|ing|ation)|implement(?:ed|ing|ation)?|consolidat(?:e|ed|ing|ion)|culminat(?:e|ed|ing|ion)|precipitat(?:e|ed|ing)|exacerbat(?:e|ed|ing)|catalys(?:e|ed|ing)|facilitat(?:e|ed|ing)|ameliorat(?:e|ed|ing)|perpetuat(?:e|ed|ing)|legitimis(?:e|ed|ing)|marginali[sz](?:e|ed|ing)|disenfranchis(?:e|ed|ing)|neutralis(?:e|ed|ing)|eradicat(?:e|ed|ing)|curtail(?:ed|ing)?|bolster(?:ed|ing)?|galvanis(?:e|ed|ing)|spearhead(?:ed|ing)?|orchestrat(?:e|ed|ing)|compel(?:led|ling)?|demonstrat(?:e|ed|es|ing)|prioritis(?:e|ed|ing)|expropriat(?:e|ed|ing)|annihilat(?:e|ed|ing)|liquidat(?:e|ed|ing)|subjugat(?:e|ed|ing)|coerc(?:e|ed|ing|ion)|quell(?:ed|ing)?|thwart(?:ed|ing)?|acquiesc(?:e|ed|ing)|placat(?:e|ed|ing)|circumvent(?:ed|ing)?|subvert(?:ed|ing)?|instigat(?:e|ed|ing)|proliferat(?:e|ed|ing)|intensif(?:y|ied|ies)|diminish(?:ed|ing)?|outmatch(?:ed|ing)?|systematically|simultaneously|subsequently|consequently|predominantly|fundamentally|markedly|inexorably|relentlessly|unanimously|ostensibly|unilaterally|disproportionately|nominally|estranged|unwieldy|laden|hitherto|thereby|whereby|wherein|thereafter|amidst|whilst|forthwith|beset|bereft|unprecedented|insurmountable|impregnable|untenable|debilitating|gruelling|cataclysmic|draconian|fervour|ardent|staunch|tumultuous|stringent|arduous|exhilarating|dazzling|drudgery|destitute|impoverished|entrenched|unfettered|irreversible|pedigree|catatonic|malfunctions?|illiterate|precarious|fractious|volatile|traverses|howitzers?|flash-spotting|sound-ranging|breech-loading|salvos?|fusillade|enfilade|casemates?|redoubts?|parapets?|salients?|emplacements?|ordnance|fungal|putrefaction|obliteration|catapulted|pastoralists?|collaborator|enshrined|acquitted|predated|tenements|undersized|righteous|personnel|non-combat|mobilised|supremacy|hegemony|autonomy|autonomous|bureaucratic|archaic|polygamous|stratification|demographics|historiography|historiographical|pragmatism|jingoism)\b/gi;
+const SPOTLIGHT_ABSTRACT_BADGE_RE =
+  /\b(DOCTRINE|SUPREMACY|MECHANISM|SIGNIFICANCE|PRAGMATISM|POLYGAMOUS|EPIROTE|DILEMMA|ENFORCEMENT|CONTINUITY|SOVEREIGNTY|HEGEMONY|LEGITIMACY|SUBVERSION|EXPROPRIATION|PROLIFERATION|BUREAUCRACY|INTERVENTION|RETRIBUTION|CAPITULATION|ANNEXATION|INSURRECTION|STRATIFICATION|RADICALISATION|POLARISATION|MOBILISATION|AUTONOMY|IDEOLOGICAL)\b/g;
 
 const THRESHOLDS = {
   KS2: { label: 'KS2 (Ages 7–11)', maxAvgWps: 15.5, hardMaxSent: 22, minParas: 1 },
@@ -326,7 +341,7 @@ function checkLexicalAndSpelling(rawVal, cohort, prefix, violations, opts = {}) 
   }
 }
 
-function auditSpotlightStageAnswers(unitId, cohort, rules, violations) {
+function auditSpotlightStageAnswers(unitId, cohort, rules, violations, auditOpts = {}) {
   const spotlightPath = path.join(STAGE_ANSWERS_DIR, `${unitId}.json`);
   if (!fs.existsSync(spotlightPath)) return;
 
@@ -342,6 +357,7 @@ function auditSpotlightStageAnswers(unitId, cohort, rules, violations) {
     spotlightData && spotlightData.lessons && typeof spotlightData.lessons === 'object'
       ? spotlightData.lessons
       : {};
+  const plainStrict = Boolean(spotlightData.plain_english_verified || auditOpts.spotlightStrict);
 
   function checkSpotlightText(rawVal, lKey, stageNum, fieldLabel, opts = {}) {
     if (typeof rawVal !== 'string' || !rawVal.trim()) return;
@@ -353,11 +369,53 @@ function auditSpotlightStageAnswers(unitId, cohort, rules, violations) {
       includeSpotlightPrecedent: true,
     });
 
-    // b) Hint simplicity (<= 7 words)
+    if (plainStrict) {
+      if (SPOTLIGHT_HTML_OR_MD_RE.test(rawVal)) {
+        violations.push(`${prefix} Contains raw HTML or markdown tags: "${rawVal.slice(0, 90)}"`);
+      }
+      if (SPOTLIGHT_RUBRIC_META_RE.test(rawVal)) {
+        violations.push(`${prefix} Contains examiner/rubric meta-boilerplate: "${txt.slice(0, 90)}"`);
+      }
+      if (opts.isHint && /^Key point \d+$/i.test(txt)) {
+        violations.push(`${prefix} Placeholder hint "${txt}" must be replaced with plain cue words`);
+      }
+      if (opts.isStem && SPOTLIGHT_GENERIC_STEM_RE.test(txt)) {
+        violations.push(`${prefix} Generic auto-template stem: "${txt.slice(0, 90)}"`);
+      }
+      if (opts.isBadge) {
+        const badgeHits = txt.match(SPOTLIGHT_ABSTRACT_BADGE_RE) || [];
+        if (badgeHits.length) {
+          violations.push(`${prefix} Abstract badge term [${[...new Set(badgeHits)].join(', ')}] in "${txt}"`);
+        }
+      } else {
+        const cleanedPlain = txt
+          .replace(PROPER_NOUN_JARGON_EXEMPT_RE, ' ')
+          .replace(SPOTLIGHT_TITLE_EXEMPT_RE, ' ');
+        const plainHits = cleanedPlain.match(SPOTLIGHT_PLAIN_ENGLISH_RE) || [];
+        if (plainHits.length) {
+          violations.push(`${prefix} Non-plain-English jargon [${[...new Set(plainHits)].join(', ')}]: "${txt.slice(0, 100)}"`);
+        }
+      }
+      if (opts.isBullet) {
+        const bw = countWords(txt.replace(/→/g, ' ')).length;
+        if (bw > MAX_PLAIN_SPOTLIGHT_BULLET_WORDS) {
+          violations.push(`${prefix} Bullet is ${bw}w (cap <= ${MAX_PLAIN_SPOTLIGHT_BULLET_WORDS}w): "${txt.slice(0, 100)}"`);
+        }
+      }
+      if (opts.isWatchOut) {
+        const ww = countWords(txt).length;
+        if (ww > MAX_PLAIN_SPOTLIGHT_WATCHOUT_WORDS) {
+          violations.push(`${prefix} watch_out is ${ww}w (cap <= ${MAX_PLAIN_SPOTLIGHT_WATCHOUT_WORDS}w): "${txt.slice(0, 100)}"`);
+        }
+      }
+    }
+
+    // b) Hint simplicity (<= 4 words on plain-English verified units; <= 7 words legacy)
     if (opts.isHint) {
+      const hintCap = plainStrict ? MAX_PLAIN_SPOTLIGHT_HINT_WORDS : MAX_SPOTLIGHT_HINT_WORDS;
       const hw = countWords(txt).length;
-      if (hw > MAX_SPOTLIGHT_HINT_WORDS) {
-        violations.push(`${prefix} Spotlight ${lKey} S${stageNum} hint >${MAX_SPOTLIGHT_HINT_WORDS}w (${hw}w): "${txt}"`);
+      if (hw > hintCap) {
+        violations.push(`${prefix} Spotlight ${lKey} S${stageNum} hint >${hintCap}w (${hw}w): "${txt}"`);
       }
     }
 
@@ -393,7 +451,7 @@ function auditSpotlightStageAnswers(unitId, cohort, rules, violations) {
         st.passage.forEach((item, i) => {
           if (!item || typeof item !== 'object') return;
           checkSpotlightText(item.hint, lKey, stageNum, `passage[${i}].hint`, { isHint: true, noParens: true });
-          checkSpotlightText(item.bullet, lKey, stageNum, `passage[${i}].bullet`, { checkLength: true, noParens: true });
+          checkSpotlightText(item.bullet, lKey, stageNum, `passage[${i}].bullet`, { isBullet: true, checkLength: true, noParens: true });
         });
       }
 
@@ -401,20 +459,20 @@ function auditSpotlightStageAnswers(unitId, cohort, rules, violations) {
         st.context.forEach((item, i) => {
           if (!item || typeof item !== 'object') return;
           checkSpotlightText(item.hint, lKey, stageNum, `context[${i}].hint`, { isHint: true, noParens: true });
-          checkSpotlightText(item.bullet, lKey, stageNum, `context[${i}].bullet`, { checkLength: true, noParens: true });
+          checkSpotlightText(item.bullet, lKey, stageNum, `context[${i}].bullet`, { isBullet: true, checkLength: true, noParens: true });
         });
       }
 
       if (Array.isArray(st.stems)) {
         st.stems.forEach((item, i) => {
           if (!item || typeof item !== 'object') return;
-          checkSpotlightText(item.badge, lKey, stageNum, `stems[${i}].badge`, {});
-          checkSpotlightText(item.stem, lKey, stageNum, `stems[${i}].stem`, { checkLength: true, noParens: true });
+          checkSpotlightText(item.badge, lKey, stageNum, `stems[${i}].badge`, { isBadge: true });
+          checkSpotlightText(item.stem, lKey, stageNum, `stems[${i}].stem`, { isStem: true, checkLength: true, noParens: true });
         });
       }
 
       if (typeof st.watch_out === 'string') {
-        checkSpotlightText(st.watch_out, lKey, stageNum, 'watch_out', { checkLength: true, noParens: true });
+        checkSpotlightText(st.watch_out, lKey, stageNum, 'watch_out', { isWatchOut: true, checkLength: true, noParens: true });
       }
     }
   }
@@ -973,7 +1031,7 @@ function auditNonNarrativeSurfaces(unitId, data, cohort, violations) {
   }
 }
 
-function auditUnit(unitId) {
+function auditUnit(unitId, auditOpts = {}) {
   const filePath = path.join(DATA_DIR, `${unitId}.json`);
   if (!fs.existsSync(filePath)) {
     throw new Error(`Unit file not found: ${filePath}`);
@@ -1070,7 +1128,7 @@ function auditUnit(unitId) {
     });
   });
 
-  auditSpotlightStageAnswers(unitId, cohort, rules, violations);
+  auditSpotlightStageAnswers(unitId, cohort, rules, violations, auditOpts);
   auditNonNarrativeSurfaces(unitId, data, cohort, violations);
 
   const avgWps = unitSents ? unitWords / unitSents : 0;
@@ -1095,12 +1153,13 @@ function auditUnit(unitId) {
 function main() {
   const args = process.argv.slice(2);
   const strict = args.includes('--strict');
+  const spotlightStrict = args.includes('--spotlight-strict');
   const unitArgs = args.filter((a) => !a.startsWith('--'));
 
   if (unitArgs.length > 0) {
     let totalViolations = 0;
     for (const u of unitArgs) {
-      const res = auditUnit(u);
+      const res = auditUnit(u, { spotlightStrict });
       console.log(
         `\n📖 READABILITY AUDIT: ${res.unitId} [${res.cohort}] — Avg ${res.avgWps} w/sent (cap ${res.rules.maxAvgWps}) | Max ${res.maxSent}w (cap ${res.rules.hardMaxSent}w) | FK Reading Age ${res.readingAge}`
       );
@@ -1140,7 +1199,7 @@ function main() {
     const id = f.replace(/\.json$/, '');
     const parsed = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
     if (!Array.isArray((parsed.data || parsed).lessons)) continue;
-    const r = auditUnit(id);
+    const r = auditUnit(id, { spotlightStrict });
     if (r.sents > 0) results.push(r);
   }
 

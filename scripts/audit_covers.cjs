@@ -25,7 +25,7 @@ async function auditCovers() {
       expectedMarks: '56'
     })),
     // Medicine
-    ...['mock_2025_clone', 'mock_a_2026_predict', 'mock_b_2026_predict', 'mock_c_2026_predict'].map(id => ({
+    ...['mock_a_2026_predict', 'mock_b_2026_predict', 'mock_c_2026_predict'].map(id => ({
       path: `public/pdfs/mocks/edexcel_medicine/${id}_question_booklet.pdf`,
       id,
       expectedCode: '1HI0/11',

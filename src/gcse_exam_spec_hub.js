@@ -1345,7 +1345,7 @@ function renderBlueprintStripHTML(unitId, specProgress) {
   const hasRedAmber = (specProgress?.redOrAmberLessonIndices?.size || 0) > 0;
 
   return `
-    <section class="ehub-blueprint-card" aria-label="Official Exam Paper Structure">
+    <section class="ehub-blueprint-card" aria-label="Exam Paper Structure Guide">
       <div class="ehub-bp-head">
         <div class="ehub-bp-title-row">
           <span class="ehub-bp-badge">${escapeHtml(bp.code)} &bull; ${escapeHtml(bp.duration)}</span>

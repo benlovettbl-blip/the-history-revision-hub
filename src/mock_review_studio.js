@@ -3411,7 +3411,7 @@ function renderDashboardAndShelvesHTML(analysis) {
     dashboardHtml: `
       <div class="mrs-card-head">
         <h3 class="mrs-card-title"><i class="fa-solid fa-chart-line" style="color:#2563eb;"></i> Live Mock Score &amp; Diagnosis</h3>
-        <span style="font-size:0.75rem;color:#64748b;font-weight:700;">Indicative Edexcel 2025 boundaries (scaled if partial mock)</span>
+        <span style="font-size:0.75rem;color:#64748b;font-weight:700;">Indicative published 2025 boundaries for Edexcel 1HI0 (scaled if partial mock; independent Hub tool, not endorsed by Pearson)</span>
       </div>
       <div class="mrs-band-banner is-${esc(band.id)}">
         <span class="mrs-band-pill">${esc(band.label)}</span>
@@ -4000,7 +4000,10 @@ function renderFullStudio(root, st) {
       <!-- Setup Card -->
       <section class="mrs-card" aria-label="Mock Setup & Revision Habits">
         <div class="mrs-card-head">
-          <h2 class="mrs-card-title"><i class="fa-solid fa-clipboard-check" style="color:#1d4ed8;"></i> Year 11 Edexcel (1HI0) Mock Review &amp; Revision Builder</h2>
+          <div>
+            <h2 class="mrs-card-title"><i class="fa-solid fa-clipboard-check" style="color:#1d4ed8;"></i> GCSE Mock Review &amp; Revision Builder (for Edexcel 1HI0)</h2>
+            <div style="font-size:0.76rem;color:#64748b;margin-top:2px;">Independent diagnostic tool by The History Revision Hub — not affiliated with or endorsed by Pearson Education Ltd.</div>
+          </div>
           <span class="mrs-privacy-pill"><i class="fa-solid fa-shield-halved"></i> Saved only on this device (0 server upload)</span>
         </div>
 

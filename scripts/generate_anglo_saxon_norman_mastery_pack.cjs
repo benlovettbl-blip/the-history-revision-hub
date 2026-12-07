@@ -39,42 +39,8 @@ function esc(s) {
 }
 
 const BARCODE_SVG = `
-  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
-    <svg width="220" height="28" viewBox="0 0 220 28" xmlns="http://www.w3.org/2000/svg">
-      <rect x="0" y="0" width="220" height="28" fill="#ffffff"/>
-      <rect x="5" y="0" width="3" height="28" fill="#000000"/>
-      <rect x="11" y="0" width="2" height="28" fill="#000000"/>
-      <rect x="18" y="0" width="4" height="23" fill="#000000"/>
-      <rect x="25" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="31" y="0" width="5" height="23" fill="#000000"/>
-      <rect x="40" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="46" y="0" width="3" height="23" fill="#000000"/>
-      <rect x="54" y="0" width="5" height="23" fill="#000000"/>
-      <rect x="63" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="69" y="0" width="4" height="23" fill="#000000"/>
-      <rect x="78" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="84" y="0" width="5" height="23" fill="#000000"/>
-      <rect x="94" y="0" width="3" height="23" fill="#000000"/>
-      <rect x="101" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="108" y="0" width="4" height="23" fill="#000000"/>
-      <rect x="116" y="0" width="3" height="23" fill="#000000"/>
-      <rect x="124" y="0" width="5" height="23" fill="#000000"/>
-      <rect x="133" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="139" y="0" width="4" height="23" fill="#000000"/>
-      <rect x="148" y="0" width="3" height="23" fill="#000000"/>
-      <rect x="155" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="162" y="0" width="5" height="23" fill="#000000"/>
-      <rect x="171" y="0" width="3" height="23" fill="#000000"/>
-      <rect x="178" y="0" width="4" height="23" fill="#000000"/>
-      <rect x="186" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="193" y="0" width="5" height="23" fill="#000000"/>
-      <rect x="202" y="0" width="2" height="23" fill="#000000"/>
-      <rect x="208" y="0" width="2" height="28" fill="#000000"/>
-      <rect x="213" y="0" width="3" height="28" fill="#000000"/>
-    </svg>
-    <div style="font-family: 'Courier New', monospace; font-size: 7.5pt; font-weight: bold; letter-spacing: 2px;">
-      H R H - 1 H I 0 - B 1 - M O C K
-    </div>
+  <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
+    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
   </div>`;
 
 const MOCK_PAPERS = [
@@ -221,12 +187,6 @@ function buildMockQuestionBookletHtml(mock) {
 
   const renderInteriorPage = (pageNum, innerHtml, turnOver) => `
     <div class="page">
-      <div class="corner-reg-mark"></div>
-      <div class="scanner-margin-zone">
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-      </div>
       <div class="pearson-frame">${innerHtml}</div>
       <div class="pearson-page-footer">
         <div class="pearson-page-num">${pageNum}</div>
@@ -266,21 +226,11 @@ function buildMockQuestionBookletHtml(mock) {
       }
       .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     }
-    .corner-reg-mark { position: absolute; top: 7mm; left: 12mm; width: 26px; height: 4.5px; background: #000000; }
-    .pearson-frame {
+.pearson-frame {
       border: 1.2px solid #52525b; border-radius: 8px; padding: 16px 20px; margin-right: 12mm;
       flex: 1; display: flex; flex-direction: column; position: relative; background: #ffffff; overflow: hidden;
     }
-    .scanner-margin-zone {
-      position: absolute; right: 3mm; top: 12mm; bottom: 16mm; width: 10mm;
-      display: flex; flex-direction: column; justify-content: space-around; align-items: center;
-      border-left: 1px dotted #a1a1aa; padding-left: 2px; pointer-events: none;
-    }
-    .scanner-text {
-      writing-mode: vertical-rl; transform: rotate(180deg); font-size: 8pt; font-weight: 700;
-      color: #71717a; letter-spacing: 1.5px; white-space: nowrap; user-select: none;
-    }
-    .pearson-page-footer {
+.pearson-page-footer {
       height: 17mm; margin-top: 3.5mm; margin-right: 12mm;
       display: flex; align-items: center; justify-content: space-between; position: relative;
     }
@@ -297,34 +247,15 @@ function buildMockQuestionBookletHtml(mock) {
   <div class="page cover-page" style="justify-content: space-between; padding: 10mm 15mm 12mm 15mm;">
     <div>
       <div style="font-size: 8pt; font-weight: 700; text-align: center; margin-bottom: 4px; color: #27272a;" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> &bull; Please check the examination details below before entering your candidate information
+        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
       </div>
-      <div style="border: 2px solid #000; border-radius: 10px; padding: 10px 14px; margin-bottom: 12px; background: #fff;">
-        <div style="display: flex; gap: 12px; margin-bottom: 8px;">
-          <div style="flex: 1;">
-            <div style="font-size: 8pt; margin-bottom: 2px; font-weight: 600;">Candidate surname</div>
-            <div style="border: 1.5px solid #000; border-radius: 4px; height: 28px;"></div>
-          </div>
-          <div style="flex: 1.2;">
-            <div style="font-size: 8pt; margin-bottom: 2px; font-weight: 600;">Other names</div>
-            <div style="border: 1.5px solid #000; border-radius: 4px; height: 28px;"></div>
-          </div>
-        </div>
-        <div style="display: flex; gap: 12px;">
-          <div>
-            <div style="font-size: 8pt; margin-bottom: 2px; font-weight: 600;">Centre Number</div>
-            <div style="display: flex; gap: 3px;">
-              ${Array(5).fill('<div style="border: 1.5px solid #000; border-radius: 3px; width: 24px; height: 28px;"></div>').join('')}
-            </div>
-          </div>
-          <div>
-            <div style="font-size: 8pt; margin-bottom: 2px; font-weight: 600;">Candidate Number</div>
-            <div style="display: flex; gap: 3px;">
-              ${Array(4).fill('<div style="border: 1.5px solid #000; border-radius: 3px; width: 24px; height: 28px;"></div>').join('')}
-            </div>
-          </div>
-        </div>
-      </div>
+      <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9pt; background: #fff;">
+        <tr>
+          <td style="border: 1.5px solid #000; padding: 7px 10px; width: 52%;"><strong>Pupil Name:</strong></td>
+          <td style="border: 1.5px solid #000; padding: 7px 10px; width: 28%;"><strong>Class:</strong></td>
+          <td style="border: 1.5px solid #000; padding: 7px 10px; width: 20%;"><strong>Date:</strong></td>
+        </tr>
+      </table>
 
       <div style="font-size: 18pt; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px;">The History Revision Hub &bull; GCSE (9–1) Practice</div>
 
@@ -337,7 +268,7 @@ function buildMockQuestionBookletHtml(mock) {
             </div>
           </div>
           <div style="border: 1.5px solid #000; border-radius: 6px; padding: 4px 10px; text-align: right; background: #f4f4f5;">
-            <div style="font-size: 7pt; font-weight: 700; text-transform: uppercase;">Paper reference</div>
+            <div style="font-size: 7pt; font-weight: 700; text-transform: uppercase;">Syllabus code</div>
             <div style="font-size: 14pt; font-weight: 900; letter-spacing: 0.5px;">1HI0/B1</div>
           </div>
         </div>
@@ -363,25 +294,25 @@ function buildMockQuestionBookletHtml(mock) {
         <div style="margin-bottom: 6px;">
           <strong>Instructions</strong>
           <ul style="margin: 2px 0 0 0; padding-left: 18px;">
-            <li>Use <strong>black</strong> ink or ball-point pen.</li>
-            <li><strong>Fill in the boxes</strong> at the top of this page with your name, centre number and candidate number.</li>
+            <li>Write clearly in black or blue pen.</li>
+            <li>Write your name, class, and date in the header above before starting.</li>
             <li>There are two booklets in Paper 2. <strong>This is booklet B1.</strong></li>
             <li>Answer <strong>Questions 1(a), 1(b) and 2</strong>, and <strong>EITHER</strong> Question <strong>3 OR Question 4</strong>.</li>
-            <li>Answer the questions in the spaces provided &mdash; <em>there may be more space than you need.</em></li>
+            <li>Write your responses on the lined spaces provided (continue on extra paper if required).</li>
           </ul>
         </div>
         <div style="margin-bottom: 6px;">
           <strong>Information</strong>
           <ul style="margin: 2px 0 0 0; padding-left: 18px;">
             <li>The total mark for this booklet is <strong>32</strong> (1(a) = 2m, 1(b) = 2m, Q2 = 12m, Q3/4 = 16m; zero SPaG marks).</li>
-            <li>The marks for <strong>each</strong> question are shown in brackets &mdash; <em>use this as a guide as to how much time to spend on each question.</em></li>
+            <li>Mark allocations are printed beside each question to help you pace your timing.</li>
           </ul>
         </div>
         <div>
           <strong>Advice</strong>
           <ul style="margin: 2px 0 0 0; padding-left: 18px;">
-            <li>Read each question carefully before you start to answer it.</li>
-            <li>Check your answers if you have time at the end.</li>
+            <li>Read every prompt and source carefully before writing.</li>
+            <li>Use any remaining time to review dates, names, and spelling.</li>
           </ul>
         </div>
       </div>

@@ -48,39 +48,8 @@ function getBase64Image(relPath) {
 }
 
 const BARCODE_SVG = `
-  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
-    <svg width="220" height="24" viewBox="0 0 220 24" xmlns="http://www.w3.org/2000/svg">
-      <rect x="0" y="0" width="220" height="24" fill="#ffffff"/>
-      <rect x="6" y="0" width="3" height="24" fill="#000000"/>
-      <rect x="12" y="0" width="2" height="24" fill="#000000"/>
-      <rect x="19" y="0" width="4" height="19" fill="#000000"/>
-      <rect x="27" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="33" y="0" width="5" height="19" fill="#000000"/>
-      <rect x="42" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="49" y="0" width="4" height="19" fill="#000000"/>
-      <rect x="57" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="64" y="0" width="5" height="19" fill="#000000"/>
-      <rect x="74" y="0" width="3" height="19" fill="#000000"/>
-      <rect x="82" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="89" y="0" width="4" height="19" fill="#000000"/>
-      <rect x="98" y="0" width="5" height="19" fill="#000000"/>
-      <rect x="108" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="115" y="0" width="4" height="19" fill="#000000"/>
-      <rect x="124" y="0" width="3" height="19" fill="#000000"/>
-      <rect x="132" y="0" width="5" height="19" fill="#000000"/>
-      <rect x="142" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="149" y="0" width="4" height="19" fill="#000000"/>
-      <rect x="158" y="0" width="3" height="19" fill="#000000"/>
-      <rect x="166" y="0" width="5" height="19" fill="#000000"/>
-      <rect x="176" y="0" width="2" height="19" fill="#000000"/>
-      <rect x="183" y="0" width="4" height="19" fill="#000000"/>
-      <rect x="192" y="0" width="3" height="19" fill="#000000"/>
-      <rect x="200" y="0" width="2" height="24" fill="#000000"/>
-      <rect x="206" y="0" width="4" height="24" fill="#000000"/>
-    </svg>
-    <div style="font-family: 'Courier New', monospace; font-size: 6.8pt; font-weight: bold; letter-spacing: 1.3px;">
-      INDEPENDENT PRACTICE PAPER &bull; NOT ENDORSED BY AQA
-    </div>
+  <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
+    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by AQA
   </div>`;
 
 const MOCK_PAPERS = [
@@ -214,12 +183,6 @@ function buildMockQuestionBookletHtml(mock) {
 
   const renderInteriorPage = (pageNum, innerHtml, turnOver = true) => `
     <div class="page" id="page-${pageNum}">
-      <div class="corner-reg-mark"></div>
-      <div class="scanner-margin-zone">
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-        <div class="scanner-text">DO NOT WRITE IN THIS AREA</div>
-      </div>
       <div class="exam-frame">${innerHtml}</div>
       <div class="exam-page-footer">
         <div class="exam-page-num">${pageNum}</div>
@@ -244,13 +207,7 @@ function buildMockQuestionBookletHtml(mock) {
       page-break-after: always; break-after: page;
     }
     .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
-    .corner-reg-mark { position: absolute; top: 8mm; left: 8mm; width: 5mm; height: 5mm; border-top: 2px solid #000; border-left: 2px solid #000; }
-    .scanner-margin-zone {
-      position: absolute; top: 22mm; bottom: 22mm; left: 3mm; width: 11mm;
-      display: flex; flex-direction: column; justify-content: space-around; align-items: center;
-    }
-    .scanner-text { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 6.5pt; font-weight: 700; color: #555; letter-spacing: 1px; }
-    .exam-frame { position: absolute; top: 14mm; left: 17mm; right: 14mm; bottom: 20mm; display: flex; flex-direction: column; }
+.exam-frame { position: absolute; top: 14mm; left: 17mm; right: 14mm; bottom: 20mm; display: flex; flex-direction: column; }
     .exam-page-footer {
       position: absolute; bottom: 6mm; left: 17mm; right: 14mm; height: 12mm;
       display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #000; padding-top: 2px;

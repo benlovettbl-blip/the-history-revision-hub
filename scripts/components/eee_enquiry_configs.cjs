@@ -85,13 +85,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the role of the Privy Council in 1558.',
-        provenance: 'EDEXCEL JUNE 2018 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (A group of 19 noble advisors who guided royal policy and administration) &bull; Fact (Led by William Cecil, they debated daily on war, finance, and treason, but the Queen had the final prerogative).',
       },
       featureB: {
         stem: 'Describe one key feature of the financial weaknesses Elizabeth faced in 1558.',
-        provenance: 'EDEXCEL JUNE 2022 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (The Crown was in crippling debt of £300,000 inherited from Mary I) &bull; Fact (Crown income had fallen due to inflation and selling royal land; debasement of the coinage ruined English credit abroad).',
       },
@@ -247,13 +247,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the Act of Supremacy (1559).',
-        provenance: 'EDEXCEL JUNE 2019 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (Made Elizabeth Supreme Governor of the Church of England rather than Supreme Head) &bull; Fact (All clergy and royal officials had to take an Oath of Supremacy acknowledging her title or lose their posts).',
       },
       featureB: {
         stem: 'Describe one key feature of the Royal Injunctions (1559).',
-        provenance: 'EDEXCEL NOVEMBER 2020 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (A set of 57 practical instructions issued by William Cecil to enforce church conformity) &bull; Fact (Commanded clergy to preach royal supremacy, keep an English Bible, report recusants, and ban unapproved preaching).',
       },
@@ -408,13 +408,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the Puritan challenge to the Religious Settlement.',
-        provenance: 'EDEXCEL JUNE 2021 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (Puritan vicars refused to wear the surplice ordered by Archbishop Parker) &bull; Fact (Parker held an exhibition in London; 37 clergy refused to conform and were stripped of their livings and church posts).',
       },
       featureB: {
         stem: 'Describe one key feature of the Papal Bull (Regnans in Excelsis) in 1570.',
-        provenance: 'EDEXCEL JUNE 2019 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (Catholics secretly practiced the Latin Mass and refused compulsory Sunday church services) &bull; Fact (They paid a 1 shilling fine each week; in the North, wealthy Catholic gentry protected recusant priests).',
       },
@@ -570,7 +570,7 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: "Describe one key feature of Mary, Queen of Scots' claim to the English throne.",
-        provenance: 'EDEXCEL JUNE 2018 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (Mary was the great-granddaughter of Henry VII through Margaret Tudor) &bull; Fact (Because Catholics viewed Elizabeth as illegitimate, many regarded Mary as the rightful, legitimate Catholic Queen of England).',
       },
@@ -732,13 +732,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the Revolt of the Northern Earls (1569).',
-        provenance: 'EDEXCEL JUNE 2019 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (A Catholic uprising led by the Earls of Northumberland and Westmorland to restore Catholicism) &bull; Fact (They held a Latin Mass in Durham Cathedral with 4,600 men, but fled when royal troops advanced; 450 rebels were executed).',
       },
       featureB: {
         stem: 'Describe one key feature of the Babington Plot (1586).',
-        provenance: 'EDEXCEL NOVEMBER 2021 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (An extensive intelligence network of spies, informers, codebreakers, and cryptographers) &bull; Fact (Walsingham intercepted letters, cracked ciphers with Thomas Phelippes, and deployed double agents across England and Europe).',
       },
@@ -900,7 +900,7 @@ const EEE_ENQUIRY_CONFIGS = {
       },
       featureB: {
         stem: 'Describe one key feature of Francis Drake’s raid on Cadiz (1587).',
-        provenance: 'EDEXCEL JUNE 2018 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (Drake captured Spain’s richest treasure galleon in the Pacific during his circumnavigation) &bull; Fact (He seized 80lb of gold, 26 tons of silver, and jewels worth £140,000, bringing it back to Elizabeth on the Golden Hind).',
       },
@@ -1055,13 +1055,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the Treaty of Nonsuch (1585).',
-        provenance: 'EDEXCEL NOVEMBER 2020 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (An official military alliance committing England to support Dutch Protestant rebels against Spain) &bull; Fact (Elizabeth sent 7,400 soldiers under the Earl of Leicester and financed their campaign, officially ending covert neutrality).',
       },
       featureB: {
         stem: 'Describe one key feature of Robert Dudley’s campaign in the Netherlands.',
-        provenance: 'EDEXCEL JUNE 2022 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (A surprise pre-emptive attack on Spain’s primary naval staging base at Cadiz) &bull; Fact (Drake destroyed 30 Spanish warships and tons of seasoned barrel staves, delaying the sailing of the Armada by over 12 months).',
       },
@@ -1217,13 +1217,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the Spanish Armada’s crescent formation.',
-        provenance: 'EDEXCEL JUNE 2019 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (A joint operation requiring the Armada to rendezvous with the Duke of Parma’s army in the Netherlands) &bull; Fact (Medina Sidonia had to transport Parma’s 27,000 veteran soldiers across the Channel on flat-bottomed barges to invade Kent).',
       },
       featureB: {
         stem: 'Describe one key feature of English naval tactics during the Armada campaign.',
-        provenance: 'EDEXCEL JUNE 2021 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (Eight burning ships filled with pitch and gunpowder were launched into the anchored Spanish fleet) &bull; Fact (Spanish captains panicked, cut their anchor cables, and broke their defensive crescent formation, scattering into the open sea).',
       },
@@ -1380,13 +1380,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of Elizabethan grammar schools.',
-        provenance: 'EDEXCEL JUNE 2018 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (Fee-paying schools for boys aged 7–14 focusing heavily on classical Latin language and literature) &bull; Fact (Pupils attended 10-hour days from 6am to 5pm, memorizing Latin grammar, Greek, and rhetoric through rote learning and corporal punishment).',
       },
       featureB: {
         stem: 'Describe one key feature of Elizabethan theatres.',
-        provenance: 'EDEXCEL NOVEMBER 2020 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (A circular open-air wooden amphiteatre that brought all social classes together for entertainment) &bull; Fact (Groundlings paid 1 penny to stand in the uncovered yard, while wealthy gentry paid 2–3 pence for tiered roofed galleries; plays took place in daylight).',
       },
@@ -1542,13 +1542,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of the 1572 Vagabonds Act.',
-        provenance: 'EDEXCEL JUNE 2019 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (Landlords fenced off common fields to replace arable crop farming with sheep farming) &bull; Fact (Wool was far more profitable, but sheep required only one shepherd, putting hundreds of rural labourers out of work and driving them to towns).',
       },
       featureB: {
         stem: 'Describe one key feature of the 1576 Act for Relief of the Poor.',
-        provenance: 'EDEXCEL JUNE 2022 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (A landmark law that placed legal responsibility on local towns to find work for the unemployed) &bull; Fact (Parishes had to provide raw wool and hemp for the able-bodied to spin, and build Houses of Correction for those who refused to work).',
       },
@@ -1703,13 +1703,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of new navigational technology in the Elizabethan era.',
-        provenance: 'EDEXCEL NOVEMBER 2021 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (The development of precise navigation instruments like the astrolabe and quadrant) &bull; Fact (They allowed sea captains to measure the angle of the pole star and sun to calculate precise latitude, enabling accurate ocean crossings away from coastlines).',
       },
       featureB: {
         stem: 'Describe one key feature of Drake’s circumnavigation of the globe.',
-        provenance: 'EDEXCEL JUNE 2021 (Q1a)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1a)',
         guidance:
           'Point (Drake became the first Englishman to sail completely around the globe) &bull; Fact (He navigated the hazardous Strait of Magellan, raided Spanish treasure ships in the Pacific, reached California (Nova Albion), and returned with £140,000 of bullion).',
       },
@@ -1865,13 +1865,13 @@ const EEE_ENQUIRY_CONFIGS = {
       ],
       featureA: {
         stem: 'Describe one key feature of Walter Raleigh’s plans for colonising Virginia.',
-        provenance: 'EDEXCEL JUNE 2018 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (A royal license granting Raleigh the right to explore and colonise any lands not already possessed by Christian monarchs) &bull; Fact (Raleigh was granted ownership of all land and minerals discovered, in exchange for giving the Crown one-fifth of all gold and silver mined).',
       },
       featureB: {
         stem: 'Describe one key feature of the failure of the 1585 Roanoke settlement.',
-        provenance: 'EDEXCEL NOVEMBER 2020 (Q1b)',
+        provenance: 'HUB EXAM-STYLE PRACTICE (Q1b)',
         guidance:
           'Point (The colony faced starvation after the flagship *Tiger* flooded, ruining their food seeds) &bull; Fact (Colonists lacked farming skills, alienated local Secotan tribes led by Wingina, and had to be evacuated back to England by Francis Drake in 1586).',
       },

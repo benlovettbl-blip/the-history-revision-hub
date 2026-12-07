@@ -647,7 +647,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_1",
       "rawId": "2018_summer_usa",
-      "title": "2018 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 1",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,
@@ -661,7 +661,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_2",
       "rawId": "2019_summer_usa",
-      "title": "2019 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 2",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,
@@ -675,7 +675,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_3",
       "rawId": "2020_summer_usa",
-      "title": "2020 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 3",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,
@@ -689,7 +689,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_4",
       "rawId": "2022_summer_usa",
-      "title": "2022 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 4",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,
@@ -703,7 +703,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_5",
       "rawId": "2023_summer_usa",
-      "title": "2023 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 5",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,
@@ -717,7 +717,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_6",
       "rawId": "2024_summer_usa",
-      "title": "2024 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 6",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,
@@ -731,7 +731,7 @@ window.UNIT_DATA = {
     {
       "id": "usa_mock_7",
       "rawId": "2025_summer_usa",
-      "title": "2025 Exam-Style Practice Paper",
+      "title": "Hub Practice Paper 7",
       "paper_reference": "1HI0/33",
       "time_minutes": 90,
       "total_marks": 52,

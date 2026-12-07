@@ -90,7 +90,7 @@ eeeFiles.forEach(f => {
 // -----------------------------------------------------------------------------
 console.log('\n📌 [3/5] Auditing Paper 1: Medicine in Britain (4 Mocks)...');
 const MED_RAW_DIR = path.join(__dirname, '../data/raw_mocks/edexcel_medicine');
-const medFiles = ['mock_2025_clone.html', 'mock_a_2026_predict.html', 'mock_b_2026_predict.html', 'mock_c_2026_predict.html'];
+const medFiles = ['mock_a_2026_predict.html', 'mock_b_2026_predict.html', 'mock_c_2026_predict.html'];
 
 medFiles.forEach(f => {
   const rawHtml = fs.readFileSync(path.join(MED_RAW_DIR, f), 'utf8');

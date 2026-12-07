@@ -1,5 +1,6 @@
 {
   "unit_id": "great_war",
+  "plain_english_verified": true,
   "lessons": {
     "lesson_1": [
       {
@@ -7,11 +8,11 @@
         "passage": [
           {
             "hint": "Blood and Iron",
-            "bullet": "Bismarck’s 1862 Blood and Iron speech prioritised armed force over parliamentary debate → drove unification"
+            "bullet": "Bismarck’s 1862 Blood and Iron speech put armed force ahead of talk → drove German unity"
           },
           {
             "hint": "Industrial weaponry",
-            "bullet": "Modern railways and breech-loading Krupp steel guns → gave Prussian armies rapid, lethal firepower"
+            "bullet": "Modern railways and fast-loading Krupp steel guns → gave Prussian armies rapid, deadly firepower"
           },
           {
             "hint": "Northern rivals",
@@ -30,16 +31,16 @@
         ],
         "stems": [
           {
-            "badge": "DOCTRINE SHIFT",
-            "stem": "Rejecting peaceful debate in 1862, ____________ argued that ____________ alone would unite the fragmented German states."
+            "badge": "BLOOD AND IRON",
+            "stem": "Rejecting peaceful talk in 1862, ____________ argued that ____________ alone would unite the divided German states."
           },
           {
             "badge": "MILITARY EDGE",
-            "stem": "Equipped with ____________ railways and breech-loading ____________ artillery, Prussian forces rapidly outmatched traditional armies."
+            "stem": "Using ____________ railways and fast-loading ____________ guns, Prussian armies easily beat older rivals."
           },
           {
-            "badge": "REGIONAL SUPREMACY",
-            "stem": "Victories over ____________ and ____________ left Prussia as the unchallenged master of Northern Germany."
+            "badge": "NORTHERN VICTORIES",
+            "stem": "Victories over ____________ and ____________ left Prussia as the strongest power in Northern Germany."
           }
         ],
         "watch_out": "Prussia was the leading northern German kingdom that unified Germany—do not confuse Prussia with Tsarist Russia.",
@@ -56,7 +57,7 @@
           },
           {
             "hint": "Military encirclement",
-            "bullet": "Prussian forces trapped Emperor Napoleon III and 80,000 French troops at Sedan → toppled regime"
+            "bullet": "Prussian forces trapped Emperor Napoleon III and 80,000 French troops at Sedan → ended his rule"
           },
           {
             "hint": "Imperial coronation",
@@ -111,7 +112,7 @@
         "context": [
           {
             "hint": "Forty years of anger",
-            "bullet": "Harsh Frankfurt terms poisoned Franco-German diplomacy for forty years → blocked peaceful reconciliation"
+            "bullet": "Harsh Frankfurt terms poisoned Franco-German relations for forty years → blocked lasting peace"
           },
           {
             "hint": "Strategic frontier",
@@ -125,11 +126,11 @@
           },
           {
             "badge": "RESOURCE LOSS",
-            "stem": "Annexing the border provinces of ____________ cost France valuable ____________ reserves alongside loyal citizens."
+            "stem": "Taking the border lands of ____________ cost France valuable ____________ reserves alongside loyal citizens."
           },
           {
-            "badge": "LONG-TERM LEGACY",
-            "stem": "Rather than securing lasting peace, these harsh terms poisoned ____________ for the next four decades."
+            "badge": "FORTY YEARS OF ANGER",
+            "stem": "Rather than bringing lasting peace, these harsh terms poisoned ____________ for the next forty years."
           }
         ],
         "watch_out": "Do not confuse the 1871 Treaty of Frankfurt with the 1919 Treaty of Versailles—Frankfurt punished France after 1870.",
@@ -166,15 +167,15 @@
         "stems": [
           {
             "badge": "CLASSROOM RITUAL",
-            "stem": "Every morning in French primary schools, maps of the eastern border were veiled in ____________ to mourn lost land."
+            "stem": "Every morning in French primary schools, maps of the eastern border were covered in ____________ to mourn lost land."
           },
           {
             "badge": "PATRIOTIC MINDSET",
-            "stem": "Growing up under the cult of revanche, pupils viewed liberating ____________ as their patriotic duty."
+            "stem": "Growing up under the cult of revanche, pupils saw winning back ____________ as their patriotic duty."
           },
           {
             "badge": "CITIZEN ARMY",
-            "stem": "Enforcing universal ____________ for men aged ____________ built a vast reserve trained for continental war."
+            "stem": "Using compulsory ____________ for men aged ____________ built a huge reserve trained for war."
           }
         ],
         "watch_out": "Revanche means national vengeance and recovery of lost territory—do not confuse it with internal political revolution.",
@@ -211,7 +212,7 @@
         "stems": [
           {
             "badge": "TWO-FRONT FEAR",
-            "stem": "Haunted by the prospect of fighting on ____________ simultaneously, Bismarck prioritised cautious continental diplomacy."
+            "stem": "Worried about fighting on ____________ at the same time, Bismarck used careful diplomacy in Europe."
           },
           {
             "badge": "NEUTRALITY PACT",
@@ -465,7 +466,7 @@
           },
           {
             "hint": "Two-Power Standard law",
-            "bullet": "Parliament’s 1889 law required outmatching French and Russian fleets combined → locked in maritime supremacy"
+            "bullet": "Parliament’s 1889 law required beating French and Russian fleets combined → kept Britain master of the seas"
           },
           {
             "hint": "Imperial lifelines",
@@ -489,7 +490,7 @@
           },
           {
             "badge": "LEGAL BENCHMARK",
-            "stem": "Passing the ____________ in 1889 forced the Royal Navy to outmatch ____________ and ____________ combined."
+            "stem": "Passing the ____________ in 1889 forced the Royal Navy to beat ____________ and ____________ combined."
           },
           {
             "badge": "GLOBAL LIFELINES",
@@ -506,7 +507,7 @@
         "passage": [
           {
             "hint": "Reichstag laws",
-            "bullet": "Tirpitz’s 1898 and 1900 Naval Laws funded a High Seas Fleet → challenged British maritime supremacy"
+            "bullet": "Tirpitz’s 1898 and 1900 Naval Laws funded a High Seas Fleet → threatened Britain’s lead at sea"
           },
           {
             "hint": "Strategic gamble",
@@ -1174,7 +1175,7 @@
           },
           {
             "badge": "PACING RULE",
-            "stem": "Omit ____________ at the end so every minute goes into analytical explanation rather than repetition."
+            "stem": "Skip ____________ at the end so every minute goes into clear explanation rather than repetition."
           }
         ],
         "watch_out": "Do not waste your final five minutes writing a summary conclusion—spend all thirty minutes developing three analytical PEEL paragraphs.",
@@ -1219,7 +1220,7 @@
           },
           {
             "badge": "CAUSAL LINK",
-            "stem": "Consequently, four decades of French ____________ ensured Paris would back Russia against Germany in 1914."
+            "stem": "As a result, forty years of French ____________ ensured Paris would back Russia against Germany in 1914."
           }
         ],
         "watch_out": "German unification in 1871 did not make war inevitable by itself—annexing Alsace-Lorraine made lasting Franco-German peace impossible.",

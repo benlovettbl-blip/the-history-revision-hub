@@ -1310,7 +1310,7 @@ function renderRightPanelInnerHTML(stage, entry) {
             <div style="font-size: calc(0.68rem * var(--srs-rp-scale, 1)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: ${i === 0 ? '#7dd3fc' : i === 1 ? '#c4b5fd' : '#fcd34d'}; margin-bottom: calc(5px * var(--srs-rp-scale, 1));">
               ${escHtml(s.badge)}
             </div>
-            <div style="font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(1.00rem * var(--srs-rp-scale, 1)); color: #f8fafc; line-height: 1.45;">
+            <div style="font-family: 'Inter', system-ui, -apple-system, sans-serif; font-style: normal; font-weight: 500; font-size: calc(0.98rem * var(--srs-rp-scale, 1)); color: #f8fafc; line-height: 1.5;">
               &ldquo;${escHtml(s.stem)}&rdquo;
             </div>
           </div>

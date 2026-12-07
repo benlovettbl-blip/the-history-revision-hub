@@ -25,9 +25,9 @@ const KT_DATA = {
     exam: {
       q1a: {
         num: '1 (a)',
-        stem: 'Explain one consequence of the bombing of the King David Hotel (1946).',
+        stem: 'Explain one consequence of the Irgun attack on the King David Hotel in July 1946.',
         marks: 4,
-        provenance: { tag: 'Edexcel June 2019', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
         vocabBank: [
           '22 July 1946 (Irgun attack)',
@@ -73,10 +73,10 @@ const KT_DATA = {
       },
       q2: {
         num: '2',
-        stem: 'Write a narrative account analysing the key events of the Arab-Israeli war (1948–49).',
+        stem: 'Write a narrative account tracing the turning points of the First Arab-Israeli War (1948–49).',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2018', type: 'past' },
-        stimulus: ['The invasion by Arab armies (May 1948)', 'The June 1948 truce'],
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
+        stimulus: ['Invasion by five Arab states (May 1948)', 'The first UN truce and rearmament (June 1948)'],
         linesPage3: 13,
         linesPage4: 25,
         vocabBank: [
@@ -166,9 +166,9 @@ const KT_DATA = {
     depthBank: {
       q4a: {
         num: '4 (a)',
-        stem: 'Explain one consequence of the territorial changes resulting from the 1948–49 war.',
+        stem: 'Explain one consequence of the 1949 armistice borders following the First Arab-Israeli War.',
         marks: 4,
-        provenance: { tag: 'Edexcel Specimen', type: 'specimen' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
         vocabBank: [
           '1949 Green Line Armistices',
@@ -263,12 +263,12 @@ const KT_DATA = {
       },
       q7: {
         num: '7',
-        stem: 'Write a narrative account analysing the key events of the Suez Crisis (1956).',
+        stem: 'Write a narrative account tracing how the 1956 Suez Crisis escalated and concluded.',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2022', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
-          'Nationalisation of the Suez Canal (July 1956)',
-          'British and French military intervention',
+          'Nasser’s nationalisation of the Suez Canal (July 1956)',
+          'Anglo-French military intervention and US pressure',
         ],
         linesPage10: 13,
         linesPage11: 22,
@@ -461,9 +461,9 @@ const KT_DATA = {
       },
       q1b: {
         num: '1 (b)',
-        stem: 'Explain one consequence of the expulsion of the PLO from Jordan (1970).',
+        stem: 'Explain one consequence of King Hussein’s crackdown on the PLO during Black September (1970).',
         marks: 4,
-        provenance: { tag: 'Edexcel June 2019', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
         vocabBank: [
           'Black September (Sept 1970)',
@@ -484,12 +484,12 @@ const KT_DATA = {
       },
       q2: {
         num: '2',
-        stem: 'Write a narrative account analysing the key events of the Six Day War (1967).',
+        stem: 'Write a narrative account tracing the decisive stages of the June 1967 Six-Day War.',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2023', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
-          'Air attacks on Egyptian airfields (5 June 1967)',
-          'The capture of East Jerusalem (7 June)',
+          'Pre-emptive Israeli airstrikes on Egyptian airfields (5 June 1967)',
+          'Capture of East Jerusalem and the West Bank (7 June)',
         ],
         linesPage3: 13,
         linesPage4: 25,
@@ -521,9 +521,9 @@ const KT_DATA = {
       },
       q3a: {
         num: '3 (a)',
-        stem: 'Explain the importance of UN Resolution 242 for the aftermath of the 1967 war.',
+        stem: 'Explain the importance of UN Security Council Resolution 242 for diplomacy after the 1967 war.',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2018', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         focus:
           'Explain why the "land for peace" formula and its deliberate linguistic ambiguity dictated all subsequent diplomatic negotiations.',
         lines: 21,
@@ -601,9 +601,9 @@ const KT_DATA = {
       },
       q4b: {
         num: '4 (b)',
-        stem: 'Explain one consequence of the terrorist attack at the Munich Olympics (1972).',
+        stem: 'Explain one consequence of the Black September attack at the 1972 Munich Olympic Games.',
         marks: 4,
-        provenance: { tag: 'Edexcel Specimen', type: 'specimen' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
         vocabBank: [
           '5 Sept 1972 Munich Olympics',
@@ -677,12 +677,12 @@ const KT_DATA = {
       },
       q7: {
         num: '7',
-        stem: 'Write a narrative account analysing the key events of the Yom Kippur War (1973).',
+        stem: 'Write a narrative account tracing the course and outcome of the October 1973 Yom Kippur War.',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2022', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
-          'The crossing of the Suez Canal (October 1973)',
-          'The Israeli counter-attack across the Suez Canal',
+          'Syrian and Egyptian surprise offensive across the Suez Canal (6 Oct 1973)',
+          'Israeli counter-crossing and superpower ceasefire diplomacy',
         ],
         linesPage10: 13,
         linesPage11: 22,
@@ -852,9 +852,9 @@ const KT_DATA = {
     exam: {
       q1a: {
         num: '1 (a)',
-        stem: 'Explain one consequence of the Treaty of Washington (1979).',
+        stem: 'Explain one consequence of the 1979 Egyptian-Israeli Peace Treaty signed at Washington.',
         marks: 4,
-        provenance: { tag: 'Edexcel June 2018', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
         vocabBank: [
           '26 March 1979 (White House lawn)',
@@ -899,12 +899,12 @@ const KT_DATA = {
       },
       q2: {
         num: '2',
-        stem: 'Write a narrative account analysing diplomatic negotiations between Egypt and Israel from Sadat’s visit (1977) to the Treaty of Washington (1979).',
+        stem: 'Write a narrative account tracing the peace breakthrough between Egypt and Israel from 1977 to 1979.',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2019', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
-          'Sadat’s visit to Jerusalem (November 1977)',
-          'The Camp David summit (September 1978)',
+          'Anwar Sadat’s address to the Knesset (November 1977)',
+          'Carter’s mediation at Camp David (September 1978)',
         ],
         linesPage3: 13,
         linesPage4: 25,
@@ -936,9 +936,9 @@ const KT_DATA = {
       },
       q3a: {
         num: '3 (a)',
-        stem: 'Explain the importance of the Oslo Accords (1993) for the setting up of the Palestinian National Authority.',
+        stem: 'Explain the importance of the 1993 Oslo I Accord for establishing Palestinian self-rule under the PNA.',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2022', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         focus:
           'Explain why the mutual recognition agreement and the Declaration of Principles provided the legal framework and institutions for Palestinian self-government.',
         lines: 21,
@@ -1037,9 +1037,9 @@ const KT_DATA = {
       },
       q5: {
         num: '5',
-        stem: 'Explain the importance of US President Carter for the Camp David negotiations (1978).',
+        stem: 'Explain the importance of President Jimmy Carter’s mediation for the 1978 Camp David Accords.',
         marks: 8,
-        provenance: { tag: 'Edexcel Specimen', type: 'specimen' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         focus:
           'Explain how Carter’s tireless 13-day personal mediation and financial guarantees bridged irreconcilable positions between Sadat and Begin.',
         lines: 21,
@@ -1091,12 +1091,12 @@ const KT_DATA = {
       },
       q7: {
         num: '7',
-        stem: 'Write a narrative account analysing the events of the First Palestinian Intifada (1987–93).',
+        stem: 'Write a narrative account tracing the outbreak and impact of the First Intifada (1987–93).',
         marks: 8,
-        provenance: { tag: 'Edexcel June 2023', type: 'past' },
+        provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
-          'The Jabalya camp road incident (December 1987)',
-          'The "Iron Fist" policy and stone-throwing youth',
+          'Jabalya refugee camp crash and grassroots uprising (Dec 1987)',
+          'Israeli "Iron Fist" measures and international media coverage',
         ],
         linesPage10: 13,
         linesPage11: 22,
@@ -1830,7 +1830,7 @@ function renderLines(count) {
 function cleanTag(tag) {
   const raw = String(tag || '').replace(/[★⭐]/g, '').trim();
   if (/^Edexcel\s+/i.test(raw)) {
-    return raw.replace(/^Edexcel\s+/i, 'Exam Style · ');
+    return 'Hub Exam-Style Practice';
   }
   return raw;
 }
@@ -1976,7 +1976,7 @@ function renderImportancePage({ sectionLabel, timingNote, headerTag, q, meta, tu
       </div>
 
       <div class="page-footer">
-        <span>Option P5 &middot; ${meta.shortTitle}</span>
+        <span>Option P5 &middot; ${meta.shortTitle} &middot; Not endorsed by Pearson</span>
         <span class="turn-over">${turnOverText}</span>
         <span>Page ${pageNum} of 12</span>
       </div>
@@ -2024,7 +2024,7 @@ function renderNarrativeSpread({ sectionLabel, headerTag, q, meta, startPageNum,
       </div>
 
       <div class="page-footer">
-        <span>Option P5 &middot; ${meta.shortTitle}</span>
+        <span>Option P5 &middot; ${meta.shortTitle} &middot; Not endorsed by Pearson</span>
         <span class="turn-over">Question ${q.num} continues on Page ${startPageNum + 1} &rarr;</span>
         <span>Page ${startPageNum} of 12</span>
       </div>
@@ -2050,7 +2050,7 @@ function renderNarrativeSpread({ sectionLabel, headerTag, q, meta, startPageNum,
       </div>
 
       <div class="page-footer">
-        <span>Option P5 &middot; ${meta.shortTitle}</span>
+        <span>Option P5 &middot; ${meta.shortTitle} &middot; Not endorsed by Pearson</span>
         <span class="turn-over">${afterSpreadText}</span>
         <span>Page ${startPageNum + 1} of 12</span>
       </div>
@@ -2078,7 +2078,7 @@ function renderBookletHtml(ktKey, meta) {
     <div class="page">
       <div class="page-main">
         <div class="cover-top-bar">
-          <span class="cover-board">GCSE (9–1) History &middot; Paper 2: Period Study</span>
+          <span class="cover-board">The History Revision Hub &middot; Independent Practice (for Edexcel 1HI0/P5)</span>
           <span class="cover-ref">Option P5</span>
         </div>
 
@@ -2184,7 +2184,7 @@ function renderBookletHtml(ktKey, meta) {
       </div>
 
       <div class="cover-footer">
-        <span>GCSE History &middot; Paper 2 Period Study: Conflict in the Middle East, 1945–95</span>
+        <span>The History Revision Hub &middot; Independent Practice &middot; Not endorsed by Pearson Education Ltd</span>
         <span class="turn-over">Turn over for Section A &rarr;</span>
         <span>Page 1 of 12</span>
       </div>
@@ -2209,7 +2209,7 @@ function renderBookletHtml(ktKey, meta) {
       </div>
 
       <div class="page-footer">
-        <span>Option P5 &middot; ${meta.shortTitle}</span>
+        <span>Option P5 &middot; ${meta.shortTitle} &middot; Not endorsed by Pearson</span>
         <span class="turn-over">Turn over for Question 2 &rarr;</span>
         <span>Page 2 of 12</span>
       </div>
@@ -2266,7 +2266,7 @@ function renderBookletHtml(ktKey, meta) {
       </div>
 
       <div class="page-footer">
-        <span>Option P5 &middot; ${meta.shortTitle}</span>
+        <span>Option P5 &middot; ${meta.shortTitle} &middot; Not endorsed by Pearson</span>
         <span class="turn-over">Turn over for Question 5 &rarr;</span>
         <span>Page 7 of 12</span>
       </div>
@@ -2366,7 +2366,7 @@ function renderBookletHtml(ktKey, meta) {
       </div>
 
       <div class="page-footer">
-        <span>GCSE History &middot; Conflict in the Middle East, 1945–95</span>
+        <span>The History Revision Hub &middot; Conflict in the Middle East, 1945–95 &middot; Not endorsed by Pearson</span>
         <span class="turn-over">End of Key Topic ${meta.number} Practice Booklet</span>
         <span>Page 12 of 12</span>
       </div>
@@ -2461,8 +2461,8 @@ async function generateBooklets() {
     margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
   });
 
-  fs.copyFileSync(masterPdfPath, path.join(globalPdfsDir, 'cme_mastery_pack_FULL.pdf'));
-  console.log('   Exported Master PDF: cme_mastery_pack_FULL.pdf (36 Pages)');
+  fs.copyFileSync(masterPdfPath, path.join(globalPdfsDir, 'cme_new_mastery_pack_FULL.pdf'));
+  console.log('   Exported Master PDF: cme_new_mastery_pack_FULL.pdf (36 Pages)');
 
   await masterPage.close();
   await browser.close();
@@ -2475,7 +2475,7 @@ async function generateBooklets() {
       driveDir,
       'Conflict in the Middle East Complete Mastery Revision & Exam Practice Guide.pdf',
     );
-    fs.copyFileSync(path.join(globalPdfsDir, 'cme_mastery_pack_FULL.pdf'), destPath);
+    fs.copyFileSync(path.join(globalPdfsDir, 'cme_new_mastery_pack_FULL.pdf'), destPath);
     console.log(`   Synced to Google Drive: ${destPath}`);
   }
 
@@ -2492,4 +2492,3 @@ if (require.main === module) {
 }
 
 module.exports = { generateBooklets, renderBookletHtml, KT_DATA };
-                                                                                    

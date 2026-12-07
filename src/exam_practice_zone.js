@@ -907,7 +907,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 14px; flex-wrap: wrap;">
         <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;">
           <h1 class="epz-title"><i class="fa-solid fa-pen-nib" style="color: #3b82f6;"></i> Exam Practice Zone</h1>
-          <p style="color: #64748b; font-size: 0.95rem; margin: 0;">${examBank.length > 0 ? 'Select a question type or past paper question to master.' : 'Download complete mock exams below.'}</p>
+          <p style="color: #64748b; font-size: 0.95rem; margin: 0;">${examBank.length > 0 ? 'Select a question type or original Hub practice question to master.' : 'Download complete practice mock exams below.'}</p>
         </div>
         <button id="epz-back-btn" class="main-btn epz-btn" style="display: none; background: #f8fafc; color: #334155; border: 1px solid #cbd5e1; padding: 8px 16px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;"><i class="fa-solid fa-arrow-left"></i> Change Question</button>
       </div>
@@ -927,20 +927,20 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
           </div>
         </div>
         ` : `
-        <!-- Past Paper Trends & Overdue Radar Banner -->
+        <!-- Topic Frequency Heatmap & Overdue Syllabus Radar Banner -->
         <div style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 10px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
           <div style="display: flex; align-items: center; gap: 10px;">
             <div style="width: 32px; height: 32px; border-radius: 50%; background: #2563eb; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0;">
               <i class="fa-solid fa-chart-line"></i>
             </div>
             <div>
-              <div style="font-weight: 800; color: #1e3a8a; font-size: 0.9rem;">2018–2026 Past Paper Matrix &amp; Overdue Topic Radar</div>
-              <div style="font-size: 0.78rem; color: #1d4ed8;">Explore real exam questions, mark schemes, examiner report warnings, and syllabus gaps.</div>
+              <div style="font-weight: 800; color: #1e3a8a; font-size: 0.9rem;">Topic Frequency Heatmap &amp; Overdue Syllabus Radar</div>
+              <div style="font-size: 0.78rem; color: #1d4ed8;">Review factual syllabus coverage trends, spot overdue topics, and launch original Hub practice drills.</div>
             </div>
           </div>
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
             <button type="button" id="epz-btn-view-matrix" class="main-btn epz-btn" style="background: #1e40af; color: white; border: none; padding: 7px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: flex; align-items: center; gap: 6px;">
-              <i class="fa-solid fa-table-cells"></i> Open Question Matrix
+              <i class="fa-solid fa-table-cells"></i> Open Topic Frequency Radar
             </button>
           </div>
         </div>
@@ -1636,7 +1636,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
       question: rawQuestionText,
       blockTitle:
         initialQuestion.blockTitle ||
-        `${initialQuestion.year ? initialQuestion.year + ' Past Paper' : ''} ${initialQuestion.q_number || ''}`.trim(),
+        `Hub Exam-Style Practice ${initialQuestion.q_number || ''}`.trim(),
       type: initialQuestion.type || `${marks}-mark`,
       marks: marks,
       stimulus: initialQuestion.stimulus,
@@ -1659,7 +1659,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     if (initialQuestion.fromRadar) {
       qMeta.innerHTML = `<span style="display: inline-flex; align-items: center; gap: 6px; background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; padding: 3px 8px; border-radius: 4px; font-weight: 800; font-size: 0.8rem; margin-right: 8px;"><i class="fa-solid fa-fire"></i> TARGETED OVERDUE SPECIFICATION DRILL</span> <i class="fa-solid fa-stopwatch"></i> ${marks} Marks &bull; Allocated Time: ${pacingMins} Mins`;
     } else {
-      qMeta.innerHTML = `<i class="fa-solid fa-graduation-cap"></i> ${initialQuestion.year ? initialQuestion.year + ' Past Paper &bull; ' : ''}${initialQuestion.q_number ? initialQuestion.q_number + ' &bull; ' : ''}${marks} Marks (${pacingMins} Mins)`;
+      qMeta.innerHTML = `<i class="fa-solid fa-graduation-cap"></i> Hub Exam-Style Practice &bull; ${initialQuestion.q_number ? initialQuestion.q_number + ' &bull; ' : ''}${marks} Marks (${pacingMins} Mins)`;
     }
     qText.textContent = currentQuestion.question;
 
@@ -1730,10 +1730,10 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     const isAqaMocks = activeMockUnitId.startsWith('aqa_');
     const isOcrMocks = activeMockUnitId.startsWith('ocr_');
     const mockBoardHeader = isAqaMocks
-      ? 'AQA GCSE (9–1) HISTORY &bull; INDEPENDENT PRACTICE PAPERS (NOT ENDORSED BY AQA)'
+      ? 'INDEPENDENT PRACTICE PAPERS FOR AQA GCSE (9–1) HISTORY (8145) &bull; NOT ENDORSED BY AQA'
       : isOcrMocks
-        ? 'OCR GCSE (9–1) ANCIENT HISTORY &bull; INDEPENDENT PRACTICE PAPERS'
-        : 'PEARSON EDEXCEL GCSE (9–1) HISTORY';
+        ? 'INDEPENDENT PRACTICE PAPERS FOR OCR GCSE (9–1) ANCIENT HISTORY (J198) &bull; NOT ENDORSED BY OCR'
+        : 'INDEPENDENT PRACTICE PAPERS FOR PEARSON EDEXCEL GCSE (9–1) HISTORY (1HI0) &bull; NOT ENDORSED BY PEARSON';
     const mocksHtml = `
       <div style="margin-top: 50px; background: #ffffff; padding: 28px; border-radius: 4px; border: 2px solid #000000; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
         <div style="border-bottom: 2px solid #000000; padding-bottom: 12px; margin-bottom: 20px;">
@@ -1744,7 +1744,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
             Printable Mock Examination Papers
           </h2>
         </div>
-        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">${isAqaMocks ? 'Independent exam-style practice papers featuring source inserts, question booklets, and mark schemes (not endorsed by AQA).' : 'Authentic past-paper replicas featuring source booklets, question papers, and teacher mark schemes for exam conditions.'}</p>
+        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">Original exam-style practice papers authored by The History Revision Hub, featuring source booklets, question papers, and teacher mark schemes for timed conditions. Independent material — not affiliated with or endorsed by Pearson Education Ltd, AQA, or OCR.</p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
           ${unitData.mock_exams
         .map(
@@ -1753,7 +1753,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                   <span style="font-size: 0.7rem; font-weight: 800; background: #000000; color: #ffffff; padding: 2px 7px; border-radius: 2px; text-transform: uppercase;">
-                    ${isAqaMocks ? 'INDEPENDENT PRACTICE PAPER' : 'OFFICIAL MOCK'}
+                    INDEPENDENT PRACTICE PAPER
                   </span>
                   <span style="font-size: 0.8rem; font-weight: 800; color: #000000;">
                     ${mock.paper_reference || (isAqaMocks ? '8145' : isOcrMocks ? 'J198' : '1HI0')}

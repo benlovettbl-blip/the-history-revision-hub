@@ -34,7 +34,7 @@ for (const unitId of units) {
       unitId === 'weimar_nazi_germany' ||
       unitId === 'eee' ||
       unitId === 'usa' ||
-      (unitId === 'edexcel_medicine' && mock.id !== 'mock_2025_clone')
+      unitId === 'edexcel_medicine'
     );
     if (hasMs) {
       expectedPdfs.push({ url: `/pdfs/mocks/${unitId}/${mockId}_mark_scheme.pdf`, desc: 'Teacher Mark Scheme PDF' });

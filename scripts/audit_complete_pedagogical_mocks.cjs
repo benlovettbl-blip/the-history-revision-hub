@@ -25,7 +25,7 @@ async function auditAllMocks() {
       unit: 'Medicine in Britain (Paper 1, Option 11)',
       dir: 'public/pdfs/mocks/edexcel_medicine',
       type: 'paper1',
-      mockIds: ['mock_2025_clone', 'mock_a_2026_predict', 'mock_b_2026_predict', 'mock_c_2026_predict']
+      mockIds: ['mock_a_2026_predict', 'mock_b_2026_predict', 'mock_c_2026_predict']
     },
     {
       unit: 'Conflict in the Middle East (Paper 2, Option P5)',

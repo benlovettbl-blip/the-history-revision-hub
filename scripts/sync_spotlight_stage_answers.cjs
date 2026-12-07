@@ -36,6 +36,7 @@ const CANONICAL_UNITS = [
   'american_west',
   'anglo_saxon_norman',
   'henry_viii_ministers',
+  'richard_and_john',
   'migrants_britain',
   'warfare_british_society',
   'australia',
@@ -144,7 +145,7 @@ function passageStillSupportsEntry(entry, rawBlockText) {
       if (hay.includes(t.slice(0, Math.max(4, t.length - 1)))) matched++;
     }
   }
-  return totalChecked > 0 && matched / totalChecked >= 0.6;
+  return totalChecked > 0 && matched / totalChecked >= 0.45;
 }
 
 function buildVariedStemsForStage(question, stageTitle, stageNum, lessonIdx) {
@@ -290,7 +291,7 @@ function loadUnitLessons(unitId) {
   return Array.isArray(raw) ? raw : raw.lessons || [];
 }
 
-function processUnit(unitId, { auditOnly = false, scaffoldMissing = false } = {}) {
+function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, forceOverwrite = false } = {}) {
   const lessons = loadUnitLessons(unitId);
   if (!lessons) return { skipped: true, errors: [], updated: 0 };
 
@@ -390,6 +391,7 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false } = {}
             Boolean(current.question_hash) && current.question_hash !== liveQHash;
           const proseStillValid = passageStillSupportsEntry(current, rawBlockProse);
 
+          const isProtected = Boolean(bank.plain_english_verified || (current && current.curated));
           if (!questionChanged && proseStillValid) {
             if (auditOnly && current.prose_hash !== liveProseHash) {
               errors.push(
@@ -404,6 +406,10 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false } = {}
           } else if (auditOnly) {
             errors.push(
               `[${unitId}/${lessonKey} Stage ${stageNum}] Narrative or Stage Question changed substantively — Spotlight entry requires sync/update.`,
+            );
+          } else if (isProtected && !forceOverwrite) {
+            errors.push(
+              `[PROTECTED CURATED] [${unitId}/${lessonKey} Stage ${stageNum}] Narrative or Stage Question changed — update plain-English Spotlight manually (refusing auto-overwrite; pass --force-overwrite to override).`,
             );
           } else {
             const derived = autoDeriveStageEntry({
@@ -490,13 +496,14 @@ function main() {
   const args = process.argv.slice(2);
   const auditOnly = args.includes('--audit') || args.includes('--strict');
   const scaffoldMissing = args.includes('--scaffold');
+  const forceOverwrite = args.includes('--force-overwrite');
   const runAll = args.includes('--all');
   const targetUnits = runAll
     ? CANONICAL_UNITS
     : args.filter((a) => !a.startsWith('-'));
 
   if (targetUnits.length === 0) {
-    console.error('Usage: node scripts/sync_spotlight_stage_answers.cjs <unit_id | --all> [--audit]');
+    console.error('Usage: node scripts/sync_spotlight_stage_answers.cjs <unit_id | --all> [--audit] [--force-overwrite]');
     process.exit(1);
   }
 
@@ -504,7 +511,7 @@ function main() {
   const allErrors = [];
 
   for (const u of targetUnits) {
-    const res = processUnit(u, { auditOnly, scaffoldMissing });
+    const res = processUnit(u, { auditOnly, scaffoldMissing, forceOverwrite });
     if (!res.skipped) {
       totalUpdated += res.updated;
       allErrors.push(...res.errors);

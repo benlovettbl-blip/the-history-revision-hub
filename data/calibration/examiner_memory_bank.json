@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-07",
+  "purpose": "Permanent Examiner Calibration Memory Bank combining official exam-board mark schemes with real-life senior examiner standardisation verdicts. Feeds both (1) GCSE/KS3 model-answer calibration gates and (2) live AI Coach rubric diagnosis & feedback in functions/api/coach_feedback.js.",
+  "standardisation_protocol": {
+    "cadence": "Pause for a quick single-sample standardisation check whenever a new question stem, exam board, or Key Stage band is introduced or drifts out of envelope.",
+    "division_of_labour": {
+      "official_mark_schemes": "Authoritative on Assessment Objectives (AOs), level descriptors, cap rules, provenance rules, and SPaG.",
+      "senior_examiner_teacher": "Authoritative on timed-exam realism, authentic pupil prose vs AI phrasing, realistic mid-tier quality, and practical marking borderline calls."
+    }
+  },
+  "universal_prose_rules": {
+    "zero_ai_sheen": "Strictly ban academic/LLM thesaurus phrasing (e.g. 'etiology', 'manifestations of spiritual sickness', 'top-down relationship', 'overarching theological framework'). Every model answer must read like an authentic, articulate Year 11 pupil writing under timed exam pressure in plain, direct English.",
+    "positive_marking_realism": "Calibrate tiers against real Edexcel positive best-fit marking: full marks means meeting the top-level descriptor consistently, not writing a university essay. Mid-tiers must show authentic partial-credit patterns (e.g. chronological listing with thin linkage, or good SFD without sustained criteria/wrap-up links) rather than artificial 30-word stubs.",
+    "spag_realism": "On +4 SPaG questions, 3/4 is the normal intermediate baseline; 4/4 requires consistent accuracy plus a wide range of genuine historical specialist terms (e.g. miasma, four humours, vaccination, antibiotics) across a developed response."
+  },
+  "stems": {
+    "edexcel_12m_explain": {
+      "status": "LOCKED",
+      "applies_to": [
+        "Edexcel Paper 1 (Thematic)",
+        "Edexcel Paper 2B (British Depth)",
+        "Edexcel Paper 3 (Modern Depth)"
+      ],
+      "timed_exam_minutes": 18,
+      "word_budget": {
+        "top_tier": { "min": 250, "max": 310, "note": "Real 12/12 spills onto page 2 of a standard A4 exam booklet with 3 richly developed paragraphs and wide-ranging SFD." },
+        "mid_tier": { "min": 170, "max": 235, "note": "High-value L3/L4 borderline (8–10/12): strong SFD and explanation, but missing unmistakable end-of-paragraph question-word Link mini-judgements (or capped at 8/12 for <3 aspects)." },
+        "low_tier": { "min": 55, "max": 95, "note": "L1/L2 descriptive/simple assertion (~4–5/12)." }
+      },
+      "examiner_rules": [
+        "Strictly 3 developed PEEL paragraphs covering 3 distinct aspects of content (no separate 4th conclusion paragraph).",
+        "PEEL Bookend Technique: mirror the exact words of the question at the start of each paragraph (Point) AND in an unmistakable wrap-up Link/mini-judgement at the end of every paragraph ('Therefore, this caused [exact question words] because...'), yielding ~6 question-word echoes across the answer.",
+        "Implicit endings that drift into synonyms without explicitly tying back to the question stem typically sit at 9–10/12 rather than 12/12 when marked at speed.",
+        "Fewer than 3 aspects of content caps even analytical answers at 8/12."
+      ],
+      "ai_coach_feedback_hooks": [
+        "If a pupil writes strong factual explanation in 3 paragraphs but ends with implicit synonyms instead of explicitly reusing the question's words, praise the Level 4 knowledge/analysis and coach them to add a 1-sentence 'Therefore...' wrap-up Link using the exact question stem to lock in the top marks.",
+        "If a pupil covers only the 2 stimulus bullet points without a 3rd own-knowledge aspect, gently flag the 3-aspect ceiling and prompt one own-knowledge factor."
+      ]
+    },
+    "edexcel_16m_agree": {
+      "status": "LOCKED",
+      "applies_to": [
+        "Edexcel Paper 1 (Thematic, +4 SPaG)",
+        "Edexcel Paper 2B (British Depth, 0 SPaG)"
+      ],
+      "timed_exam_minutes": 25,
+      "word_budget": {
+        "top_tier": { "min": 330, "max": 410, "note": "Unmistakable 16/16 High-tier benchmark (~1.5–2 exam booklet pages): Thesis Intro + 3 cleanly separated developed PEEL paragraphs + weighed Conclusion with sustained criteria, written in authentic Grade 9 Year 11 prose (zero AI sheen)." },
+        "mid_tier": { "min": 180, "max": 250, "note": "Authentic Level 3 Mid-tier (~9–11/16): solid SFD across two sides, but misses either clear 3rd aspect separation, sustained criteria, or consistent wrap-up Links—never a 50-word stub." },
+        "low_tier": { "min": 60, "max": 100, "note": "Authentic Level 1/2 Low-tier (~4–6/16): simple/one-sided or undeveloped assertions." }
+      },
+      "examiner_rules": [
+        "Focus on unmistakable band separation (Low / Mid / High) rather than hair-splitting 15 vs 16 inside examiner tolerance; the app's High tier should always sit clearly at 16/16.",
+        "Officially Pearson credits 'three aspects of content' as AO1 exemplification (not strictly three paragraphs) under positive best-fit marking (e.g. Sample 2 at 236w cleared L3 into 12–13/16, NOT 16/16).",
+        "Model-answer & coaching rule: always separate 3+ distinct aspects cleanly into 3 developed body paragraphs with explicit PEEL wrap-up Links and sustained judgement criteria (e.g. elite vs ordinary, short-term vs long-term) so pupils unambiguously secure 16/16.",
+        "Strip all AI sheen ('etiology', 'top-down relationship', 'baseline punishments', 'criminalising rural survival') in favour of direct, natural Grade 9 Year 11 English."
+      ],
+      "ai_coach_feedback_hooks": [
+        "When a pupil squeezes two distinct historical aspects into a single paragraph (e.g. Four Humours + Miasma together), praise the knowledge positively and coach them to split them into separate developed paragraphs so the examiner unambiguously credits 3+ aspects of content.",
+        "If a pupil writes a 230–250w two-body-paragraph essay with a bolt-on conclusion, diagnose it as high Level 3 / borderline Level 4 and coach them to establish clear criteria in Paragraph 1 and develop a 3rd separated aspect."
+      ]
+    }
+  }
+}

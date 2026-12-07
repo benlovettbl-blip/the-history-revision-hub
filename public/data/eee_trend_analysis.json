@@ -3,7 +3,6 @@
   "title": "Hub GCSE History Topic Checklist (Aligned to Edexcel 1HI0)",
   "subtitle": "Option B4: Early Elizabethan England, 1558–88",
   "generated_at": "2026-09-09T23:04:55.329Z",
-  "total_past_questions": 28,
   "total_series_analyzed": 7,
   "sections": [
     {
@@ -53,26 +52,20 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Rivalry between Elizabeth I and Mary, Queen of Scots stemmed mainly from Mary’s dynastic claim to the English crown.’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2022_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Doubts surrounding Elizabeth’s legitimacy posed the gravest threat to her throne upon her accession in 1558.’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -98,15 +91,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2022_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Doubts surrounding Elizabeth’s legitimacy posed the gravest threat to her throne upon her accession in 1558.’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -142,48 +132,36 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of Elizabeth I’s 1559 Religious Settlement."
+                  "type": "feature"
                 },
                 {
-                  "q_id": "eliz_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Puritan clergy and MPs mounted challenges against the 1559 Religious Settlement."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2024_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘English Catholics posed a far greater challenge than Puritans to Elizabeth’s Religious Settlement during its first decade (1558–68).’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2025_q3",
-                  "q_number": "Q3",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Elizabeth I’s 1559 Religious Settlement largely achieved stability across England by 1588.’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -209,15 +187,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2020_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of how the parish Church of England shaped daily community life after 1559."
+                  "type": "feature"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -253,48 +228,36 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of Elizabeth I’s 1559 Religious Settlement."
+                  "type": "feature"
                 },
                 {
-                  "q_id": "eliz_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Puritan clergy and MPs mounted challenges against the 1559 Religious Settlement."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2024_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘English Catholics posed a far greater challenge than Puritans to Elizabeth’s Religious Settlement during its first decade (1558–68).’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2025_q3",
-                  "q_number": "Q3",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Elizabeth I’s 1559 Religious Settlement largely achieved stability across England by 1588.’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -326,59 +289,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of Elizabeth I’s 1559 Religious Settlement."
+                  "type": "feature"
                 },
                 {
-                  "q_id": "eliz_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Papal hostility was the primary catalyst behind growing Catholic opposition to Elizabeth I between 1559 and 1588.’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Puritan clergy and MPs mounted challenges against the 1559 Religious Settlement."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2024_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘English Catholics posed a far greater challenge than Puritans to Elizabeth’s Religious Settlement during its first decade (1558–68).’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2025_q3",
-                  "q_number": "Q3",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Elizabeth I’s 1559 Religious Settlement largely achieved stability across England by 1588.’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -411,26 +359,20 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Rivalry between Elizabeth I and Mary, Queen of Scots stemmed mainly from Mary’s dynastic claim to the English crown.’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons why Elizabeth I finally authorised the execution of Mary, Queen of Scots in February 1587."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -485,15 +427,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2022_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘No domestic threat between 1569 and 1586 endangered Elizabeth I more seriously than the 1569 Revolt of the Northern Earls.’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -519,15 +458,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2022_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘No domestic threat between 1569 and 1586 endangered Elizabeth I more seriously than the 1569 Revolt of the Northern Earls.’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -571,15 +507,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons why Elizabeth I finally authorised the execution of Mary, Queen of Scots in February 1587."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -612,37 +545,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
+                  "tariff": 16,
+                  "type": "judgement-essay"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Strategic rivalry with Philip II’s Spain was the main motive for England’s direct intervention in the Netherlands (1585–88).’ To what extent do you agree with this judgement?"
-                },
-                {
-                  "q_id": "eliz_2023_q3b",
                   "q_number": "Q3(b)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Advances in shipbuilding and navigation were the primary driver of Elizabethan overseas exploration (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Anglo-Spanish relations deteriorated into open conflict between 1569 and 1588."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -672,59 +596,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2019_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Sir Francis Drake’s 1587 attack on Cadiz was his greatest contribution to Elizabethan England (1558–88).’ To what extent do you agree with this judgement?"
-                },
-                {
-                  "q_id": "eliz_2023_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Strategic rivalry with Philip II’s Spain was the main motive for England’s direct intervention in the Netherlands (1585–88).’ To what extent do you agree with this judgement?"
-                },
-                {
-                  "q_id": "eliz_2023_q3b",
                   "q_number": "Q3(b)",
+                  "tariff": 16,
+                  "type": "judgement-essay"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Advances in shipbuilding and navigation were the primary driver of Elizabethan overseas exploration (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2024_q2",
-                  "q_number": "Q2",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
+                  "q_number": "Q3(b)",
+                  "tariff": 16,
+                  "type": "judgement-essay"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that led to the defeat of Philip II’s Spanish Armada in 1588."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Anglo-Spanish relations deteriorated into open conflict between 1569 and 1588."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -757,37 +666,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
+                  "tariff": 16,
+                  "type": "judgement-essay"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Strategic rivalry with Philip II’s Spain was the main motive for England’s direct intervention in the Netherlands (1585–88).’ To what extent do you agree with this judgement?"
-                },
-                {
-                  "q_id": "eliz_2023_q3b",
                   "q_number": "Q3(b)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Advances in shipbuilding and navigation were the primary driver of Elizabethan overseas exploration (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Anglo-Spanish relations deteriorated into open conflict between 1569 and 1588."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -815,26 +715,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2019_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Sir Francis Drake’s 1587 attack on Cadiz was his greatest contribution to Elizabethan England (1558–88).’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that led to the defeat of Philip II’s Spanish Armada in 1588."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -867,26 +761,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Superior English naval tactics were the decisive reason why the Spanish Armada failed in 1588.’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that led to the defeat of Philip II’s Spanish Armada in 1588."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -944,37 +832,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2019_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of public theatregoing in Elizabethan England (1558–88)."
+                  "type": "feature"
                 },
                 {
-                  "q_id": "eliz_2020_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Educational opportunities in England changed very little during the first thirty years of Elizabeth’s reign (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2024_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of schooling and university education in Elizabethan England (1558–88)."
+                  "type": "feature"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1003,37 +882,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2019_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of public theatregoing in Elizabethan England (1558–88)."
+                  "type": "feature"
                 },
                 {
-                  "q_id": "eliz_2020_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Educational opportunities in England changed very little during the first thirty years of Elizabeth’s reign (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2024_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "feature",
-                  "question_text": "Outline two key features of schooling and university education in Elizabethan England (1558–88)."
+                  "type": "feature"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1066,26 +936,20 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Tudor attitudes towards poverty and vagrancy remained largely unchanged between 1558 and 1588.’ To what extent do you agree with this view?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Elizabethan authorities altered how they dealt with poverty and vagabondage between 1558 and 1588."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -1138,37 +1002,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons why English overseas voyages and exploration expanded between 1558 and 1588."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2023_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Advances in shipbuilding and navigation were the primary driver of Elizabethan overseas exploration (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2025_q1b",
-                  "q_number": "Q1(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1(b)",
                   "tariff": 2,
-                  "type": "feature",
-                  "question_text": "Outline one key feature of English overseas voyages of discovery between 1558 and 1588."
+                  "type": "feature"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1200,59 +1055,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons why English overseas voyages and exploration expanded between 1558 and 1588."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2019_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Sir Francis Drake’s 1587 attack on Cadiz was his greatest contribution to Elizabethan England (1558–88).’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2023_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Advances in shipbuilding and navigation were the primary driver of Elizabethan overseas exploration (1558–88).’ To what extent do you agree with this assessment?"
+                  "type": "judgement-essay"
                 },
                 {
-                  "q_id": "eliz_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that led to the defeat of Philip II’s Spanish Armada in 1588."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2025_q1b",
-                  "q_number": "Q1(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1(b)",
                   "tariff": 2,
-                  "type": "feature",
-                  "question_text": "Outline one key feature of English overseas voyages of discovery between 1558 and 1588."
+                  "type": "feature"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1285,26 +1125,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1585–86 Roanoke expedition to establish a Virginia colony collapsed."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2024_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Flawed preparation in England was the primary reason why the first Virginia settlement at Roanoke failed.’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1332,26 +1166,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "eliz_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1585–86 Roanoke expedition to establish a Virginia colony collapsed."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "eliz_2024_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 16,
-                  "type": "judgement-essay",
-                  "question_text": "‘Flawed preparation in England was the primary reason why the first Virginia settlement at Roanoke failed.’ To what extent do you agree with this judgement?"
+                  "type": "judgement-essay"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1366,5 +1194,6 @@
     "overdue_topics_count": 6,
     "high_tariff_gaps_count": 6,
     "overdue_percentage": 22
-  }
+  },
+  "disclaimer": "Factual syllabus topic frequency metadata compiled by The History Revision Hub. Contains zero past-paper questions, source extracts, or official mark schemes. Not affiliated with or endorsed by Pearson Education Ltd."
 }

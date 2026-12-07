@@ -3,7 +3,6 @@
   "title": "Hub GCSE History Topic Checklist (Aligned to Edexcel 1HI0)",
   "subtitle": "Option P5: Conflict in the Middle East, 1945–95",
   "generated_at": "2026-09-09T23:04:55.321Z",
-  "total_past_questions": 36,
   "total_series_analyzed": 7,
   "sections": [
     {
@@ -34,15 +33,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2023_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of irreconcilable Jewish and Arab aims in forcing Britain to surrender the Palestine Mandate."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -72,48 +68,36 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the November 1947 UN Partition Plan (Resolution 181) in bringing about the State of Israel."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2023_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of irreconcilable Jewish and Arab aims in forcing Britain to surrender the Palestine Mandate."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2024_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Britain’s withdrawal from Mandatory Palestine in May 1948 for the establishment of Israel."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2025_q1a",
-                  "q_number": "Q1(a)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1(a)",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain one distinct consequence of the July 1946 Irgun bombing of British headquarters at the King David Hotel."
+                  "type": "consequence"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -165,37 +149,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain two distinct consequences of the border and territorial shifts produced by the 1948–49 Arab-Israeli War."
+                  "type": "consequence"
                 },
                 {
-                  "q_id": "cme_2022_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the 1948–49 territorial partition and armistice lines for Palestinian Arab society and refugees."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2025_q1b",
-                  "q_number": "Q1(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1(b)",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain one distinct consequence of the 1949 armistice border changes after the First Arab-Israeli War."
+                  "type": "consequence"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -221,15 +196,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2022_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the 1948–49 territorial partition and armistice lines for Palestinian Arab society and refugees."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -257,37 +229,28 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of forming the unified Israel Defense Forces (IDF) in 1948 for securing the newborn Israeli state."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2020_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the 1950 Law of Return for Israel’s demographic, economic, and military growth."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing how the new State of Israel consolidated itself between 1949 and 1954."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -313,15 +276,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing how the new State of Israel consolidated itself between 1949 and 1954."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -347,15 +307,12 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing the worsening confrontation between Israel and Egypt from 1949 to 1956."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -386,15 +343,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Gamal Abdel Nasser in shaping leadership and pan-Arab nationalism across the Arab world."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2018. Strong candidate for classroom mock practice."
@@ -420,15 +374,12 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing the worsening confrontation between Israel and Egypt from 1949 to 1956."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -455,26 +406,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing the causes, course, and outcome of the 1956 Suez Crisis."
+                  "type": "narrative"
                 },
                 {
-                  "q_id": "cme_2025_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of President Nasser’s policies in heightening regional Middle East tensions between 1955 and 1963."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -529,15 +474,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain two distinct consequences of Syrian backing for Fatah guerrilla raids between 1964 and 1967."
+                  "type": "consequence"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -563,15 +505,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "cme_2019_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Soviet and American policies in escalating the crisis that triggered the June 1967 Six-Day War."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -597,15 +536,12 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2025_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Israel’s victory in the June 1967 Six-Day War for its strategic border security."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -636,15 +572,12 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2024_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of UN Security Council Resolution 242 (November 1967) for diplomacy between Israel and neighbouring Arab states."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -671,26 +604,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Israel’s capture of the Occupied Territories in June 1967 for subsequent Arab-Israeli relations."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2025_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Israel’s victory in the June 1967 Six-Day War for its strategic border security."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -719,37 +646,28 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing key events in the Palestinian armed struggle between 1970 and 1972."
+                  "type": "narrative"
                 },
                 {
-                  "q_id": "cme_2022_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the September 1970 PFLP airliner hijackings in shaping global perceptions of the Palestinian cause."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2023_q1",
-                  "q_number": "Q1",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain two distinct consequences of Black September’s attack at the 1972 Munich Olympic Games."
+                  "type": "consequence"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -776,26 +694,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2019_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of PLO cross-border operations from southern Lebanon (1970–82) for Israel’s security policy."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing the PLO’s presence in Lebanon and escalating conflict with Israel between 1970 and 1982."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -826,15 +738,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing how relations between Egypt and Israel evolved from 1973 to 1977."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2018. Strong candidate for classroom mock practice."
@@ -879,26 +788,20 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing how relations between Egypt and Israel evolved from 1973 to 1977."
+                  "type": "narrative"
                 },
                 {
-                  "q_id": "cme_2022_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the October 1973 Yom Kippur War in transforming diplomatic relations between Israel and Egypt."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -935,15 +838,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "cme_2023_q3b",
-                  "q_number": "Q3(b)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(b)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the 1973–74 OAPEC oil embargo in accelerating US-led Middle East diplomacy."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -969,15 +869,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "cme_2020_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Henry Kissinger’s 1973–75 shuttle diplomacy in advancing Arab-Israeli disengagement talks."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -1005,26 +902,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing how relations between Egypt and Israel evolved from 1973 to 1977."
+                  "type": "narrative"
                 },
                 {
-                  "q_id": "cme_2024_q1",
-                  "q_number": "Q1",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain two distinct consequences of Egyptian President Anwar Sadat’s November 1977 mission to Jerusalem."
+                  "type": "consequence"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -1074,26 +965,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2019_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of PLO cross-border operations from southern Lebanon (1970–82) for Israel’s security policy."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing the PLO’s presence in Lebanon and escalating conflict with Israel between 1970 and 1982."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -1120,26 +1005,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2023_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) for the PLO and Palestinians."
+                  "type": "importance"
                 },
                 {
-                  "q_id": "cme_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing the PLO’s presence in Lebanon and escalating conflict with Israel between 1970 and 1982."
+                  "type": "narrative"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -1165,15 +1044,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "cme_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain two distinct consequences of the First Palestinian Intifada (1987–93)."
+                  "type": "consequence"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -1204,15 +1080,12 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2024_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of Yasser Arafat’s December 1988 renunciation of terrorism and acceptance of two states for peace talks."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -1238,15 +1111,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "cme_2018_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the collapse of Soviet power and the end of the Cold War for Middle East peace diplomacy."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2018. Strong candidate for classroom mock practice."
@@ -1275,37 +1145,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "cme_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "consequence",
-                  "question_text": "Explain two distinct consequences of signing the 1993 Oslo I Accord (Declaration of Principles)."
+                  "type": "consequence"
                 },
                 {
-                  "q_id": "cme_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 8,
-                  "type": "narrative",
-                  "question_text": "Construct an analytical narrative tracing Israeli-Palestinian peace negotiations from the 1993 Oslo talks to Oslo II in 1995."
+                  "type": "narrative"
                 },
                 {
-                  "q_id": "cme_2025_q3c",
-                  "q_number": "Q3(c)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(c)",
                   "tariff": 8,
-                  "type": "importance",
-                  "question_text": "Analyse the significance of the October 1994 Israel-Jordan Peace Treaty in advancing regional Middle East peace."
+                  "type": "importance"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as an 8-mark focus immediately, though still relevant for 4-mark consequence retrieval."
@@ -1320,5 +1181,6 @@
     "overdue_topics_count": 10,
     "high_tariff_gaps_count": 6,
     "overdue_percentage": 31
-  }
+  },
+  "disclaimer": "Factual syllabus topic frequency metadata compiled by The History Revision Hub. Contains zero past-paper questions, source extracts, or official mark schemes. Not affiliated with or endorsed by Pearson Education Ltd."
 }

@@ -295,7 +295,7 @@ module.exports = {
       ],
       synopticPrompt: {
         title: 'Key Topic 1 Synoptic Examination Assessment',
-        provenance: 'Edexcel November 2021 (Q2)',
+        provenance: 'Hub Exam-Style Practice · Paper 3 (Q2)',
         tariff: 'Section A: Question 2 • Explain Why [12 Marks • 18 Mins]',
         question: 'Explain why the Weimar Republic faced political crises in the years 1919–1923.',
         stimulus: ['The Spartacist Uprising', 'The occupation of the Ruhr'],
@@ -509,7 +509,7 @@ module.exports = {
       ],
       synopticPrompt: {
         title: 'Key Topic 2 Synoptic Examination Assessment',
-        provenance: 'Edexcel June 2023 (Q2)',
+        provenance: 'Hub Exam-Style Practice · Paper 3 (Q2)',
         tariff: 'Section A: Question 2 • Explain Why [12 Marks • 18 Mins]',
         question: 'Explain why the Nazi Party grew in popularity between 1929 and 1932.',
         stimulus: ['The Wall Street Crash', 'Fear of Communism'],
@@ -717,7 +717,7 @@ module.exports = {
       ],
       synopticPrompt: {
         title: 'Key Topic 3 Synoptic Examination Assessment',
-        provenance: 'Edexcel June 2022 (Q2)',
+        provenance: 'Hub Exam-Style Practice · Paper 3 (Q2)',
         tariff: 'Section A: Question 2 • Explain Why [12 Marks • 18 Mins]',
         question:
           'Explain why Adolf Hitler was able to establish a totalitarian dictatorship in Germany between 1933 and 1934.',
@@ -928,7 +928,7 @@ module.exports = {
       ],
       synopticPrompt: {
         title: 'Key Topic 4 Synoptic Examination Assessment',
-        provenance: 'Edexcel November 2020 (Q2)',
+        provenance: 'Hub Exam-Style Practice · Paper 3 (Q2)',
         tariff: 'Section A: Question 2 • Explain Why [12 Marks • 18 Mins]',
         question:
           'Explain why Nazi policies towards minority groups escalated into violence between 1933 and 1939.',
@@ -997,7 +997,7 @@ module.exports = {
         rectoStem:
           'Explain why the Treaty of Versailles caused significant challenges for the Weimar Republic in the years 1919–1923. [12 marks]',
         rectoStimulus: ['Reparations', "The 'stab-in-the-back' myth (Dolchstoßlegende)"],
-        rectoProvenance: 'Edexcel June 2019 (Q2)',
+        rectoProvenance: 'Hub Exam-Style Practice · Paper 3 (Q2)',
         rectoPlan: [
           {
             title: '1. Reparations & Ruhr Crisis',

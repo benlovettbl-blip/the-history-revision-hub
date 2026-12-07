@@ -3,7 +3,6 @@
   "title": "Hub GCSE History Topic Checklist (Aligned to Edexcel 1HI0)",
   "subtitle": "Option 31: Weimar and Nazi Germany, 1918–39",
   "generated_at": "2026-09-09T23:04:55.393Z",
-  "total_past_questions": 49,
   "total_series_analyzed": 8,
   "sections": [
     {
@@ -75,15 +74,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2021_q2",
-                  "q_number": "Q2",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons why the fledgling Weimar Republic faced widespread resentment in Germany between 1919 and 1923."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2021. Keep in regular retrieval rotation."
@@ -111,26 +107,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the political and economic crises confronting the Weimar Republic (1919–23)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Germany experienced acute political violence and economic turmoil between 1918 and 1923."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -161,70 +151,52 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q3a",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(a)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the political and economic crises confronting the Weimar Republic (1919–23)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2018_q3b",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on the crises facing the Weimar Republic (1919–23). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2018_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the Weimar Republic’s 1919–23 crises. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2018_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view of the threats facing the Weimar Republic between 1919 and 1923, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Germany experienced acute political violence and economic turmoil between 1918 and 1923."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2025_q1",
-                  "q_number": "Q1",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the 1923 hyperinflation crisis affected German citizens."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -256,26 +228,20 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that stabilized and revived the Weimar economy between 1924 and 1929."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -302,26 +268,20 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that stabilized and revived the Weimar economy between 1924 and 1929."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -356,59 +316,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the methods through which the Nazi government cut registered unemployment in Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2025_q3a",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into workers’ living standards in Nazi Germany (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2025_q3b",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on German living standards under Nazi rule (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2025_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about living standards in Nazi Germany (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2025_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s judgement on ordinary Germans’ living standards between 1933 and 1939, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -454,48 +399,36 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into cultural experimentation and reaction in Weimar Germany (1924–29)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on Weimar cultural developments (1924–29). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Weimar culture in 1924–29. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s assessment of cultural changes in Weimar Germany (1924–29), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -533,26 +466,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the DAP/NSDAP grew during its formative years (1919–20)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2024_q1",
-                  "q_number": "Q1",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how Hitler built up NSDAP membership in Munich during the early 1920s."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -579,26 +506,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the DAP/NSDAP grew during its formative years (1919–20)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2024_q1",
-                  "q_number": "Q1",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how Hitler built up NSDAP membership in Munich during the early 1920s."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -633,59 +554,44 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2021_q3a",
+                  "year": 2021,
+                  "season": "November",
+                  "series": "Autumn 2021",
                   "q_number": "Q3(a)",
-                  "year": 2021,
-                  "season": "November",
-                  "series": "Autumn 2021",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi Party fortunes during the ‘Lean Years’ (1924–28)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2021_q3b",
+                  "year": 2021,
+                  "season": "November",
+                  "series": "Autumn 2021",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on Nazi Party progress between 1924 and 1928. Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2021_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2021,
-                  "season": "November",
-                  "series": "Autumn 2021",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi Party fortunes in 1924–28. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2021_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view of Nazi Party support and reorganisation during 1924–28, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Hitler restructured the NSDAP’s strategy and organisation between 1924 and 1928."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -715,59 +621,44 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2021_q3a",
+                  "year": 2021,
+                  "season": "November",
+                  "series": "Autumn 2021",
                   "q_number": "Q3(a)",
-                  "year": 2021,
-                  "season": "November",
-                  "series": "Autumn 2021",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi Party fortunes during the ‘Lean Years’ (1924–28)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2021_q3b",
+                  "year": 2021,
+                  "season": "November",
+                  "series": "Autumn 2021",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on Nazi Party progress between 1924 and 1928. Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2021_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2021,
-                  "season": "November",
-                  "series": "Autumn 2021",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi Party fortunes in 1924–28. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2021_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view of Nazi Party support and reorganisation during 1924–28, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why Hitler restructured the NSDAP’s strategy and organisation between 1924 and 1928."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -798,15 +689,12 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2025_q2a",
-                  "q_number": "Q2(a)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(a)",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons behind the dramatic surge in Nazi electoral support between 1929 and 1932."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -839,92 +727,68 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazi regime used the 1936 Berlin Olympics."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse how Goebbels’ propaganda and censorship apparatus shaped public attitudes in Nazi Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the Nazi regime maintained control over German society (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on how the Nazis controlled the German population (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi control in 1933–39. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on whether terror or propaganda mattered more in controlling Nazi Germany (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2025_q2a",
-                  "q_number": "Q2(a)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(a)",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons behind the dramatic surge in Nazi electoral support between 1929 and 1932."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -957,48 +821,36 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why President Hindenburg appointed Hitler Chancellor in January 1933."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on why Hitler became Chancellor in January 1933. Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Hitler’s appointment as Chancellor in 1933. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why Hitler became Chancellor in January 1933, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -1035,15 +887,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2021_q1",
-                  "q_number": "Q1",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazis exploited the February 1933 Reichstag Fire."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2021. Keep in regular retrieval rotation."
@@ -1069,15 +918,12 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2021_q1",
-                  "q_number": "Q1",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazis exploited the February 1933 Reichstag Fire."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2021. Keep in regular retrieval rotation."
@@ -1118,191 +964,140 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q1",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q1",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazi regime used the 1936 Berlin Olympics."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2018_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the political and economic crises confronting the Weimar Republic (1919–23)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2019_q2",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q2",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse how Hitler and the Nazi leadership established a totalitarian police state across Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s assessment of Nazi policies towards women (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2021_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi Party fortunes during the ‘Lean Years’ (1924–28)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why President Hindenburg appointed Hitler Chancellor in January 1933."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q3d",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(d)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why Hitler became Chancellor in January 1933, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2023_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into cultural experimentation and reaction in Weimar Germany (1924–29)."
-                },
-                {
-                  "q_id": "germany_2024_q3a",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the Nazi regime maintained control over German society (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on how the Nazis controlled the German population (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi control in 1933–39. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on whether terror or propaganda mattered more in controlling Nazi Germany (1933–39), weighing both interpretations against your own contextual knowledge."
-                },
-                {
-                  "q_id": "germany_2025_q2a",
-                  "q_number": "Q2(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons behind the dramatic surge in Nazi electoral support between 1929 and 1932."
-                },
-                {
-                  "q_id": "germany_2025_q2b",
-                  "q_number": "Q2(b)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why dissident youth subcultures resisted Nazi conformity in Germany between 1933 and 1939."
-                },
-                {
-                  "q_id": "germany_2025_q3d",
                   "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-evaluation"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(a)",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
+                  "q_number": "Q2(b)",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s judgement on ordinary Germans’ living standards between 1933 and 1939, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1338,191 +1133,140 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q1",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q1",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazi regime used the 1936 Berlin Olympics."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2018_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the political and economic crises confronting the Weimar Republic (1919–23)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2019_q2",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q2",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse how Hitler and the Nazi leadership established a totalitarian police state across Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s assessment of Nazi policies towards women (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2020_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2021_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2021,
                   "season": "November",
                   "series": "Autumn 2021",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi Party fortunes during the ‘Lean Years’ (1924–28)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why President Hindenburg appointed Hitler Chancellor in January 1933."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q3d",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(d)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why Hitler became Chancellor in January 1933, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2023_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into cultural experimentation and reaction in Weimar Germany (1924–29)."
-                },
-                {
-                  "q_id": "germany_2024_q3a",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the Nazi regime maintained control over German society (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on how the Nazis controlled the German population (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi control in 1933–39. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on whether terror or propaganda mattered more in controlling Nazi Germany (1933–39), weighing both interpretations against your own contextual knowledge."
-                },
-                {
-                  "q_id": "germany_2025_q2a",
-                  "q_number": "Q2(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the reasons behind the dramatic surge in Nazi electoral support between 1929 and 1932."
-                },
-                {
-                  "q_id": "germany_2025_q2b",
-                  "q_number": "Q2(b)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why dissident youth subcultures resisted Nazi conformity in Germany between 1933 and 1939."
-                },
-                {
-                  "q_id": "germany_2025_q3d",
                   "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-evaluation"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(a)",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
+                  "q_number": "Q2(b)",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s judgement on ordinary Germans’ living standards between 1933 and 1939, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1559,81 +1303,60 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazi regime used the 1936 Berlin Olympics."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse how Goebbels’ propaganda and censorship apparatus shaped public attitudes in Nazi Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the Nazi regime maintained control over German society (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on how the Nazis controlled the German population (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi control in 1933–39. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on whether terror or propaganda mattered more in controlling Nazi Germany (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1666,125 +1389,92 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazi regime used the 1936 Berlin Olympics."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(a)",
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse how Goebbels’ propaganda and censorship apparatus shaped public attitudes in Nazi Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into cultural experimentation and reaction in Weimar Germany (1924–29)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on Weimar cultural developments (1924–29). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Weimar culture in 1924–29. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s assessment of cultural changes in Weimar Germany (1924–29), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the Nazi regime maintained control over German society (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on how the Nazis controlled the German population (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi control in 1933–39. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on whether terror or propaganda mattered more in controlling Nazi Germany (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1818,136 +1508,100 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding how the Nazi regime used the 1936 Berlin Olympics."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2019_q3a",
-                  "q_number": "Q3(a)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
-                },
-                {
-                  "q_id": "germany_2020_q3a",
                   "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2020_q3b",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on popular backing for the Nazi regime (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2020_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about popular backing for the Nazi regime (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2020_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on how far ordinary Germans genuinely supported the Nazi regime (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse how Goebbels’ propaganda and censorship apparatus shaped public attitudes in Nazi Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the Nazi regime maintained control over German society (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on how the Nazis controlled the German population (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi control in 1933–39. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on whether terror or propaganda mattered more in controlling Nazi Germany (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2025_q2b",
-                  "q_number": "Q2(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(b)",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why dissident youth subcultures resisted Nazi conformity in Germany between 1933 and 1939."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1982,59 +1636,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q3a",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2020_q3b",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on popular backing for the Nazi regime (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2020_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about popular backing for the Nazi regime (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2020_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on how far ordinary Germans genuinely supported the Nazi regime (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2025_q2b",
-                  "q_number": "Q2(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(b)",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why dissident youth subcultures resisted Nazi conformity in Germany between 1933 and 1939."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2064,59 +1703,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q3a",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2020_q3b",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on popular backing for the Nazi regime (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2020_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about popular backing for the Nazi regime (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2020_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on how far ordinary Germans genuinely supported the Nazi regime (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2025_q2b",
-                  "q_number": "Q2(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(b)",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why dissident youth subcultures resisted Nazi conformity in Germany between 1933 and 1939."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2146,59 +1770,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q3a",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how widely ordinary Germans supported the Nazi dictatorship (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2020_q3b",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on popular backing for the Nazi regime (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2020_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about popular backing for the Nazi regime (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2020_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s view on how far ordinary Germans genuinely supported the Nazi regime (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 },
                 {
-                  "q_id": "germany_2025_q2b",
-                  "q_number": "Q2(b)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2(b)",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why dissident youth subcultures resisted Nazi conformity in Germany between 1933 and 1939."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2237,48 +1846,36 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "germany_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on Nazi policies towards women (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi policies towards women. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s assessment of Nazi policies towards women (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -2306,48 +1903,36 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "germany_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Nazi policies towards German women and family life (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on Nazi policies towards women (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Nazi policies towards women. You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s assessment of Nazi policies towards women (1933–39), weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -2379,26 +1964,20 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding activities and aims inside the Hitler Youth (Hitlerjugend)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2023_q1",
-                  "q_number": "Q1",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding classroom indoctrination and schooling in Nazi Germany."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -2425,26 +2004,20 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "germany_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding activities and aims inside the Hitler Youth (Hitlerjugend)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "germany_2023_q1",
-                  "q_number": "Q1",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding classroom indoctrination and schooling in Nazi Germany."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -2479,59 +2052,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the methods through which the Nazi government cut registered unemployment in Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2025_q3a",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into workers’ living standards in Nazi Germany (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2025_q3b",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on German living standards under Nazi rule (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2025_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about living standards in Nazi Germany (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2025_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s judgement on ordinary Germans’ living standards between 1933 and 1939, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2561,59 +2119,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "germany_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the methods through which the Nazi government cut registered unemployment in Germany between 1933 and 1939."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "germany_2025_q3a",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into workers’ living standards in Nazi Germany (1933–39)."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "germany_2025_q3b",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-difference"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-difference",
-                  "question_text": "Compare Interpretations 1 and 2 on German living standards under Nazi rule (1933–39). Identify and support the core difference between the two historians’ arguments."
-                },
-                {
-                  "q_id": "germany_2025_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about living standards in Nazi Germany (1933–39). You may reference Sources B and C."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "germany_2025_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-evaluation",
-                  "question_text": "Evaluate Interpretation 2’s judgement on ordinary Germans’ living standards between 1933 and 1939, weighing both interpretations against your own contextual knowledge."
+                  "type": "interpretation-evaluation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2644,15 +2187,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the persecution of German Jews during Kristallnacht (November 1938)."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -2678,15 +2218,12 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "germany_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the persecution of German Jews during Kristallnacht (November 1938)."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -2701,5 +2238,6 @@
     "overdue_topics_count": 9,
     "high_tariff_gaps_count": 11,
     "overdue_percentage": 26
-  }
+  },
+  "disclaimer": "Factual syllabus topic frequency metadata compiled by The History Revision Hub. Contains zero past-paper questions, source extracts, or official mark schemes. Not affiliated with or endorsed by Pearson Education Ltd."
 }

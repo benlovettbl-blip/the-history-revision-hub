@@ -3,7 +3,6 @@
   "title": "Hub GCSE History Topic Checklist (Aligned to Edexcel 1HI0)",
   "subtitle": "Option 33: Conflict at Home and Abroad: the USA, 1954–75",
   "generated_at": "2026-09-09T23:04:55.571Z",
-  "total_past_questions": 42,
   "total_series_analyzed": 7,
   "sections": [
     {
@@ -35,26 +34,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q1",
-                  "q_number": "Q1",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding Jim Crow discrimination against Black Americans during the 1950s."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -81,26 +74,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q1",
-                  "q_number": "Q1",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding Jim Crow discrimination against Black Americans during the 1950s."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -134,37 +121,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2024_q1",
-                  "q_number": "Q1",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding Jim Crow discrimination against Black Americans during the 1950s."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -192,26 +170,20 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -243,26 +215,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -289,26 +255,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -342,169 +302,124 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -531,26 +446,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -577,26 +486,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -623,26 +526,20 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -670,37 +567,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q2",
-                  "q_number": "Q2",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse the factors that enabled the 1955–56 Montgomery Bus Boycott to desegregate city buses."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q2",
-                  "q_number": "Q2",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the 1955–56 Montgomery Bus Boycott achieved victory over segregated municipal transport."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -733,26 +621,20 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -780,26 +662,20 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2020. Strong candidate for classroom mock practice."
@@ -900,147 +776,108 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1071,147 +908,108 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1242,169 +1040,124 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
-                },
-                {
-                  "q_id": "usa_2023_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
-                },
-                {
-                  "q_id": "usa_2023_q3b",
-                  "q_number": "Q3(b)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
-                  "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
-                },
-                {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
-                },
-                {
-                  "q_id": "usa_2024_q1",
                   "q_number": "Q1",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding Jim Crow discrimination against Black Americans during the 1950s."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
+                  "type": "interpretation-diff"
                 },
                 {
-                  "q_id": "usa_2024_q3c",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q1",
+                  "tariff": 4,
+                  "type": "inference"
+                },
+                {
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
+                  "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
+                  "q_number": "Q3(c)",
+                  "tariff": 4,
+                  "type": "interpretation-why"
+                },
+                {
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1435,147 +1188,108 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2019_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2020_q1",
-                  "q_number": "Q1",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -1608,48 +1322,36 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -1677,48 +1379,36 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -1748,103 +1438,76 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -1874,103 +1537,76 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -2000,103 +1636,76 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -2130,59 +1739,44 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -2215,202 +1809,148 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
-                },
-                {
-                  "q_id": "usa_2019_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
-                },
-                {
-                  "q_id": "usa_2019_q3b",
-                  "q_number": "Q3(b)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
-                  "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
-                },
-                {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
-                },
-                {
-                  "q_id": "usa_2020_q1",
                   "q_number": "Q1",
+                  "tariff": 4,
+                  "type": "inference"
+                },
+                {
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
+                  "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
+                  "q_number": "Q3(c)",
+                  "tariff": 4,
+                  "type": "interpretation-why"
+                },
+                {
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
+                  "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2444,257 +1984,188 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
-                },
-                {
-                  "q_id": "usa_2019_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into what the US civil rights movement achieved between 1960 and 1965."
-                },
-                {
-                  "q_id": "usa_2019_q3b",
-                  "q_number": "Q3(b)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on civil rights gains achieved between 1960 and 1965. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2019_q3c",
-                  "q_number": "Q3(c)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about civil rights achievements in 1960–65."
-                },
-                {
-                  "q_id": "usa_2019_q3d",
-                  "q_number": "Q3(d)",
-                  "year": 2019,
-                  "season": "June",
-                  "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of civil rights progress between 1960 and 1965, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
-                },
-                {
-                  "q_id": "usa_2020_q1",
                   "q_number": "Q1",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the August 1963 March on Washington for Jobs and Freedom."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q3a",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military intervention failed in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2020_q3b",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(b)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on why the United States failed to win the Vietnam War. Identify and support the core difference between the two views."
+                  "type": "interpretation-diff"
                 },
                 {
-                  "q_id": "usa_2020_q3c",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US failure in Vietnam."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2020_q3d",
+                  "year": 2019,
+                  "season": "June",
+                  "series": "Summer 2019",
                   "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States failed in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "q_number": "Q1",
+                  "tariff": 4,
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(b)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
+                  "type": "interpretation-diff"
                 },
                 {
-                  "q_id": "usa_2022_q3c",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q2",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
+                  "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
+                  "q_number": "Q3(c)",
+                  "tariff": 4,
+                  "type": "interpretation-why"
+                },
+                {
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
+                  "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q2",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the Nixon administration pursued a negotiated withdrawal from Vietnam in 1972–73."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2023_q3a",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(a)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the 1964 Mississippi Freedom Summer campaign."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2023_q3b",
+                  "year": 2023,
+                  "season": "June",
+                  "series": "Summer 2023",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the impact of the 1964 Freedom Summer project. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2023_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2023,
-                  "season": "June",
-                  "series": "Summer 2023",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the 1964 Freedom Summer."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2023_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s assessment of the 1964 Freedom Summer campaign, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2024_q3a",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(a)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into Martin Luther King Jr’s leadership and achievements in the civil rights movement."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2024_q3b",
+                  "year": 2024,
+                  "season": "June",
+                  "series": "Summer 2024",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on Martin Luther King Jr’s civil rights achievements. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2024_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2024,
-                  "season": "June",
-                  "series": "Summer 2024",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Martin Luther King Jr’s achievements."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2024_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s judgement on Martin Luther King Jr’s contribution to US civil rights, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2024. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2723,59 +2194,44 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q1",
-                  "q_number": "Q1",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the goals and community programmes of the Black Panther Party."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2022_q3a",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(a)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into the tactics and community activism of the Black Panther Party."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2022_q3b",
+                  "year": 2022,
+                  "season": "June",
+                  "series": "Summer 2022",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the methods adopted by the Black Panther Party. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2022_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2022,
-                  "season": "June",
-                  "series": "Summer 2022",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about Black Panther Party methods."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2022_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of the Black Panther Party’s methods and impact, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -2815,59 +2271,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2023_q1",
-                  "q_number": "Q1",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the Strategic Hamlet Programme in South Vietnam (1962–63)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2025_q3a",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military commitment in Vietnam escalated during the 1960s."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2025_q3b",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the 1960s escalation of US intervention in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2025_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US escalation in Vietnam during the 1960s."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2025_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States escalated its war in Vietnam during the 1960s, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2896,59 +2337,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2023_q1",
-                  "q_number": "Q1",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the Strategic Hamlet Programme in South Vietnam (1962–63)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2025_q3a",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military commitment in Vietnam escalated during the 1960s."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2025_q3b",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the 1960s escalation of US intervention in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2025_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US escalation in Vietnam during the 1960s."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2025_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States escalated its war in Vietnam during the 1960s, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -2982,59 +2408,44 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2023_q1",
-                  "q_number": "Q1",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding the Strategic Hamlet Programme in South Vietnam (1962–63)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2025_q3a",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(a)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military commitment in Vietnam escalated during the 1960s."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2025_q3b",
+                  "year": 2025,
+                  "season": "June",
+                  "series": "Summer 2025",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on the 1960s escalation of US intervention in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2025_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2025,
-                  "season": "June",
-                  "series": "Summer 2025",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US escalation in Vietnam during the 1960s."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2025_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States escalated its war in Vietnam during the 1960s, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -3068,37 +2479,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding US ‘Search and Destroy’ operations in South Vietnam."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why US conventional forces failed to defeat Vietcong guerrilla resistance between 1964 and 1973."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q1",
-                  "q_number": "Q1",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding North Vietnam’s Ho Chi Minh Trail supply network."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -3127,37 +2529,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding US ‘Search and Destroy’ operations in South Vietnam."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why US conventional forces failed to defeat Vietcong guerrilla resistance between 1964 and 1973."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q1",
-                  "q_number": "Q1",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding North Vietnam’s Ho Chi Minh Trail supply network."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -3189,81 +2582,60 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q3a",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(a)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the January 1968 Tet Offensive undermined US war aims in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2018_q3b",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on how the 1968 Tet Offensive affected the US war effort in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2018_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the impact of the 1968 Tet Offensive."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2018_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of how the 1968 Tet Offensive affected American attempts to win in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding US ‘Search and Destroy’ operations in South Vietnam."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why US conventional forces failed to defeat Vietcong guerrilla resistance between 1964 and 1973."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q1",
-                  "q_number": "Q1",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding North Vietnam’s Ho Chi Minh Trail supply network."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -3298,59 +2670,44 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q3a",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(a)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the January 1968 Tet Offensive undermined US war aims in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2018_q3b",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on how the 1968 Tet Offensive affected the US war effort in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2018_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the impact of the 1968 Tet Offensive."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2018_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of how the 1968 Tet Offensive affected American attempts to win in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -3380,59 +2737,44 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q3a",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(a)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the January 1968 Tet Offensive undermined US war aims in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2018_q3b",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on how the 1968 Tet Offensive affected the US war effort in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2018_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the impact of the 1968 Tet Offensive."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2018_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of how the 1968 Tet Offensive affected American attempts to win in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -3462,59 +2804,44 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q3a",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(a)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the January 1968 Tet Offensive undermined US war aims in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2018_q3b",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on how the 1968 Tet Offensive affected the US war effort in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2018_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the impact of the 1968 Tet Offensive."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2018_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of how the 1968 Tet Offensive affected American attempts to win in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -3544,59 +2871,44 @@
               "overdue_score": 80,
               "matched_questions": [
                 {
-                  "q_id": "usa_2018_q3a",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(a)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into how the January 1968 Tet Offensive undermined US war aims in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2018_q3b",
+                  "year": 2018,
+                  "season": "June",
+                  "series": "Summer 2018",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on how the 1968 Tet Offensive affected the US war effort in Vietnam. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2018_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2018,
-                  "season": "June",
-                  "series": "Summer 2018",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about the impact of the 1968 Tet Offensive."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2018_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2018,
                   "season": "June",
                   "series": "Summer 2018",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s view of how the 1968 Tet Offensive affected American attempts to win in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "🔥 HIGHLY OVERDUE: Last assessed in 2019. Strong candidate for classroom mock practice."
@@ -3636,37 +2948,28 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why domestic anti-war protest grew across the United States between 1964 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -3695,37 +2998,28 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why domestic anti-war protest grew across the United States between 1964 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -3754,37 +3048,28 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why domestic anti-war protest grew across the United States between 1964 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -3813,37 +3098,28 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why domestic anti-war protest grew across the United States between 1964 and 1973."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2022. Keep in regular retrieval rotation."
@@ -3879,70 +3155,52 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
-                },
-                {
-                  "q_id": "usa_2020_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military intervention failed in Vietnam."
-                },
-                {
-                  "q_id": "usa_2020_q3b",
-                  "q_number": "Q3(b)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on why the United States failed to win the Vietnam War. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2020_q3c",
-                  "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US failure in Vietnam."
-                },
-                {
-                  "q_id": "usa_2020_q3d",
-                  "q_number": "Q3(d)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States failed in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
-                },
-                {
-                  "q_id": "usa_2023_q2",
                   "q_number": "Q2",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(c)",
+                  "tariff": 4,
+                  "type": "interpretation-why"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the Nixon administration pursued a negotiated withdrawal from Vietnam in 1972–73."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -3973,70 +3231,52 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
-                },
-                {
-                  "q_id": "usa_2020_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military intervention failed in Vietnam."
-                },
-                {
-                  "q_id": "usa_2020_q3b",
-                  "q_number": "Q3(b)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on why the United States failed to win the Vietnam War. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2020_q3c",
-                  "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US failure in Vietnam."
-                },
-                {
-                  "q_id": "usa_2020_q3d",
-                  "q_number": "Q3(d)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States failed in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
-                },
-                {
-                  "q_id": "usa_2023_q2",
                   "q_number": "Q2",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(c)",
+                  "tariff": 4,
+                  "type": "interpretation-why"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the Nixon administration pursued a negotiated withdrawal from Vietnam in 1972–73."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -4072,70 +3312,52 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q2",
-                  "q_number": "Q2",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
-                  "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why President Richard Nixon altered the nature of US military involvement in Vietnam between 1969 and 1973."
-                },
-                {
-                  "q_id": "usa_2020_q3a",
-                  "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military intervention failed in Vietnam."
-                },
-                {
-                  "q_id": "usa_2020_q3b",
-                  "q_number": "Q3(b)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on why the United States failed to win the Vietnam War. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2020_q3c",
-                  "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US failure in Vietnam."
-                },
-                {
-                  "q_id": "usa_2020_q3d",
-                  "q_number": "Q3(d)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States failed in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
-                },
-                {
-                  "q_id": "usa_2023_q2",
                   "q_number": "Q2",
+                  "tariff": 12,
+                  "type": "causation"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(a)",
+                  "tariff": 8,
+                  "type": "how-useful"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(c)",
+                  "tariff": 4,
+                  "type": "interpretation-why"
+                },
+                {
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
+                  "q_number": "Q3(d)",
+                  "tariff": 16,
+                  "type": "interpretation-eval"
+                },
+                {
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the Nixon administration pursued a negotiated withdrawal from Vietnam in 1972–73."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -4205,37 +3427,28 @@
               "overdue_score": 15,
               "matched_questions": [
                 {
-                  "q_id": "usa_2022_q1",
-                  "q_number": "Q1",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding US ‘Search and Destroy’ operations in South Vietnam."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2024_q2",
-                  "q_number": "Q2",
                   "year": 2024,
                   "season": "June",
                   "series": "Summer 2024",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why US conventional forces failed to defeat Vietcong guerrilla resistance between 1964 and 1973."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2025_q1",
-                  "q_number": "Q1",
                   "year": 2025,
                   "season": "June",
                   "series": "Summer 2025",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding North Vietnam’s Ho Chi Minh Trail supply network."
+                  "type": "inference"
                 }
               ],
               "teacher_note": "✅ RECENTLY ASSESSED: Topic appeared in 2025. Less likely as a high-tariff essay immediately, though still relevant for shorter source/feature retrieval."
@@ -4303,92 +3516,68 @@
               "overdue_score": 50,
               "matched_questions": [
                 {
-                  "q_id": "usa_2019_q1",
-                  "q_number": "Q1",
                   "year": 2019,
                   "season": "June",
                   "series": "Summer 2019",
-                  "is_specimen": false,
+                  "q_number": "Q1",
                   "tariff": 4,
-                  "type": "inference",
-                  "question_text": "State two valid historical inferences from Source A regarding segregationist resistance at Little Rock Central High School (1957)."
+                  "type": "inference"
                 },
                 {
-                  "q_id": "usa_2020_q2",
-                  "q_number": "Q2",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why segregationist opposition impeded civil rights progress across the American South between 1954 and 1960."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2020_q3a",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(a)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 8,
-                  "type": "how-useful",
-                  "question_text": "Assess the value of Sources B and C for an investigation into why US military intervention failed in Vietnam."
+                  "type": "how-useful"
                 },
                 {
-                  "q_id": "usa_2020_q3b",
+                  "year": 2020,
+                  "season": "November",
+                  "series": "Autumn 2020",
                   "q_number": "Q3(b)",
+                  "tariff": 4,
+                  "type": "interpretation-diff"
+                },
+                {
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
-                  "tariff": 4,
-                  "type": "interpretation-diff",
-                  "question_text": "Compare Interpretations 1 and 2 on why the United States failed to win the Vietnam War. Identify and support the core difference between the two views."
-                },
-                {
-                  "q_id": "usa_2020_q3c",
                   "q_number": "Q3(c)",
-                  "year": 2020,
-                  "season": "November",
-                  "series": "Autumn 2020",
-                  "is_specimen": false,
                   "tariff": 4,
-                  "type": "interpretation-why",
-                  "question_text": "Explain one plausible reason why Historians 1 and 2 reach contrasting conclusions about US failure in Vietnam."
+                  "type": "interpretation-why"
                 },
                 {
-                  "q_id": "usa_2020_q3d",
-                  "q_number": "Q3(d)",
                   "year": 2020,
                   "season": "November",
                   "series": "Autumn 2020",
-                  "is_specimen": false,
+                  "q_number": "Q3(d)",
                   "tariff": 16,
-                  "type": "interpretation-eval",
-                  "question_text": "Evaluate Interpretation 2’s explanation of why the United States failed in Vietnam, weighing both interpretations against your own contextual knowledge. [+4 SPaG]"
+                  "type": "interpretation-eval"
                 },
                 {
-                  "q_id": "usa_2022_q2",
-                  "q_number": "Q2",
                   "year": 2022,
                   "season": "June",
                   "series": "Summer 2022",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why domestic anti-war protest grew across the United States between 1964 and 1973."
+                  "type": "causation"
                 },
                 {
-                  "q_id": "usa_2023_q2",
-                  "q_number": "Q2",
                   "year": 2023,
                   "season": "June",
                   "series": "Summer 2023",
-                  "is_specimen": false,
+                  "q_number": "Q2",
                   "tariff": 12,
-                  "type": "causation",
-                  "question_text": "Analyse why the Nixon administration pursued a negotiated withdrawal from Vietnam in 1972–73."
+                  "type": "causation"
                 }
               ],
               "teacher_note": "⚖️ BALANCED ROTATION: Last assessed in 2023. Keep in regular retrieval rotation."
@@ -4403,5 +3592,6 @@
     "overdue_topics_count": 14,
     "high_tariff_gaps_count": 9,
     "overdue_percentage": 27
-  }
+  },
+  "disclaimer": "Factual syllabus topic frequency metadata compiled by The History Revision Hub. Contains zero past-paper questions, source extracts, or official mark schemes. Not affiliated with or endorsed by Pearson Education Ltd."
 }

@@ -80,7 +80,7 @@ const COMMON_CSS = `
   }
 
   .edexcel-banner {
-    font-size: 10.5pt;
+    font-size: 9.5pt;
     font-weight: 900;
     color: #000000;
     letter-spacing: -0.2px;
@@ -774,7 +774,7 @@ function generateMasterHtml() {
     <div class="page">
         <div style="flex: 1; display: flex; flex-direction: column; margin-bottom: 3px; justify-content: space-between;">
             <div>
-                <div class="edexcel-banner">Pearson Edexcel GCSE (9–1)</div>
+                <div class="edexcel-banner">The History Revision Hub · Independent Practice (for Edexcel 1HI0/11)</div>
 
                 <!-- Clean Exam Header Box with Time & Marks -->
                 <div class="exam-header-box" style="margin-bottom: 4px;">
@@ -1021,7 +1021,7 @@ function generateMasterHtml() {
                         </tr>
 
                         <!-- Examiner Protocols & Spec Audit -->
-                        <tr class="tracker-section-hdr"><td colspan="6">Reference &amp; Official Examiner Protocols</td></tr>
+                        <tr class="tracker-section-hdr"><td colspan="6">Reference &amp; Hub Exam Technique Protocols</td></tr>
                         <tr class="tracker-row">
                             <td class="hw-cell">Independent Revision</td>
                             <td><span class="q-format-tag">Masterclass &amp; Matrix</span></td>
@@ -1040,7 +1040,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Section B: Medieval Medicine (c1250–c1500)</span>
             <span>Page 1 of 32</span>
         </div>
@@ -1065,8 +1065,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">3</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2019</span>
-                        Explain one way in which ideas about the cause of illness in the Medieval period (c1250–c1500) were similar to ideas about the cause of illness in the Renaissance (c1500–c1700).
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain one way in which beliefs about what caused disease in Medieval England (c1250–c1500) remained similar during the Medical Renaissance (c1500–c1700).
                     </div>
                     <span class="q-marks">[4]</span>
                 </div>
@@ -1158,7 +1158,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 2 of 32</span>
         </div>
@@ -1235,7 +1235,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Renaissance Medicine (c1500–c1700)</span>
             <span>Page 3 of 32</span>
         </div>
@@ -1260,8 +1260,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">3</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2018</span>
-                        Explain one way in which the response of authorities to the Great Plague (1665) was different from the response of authorities to the Black Death (1348).
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain one way in which municipal authorities’ actions during the 1665 Great Plague differed from official responses to the 1348 Black Death.
                     </div>
                     <span class="q-marks">[4]</span>
                 </div>
@@ -1298,8 +1298,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">4</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2022</span>
-                        Explain why there was rapid change in anatomical understanding in the period c1500–c1700.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain why understanding of human anatomy changed so rapidly across the Medical Renaissance (c1500–c1700).
                     </div>
                     <span class="q-marks">[12]</span>
                 </div>
@@ -1350,7 +1350,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 4 of 32</span>
         </div>
@@ -1374,8 +1374,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">5 / 6</span>
-                        <span class="exam-provenance-pill specimen">Sample Assessment Material</span>
-                        'Thomas Sydenham's work was the most significant turning point in medical care between c1500 and c1700.' How far do you agree? Explain your answer.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        'Thomas Sydenham’s bedside clinical methods were the most significant medical advance in England between c1500 and c1700.' How far do you agree? Explain your answer.
                     </div>
                     <span class="q-marks">[16+4]</span>
                 </div>
@@ -1427,7 +1427,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for 18th &amp; 19th Century Surgery (c1700–c1900)</span>
             <span>Page 5 of 32</span>
         </div>
@@ -1490,8 +1490,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">4</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2023</span>
-                        Explain why there was rapid change in surgical treatments in Britain between 1840 and 1900.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain why surgical operations in Britain transformed rapidly between 1840 and 1900.
                     </div>
                     <span class="q-marks">[12]</span>
                 </div>
@@ -1543,7 +1543,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 6 of 32</span>
         </div>
@@ -1567,8 +1567,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">5 / 6</span>
-                        <span class="exam-provenance-pill past">Edexcel November 2020</span>
-                        'Pasteur's publication of the Germ Theory in 1861 was the most important turning point in the treatment of illness in the period c1700–present.' How far do you agree? Explain your answer.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        'Louis Pasteur’s 1861 Germ Theory was the decisive turning point in treating illness between c1700 and the present day.' How far do you agree? Explain your answer.
                     </div>
                     <span class="q-marks">[16+4]</span>
                 </div>
@@ -1620,7 +1620,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for 18th &amp; 19th Century Public Health &amp; Cholera</span>
             <span>Page 7 of 32</span>
         </div>
@@ -1683,8 +1683,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">4</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2021</span>
-                        Explain why there was a major change in government action on public health in the second half of the nineteenth century (1850–1900).
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain why the British government intervened far more actively in public health between 1850 and 1900.
                     </div>
                     <span class="q-marks">[12]</span>
                 </div>
@@ -1736,7 +1736,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 8 of 32</span>
         </div>
@@ -1813,7 +1813,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Modern Britain: Penicillin &amp; NHS (Pages 10–11)</span>
             <span>Page 9 of 32</span>
         </div>
@@ -1876,8 +1876,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">4</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2021</span>
-                        Explain why there was rapid progress in the development and mass production of penicillin in the years c1938–c1945.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain why penicillin progressed from laboratory discovery to mass wartime production between c1938 and c1945.
                     </div>
                     <span class="q-marks">[12]</span>
                 </div>
@@ -1929,7 +1929,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 10 of 32</span>
         </div>
@@ -2006,7 +2006,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for 21st Century Science, Genetics &amp; Prevention (Pages 12–13)</span>
             <span>Page 11 of 32</span>
         </div>
@@ -2121,7 +2121,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 12 of 32</span>
         </div>
@@ -2198,7 +2198,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Synoptic &amp; Cross-Period Thematic Mastery (Pages 14–15)</span>
             <span>Page 13 of 32</span>
         </div>
@@ -2223,8 +2223,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">3</span>
-                        <span class="exam-provenance-pill past">Edexcel November 2020</span>
-                        Explain one way in which the training of physicians in the Medieval period was similar to the training of physicians in the Renaissance period.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Explain one way in which the university training of physicians in the Renaissance (c1500–c1700) remained similar to Medieval medical training (c1250–c1500).
                     </div>
                     <span class="q-marks">[4]</span>
                 </div>
@@ -2313,7 +2313,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 14 of 32</span>
         </div>
@@ -2390,7 +2390,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Comparison Lab &amp; Live Simulation (Pages 16–17)</span>
             <span>Page 15 of 32</span>
         </div>
@@ -2468,7 +2468,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paired Choice Timed Live Simulation (Page 17)</span>
             <span>Page 16 of 32</span>
         </div>
@@ -2498,10 +2498,10 @@ function generateMasterHtml() {
                         <div class="choice-header">
                             <span class="choice-checkbox">[ &nbsp; ]</span>
                             <strong>OPTION A: QUESTION 5 (c1250–c1700)</strong>
-                            <span class="exam-provenance-pill past">Edexcel June 2019</span>
+                            <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
                         </div>
                         <div class="choice-body">
-                            'Attempts to prevent illness were completely ineffective between c1250 and c1700.' How far do you agree? Explain your answer.
+                            'Efforts to prevent disease achieved almost nothing between c1250 and c1700.' How far do you agree? Explain your answer.
                             <div style="font-size: 6.8pt; color: #334155; margin-top: 2px;">
                                 Stimulus: • The Black Death (1348–49) &nbsp; • The Great Plague in London (1665) &nbsp; <em>(Plus own knowledge)</em>
                             </div>
@@ -2554,7 +2554,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Section A: The Western Front (Pages 18–29)</span>
             <span>Page 17 of 32</span>
         </div>
@@ -2579,8 +2579,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">1 (a)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2018</span>
-                        Describe one feature of the work of Casualty Clearing Stations (CCS) on the Western Front.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Describe one feature of the medical role performed by Casualty Clearing Stations (CCSs) on the Western Front.
                     </div>
                     <span class="q-marks">[2]</span>
                 </div>
@@ -2608,8 +2608,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">1 (b)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2019</span>
-                        Describe one feature of the use of the Thomas splint on the Western Front.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Describe one feature of how the Thomas splint improved treatment of leg fractures on the Western Front.
                     </div>
                     <span class="q-marks">[2]</span>
                 </div>
@@ -2637,8 +2637,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">2 (b)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2018</span>
-                        Study Source B (on Page 19). How could you follow up Source B to find out more about the severe conditions faced by medical staff at Base Hospitals? Complete the table below.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Study Source B (on Page 19). How could you follow up Source B to investigate the harsh working conditions at coastal Base Hospitals? Complete the 4-part enquiry table below.
                     </div>
                     <span class="q-marks">[4]</span>
                 </div>
@@ -2677,7 +2677,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Source Utility (Sources A &amp; B)</span>
             <span>Page 18 of 32</span>
         </div>
@@ -2700,8 +2700,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">2 (a)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2018</span>
-                        Study Sources A and B. How useful are Sources A and B for an enquiry into the challenges of treating casualties on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Study Sources A and B. How useful are Sources A and B for investigating the obstacles faced when caring for casualties on the Western Front? Explain your answer using Sources A and B and historical context.
                     </div>
                     <span class="q-marks">[8]</span>
                 </div>
@@ -2785,7 +2785,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source B Analysis &amp; Synthesis)</span>
             <span>Page 19 of 32</span>
         </div>
@@ -2820,7 +2820,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Set 2: Ypres (Pages 21–23)</span>
             <span>Page 20 of 32</span>
         </div>
@@ -2874,8 +2874,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">1 (b)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2022</span>
-                        Describe one feature of trench fever on the Western Front.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Describe one feature of the causes or symptoms of trench fever on the Western Front.
                     </div>
                     <span class="q-marks">[2]</span>
                 </div>
@@ -2943,7 +2943,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Set 2 (Sources C &amp; D)</span>
             <span>Page 21 of 32</span>
         </div>
@@ -2966,8 +2966,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">2 (a)</span>
-                        <span class="exam-provenance-pill past">Edexcel November 2020</span>
-                        Study Sources C and D. How useful are Sources C and D for an enquiry into the transport and evacuation of wounded soldiers on the Western Front? Explain your answer, using Sources C and D and your knowledge of the historical context.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Study Sources C and D. How useful are Sources C and D for investigating casualty evacuation along the Western Front Chain of Evacuation? Explain your answer using Sources C and D and historical context.
                     </div>
                     <span class="q-marks">[8]</span>
                 </div>
@@ -3051,7 +3051,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source D Analysis &amp; Synthesis)</span>
             <span>Page 22 of 32</span>
         </div>
@@ -3086,7 +3086,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Set 3: Arras (Pages 24–26)</span>
             <span>Page 23 of 32</span>
         </div>
@@ -3140,8 +3140,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">1 (b)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2023</span>
-                        Describe one feature of the Carrel-Dakin method for treating wound infections on the Western Front.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Describe one feature of how the Carrel-Dakin method combated wound infection on the Western Front.
                     </div>
                     <span class="q-marks">[2]</span>
                 </div>
@@ -3209,7 +3209,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Set 3 (Sources E &amp; F)</span>
             <span>Page 24 of 32</span>
         </div>
@@ -3317,7 +3317,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source F Analysis &amp; Synthesis)</span>
             <span>Page 25 of 32</span>
         </div>
@@ -3352,7 +3352,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Set 4: Cambrai (Pages 27–29)</span>
             <span>Page 26 of 32</span>
         </div>
@@ -3406,8 +3406,8 @@ function generateMasterHtml() {
                 <div class="question-prompt">
                     <div>
                         <span class="q-num">1 (b)</span>
-                        <span class="exam-provenance-pill past">Edexcel June 2021</span>
-                        Describe one feature of trench foot in the British sector of the Western Front.
+                        <span class="exam-provenance-pill forecast">Hub Exam-Style Practice</span>
+                        Describe one feature of the causes or prevention of trench foot in British trenches on the Western Front.
                     </div>
                     <span class="q-marks">[2]</span>
                 </div>
@@ -3475,7 +3475,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Set 4 (Sources G &amp; H)</span>
             <span>Page 27 of 32</span>
         </div>
@@ -3583,7 +3583,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source H Analysis &amp; Synthesis)</span>
             <span>Page 28 of 32</span>
         </div>
@@ -3618,7 +3618,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Primary Source Typology &amp; Utility Matrix (Page 30)</span>
             <span>Page 29 of 32</span>
         </div>
@@ -3777,7 +3777,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Examiner Masterclass (Page 31)</span>
             <span>Page 30 of 32</span>
         </div>
@@ -3871,7 +3871,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Specification Audit (Page 32)</span>
             <span>Page 31 of 32</span>
         </div>
@@ -3884,7 +3884,7 @@ function generateMasterHtml() {
         <div class="spec-audit-container">
             <div class="spec-audit-header">
                 <div>
-                    <span class="spec-audit-title">Pearson Edexcel GCSE (9–1) History · Option 11 Specification Audit</span>
+                    <span class="spec-audit-title">GCSE History (for Edexcel 1HI0/11) · Specification Revision Checklist</span>
                     <div style="font-size: 6.8pt; color: #334155; font-style: italic; margin-top: 1px;">Official Word-for-Word Syllabus Content · Medicine in Britain, c1250–present &amp; Western Front, 1914–18</div>
                 </div>
                 <div style="font-size: 7pt; font-weight: 700; border: 1px solid #000; padding: 1.5px 5px; background: #f8fafc;">
@@ -4147,7 +4147,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>Pearson Edexcel GCSE (9–1) History · Option 11</span>
+            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">End of Option 11 Master Specification Audit</span>
             <span>Page 32 of 32</span>
         </div>
@@ -4231,7 +4231,7 @@ async function compileMasteryBooklets() {
   }
 
   // Export High-Resolution Monochrome PDF
-  const pdfFileName = 'med_mastery_pack_FULL.pdf';
+  const pdfFileName = 'edexcel_medicine_mastery_pack_FULL.pdf';
   const outPdfUnit = path.join(pdfsDir, pdfFileName);
   const outPdfGlobal = path.join(globalPdfsDir, pdfFileName);
 

@@ -5,11 +5,10 @@
  * Builds `public/data/mock_review_question_index.json` covering all 11 full Edexcel (1HI0)
  * GCSE units on The History Revision Hub.
  *
- * Aggregates questions from:
+ * Aggregates questions strictly from original Hub-authored banks:
  *  1. Canonical lesson `exam_practice` (`data/<unit_id>.json`)
  *  2. Unseen mock bank (`src/engine/mock_exam_bank_*.js`)
- *  3. Past papers (`public/data/<unit_id>_past_papers.json`)
- *  4. Summative mock HTML papers (`public/units/<unit_id>/*mock*.html`)
+ *  3. Summative mock HTML papers (`public/units/<unit_id>/*mock*.html`)
  *
  * Maps each question conservatively to its Key Topic (`ktId`), Lesson (`lessonId`),
  * Narrative Block (`blockIndex`/`stageNum` only when a single block genuinely dominates),
@@ -759,27 +758,7 @@ async function main() {
       });
     }
 
-    // 3. Past papers JSON (`public/data/<unitId>_past_papers.json`)
-    const ppPath = path.join(ROOT, 'public', 'data', `${unitId}_past_papers.json`);
-    if (fs.existsSync(ppPath)) {
-      const ppJson = JSON.parse(fs.readFileSync(ppPath, 'utf8'));
-      (ppJson.papers || []).forEach((paper) => {
-        const seriesLabel = paper.series || `${paper.season || ''} ${paper.year || ''}`.trim() || 'Past Paper';
-        (paper.questions || []).forEach((pq) => {
-          const sg = classifySlotGroup(slot, pq);
-          if (!sg) return;
-          registerQuestion({
-            slotGroup: sg,
-            stem: pq.question_text || pq.question || '',
-            sourceTag: `Edexcel ${seriesLabel}`,
-            topicHint: `${pq.topic || ''} ${pq.spec_topic || ''}`,
-            stimulusHint: typeof pq.stimulus === 'string' ? pq.stimulus : '',
-          });
-        });
-      });
-    }
-
-    // 4. Summative Mock Paper HTMLs (`public/units/<unitId>/*mock*.html`)
+    // 3. Summative Mock Paper HTMLs (`public/units/<unitId>/*mock*.html`)
     const htmlDir = path.join(ROOT, 'public', 'units', unitId);
     if (fs.existsSync(htmlDir)) {
       const files = fs
