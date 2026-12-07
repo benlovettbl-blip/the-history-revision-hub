@@ -1131,6 +1131,22 @@ button.wsr-avatar-btn:hover {
   border-color: var(--wsr-gold);
 }
 
+.wsr-avatar-yg {
+  width: 36px;
+  height: 36px;
+  border-width: 2px;
+  border-color: var(--wsr-border-strong);
+}
+
+.wsr-yg-leader-chip[data-house='victory'] .wsr-avatar-yg { border-color: #60a5fa; }
+.wsr-yg-leader-chip[data-house='invincible'] .wsr-avatar-yg { border-color: #facc15; }
+.wsr-yg-leader-chip[data-house='warrior'] .wsr-avatar-yg { border-color: #f87171; }
+.wsr-yg-leader-chip[data-house='dreadnought'] .wsr-avatar-yg { border-color: #4ade80; }
+
+.wsr-avatar-yg .wsr-avatar-mono {
+  font-size: 0.72rem;
+}
+
 .wsr-avatar-btn img {
   width: 100%;
   height: 100%;
@@ -1444,13 +1460,13 @@ button.wsr-avatar-btn:hover {
   font-weight: 800;
   text-align: left;
   cursor: pointer;
-  text-decoration: underline dotted var(--wsr-border-strong);
-  text-underline-offset: 3px;
+  text-decoration: none;
 }
 
 .wsr-callsign-link:hover {
   color: var(--wsr-accent-ink);
-  text-decoration-color: var(--wsr-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .wsr-rank-meta-line {
@@ -1662,16 +1678,21 @@ button.wsr-avatar-btn:hover {
 }
 
 /* --------------------------------------------------------------------------
-   7. SECONDARY SECTIONS BELOW THE BOARD (YEAR LEADERS, MILESTONE, GUIDE)
+   7. YEAR-GROUP LEADERS STRIP (BENEATH PODIUM) & SECONDARY SECTIONS
    -------------------------------------------------------------------------- */
 .wsr-yg-leaders-strip {
-  padding: 11px 14px;
-  border-radius: 14px;
-  background: var(--wsr-surface);
-  border: 1px solid var(--wsr-border);
-  box-shadow: var(--wsr-shadow-sm);
+  padding: 10px 14px 11px;
+  background: var(--wsr-surface-subtle);
+  border-bottom: 1px solid var(--wsr-border);
   display: flex;
   flex-direction: column;
+  gap: 7px;
+}
+
+.wsr-yg-leaders-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 8px;
 }
 
@@ -1679,19 +1700,27 @@ button.wsr-avatar-btn:hover {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.71rem;
+  font-size: 0.7rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--wsr-gold-ink);
 }
 
+.wsr-yg-leaders-hint {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--wsr-subtle);
+}
+
 .wsr-yg-leaders-list {
   display: flex;
   flex-wrap: nowrap;
   overflow-x: auto;
-  gap: 7px;
+  gap: 8px;
+  padding-bottom: 2px;
   scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
 
 .wsr-yg-leaders-list::-webkit-scrollbar {
@@ -1702,40 +1731,73 @@ button.wsr-avatar-btn:hover {
   flex: none;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 10px;
-  border-radius: 999px;
+  gap: 8px;
+  padding: 6px 10px 6px 6px;
+  border-radius: 12px;
   border: 1px solid var(--wsr-border-strong);
-  background: var(--wsr-surface-subtle);
+  background: var(--wsr-surface);
   color: var(--wsr-ink);
-  font-size: 0.74rem;
-  font-weight: 700;
+  text-align: left;
   cursor: pointer;
+  min-width: 152px;
+  max-width: 185px;
+  transition: border-color 0.14s ease, background-color 0.14s ease, transform 0.12s ease;
+}
+
+.wsr-yg-leader-chip.is-my-year {
+  border-color: var(--wsr-accent-border);
+  background: var(--wsr-accent-soft);
 }
 
 .wsr-yg-leader-chip:hover {
   border-color: var(--wsr-accent);
   background: var(--wsr-accent-soft);
+  transform: translateY(-1px);
+}
+
+.wsr-yg-leader-info {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.wsr-yg-leader-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
 }
 
 .wsr-yg-leader-yr {
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   font-weight: 900;
   color: var(--wsr-accent-ink);
+  white-space: nowrap;
 }
 
 .wsr-yg-leader-name {
-  max-width: 155px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--wsr-ink);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .wsr-yg-leader-pts {
-  font-size: 0.7rem;
-  font-weight: 800;
+  font-size: 0.68rem;
+  font-weight: 900;
   color: var(--wsr-gold-ink);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.wsr-avatar-stealth.is-yg {
+  width: 36px;
+  height: 36px;
+  font-size: 0.95rem;
 }
 
 .wsr-milestone-card {
@@ -1880,6 +1942,11 @@ button.wsr-avatar-btn:hover {
 }
 
 .wsr-guide-item strong {
+  color: var(--wsr-ink);
+  font-weight: 700;
+}
+
+.wsr-guide-item > strong:first-child {
   display: block;
   margin-bottom: 4px;
   font-size: 0.83rem;
@@ -2251,8 +2318,13 @@ dialog.wsr-passport-dialog::backdrop {
   margin-top: 12px;
 }
 
-.wsr-passport-grid .wsr-field.wsr-span-full {
+.wsr-passport-grid .wsr-span-full {
   grid-column: 1 / -1;
+}
+
+.wsr-passport-grid .wsr-save-btn.wsr-span-full {
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .wsr-field label {
@@ -2798,24 +2870,46 @@ dialog.wsr-passport-dialog::backdrop {
     font-size: 1.15rem;
   }
 
+  .wsr-yg-leaders-strip {
+    padding: 9px 10px 10px;
+  }
+
+  .wsr-yg-leader-chip {
+    min-width: 146px;
+    max-width: 174px;
+    padding: 5px 9px 5px 5px;
+  }
+
   .wsr-table-region {
     padding: 10px 10px 12px;
   }
 
   .wsr-rank-row {
-    padding: 9px 10px;
+    padding: 8px 10px;
     gap: 9px;
   }
 
   .wsr-rank-pos {
-    width: 20px;
+    width: 18px;
+  }
+
+  .wsr-rank-name-line {
+    flex-wrap: nowrap;
+    gap: 5px;
   }
 
   .wsr-callsign-link {
     font-size: 0.87rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
-  .wsr-rank-meta-line .wsr-clue-pill:nth-child(n + 3) {
+  .wsr-rank-meta-line {
+    gap: 4px;
+  }
+
+  .wsr-rank-meta-line .wsr-clue-pill:nth-child(n + 2) {
     display: none;
   }
 

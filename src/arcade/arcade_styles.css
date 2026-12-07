@@ -4425,6 +4425,12 @@ html[data-theme='space'] body.sen-mode .gh-card--siege .gh-play-cue {
   margin-bottom: 10px;
 }
 
+@media (max-width: 768px), (pointer: coarse) {
+  .dc-kbd-hint {
+    display: none;
+  }
+}
+
 .dc-tray-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));

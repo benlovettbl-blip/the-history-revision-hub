@@ -401,14 +401,15 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-left {
     gap: 4px !important;
     min-width: 0 !important;
-    flex-shrink: 1 !important;
+    flex-shrink: 0 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-mobile-brand {
-    font-size: 0.72rem !important;
+    font-size: 0.74rem !important;
     gap: 3px !important;
     white-space: nowrap !important;
-    letter-spacing: -0.01em !important;
+    letter-spacing: -0.02em !important;
+    flex-shrink: 0 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #sidebar-toggle-btn,
@@ -416,18 +417,18 @@
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    min-width: 36px !important;
-    width: 36px !important;
-    min-height: 36px !important;
-    height: 36px !important;
+    min-width: 32px !important;
+    width: 32px !important;
+    min-height: 34px !important;
+    height: 34px !important;
     padding: 0 !important;
     border-radius: 9px !important;
-    font-size: 0.94rem !important;
+    font-size: 0.9rem !important;
     flex-shrink: 0 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-back-btn {
-    min-height: 36px !important;
+    min-height: 34px !important;
     padding: 5px 8px !important;
     border-radius: 9px !important;
     font-size: 0.76rem !important;
@@ -438,10 +439,10 @@
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar {
-    min-width: 36px !important;
-    width: 36px !important;
-    min-height: 36px !important;
-    height: 36px !important;
+    min-width: 32px !important;
+    width: 32px !important;
+    min-height: 34px !important;
+    height: 34px !important;
     padding: 0 !important;
     justify-content: center !important;
     border-radius: 9px !important;
@@ -456,16 +457,16 @@
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-accessibility-bar {
     margin: 0 !important;
-    gap: 4px !important;
+    gap: 3px !important;
     flex-wrap: nowrap !important;
     flex-shrink: 0 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code {
-    min-width: 34px !important;
-    width: 34px !important;
-    min-height: 36px !important;
-    height: 36px !important;
+    min-width: 32px !important;
+    width: 32px !important;
+    min-height: 34px !important;
+    height: 34px !important;
     padding: 0 !important;
     justify-content: center !important;
     overflow: hidden !important;
@@ -478,12 +479,12 @@
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill {
     display: inline-flex !important;
-    min-height: 36px !important;
-    height: 36px !important;
-    padding: 4px 8px !important;
-    font-size: 0.72rem !important;
-    gap: 4px !important;
-    max-width: 116px !important;
+    min-height: 34px !important;
+    height: 34px !important;
+    padding: 4px 7px !important;
+    font-size: 0.7rem !important;
+    gap: 3px !important;
+    max-width: 102px !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill .hh-hp-callsign,

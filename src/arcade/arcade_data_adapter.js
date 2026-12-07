@@ -1889,8 +1889,8 @@ function buildDominoPool(
       let summary = extractCompleteSentence(rawSummary);
       if (!summary || summary.length < 10) {
         summary = `${title}.`;
-      } else if (summary.length > 155) {
-        summary = `${summary.slice(0, 152).replace(/\s+\S*$/, '')}…`;
+      } else if (summary.length > 260) {
+        summary = `${summary.slice(0, 256).replace(/\s+\S*$/, '')}…`;
       }
 
       const connective =

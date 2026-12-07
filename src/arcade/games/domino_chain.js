@@ -687,7 +687,7 @@ export function mountDominoChain(stageEl, pools, ctx) {
                 ? `<div class="dc-tray-ready"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> All dominoes placed! Click <strong>${isKs2 ? 'Topple Dominoes!' : 'Trigger Dominoes!'}</strong> (or press <kbd>Enter</kbd>) to test your chain.</div>`
                 : `
                   <div class="dc-tray-head">
-                    <span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Shuffled Dominoes (${trayCards.length} left) — tap or drag onto track (keys 1–${trayCards.length})</span>
+                    <span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Shuffled Dominoes (${trayCards.length} left) — tap or drag onto track<span class="dc-kbd-hint"> (keys 1–${trayCards.length})</span></span>
                   </div>
                   <div class="dc-tray-grid">${trayHtml}</div>
                 `

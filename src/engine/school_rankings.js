@@ -1291,14 +1291,7 @@ function buildHouseCupHtml(board) {
 function buildTopbarHtml(board, passport, isKs2) {
   const hasPassport = Boolean(passport?.callsign);
   const passportBtnHtml = hasPassport
-    ? `<button type="button" class="wsr-passport-pill" onclick="window.wsrOpenPassportEditor();" title="Open Pupil Passport &amp; Stealth settings">
-        ${
-          passport.stealth
-            ? '<span class="wsr-avatar-stealth is-topbar" aria-hidden="true">🕵️</span>'
-            : buildCallsignThumbHtml(passport.callsign, 'topbar', { interactive: false })
-        }
-        <span class="wsr-passport-pill-name">${escapeHtml(passport.callsign)}</span>
-      </button>`
+    ? ''
     : `<button type="button" class="wsr-action-btn primary wsr-topbar-claim" onclick="window.wsrOpenPassportEditor();">
         <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
         <span>Claim / Log In</span>
@@ -1328,17 +1321,21 @@ function buildTopbarHtml(board, passport, isKs2) {
   `;
 }
 
-function buildYearGroupLeadersStripHtml(board, isKs2, staffOn) {
-  if (rankingsState.pillar !== 'academic' || rankingsState.yearFilter !== 'ALL') return '';
+function buildYearGroupLeadersStripHtml(board, isKs2, staffOn, passport = null) {
+  if ((rankingsState.pillar !== 'academic' && rankingsState.pillar !== 'weekly') || rankingsState.yearFilter !== 'ALL') {
+    return '';
+  }
   const entries = Array.isArray(board?.entries) ? board.entries : [];
   const ks2Set = new Set(['Y3', 'Y4', 'Y5', 'Y6']);
-  const yearOrder = isKs2 ? ['Y6', 'Y5', 'Y4', 'Y3'] : ['Y11', 'Y10', 'Y9', 'Y8', 'Y7', 'Y6'];
+  const baseOrder = isKs2 ? ['Y6', 'Y5', 'Y4', 'Y3'] : ['Y11', 'Y10', 'Y9', 'Y8', 'Y7', 'Y6'];
+  const isWeekly = rankingsState.pillar === 'weekly';
   const leadersByYear = new Map();
 
   for (const e of entries) {
     if (!e || !e.callsign || !e.yearGroup) continue;
     if (isKs2 && !ks2Set.has(e.yearGroup)) continue;
-    const pts = getAcademicSeasonTotal(e);
+    if (rankingsState.houseFilter !== 'ALL' && (e.house || 'victory') !== rankingsState.houseFilter) continue;
+    const pts = isWeekly ? Number(e.weeklyPts) || 0 : getAcademicSeasonTotal(e);
     if (pts <= 0) continue;
     const prev = leadersByYear.get(e.yearGroup);
     if (!prev || pts > prev.pts) {
@@ -1346,33 +1343,53 @@ function buildYearGroupLeadersStripHtml(board, isKs2, staffOn) {
     }
   }
 
-  const ordered = yearOrder
+  const myYear = passport?.yearGroup || '';
+  const prioritizedOrder =
+    myYear && baseOrder.includes(myYear)
+      ? [myYear, ...baseOrder.filter((yg) => yg !== myYear)]
+      : baseOrder;
+
+  const ordered = prioritizedOrder
     .filter((yg) => leadersByYear.has(yg))
     .map((yg) => ({ yg, ...leadersByYear.get(yg) }));
 
   if (ordered.length < 2) return '';
 
   return `
-    <div class="wsr-yg-leaders-strip" aria-label="Half-Term Year-Group Leaders">
-      <div class="wsr-yg-leaders-label">
-        <i class="fa-solid fa-crown" aria-hidden="true"></i>
-        <span>Half-Term Year-Group Leaders</span>
+    <div class="wsr-yg-leaders-strip" aria-label="${isWeekly ? 'This Week' : 'Half-Term'} Year-Group Leaders">
+      <div class="wsr-yg-leaders-head">
+        <span class="wsr-yg-leaders-label">
+          <i class="fa-solid fa-crown" aria-hidden="true"></i>
+          <span>Top of Each Year</span>
+        </span>
+        <span class="wsr-yg-leaders-hint">Tap a year to view its board</span>
       </div>
       <div class="wsr-yg-leaders-list">
         ${ordered
           .map(({ yg, entry, pts }) => {
             const masked = isEntryStealthMasked(entry, staffOn);
-            const label = masked ? '🕵️ Mystery Scholar' : escapeHtml(entry.callsign);
+            const label = masked ? 'Mystery Scholar' : escapeHtml(entry.callsign);
+            const h = SIEGE_HOUSES[entry.house] || SIEGE_HOUSES.victory;
+            const isMyYr = Boolean(myYear && yg === myYear);
+            const thumbHtml = masked
+              ? '<span class="wsr-avatar-stealth is-yg" aria-hidden="true">🕵️</span>'
+              : buildCallsignThumbHtml(entry.callsign, 'yg', { interactive: false });
             return `
               <button
                 type="button"
-                class="wsr-yg-leader-chip"
+                class="wsr-yg-leader-chip ${isMyYr ? 'is-my-year' : ''}"
+                data-house="${escapeHtml(h.id)}"
                 onclick="window.wsrSetYear('${escapeHtml(yg)}');"
-                title="Filter to ${escapeHtml(yg)} — leading this half-term with ${pts.toLocaleString()} pts"
+                title="Filter to ${escapeHtml(yg)} — leading ${isWeekly ? 'this week' : 'this half-term'} with ${pts.toLocaleString()} pts"
               >
-                <span class="wsr-yg-leader-yr">${escapeHtml(yg)}</span>
-                <span class="wsr-yg-leader-name">${label}</span>
-                <span class="wsr-yg-leader-pts">${pts.toLocaleString()}</span>
+                ${thumbHtml}
+                <div class="wsr-yg-leader-info">
+                  <div class="wsr-yg-leader-top">
+                    <span class="wsr-yg-leader-yr">${escapeHtml(yg)}${isMyYr ? ' · Yours' : ''}</span>
+                    <span class="wsr-yg-leader-pts">${pts.toLocaleString()}</span>
+                  </div>
+                  <span class="wsr-yg-leader-name">${label}</span>
+                </div>
               </button>
             `;
           })
@@ -1650,7 +1667,7 @@ function buildResultsRegionHtml(
     !fullStaff && allMatches.length > 0
       ? `
       <div class="wsr-privacy-note">
-        🔒 Showing the <strong>Top ${PUBLIC_TOP_LIMIT}</strong> to keep revision positive. Scholars outside Top 10 see their exact rank privately below, or can turn on <strong>🕵️ Stealth Mode</strong>.
+        🔒 Showing the <strong>Top ${PUBLIC_TOP_LIMIT}</strong> to keep revision positive. Scholars outside Top 10 see their own rank privately on their bar, or can turn on <strong>🕵️ Stealth Mode</strong>.
       </div>
     `
       : '';
@@ -1948,22 +1965,23 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
             onchange="window.wsrSetPillar(this.value);"
           >
             ${tabKeys
+              .filter((key) => key !== 'weekly')
               .map((key) => {
                 const mobileShort =
                   key === 'academic'
                     ? 'All'
-                    : key === 'weekly'
-                      ? 'Weekly'
-                      : key === 'quiz'
-                        ? 'Quiz'
-                        : key === 'blitz'
-                          ? 'Blitz'
-                          : key === 'siege'
-                            ? 'Siege'
-                            : key === 'chess'
-                              ? 'Chess'
-                              : 'Alumni';
-                return `<option value="${key}" ${rankingsState.pillar === key ? 'selected' : ''}>${escapeHtml(mobileShort)}</option>`;
+                    : key === 'quiz'
+                      ? 'Quiz'
+                      : key === 'blitz'
+                        ? 'Blitz'
+                        : key === 'siege'
+                          ? 'Siege'
+                          : key === 'chess'
+                            ? 'Chess'
+                            : 'Alumni';
+                const isSel =
+                  rankingsState.pillar === key || (rankingsState.pillar === 'weekly' && key === 'academic');
+                return `<option value="${key}" ${isSel ? 'selected' : ''}>${escapeHtml(mobileShort)}</option>`;
               })
               .join('')}
           </select>
@@ -2023,6 +2041,8 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
       <div id="wsr-podium-slot">
         ${buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium, staffOn, passport })}
       </div>
+
+      ${showPodium ? buildYearGroupLeadersStripHtml(board, isKs2, staffOn, passport) : ''}
 
       <div id="wsr-results-region" role="tabpanel" aria-labelledby="wsr-tab-${rankingsState.pillar}">
         ${buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches: allMatches, podiumShown })}
@@ -2187,8 +2207,6 @@ function renderSchoolRankingsPageDOM() {
       ${buildHouseCupHtml(board)}
 
       ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true, precomputedMatches: allMatches })}
-
-      ${buildYearGroupLeadersStripHtml(board, isKs2, staffOn)}
 
       ${buildMilestoneStripHtml(eligibleEntries)}
 
@@ -2435,6 +2453,7 @@ function buildCallsignThumbHtml(callsign, size = 'row', { interactive = true } =
     passport: 64,
     row: 56,
     sticky: 44,
+    yg: 36,
     topbar: 28,
   };
   const px = pxMap[size] || 56;

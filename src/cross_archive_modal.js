@@ -24,6 +24,22 @@ const SOLEMN_UNITS = new Set([
   'american_west',
 ]);
 
+// Cross-board twin units covering the same topic/era so "Across History" jumps genuinely across eras
+const CROSS_BOARD_TWIN_GROUPS = [
+  new Set(['eee', 'aqa_elizabethan_england']),
+  new Set(['edexcel_medicine', 'aqa_health_people']),
+  new Set(['weimar_nazi_germany', 'aqa_germany']),
+  new Set(['gcse_cold_war', 'aqa_cold_war', 'cold_war']),
+  new Set(['anglo_saxon_norman', 'aqa_norman_england']),
+  new Set(['usa', 'aqa_america_opportunity']),
+];
+
+function isSameTopicTwinUnit(unitA, unitB) {
+  if (!unitA || !unitB) return false;
+  if (unitA === unitB) return true;
+  return CROSS_BOARD_TWIN_GROUPS.some((grp) => grp.has(unitA) && grp.has(unitB));
+}
+
 let indexCachePromise = null;
 const unitDataCache = new Map();
 let dialogEl = null;
@@ -317,13 +333,14 @@ function cleanSourceTitle(raw) {
     .trim();
 }
 
-function resolveMatchList(pairs, indexData) {
+function resolveMatchList(pairs, indexData, { excludeTwinOfUnit = '' } = {}) {
   if (!Array.isArray(pairs)) return [];
   const out = [];
   for (const item of pairs) {
     if (!Array.isArray(item) || !item[0]) continue;
     const target = indexData.byUid.get(item[0]);
     if (!target || !isAllowedCrossArchiveSource(target)) continue;
+    if (excludeTwinOfUnit && isSameTopicTwinUnit(excludeTwinOfUnit, target.u)) continue;
     out.push({ source: target, score: Number(item[1] || 0) });
   }
   return out;
@@ -363,7 +380,12 @@ function buildConnectionFeedback({ anchor, echo, echoScore, lensKey, indexData }
 
   if (lensKey === 'continuity') {
     headline = `Shared Pattern Across ${sameUnit ? 'Time in This Course' : 'Eras'} (${pct}% Match)`;
-    explanation = `${themeLine}. Even across different contexts (${escHtml(anchor.ut)} vs ${escHtml(echo.ut)}), both sources show recurring human or political pressures — compare what stayed familiar in how people reacted or how power operated.`;
+    const contextComparison = sameUnit
+      ? anchor.lt && echo.lt && anchor.lt !== echo.lt
+        ? `Even across different moments in this course (<em>${escHtml(anchor.lt)}</em> vs <em>${escHtml(echo.lt)}</em>)`
+        : `Even within <em>${escHtml(anchor.lt || anchor.ut)}</em>`
+      : `Even across different contexts (${escHtml(anchor.ut)} vs ${escHtml(echo.ut)})`;
+    explanation = `${themeLine}. ${contextComparison}, both sources show recurring human or political pressures — compare what stayed familiar in how people reacted or how power operated.`;
     discussion = `Class Discussion: What specific detail in "${escHtml(cleanSourceTitle(echo.t))}" feels most familiar to "${escHtml(cleanSourceTitle(anchor.t))}"?`;
   } else if (lensKey === 'change') {
     headline = `Turning Point & Shift in Scale (${pct}% Match)`;
@@ -558,7 +580,7 @@ function renderModal({ indexData, state, hydratedMap }) {
   const isSolemn = SOLEMN_UNITS.has(anchor.u) || (state.selectedEcho && SOLEMN_UNITS.has(state.selectedEcho.u));
   dlg.classList.toggle('is-solemn', isSolemn);
 
-  const crossMatches = resolveMatchList(anchor.xm, indexData);
+  const crossMatches = resolveMatchList(anchor.xm, indexData, { excludeTwinOfUnit: anchor.u });
   const sameUnitMatches = resolveMatchList(anchor.sm, indexData);
   const activeMatches = state.mode === 'over_time' ? sameUnitMatches : crossMatches;
 
@@ -866,6 +888,10 @@ function renderModal({ indexData, state, hydratedMap }) {
     if (mobileTab) {
       state.mobilePane = mobileTab.dataset.xarchMobileTab || 'compare';
       renderModal({ indexData, state, hydratedMap });
+      const activePane = dlg.querySelector(
+        state.mobilePane === 'matches' ? '.hh-xarch-matches-pane' : '.hh-xarch-left-pane',
+      );
+      if (activePane) activePane.scrollTop = 0;
       return;
     }
 
