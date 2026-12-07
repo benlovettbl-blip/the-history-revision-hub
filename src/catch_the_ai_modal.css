@@ -17,6 +17,8 @@ dialog.hh-cai-dialog {
   box-shadow: none;
   overflow: hidden;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  hyphens: none;
+  -webkit-hyphens: none;
 }
 
 dialog.hh-cai-dialog[open] {

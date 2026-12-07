@@ -168,7 +168,7 @@ export const UNIT_TITLE_REGISTRY = {
   },
   warfare_british_society: {
     paperPrefix: 'Paper 1',
-    title: 'Warfare and British society & London in WWII (c1250–Present)',
+    title: 'Warfare and British Society & London in WWII (c. 1250–Present)',
     shortTitle: 'Warfare & British Society',
     stage: 'gcse',
     board: 'Edexcel',

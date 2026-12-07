@@ -25,7 +25,7 @@ export const CANONICAL_COURSES = [
   { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'gcse', badge: 'Edexcel Paper 1' },
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'Edexcel Paper 1' },
   { id: 'migrants_britain', title: 'Migrants in Britain (c800–Present & Notting Hill)', group: 'gcse', badge: 'Edexcel Paper 1' },
-  { id: 'warfare_british_society', title: 'Warfare and British society (c1250–Present & London WWII)', group: 'gcse', badge: 'Edexcel Paper 1' },
+  { id: 'warfare_british_society', title: 'Warfare and British Society (c. 1250–Present & London WWII)', group: 'gcse', badge: 'Edexcel Paper 1' },
   { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'richard_and_john', title: 'King Richard I & King John (1189–1216)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'gcse', badge: 'Edexcel Paper 2' },
