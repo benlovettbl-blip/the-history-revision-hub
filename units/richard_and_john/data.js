@@ -1271,7 +1271,7 @@ export default {
             "question": "1(a)/(b). Describe two features of the English feudal system between 1189 and 1216. [4 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Teach the Church as a major feudal landowner (~20% of land), literacy monopoly, and political force; explain forfeiture as legal confiscation when vassals broke feudal homage.",
-            "model": "<p>One feature of the feudal system was the personal ceremony of homage linking landholding to loyalty. Roughly two hundred great tenants-in-chief knelt bareheaded, placed their clasped hands inside the monarch’s palms, and swore lifelong fidelity in return for vast estates.</p><p>A second feature was reciprocal service across every rank of the hierarchy. Knights owed forty days of unpaid military knight service or castle guard a year, while unfree village villeins performed weekly unpaid labour service on the lord’s land.</p>",
+            "model": "<p>One feature of the feudal system was the personal ceremony of homage. Roughly two hundred tenants-in-chief knelt bareheaded, placed their clasped hands inside the king’s palms, and swore lifelong loyalty in return for vast estates.</p><p>A second feature was reciprocal service across every rank. Knights owed forty days of unpaid military service or castle guard each year, while unfree villeins owed weekly unpaid labour service on the lord’s land.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features + Specific Detail • 5 mins",
               "button_label": "Feature Starters",
@@ -1299,19 +1299,19 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of the English feudal system was the personal ceremony of homage between the king and his great barons.</p><p>A second feature was the strict system of military and labour service owed across every rank.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified clearly; add specific medieval terms, numbers, or duties to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the feudal system was the personal ceremony of homage linking landholding to loyalty. Roughly two hundred great tenants-in-chief knelt bareheaded, placed their clasped hands inside the monarch’s palms, and swore lifelong fidelity in return for vast estates.</p><p>A second feature was reciprocal service across every rank of the hierarchy. Knights owed forty days of unpaid military knight service or castle guard a year, while unfree village villeins performed weekly unpaid labour service on the lord’s land.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "text": "<p>One feature of the feudal system was the personal ceremony of homage. Roughly two hundred tenants-in-chief knelt bareheaded, placed their clasped hands inside the king’s palms, and swore lifelong loyalty in return for vast estates.</p><p>A second feature was reciprocal service across every rank. Knights owed forty days of unpaid military service or castle guard each year, while unfree villeins owed weekly unpaid labour service on the lord’s land.</p>",
+                "verdict": "AO1 (4/4) — Two distinct, accurate Option B2 features each supported by precise historical knowledge."
               }
             }
           },
@@ -1333,7 +1333,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, the medieval Church commanded immense economic and feudal authority through its landholding. Monasteries and bishoprics controlled roughly one-fifth of all farmland in England, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief who summoned knights and ran manor courts across entire counties.</p><p>Second, the Church shaped every subject’s conscience through spiritual authority over Heaven, Hell, and the sacraments. From humble villeins to King Richard and King John, English people believed eternal salvation depended upon parish priests and papal grace, making excommunication or church closure a terrifying weapon.</p><p>Finally, beyond these two pillars, the Church dominated royal administration because almost all Latin literacy lay inside cathedral and monastic schools. Brilliant churchmen like Archbishop Hubert Walter served as Chief Justiciar and Chancellor, turning literate clergy into the indispensable civil servants of the Angevin state.</p>",
+            "model": "<p>First, the medieval Church exercised great influence over life and government in England because of its vast landholding and feudal wealth. Monasteries and cathedrals owned roughly one-fifth of all English farmland, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief alongside secular barons. Like lay earls, they knelt to perform homage, owed quotas of armed knights for royal service, and ran local manor courts controlling thousands of peasant villeins. Therefore, owning so much land gave the Church great influence over both everyday rural life and royal power.</p><p>Second, the Church exercised great influence because of its deep spiritual authority over Heaven, Hell, and human salvation. From birth until burial, every English person feared eternal damnation and believed salvation depended upon parish priests, regular prayers, confession, and pilgrimages. Even stubborn monarchs like Richard I and King John risked losing noble obedience if Rome closed churches under an interdict or excommunicated a ruler. Consequently, control over Christian salvation gave the Church immense influence over ordinary lives and royal obedience alike.</p><p>Finally, the Church exercised great influence over royal government because almost everyone who could read and write Latin belonged to the clergy. Monarchs relied on cathedral-educated clerics to draft royal writs, manage Westminster Exchequer records, and serve as royal judges, with Archbishop Hubert Walter serving Richard I as Chief Justiciar and King John as Chancellor. Yet churchmen still answered ultimately to the Pope in Rome rather than Westminster alone. As a result, this monopoly on literacy gave the Church decisive influence inside royal government.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -1366,27 +1366,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>The Church was powerful because it owned lots of land and people feared Hell. Priests taught villages about salvation and churchmen helped kings write documents.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>The medieval Church exercised great influence because it owned huge amounts of English land, making bishops and abbots very wealthy landlords.</p><p>People also obeyed the Church because they feared Hell and needed parish priests to pray for their souls. Finally, educated churchmen could read and write Latin, so kings used them as ministers to help run royal government and law courts.</p>",
+                "verdict": "Level 1–2 (4/12) — Valid simple points identified; add specific facts and explain clearly how each factor gave the Church influence."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, the Church held vast wealth, owning around one-fifth of English land through rich monasteries and bishoprics, making prelates great tenants-in-chief. Second, everyday religious belief gave priests deep spiritual power because people feared Hell and needed the sacraments for salvation. Finally, kings relied on educated clergy like Hubert Walter to run courts and finances.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, the Church held vast economic and feudal power across England. Monasteries and cathedrals owned roughly one-fifth of all farmland, placing senior bishops and abbots alongside secular earls among the kingdom’s two hundred wealthiest tenants-in-chief. Because their estates carried quotas of armed knights, churchmen commanded real military strength as well as local manor courts.</p><p>Second, everyday religious belief shaped every subject’s conscience from birth until burial. Ordinary villagers and great barons alike feared eternal Hell and sought salvation through parish priests, regular prayers, and pilgrimages. If a dispute broke out, papal punishments such as closing churches or excommunication could terrify an entire kingdom into obedience.</p><p>Finally, the Church played a central role inside royal administration because very few people outside the clergy could read and write Latin. Educated clerics sealed royal writs, kept treasury accounts, and acted as travelling judges, with leaders such as Archbishop Hubert Walter running England’s treasury and courts for the king, even though clergy still owed final obedience to the Pope in Rome.</p>",
+                "verdict": "Level 3 (8/12) — Strong specific factual detail across three aspects; add explicit question-word wrap-up links (\"Therefore...\") to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, the medieval Church commanded immense economic and feudal authority through its landholding. Monasteries and bishoprics controlled roughly one-fifth of all farmland in England, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief who summoned knights and ran manor courts across entire counties.</p><p>Second, the Church shaped every subject’s conscience through spiritual authority over Heaven, Hell, and the sacraments. From humble villeins to King Richard and King John, English people believed eternal salvation depended upon parish priests and papal grace, making excommunication or church closure a terrifying weapon.</p><p>Finally, beyond these two pillars, the Church dominated royal administration because almost all Latin literacy lay inside cathedral and monastic schools. Brilliant churchmen like Archbishop Hubert Walter served as Chief Justiciar and Chancellor, turning literate clergy into the indispensable civil servants of the Angevin state.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, the medieval Church exercised great influence over life and government in England because of its vast landholding and feudal wealth. Monasteries and cathedrals owned roughly one-fifth of all English farmland, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief alongside secular barons. Like lay earls, they knelt to perform homage, owed quotas of armed knights for royal service, and ran local manor courts controlling thousands of peasant villeins. Therefore, owning so much land gave the Church great influence over both everyday rural life and royal power.</p><p>Second, the Church exercised great influence because of its deep spiritual authority over Heaven, Hell, and human salvation. From birth until burial, every English person feared eternal damnation and believed salvation depended upon parish priests, regular prayers, confession, and pilgrimages. Even stubborn monarchs like Richard I and King John risked losing noble obedience if Rome closed churches under an interdict or excommunicated a ruler. Consequently, control over Christian salvation gave the Church immense influence over ordinary lives and royal obedience alike.</p><p>Finally, the Church exercised great influence over royal government because almost everyone who could read and write Latin belonged to the clergy. Monarchs relied on cathedral-educated clerics to draft royal writs, manage Westminster Exchequer records, and serve as royal judges, with Archbishop Hubert Walter serving Richard I as Chief Justiciar and King John as Chancellor. Yet churchmen still answered ultimately to the Pope in Rome rather than Westminster alone. As a result, this monopoly on literacy gave the Church decisive influence inside royal government.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs with precise Option B2 knowledge, third-factor depth, and unmistakable PEEL bookend links."
               }
             }
           }
@@ -2585,11 +2585,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of medieval English kingship was the sacred coronation ritual held at Westminster Abbey.</p><p>A second feature was the solemn coronation oath setting out the monarch’s duties.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add specific rituals, objects, or oaths to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -2597,7 +2597,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was the sacred coronation ritual at Westminster Abbey. Archbishops anointed the new king with holy chrism oil before crowning him, marking him as God’s chosen ruler above secular earls.</p><p>A second feature was the monarch’s threefold coronation oath of duty. Every king promised to protect the Church, deliver fair justice, and defend the realm from enemies in exchange for royal taxes and baronial loyalty.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -2619,7 +2619,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, the bitter succession crisis of 1199 and the 1203 murder of Prince Arthur corroded John’s legitimacy from the outset. While Richard had risen peacefully in 1189 as Henry II’s eldest surviving son, John’s rival nephew Arthur held a strong claim in Anjou, allowing Philip II to sponsor rebellion. When John captured Arthur at Mirebeau and had him killed in custody at Rouen in April 1203, nobles across Europe saw John as a treacherous breaker of royal kinship.</p><p>Second, the two brothers possessed sharply contrasting characters measured against medieval chivalry. Richard dazzled aristocrats through fearless battlefield courage, courtly generosity to loyal rivals such as William Marshal, and military glory, causing nobles to excuse crushing war taxes. John, though hard-working at law courts, appeared suspicious, vindictive, and petty—keeping noble hostages and humiliating great families.</p><p>Finally, beyond personality and Arthur’s fate, Richard won loyal service from gifted ministers while keeping France at bay, whereas John’s military humiliation in 1204 exposed England directly. When John lost Normandy and taxed English estates relentlessly inside England itself, his flawed character became impossible for barons to forgive.</p>",
+            "model": "<p>First, King John faced far deeper distrust from English and French nobles than Richard I had done because of his disputed 1199 succession and the murder of Prince Arthur. While Richard had succeeded cleanly in 1189 as Henry II’s eldest surviving son, John faced a strong rival claim from his twelve-year-old nephew, Arthur of Brittany, whom Anjou and French nobles backed as rightful heir. After capturing sixteen-year-old Arthur at Mirebeau, John locked him in Falaise and Rouen before Arthur vanished in April 1203, with chroniclers accusing John of stabbing him and dumping his body in the Seine. Therefore, breaking royal kinship convinced English and French nobles to distrust John far more deeply than Richard.</p><p>Second, John faced deeper distrust than Richard I because of their sharply contrasting royal characters. Richard won lasting admiration for battlefield bravery, chivalric mercy toward loyal William Marshal, genuine piety, and glorious victories abroad, meaning barons willingly forgave his six-month stay in England and crushing war taxes. Although John worked tirelessly in law courts and tax rolls, he was wildly moody, petty in personal grudges, and terrifyingly cruel toward anyone he suspected. Consequently, John’s suspicious character bred deeper distrust among barons than Richard’s absent chivalry ever caused.</p><p>Finally, John faced deeper distrust than Richard because he failed to protect Angevin lands and alienated loyal supporters. Richard held every Continental province firm and trusted strong leaders like Eleanor of Aquitaine and William Marshal, whereas John’s 1204 military collapse exposed England and left barons facing royal suspicion alone. As a result, military humiliation and broken trust meant John faced far deeper noble distrust than Richard I had done.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -2652,27 +2652,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>Barons liked Richard because he was brave and won wars. They hated John because he killed Prince Arthur and had a bad personality.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>Barons trusted Richard I because he was the clear eldest son in 1189 and fought bravely in wars, so they forgave his heavy taxes.</p><p>By contrast, King John faced deep distrust because his nephew Prince Arthur had a rival claim in 1199, and John later had Arthur killed at Rouen in 1203. John was also moody, cruel, and suspicious of his own nobles.</p>",
+                "verdict": "Level 1–2 (4/12) — Simple comparison with basic facts; develop causal links explaining why this produced deeper distrust."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, John’s claim in 1199 was disputed by Prince Arthur of Brittany, whereas Richard was Henry II’s clear eldest son. When John captured and murdered sixteen-year-old Arthur at Rouen in 1203, nobles felt disgusted. Second, Richard’s chivalric bravery charmed barons, while John’s suspicious, cruel character alienated them.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, the disputed succession of 1199 and the murder of Prince Arthur damaged John’s legitimacy from the beginning. Richard had succeeded smoothly in 1189 as Henry II’s eldest surviving son, backed by Eleanor of Aquitaine. In 1199, however, Anjou and French nobles supported John’s twelve-year-old nephew Arthur of Brittany. When John captured Arthur at Mirebeau and had him murdered in Rouen in April 1203, noblemen across Normandy and France turned against him.</p><p>Second, the contrasting characters of the two brothers shaped noble loyalty. Richard embodied medieval chivalry through fearless courage, generosity toward former rivals like William Marshal, and genuine piety, meaning barons accepted his long absences and war taxes. John, though hardworking in law courts and tax rolls, was moody, petty, and fiercely suspicious of great earls.</p><p>Finally, Richard maintained Continental power and relied on trusted ministers like Hubert Walter, whereas John lost French lands and ruled without earning noble confidence. Once English and French barons saw John fail to protect his empire, resentment deepened rapidly.</p>",
+                "verdict": "Level 3 (8/12) — Sound comparison and knowledge across three factors; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, the bitter succession crisis of 1199 and the 1203 murder of Prince Arthur corroded John’s legitimacy from the outset. While Richard had risen peacefully in 1189 as Henry II’s eldest surviving son, John’s rival nephew Arthur held a strong claim in Anjou, allowing Philip II to sponsor rebellion. When John captured Arthur at Mirebeau and had him killed in custody at Rouen in April 1203, nobles across Europe saw John as a treacherous breaker of royal kinship.</p><p>Second, the two brothers possessed sharply contrasting characters measured against medieval chivalry. Richard dazzled aristocrats through fearless battlefield courage, courtly generosity to loyal rivals such as William Marshal, and military glory, causing nobles to excuse crushing war taxes. John, though hard-working at law courts, appeared suspicious, vindictive, and petty—keeping noble hostages and humiliating great families.</p><p>Finally, beyond personality and Arthur’s fate, Richard won loyal service from gifted ministers while keeping France at bay, whereas John’s military humiliation in 1204 exposed England directly. When John lost Normandy and taxed English estates relentlessly inside England itself, his flawed character became impossible for barons to forgive.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, King John faced far deeper distrust from English and French nobles than Richard I had done because of his disputed 1199 succession and the murder of Prince Arthur. While Richard had succeeded cleanly in 1189 as Henry II’s eldest surviving son, John faced a strong rival claim from his twelve-year-old nephew, Arthur of Brittany, whom Anjou and French nobles backed as rightful heir. After capturing sixteen-year-old Arthur at Mirebeau, John locked him in Falaise and Rouen before Arthur vanished in April 1203, with chroniclers accusing John of stabbing him and dumping his body in the Seine. Therefore, breaking royal kinship convinced English and French nobles to distrust John far more deeply than Richard.</p><p>Second, John faced deeper distrust than Richard I because of their sharply contrasting royal characters. Richard won lasting admiration for battlefield bravery, chivalric mercy toward loyal William Marshal, genuine piety, and glorious victories abroad, meaning barons willingly forgave his six-month stay in England and crushing war taxes. Although John worked tirelessly in law courts and tax rolls, he was wildly moody, petty in personal grudges, and terrifyingly cruel toward anyone he suspected. Consequently, John’s suspicious character bred deeper distrust among barons than Richard’s absent chivalry ever caused.</p><p>Finally, John faced deeper distrust than Richard because he failed to protect Angevin lands and alienated loyal supporters. Richard held every Continental province firm and trusted strong leaders like Eleanor of Aquitaine and William Marshal, whereas John’s 1204 military collapse exposed England and left barons facing royal suspicion alone. As a result, military humiliation and broken trust meant John faced far deeper noble distrust than Richard I had done.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs with precise Option B2 evidence and clear PEEL bookend links."
               }
             }
           }
@@ -3871,11 +3871,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of government during Richard I’s absence was delegating royal power to trusted Chief Justiciars.</p><p>A second feature was the regular financial accounting carried out by the Westminster Exchequer.</p>",
+                "verdict": "AO1 (2/4) — Two valid features named; add key officials, writs, or Exchequer methods to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -3883,7 +3883,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was delegation to strong Chief Justiciars after Longchamp’s fall. From 1193, Archbishop Hubert Walter—followed by Geoffrey fitz Peter in 1198—exercised full royal authority through sealed writs and county courts.</p><p>A second feature was the steady twice-yearly accounting of the Westminster Exchequer. Sheriffs answered before Treasury barons over Pipe Rolls and tally sticks, raising steady revenues and Richard’s ransom without England collapsing.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -3905,7 +3905,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, King John extracted extraordinary sums by sharpening traditional demesne, sheriff, and feudal revenues. By dismissing gentlemen sheriffs and auctioning shire offices to profit-seeking captains, he boosted revenues from the royal demesne and forest courts, while imposing eleven soaring scutages and charging astronomical inheritance reliefs of up to 10,000 marks backed by forfeiture threats.</p><p>Second, John demonstrated remarkable administrative innovation through the 1207 Thirteenth tax on moveables and income. Rather than relying solely on outdated land assessments, sworn royal juries valued cattle, grain, tools, and wages across England, harvesting nearly £60,000 in a single campaign levy.</p><p>Finally, beyond these two financial engines, John’s constant personal presence inside England after the 1204 loss of Normandy allowed no debtor to hide. Touring counties ceaselessly alongside new Chancery Rolls, John personally tracked reliefs, wardships, and fines—raising unrivalled treasure at the steep cost of baronial hatred.</p>",
+            "model": "<p>First, King John succeeded in raising huge royal revenues between 1199 and 1214 by maximising traditional income from the royal demesne, sheriffs, and feudal incidents. He drew steady silver and grain rents from Crown farms, ports, and castles alongside steep forest court fines for poaching deer or timber, while auctioning county sheriffdoms to greedy captains who squeezed shires before answering at Westminster’s Exchequer with tally sticks. He also turned inheritance reliefs from modest sums into crushing penalties, sold wardships and noble marriages for thousands of marks, and demanded eleven brutal scutages even when no army sailed abroad. Therefore, exploiting existing feudal rights allowed John to raise huge royal revenues.</p><p>Second, John succeeded in raising huge royal revenues through an innovative national tax on moveables and income in 1207. Following the 1188 Saladin Tithe model, John persuaded an Oxford council to grant the Thirteenth. Sworn royal assessments valued every layman’s cows, ploughs, stored grain, and annual wages at one shilling in thirteen, bringing in roughly £60,000—dwarfing normal yearly income. Consequently, taxing moveable wealth rather than land alone enabled John to raise huge royal revenues.</p><p>Finally, John succeeded in raising huge royal revenues because of his relentless personal presence in England, especially after losing Normandy in 1204. Riding thirty miles a day across counties and tracking every royal order on new Chancery Rolls, he sat in courts and audited sheriffs and debtors face-to-face, leaving barons zero buffer from royal demands. As a result, personal supervision and written records ensured John raised huge royal revenues between 1199 and 1214.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -3938,27 +3938,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>John raised lots of money because his sheriffs collected rents from royal lands and taxed knights with scutage. In 1207 he introduced a new tax on people’s goods that raised £60,000.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>King John raised huge royal revenues between 1199 and 1214 because he used sheriffs to collect rents from Crown lands, charged forest fines, and demanded heavy feudal fees like inheritance reliefs, wardships, and eleven scutages.</p><p>In 1207 he also introduced a new national tax on people’s goods and income called the Thirteenth, which collected £60,000, while riding across England himself to check royal accounts.</p>",
+                "verdict": "Level 1–2 (4/12) — Accurate basic points; expand with exact mechanisms and explain why they brought in such huge sums."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, John squeezed ordinary revenues from his royal demesne and auctioned county sheriffdoms to men who enforced fines aggressively alongside ruthless feudal incidents and eleven scutages. Second, he innovated through the 1207 Thirteenth on moveables and income, collecting £60,000. Third, John’s constant presence after 1204 let him audit accounts personally.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, John squeezed every traditional source of royal revenue ruthlessly. He collected silver and grain rents from royal demesne farms, ports, and castles, while imposing heavy forest fines for poaching royal deer or timber. He dismissed local gentlemen and sold county sheriffdoms to greedy foreign captains who pressed villagers relentlessly to turn a profit at Westminster’s Exchequer. Alongside this, he turned feudal incidents into crushing penalties, charging soaring inheritance reliefs, selling wardships and widows’ marriages for thousands of marks, and demanding eleven heavy scutages in sixteen years.</p><p>Second, John showed sharp financial innovation through the 1207 tax on moveables and income. Persuading an Oxford council to grant a Thirteenth, royal assessors made every layman swear on oath the true value of his cattle, ploughs, stored grain, and annual wages, taking one shilling in thirteen to raise £60,000.</p><p>Finally, John’s constant presence inside England after losing Normandy in 1204 tightened royal oversight. Riding thirty miles a day and copying every royal letter onto new Chancery Rolls, he checked accounts face-to-face and prevented wealthy barons from hiding debts.</p>",
+                "verdict": "Level 3 (8/12) — Rich factual detail across three causes; add explicit question-word wrap-up links to unlock Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, King John extracted extraordinary sums by sharpening traditional demesne, sheriff, and feudal revenues. By dismissing gentlemen sheriffs and auctioning shire offices to profit-seeking captains, he boosted revenues from the royal demesne and forest courts, while imposing eleven soaring scutages and charging astronomical inheritance reliefs of up to 10,000 marks backed by forfeiture threats.</p><p>Second, John demonstrated remarkable administrative innovation through the 1207 Thirteenth tax on moveables and income. Rather than relying solely on outdated land assessments, sworn royal juries valued cattle, grain, tools, and wages across England, harvesting nearly £60,000 in a single campaign levy.</p><p>Finally, beyond these two financial engines, John’s constant personal presence inside England after the 1204 loss of Normandy allowed no debtor to hide. Touring counties ceaselessly alongside new Chancery Rolls, John personally tracked reliefs, wardships, and fines—raising unrivalled treasure at the steep cost of baronial hatred.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, King John succeeded in raising huge royal revenues between 1199 and 1214 by maximising traditional income from the royal demesne, sheriffs, and feudal incidents. He drew steady silver and grain rents from Crown farms, ports, and castles alongside steep forest court fines for poaching deer or timber, while auctioning county sheriffdoms to greedy captains who squeezed shires before answering at Westminster’s Exchequer with tally sticks. He also turned inheritance reliefs from modest sums into crushing penalties, sold wardships and noble marriages for thousands of marks, and demanded eleven brutal scutages even when no army sailed abroad. Therefore, exploiting existing feudal rights allowed John to raise huge royal revenues.</p><p>Second, John succeeded in raising huge royal revenues through an innovative national tax on moveables and income in 1207. Following the 1188 Saladin Tithe model, John persuaded an Oxford council to grant the Thirteenth. Sworn royal assessments valued every layman’s cows, ploughs, stored grain, and annual wages at one shilling in thirteen, bringing in roughly £60,000—dwarfing normal yearly income. Consequently, taxing moveable wealth rather than land alone enabled John to raise huge royal revenues.</p><p>Finally, John succeeded in raising huge royal revenues because of his relentless personal presence in England, especially after losing Normandy in 1204. Riding thirty miles a day across counties and tracking every royal order on new Chancery Rolls, he sat in courts and audited sheriffs and debtors face-to-face, leaving barons zero buffer from royal demands. As a result, personal supervision and written records ensured John raised huge royal revenues between 1199 and 1214.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with clear PEEL bookend links."
               }
             }
           }
@@ -5149,11 +5149,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of peasant life was farming scattered village strips under the open-field system.</p><p>A second feature was the unpaid labour service and manor fees owed by unfree villeins.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add crop rotation or specific manor duties to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -5161,7 +5161,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was farming scattered village strips under the open-field system. Using three-field crop rotation—winter wheat, spring barley, and rested fallow—villagers worked together with wooden ploughs pulled by oxen.</p><p>A second feature was unfree villeins performing heavy labour service and estate monopolies. Peasants worked unpaid days on the lord’s fields and paid fines to grind flour at the manor watermill or bake in his oven.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -5183,7 +5183,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, intense religious antisemitism whipped up by Third Crusade preaching ignited violence at the September 1189 coronation of Richard I. Preachers denounced non-Christians as enemies of Christ right before warriors sailed for Jerusalem; when Westminster guards barred Jewish leaders such as Benedict of York from Richard’s coronation feast, false rumours spread that the king wished Jews slain, killing thirty in London.</p><p>Second, the legal isolation of Jews inside moneylending created explosive financial resentment. Excluded from feudal landholding and Christian guilds, Jewish creditors lent essential silver to barons and monasteries at interest; once Richard departed for France, heavily indebted local landowners like Richard Malebisse led the March 1190 siege of York Castle specifically so rioters could burn mortgage debt records inside York Minster.</p><p>Finally, beyond faith and debt, the collapse of active royal protection between Richard’s departure and Hubert Walter’s 1194 reforms left eastern market towns exposed. Local sheriffs failed to defend communities in Lynn, Norwich, Stamford, and Bury St Edmunds once rioters believed an absent crusader king would not punish them.</p>",
+            "model": "<p>First, antisemitic pogroms broke out across England between 1189 and 1190 because Third Crusade zeal inflamed religious hatred, starting at Richard I’s coronation. Preachers stirred up crusading anger by falsely accusing Jews of killing Christ right as knights prepared to fight non-Christians in Jerusalem. When Westminster guards turned away Jewish elders such as Benedict of York from Richard’s 3 September 1189 coronation feast, false rumours spread that the new king wanted Jews killed, causing angry London crowds to slaughter thirty residents. Therefore, crusading fanaticism sparked the deadly 1189–90 pogroms.</p><p>Second, pogroms broke out because Jewish exclusion into moneylending created explosive financial resentment among indebted nobles. Barred from feudal landholding and Christian guilds while Christians were forbidden from lending at interest, Jewish financiers like Aaron of Lincoln lent vital silver to knights, townsfolk, and abbeys. Once Richard departed, heavily indebted Yorkshire knight Richard Malebisse led the March 1190 attack on York Castle’s Clifford’s Hill, where roughly 150 Jewish men, women, and children died before rioters burned mortgage bonds inside York Minster. Consequently, destroying debt records motivated murderous pogroms in 1190.</p><p>Finally, pogroms spread across England in 1189–90 because active royal protection collapsed once Richard crossed the Channel for France. Normally England’s roughly four thousand Jews belonged directly to the Crown and expected shelter inside royal castles, yet absent royal authority left local sheriffs unable or unwilling to restrain mobs across King’s Lynn, Norwich, Stamford, and Bury St Edmunds. As a result, weak local protection allowed antisemitic pogroms to spread widely between 1189 and 1190.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -5216,27 +5216,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>Pogroms happened because Christians hated Jews when going on the Third Crusade, starting at Richard’s coronation in 1189. Also knights hated owing money to Jewish moneylenders and killed Jews at York in 1190.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>Antisemitic pogroms broke out across England in 1189–90 because crusading preachers stirred up Christian hatred against Jews before the Third Crusade, starting with a deadly riot at Richard I’s coronation in London.</p><p>Indebted knights and barons also hated owing money to Jewish moneylenders and attacked communities like York Castle in March 1190 so they could burn their loan records.</p>",
+                "verdict": "Level 1–2 (4/12) — Clear simple points; add specific names and dates and explain how these causes triggered the violence."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, religious antisemitism surged during preparations for the Third Crusade and erupted at Richard I’s September 1189 coronation riot in London. Second, Jewish legal exclusion forced them into moneylending, sparking deadly hostility among indebted knights like Richard Malebisse at York. Third, Richard I’s departure overseas removed royal protection.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, religious antisemitism surged as soldiers prepared for the Third Crusade in 1189. Preachers falsely blamed Jews for the death of Christ while knights prepared to fight non-Christians in Jerusalem. At Richard I’s coronation in Westminster on 3 September 1189, guards barred Jewish leaders such as Benedict of York from entering, sparking a false rumour that the king wanted Jews slain and leaving thirty dead in London.</p><p>Second, the legal status of Jews forced them into moneylending, which bred bitter resentment among debtors. Because Church law banned Christians from charging interest and Jews could not own feudal land or join guilds, Jewish financiers like Aaron of Lincoln lent silver to knights and abbeys. In March 1190, indebted knight Richard Malebisse led an attack on York Castle, where around 150 Jews died before rioters burned debt bonds in York Minster.</p><p>Finally, once Richard I crossed the Channel to France, local sheriffs failed to enforce royal protection, allowing mob violence to spread through King’s Lynn, Norwich, Stamford, and Bury St Edmunds.</p>",
+                "verdict": "Level 3 (8/12) — Accurate detailed narrative across three causes; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, intense religious antisemitism whipped up by Third Crusade preaching ignited violence at the September 1189 coronation of Richard I. Preachers denounced non-Christians as enemies of Christ right before warriors sailed for Jerusalem; when Westminster guards barred Jewish leaders such as Benedict of York from Richard’s coronation feast, false rumours spread that the king wished Jews slain, killing thirty in London.</p><p>Second, the legal isolation of Jews inside moneylending created explosive financial resentment. Excluded from feudal landholding and Christian guilds, Jewish creditors lent essential silver to barons and monasteries at interest; once Richard departed for France, heavily indebted local landowners like Richard Malebisse led the March 1190 siege of York Castle specifically so rioters could burn mortgage debt records inside York Minster.</p><p>Finally, beyond faith and debt, the collapse of active royal protection between Richard’s departure and Hubert Walter’s 1194 reforms left eastern market towns exposed. Local sheriffs failed to defend communities in Lynn, Norwich, Stamford, and Bury St Edmunds once rioters believed an absent crusader king would not punish them.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, antisemitic pogroms broke out across England between 1189 and 1190 because Third Crusade zeal inflamed religious hatred, starting at Richard I’s coronation. Preachers stirred up crusading anger by falsely accusing Jews of killing Christ right as knights prepared to fight non-Christians in Jerusalem. When Westminster guards turned away Jewish elders such as Benedict of York from Richard’s 3 September 1189 coronation feast, false rumours spread that the new king wanted Jews killed, causing angry London crowds to slaughter thirty residents. Therefore, crusading fanaticism sparked the deadly 1189–90 pogroms.</p><p>Second, pogroms broke out because Jewish exclusion into moneylending created explosive financial resentment among indebted nobles. Barred from feudal landholding and Christian guilds while Christians were forbidden from lending at interest, Jewish financiers like Aaron of Lincoln lent vital silver to knights, townsfolk, and abbeys. Once Richard departed, heavily indebted Yorkshire knight Richard Malebisse led the March 1190 attack on York Castle’s Clifford’s Hill, where roughly 150 Jewish men, women, and children died before rioters burned mortgage bonds inside York Minster. Consequently, destroying debt records motivated murderous pogroms in 1190.</p><p>Finally, pogroms spread across England in 1189–90 because active royal protection collapsed once Richard crossed the Channel for France. Normally England’s roughly four thousand Jews belonged directly to the Crown and expected shelter inside royal castles, yet absent royal authority left local sheriffs unable or unwilling to restrain mobs across King’s Lynn, Norwich, Stamford, and Bury St Edmunds. As a result, weak local protection allowed antisemitic pogroms to spread widely between 1189 and 1190.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with clear PEEL bookend links."
               }
             }
           },
@@ -5249,7 +5249,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
             "workbook_source": "capstone",
             "question": "Describe two features of the role of sheriffs in English government, 1189–1216. [4 marks]",
-            "model": "<p>One feature was financial extraction: county sheriffs collected royal demesne farm rents, Eyre court fines, and scutage arrears—paying increasing fixed annual profits (‘increments’) straight into the Winchester Exchequer.</p><p>A second feature was law enforcement and castle custody: sheriffs summoned the shire court twice yearly, impounded rebel estates under royal forfeiture, and garrisoned Crown fortresses such as Dover and Scarborough.</p>",
+            "model": "<p>One feature was financial collection: county sheriffs gathered royal demesne rents, forest court fines, and scutages, answering twice yearly at Easter and Michaelmas before the Westminster Exchequer with tally sticks and coin bags.</p><p>A second feature was local law enforcement and castle custody: sheriffs held shire courts, seized rebel estates under royal forfeiture, and guarded strategic Crown fortresses, though kings increasingly sold sheriffdoms to greedy captains.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -5265,16 +5265,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
-                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+                "text": "<p>One feature of the role of sheriffs was collecting royal revenues across their counties for the Exchequer.</p><p>A second feature was enforcing local law and guarding Crown castles in the shires.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add Exchequer accounting or shire duties to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was financial extraction: county sheriffs collected royal demesne farm rents, Eyre court fines, and scutage arrears—paying increasing fixed annual profits (‘increments’) straight into the Winchester Exchequer.</p><p>A second feature was law enforcement and castle custody: sheriffs summoned the shire court twice yearly, impounded rebel estates under royal forfeiture, and garrisoned Crown fortresses such as Dover and Scarborough.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+                "text": "<p>One feature was financial collection: county sheriffs gathered royal demesne rents, forest court fines, and scutages, answering twice yearly at Easter and Michaelmas before the Westminster Exchequer with tally sticks and coin bags.</p><p>A second feature was local law enforcement and castle custody: sheriffs held shire courts, seized rebel estates under royal forfeiture, and guarded strategic Crown fortresses, though kings increasingly sold sheriffdoms to greedy captains.</p>",
+                "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
             }
           },
@@ -5287,7 +5287,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
             "workbook_source": "capstone",
             "question": "Describe two features of medieval towns and their role in England, 1189–1216. [4 marks]",
-            "model": "<p>One feature was chartered self-government: towns such as London and Lincoln paid lump sums for royal charters freeing burgesses from sheriff taxes and granting local mayors and borough courts.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed fair weights and prices at weekly markets while attracting runaway villeins seeking freedom after living inside town walls for a year and a day.</p>",
+            "model": "<p>One feature was chartered self-government: towns such as London and Lincoln paid cash sums to Richard I and John for royal charters granting local courts and freedom from outside sheriffs.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed weights and wages while turning English wool exports into silver—and freeing runaway villeins who lived inside towns for a year and a day.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -5303,16 +5303,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
-                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+                "text": "<p>One feature of medieval towns was buying royal charters to gain local self-government.</p><p>A second feature was regulating trade and crafts through town merchant and craft guilds.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named towns, wool trade, or guild rules to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was chartered self-government: towns such as London and Lincoln paid lump sums for royal charters freeing burgesses from sheriff taxes and granting local mayors and borough courts.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed fair weights and prices at weekly markets while attracting runaway villeins seeking freedom after living inside town walls for a year and a day.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+                "text": "<p>One feature was chartered self-government: towns such as London and Lincoln paid cash sums to Richard I and John for royal charters granting local courts and freedom from outside sheriffs.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed weights and wages while turning English wool exports into silver—and freeing runaway villeins who lived inside towns for a year and a day.</p>",
+                "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
             }
           },
@@ -5325,7 +5325,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
             "workbook_source": "capstone",
             "question": "Describe two features of how King John raised revenue from his subjects between 1199 and 1214. [4 marks]",
-            "model": "<p>One feature was the aggressive exploitation of feudal incidents: John demanded massive inheritance reliefs—such as 7,000 marks from Nicholas de Stuteville—alongside selling wardships and widowed heiresses to the highest bidder.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.</p>",
+            "model": "<p>One feature was the aggressive use of feudal incidents and scutage: John demanded eleven scutages, sold wardships and heiresses, and charged massive inheritance fines such as 7,000 marks from Nicholas de Stuteville.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which took one shilling in thirteen on lay goods and wages to raise £60,000.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -5341,16 +5341,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
-                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+                "text": "<p>One feature of how King John raised revenue was charging heavy feudal incidents and scutages.</p><p>A second feature was introducing new national taxes on people’s moveable wealth and income.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add exact fines, taxes, or sums to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was the aggressive exploitation of feudal incidents: John demanded massive inheritance reliefs—such as 7,000 marks from Nicholas de Stuteville—alongside selling wardships and widowed heiresses to the highest bidder.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+                "text": "<p>One feature was the aggressive use of feudal incidents and scutage: John demanded eleven scutages, sold wardships and heiresses, and charged massive inheritance fines such as 7,000 marks from Nicholas de Stuteville.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which took one shilling in thirteen on lay goods and wages to raise £60,000.</p>",
+                "verdict": "AO1 (4/4) — Two distinct, factually supported features."
               }
             }
           },
@@ -5367,7 +5367,7 @@ export default {
               "experience in law, Church, and royal administration",
               "reforms to local policing and taxation"
             ],
-            "model": "<p>First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.</p><p>Second, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.</p><p>Finally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.</p>",
+            "model": "<p>First, Hubert Walter was successful in governing England during Richard I’s absence because of his unmatched experience in law, the Church, and royal administration. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, he possessed far higher prestige than fallen chancellor William Longchamp, uniting English bishops and Anglo-Norman earls behind royal writs, travelling judges, and twice-yearly Westminster Exchequer audits. Therefore, holding combined spiritual and legal authority allowed Hubert Walter to govern England smoothly while Richard was away.</p><p>Second, Hubert Walter was successful because his reforms to local policing and taxation kept the Crown solvent and the shires steady. After debtors burned Jewish bonds at York in 1190, he ordered judicial Eyres and established the 1194 Exchequer of the Jews with locked town archae to protect Crown revenues, before empowering local gentry knights as keepers of the peace in 1195. Alongside Queen Eleanor, he also organised four tax waves across 1193–94—including 25% income levies, melted cathedral plate, and Cistercian wool—to gather Richard’s 150,000-mark ransom without kingdom-wide collapse. Consequently, effective policing and financial reforms made his government successful during 1193–98.</p><p>Finally, Hubert Walter was successful because he held Richard I’s total personal trust and crushed internal opposition swiftly. Having served loyally beside Richard at Acre and helped negotiate his release from Emperor Henry VI, Walter enjoyed full royal backing, enabling him to defeat Prince John’s 1193–94 revolt and suppress William FitzOsbert’s 1196 London tax riot before retiring undefeated in 1198. As a result, unwavering royal trust ensured Hubert Walter governed England successfully throughout Richard’s absence.</p>",
             "scaffolding": {
               "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
               "button_label": "Sentence Starters",
@@ -5380,20 +5380,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_6m": {
-                "title": "6/12 Level 2 Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound)",
-                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
-                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>Hubert Walter succeeded in governing England because he was both Archbishop of Canterbury and Chief Justiciar, so people respected him more than William Longchamp.</p><p>He also kept order by bringing in locked chests for Jewish debts in 1194 and local keepers of the peace in 1195. Richard I trusted him because they had fought together on crusade.</p>",
+                "verdict": "Level 1–2 (4/12) — Valid general reasons; develop with specific details and causal links to explain his success."
+              },
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, Hubert Walter held unmatched experience across the Church, law, and royal administration. Appointed Chief Justiciar and Archbishop of Canterbury in 1193, as well as Papal Legate, he commanded far greater respect among bishops and barons than arrogant chancellor William Longchamp, whom Prince John and the nobles had expelled in 1191. Walter also relied steadily on trained royal clerks sealing Latin writs, travelling judges, and Westminster Exchequer audits.</p><p>Second, his practical reforms to taxation and local policing kept England orderly despite massive ransom demands. In 1194 he ordered judicial Eyres and created the Exchequer of the Jews, locking loan copies in town chests called archae so debtors could not burn records like at York in 1190. He also introduced local keepers of the peace in 1195 and worked with Queen Eleanor across four heavy tax waves in 1193–94 to pay Henry VI’s 150,000-mark ransom.</p><p>Finally, Walter enjoyed the complete confidence of Richard I after fighting alongside him at Acre and helping negotiate his German release. Backed by loyal Queen Eleanor, Walter even defeated Prince John’s 1193–94 allies and crushed William FitzOsbert’s 1196 London protest cleanly.</p>",
+                "verdict": "Level 3 (8/12) — Strong factual detail across three factors; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
-                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.</p><p>Second, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.</p><p>Finally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.</p>",
-                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+                "text": "<p>First, Hubert Walter was successful in governing England during Richard I’s absence because of his unmatched experience in law, the Church, and royal administration. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, he possessed far higher prestige than fallen chancellor William Longchamp, uniting English bishops and Anglo-Norman earls behind royal writs, travelling judges, and twice-yearly Westminster Exchequer audits. Therefore, holding combined spiritual and legal authority allowed Hubert Walter to govern England smoothly while Richard was away.</p><p>Second, Hubert Walter was successful because his reforms to local policing and taxation kept the Crown solvent and the shires steady. After debtors burned Jewish bonds at York in 1190, he ordered judicial Eyres and established the 1194 Exchequer of the Jews with locked town archae to protect Crown revenues, before empowering local gentry knights as keepers of the peace in 1195. Alongside Queen Eleanor, he also organised four tax waves across 1193–94—including 25% income levies, melted cathedral plate, and Cistercian wool—to gather Richard’s 150,000-mark ransom without kingdom-wide collapse. Consequently, effective policing and financial reforms made his government successful during 1193–98.</p><p>Finally, Hubert Walter was successful because he held Richard I’s total personal trust and crushed internal opposition swiftly. Having served loyally beside Richard at Acre and helped negotiate his release from Emperor Henry VI, Walter enjoyed full royal backing, enabling him to defeat Prince John’s 1193–94 revolt and suppress William FitzOsbert’s 1196 London tax riot before retiring undefeated in 1198. As a result, unwavering royal trust ensured Hubert Walter governed England successfully throughout Richard’s absence.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
             }
           }
@@ -6623,11 +6630,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of the English crusading army was its wide social diversity beyond mounted knights.</p><p>A second feature was strict military and naval discipline enforced under Richard I’s ordinances.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named groups, ships, or Chinon punishments to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -6635,7 +6642,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was its wide social diversity beyond mounted knights. Alongside nobles and bishops like Baldwin of Canterbury sailed thousands of English archers, crossbowmen, siege miners, coastal mariners manning over a hundred ships, and camp laundresses.</p><p>A second feature was strict naval discipline enforced under Richard I’s Chinon ordinances. To prevent sea mutinies, murderers were lashed to corpses and thrown overboard while thieves were shaved, tarred, and feathered.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -6657,7 +6664,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, sincere religious devotion and belief in papal indulgences were the bedrock motive driving English recruitment. When Saladin’s 1187 capture of Jerusalem and the True Cross stunned Christendom, Pope Gregory VIII offered a plenary indulgence wiping away eternal penance; preaching tours by Archbishop Baldwin in 1188 converted grief and fear of Hell into three thousand vows in Wales alone.</p><p>Second, feudal loyalty and financial incentives widened commitment beyond zealous saints. Household knights and grooms rode east out of personal obligation to earls and bishops taking the cross, while papal bulls froze debt interest back home and the 1188 Saladin Tithe pressured landlords to volunteer rather than simply pay a tenth of their goods away.</p><p>Finally, beyond faith and feudal ties, regular royal pay and chivalric ambition drew working archers, coastal mariners, siege miners, and landless younger sons. Serving under Europe’s most famous warrior king promised steady silver wages, battlefield renown, and a share of eastern plunder.</p>",
+            "model": "<p>First, people in England joined or supported the Third Crusade between 1188 and 1190 because of sincere religious devotion and papal indulgences. When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled and Pope Gregory VIII promised a full indulgence wiping away penance for past sins, assuring fallen crusaders immediate entry to Heaven. Preaching tours by Archbishop Baldwin and Gerald of Wales in 1188 converted fear of Hell into three thousand vows in Wales alone. Therefore, spiritual faith and papal rewards persuaded many English people to join the Third Crusade.</p><p>Second, people joined or supported the Third Crusade because of feudal duty and strong economic pressures. Household knights, squires, and grooms felt bound to follow earls like Robert of Leicester and bishops taking the cross, while Church vows guarded every crusader’s English manor and froze interest on mortgaged debts. Moreover, citizens who stayed behind faced the steep 1188 Saladin Tithe taking one-tenth of all goods and income. Consequently, social obligation and financial pressure pushed knights and taxpayers to support the Third Crusade.</p><p>Finally, people joined the Third Crusade for steady royal wages, military honour, and practical opportunity. Over a hundred supply ships from ports like Dartmouth and Southampton needed tough coastal mariners, while thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses marched for reliable silver pay and renown under a great warrior king. As a result, economic wages and earthly glory also led ordinary English people to join the Third Crusade.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -6690,27 +6697,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>People joined because the Pope promised forgiveness of sins if they went to fight for Jerusalem. Knights also went to follow their lords, win fame, and avoid paying interest on debts.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>People in England joined or supported the Third Crusade between 1188 and 1190 because Pope Gregory VIII promised a full indulgence wiping away sins if they fought to rescue Jerusalem after Saladin captured it in 1187.</p><p>Many knights also went out of loyalty to their earls, or to freeze interest on their debts. Meanwhile, ordinary archers and sailors joined for steady royal wages and adventure.</p>",
+                "verdict": "Level 1–2 (4/12) — Valid simple motives listed; develop each with specific facts and explain how it pushed people to join."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, religious faith and papal indulgences were vital, as shocked Christians wanted to rescue Jerusalem and win remission of sins after 1187. Second, social and economic motives pushed retainers to follow barons while freezing debt interest. Third, soldiers and sailors went for steady royal wages and chivalric adventure.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, sincere religious devotion and papal indulgences inspired thousands to take the cross. After Saladin captured Jerusalem and the True Cross in 1187, Pope Gregory VIII offered a full crusade indulgence removing penance owed for sins, so warriors killed on crusade believed their souls flew straight to Heaven. In 1188, Archbishop Baldwin of Canterbury rode through Wales and England preaching alongside Gerald of Wales, moving three thousand Welshmen to enlist.</p><p>Second, social duty and financial pressures weighed heavily on landlords and retainers. Household knights and squires rode east out of feudal loyalty to great earls such as Robert of Leicester or local bishops. Meanwhile, crusader vows froze interest on mortgaged debts back in England, and the steep 1188 Saladin Tithe forced anyone staying behind to pay a tenth of all goods and income.</p><p>Finally, thousands of English archers, crossbowmen, siege miners, carpenters, and Dartmouth and Southampton mariners sailed across over a hundred ships in 1190 for regular royal silver pay, chivalric glory, and Church protection over their wives and manors.</p>",
+                "verdict": "Level 3 (8/12) — Strong detail across three factors; add explicit question-word wrap-up links to unlock Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, sincere religious devotion and belief in papal indulgences were the bedrock motive driving English recruitment. When Saladin’s 1187 capture of Jerusalem and the True Cross stunned Christendom, Pope Gregory VIII offered a plenary indulgence wiping away eternal penance; preaching tours by Archbishop Baldwin in 1188 converted grief and fear of Hell into three thousand vows in Wales alone.</p><p>Second, feudal loyalty and financial incentives widened commitment beyond zealous saints. Household knights and grooms rode east out of personal obligation to earls and bishops taking the cross, while papal bulls froze debt interest back home and the 1188 Saladin Tithe pressured landlords to volunteer rather than simply pay a tenth of their goods away.</p><p>Finally, beyond faith and feudal ties, regular royal pay and chivalric ambition drew working archers, coastal mariners, siege miners, and landless younger sons. Serving under Europe’s most famous warrior king promised steady silver wages, battlefield renown, and a share of eastern plunder.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, people in England joined or supported the Third Crusade between 1188 and 1190 because of sincere religious devotion and papal indulgences. When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled and Pope Gregory VIII promised a full indulgence wiping away penance for past sins, assuring fallen crusaders immediate entry to Heaven. Preaching tours by Archbishop Baldwin and Gerald of Wales in 1188 converted fear of Hell into three thousand vows in Wales alone. Therefore, spiritual faith and papal rewards persuaded many English people to join the Third Crusade.</p><p>Second, people joined or supported the Third Crusade because of feudal duty and strong economic pressures. Household knights, squires, and grooms felt bound to follow earls like Robert of Leicester and bishops taking the cross, while Church vows guarded every crusader’s English manor and froze interest on mortgaged debts. Moreover, citizens who stayed behind faced the steep 1188 Saladin Tithe taking one-tenth of all goods and income. Consequently, social obligation and financial pressure pushed knights and taxpayers to support the Third Crusade.</p><p>Finally, people joined the Third Crusade for steady royal wages, military honour, and practical opportunity. Over a hundred supply ships from ports like Dartmouth and Southampton needed tough coastal mariners, while thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses marched for reliable silver pay and renown under a great warrior king. As a result, economic wages and earthly glory also led ordinary English people to join the Third Crusade.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
             }
           }
@@ -7901,11 +7908,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of the Battle of Arsuf was Richard I’s tight defensive march formation alongside his coastal supply fleet.</p><p>A second feature was his decisive heavy cavalry counter-charge that broke Saladin’s army.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add tactical details like padded crossbowmen or the Hospitallers’ early charge for 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -7913,7 +7920,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was tight defensive march discipline beside the coastal fleet. Crossbowmen wearing arrow-stopping felt armour shielded knights from Saladin’s horse-archers while supply ships kept troops fed.</p><p>A second feature was Richard’s decisive counter-charge when Hospitallers broke rank early on 7 September 1191. Sounding trumpets immediately, Richard unleashed his heavy cavalry line to break Saladin’s tired centre and secure Jaffa.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -7935,7 +7942,7 @@ export default {
             ],
             "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
             "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
-            "model": "<p>There is real weight in arguing that the quarrel with Philip II severely undermined Richard’s crusade. Poisoned by Richard’s rejection of Alice, rivalry in Sicily, and arguments over Cyprus and Jerusalem’s throne, Philip II sailed back to France in July 1191 right after Acre surrendered. That split robbed Richard of key French manpower, left surviving French lords under the Duke of Burgundy resentful and uncooperative, and forced Richard constantly to glance back anxiously towards Normandy.</p><p>However, far deeper geographical and strategic realities explain why Richard failed to recapture Jerusalem despite beating Saladin at Acre and Arsuf. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of the city yet confronted devastating logistical barriers: freezing storms rotted food, Saladin poisoned rural wells and fortified Jerusalem’s citadel, and an inland siege risked stranding troops thirty-five miles from coastal fleet supplies.</p><p>Finally, experienced Knights Templar and Hospitaller advisers warned Richard that even storming Jerusalem would fail strategically. Once homesick European crusaders fulfilled their vows and sailed home by winter, the handful remaining could never hold an isolated inland fortress against Saladin’s intact field army—while urgent news of John and Philip plotting at home forced Richard to settle for the pragmatic 1192 Treaty of Jaffa. Overall, therefore, while Philip’s desertion hurt Christian numbers and endangered Normandy, brutal Syrian geography, water shortages, and Saladin’s unbroken defence were even more decisive than the French quarrel.</p>",
+            "model": "<p>I largely disagree with the statement. While the quarrel with King Philip II damaged Christian unity, it was not the main reason Richard failed to recapture Jerusalem. Judging by practical military feasibility—whether an army could actually reach, besiege, and hold an inland city—harsher geographical logistics, Saladin’s scorched-earth defence, and the strategic impossibility of keeping Jerusalem proved far more decisive.</p><p>First, the quarrel with Philip II certainly weakened Richard’s campaign. Bitter tensions grew after Richard rejected Philip’s sister Alice to marry Berengaria of Navarre, conquered Cyprus alone in May 1191, boasted twice Philip’s numbers, and backed Guy of Lusignan for Jerusalem’s throne. After Acre fell on 12 July 1191, Philip sailed home, draining manpower and creating ongoing anxiety over French attacks on Normandy. Therefore, the French quarrel hindered Richard’s campaign, though it did not make victory impossible, as Richard still crushed Saladin at Arsuf in September 1191.</p><p>However, brutal logistics, water shortages, and Saladin’s scorched-earth strategy stopped Richard outside Jerusalem itself. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of Jerusalem, yet freezing storms rotted biscuits and rusted armour. Saladin had poisoned wells, burned pastures, and fortified Jerusalem’s walls while leaving English supply lines dangerously stretched from coastal Jaffa. Consequently, harsh Syrian geography and Saladin’s tactics made a summer siege practically unworkable.</p><p>Finally, long-term strategic warnings and threats back in Normandy settled the retreat. Experienced Templars and Hospitallers warned Richard bluntly that even if he stormed Jerusalem, homesick European crusaders would sail home by winter, leaving far too few defenders against Saladin’s unbroken army. Urgent news that Prince John and Philip II threatened Normandy forced Richard to sign the pragmatic three-year Treaty of Jaffa in September 1192. As a result, strategic survival outweighed any desire to risk everything on a hopeless siege.</p><p>In conclusion, measured by military feasibility, Philip II’s quarrel was only a secondary political handicap. Saladin’s scorched-earth water blockade, severe winter supply problems, and the impossibility of holding Jerusalem once crusaders sailed home were far more decisive reasons why Richard failed to recapture the city.</p>",
             "scaffolding": {
               "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
@@ -7973,24 +7980,24 @@ export default {
               "tier_4m": {
                 "title": "4/16 Simple Judgement",
                 "score": "4 / 16 Marks",
-                "level": "Level 1 (Unsupported Assertions)",
-                "text": "<p>Richard quarrelled badly with Philip II so Philip went home after Acre. Also Saladin poisoned wells and Templars said crusaders could not hold Jerusalem. So logistics mattered even more than Philip II.</p>",
-                "verdict": "Level 1 (4/16) — Recognises both sides in simple everyday terms, needing specific Option B2 evidence and structured analytical criteria."
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>I partly agree because Richard I quarrelled badly with King Philip II over Berengaria and Cyprus, so Philip sailed back to France after taking Acre in 1191 and left Richard with fewer soldiers.</p><p>However, I disagree overall because Saladin poisoned wells and burned pastures around Jerusalem, and the winter weather ruined food supplies. Also, Richard heard Prince John was plotting against him at home, so he had to retreat from Beit Nuba.</p>",
+                "verdict": "Level 1–2 (4/16) — Simple judgement covering both sides; expand with specific Option B2 evidence and clear evaluation criteria."
               },
               "tier_8m": {
-                "title": "8/16 Stimulus-Bound Balance",
-                "score": "8 / 16 Marks",
-                "level": "Level 2 (2024+ Mid-Band)",
-                "text": "<p>The quarrel with Philip II definitely weakened the crusade because Philip left Outremer after Acre in July 1191 and French knights under Burgundy later split Christian unity. However, Saladin’s poisoned wells, severe winter rain, vulnerable inland supply lines from Jaffa, and urgent news of John and Philip threatening Normandy proved even more decisive at Beit Nuba.</p>",
-                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
+                "title": "10/16 Solid Balance (Level 3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Good Detail, Incomplete Criteria & Separation)",
+                "text": "<p>There is good evidence to agree that the quarrel with Philip II hurt the Third Crusade. Richard broke a twenty-year engagement to Philip’s sister Alice by marrying Berengaria of Navarre in Sicily, conquered Christian Cyprus alone in May 1191, boasted twice as many troops, and backed rival claimant Guy of Lusignan for Jerusalem. After Acre surrendered on 12 July 1191, sick and humiliated Philip sailed back to France, robbing Richard of vital troops and leaving surviving French lords bitter.</p><p>On the other hand, logistics and Saladin’s defensive strategy proved even harder to overcome. Twice at Beit Nuba in January and June 1192, Richard marched within twelve miles of Jerusalem only to find freezing winter rain rotting biscuits and rusting armour. Saladin had poisoned rural wells, burned pastures, and strengthened Jerusalem’s walls, leaving Richard’s army exposed thirty-five miles from its coastal supply ships. Furthermore, Knights Templar and Hospitaller advisers warned that homesick European crusaders would sail home by winter, leaving too few defenders against Saladin’s unbroken army while Prince John plotted in Normandy.</p><p>Overall, while Philip’s departure weakened Christian unity, harsh water shortages and Saladin’s clever defensive tactics mattered more in stopping Richard from capturing Jerusalem.</p>",
+                "verdict": "Level 3 (10/16) — Strong specific facts across both sides; separate the 3rd strategic aspect cleanly and sustain explicit criteria from intro to conclusion for Level 4."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Sustained Evaluative Judgement)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>There is real weight in arguing that the quarrel with Philip II severely undermined Richard’s crusade. Poisoned by Richard’s rejection of Alice, rivalry in Sicily, and arguments over Cyprus and Jerusalem’s throne, Philip II sailed back to France in July 1191 right after Acre surrendered. That split robbed Richard of key French manpower, left surviving French lords under the Duke of Burgundy resentful and uncooperative, and forced Richard constantly to glance back anxiously towards Normandy.</p><p>However, far deeper geographical and strategic realities explain why Richard failed to recapture Jerusalem despite beating Saladin at Acre and Arsuf. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of the city yet confronted devastating logistical barriers: freezing storms rotted food, Saladin poisoned rural wells and fortified Jerusalem’s citadel, and an inland siege risked stranding troops thirty-five miles from coastal fleet supplies.</p><p>Finally, experienced Knights Templar and Hospitaller advisers warned Richard that even storming Jerusalem would fail strategically. Once homesick European crusaders fulfilled their vows and sailed home by winter, the handful remaining could never hold an isolated inland fortress against Saladin’s intact field army—while urgent news of John and Philip plotting at home forced Richard to settle for the pragmatic 1192 Treaty of Jaffa. Overall, therefore, while Philip’s desertion hurt Christian numbers and endangered Normandy, brutal Syrian geography, water shortages, and Saladin’s unbroken defence were even more decisive than the French quarrel.</p>",
-                "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+                "text": "<p>I largely disagree with the statement. While the quarrel with King Philip II damaged Christian unity, it was not the main reason Richard failed to recapture Jerusalem. Judging by practical military feasibility—whether an army could actually reach, besiege, and hold an inland city—harsher geographical logistics, Saladin’s scorched-earth defence, and the strategic impossibility of keeping Jerusalem proved far more decisive.</p><p>First, the quarrel with Philip II certainly weakened Richard’s campaign. Bitter tensions grew after Richard rejected Philip’s sister Alice to marry Berengaria of Navarre, conquered Cyprus alone in May 1191, boasted twice Philip’s numbers, and backed Guy of Lusignan for Jerusalem’s throne. After Acre fell on 12 July 1191, Philip sailed home, draining manpower and creating ongoing anxiety over French attacks on Normandy. Therefore, the French quarrel hindered Richard’s campaign, though it did not make victory impossible, as Richard still crushed Saladin at Arsuf in September 1191.</p><p>However, brutal logistics, water shortages, and Saladin’s scorched-earth strategy stopped Richard outside Jerusalem itself. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of Jerusalem, yet freezing storms rotted biscuits and rusted armour. Saladin had poisoned wells, burned pastures, and fortified Jerusalem’s walls while leaving English supply lines dangerously stretched from coastal Jaffa. Consequently, harsh Syrian geography and Saladin’s tactics made a summer siege practically unworkable.</p><p>Finally, long-term strategic warnings and threats back in Normandy settled the retreat. Experienced Templars and Hospitallers warned Richard bluntly that even if he stormed Jerusalem, homesick European crusaders would sail home by winter, leaving far too few defenders against Saladin’s unbroken army. Urgent news that Prince John and Philip II threatened Normandy forced Richard to sign the pragmatic three-year Treaty of Jaffa in September 1192. As a result, strategic survival outweighed any desire to risk everything on a hopeless siege.</p><p>In conclusion, measured by military feasibility, Philip II’s quarrel was only a secondary political handicap. Saladin’s scorched-earth water blockade, severe winter supply problems, and the impossibility of holding Jerusalem once crusaders sailed home were far more decisive reasons why Richard failed to recapture the city.</p>",
+                "verdict": "Level 4 (16/16) — Sustained thesis criteria from intro to conclusion across 3 cleanly separated PEEL aspects and balanced evaluation."
               }
             }
           }
@@ -9227,11 +9234,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of raising Richard I’s ransom was imposing heavy emergency taxes across England.</p><p>A second feature was stripping valuable treasure and wool from English churches and monasteries.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add exact tax rates, church plate, or wool donations to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -9239,7 +9246,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was an unprecedented 25% (one-quarter) tax charged across every layman’s goods and annual revenue, paired with 20-shilling scutage on every knight’s fee and heavy town tallages.</p><p>A second feature was sacrificing Church treasure: bishops and abbots melted down sacred gold and silver altar plate while Cistercian monasteries gave an entire year’s sheep wool harvest for European sale.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -9261,7 +9268,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, Richard I walked into captivity because bitter crusading rivalries made any normal route home dangerous. Knowing Philip II awaited him across French ports after their 1191 quarrel, Richard sailed up the Adriatic, suffered shipwreck near Aquileia, and disguised himself as a merchant—only to be betrayed by lavish gold spending at Erdberg near Vienna, where insulted Duke Leopold V seized him on 21 December 1192 to avenge Acre’s banner.</p><p>Second, the scale of Emperor Henry VI’s 1193 ransom terms turned capture into a national financial crisis. Demanding 150,000 silver marks (£100,000)—double England’s normal annual Crown revenue—while Philip II and Prince John offered counter-bribes forced Eleanor of Aquitaine and Chief Justiciar Hubert Walter to extract maximum silver urgently.</p><p>Finally, England’s society bore a punishing nationwide burden across 1193–94. Every free subject owed one-quarter of goods and income alongside 20-shilling scutages, cathedrals melted sacred altar chalices, Cistercian houses gave an entire year’s wool harvest, and Jewish communities faced harsh tallages—draining England’s silver reserves just before ten years of costly French wars.</p>",
+            "model": "<p>First, King Richard I was captured in 1192 because bitter crusade quarrels made his return voyage dangerously exposed. Fearing ambush by vengeful King Philip II and southern lords at Marseille after sailing from Acre in October 1192, Richard risked the storm-lashed Adriatic Sea, suffered shipwreck near Aquileia, and crept north disguised as a plain pilgrim-merchant. When his servant spent eastern gold coins and flaunted royal-stitched gloves at an inn in Erdberg outside Vienna, Duke Leopold V seized him on 21 December 1192 to avenge his trampled Acre banner. Therefore, hostile rivalries forced Richard onto an exposed route that caused his capture in 1192.</p><p>Second, releasing Richard placed a severe burden on England because Emperor Henry VI named an astronomical ransom price. Purchased from Leopold in February 1193 and held at Trifels Castle, Henry demanded 150,000 silver marks—roughly £100,000, or more than double the Crown’s entire annual income—alongside two hundred English noble hostages, while Philip II and Prince John offered rival bribes to delay his release. Consequently, Henry’s massive demand and rival bribes placed an extraordinary financial burden on England.</p><p>Finally, releasing him placed a severe burden on England because collecting the silver drained every social rank across 1193–94. Queen Eleanor and Chief Justiciar Hubert Walter organised four relentless tax waves: a staggering 25% levy on free men’s rents and goods, 20-shilling scutage, plough-land carucage, melted cathedral crosses and chalices, entire Cistercian wool clips like Rievaulx’s, and 5,000 marks from Jewish communities. As a result, nationwide extraction across every class made releasing Richard a severe burden on England.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -9294,27 +9301,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>Richard was captured because he had insulted Duke Leopold at Acre and his servant spent gold coins near Vienna. Freeing him cost 150,000 marks, so England had to pay a quarter tax and melt church silver.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>Richard I was captured in 1192 because he travelled through Austria in disguise after a shipwreck to avoid Philip II, and his servant spent gold coins near Vienna so Duke Leopold caught him.</p><p>Releasing him cost 150,000 silver marks, which was a huge sum, so England had to pay a quarter tax and melt church chalices to buy his freedom.</p>",
+                "verdict": "Level 1–2 (4/12) — Accurate basic narrative; develop causal links explaining both capture and the severe national burden."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, Richard risked an overland disguise after shipwreck because hostile King Philip II waited to ambush him in France—leading insulted Duke Leopold V to seize him near Vienna in December 1192. Second, Emperor Henry VI demanded an enormous 150,000-mark ransom plus hostages and homage. Finally, Hubert Walter and Eleanor strained England via 25% taxes, scutage, melted church plate, and Cistercian wool.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, dangers on Richard’s return voyage forced him straight into enemy territory. Sailing from Acre in October 1192, he feared landing at Marseille where King Philip II waited to ambush him. Heading up the Adriatic instead, Richard suffered shipwreck near Aquileia and disguised himself as a plain pilgrim-merchant. At Erdberg near Vienna in December 1192, his servant spent eastern gold coins and flaunted royal-stitched gloves, alerting Duke Leopold V, who still hated Richard for tearing down his Acre banner.</p><p>Second, Emperor Henry VI turned captivity into an enormous financial crisis by demanding 150,000 silver marks in spring 1193. Worth roughly £100,000—more than double normal annual Crown revenue—plus two hundred noble hostages and imperial homage, the sum soared because Philip II and Prince John offered counter-bribes to keep Richard locked up.</p><p>Finally, raising this treasure strained every part of English society across 1193–94. Queen Eleanor and Hubert Walter collected four tax waves, charging free men a quarter of their income and goods, taking 20-shilling scutages, melting cathedral crosses and chalices, and seizing Cistercian wool clips such as Rievaulx’s.</p>",
+                "verdict": "Level 3 (8/12) — Strong factual detail across three factors; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, Richard I walked into captivity because bitter crusading rivalries made any normal route home dangerous. Knowing Philip II awaited him across French ports after their 1191 quarrel, Richard sailed up the Adriatic, suffered shipwreck near Aquileia, and disguised himself as a merchant—only to be betrayed by lavish gold spending at Erdberg near Vienna, where insulted Duke Leopold V seized him on 21 December 1192 to avenge Acre’s banner.</p><p>Second, the scale of Emperor Henry VI’s 1193 ransom terms turned capture into a national financial crisis. Demanding 150,000 silver marks (£100,000)—double England’s normal annual Crown revenue—while Philip II and Prince John offered counter-bribes forced Eleanor of Aquitaine and Chief Justiciar Hubert Walter to extract maximum silver urgently.</p><p>Finally, England’s society bore a punishing nationwide burden across 1193–94. Every free subject owed one-quarter of goods and income alongside 20-shilling scutages, cathedrals melted sacred altar chalices, Cistercian houses gave an entire year’s wool harvest, and Jewish communities faced harsh tallages—draining England’s silver reserves just before ten years of costly French wars.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, King Richard I was captured in 1192 because bitter crusade quarrels made his return voyage dangerously exposed. Fearing ambush by vengeful King Philip II and southern lords at Marseille after sailing from Acre in October 1192, Richard risked the storm-lashed Adriatic Sea, suffered shipwreck near Aquileia, and crept north disguised as a plain pilgrim-merchant. When his servant spent eastern gold coins and flaunted royal-stitched gloves at an inn in Erdberg outside Vienna, Duke Leopold V seized him on 21 December 1192 to avenge his trampled Acre banner. Therefore, hostile rivalries forced Richard onto an exposed route that caused his capture in 1192.</p><p>Second, releasing Richard placed a severe burden on England because Emperor Henry VI named an astronomical ransom price. Purchased from Leopold in February 1193 and held at Trifels Castle, Henry demanded 150,000 silver marks—roughly £100,000, or more than double the Crown’s entire annual income—alongside two hundred English noble hostages, while Philip II and Prince John offered rival bribes to delay his release. Consequently, Henry’s massive demand and rival bribes placed an extraordinary financial burden on England.</p><p>Finally, releasing him placed a severe burden on England because collecting the silver drained every social rank across 1193–94. Queen Eleanor and Chief Justiciar Hubert Walter organised four relentless tax waves: a staggering 25% levy on free men’s rents and goods, 20-shilling scutage, plough-land carucage, melted cathedral crosses and chalices, entire Cistercian wool clips like Rievaulx’s, and 5,000 marks from Jewish communities. As a result, nationwide extraction across every class made releasing Richard a severe burden on England.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with unmistakable PEEL bookend links."
               }
             }
           }
@@ -10514,11 +10521,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of Chateau Gaillard was its advanced concentric stone design built high above the River Seine.</p><p>A second feature was its river blockade defending the route toward Normandy’s capital, Rouen.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add cost, scalloped towers, or river chains/stakes to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -10526,7 +10533,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was its pioneering concentric stone design overlooking the Seine at Les Andelys. Built for roughly £12,000 in two years, curved scalloped towers deflected catapult missiles while eliminating blind spots for miners.</p><p>A second feature was its strategic blockade protecting Rouen. Overhanging stone machicolations rained stones downward while river stakes and chains stopped French warships forty miles outside Paris.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -10548,7 +10555,7 @@ export default {
             ],
             "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
             "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
-            "model": "<p>There is strong evidence that King John’s own errors crippled Normandy’s defence between 1202 and 1204. Despite possessing England’s strong financial machine and inheriting Richard’s £12,000 shield fortress at Chateau Gaillard, John alienated French vassals by snatching Isabella of Angoulême and refusing Philip II’s feudal summons. Worse, his autumn 1203 night relief operation on the Seine failed through tangled coordination, and his stunning retreat across the Channel in December 1203 convinced loyal Norman garrisons that no royal army was coming to save them.</p><p>However, John’s mistakes interacted directly with the surging strength and cunning of King Philip II Augustus. Having spent twenty years modernising French royal revenues around Paris, Philip now fielded massive siege engines, skilful miners, and paid mercenaries able to starve Chateau Gaillard across six brutal winter months and crack its outer defences through a chapel latrine chute in March 1204—before winning over towns like Rouen through generous merchant charters.</p><p>Finally, political mistrust triggered by the April 1203 murder of Prince Arthur fatally eroded Normandy from within. Norman and Breton barons preferred swearing homage to steady Philip II rather than risking battle for a king suspected of stabbing his sixteen-year-old nephew. Overall, therefore, while Philip’s growing wealth and siegecraft posed a formidable challenge that even Richard would have struggled to outspend, John’s political blunders—slaying Arthur and retreating home—delivered Normandy straight into French hands.</p>",
+            "model": "<p>I partly agree with the statement. King John’s military mistakes—especially abandoning Chateau Gaillard—deeply damaged Normandy’s defence, yet they were not the sole main cause. Judging by what broke Norman resistance most fatally—military leadership, French Capetian strength, or political loyalty—John’s political blunders and Philip II’s superior resources worked together with his military failures to bring down Normandy in 1204.</p><p>First, John’s own military mistakes crippled the defence of Richard’s £12,000 fortress, Chateau Gaillard. Despite Constable Roger de Lacy holding out bravely from September 1203, John’s night relief mission of knights and seventy boats mistimed the Seine tide, stranding William Marshal and losing his ships. Worse, John sailed home to England in December 1203, promising relief that never came and leaving starving garrisons hopeless until French climbers breached a chapel latrine chute on 6 March 1204. Therefore, John’s military failures directly doomed the fortress protecting Rouen.</p><p>However, the long-term strengths of King Philip II of France posed a threat even skilled commanders struggled to beat. Having built strong Capetian finances around Paris, Philip funded professional mercenaries, heavy catapults, and skilled miners able to burn river barriers and fill Chateau Gaillard’s moat during a six-month winter siege. Once the castle fell, Philip offered generous trade terms so Falaise, Caen, and Rouen opened their gates by June 1204. Consequently, French wealth and siegecraft were equally vital in conquering Normandy.</p><p>Finally, John’s own political mistakes shattered Norman loyalty before Philip’s final assault. After paying 20,000 marks relief under the 1200 Treaty of Le Goulet, John rashly married Isabella of Angoulême, giving Philip a legal pretext to confiscate Angevin lands. Most fatally, the April 1203 murder of his teenage nephew Prince Arthur at Rouen disgusted Breton and Norman barons, pushing them to swear homage to Philip instead. As a result, political alienation hollowed out Normandy from within.</p><p>In conclusion, measured across military action, resources, and loyalty, John’s military failure at Chateau Gaillard was only half the story. Philip II’s growing wealth and siege mastery created overwhelming pressure, while John’s political blunders—especially murdering Arthur and retreating to England—caused Normandy’s total collapse in 1204.</p>",
             "scaffolding": {
               "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
@@ -10586,24 +10593,24 @@ export default {
               "tier_4m": {
                 "title": "4/16 Simple Judgement",
                 "score": "4 / 16 Marks",
-                "level": "Level 1 (Unsupported Assertions)",
-                "text": "<p>John made big mistakes like failing to relieve Chateau Gaillard in 1203 and sailing home to England. Also Philip II was rich and cunning, and barons hated John after Arthur died. John’s own faults mattered most.</p>",
-                "verdict": "Level 1 (4/16) — Recognises both sides in simple everyday terms, needing specific Option B2 evidence and structured analytical criteria."
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>I partly agree because King John made serious military mistakes when he failed to rescue Chateau Gaillard in 1203 and sailed back to England, leaving Roger de Lacy’s men to surrender.</p><p>However, King Philip II of France was also very strong and wealthy with better siege machines, and Norman barons stopped supporting John after Prince Arthur was murdered in 1203.</p>",
+                "verdict": "Level 1–2 (4/16) — Simple balanced assertions; expand with specific Option B2 evidence and clear analytical criteria."
               },
               "tier_8m": {
-                "title": "8/16 Stimulus-Bound Balance",
-                "score": "8 / 16 Marks",
-                "level": "Level 2 (2024+ Mid-Band)",
-                "text": "<p>John’s military and political mistakes definitely mattered greatly: his late-1203 night rescue at Les Andelys collapsed in missed timing, and sailing back to England in December 1203 abandoned Roger de Lacy and disgusted Norman towns. However, Philip II’s growing Capetian treasury, engineering skill, diplomatic bribes at Rouen, and baronial outrage over Prince Arthur’s 1203 murder also forced Normandy’s fall.</p>",
-                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
+                "title": "10/16 Solid Balance (Level 3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Good Detail, Incomplete Criteria & Separation)",
+                "text": "<p>There is strong support for agreeing that King John’s military mistakes cost him Normandy in 1204. Although Richard I had spent £12,000 building Chateau Gaillard between 1196 and 1198 to block the Seine, John’s autumn 1203 night relief plan misfired badly when the tide delayed his boats, stranding William Marshal while Philip II destroyed seventy vessels. Worse still, John sailed back to England in December 1203, abandoning brave constable Roger de Lacy across a freezing winter siege until French climbers slipped through a chapel latrine chute on 6 March 1204.</p><p>However, King Philip II’s growing French strengths were equally vital. Philip had spent twenty years expanding Capetian finances around Paris, deployed powerful siege engines, miners, and paid mercenaries, and offered generous trade terms to persuade Norman towns like Falaise, Caen, and Rouen to surrender by June 1204. In addition, John’s rash marriage to Isabella of Angoulême gave Philip a legal excuse after the 1200 Treaty of Le Goulet, while the April 1203 murder of Prince Arthur caused Norman barons to desert John.</p><p>Overall, John’s military blunders and Philip’s skill both caused Normandy’s loss, though John’s retreat to England in December 1203 made local resistance collapse rapidly.</p>",
+                "verdict": "Level 3 (10/16) — Strong knowledge across both sides; separate the political/Arthur factor cleanly and sustain criteria from intro to conclusion for Level 4."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Sustained Evaluative Judgement)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>There is strong evidence that King John’s own errors crippled Normandy’s defence between 1202 and 1204. Despite possessing England’s strong financial machine and inheriting Richard’s £12,000 shield fortress at Chateau Gaillard, John alienated French vassals by snatching Isabella of Angoulême and refusing Philip II’s feudal summons. Worse, his autumn 1203 night relief operation on the Seine failed through tangled coordination, and his stunning retreat across the Channel in December 1203 convinced loyal Norman garrisons that no royal army was coming to save them.</p><p>However, John’s mistakes interacted directly with the surging strength and cunning of King Philip II Augustus. Having spent twenty years modernising French royal revenues around Paris, Philip now fielded massive siege engines, skilful miners, and paid mercenaries able to starve Chateau Gaillard across six brutal winter months and crack its outer defences through a chapel latrine chute in March 1204—before winning over towns like Rouen through generous merchant charters.</p><p>Finally, political mistrust triggered by the April 1203 murder of Prince Arthur fatally eroded Normandy from within. Norman and Breton barons preferred swearing homage to steady Philip II rather than risking battle for a king suspected of stabbing his sixteen-year-old nephew. Overall, therefore, while Philip’s growing wealth and siegecraft posed a formidable challenge that even Richard would have struggled to outspend, John’s political blunders—slaying Arthur and retreating home—delivered Normandy straight into French hands.</p>",
-                "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+                "text": "<p>I partly agree with the statement. King John’s military mistakes—especially abandoning Chateau Gaillard—deeply damaged Normandy’s defence, yet they were not the sole main cause. Judging by what broke Norman resistance most fatally—military leadership, French Capetian strength, or political loyalty—John’s political blunders and Philip II’s superior resources worked together with his military failures to bring down Normandy in 1204.</p><p>First, John’s own military mistakes crippled the defence of Richard’s £12,000 fortress, Chateau Gaillard. Despite Constable Roger de Lacy holding out bravely from September 1203, John’s night relief mission of knights and seventy boats mistimed the Seine tide, stranding William Marshal and losing his ships. Worse, John sailed home to England in December 1203, promising relief that never came and leaving starving garrisons hopeless until French climbers breached a chapel latrine chute on 6 March 1204. Therefore, John’s military failures directly doomed the fortress protecting Rouen.</p><p>However, the long-term strengths of King Philip II of France posed a threat even skilled commanders struggled to beat. Having built strong Capetian finances around Paris, Philip funded professional mercenaries, heavy catapults, and skilled miners able to burn river barriers and fill Chateau Gaillard’s moat during a six-month winter siege. Once the castle fell, Philip offered generous trade terms so Falaise, Caen, and Rouen opened their gates by June 1204. Consequently, French wealth and siegecraft were equally vital in conquering Normandy.</p><p>Finally, John’s own political mistakes shattered Norman loyalty before Philip’s final assault. After paying 20,000 marks relief under the 1200 Treaty of Le Goulet, John rashly married Isabella of Angoulême, giving Philip a legal pretext to confiscate Angevin lands. Most fatally, the April 1203 murder of his teenage nephew Prince Arthur at Rouen disgusted Breton and Norman barons, pushing them to swear homage to Philip instead. As a result, political alienation hollowed out Normandy from within.</p><p>In conclusion, measured across military action, resources, and loyalty, John’s military failure at Chateau Gaillard was only half the story. Philip II’s growing wealth and siege mastery created overwhelming pressure, while John’s political blunders—especially murdering Arthur and retreating to England—caused Normandy’s total collapse in 1204.</p>",
+                "verdict": "Level 4 (16/16) — Sustained thesis criteria from intro to conclusion across 3 cleanly separated PEEL aspects and balanced evaluation."
               }
             }
           },
@@ -10616,7 +10623,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
             "workbook_source": "capstone",
             "question": "Describe two features of how England raised Richard I’s ransom in 1193–94. [4 marks]",
-            "model": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside confiscating a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee to build the 100,000-mark down payment sent to Germany in February 1194.</p>",
+            "model": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside taking a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee toward the 150,000-mark ransom sent to Germany in 1194.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -10632,16 +10639,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
-                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+                "text": "<p>One feature of raising Richard I’s ransom was collecting emergency taxes on lay incomes and monastic wool.</p><p>A second feature was melting down Church treasure and charging feudal scutage on knights.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add exact percentages, orders, or sums to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside confiscating a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee to build the 100,000-mark down payment sent to Germany in February 1194.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+                "text": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside taking a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee toward the 150,000-mark ransom sent to Germany in 1194.</p>",
+                "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
             }
           },
@@ -10654,7 +10661,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
             "workbook_source": "capstone",
             "question": "Describe two features of how Chateau Gaillard was defended during the siege of 1203–04. [4 marks]",
-            "model": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a sheer drop to the River Seine, angled fluted inner walls that deflected missiles, and stone machicolations.</p><p>A second feature was de Lacy’s ruthless endurance across an eight-month French river blockade: turning out 400 non-combatant civilians into the freezing ditches to preserve rations until sappers breached the weakened outworks in March 1204.</p>",
+            "model": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a three-hundred-foot drop to the River Seine, curved scalloped towers deflecting stones, and overhanging stone galleries.</p><p>A second feature was de Lacy’s ruthless endurance across a six-month winter French blockade: expelling starving non-combatants to save rations until climbers breached a chapel latrine chute in March 1204.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -10670,16 +10677,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
-                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+                "text": "<p>One feature of Chateau Gaillard’s defence was its concentric stone walls built atop a steep Seine cliff.</p><p>A second feature was Roger de Lacy’s determined garrison holding out through a harsh winter siege.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add specific defensive structures or siege events to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a sheer drop to the River Seine, angled fluted inner walls that deflected missiles, and stone machicolations.</p><p>A second feature was de Lacy’s ruthless endurance across an eight-month French river blockade: turning out 400 non-combatant civilians into the freezing ditches to preserve rations until sappers breached the weakened outworks in March 1204.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+                "text": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a three-hundred-foot drop to the River Seine, curved scalloped towers deflecting stones, and overhanging stone galleries.</p><p>A second feature was de Lacy’s ruthless endurance across a six-month winter French blockade: expelling starving non-combatants to save rations until climbers breached a chapel latrine chute in March 1204.</p>",
+                "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
             }
           },
@@ -10692,7 +10699,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
             "workbook_source": "capstone",
             "question": "Describe two features of the English crusading army that fought in the Third Crusade, 1189–92. [4 marks]",
-            "model": "<p>One feature was its broad social and multi-regional composition: heavy Anglo-Norman knights marched alongside English infantrymen, fierce Welsh longbowmen, expert siege miners, and crossbowmen financed by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.</p>",
+            "model": "<p>One feature was its broad social composition: household knights marched alongside thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses financed partly by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: over a hundred supply ships carried salted pork, water, and padded armour while Knights Templar guarded the army’s operations.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -10708,16 +10715,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
-                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+                "text": "<p>One feature of the English crusading army was its broad mix of knights, foot soldiers, and specialists.</p><p>A second feature was strict royal discipline supported by an English supply fleet along the coast.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add specific troop types, taxes, or fleet support to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was its broad social and multi-regional composition: heavy Anglo-Norman knights marched alongside English infantrymen, fierce Welsh longbowmen, expert siege miners, and crossbowmen financed by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+                "text": "<p>One feature was its broad social composition: household knights marched alongside thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses financed partly by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: over a hundred supply ships carried salted pork, water, and padded armour while Knights Templar guarded the army’s operations.</p>",
+                "verdict": "AO1 (4/4) — Two distinct, factually supported features."
               }
             }
           },
@@ -10734,7 +10741,7 @@ export default {
               "Saladin’s scorched-earth tactics and leadership",
               "divisions among the crusader leaders and fear of losing Jerusalem after departure"
             ],
-            "model": "<p>First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.</p><p>Second, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.</p><p>Finally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.</p>",
+            "model": "<p>First, King Richard I failed to recapture Jerusalem during the Third Crusade because of Saladin’s scorched-earth tactics and strong defensive leadership. Twice—at Beit Nuba in January and June 1192—Richard marched within twelve miles of Jerusalem’s golden domes, yet Saladin had deliberately poisoned rural wells, burned pastures, and fortified the city’s walls. Meanwhile, freezing winter rain rotted English biscuits and rusted armour along long supply lines stretched thirty-five miles inland from coastal supply ships at Jaffa. Therefore, Saladin’s water blockade and harsh inland logistics caused Richard to fail to recapture Jerusalem.</p><p>Second, Richard failed to recapture Jerusalem because bitter divisions among the crusading leaders drained Christian manpower and unity. Furious over Richard’s twenty-year engagement break with Alice to marry Berengaria, his solo conquest of Cyprus, backing Guy of Lusignan, and tearing down Duke Leopold’s banner at Acre, King Philip II sailed home to France in July 1191 alongside departing Austrians, leaving surviving French knights under the Duke of Burgundy resentful and uncooperative. Consequently, fractured Christian leadership weakened the army and contributed to Richard’s failure to recapture Jerusalem.</p><p>Finally, Richard failed to recapture Jerusalem because of long-term strategic reality and urgent political danger back home. Experienced Knights Templar and Hospitaller advisers warned bluntly that once homesick pilgrim knights sailed back to Europe by winter, too few defenders would remain against Saladin’s intact field army, while alarming news that Prince John and Philip II threatened Normandy forced Richard to sign the three-year Treaty of Jaffa in September 1192. As a result, strategic survival forced Richard to retreat and fail to recapture Jerusalem.</p>",
             "scaffolding": {
               "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
               "button_label": "Sentence Starters",
@@ -10747,20 +10754,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_6m": {
-                "title": "6/12 Level 2 Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound)",
-                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
-                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>Richard I failed to recapture Jerusalem because Saladin poisoned the wells and burned pastures around the city, making it very hard for English troops to survive there.</p><p>Crusader leaders also argued fiercely, so King Philip II went home after Acre. In addition, the Templars warned Richard that soldiers would soon leave for Europe and could not hold Jerusalem.</p>",
+                "verdict": "Level 1–2 (4/12) — Accurate simple points; add specific names and dates and explain why these stopped the capture of Jerusalem."
+              },
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, Sultan Saladin’s scorched-earth tactics and steady leadership created deadly supply barriers. Twice in January and June 1192, Richard led his English and French troops to Beit Nuba, within twelve miles of Jerusalem’s walls, only to confront poisoned wells, burned pastures, and stronger city fortifications. Freezing winter rain also rotted biscuits and rusted armour, leaving English soldiers exposed far inland from their coastal supply ships and food stores at Jaffa.</p><p>Second, bitter divisions among crusading leaders weakened Christian manpower and unity. Having quarrelled openly with Richard over his broken engagement to Alice, his solo conquest of Cyprus, and rival claims to Jerusalem’s throne, King Philip II sailed back to France in July 1191 straight after Acre surrendered, while insulted Duke Leopold of Austria also departed, leaving remaining French knights under the Duke of Burgundy resentful of Richard.</p><p>Finally, Knights Templar and Hospitaller advisers warned Richard bluntly that even capturing Jerusalem would fail once homesick European crusaders sailed home, leaving too few defenders against Saladin’s unbroken field army while Prince John and Philip II threatened Normandy back home.</p>",
+                "verdict": "Level 3 (8/12) — Strong factual detail across three causes; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
-                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.</p><p>Second, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.</p><p>Finally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.</p>",
-                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+                "text": "<p>First, King Richard I failed to recapture Jerusalem during the Third Crusade because of Saladin’s scorched-earth tactics and strong defensive leadership. Twice—at Beit Nuba in January and June 1192—Richard marched within twelve miles of Jerusalem’s golden domes, yet Saladin had deliberately poisoned rural wells, burned pastures, and fortified the city’s walls. Meanwhile, freezing winter rain rotted English biscuits and rusted armour along long supply lines stretched thirty-five miles inland from coastal supply ships at Jaffa. Therefore, Saladin’s water blockade and harsh inland logistics caused Richard to fail to recapture Jerusalem.</p><p>Second, Richard failed to recapture Jerusalem because bitter divisions among the crusading leaders drained Christian manpower and unity. Furious over Richard’s twenty-year engagement break with Alice to marry Berengaria, his solo conquest of Cyprus, backing Guy of Lusignan, and tearing down Duke Leopold’s banner at Acre, King Philip II sailed home to France in July 1191 alongside departing Austrians, leaving surviving French knights under the Duke of Burgundy resentful and uncooperative. Consequently, fractured Christian leadership weakened the army and contributed to Richard’s failure to recapture Jerusalem.</p><p>Finally, Richard failed to recapture Jerusalem because of long-term strategic reality and urgent political danger back home. Experienced Knights Templar and Hospitaller advisers warned bluntly that once homesick pilgrim knights sailed back to Europe by winter, too few defenders would remain against Saladin’s intact field army, while alarming news that Prince John and Philip II threatened Normandy forced Richard to sign the three-year Treaty of Jaffa in September 1192. As a result, strategic survival forced Richard to retreat and fail to recapture Jerusalem.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
             }
           }
@@ -11951,11 +11965,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of the Papal Interdict was the suspension of regular public church services across parishes.</p><p>A second feature was strict restrictions placed on Christian burials and essential sacraments.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named services, bells, or burial rules to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -11963,7 +11977,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was the suspension of regular public worship across parishes. Church bells stayed silent, altar Mass stopped, and priests could no longer perform normal public weddings.</p><p>A second feature was the restriction of burials and sacraments. Only dying confession and emergency infant baptism remained permitted, while ordinary corpses were buried silently outside consecrated churchyards.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -11985,7 +11999,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, the immediate threat of a French invasion backed by Rome forced King John to act decisively. By spring 1213, Pope Innocent III had exhausted patience after five years of Interdict and threatened John with deposition, encouraging King Philip II of France to assemble a massive fleet and army at Boulogne. Reconciling through Pandulf immediately deprived Philip of papal authority to attack.</p><p>Second, growing domestic rebellion proved John could no longer rely on united English loyalty. Following the summer 1212 assassination plot led by Robert FitzWalter and Eustace de Vesci during a Welsh campaign, John feared his own English barons might desert him if a French crusading army landed on Kent shores.</p><p>Finally, diplomatic calculation turned surrender into an unexpected shield. By offering England and Ireland as papal fiefs for 1,000 marks yearly and welcoming Stephen Langton, John transformed his most dangerous enemy—Innocent III—into a feudal protector sworn to oppose rebels and French invaders alike.</p>",
+            "model": "<p>First, King John reconciled with Pope Innocent III in May 1213 because of the immediate threat of a papal-backed French invasion by Philip II. After five years of the 1208–13 Interdict and John’s November 1209 excommunication, Innocent III lost patience in early 1213, threatening to depose John and blessing Philip II to assemble a massive invasion fleet and army across the Channel. Reaching urgent terms with papal envoy Pandulf immediately stripped Philip of Rome’s religious authority to attack. Therefore, halting a French crusade forced John to reconcile with Innocent III in May 1213.</p><p>Second, John reconciled with Innocent III because the 1212 baronial assassination plot showed he could not rely on domestic loyalty. Warned at Nottingham in August 1212 that Robert FitzWalter and Eustace de Vesci planned to kill him or betray him during his Welsh campaign, John feared rebel English barons would desert him or welcome a French army onto English shores unless peace was made with Rome. Consequently, internal baronial treason pushed John to reconcile with Pope Innocent III in May 1213.</p><p>Finally, John reconciled with Innocent III because clever diplomacy at Temple Ewell near Dover turned submission into a political shield. By accepting Stephen Langton as Archbishop, promising full Church repayment, and offering England and Ireland as papal fiefs for 1,000 marks yearly on 15 May 1213, John won a powerful feudal overlord who halted Philip II at Boulogne while English ships smashed grounded French vessels at Damme. As a result, gaining papal protection explains why John reconciled with Innocent III in May 1213.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -12018,27 +12032,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>John made peace because Philip II had ships ready to invade England with the Pope’s blessing. Also John’s own barons hated him and plotted to kill him in 1212.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>King John reconciled with Pope Innocent III in May 1213 because the Pope threatened to depose him and gave King Philip II permission to invade England with a huge fleet.</p><p>John was also scared after discovering the 1212 assassination plot by his barons, and making England a papal fief turned the Pope into his protector.</p>",
+                "verdict": "Level 1–2 (4/12) — Clear simple points; develop each with specific names and dates and explain the causal link."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, Philip II’s invasion fleet threatened to conquer England once Innocent III offered papal backing for deposing John. Second, discovering the 1212 baronial assassination plot convinced John he could not trust English nobles in battle. Third, making England a papal fief won Rome’s protection against both enemies.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, the growing danger of a French invasion backed by Rome alarmed King John after five years of defiance. Although seizing clergy estates during the 1208–13 Interdict had poured roughly £100,000 into John’s treasure chests and allowed him to crush Irish and Welsh rivals in 1210–11, Pope Innocent III finally threatened to depose him in early 1213 and blessed King Philip II to launch a holy invasion across the Channel from Boulogne.</p><p>Second, the 1212 baronial assassination plot proved John could not trust his own English army in battle. In August 1212, secret letters warned John at Nottingham that Robert FitzWalter and Eustace de Vesci planned to murder him or hand him to the Welsh, forcing him to abandon his campaign and hang twenty-eight Welsh hostages.</p><p>Finally, diplomatic calculation at Temple Ewell near Dover on 15 May 1213 let John outmanoeuvre France. By accepting Stephen Langton, promising full repayment of Church money, and surrendering England and Ireland to Rome for 1,000 marks yearly, John made Innocent III his feudal protector, prompting papal envoy Pandulf to halt Philip II’s fleet.</p>",
+                "verdict": "Level 3 (8/12) — Strong factual detail across three causes; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, the immediate threat of a French invasion backed by Rome forced King John to act decisively. By spring 1213, Pope Innocent III had exhausted patience after five years of Interdict and threatened John with deposition, encouraging King Philip II of France to assemble a massive fleet and army at Boulogne. Reconciling through Pandulf immediately deprived Philip of papal authority to attack.</p><p>Second, growing domestic rebellion proved John could no longer rely on united English loyalty. Following the summer 1212 assassination plot led by Robert FitzWalter and Eustace de Vesci during a Welsh campaign, John feared his own English barons might desert him if a French crusading army landed on Kent shores.</p><p>Finally, diplomatic calculation turned surrender into an unexpected shield. By offering England and Ireland as papal fiefs for 1,000 marks yearly and welcoming Stephen Langton, John transformed his most dangerous enemy—Innocent III—into a feudal protector sworn to oppose rebels and French invaders alike.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, King John reconciled with Pope Innocent III in May 1213 because of the immediate threat of a papal-backed French invasion by Philip II. After five years of the 1208–13 Interdict and John’s November 1209 excommunication, Innocent III lost patience in early 1213, threatening to depose John and blessing Philip II to assemble a massive invasion fleet and army across the Channel. Reaching urgent terms with papal envoy Pandulf immediately stripped Philip of Rome’s religious authority to attack. Therefore, halting a French crusade forced John to reconcile with Innocent III in May 1213.</p><p>Second, John reconciled with Innocent III because the 1212 baronial assassination plot showed he could not rely on domestic loyalty. Warned at Nottingham in August 1212 that Robert FitzWalter and Eustace de Vesci planned to kill him or betray him during his Welsh campaign, John feared rebel English barons would desert him or welcome a French army onto English shores unless peace was made with Rome. Consequently, internal baronial treason pushed John to reconcile with Pope Innocent III in May 1213.</p><p>Finally, John reconciled with Innocent III because clever diplomacy at Temple Ewell near Dover turned submission into a political shield. By accepting Stephen Langton as Archbishop, promising full Church repayment, and offering England and Ireland as papal fiefs for 1,000 marks yearly on 15 May 1213, John won a powerful feudal overlord who halted Philip II at Boulogne while English ships smashed grounded French vessels at Damme. As a result, gaining papal protection explains why John reconciled with Innocent III in May 1213.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with unmistakable PEEL bookend links."
               }
             }
           }
@@ -13260,11 +13274,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One feature of King John’s arbitrary power was punishing noble families cruelly without lawful trial by peers.</p><p>A second feature was taking barons’ sons as hostages and favouring foreign captains over English lords.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named victims, dates, or Poitevin favourites to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -13272,7 +13286,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One feature was arbitrary punishment without trial by peers. When William de Braose fell into royal debt, John hunted his family down and starved his wife Maud and son to death inside royal prisons in 1210.</p><p>A second feature was taking noble children as hostages and favouring foreign captains. John forced suspicious lords to hand over sons and appointed Poitevin mercenaries like Gerard d’Athée as powerful local sheriffs.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -13294,7 +13308,7 @@ export default {
             ],
             "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
             "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
-            "model": "<p>There is compelling evidence that King John’s financial impositions poisoned noble relations across England after 1204. Robbed of rich Norman tax revenues, John demanded eleven heavy scutages alongside the record 1207 tax on moveables, while charging punishing inheritance reliefs and marriage fines such as Geoffrey de Mandeville’s 20,000 marks. Keeping earls deliberately trapped inside royal debt alienated loyal families who saw England treated purely as a cash machine.</p><p>However, arbitrary royal power turned financial anger into genuine personal terror. Barons endured heavy taxation far more quietly until John’s suspicious cruelty broke feudal trust: demanding nobles’ sons as hostages, promoting hated Poitevin captains to govern counties, selling court verdicts, and starving Maud de Braose and her son in 1210—abuses that directly triggered the 1212 assassination plot before Bouvines even occurred.</p><p>Finally, the 1214 failure to regain Normandy acted as the decisive spark converting hidden resentment into united rebellion. After pouring £40,000 into allies defeated at Bouvines in July 1214, John lost both fear and prestige; when he immediately demanded another three-mark scutage, barons had both motive and confidence to defy him. Therefore, while financial impositions formed the long-term root cause, John’s arbitrary power and 1214 defeat made civil war unavoidable.</p>",
+            "model": "<p>I partly agree with the statement. King John’s relentless financial impositions built the long-term anger that poisoned relations after 1204, yet they alone did not trigger armed revolt. Judging by what turned private resentment into united rebellion by May 1215—financial exhaustion, personal terror, or sudden military humiliation—John’s arbitrary power and the 1214 defeat at Bouvines were equally essential alongside taxation.</p><p>First, John’s financial impositions created unbearable long-term resentment across the baronage. Once Normandy fell in 1204, English estates had to fund John’s French ambitions alone through eleven scutages in sixteen years and the record 1207 Thirteenth on moveables. Worse still, crushing arbitrary fines—such as 20,000 marks for Geoffrey de Mandeville’s marriage and 7,000 marks from Nicholas de Stuteville—kept leading barons permanently trapped in Crown debt. Therefore, financial impositions severely damaged relations by leaving nobles impoverished and desperate.</p><p>However, John’s arbitrary power turned financial resentment into deep personal terror. Rather than ruling through peer trial, John seized castles without judgement, forced heiresses to marry foreign Poitevin captains, and demanded noble sons as court hostages. Most shockingly, in 1210 he hunted down former favourite William de Braose’s family and starved Maud de Braose and her son inside dungeon cells, directly provoking the August 1212 assassination plot led by Robert FitzWalter and Eustace de Vesci. Consequently, personal cruelty destroyed feudal trust long before 1215.</p><p>Finally, the 1214 failure to regain Normandy acted as the immediate spark uniting opposition. After pouring roughly £40,000 of English silver into a failed Poitou campaign at La Roche-aux-Moines and seeing his northern allies crushed at the Battle of Bouvines on 27 July 1214, John lost both fear and prestige. When he returned in October 1214 demanding a fresh three-mark scutage, northern and East Anglian barons refused, forming the Army of God and marching into London on 17 May 1215. As a result, defeat at Bouvines converted chronic grievances into open civil war.</p><p>In conclusion, measured between underlying causes and immediate triggers, financial impositions laid the deep bedrock of baronial anger. Yet John’s arbitrary cruelty broke feudal trust, and his 1214 defeat at Bouvines shattered royal authority, making the complete collapse of relations by May 1215 unavoidable.</p>",
             "scaffolding": {
               "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
@@ -13332,24 +13346,24 @@ export default {
               "tier_4m": {
                 "title": "4/16 Simple Judgement",
                 "score": "4 / 16 Marks",
-                "level": "Level 1 (Unsupported Assertions)",
-                "text": "<p>John charged massive taxes like eleven scutages and huge fines like 20,000 marks. Also he starved the de Braose family and lost at Bouvines in 1214, which made barons rebel.</p>",
-                "verdict": "Level 1 (4/16) — Recognises both sides in simple everyday terms, needing specific Option B2 evidence and structured analytical criteria."
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>I partly agree because King John taxed barons heavily with eleven scutages and huge fines like 20,000 marks, which left many nobles trapped in debt after Normandy was lost in 1204.</p><p>However, John also behaved cruelly by taking noble sons as hostages and starving Maud de Braose in 1210. After losing at Bouvines in 1214, barons finally refused his new scutage and marched on London.</p>",
+                "verdict": "Level 1–2 (4/16) — Simple balanced points; develop with specific facts, separate aspects, and clear evaluation criteria."
               },
               "tier_8m": {
-                "title": "8/16 Stimulus-Bound Balance",
-                "score": "8 / 16 Marks",
-                "level": "Level 2 (2024+ Mid-Band)",
-                "text": "<p>Financial impositions clearly built huge anger over ten years: lost Norman income made John charge eleven scutages, huge reliefs like 20,000 marks for Geoffrey de Mandeville, and harsh debts. Yet John’s arbitrary power—child hostages, foreign sheriffs, and the de Braose murders—sparked hatred and the 1212 plot, while the July 1214 defeat at Bouvines finally triggered open revolt.</p>",
-                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
+                "title": "10/16 Solid Balance (Level 3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Good Detail, Incomplete Criteria & Separation)",
+                "text": "<p>Financial impositions certainly built deep anger between 1204 and 1215. After losing wealthy Norman revenues, John forced England to shoulder the cost of war alone, demanding eleven heavy scutages in sixteen years, levying the £60,000 Thirteenth on moveables in 1207, and trapping nobles in Crown debt through huge fines such as 20,000 marks from Geoffrey de Mandeville to marry an heiress and 7,000 marks from Nicholas de Stuteville.</p><p>Yet John’s arbitrary cruelty and the 1214 Bouvines defeat were also decisive. Barons feared for their families when John seized castles without judgement by peers, forced heiresses to marry foreign Poitevin captains, took noble sons as court hostages, and starved Maud de Braose and her son William inside dungeon cells in 1210—fueling the August 1212 assassination plot. Then, in July 1214, John poured roughly £40,000 into an invasion plan that collapsed when Poitevin allies deserted at La Roche-aux-Moines and Philip II crushed Otto IV at Bouvines. Returning in October 1214 to demand another three-mark scutage pushed FitzWalter’s Army of God to renounce homage in May 1215.</p><p>Overall, taxes caused long-term resentment, while royal cruelty and defeat at Bouvines finally caused relations to collapse completely by May 1215.</p>",
+                "verdict": "Level 3 (10/16) — Solid factual knowledge across both sides; separate arbitrary power and Bouvines cleanly and sustain criteria from intro to conclusion for Level 4."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Sustained Evaluative Judgement)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>There is compelling evidence that King John’s financial impositions poisoned noble relations across England after 1204. Robbed of rich Norman tax revenues, John demanded eleven heavy scutages alongside the record 1207 tax on moveables, while charging punishing inheritance reliefs and marriage fines such as Geoffrey de Mandeville’s 20,000 marks. Keeping earls deliberately trapped inside royal debt alienated loyal families who saw England treated purely as a cash machine.</p><p>However, arbitrary royal power turned financial anger into genuine personal terror. Barons endured heavy taxation far more quietly until John’s suspicious cruelty broke feudal trust: demanding nobles’ sons as hostages, promoting hated Poitevin captains to govern counties, selling court verdicts, and starving Maud de Braose and her son in 1210—abuses that directly triggered the 1212 assassination plot before Bouvines even occurred.</p><p>Finally, the 1214 failure to regain Normandy acted as the decisive spark converting hidden resentment into united rebellion. After pouring £40,000 into allies defeated at Bouvines in July 1214, John lost both fear and prestige; when he immediately demanded another three-mark scutage, barons had both motive and confidence to defy him. Therefore, while financial impositions formed the long-term root cause, John’s arbitrary power and 1214 defeat made civil war unavoidable.</p>",
-                "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+                "text": "<p>I partly agree with the statement. King John’s relentless financial impositions built the long-term anger that poisoned relations after 1204, yet they alone did not trigger armed revolt. Judging by what turned private resentment into united rebellion by May 1215—financial exhaustion, personal terror, or sudden military humiliation—John’s arbitrary power and the 1214 defeat at Bouvines were equally essential alongside taxation.</p><p>First, John’s financial impositions created unbearable long-term resentment across the baronage. Once Normandy fell in 1204, English estates had to fund John’s French ambitions alone through eleven scutages in sixteen years and the record 1207 Thirteenth on moveables. Worse still, crushing arbitrary fines—such as 20,000 marks for Geoffrey de Mandeville’s marriage and 7,000 marks from Nicholas de Stuteville—kept leading barons permanently trapped in Crown debt. Therefore, financial impositions severely damaged relations by leaving nobles impoverished and desperate.</p><p>However, John’s arbitrary power turned financial resentment into deep personal terror. Rather than ruling through peer trial, John seized castles without judgement, forced heiresses to marry foreign Poitevin captains, and demanded noble sons as court hostages. Most shockingly, in 1210 he hunted down former favourite William de Braose’s family and starved Maud de Braose and her son inside dungeon cells, directly provoking the August 1212 assassination plot led by Robert FitzWalter and Eustace de Vesci. Consequently, personal cruelty destroyed feudal trust long before 1215.</p><p>Finally, the 1214 failure to regain Normandy acted as the immediate spark uniting opposition. After pouring roughly £40,000 of English silver into a failed Poitou campaign at La Roche-aux-Moines and seeing his northern allies crushed at the Battle of Bouvines on 27 July 1214, John lost both fear and prestige. When he returned in October 1214 demanding a fresh three-mark scutage, northern and East Anglian barons refused, forming the Army of God and marching into London on 17 May 1215. As a result, defeat at Bouvines converted chronic grievances into open civil war.</p><p>In conclusion, measured between underlying causes and immediate triggers, financial impositions laid the deep bedrock of baronial anger. Yet John’s arbitrary cruelty broke feudal trust, and his 1214 defeat at Bouvines shattered royal authority, making the complete collapse of relations by May 1215 unavoidable.</p>",
+                "verdict": "Level 4 (16/16) — Sustained thesis criteria from intro to conclusion across 3 cleanly separated PEEL aspects and balanced evaluation."
               }
             }
           }
@@ -14540,11 +14554,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One key provision of Magna Carta was limiting the king’s financial demands and inheritance fees.</p><p>A second provision was guaranteeing fair legal process and lawful trial for freemen.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named clauses or exact sums to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -14552,7 +14566,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One provision limited royal financial extortion. Clause 2 capped a baron’s inheritance relief at £100, while Clause 12 banned collecting scutages or aids without the common counsel of the realm.</p><p>A second provision guaranteed fair legal process for freemen. Clauses 39 and 40 stated no freeman could be imprisoned or stripped of land without lawful judgement of peers, and forbade selling justice.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -14574,7 +14588,7 @@ export default {
             ],
             "prompt": "Build three analytical PEEL causation paragraphs directly answering the stem, covering at least THREE distinct aspects of content (0 SPaG on Paper 2).",
             "examiner_tip": "Q2 (12m, 0 SPaG): Link every detail explicitly to causation (\"Consequently...\", \"This meant that...\")—avoid narrative listing. June 2024+ Three-Aspects Rule: fewer than 3 aspects cap answers at 8/12 (Level 3); the old Level 2 stimulus cap was abolished.",
-            "model": "<p>First, King John sealed Magna Carta purely as a temporary survival tactic rather than in good faith. Immediately after leaving Runnymede on 19 June 1215, he despatched urgent agents to Rome begging his papal overlord, Pope Innocent III, to reject the settlement as forced upon him, while hiring Flemish mercenary armies across the Channel.</p><p>Second, the security clause—Clause 61—made genuine cooperation almost impossible. By empowering twenty-five hostile barons led by Robert FitzWalter to distrain royal castles whenever they judged John guilty, Magna Carta legalised civil war and humiliated royal pride, leaving John determined to crush his critics once papal annulment arrived in August.</p><p>Finally, deep mutual distrust meant rebels also refused to lower their guard. Remembering John’s past broken vows, barons kept control of London instead of handing the capital back as agreed and swiftly seized strategic Rochester Castle—convincing John that only decisive military force could settle England’s rule.</p>",
+            "model": "<p>First, Magna Carta failed to prevent the First Barons’ War in 1215 because King John sealed it insincerely and secretly appealed to Pope Innocent III. Cornered and short of cash after losing London on 17 May, John affixed his Great Seal at Runnymede on 15 June solely to buy time and persuade rebels to return the capital. He immediately hired Flemish mercenary armies across the Channel and sent urgent riders to Rome begging his papal overlord to annul the charter, which Innocent III did in late August 1215. Therefore, royal bad faith and papal annulment made Magna Carta fail to prevent war in 1215.</p><p>Second, Magna Carta failed to prevent war because Clause 61 institutionalised conflict and bred deep mutual distrust. While Clauses 2, 12, 39, and 40 addressed real grievances, explosive Clause 61 allowed twenty-five elected barons to seize royal castles if John broke any clause, stripping royal pride and turning every disagreement into lawful rebellion. Because John could never tolerate twenty-five barons ruling over him, distrust hardened on both sides. Consequently, Clause 61 caused Magna Carta to fail to prevent the First Barons’ War.</p><p>Finally, Magna Carta failed to prevent war because rebel barons refused to trust John or surrender military strongholds. Fearing royal revenge, rebels broke the fragile Runnymede truce after barely nine weeks by keeping London and garrisoning strategic Rochester Castle under William d’Albini, triggering John’s siege where burning forty fat bacon pigs collapsed the keep by 30 November. As a result, continuing rebel defiance ensured Magna Carta failed to prevent war in 1215.</p>",
             "scaffolding": {
               "acronym": "3 Aspects • Causal PEEL + Own Knowledge (Cap 8/12 if <3 Aspects)",
               "button_label": "Analytical Starters",
@@ -14607,27 +14621,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/12 Simple Statements",
-                "score": "3 / 12 Marks",
-                "level": "Level 1 (General Assertions)",
-                "text": "<p>John only sealed Magna Carta to get London back and asked the Pope to cancel it. Also barons stayed armed and Clause 61 let 25 barons attack the king, so war started at Rochester.</p>",
-                "verdict": "Level 1 (3/12) — Valid general points identified, needing precise historical names/dates and explicit causal (\"this meant that...\") explanation."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>Magna Carta failed to prevent war because King John never meant to keep it and secretly asked Pope Innocent III to cancel the charter, which the Pope did in August 1215.</p><p>Barons also stayed angry and used Clause 61 to threaten the king with twenty-five enforcers, while refusing to give London back, leading to fighting at Rochester.</p>",
+                "verdict": "Level 1–2 (4/12) — Accurate simple points; expand with specific facts and clear causal links explaining the outbreak of war."
               },
-              "tier_6m": {
-                "title": "6/12 Stimulus-Bound Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2–3 (<3 Aspects Ceiling)",
-                "text": "<p>First, King John never meant to obey the charter, appealing swiftly to Pope Innocent III who annulled it in August 1215. Second, Clause 61 stripped John’s royal dignity by placing twenty-five barons over him as enforcers. Third, rebels kept London and seized Rochester, sparking violent clashes.</p>",
-                "verdict": "Level 2 (6/12) — Sound detail on two stimulus points; under 2024+ mark schemes answers addressing fewer than 3 distinct aspects are capped at 8/12 (Level 3), while Level 2 is no longer stimulus-capped."
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, King John sealed Magna Carta on 15 June 1215 at Runnymede purely as a cynical delay rather than a lasting peace. Outnumbered after rebels entered London through Aldgate on 17 May, John hoped affixing his Great Seal would persuade the barons to hand the capital back. Immediately afterwards, he hired Flemish mercenary armies and secretly sent urgent messengers to Rome begging Pope Innocent III, his feudal overlord since 1213, to cancel the forced promise, which Innocent did in late August 1215.</p><p>Second, Clause 61 humiliated royal power and encouraged open confrontation. By empowering twenty-five elected barons to seize royal castles and lands if John broke any of the sixty-three Latin clauses, the charter effectively legalised civil war whenever disputes arose over scutages or justice.</p><p>Finally, deep mutual distrust meant the rebel barons never lowered their guard. Remembering John’s past broken promises, rebels kept hold of London rather than returning it as agreed and swiftly seized strategic Rochester Castle under William d’Albini, forcing John’s sappers to besiege it until November 1215.</p>",
+                "verdict": "Level 3 (8/12) — Strong factual detail across three causes; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, King John sealed Magna Carta purely as a temporary survival tactic rather than in good faith. Immediately after leaving Runnymede on 19 June 1215, he despatched urgent agents to Rome begging his papal overlord, Pope Innocent III, to reject the settlement as forced upon him, while hiring Flemish mercenary armies across the Channel.</p><p>Second, the security clause—Clause 61—made genuine cooperation almost impossible. By empowering twenty-five hostile barons led by Robert FitzWalter to distrain royal castles whenever they judged John guilty, Magna Carta legalised civil war and humiliated royal pride, leaving John determined to crush his critics once papal annulment arrived in August.</p><p>Finally, deep mutual distrust meant rebels also refused to lower their guard. Remembering John’s past broken vows, barons kept control of London instead of handing the capital back as agreed and swiftly seized strategic Rochester Castle—convincing John that only decisive military force could settle England’s rule.</p>",
-                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
+                "text": "<p>First, Magna Carta failed to prevent the First Barons’ War in 1215 because King John sealed it insincerely and secretly appealed to Pope Innocent III. Cornered and short of cash after losing London on 17 May, John affixed his Great Seal at Runnymede on 15 June solely to buy time and persuade rebels to return the capital. He immediately hired Flemish mercenary armies across the Channel and sent urgent riders to Rome begging his papal overlord to annul the charter, which Innocent III did in late August 1215. Therefore, royal bad faith and papal annulment made Magna Carta fail to prevent war in 1215.</p><p>Second, Magna Carta failed to prevent war because Clause 61 institutionalised conflict and bred deep mutual distrust. While Clauses 2, 12, 39, and 40 addressed real grievances, explosive Clause 61 allowed twenty-five elected barons to seize royal castles if John broke any clause, stripping royal pride and turning every disagreement into lawful rebellion. Because John could never tolerate twenty-five barons ruling over him, distrust hardened on both sides. Consequently, Clause 61 caused Magna Carta to fail to prevent the First Barons’ War.</p><p>Finally, Magna Carta failed to prevent war because rebel barons refused to trust John or surrender military strongholds. Fearing royal revenge, rebels broke the fragile Runnymede truce after barely nine weeks by keeping London and garrisoning strategic Rochester Castle under William d’Albini, triggering John’s siege where burning forty fat bacon pigs collapsed the keep by 30 November. As a result, continuing rebel defiance ensured Magna Carta failed to prevent war in 1215.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with unmistakable PEEL bookend links."
               }
             }
           }
@@ -15818,11 +15832,11 @@ export default {
             },
             "model_tiers": {
               "tier_2m": {
-                "title": "2/4 General Features",
+                "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Statements)",
-                "text": "<p>One feature was a clear pattern or method. A second feature was how people responded at the time.</p>",
-                "verdict": "Level 1 (2/4) — Features named too vaguely; add explicit medieval names, institutions, sums, or dates."
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>One problem facing Henry III’s supporters was the strength of Prince Louis’s French invasion across England.</p><p>A second problem was the new king’s young age and lack of traditional Westminster coronation regalia.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named towns, earls, or Gloucester details to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Full Marks ★",
@@ -15830,7 +15844,7 @@ export default {
                 "level": "Level 2 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>One problem was the strength of French Prince Louis’s invasion. Louis held London, Westminster Abbey, and around two-thirds of English barons across wealthy eastern shires.</p><p>A second problem was the king’s youth and lack of ceremony. Henry III was only nine years old, and royalists had to crown him quickly at Gloucester using his mother’s plain gold circlet without Westminster regalia.</p>",
-                "verdict": "Level 2 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
+                "verdict": "AO1 (4/4) — Two valid, distinct Option B2 features each securely backed by precise historical knowledge."
               }
             }
           },
@@ -15852,7 +15866,7 @@ export default {
             ],
             "prompt": "Establish clear judgement criteria in your introduction, weigh FOR and AGAINST factors across 3+ distinct aspects of content, and sustain judgement throughout (0 SPaG).",
             "examiner_tip": "Q3/Q4 (16m, 0 SPaG on Paper 2): State explicit evaluative criteria in your opening and avoid bolted-on conclusions. June 2024+ Three-Aspects Rule: fewer than 3 aspects of content cap Level 3 at 11/16 with ZERO Level 4 access (old Level 2 8/16 cap abolished).",
-            "model": "<p>There is strong support for arguing that King John’s sudden death at Newark Castle on 18–19 October 1216 transformed England’s civil war overnight. For eighteen months, English barons had endured French alliance largely out of deep personal distrust and hatred toward John himself. Replacing a tyrannical, excommunicated king with his blameless nine-year-old son Henry III instantly weakened Prince Louis’s moral appeal, turning French knights from welcome rescuers into suspicious foreign conquerors.</p><p>Nevertheless, John’s death alone could never have saved a helpless boy-king without William Marshal’s statesmanship as Protector. Accepting charge of the fractured realm at nearly seventy, Marshal moved within weeks to secure Henry’s coronation at Gloucester and reissue a modified Magna Carta at Bristol in November 1216—proving Henry III’s government offered the fair laws barons wanted, thereby tempting undecided rebels smoothly back from Louis.</p><p>Finally, decisive military and papal resolve sealed Louis’s expulsion. Papal Legate Guala turned royal resistance into a blessed crusade, while stubborn royalist commanders—Hubert de Burgh holding Dover throughout 1216 and Nicola de la Haye defending Lincoln before Marshal’s May 1217 triumph and the naval victory off Sandwich—broke French supply lines. Overall, therefore, John’s death created the vital political opening, yet William Marshal’s Bristol charter and military leadership actually won the crown back.</p>",
+            "model": "<p>I partly agree with the statement. King John’s death in October 1216 was crucial in breaking the political deadlock, yet it was not enough on its own to defeat Prince Louis. Judging by what actually shifted English baronial allegiance and held royal territory—removing personal hatred, offering fair constitutional compromise, or stubborn military endurance—William Marshal’s leadership as Protector and loyalist fortress defence were even more decisive.</p><p>First, King John’s sudden death at Newark Castle on 18–19 October 1216 after losing his baggage in the Wash transformed the war overnight. Having lost London and two-thirds of English earls to Louis, royalists faced ruin while John lived because rebels fought against John’s personal tyranny. Replacing a hated adult ruler with his blameless nine-year-old son Henry III instantly stripped Louis’s invasion of its main purpose. Therefore, John’s death created the vital political opening for royalist recovery.</p><p>However, John’s death could never have saved the boy-king without William Marshal’s statesmanship as Protector. Accepting charge at nearly seventy, Marshal moved within nine days to crown Henry III at Gloucester Abbey on 28 October using Queen Isabella’s plain gold circlet. More shrewdly, in November 1216 Marshal reissued a revised Magna Carta at Bristol—cutting rebellious Clause 61 while keeping Clause 39 protections—which proved Henry III offered lawful rule and tempted disillusioned English nobles away from French knights. Consequently, Marshal’s Bristol charter actively won moderate barons back.</p><p>Finally, papal backing and loyal fortress resistance stopped Louis from conquering England before Marshal could rally forces. Papal Legate Guala had Henry III renew papal homage and turned royal resistance into a blessed crusade marked by white crosses. Meanwhile, Hubert de Burgh held Dover Castle and Nicola de la Haye defended strategic Lincoln Castle throughout winter 1216, preserving royal lifelines until Marshal’s May 1217 victory at Lincoln and naval defeat of French reinforcements off Sandwich ended Louis’s claim. As a result, fortress endurance and papal support broke French power militarily.</p><p>In conclusion, measured across political motive, compromise, and military power, John’s death was the essential spark that ended personal hatred of the Crown. Yet William Marshal’s Protectorate, the November 1216 Bristol charter, and stubborn royalist garrisons actually turned that opening into Prince Louis’s defeat.</p>",
             "scaffolding": {
               "acronym": "3+ Aspects • Criteria Thesis + Counter-Factors (Cap 11/16 if <3 Aspects)",
               "button_label": "Evaluative Starters",
@@ -15890,24 +15904,24 @@ export default {
               "tier_4m": {
                 "title": "4/16 Simple Judgement",
                 "score": "4 / 16 Marks",
-                "level": "Level 1 (Unsupported Assertions)",
-                "text": "<p>John died at Newark Castle in October 1216, so rebels did not hate little Henry III anymore. Also William Marshal reissued Magna Carta in November 1216 and won the Battle of Lincoln.</p>",
-                "verdict": "Level 1 (4/16) — Recognises both sides in simple everyday terms, needing specific Option B2 evidence and structured analytical criteria."
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>I partly agree because King John died at Newark Castle in October 1216, so rebels no longer hated the king and stopped having a reason to fight against nine-year-old Henry III.</p><p>However, William Marshal became Protector and reissued Magna Carta at Bristol in November 1216 to win barons back. Also, loyal commanders defended Dover and Lincoln Castles against Prince Louis.</p>",
+                "verdict": "Level 1–2 (4/16) — Simple balanced assertions; expand with specific Option B2 evidence and clear evaluation criteria."
               },
               "tier_8m": {
-                "title": "8/16 Stimulus-Bound Balance",
-                "score": "8 / 16 Marks",
-                "level": "Level 2 (2024+ Mid-Band)",
-                "text": "<p>John’s death was clearly crucial: barons had rebelled against John personally, so replacing him with nine-year-old Henry III took away their motive to serve French Prince Louis. However, equally decisive was William Marshal becoming Protector, reissuing Magna Carta at Bristol in November 1216, and working alongside Papal Legate Guala and loyal garrison commanders like Hubert de Burgh and Nicola de la Haye.</p>",
-                "verdict": "Level 2 (8/16) — Covers both bullets well; under 2024+ rules fewer than 3 aspects of content imposes a hard 11/16 Level 3 ceiling with zero Level 4 access."
+                "title": "10/16 Solid Balance (Level 3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Good Detail, Incomplete Criteria & Separation)",
+                "text": "<p>There is good evidence that King John’s sudden death at Newark Castle on 18–19 October 1216 helped defeat Prince Louis. Rebels had invited Louis into England in May 1216, surrendering London, Winchester, and eastern towns mainly because they hated John personally. Replacing a tyrannical adult king with his blameless nine-year-old son Henry III instantly weakened Louis’s moral appeal among English barons.</p><p>However, William Marshal’s leadership and loyal fortress resistance were just as important. At nearly seventy, Marshal accepted office as Rector and Protector, crowned Henry at Gloucester Abbey on 28 October 1216 using Queen Isabella’s plain gold circlet, and reissued a revised Magna Carta at Bristol in November 1216—cutting Clause 61 while keeping Clause 39 protections. Meanwhile, Papal Legate Guala had Henry renew papal homage and turned the war into a white-cross crusade, while Hubert de Burgh held Dover Castle and Nicola de la Haye defended Lincoln Castle through winter 1216 before the May 1217 victories at Lincoln and off Sandwich.</p><p>Overall, John’s death removed baronial hatred, while William Marshal’s Bristol charter and royalist military defence actually drove Prince Louis out.</p>",
+                "verdict": "Level 3 (10/16) — Solid factual knowledge across both sides; separate the papal/military resistance cleanly and sustain criteria from intro to conclusion for Level 4."
               },
               "tier_16m": {
                 "title": "16/16 Grade 9 Exam ★",
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Sustained Evaluative Judgement)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>There is strong support for arguing that King John’s sudden death at Newark Castle on 18–19 October 1216 transformed England’s civil war overnight. For eighteen months, English barons had endured French alliance largely out of deep personal distrust and hatred toward John himself. Replacing a tyrannical, excommunicated king with his blameless nine-year-old son Henry III instantly weakened Prince Louis’s moral appeal, turning French knights from welcome rescuers into suspicious foreign conquerors.</p><p>Nevertheless, John’s death alone could never have saved a helpless boy-king without William Marshal’s statesmanship as Protector. Accepting charge of the fractured realm at nearly seventy, Marshal moved within weeks to secure Henry’s coronation at Gloucester and reissue a modified Magna Carta at Bristol in November 1216—proving Henry III’s government offered the fair laws barons wanted, thereby tempting undecided rebels smoothly back from Louis.</p><p>Finally, decisive military and papal resolve sealed Louis’s expulsion. Papal Legate Guala turned royal resistance into a blessed crusade, while stubborn royalist commanders—Hubert de Burgh holding Dover throughout 1216 and Nicola de la Haye defending Lincoln before Marshal’s May 1217 triumph and the naval victory off Sandwich—broke French supply lines. Overall, therefore, John’s death created the vital political opening, yet William Marshal’s Bristol charter and military leadership actually won the crown back.</p>",
-                "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+                "text": "<p>I partly agree with the statement. King John’s death in October 1216 was crucial in breaking the political deadlock, yet it was not enough on its own to defeat Prince Louis. Judging by what actually shifted English baronial allegiance and held royal territory—removing personal hatred, offering fair constitutional compromise, or stubborn military endurance—William Marshal’s leadership as Protector and loyalist fortress defence were even more decisive.</p><p>First, King John’s sudden death at Newark Castle on 18–19 October 1216 after losing his baggage in the Wash transformed the war overnight. Having lost London and two-thirds of English earls to Louis, royalists faced ruin while John lived because rebels fought against John’s personal tyranny. Replacing a hated adult ruler with his blameless nine-year-old son Henry III instantly stripped Louis’s invasion of its main purpose. Therefore, John’s death created the vital political opening for royalist recovery.</p><p>However, John’s death could never have saved the boy-king without William Marshal’s statesmanship as Protector. Accepting charge at nearly seventy, Marshal moved within nine days to crown Henry III at Gloucester Abbey on 28 October using Queen Isabella’s plain gold circlet. More shrewdly, in November 1216 Marshal reissued a revised Magna Carta at Bristol—cutting rebellious Clause 61 while keeping Clause 39 protections—which proved Henry III offered lawful rule and tempted disillusioned English nobles away from French knights. Consequently, Marshal’s Bristol charter actively won moderate barons back.</p><p>Finally, papal backing and loyal fortress resistance stopped Louis from conquering England before Marshal could rally forces. Papal Legate Guala had Henry III renew papal homage and turned royal resistance into a blessed crusade marked by white crosses. Meanwhile, Hubert de Burgh held Dover Castle and Nicola de la Haye defended strategic Lincoln Castle throughout winter 1216, preserving royal lifelines until Marshal’s May 1217 victory at Lincoln and naval defeat of French reinforcements off Sandwich ended Louis’s claim. As a result, fortress endurance and papal support broke French power militarily.</p><p>In conclusion, measured across political motive, compromise, and military power, John’s death was the essential spark that ended personal hatred of the Crown. Yet William Marshal’s Protectorate, the November 1216 Bristol charter, and stubborn royalist garrisons actually turned that opening into Prince Louis’s defeat.</p>",
+                "verdict": "Level 4 (16/16) — Sustained thesis criteria from intro to conclusion across 3 cleanly separated PEEL aspects and balanced evaluation."
               }
             }
           },
@@ -15920,7 +15934,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
             "workbook_source": "capstone",
             "question": "Describe two features of how King John’s quarrels with the barons escalated between 1204 and 1214. [4 marks]",
-            "model": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs up to 10,000 marks, and rewarded loyal Poitevin mercenaries over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside Windsor in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
+            "model": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs and marriage fines up to 20,000 marks, and rewarded loyal Poitevin captains over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside dungeon cells in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
               "button_label": "Sentence Starters",
@@ -15936,16 +15950,16 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
-                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+                "text": "<p>One feature of how John’s quarrels escalated was relentless financial taxation without baronial consent.</p><p>A second feature was deep personal terror caused by royal hostage-taking and cruel punishments.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add named scutages, hostages, or the 1212 Plot to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs up to 10,000 marks, and rewarded loyal Poitevin mercenaries over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside Windsor in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+                "text": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs and marriage fines up to 20,000 marks, and rewarded loyal Poitevin captains over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside dungeon cells in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
+                "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
             }
           },
@@ -15974,8 +15988,8 @@ export default {
                 "title": "2/4 Features Only (1+1)",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (2 Valid Features, No Detail)",
-                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
-                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+                "text": "<p>One feature of Magna Carta was limiting royal inheritance fees and protecting freemen against unfair imprisonment.</p><p>A second feature was creating an enforcement committee of barons under Clause 61.</p>",
+                "verdict": "AO1 (2/4) — Two valid features identified; add exact clauses or the 25 barons’ powers to reach 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
@@ -15983,7 +15997,7 @@ export default {
                 "level": "Edexcel Full Marks (2+2)",
                 "badge": "Edexcel Benchmark",
                 "text": "<p>One feature was protecting free people and barons against arbitrary royal justice and extortion: Clause 2 capped feudal inheritance reliefs at £100 per barony, while Clauses 39 and 40 barred unlawful imprisonment and promised never to sell or delay justice.</p><p>A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.</p>",
-                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+                "verdict": "AO1 (4/4) — Two distinct, factually supported features."
               }
             }
           },
@@ -16000,7 +16014,7 @@ export default {
               "King John’s financial exactions and scutage",
               "defeat at the Battle of Bouvines (1214)"
             ],
-            "model": "<p>First, John’s relentless financial exactions drained baronial estates year after year without restoring their lost French lands. Charging eleven scutages—nearly every year—alongside crushing 7,000-to-10,000-mark inheritance reliefs, forest fines, and the 1207 thirteenth drove peers into Jewish and Crown debt, leaving barons angry that John bled them dry solely to enrich mercenary Poitevin favourites.</p><p>Second, John’s humiliating failure to regain Normandy at the Battle of Bouvines in July 1214 shattered his last shred of military credibility. Having spent nearly 200,000 marks wrung from England on German and Flemish allies, John fled back empty-handed from Poitou as Philip II crushed Otto IV’s coalition—prompting northerners to refuse John’s fresh 1214 Poitou scutage outright.</p><p>Finally, beyond the stimulus prompts, John’s arbitrary cruelty and distrust convinced barons he could never be bound by unwritten feudal custom. Seizing noble children as hostages and starving Maud de Braose and her son at Windsor in 1210 made peers fear for their lives, pushing rebel Robert FitzWalter’s ‘Army of God’ to march on London in May 1215 once peaceful talks failed.</p>",
+            "model": "<p>First, English barons rebelled against King John in 1215 because of his relentless financial exactions and heavy scutages. Trapped inside England after losing Normandy in 1204, John forced English nobles to fund his wars alone, demanding eleven scutages in sixteen years alongside the £60,000 1207 Thirteenth and crushing arbitrary fines—including 20,000 marks from Geoffrey de Mandeville and 7,000 marks from Nicholas de Stuteville. Keeping barons permanently trapped in Crown debt bred deep anger. Therefore, crushing financial exactions and scutage pushed English barons to rebel in 1215.</p><p>Second, barons rebelled against John in 1215 because of his humiliating defeat at the Battle of Bouvines in 1214. After pouring roughly £40,000 into a failed pincer plan—deserted at La Roche-aux-Moines while Philip II crushed Emperor Otto IV and Earl William Longespée at Bouvines on 27 July 1214—ten years of heavy taxes had bought nothing. When John immediately demanded a fresh three-mark scutage in October 1214, northern and East Anglian barons refused to pay. Consequently, defeat at Bouvines directly triggered why English barons rebelled in 1215.</p><p>Finally, English barons rebelled in 1215 because John’s arbitrary cruelty made peaceful cooperation seem impossible. Seizing noble sons as court hostages, promoting foreign Poitevin captains, and starving Maud de Braose and her son in dungeon cells in 1210 convinced peers no family was safe, leading Robert FitzWalter’s Army of God to renounce homage on 5 May 1215 and enter London on 17 May. As a result, arbitrary tyranny left English barons no choice except to rebel in 1215.</p>",
             "scaffolding": {
               "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
               "button_label": "Sentence Starters",
@@ -16013,20 +16027,27 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_6m": {
-                "title": "6/12 Level 2 Description",
-                "score": "6 / 12 Marks",
-                "level": "Level 2 (Stimulus-Bound)",
-                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
-                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              "tier_4m": {
+                "title": "4/12 Simple Statements",
+                "score": "4 / 12 Marks",
+                "level": "Level 1–2 (Simple Assertions)",
+                "text": "<p>English barons rebelled against King John in 1215 because he charged heavy taxes like eleven scutages and huge feudal fines after losing Normandy.</p><p>He was also beaten badly at the Battle of Bouvines in 1214 and demanded another scutage straight away. Finally, barons hated his cruelty, such as taking noble sons as hostages and starving Maud de Braose.</p>",
+                "verdict": "Level 1–2 (4/12) — Accurate simple causes; expand with specific facts and explain how each pushed barons into 1215 rebellion."
+              },
+              "tier_8m": {
+                "title": "8/12 Solid Knowledge (Missing Links)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Strong Detail, Incomplete Bookend Links)",
+                "text": "<p>First, John’s relentless financial exactions drained baronial estates after 1204 without winning back lost French lands. Charging eleven heavy scutages in sixteen years alongside the £60,000 Thirteenth on moveables in 1207 and huge arbitrary fines—such as Geoffrey de Mandeville’s 20,000-mark marriage fee and Nicholas de Stuteville’s 7,000 marks—left noble families trapped in Crown debt while John enriched foreign Poitevin captains.</p><p>Second, defeat at the Battle of Bouvines in July 1214 shattered John’s military authority. After spending roughly £40,000 of English silver on a grand pincer attack, John saw Poitevin allies desert at La Roche-aux-Moines while King Philip II crushed Emperor Otto IV and William Longespée’s northern coalition at Bouvines on 27 July. When John returned in October 1214 demanding a fresh three-mark scutage, northern barons refused outright.</p><p>Finally, John’s arbitrary cruelty and hostage-taking destroyed noble trust. Starving Maud de Braose and her son inside dungeon cells in 1210 and hanging twenty-eight Welsh hostages after the 1212 Plot pushed Robert FitzWalter’s Army of God to renounce homage in May 1215.</p>",
+                "verdict": "Level 3 (8/12) — Strong factual detail across three causes; add explicit question-word wrap-up links to reach Level 4."
               },
               "tier_12m": {
                 "title": "12/12 Grade 9 Exam ★",
                 "score": "12 / 12 Marks",
-                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>First, John’s relentless financial exactions drained baronial estates year after year without restoring their lost French lands. Charging eleven scutages—nearly every year—alongside crushing 7,000-to-10,000-mark inheritance reliefs, forest fines, and the 1207 thirteenth drove peers into Jewish and Crown debt, leaving barons angry that John bled them dry solely to enrich mercenary Poitevin favourites.</p><p>Second, John’s humiliating failure to regain Normandy at the Battle of Bouvines in July 1214 shattered his last shred of military credibility. Having spent nearly 200,000 marks wrung from England on German and Flemish allies, John fled back empty-handed from Poitou as Philip II crushed Otto IV’s coalition—prompting northerners to refuse John’s fresh 1214 Poitou scutage outright.</p><p>Finally, beyond the stimulus prompts, John’s arbitrary cruelty and distrust convinced barons he could never be bound by unwritten feudal custom. Seizing noble children as hostages and starving Maud de Braose and her son at Windsor in 1210 made peers fear for their lives, pushing rebel Robert FitzWalter’s ‘Army of God’ to march on London in May 1215 once peaceful talks failed.</p>",
-                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+                "text": "<p>First, English barons rebelled against King John in 1215 because of his relentless financial exactions and heavy scutages. Trapped inside England after losing Normandy in 1204, John forced English nobles to fund his wars alone, demanding eleven scutages in sixteen years alongside the £60,000 1207 Thirteenth and crushing arbitrary fines—including 20,000 marks from Geoffrey de Mandeville and 7,000 marks from Nicholas de Stuteville. Keeping barons permanently trapped in Crown debt bred deep anger. Therefore, crushing financial exactions and scutage pushed English barons to rebel in 1215.</p><p>Second, barons rebelled against John in 1215 because of his humiliating defeat at the Battle of Bouvines in 1214. After pouring roughly £40,000 into a failed pincer plan—deserted at La Roche-aux-Moines while Philip II crushed Emperor Otto IV and Earl William Longespée at Bouvines on 27 July 1214—ten years of heavy taxes had bought nothing. When John immediately demanded a fresh three-mark scutage in October 1214, northern and East Anglian barons refused to pay. Consequently, defeat at Bouvines directly triggered why English barons rebelled in 1215.</p><p>Finally, English barons rebelled in 1215 because John’s arbitrary cruelty made peaceful cooperation seem impossible. Seizing noble sons as court hostages, promoting foreign Poitevin captains, and starving Maud de Braose and her son in dungeon cells in 1210 convinced peers no family was safe, leading Robert FitzWalter’s Army of God to renounce homage on 5 May 1215 and enter London on 17 May. As a result, arbitrary tyranny left English barons no choice except to rebel in 1215.</p>",
+                "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
             }
           }

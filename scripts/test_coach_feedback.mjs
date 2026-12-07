@@ -13,8 +13,13 @@ import {
   buildDecisionQuestions,
   selectCoachingMove,
   sanitizeCoachResponse,
+  buildHydrogenInput,
+  buildHydrogenSystemInstruction,
+  detectEdexcelStem,
+  getCoachCalibrationGuidance,
   handleCoachFeedbackRequest,
 } from '../functions/api/coach_feedback.js';
+import { EXAMINER_CALIBRATION_BANK } from '../functions/api/examiner_calibration_bank.js';
 
 let passed = 0;
 
@@ -503,6 +508,103 @@ await runTest('Paragraph-first GCSE routing prioritizes provenance before Source
   );
   assert.match(clean.spag_tip, /Elizabeth/);
   assert.equal(/\b(wrong|weak)\b/i.test(clean.spag_tip), false);
+});
+
+await runTest('Examiner calibration bank detects all 12 Edexcel stems, injects guidance, and contains zero banned pupil patterns', () => {
+  const cases = [
+    [{ marks: 2, questionText: 'Describe one feature of a Casualty Clearing Station.' }, 'edexcel_feature_2'],
+    [{ marks: 4, questionText: 'Describe two features of housing in Whitechapel.' }, 'edexcel_feature_2'],
+    [{ marks: 4, questionText: 'How could you follow up Source C to find out more about trenches?' }, 'edexcel_followup_4'],
+    [{ marks: 4, questionText: 'Explain one way in which ideas about disease were similar in 1350 and 1665.' }, 'edexcel_comparison_4'],
+    [{ marks: 4, questionText: 'Explain one consequence of the Berlin Crisis.' }, 'edexcel_consequence_4'],
+    [{ marks: 4, questionText: 'Give two things you can infer from Source A about Weimar Germany.' }, 'edexcel_inference_4'],
+    [{ marks: 4, questionText: 'Study Interpretations 1 and 2. What is the main difference between these views?' }, 'edexcel_interp_diff_4'],
+    [{ marks: 4, questionText: 'Suggest one reason why Interpretations 1 and 2 give different views.' }, 'edexcel_interp_why_4'],
+    [{ marks: 8, questionText: 'How useful are Sources A and B for an enquiry into evacuation?' }, 'edexcel_utility_8'],
+    [{ marks: 8, questionText: 'Write a narrative account analysing the key events of the Cuban Missile Crisis.' }, 'edexcel_narrative_8'],
+    [{ marks: 8, questionText: 'Explain the importance of the Truman Doctrine for international relations.' }, 'edexcel_importance_8'],
+    [{ marks: 12, questionText: 'Explain why there was little change in medicine in the medieval period.' }, 'edexcel_12m_explain'],
+    [{ marks: 16, questionText: 'How far do you agree with Interpretation 2 about Nazi control?' }, 'edexcel_interp_verdict_16'],
+    [{ marks: 16, questionText: 'The Norman Conquest brought total change. How far do you agree?' }, 'edexcel_16m_agree'],
+  ];
+
+  for (const [opts, expectedStem] of cases) {
+    const p = normalizeCoachPayload({
+      keyStage: 'GCSE',
+      questionType: 'gcse_exam',
+      pupilAnswer: 'Sample pupil draft text for testing.',
+      ...opts,
+    });
+    assert.equal(detectEdexcelStem(p), expectedStem, `Expected ${expectedStem} for ${opts.questionText}`);
+  }
+
+  // KS3 stage_check must return null
+  const ks3 = normalizeCoachPayload({
+    keyStage: 'KS3',
+    questionType: 'stage_check',
+    questionText: 'Explain why William won at Hastings.',
+    pupilAnswer: 'William won because his cavalry charged uphill.',
+  });
+  assert.equal(detectEdexcelStem(ks3), null);
+  assert.equal(getCoachCalibrationGuidance(ks3), null);
+
+  // Verify Hydrogen input injects calibration guidance for core GCSE stems
+  const p12 = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 12,
+    questionText: 'Explain why there was little change in medicine.',
+    pupilAnswer: 'The Church controlled universities and backed Galen.',
+  });
+  const h12 = buildHydrogenInput(p12, 'link_to_question');
+  assert.match(h12, /EXAMINER_CALIBRATION_GUIDANCE \(stem: edexcel_12m_explain\):/);
+  assert.match(h12, /PEEL Bookend/);
+
+  const p16 = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 16,
+    questionText: 'Ideas were mainly based on religion. How far do you agree?',
+    pupilAnswer: 'People believed God sent illness and also blamed miasma.',
+  });
+  assert.match(buildHydrogenInput(p16, 'add_second_point'), /EXAMINER_CALIBRATION_GUIDANCE \(stem: edexcel_16m_agree\):/);
+
+  const p16Interp = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 16,
+    isSourceOrInterp: true,
+    questionText: 'How far do you agree with Interpretation 2 about Weimar recovery?',
+    pupilAnswer: 'Interpretation 2 says recovery was fragile.',
+  });
+  assert.match(buildHydrogenInput(p16Interp, 'polish_and_stretch'), /EXAMINER_CALIBRATION_GUIDANCE \(stem: edexcel_interp_verdict_16\):/);
+
+  const p8Util = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 8,
+    isSourceOrInterp: true,
+    questionText: 'How useful are Sources A and B for an enquiry into trench fever?',
+    pupilAnswer: 'Source A is a medical diary showing lice spread trench fever.',
+  });
+  assert.match(buildHydrogenInput(p8Util, 'add_provenance'), /EXAMINER_CALIBRATION_GUIDANCE \(stem: edexcel_utility_8\):/);
+
+  // Ensure zero banned pupil-facing mark/level/grade patterns exist inside coachingNotes
+  const bannedPatterns = [
+    /\b\d{1,2}\s*\/\s*\d{1,2}\s*(?:marks?)?\b/i,
+    /\blevel\s*[1-4]\b/i,
+    /\bgrade\s*[1-9]\b/i,
+    /\b(?:failed|failure|wrong|incorrect|weak|poor|terrible|awful|badly|rubbish)\b/i,
+    /\bhinge(?:\s+question)?\b/i,
+  ];
+  for (const [stemKey, entry] of Object.entries(EXAMINER_CALIBRATION_BANK.stems)) {
+    for (const rx of bannedPatterns) {
+      assert.equal(rx.test(entry.coachingNotes), false, `Banned pattern ${rx} found in ${stemKey}`);
+    }
+  }
+
+  // Ensure system instruction enforces Zero AI Sheen rule
+  assert.match(buildHydrogenSystemInstruction(p12), /ZERO AI SHEEN/i);
 });
 
 // Optional live smoke test

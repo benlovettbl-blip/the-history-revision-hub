@@ -2990,7 +2990,7 @@ export default {
                 "title": "4/8 Descriptive",
                 "score": "4 / 8 Marks",
                 "level": "Level 2 (Implicit Links)",
-                "text": "After 1945, 250,000 Jewish survivors remained in European DP camps and US President Truman urged Britain to issue 100,000 immigration visas, whereas the Arab Higher Committee demanded an immediate halt to Jewish immigration and Arab majority rule. Foreign Secretary Ernest Bevin kept the 1939 White Paper cap of 1,500 migrants a month.<br><br>In response, Zionist groups including the Haganah, Irgun, and Lehi sabotaged railways, bombed the King David Hotel in July 1946 killing 91 people, and hanged two British sergeants in July 1947, while the Royal Navy turned back the SS Exodus.",
+                "text": "<p>After 1945, around 250,000 Jewish Holocaust survivors remained in European Displaced Persons camps and US President Truman urged Britain to admit 100,000 refugees, whereas the Arab Higher Committee demanded an immediate halt to Jewish immigration and Arab majority rule. Foreign Secretary Ernest Bevin kept the 1939 White Paper cap of 1,500 migrants a month, which angered both sides.</p><p>In response, Zionist groups including the Haganah, Irgun, and Lehi formed the United Resistance Movement in October 1945, sabotaging railways, bombing the King David Hotel in July 1946 (killing 91 people), and hanging two British sergeants in July 1947, while the Royal Navy forced the SS Exodus 1947 back to Germany, showing how violent the Mandate had become.</p>",
                 "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Accurate factual detail across both rival diplomacy and insurgency, but describes events rather than explicitly explaining why each factor made keeping the Mandate unsustainable for Britain."
               },
               "tier_8m": {
@@ -4607,14 +4607,14 @@ export default {
                 "title": "1/4 Assertion",
                 "score": "1 / 4 Marks",
                 "level": "Level 1 Bottom (Assertion)",
-                "text": "One consequence was that Palestinian Arabs lost their homes and had to leave.",
+                "text": "One consequence of Palestinian Arabs becoming refugees after the 1948–49 war was that many lost their homes and moved into camps.",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple assertion regarding displacement, but cites zero historical figures, terms, or camps."
               },
               "tier_2m": {
                 "title": "2/4 Basic Knowledge",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 Top (Supported Statement)",
-                "text": "One consequence of the 1948–49 War was that over 700,000 Palestinian Arabs became refugees and lived in camps in neighbouring Arab countries.",
+                "text": "One consequence of the refugee status of over 700,000 Palestinian Arabs after the 1948–49 war was that families lived in UNRWA camps in Gaza and the West Bank because Israel barred them from returning home.",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Identifies the 700,000 figure, but lacks explanation of the ongoing political stalemate or denial of return."
               },
               "tier_4m": {
@@ -4660,7 +4660,7 @@ export default {
                 "title": "1/4 Assertion",
                 "score": "1 / 4 Marks",
                 "level": "Level 1 Bottom (Assertion)",
-                "text": "One consequence was that Jewish people could move to Israel and live there.",
+                "text": "One consequence of the Law of Return was that Jewish people from other countries could move to Israel and live there.",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple assertion with zero supporting historical knowledge."
               },
               "tier_2m": {
@@ -4713,14 +4713,14 @@ export default {
                 "title": "2/8 Simple Narrative",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Story)",
-                "text": "On 14 May 1948, David Ben-Gurion declared the State of Israel and five Arab countries invaded the next day. After months of fighting and a UN truce where Israel brought in more weapons, Israel won more land and signed armistice agreements in 1949.",
+                "text": "<p>On 14 May 1948, David Ben-Gurion declared the State of Israel and five Arab countries invaded the next day. After weeks of fighting, the United Nations arranged a truce where Israel brought in more weapons from Czechoslovakia. When fighting restarted, Israel captured more territory and around 700,000 Palestinians became refugees before armistice agreements were signed in 1949.</p>",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Basic chronological story, but lacks specific detail and causal links explaining how the June 1948 truce turned the tide toward the 1949 Rhodes Armistices."
               },
               "tier_5m": {
                 "title": "5/8 Sequenced Account",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Sequenced Narrative)",
-                "text": "The war began after David Ben-Gurion proclaimed the State of Israel on 14 May 1948 and five Arab League armies—Egypt, Transjordan, Syria, Lebanon, and Iraq—invaded at dawn on 15 May.<br><br>In June 1948, the United Nations arranged the four-week First Truce. During this pause, Israel merged its militias into the Israel Defence Forces (IDF) and imported rifles and fighter aircraft from Czechoslovakia.<br><br>When fighting resumed, Israel expanded its territory while over 700,000 Palestinians became refugees. Between February and July 1949, UN mediator Ralph Bunche brokered the Rhodes Armistices establishing the Green Line with Israel holding 78% of Mandatory Palestine.",
+                "text": "<p>The war began when David Ben-Gurion proclaimed the State of Israel on 14 May 1948 and five Arab League armies from Egypt, Transjordan, Syria, Lebanon, and Iraq invaded at dawn on 15 May. Outnumbered Israeli forces struggled initially, while Transjordan’s Arab Legion captured East Jerusalem’s Old City.</p><p>In June 1948, UN mediator Count Folke Bernadotte arranged a four-week First Truce. During this pause, Ben-Gurion merged Jewish militias into the Israeli Defence Forces (IDF) and imported rifles, machine guns, and fighter aircraft through the secret Czech arms deal.</p><p>When combat resumed in July, reinforced IDF brigades pushed Arab armies back while around 700,000 Palestinian Arabs fled or were expelled during the Nakba. Between February and July 1949, UN mediator Ralph Bunche brokered the Rhodes Armistices drawing the Green Line, leaving Israel holding 78% of Mandatory Palestine.</p>",
                 "verdict": "AO2 Level 2 (2–3 marks) • AO1 Level 2 (2–3 marks). Clear Beginning–Middle–Outcome sequence with strong own knowledge, needing tighter causal links showing how Arab disunity and Czech arms directly reversed the military balance."
               },
               "tier_8m": {
@@ -6928,14 +6928,14 @@ export default {
                 "title": "2/8 Simple Narrative",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Story)",
-                "text": "In July 1956, President Nasser nationalised the Suez Canal to pay for the Aswan Dam. Britain, France, and Israel were very angry and made a plan to attack Egypt. British and French soldiers landed at Port Said, but the United States made them withdraw.",
+                "text": "<p>In July 1956, Egyptian President Nasser nationalised the Suez Canal to pay for the Aswan High Dam after the USA withdrew its loan. Britain, France, and Israel made a secret plan to attack Egypt in October 1956. Although British and French troops landed at Port Said, American pressure forced them into a ceasefire and withdrawal.</p>",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Simple chronological sequence with basic recall, but contains zero causal linkages explaining how the Sèvres collusion worked or why the US forced a withdrawal."
               },
               "tier_5m": {
                 "title": "5/8 Sequenced Account",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Sequenced Narrative)",
-                "text": "The crisis began when President Nasser nationalised the Suez Canal in July 1956 after Western countries withdrew funding for the Aswan Dam. Britain and France were worried about their oil supplies and wanted to remove Nasser from power.<br><br>Following this, Britain, France, and Israel met secretly at Sèvres in October 1956. Israel invaded the Sinai desert, and Britain and France used this as an excuse to land troops and bombing Port Said to separate the armies.<br><br>Finally, US President Eisenhower refused to support the British and threatened financial sanctions against the British pound. Britain and France were forced into a humiliating ceasefire, and the United Nations sent emergency peacekeepers (UNEF) to supervise the withdrawal.",
+                "text": "<p>The crisis began after President Nasser bought Soviet weapons in the September 1955 Czech arms deal and recognised Communist China in May 1956. In July 1956, US Secretary of State John Foster Dulles cancelled funding for Egypt’s Aswan High Dam, so Nasser retaliated on 26 July 1956 by nationalising the Suez Canal Company.</p><p>Fearing for oil supplies and wanting to remove Nasser, Britain, France, and Israel signed the secret Sèvres agreement in October 1956. Israel invaded Sinai on 29 October, giving Britain and France a pretext to bomb Egyptian airfields and land paratroopers at Port Said.</p><p>However, US President Eisenhower was angry at not being consulted and threatened to block IMF loans and collapse the British pound. Britain and France agreed a ceasefire on 6 November 1956, and UNEF peacekeepers supervised the withdrawal while Nasser kept the canal.</p>",
                 "verdict": "AO2 Level 2 (2–3 marks) • AO1 Level 2 (2–3 marks). Covers three distinct aspects in clear chronological order with accurate facts, but lacks explicit causal connectives explaining how each diplomatic and military stage directly provoked the next."
               },
               "tier_8m": {
@@ -8605,14 +8605,14 @@ export default {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Statement)",
-                "text": "The 1964 Cairo Conference and Fatah were important because Arab leaders agreed to divert Israel’s water supplies and set up the PLO, while Fatah fighters launched guerrilla attacks across Israel’s borders. This caused constant border clashes with Israel between 1964 and 1967.",
+                "text": "<p>The 1964 Cairo Conference and Fatah were important because Arab leaders planned to divert Israel’s water supplies and founded the PLO, while Yasser Arafat’s Fatah fighters launched guerrilla raids across Israel’s borders from 1965. Together, these water disputes and border attacks caused repeated clashes with Israel between 1964 and 1967.</p>",
                 "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Identifies water disputes and raids broadly, without specific dates, targets, or analytical development."
               },
               "tier_5m": {
                 "title": "5/8 Descriptive Analysis",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Implicit Importance)",
-                "text": "First, at the January 1964 Cairo Summit, Arab League leaders responded to Israel’s National Water Carrier by planning the Headwaters Diversion Plan in Syria and Jordan and creating the Palestine Liberation Organisation (PLO). Israeli tanks and aircraft bombed Syrian diversion works between 1965 and 1966.<br><br>Second, Yasser Arafat’s Fatah group launched armed sabotage raids into Israel from January 1965 with Syrian backing. These attacks led to Israel’s major reprisal raid on Samu in Jordan in November 1966 and the 7 April 1967 air battle in which Israeli Mirage jets shot down six Syrian MiG-21s.",
+                "text": "<p>First, at the January 1964 Cairo Conference, Nasser and twelve other Arab leaders opposed Israel’s new National Water Carrier, which pumped water from the Sea of Galilee to the Negev. They launched the Headwater Diversion Plan in Syria, Jordan, and Lebanon and backed Ahmad Shukeiri’s creation of the Palestine Liberation Organisation (PLO) in May 1964. Between 1965 and 1966, Israeli tanks and aircraft bombed Syrian diversion works.</p><p>Second, Yasser Arafat’s Fatah movement launched sabotage raids and planted landmines inside Israel from January 1965, gaining weapons and camps from Syria after February 1966. Syrian artillery also shelled Israeli border kibbutzim from the Golan Heights, while Israel launched the November 1966 Samu raid in Jordan and shot down six Syrian MiG-21s on 7 April 1967.</p>",
                 "verdict": "AO1 Level 2 (2–3 marks) • AO2 Level 2 (2–3 marks). Strong factual coverage of both elements, but describes the sequence of clashes rather than explicitly analysing how each widened regional tension."
               },
               "tier_8m": {
@@ -8665,15 +8665,29 @@ export default {
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock",
             "workbook_source": "capstone",
             "question": "Explain one consequence of Israel passing the Law of Return (1950). [4 marks]",
-            "model": "<p>One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.</p>",
+            "model": "<p>One consequence of Israel passing the Law of Return on 5 July 1950 was a rapid demographic surge that secured its Jewish majority and strengthened national defence. By granting every Jewish person worldwide citizenship and organising airlifts like Operation Magic Carpet from Yemen and Iraq, Israel’s population doubled from 650,000 to over 1.4 million by 1952, expanding manpower for frontier settlements and compulsory IDF reserve service.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of the Law of Return was that many more Jewish people moved to live in Israel.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple general assertion without specific figures, dates, or impact on Israel."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of the July 1950 Law of Return was that Jewish immigrants gained automatic citizenship, helping Israel’s population double to over 1.4 million by 1952 through airlifts such as Operation Magic Carpet.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, but needs clearer explanation of how this strengthened Israel’s security and defence."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 ★",
                 "score": "4 / 4 Marks",
-                "level": "Level 2 Top",
+                "level": "Level 2 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.</p>",
-                "verdict": "AO1/AO2 (4/4 marks)."
+                "text": "<p>One consequence of Israel passing the Law of Return on 5 July 1950 was a rapid demographic surge that secured its Jewish majority and strengthened national defence. By granting every Jewish person worldwide citizenship and organising airlifts like Operation Magic Carpet from Yemen and Iraq, Israel’s population doubled from 650,000 to over 1.4 million by 1952, expanding manpower for frontier settlements and compulsory IDF reserve service.</p>",
+                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Clear consequence linked directly to demographic and military strength with precise historical detail."
               }
             }
           },
@@ -8688,6 +8702,20 @@ export default {
             "question": "Explain one consequence of Britain’s decision to hand Palestine over to the United Nations (1947). [4 marks]",
             "model": "<p>One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of handing Palestine to the UN was that the UN decided to split the land into two countries.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple consequence statement lacking specific detail on Resolution 181 or the outbreak of fighting."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of handing Palestine to the UN in February 1947 was that the General Assembly passed Resolution 181 in November 1947, proposing separate Jewish and Arab states, which Palestinian Arabs rejected.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate knowledge of Resolution 181, but does not fully explain how rejection sparked civil war and the 1948–49 war."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 ★",
                 "score": "4 / 4 Marks",
@@ -8707,15 +8735,29 @@ export default {
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock",
             "workbook_source": "capstone",
             "question": "Explain the importance of Nasser for Egypt’s leadership of the Arab world in the years 1955–63. [8 marks]",
-            "model": "<p>First, Gamal Abdel Nasser made Egypt the champion of Arab anti-colonial defiance by standing up to Western powers between 1955 and 1956. Refusing Western alliance conditions after Israel’s 1955 Gaza raid, Nasser broke the Western arms monopoly through the September 1955 Soviet-backed Czech arms deal and nationalised the Anglo-French Suez Canal Company on 26 July 1956 after the USA cancelled Aswan High Dam loans. When US and Soviet pressure forced British, French, and Israeli forces to withdraw while Egypt kept the canal, Nasser emerged from the Suez Crisis with immense prestige across the Middle East.</p><p>Second, Nasser turned that prestige into concrete Pan-Arab political leadership, shown most clearly by the creation of the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s triumph over European imperialism, Syria merged with Egypt into a single Arab state under Nasser’s presidency, proving Cairo’s unmatched influence over Arab nationalism and opposition to Israel. Even after Syria left the union in 1961, Egypt remained the diplomatic leader of the Arab states heading into the 1964 Cairo Summit.</p>",
+            "model": "<p>First, Gamal Abdel Nasser established Egypt’s leadership of the Arab world by defying Western military and economic pressure between 1955 and 1956. After Israel’s February 1955 Gaza raid exposed Egypt’s weakness, Nasser rejected Western Cold War pacts, championed neutralism at Bandung, and broke the Western arms monopoly through the September 1955 Czech arms deal for Soviet MiG-15 jets and heavy tanks. When the USA cancelled Aswan High Dam loans in July 1956, Nasser nationalised the Anglo-French Suez Canal Company and survived the October 1956 invasion after US and Soviet pressure forced Britain, France, and Israel to withdraw. Consequently, Nasser’s defiance turned military defeat into political triumph, making Cairo the undisputed champion of Arab independence and leadership between 1955 and 1963.</p><p>Second, Nasser converted that Suez prestige into formal Pan-Arab political leadership, shown above all by uniting Egypt and Syria into the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s stand against European empires, Syrian leaders merged their state under Nasser’s presidency, demonstrating Egypt’s unrivalled authority across Arab politics. Even after Syria withdrew in 1961, Nasser remained the Arab world’s dominant diplomatic leader ahead of the 1964 Cairo Conference. Therefore, Nasser proved central to Egypt’s leadership of the Arab world in 1955–63 by turning Pan-Arabism into real political unity.</p>",
             "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top (Basic Statement)",
+                "text": "<p>Nasser was important for Egypt’s leadership of the Arab world because he stood up to Britain, France, and Israel during the 1956 Suez Crisis and nationalised the Suez Canal. He also promoted Arab unity, which made Egypt the strongest and most respected Arab country between 1955 and 1963.</p>",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). General statement of Nasser’s prestige without specific factual evidence on the Czech arms deal, Bandung, or the UAR."
+              },
+              "tier_5m": {
+                "title": "5/8 Descriptive Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Implicit Links)",
+                "text": "<p>First, Nasser took power in 1954 and promoted Pan-Arabism free from Western control. After Israel’s Operation Black Arrow raid on Gaza in February 1955 killed 38 Egyptian soldiers, Nasser refused Western alliance conditions and signed the September 1955 Czech arms deal for 200 MiG-15 jets and 300 tanks. When the USA cancelled Aswan High Dam loans in July 1956, he nationalised the Suez Canal Company.</p><p>Second, although Britain, France, and Israel attacked Egypt in October 1956, US pressure forced a ceasefire in November and Nasser kept the canal. In February 1958, Egypt and Syria united to form the United Arab Republic (UAR), though Syria left the union in 1961.</p>",
+                "verdict": "AO1 Level 2 (3 marks) • AO2 Level 2 (2 marks). Strong factual narrative across 1955–61, but describes events rather than explicitly analysing how each development cemented Egypt’s leadership of the Arab world."
+              },
               "tier_8m": {
                 "title": "8/8 Grade 9 ★",
                 "score": "8 / 8 Marks",
-                "level": "Level 3 Top",
+                "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>First, Gamal Abdel Nasser made Egypt the champion of Arab anti-colonial defiance by standing up to Western powers between 1955 and 1956. Refusing Western alliance conditions after Israel’s 1955 Gaza raid, Nasser broke the Western arms monopoly through the September 1955 Soviet-backed Czech arms deal and nationalised the Anglo-French Suez Canal Company on 26 July 1956 after the USA cancelled Aswan High Dam loans. When US and Soviet pressure forced British, French, and Israeli forces to withdraw while Egypt kept the canal, Nasser emerged from the Suez Crisis with immense prestige across the Middle East.</p><p>Second, Nasser turned that prestige into concrete Pan-Arab political leadership, shown most clearly by the creation of the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s triumph over European imperialism, Syria merged with Egypt into a single Arab state under Nasser’s presidency, proving Cairo’s unmatched influence over Arab nationalism and opposition to Israel. Even after Syria left the union in 1961, Egypt remained the diplomatic leader of the Arab states heading into the 1964 Cairo Summit.</p>",
-                "verdict": "AO1/AO2 (8/8 marks)."
+                "text": "<p>First, Gamal Abdel Nasser established Egypt’s leadership of the Arab world by defying Western military and economic pressure between 1955 and 1956. After Israel’s February 1955 Gaza raid exposed Egypt’s weakness, Nasser rejected Western Cold War pacts, championed neutralism at Bandung, and broke the Western arms monopoly through the September 1955 Czech arms deal for Soviet MiG-15 jets and heavy tanks. When the USA cancelled Aswan High Dam loans in July 1956, Nasser nationalised the Anglo-French Suez Canal Company and survived the October 1956 invasion after US and Soviet pressure forced Britain, France, and Israel to withdraw. Consequently, Nasser’s defiance turned military defeat into political triumph, making Cairo the undisputed champion of Arab independence and leadership between 1955 and 1963.</p><p>Second, Nasser converted that Suez prestige into formal Pan-Arab political leadership, shown above all by uniting Egypt and Syria into the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s stand against European empires, Syrian leaders merged their state under Nasser’s presidency, demonstrating Egypt’s unrivalled authority across Arab politics. Even after Syria withdrew in 1961, Nasser remained the Arab world’s dominant diplomatic leader ahead of the 1964 Cairo Conference. Therefore, Nasser proved central to Egypt’s leadership of the Arab world in 1955–63 by turning Pan-Arabism into real political unity.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Analytical explanation of what difference Nasser made for Egypt’s Arab leadership, grounded in accurate detail and explicit paragraph-end links."
               }
             }
           }
@@ -12151,7 +12193,7 @@ export default {
                 "title": "5/8 Descriptive Analysis",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Implicit Importance)",
-                "text": "First, UN Resolution 242 in November 1967 set out the \"Land for Peace\" formula after the Arab League’s Khartoum \"Three Noes\", calling for Israeli withdrawal alongside secure and recognised borders for every state in the region.<br><br>Second, the English text called for withdrawal from \"territories occupied\" rather than \"the territories\", and referred only to a \"refugee problem\" without mentioning Palestinian statehood. Israel kept building the Bar-Lev Line and Allon Plan settlements while the PLO rejected Resolution 242.",
+                "text": "<p>First, UN Security Council Resolution 242 was passed unanimously on 22 November 1967 after Arab leaders issued the Khartoum Summit’s \"Three Noes\" in September 1967. Drafted by British diplomat Lord Caradon, Resolution 242 set out the \"Land for Peace\" principle, linking Israeli military withdrawal from conquered territory with the right of every state in the region to live within secure and recognised borders.</p><p>Second, the English version omitted the word \"the\" before \"territories occupied\", whereas the French text implied all occupied territories. Israel continued building the Bar-Lev Line and Allon Plan frontier settlements, while the PLO rejected Resolution 242 outright because it referred to stateless Palestinians merely as \"the refugee problem\".</p>",
                 "verdict": "AO1 Level 2 (2–3 marks) • AO2 Level 2 (2–3 marks). Accurate knowledge of both diplomatic principles and textual ambiguity, needing sharper analytical focus on long-term Arab-Israeli relations."
               },
               "tier_8m": {
@@ -13854,14 +13896,14 @@ export default {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Statement)",
-                "text": "The Munich Olympics was important because Palestinian terrorists killed eleven Israeli athletes at the games. This shocked the world and made people realise Palestinians were angry about losing their land.",
+                "text": "<p>Black September and the 1972 Munich Olympics were important because Palestinian gunmen killed eleven Israeli athletes and coaches during the Games. Watched by millions on television, the attack shocked the world and forced people to notice Palestinian anger, though many Western countries condemned the PLO as terrorists.</p>",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Simple statement identifying the attack, but contains zero explanation of the dual shifts in international recognition or counter-terrorism policy."
               },
               "tier_5m": {
                 "title": "5/8 Descriptive Narrative",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Descriptive Account)",
-                "text": "The Munich Olympics was important because it took place during a major international sporting event in West Germany in September 1972. Members of the Black September group broke into the Olympic Village and captured eleven Israeli coaches and athletes.<br><br>After a failed rescue attempt at the airport, all eleven hostages and five terrorists were killed. This was important because it was broadcast live on television to millions of people, which made the world pay attention to the Palestinians, but also made many Western countries view them as dangerous terrorists.",
+                "text": "<p>First, on 5 September 1972, eight Black September gunmen broke into the Olympic Village in Munich, killing two Israelis and taking nine hostages while demanding the release of Palestinian prisoners. After a failed West German police rescue at Fürstenfeldbruck airbase killed all nine hostages, 900 million people watched the tragedy live on satellite television.</p><p>Second, this changed international reactions in two ways. World leaders could no longer ignore stateless Palestinians as a quiet refugee footnote, yet Western governments strongly condemned Palestinian terrorism, tightened airport security, and refused official contact with the PLO, while Israeli Prime Minister Golda Meir launched air strikes and Mossad’s covert Operation Wrath of God.</p>",
                 "verdict": "AO2 Level 2 (2–3 marks) • AO1 Level 2 (2–3 marks). Good descriptive knowledge of the hostage crisis and airport shootout, but largely tells the story rather than analysing how specific international diplomatic attitudes and policies changed."
               },
               "tier_8m": {
@@ -15595,7 +15637,7 @@ export default {
               "The Yom Kippur War (October 1973)"
             ],
             "prompt": "Use the structure strip and causal connectives below to structure your response.",
-            "model": "In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.<br><br>After Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.<br><br>On 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.",
+            "model": "<p>In March 1969, Egyptian President Nasser launched the static War of Attrition along the Suez Canal so Israel’s 1967 ceasefire line would not harden into a permanent border. As artillery exchanges raged across the Bar-Lev Line and Israeli Phantom jets bombed deep near Cairo, Soviet leader Leonid Brezhnev deepened USSR involvement by deploying surface-to-air missiles and combat pilots, prompting the USA to broker an August 1970 ceasefire.</p><p>After Anwar Sadat succeeded Nasser in September 1970, Israeli Prime Minister Golda Meir and Washington ignored his February 1971 offer to reopen the Suez Canal for an Israeli Sinai pullback, while Moscow held back offensive weapons during superpower détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to signal independence to Washington, while secretly planning a limited two-front war with Syria using Soviet SAM-6 and anti-tank missiles to break the diplomatic deadlock.</p><p>On 6 October 1973 (Yom Kippur), 80,000 Egyptian troops crossed the Suez Canal using water turbines to breach the Bar-Lev Line as Syria attacked the Golan Heights. Heavy Israeli losses prompted US President Richard Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet resupplies, allowing Ariel Sharon to cross the canal and trap Egypt’s Third Army. Following Soviet intervention threats, a US nuclear alert, and OAPEC’s 17 October oil embargo, the superpowers enforced UN Resolution 338 on 22 October, breaking stalemate and pivoting Sadat toward US mediation.</p>",
             "model_tiers": {
               "tier_2m": {
                 "title": "2/8 Simple Narrative",
@@ -15616,7 +15658,7 @@ export default {
                 "score": "8 / 8 Marks",
                 "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.<br><br>After Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.<br><br>On 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.",
+                "text": "<p>In March 1969, Egyptian President Nasser launched the static War of Attrition along the Suez Canal so Israel’s 1967 ceasefire line would not harden into a permanent border. As artillery exchanges raged across the Bar-Lev Line and Israeli Phantom jets bombed deep near Cairo, Soviet leader Leonid Brezhnev deepened USSR involvement by deploying surface-to-air missiles and combat pilots, prompting the USA to broker an August 1970 ceasefire.</p><p>After Anwar Sadat succeeded Nasser in September 1970, Israeli Prime Minister Golda Meir and Washington ignored his February 1971 offer to reopen the Suez Canal for an Israeli Sinai pullback, while Moscow held back offensive weapons during superpower détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to signal independence to Washington, while secretly planning a limited two-front war with Syria using Soviet SAM-6 and anti-tank missiles to break the diplomatic deadlock.</p><p>On 6 October 1973 (Yom Kippur), 80,000 Egyptian troops crossed the Suez Canal using water turbines to breach the Bar-Lev Line as Syria attacked the Golan Heights. Heavy Israeli losses prompted US President Richard Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet resupplies, allowing Ariel Sharon to cross the canal and trap Egypt’s Third Army. Following Soviet intervention threats, a US nuclear alert, and OAPEC’s 17 October oil embargo, the superpowers enforced UN Resolution 338 on 22 October, breaking stalemate and pivoting Sadat toward US mediation.</p>",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Organised beginning–developments–outcome narrative with explicit causal links and own knowledge beyond the stimulus."
               }
             },
@@ -15666,15 +15708,29 @@ export default {
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the PFLP airplane hijacks of 1970. [4 marks]",
-            "model": "<p>One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>",
+            "model": "<p>One consequence of the PFLP airplane hijacks on 6 September 1970 was King Hussein’s military crackdown and the expulsion of the PLO from Jordan. When George Habash’s PFLP blew up three hijacked Western airliners at Dawson’s Field on world television, Hussein feared losing his throne and ordered his Bedouin army to shell Amman camps on 16 September 1970, driving PLO forces to Lebanon by 1971.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of the 1970 airplane hijacks was that fighting broke out in Jordan and the PLO had to leave.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple general assertion with no specific names, dates, or causal explanation."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of the September 1970 PFLP hijackings at Dawson’s Field was that King Hussein ordered Jordanian troops to attack Palestinian militias during Black September, forcing the PLO out of Jordan.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, but needs clearer explanation of why Hussein acted and where the PLO relocated."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 ★",
                 "score": "4 / 4 Marks",
-                "level": "Level 2 Top",
+                "level": "Level 2 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>",
-                "verdict": "AO1/AO2 (4/4 marks)."
+                "text": "<p>One consequence of the PFLP airplane hijacks on 6 September 1970 was King Hussein’s military crackdown and the expulsion of the PLO from Jordan. When George Habash’s PFLP blew up three hijacked Western airliners at Dawson’s Field on world television, Hussein feared losing his throne and ordered his Bedouin army to shell Amman camps on 16 September 1970, driving PLO forces to Lebanon by 1971.</p>",
+                "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Clear consequence linking PFLP defiance directly to King Hussein’s crackdown and PLO relocation to Lebanon."
               }
             }
           },
@@ -15689,6 +15745,20 @@ export default {
             "question": "Explain one consequence of the OAPEC oil embargo during the Yom Kippur War (1973). [4 marks]",
             "model": "<p>One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of the OAPEC oil embargo was that petrol became expensive and Western countries had fuel shortages.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple consequence statement lacking specific figures or diplomatic impact."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of the October 1973 OAPEC oil embargo was that world oil prices quadrupled, causing long petrol queues and inflation across America and Europe and pushing the USA to step up peace diplomacy.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate detail on economic impact, though diplomatic follow-up via Kissinger’s shuttle diplomacy is undeveloped."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 ★",
                 "score": "4 / 4 Marks",
@@ -15708,15 +15778,29 @@ export default {
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock",
             "workbook_source": "capstone",
             "question": "Explain the importance of Israel’s consolidation of control of the occupied territories for Arab-Israeli relations in the years 1967–73. [8 marks]",
-            "model": "<p>First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>",
+            "model": "<p>First, Israel’s consolidation of control over territories captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped provoke renewed warfare by 1973. By formally annexing East Jerusalem, building the 20-metre sand Bar-Lev Line along the closed Suez Canal, and establishing Allon Plan settlements and Gush Emunim campaigns in the West Bank while brushing aside Sadat’s 1971 Sinai offer, Israel convinced Arab leaders that UN Resolution 242 would never bring peaceful withdrawal. Consequently, Israel’s entrenchment directly shaped Arab-Israeli relations in 1967–73 by driving Egypt and Syria into the 1969–70 War of Attrition and the October 1973 Yom Kippur War.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000–350,000 new 1967 refugees fuelled armed Palestinian resistance that destabilised the region. Denied self-determination under Israeli military rule, recruits joined Yasser Arafat’s Fatah after the 1968 Battle of Karameh and radical groups such as the PFLP and Black September, leading to the 1970 Dawson’s Field hijackings, Jordan’s civil war, and the 1972 Munich massacre. Therefore, Israeli consolidation transformed Arab-Israeli relations by turning Palestinian guerrilla violence and Israeli reprisals into a permanent regional barrier to peace.</p>",
             "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top (Basic Statement)",
+                "text": "<p>Israel’s consolidation of control over the occupied territories was important because Israel annexed East Jerusalem, built Jewish settlements in the West Bank, and fortified the Suez Canal. This angered Egypt, Syria, and Palestinians and led to renewed fighting and guerrilla attacks between 1967 and 1973.</p>",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple generalisation lacking specific policies, dates, or explanation of how consolidation reshaped relations."
+              },
+              "tier_5m": {
+                "title": "5/8 Descriptive Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Implicit Links)",
+                "text": "<p>First, after winning the Six-Day War in June 1967, the Knesset annexed East Jerusalem and Israel built the Bar-Lev Line along the east bank of the Suez Canal in 1968–69. Israel also introduced the Allon Plan for frontier settlements in the Jordan Valley and rejected Anwar Sadat’s February 1971 offer to reopen the canal in return for Sinai withdrawal.</p><p>Second, over one million Palestinians lived under Israeli military rule and 300,000 to 350,000 refugees fled during the 1967 war. Militant groups such as Fatah and the PFLP gained recruits after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Black September in Jordan, and the 1972 Munich Olympics attack.</p>",
+                "verdict": "AO1 Level 2 (3 marks) • AO2 Level 2 (2 marks). Good factual coverage across both state conflict and Palestinian resistance, but lacks explicit end-of-paragraph analysis linking back to Arab-Israeli relations."
+              },
               "tier_8m": {
                 "title": "8/8 Grade 9 ★",
                 "score": "8 / 8 Marks",
-                "level": "Level 3 Top",
+                "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>",
-                "verdict": "AO1/AO2 (8/8 marks)."
+                "text": "<p>First, Israel’s consolidation of control over territories captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped provoke renewed warfare by 1973. By formally annexing East Jerusalem, building the 20-metre sand Bar-Lev Line along the closed Suez Canal, and establishing Allon Plan settlements and Gush Emunim campaigns in the West Bank while brushing aside Sadat’s 1971 Sinai offer, Israel convinced Arab leaders that UN Resolution 242 would never bring peaceful withdrawal. Consequently, Israel’s entrenchment directly shaped Arab-Israeli relations in 1967–73 by driving Egypt and Syria into the 1969–70 War of Attrition and the October 1973 Yom Kippur War.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000–350,000 new 1967 refugees fuelled armed Palestinian resistance that destabilised the region. Denied self-determination under Israeli military rule, recruits joined Yasser Arafat’s Fatah after the 1968 Battle of Karameh and radical groups such as the PFLP and Black September, leading to the 1970 Dawson’s Field hijackings, Jordan’s civil war, and the 1972 Munich massacre. Therefore, Israeli consolidation transformed Arab-Israeli relations by turning Palestinian guerrilla violence and Israeli reprisals into a permanent regional barrier to peace.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Clear two-strand analysis showing how consolidation locked in both state warfare and militant resistance across 1967–73."
               }
             }
           }
@@ -17739,7 +17823,7 @@ export default {
                 "title": "2/4 Basic Knowledge",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 Top (Supported Statement)",
-                "text": "One consequence of the March 1979 Treaty of Washington was that the Arab League suspended Egypt and moved its headquarters from Cairo to Tunis.",
+                "text": "One consequence of the March 1979 Treaty of Washington was that angry Arab states suspended Egypt from the Arab League and moved its headquarters from Cairo to Tunis.",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual support, needing wider explanation of why Egypt was boycotted and how anger fuelled Sadat’s 1981 assassination."
               },
               "tier_4m": {
@@ -17784,14 +17868,14 @@ export default {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Statement)",
-                "text": "President Carter and Camp David were important because Carter brought Sadat and Begin together in America in 1978 when their talks had broken down, helping them agree a plan that led to the 1979 peace treaty.",
+                "text": "<p>President Carter and Camp David were important because Carter invited Sadat and Begin to America in September 1978 when their peace talks had broken down. Over two weeks of talks, Carter helped them agree a framework for peace that led directly to the 1979 Egypt-Israel peace treaty.</p>",
                 "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Valid basic statement on mediation, lacking specific details of the 13-day summit, US aid, or Sinai terms."
               },
               "tier_5m": {
                 "title": "5/8 Descriptive Analysis",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Implicit Importance)",
-                "text": "First, President Jimmy Carter invited Anwar Sadat and Menachem Begin to Camp David in September 1978 after direct talks following Jerusalem and Ismailia had stalled. Over thirteen days, Carter shuttled personally between their cabins and promised generous US economic and military aid to reach a compromise.<br><br>Second, the Camp David Accords signed on 17 September 1978 agreed a \"Land for Peace\" framework for complete Israeli withdrawal from the Sinai Peninsula in exchange for diplomatic recognition, providing the blueprint for the March 1979 Treaty of Washington.",
+                "text": "<p>First, in September 1978, US President Jimmy Carter invited Anwar Sadat and Menachem Begin to Camp David in Maryland after direct talks following Sadat’s 1977 Jerusalem visit and Begin’s Ismailia visit had stalled over Sinai settlements. Over thirteen days, Carter shuttled between their cabins carrying fresh compromise drafts and promised generous US economic and military aid.</p><p>Second, on 17 September 1978, the three leaders signed the Camp David Accords, setting out a \"Land for Peace\" framework for full Israeli withdrawal from the Sinai Peninsula and diplomatic recognition alongside a vague five-year autonomy plan for Palestinians. This agreement paved the way for the Treaty of Washington on 26 March 1979.</p>",
                 "verdict": "AO1 Level 2 (2–3 marks) • AO2 Level 2 (2–3 marks). Good factual detail across both paragraphs, needing stronger analytical focus on how separating Sinai from Palestinian autonomy unlocked bilateral peace."
               },
               "tier_8m": {
@@ -19493,27 +19577,27 @@ export default {
             "question": "3. Explain the importance of Israel’s invasion of Lebanon (1982) for international attitudes towards the Palestinian issue. [8 marks]",
             "prompt": "Write two developed paragraphs explaining HOW and WHY the 1982 invasion changed world opinion (1: Bombardment & siege of Beirut; 2: Sabra & Shatila massacres and global sympathy).",
             "examiner_tip": "Keep every paragraph tied to INTERNATIONAL ATTITUDES—do not just narrate Operation Peace for Galilee. Note: Paper 2 awards 0 SPaG marks.",
-            "model": "Israel’s June 1982 invasion of Lebanon was highly important for international attitudes because the scale of Operation Peace for Galilee and the two-month siege of West Beirut damaged Israel’s image abroad. Cutting off food, water, and electricity while bombing a crowded capital to expel the PLO killed thousands of civilians, prompting sharp criticism even from Western allies including the USA. Consequently, Israel’s 1982 invasion of Lebanon eroded uncritical Western support for Israel and shifted international attitudes towards acknowledging the human cost of the Palestinian issue.\n\nFurthermore, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops surrounded the camps and allowed Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Nightly television coverage horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution. As a result, the aftermath of the Lebanon invasion transformed international attitudes towards the Palestinian issue, generating unprecedented global sympathy for stateless Palestinians.",
+            "model": "<p>First, Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) severely damaged Israel’s moral standing among Western allies because of its scale and heavy civilian toll. Advancing far beyond southern Lebanon after the London shooting of Israel’s ambassador, Defence Minister Ariel Sharon’s forces bombed towns and besieged PLO headquarters in West Beirut for two months, cutting off food, water, and electricity to a crowded capital and killing thousands of civilians. Consequently, Israel’s 1982 invasion shifted international attitudes towards the Palestinian issue by eroding uncritical Western sympathy and drawing sharp criticism even from the United States.</p><p>Second, the September 1982 Sabra and Shatila massacres shocked global television audiences and transformed international sympathy for stateless Palestinians. After US envoy Philip Habib oversaw the PLO’s evacuation to Tunis, Israeli forces sealed off the Sabra and Shatila refugee camps and allowed allied Lebanese Christian Phalange militiamen inside, who murdered between 800 and 3,500 mostly unarmed Palestinian civilians over two nights. Israel’s own 1983 Kahan Commission forced Sharon to resign after huge protests in Tel Aviv. Therefore, the Lebanon invasion reshaped international attitudes towards the Palestinian issue by exposing Palestinian vulnerability and increasing global pressure for a lasting political settlement.</p>",
             "model_tiers": {
               "tier_2m": {
                 "title": "2/8 Narrative Only",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 (Basic Description)",
-                "text": "Israel invaded Lebanon in June 1982 in Operation Peace for Galilee and surrounded Beirut until the PLO moved to Tunis. Later many civilians died at Sabra and Shatila, which made countries angry at Israel.",
+                "text": "<p>Israel’s 1982 invasion of Lebanon was important because Israeli troops besieged West Beirut for two months and later allowed Lebanese Christian Phalange fighters into the Sabra and Shatila refugee camps, where hundreds of Palestinians were killed. This shocked people around the world and turned many countries critical of Israel.</p>",
                 "verdict": "Describes events accurately but barely analyses how or why international attitudes changed."
               },
               "tier_4m": {
                 "title": "4/8 Single Developed Point",
                 "score": "4 / 8 Marks",
                 "level": "Level 2 (Some Analysis of Importance)",
-                "text": "Israel’s 1982 invasion of Lebanon changed international attitudes because the two-month siege of West Beirut cut off water and electricity and killed thousands of civilians, drawing criticism from Western governments. Sympathy for Palestinians grew even stronger in September 1982 when Phalange militiamen killed hundreds of refugees in Sabra and Shatila while Israeli troops ringed the camps.",
+                "text": "<p>First, Israel launched Operation Peace for Galilee in June 1982 after extremists shot Israel’s ambassador in London. Defence Minister Ariel Sharon’s army pushed deep into Lebanon and besieged West Beirut for two months, cutting off food, water, and electricity while bombing the city and killing thousands of Lebanese civilians, until US envoy Philip Habib arranged the PLO’s evacuation to Tunis in August.</p><p>Second, in September 1982, Israeli troops surrounded the Sabra and Shatila refugee camps and allowed allied Christian Phalange militiamen inside, where between 800 and 3,500 Palestinian refugees were killed over two nights. Israel’s Kahan Commission later forced Sharon to resign, while television coverage horrified viewers abroad.</p>",
                 "verdict": "Accurate knowledge and clear link to international criticism; separate into two fully explained analytical paragraphs for 8/8."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 WAGOLL",
                 "score": "8 / 8 Marks",
                 "level": "Level 3 (Sustained Analysis of Importance + Precise AO1)",
-                "text": "Israel’s June 1982 invasion of Lebanon was highly important for international attitudes because the scale of Operation Peace for Galilee and the two-month siege of West Beirut damaged Israel’s image abroad. Cutting off food, water, and electricity while bombing a crowded capital to expel the PLO killed thousands of civilians, prompting sharp criticism even from Western allies including the USA. Consequently, Israel’s 1982 invasion of Lebanon eroded uncritical Western support for Israel and shifted international attitudes towards acknowledging the human cost of the Palestinian issue.\n\nFurthermore, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops surrounded the camps and allowed Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Nightly television coverage horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution. As a result, the aftermath of the Lebanon invasion transformed international attitudes towards the Palestinian issue, generating unprecedented global sympathy for stateless Palestinians.",
+                "text": "<p>First, Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) severely damaged Israel’s moral standing among Western allies because of its scale and heavy civilian toll. Advancing far beyond southern Lebanon after the London shooting of Israel’s ambassador, Defence Minister Ariel Sharon’s forces bombed towns and besieged PLO headquarters in West Beirut for two months, cutting off food, water, and electricity to a crowded capital and killing thousands of civilians. Consequently, Israel’s 1982 invasion shifted international attitudes towards the Palestinian issue by eroding uncritical Western sympathy and drawing sharp criticism even from the United States.</p><p>Second, the September 1982 Sabra and Shatila massacres shocked global television audiences and transformed international sympathy for stateless Palestinians. After US envoy Philip Habib oversaw the PLO’s evacuation to Tunis, Israeli forces sealed off the Sabra and Shatila refugee camps and allowed allied Lebanese Christian Phalange militiamen inside, who murdered between 800 and 3,500 mostly unarmed Palestinian civilians over two nights. Israel’s own 1983 Kahan Commission forced Sharon to resign after huge protests in Tel Aviv. Therefore, the Lebanon invasion reshaped international attitudes towards the Palestinian issue by exposing Palestinian vulnerability and increasing global pressure for a lasting political settlement.</p>",
                 "verdict": "Full marks: two sustained analytical paragraphs directly explaining shifts in international attitudes with precise detail."
               }
             }
@@ -20987,14 +21071,14 @@ export default {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Statement)",
-                "text": "The First Intifada was important because mass Palestinian protests and stone-throwing in Gaza and the West Bank showed Israel and the world that military occupation could not carry on forever, pushing leaders towards peace negotiations.",
+                "text": "<p>The First Intifada was important because mass Palestinian protests, strikes, and stone-throwing across Gaza and the West Bank showed Israel and the world that military occupation could not carry on forever. Harsh Israeli crackdowns appeared on television, pushing leaders towards peace talks and leading to the Oslo Accords.</p>",
                 "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Valid general point about pressure for peace, but lacks specific factual detail (UNLU, Rabin’s \"Iron Fist\", Hamas, 1988 Algiers/Geneva shifts)."
               },
               "tier_4m": {
                 "title": "4/8 Descriptive",
                 "score": "4 / 8 Marks",
                 "level": "Level 2 (Implicit Links)",
-                "text": "From December 1987, Palestinians across Gaza and the West Bank organised strikes, tax boycotts, and demonstrations through the underground UNLU, while Defence Minister Yitzhak Rabin’s harsh \"Iron Fist\" beatings and curfews damaged Israel’s image on international television.<br><br>During the uprising, militant Palestinian Islamists founded Hamas in Gaza, King Hussein dropped Jordan’s claim to the West Bank in July 1988, and Yasser Arafat declared Palestinian independence in November 1988 before renouncing terrorism at the UN in Geneva in December 1988.",
+                "text": "<p>First, starting in December 1987 after a fatal army lorry crash in Gaza, Palestinians across Gaza and the West Bank staged mass funerals, strikes, tax refusals, and boycotts led by the underground UNLU. Defence Minister Yitzhak Rabin’s \"Iron Fist\" curfews, school closures, and house demolitions were broadcast on television in Europe and the USA, while around 1,200 Palestinians and 160 Israelis died by 1993.</p><p>Second, during the uprising, Islamists founded Hamas in Gaza in late 1987 and King Hussein dropped Jordan’s claim to the West Bank in July 1988. Fearing local rivals would eclipse him, Yasser Arafat backed a two-state solution in November 1988 and renounced terrorism at the UN in Geneva in December 1988.</p>",
                 "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Strong factual recall across both Israeli and Palestinian developments, but describes events rather than explicitly explaining how they unlocked two-state negotiations."
               },
               "tier_8m": {
@@ -22727,7 +22811,7 @@ export default {
                 "title": "5/8 Sequenced Account",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Sequenced Narrative)",
-                "text": "The peace process began in 1992 when Yitzhak Rabin was elected Prime Minister of Israel. Secret negotiations in Norway resulted in mutual recognition, leading to the Oslo I Accord signed on the White House lawn in September 1993.<br><br>Next, the 1994 Cairo Agreement established Palestinian self-rule in Gaza and Jericho under the Palestinian Authority. In September 1995, the Oslo II agreement divided the West Bank into Areas A, B, and C.<br><br>However, extremists on both sides opposed peace. Baruch Goldstein killed 29 Palestinians in Hebron, leading to Hamas suicide bombings. Finally, on 4 November 1995, Israeli extremist Yigal Amir assassinated Rabin in Tel Aviv, halting the peace process.",
+                "text": "<p>Attempts at a solution gained momentum after Israel elected Labour Prime Minister Yitzhak Rabin in June 1992. With public talks deadlocked, Foreign Minister Shimon Peres backed secret negotiations in Oslo, Norway in 1993, leading Rabin and Yasser Arafat to sign the Oslo I Accord on the White House lawn on 13 September 1993.</p><p>Following this, Israeli troops withdrew from Gaza and Jericho in May 1994 and the Palestinian National Authority (PNA) was set up under Arafat. In October 1994, Israel and Jordan signed a peace treaty, and in September 1995 Oslo II divided the West Bank into Areas A, B, and C.</p><p>However, extremists attacked the agreements: Jewish settler Baruch Goldstein murdered 29 worshippers in Hebron in February 1994, Hamas launched suicide bus bombings, and Israeli extremist Yigal Amir assassinated Rabin on 4 November 1995, stalling peace.</p>",
                 "verdict": "AO2 Level 2 (2–3 marks) • AO1 Level 2 (2–3 marks). Accurately details the 3 phases with factual dates and agreements, but lacks explicit causal linking words explaining the interaction between extremist resistance and the political collapse of the peace momentum."
               },
               "tier_8m": {
@@ -22786,6 +22870,20 @@ export default {
             "question": "Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]",
             "model": "<p>One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of the 1973–74 oil crisis was that America got much more involved in sorting out peace in the Middle East.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple general assertion without specific detail on Kissinger, shuttle diplomacy, or the USSR."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of the 1973–74 oil crisis was that oil prices quadrupled, prompting US Secretary of State Henry Kissinger to use shuttle diplomacy between 1974 and 1975 to arrange Sinai pullbacks and sideline the USSR.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, though causal explanation of how this reshaped superpower diplomacy could be tighter."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
@@ -22807,6 +22905,20 @@ export default {
             "question": "Explain one consequence of the 1982 Israeli invasion of Lebanon. [4 marks]",
             "model": "<p>One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of the 1982 Israeli invasion of Lebanon was that the PLO had to leave Beirut and move away.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple consequence statement lacking specific detail on Tunis, Sabra and Shatila, or Hezbollah."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of the June 1982 invasion of Lebanon was that the PLO evacuated Beirut for Tunis, while the Sabra and Shatila massacres forced Ariel Sharon to resign and led to Hezbollah forming in southern Lebanon.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate knowledge of multiple outcomes, though causal links between events are brief."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
@@ -22828,6 +22940,20 @@ export default {
             "question": "Explain one consequence of the Israel–Jordan peace treaty (1994). [4 marks]",
             "model": "<p>One consequence of the October 1994 Israel–Jordan peace treaty signed by Prime Minister Yitzhak Rabin and King Hussein was full diplomatic normalisation and secure Eastern borders between the two neighbours. Unlocked by the 1993 Oslo I breakthrough with the PLO, the treaty ended forty-six years of formal war, settled border and Jordan River water-sharing disputes, and opened tourism, trade, and US debt relief for Jordan.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of the 1994 Israel–Jordan peace treaty was that the two countries stopped being enemies and agreed peaceful relations.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple general assertion without specific names, border/water terms, or wider diplomatic detail."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of the October 1994 Israel–Jordan peace treaty signed by Yitzhak Rabin and King Hussein was that Jordan became the second Arab country to make peace with Israel, settling border and water disputes.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, though consequences for trade, tourism, and border security need development."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
@@ -22849,6 +22975,20 @@ export default {
             "question": "Explain one consequence of US involvement in the Gulf War (1991). [4 marks]",
             "model": "<p>One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Assertion)",
+                "text": "One consequence of US involvement in the 1991 Gulf War was that the PLO lost support and became much weaker.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple assertion lacking specific explanation of Arafat backing Saddam Hussein or Gulf funding cuts."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Supported Statement)",
+                "text": "One consequence of US involvement in the 1991 Gulf War was that Yasser Arafat backed Iraq’s Saddam Hussein, causing wealthy Gulf states to cut off vital funding to the PLO and leaving it weakened.",
+                "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate detail on Gulf funding cuts, though the link to Arafat entering Madrid and Oslo talks is implicit."
+              },
               "tier_4m": {
                 "title": "4/4 Grade 9 ★",
                 "score": "4 / 4 Marks",
@@ -22868,15 +23008,29 @@ export default {
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock",
             "workbook_source": "capstone",
             "question": "Explain the importance of changing superpower policies and the end of the Cold War for attempts to find a solution in the Middle East. [8 marks]",
-            "model": "<p>First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.</p><p>Second, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.</p>",
+            "model": "<p>First, the end of the Cold War and the collapse of the Soviet Union between 1989 and 1991 removed the military and diplomatic shield that had sustained Arab opposition to compromise. For decades, Moscow had armed and backed Arab confrontation states and the PLO; once the USSR collapsed, Arab hardliners and Yasser Arafat lost their superpower sponsor. At the same time, Arafat’s decision to back Saddam Hussein against the US-led coalition in the 1991 Gulf War cost the PLO vital financial backing from wealthy Gulf states. Consequently, changing superpower policies proved crucial for attempts to find a solution in the Middle East by stripping Arab leaders and the PLO of a viable military option and pushing them towards negotiation.</p><p>Second, the Cold War’s end left the United States with unrivalled post-war leverage to drive peace diplomacy forward without Soviet obstruction. Using that position after the 1991 Gulf War, President George H. W. Bush co-sponsored the October 1991 Madrid Peace Conference, bringing Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. That diplomatic momentum helped pave the way for the secret Oslo backchannel, the 1993 Oslo I White House handshake under President Bill Clinton, the 1994 Israel–Jordan Peace Treaty, and 1995 Oslo II. Therefore, shifting superpower policies and the Cold War’s end transformed attempts to find a solution in the Middle East by enabling US-backed peace agreements.</p>",
             "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top (Basic Statement)",
+                "text": "<p>The end of the Cold War was important because the Soviet Union collapsed, so Arab countries and the PLO lost Soviet weapons and support. This left the United States as the strongest superpower, allowing American presidents to bring Israel and Arab leaders together for peace talks like Madrid and Oslo.</p>",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). General statement of superpower shift without specific dates, Gulf War context, or conference/treaty details."
+              },
+              "tier_5m": {
+                "title": "5/8 Descriptive Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Implicit Links)",
+                "text": "<p>First, between 1989 and 1991, the Cold War ended and the Soviet Union collapsed, meaning Arab hardliners and the PLO lost their superpower sponsor and diplomatic shield. Around the same time, Yasser Arafat backed Iraq’s Saddam Hussein during the 1991 Gulf War, which caused wealthy Gulf states to cut off vital funding to the PLO.</p><p>Second, the United States used its strong post-war position after the 1991 Gulf War to co-sponsor the October 1991 Madrid Peace Conference under President George H. W. Bush, bringing Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face. Later, President Bill Clinton hosted Yitzhak Rabin and Yasser Arafat at the White House to sign the Oslo I Accord in September 1993, followed by the 1994 Israel–Jordan Peace Treaty.</p>",
+                "verdict": "AO1 Level 2 (3 marks) • AO2 Level 2 (2 marks). Strong factual sequence from 1989 to 1994, but describes developments rather than explicitly explaining how superpower changes drove peace attempts."
+              },
               "tier_8m": {
                 "title": "8/8 Grade 9 ★",
                 "score": "8 / 8 Marks",
-                "level": "Level 3 Top",
+                "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.</p><p>Second, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.</p>",
-                "verdict": "AO1/AO2 (8/8 marks)."
+                "text": "<p>First, the end of the Cold War and the collapse of the Soviet Union between 1989 and 1991 removed the military and diplomatic shield that had sustained Arab opposition to compromise. For decades, Moscow had armed and backed Arab confrontation states and the PLO; once the USSR collapsed, Arab hardliners and Yasser Arafat lost their superpower sponsor. At the same time, Arafat’s decision to back Saddam Hussein against the US-led coalition in the 1991 Gulf War cost the PLO vital financial backing from wealthy Gulf states. Consequently, changing superpower policies proved crucial for attempts to find a solution in the Middle East by stripping Arab leaders and the PLO of a viable military option and pushing them towards negotiation.</p><p>Second, the Cold War’s end left the United States with unrivalled post-war leverage to drive peace diplomacy forward without Soviet obstruction. Using that position after the 1991 Gulf War, President George H. W. Bush co-sponsored the October 1991 Madrid Peace Conference, bringing Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. That diplomatic momentum helped pave the way for the secret Oslo backchannel, the 1993 Oslo I White House handshake under President Bill Clinton, the 1994 Israel–Jordan Peace Treaty, and 1995 Oslo II. Therefore, shifting superpower policies and the Cold War’s end transformed attempts to find a solution in the Middle East by enabling US-backed peace agreements.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Clear two-factor analysis of Soviet collapse and US post-Cold War leverage, tied explicitly to Middle East peace efforts."
               }
             }
           }

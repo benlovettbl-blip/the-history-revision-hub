@@ -1,65 +1,223 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "last_updated": "2026-12-07",
-  "purpose": "Permanent Examiner Calibration Memory Bank combining official exam-board mark schemes with real-life senior examiner standardisation verdicts. Feeds both (1) GCSE/KS3 model-answer calibration gates and (2) live AI Coach rubric diagnosis & feedback in functions/api/coach_feedback.js.",
+  "purpose": "Permanent Examiner Calibration Memory Bank combining official Pearson Edexcel 1HI0 marking/standardisation principles with senior examiner real-world timed-exam calibration. Feeds (1) automated GCSE/KS3 model-answer audit gates and (2) live AI Coach rubric diagnosis & feedback in functions/api/coach_feedback.js.",
+  "confidentiality_note": "Contains strictly generic, abstracted exam-board methodology and word-count envelopes. Zero live exam paper text, candidate script quotes, or personal examiner details.",
   "standardisation_protocol": {
-    "cadence": "Pause for a quick single-sample standardisation check whenever a new question stem, exam board, or Key Stage band is introduced or drifts out of envelope.",
+    "cadence": "Pause for a quick single-sample standardisation check whenever a new question stem, exam board (AQA 8145 / OCR J198), or Key Stage band (KS3 Y7-Y9) is introduced or drifts out of envelope.",
     "division_of_labour": {
-      "official_mark_schemes": "Authoritative on Assessment Objectives (AOs), level descriptors, cap rules, provenance rules, and SPaG.",
-      "senior_examiner_teacher": "Authoritative on timed-exam realism, authentic pupil prose vs AI phrasing, realistic mid-tier quality, and practical marking borderline calls."
+      "official_mark_schemes": "Authoritative on Assessment Objectives (AOs), positive best-fit marking, level descriptors, aspect ceilings, provenance rules, and SPaG.",
+      "senior_examiner_teacher": "Authoritative on timed-exam realism, authentic Year 11 pupil prose vs AI sheen, realistic Low/Mid/High separation, and practical marking judgement."
     }
   },
   "universal_prose_rules": {
-    "zero_ai_sheen": "Strictly ban academic/LLM thesaurus phrasing (e.g. 'etiology', 'manifestations of spiritual sickness', 'top-down relationship', 'overarching theological framework'). Every model answer must read like an authentic, articulate Year 11 pupil writing under timed exam pressure in plain, direct English.",
-    "positive_marking_realism": "Calibrate tiers against real Edexcel positive best-fit marking: full marks means meeting the top-level descriptor consistently, not writing a university essay. Mid-tiers must show authentic partial-credit patterns (e.g. chronological listing with thin linkage, or good SFD without sustained criteria/wrap-up links) rather than artificial 30-word stubs.",
-    "spag_realism": "On +4 SPaG questions, 3/4 is the normal intermediate baseline; 4/4 requires consistent accuracy plus a wide range of genuine historical specialist terms (e.g. miasma, four humours, vaccination, antibiotics) across a developed response."
+    "zero_ai_sheen": "Strictly ban academic/LLM thesaurus phrasing (e.g. 'etiology', 'manifestations of spiritual sickness', 'top-down relationship', 'overarching theological framework', 'baseline punishments', 'criminalising rural survival') AND robotic exam-rubric meta-phrases inside 12m/16m essays (never write 'Finally, from own knowledge,' or 'However, from own knowledge,'—use natural openings like 'A third and final reason why...', 'Furthermore,...', or 'However,...'). Every model answer must read like an articulate Year 11 pupil writing clearly under timed exam pressure.",
+    "positive_marking_realism": "Calibrate against positive best-fit marking: full marks means consistently meeting the top-level descriptor, not writing a university essay. Mid-tiers must show authentic partial-credit patterns (e.g. chronological listing with thin linkage, or strong SFD without explicit wrap-up links/criteria) rather than artificial 30-50w stubs.",
+    "spag_realism": "On +4 SPaG questions (Paper 1 Q5/6 and Paper 3 Q3d), 3/4 is the normal intermediate default; 4/4 requires consistent accuracy plus a wide range of genuine historical specialist terms across a developed response."
   },
   "stems": {
-    "edexcel_12m_explain": {
+    "edexcel_feature_2": {
       "status": "LOCKED",
-      "applies_to": [
-        "Edexcel Paper 1 (Thematic)",
-        "Edexcel Paper 2B (British Depth)",
-        "Edexcel Paper 3 (Modern Depth)"
-      ],
-      "timed_exam_minutes": 18,
+      "applies_to": ["Edexcel Paper 1 Q1a/1b (2m each)", "Edexcel Paper 2B Q1 (4m = 2x2m)"],
+      "marking_mode": "Points-based (1m valid feature + 1m supplementary supporting detail)",
       "word_budget": {
-        "top_tier": { "min": 250, "max": 310, "note": "Real 12/12 spills onto page 2 of a standard A4 exam booklet with 3 richly developed paragraphs and wide-ranging SFD." },
-        "mid_tier": { "min": 170, "max": 235, "note": "High-value L3/L4 borderline (8–10/12): strong SFD and explanation, but missing unmistakable end-of-paragraph question-word Link mini-judgements (or capped at 8/12 for <3 aspects)." },
-        "low_tier": { "min": 55, "max": 95, "note": "L1/L2 descriptive/simple assertion (~4–5/12)." }
+        "top_tier": { "min": 22, "max": 38, "note": "Per 2m feature (50-75w for a combined 4m pair; 66-130w for a 3x2m 6m bundled set). Concise, direct pupil English—no padding." },
+        "low_tier": { "min": 10, "max": 22, "note": "1/2: feature identified without supporting detail (25-58w for a 3x2m 6m bundled set)." },
+        "bundled_6m_top": { "min": 66, "max": 130 },
+        "bundled_6m_low": { "min": 25, "max": 58 }
       },
       "examiner_rules": [
-        "Strictly 3 developed PEEL paragraphs covering 3 distinct aspects of content (no separate 4th conclusion paragraph).",
-        "PEEL Bookend Technique: mirror the exact words of the question at the start of each paragraph (Point) AND in an unmistakable wrap-up Link/mini-judgement at the end of every paragraph ('Therefore, this caused [exact question words] because...'), yielding ~6 question-word echoes across the answer.",
-        "Implicit endings that drift into synonyms without explicitly tying back to the question stem typically sit at 9–10/12 rather than 12/12 when marked at speed.",
-        "Fewer than 3 aspects of content caps even analytical answers at 8/12."
+        "Additional detail does not need to be an unrelated new fact—it should supplement the named feature directly.",
+        "Keep strictly inside the named site or depth-study date boundary."
+      ]
+    },
+    "edexcel_followup_4": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 1 Q2b (4m Historic Environment)"],
+      "marking_mode": "Points-based (4 linked 1-mark steps)",
+      "word_budget": {
+        "top_tier": { "min": 65, "max": 135, "note": "Clear 4-part structured response naming a real, specific existing archive/record (widened to 135w to accommodate the 4 printed step headers)." },
+        "mid_tier": { "min": 35, "max": 78, "note": "2/4: valid detail + question, but vague/generic source (e.g. 'RAMC records', 'history website')." },
+        "low_tier": { "min": 15, "max": 32, "note": "1/4: valid detail only or question unrelated to wider enquiry." }
+      },
+      "examiner_rules": [
+        "Part (a) must come from source CONTENT (quote or paraphrase), never provenance.",
+        "Part (b) must connect to the wider enquiry in the question stem, not merely fact-check one word.",
+        "Part (c) must name a specific, already-existing historical source (not generic 'RAMC records' or 'conduct an interview').",
+        "Part (d) must explicitly show what data inside that source answers the Part (b) question."
+      ]
+    },
+    "edexcel_comparison_4": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 1 Q3 Similarity/Difference (4m)"],
+      "marking_mode": "Level of Response best-fit (AO2 comparison + AO1 detail)",
+      "word_budget": {
+        "top_tier": { "min": 65, "max": 95, "note": "4/4: 1 clear explained similarity or difference backed by exact facts from BOTH named periods." },
+        "mid_tier": { "min": 30, "max": 52, "note": "2/4: detail from only one period, OR details from both periods without explicitly stating the similarity/difference." },
+        "low_tier": { "min": 15, "max": 30, "note": "1/4: simple assertion without period-specific detail." }
+      },
+      "examiner_rules": [
+        "Explicitly explain the similarity or difference (AO2) AND support BOTH named centuries/periods with accurate detail (AO1).",
+        "One well-supported comparison earns full 4/4—never pad with a second comparison."
+      ]
+    },
+    "edexcel_consequence_4": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 2P Q1a/1b Consequence (4m each)"],
+      "marking_mode": "Level of Response best-fit (AO2 consequence link + AO1 detail)",
+      "word_budget": {
+        "top_tier": { "min": 48, "max": 75, "note": "4/4 matching real handwritten scripts: 1 clear consequence + explicit causal link ('this meant/led to') + specific supporting knowledge." },
+        "mid_tier": { "min": 25, "max": 45, "note": "2/4: identifies what happened afterwards without clearly explaining the link or with thin knowledge." },
+        "low_tier": { "min": 14, "max": 25, "note": "1/4: simple generalised consequence statement." }
+      },
+      "examiner_rules": [
+        "Consequence strictly means what happened AFTER and AS A RESULT of the event (never causes or events from the wrong decade).",
+        "Keep language direct and concise—real 4/4 Year 11 answers are ~50-70 words."
+      ]
+    },
+    "edexcel_inference_4": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 3 Q1 Inference (4m = 2x2m)"],
+      "marking_mode": "Points-based (2 x [1m valid inference + 1m supporting source detail])",
+      "word_budget": {
+        "top_tier": { "min": 55, "max": 90, "note": "4/4: 2 distinct inferences in own words, each backed by a short quote/detail from Source A. Zero own knowledge." },
+        "mid_tier": { "min": 30, "max": 52, "note": "2/4: 1 valid supported inference plus 1 surface paraphrase/comprehension statement." },
+        "low_tier": { "min": 15, "max": 30, "note": "1/4: unsupported inference or mostly copying the source." }
+      },
+      "examiner_rules": [
+        "Must go beyond copying source text or repeating the question stem—use own words to make a genuine deduction.",
+        "Do not infer generic 'feelings' unless directly answering the question focus; zero marks for own knowledge or provenance."
+      ]
+    },
+    "edexcel_interp_diff_4": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 3 Q3b How Interpretations Differ (4m)"],
+      "marking_mode": "Level of Response best-fit (AO4)",
+      "word_budget": {
+        "top_tier": { "min": 65, "max": 100, "note": "4/4: clearly identifies the NATURE of the difference of view/focus and supports with brief quotes/details from BOTH interpretations." },
+        "mid_tier": { "min": 35, "max": 55, "note": "2/4: quotes surface details ('Interp 1 says X whereas Interp 2 says Y') without defining the overall difference of view." },
+        "low_tier": { "min": 15, "max": 32, "note": "1/4: vague assertion ('one is positive, one is negative') without support." }
+      },
+      "examiner_rules": [
+        "Must refer to the Interpretations (not Sources B/C) and explicitly define the overarching difference of view or emphasis.",
+        "Zero marks for provenance or own knowledge on Q3b."
+      ]
+    },
+    "edexcel_interp_why_4": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 3 Q3c Why Interpretations Differ (4m)"],
+      "marking_mode": "Level of Response best-fit (AO4)",
+      "word_budget": {
+        "top_tier": { "min": 70, "max": 105, "note": "4/4: explains why historians reached different views by linking specific details from Sources B & C to the arguments in Interpretations 1 & 2 (or valid differing focus/emphasis)." },
+        "mid_tier": { "min": 35, "max": 55, "note": "2/4: simply matches 'Interp 1 used Source B, Interp 2 used Source C' without showing which details support each view." },
+        "low_tier": { "min": 15, "max": 32, "note": "1/4: repeats Q3b or guesses generic author bias/date/nationality." }
+      },
+      "examiner_rules": [
+        "Never judge interpretations by author nationality, date, or bias (historiography is capped at L1), and never treat interpretations as primary sources.",
+        "Best route for 4/4: explicitly pair concrete details from Source B and Source C with the matching claims in Interpretations 1 and 2."
+      ]
+    },
+    "edexcel_utility_8": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 1 Q2a (8m)", "Edexcel Paper 3 Q3a (8m)"],
+      "marking_mode": "Level of Response best-fit across 3 AO3 strands per source, then best-fit across both sources",
+      "word_budget": {
+        "top_tier": { "min": 210, "max": 265, "note": "8/8: 2 balanced paragraphs (Source A/B, then Source B/C), NO comparison or overall conclusion needed. Each integrates Content + specific NOP affecting value for the enquiry + qualitative Own Knowledge." },
+        "mid_tier": { "min": 115, "max": 160, "note": "5/8 (L2): solid content + some own knowledge, but generic/stand-alone provenance or uneven across the two sources." },
+        "low_tier": { "min": 45, "max": 75, "note": "2/8 (L1): simple extraction/paraphrase + generic 'from the time / biased'." }
+      },
+      "examiner_rules": [
+        "Only ONE specific aspect of NOP (Nature, Origin, or Purpose) is needed per source—it must be actively used to validate or challenge usefulness for the exact enquiry, never bolted on.",
+        "Contextual knowledge should qualitatively confirm, challenge, or quantify the source (e.g. checking typicality).",
+        "Do NOT compare the two sources or write an overall conclusion saying which is more useful."
+      ]
+    },
+    "edexcel_narrative_8": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 2P Q2 Narrative Account (8m)"],
+      "marking_mode": "Level of Response best-fit (AO2 linked sequence + AO1 detail, 3 aspects for L3)",
+      "word_budget": {
+        "top_tier": { "min": 210, "max": 275, "note": "8/8 matching real handwritten scripts (~1.25-1.5 pages): 3-4 chronological phases (Beginning -> Catalyst/Turning Point -> Outcome) with explicit causal linkage ('this meant', 'as a result', 'the final straw was') and 3+ aspects of content." },
+        "mid_tier": { "min": 115, "max": 160, "note": "5/8 (top L2) matching real handwritten scripts: clear sequence of events but thin linkage or underdeveloped detail." },
+        "low_tier": { "min": 45, "max": 75, "note": "2/8 (L1): simple generalised narrative of 1-2 events." }
+      },
+      "examiner_rules": [
+        "Must cover at least 3 aspects of content to access Level 3.",
+        "Must maintain clear chronology from beginning through middle to outcome strictly inside the question dates, using explicit cause-and-effect connectives.",
+        "Never write in the first person (diary/letter format)."
+      ]
+    },
+    "edexcel_importance_8": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 2P Q3 Importance of X for Y (8m each)"],
+      "marking_mode": "Level of Response best-fit (AO2 significance/consequence of X for Y + AO1 detail)",
+      "word_budget": {
+        "top_tier": { "min": 185, "max": 240, "note": "8/8 matching real handwritten scripts (~1 full exam page): 2-3 crisp analytical paragraphs explaining WHAT DIFFERENCE X made for Y, with explicit end-of-paragraph links back to Y." },
+        "mid_tier": { "min": 105, "max": 145, "note": "5/8 (top L2): explains importance of X generally or slips into narrative without tightly maintaining the relationship between X and Y." },
+        "low_tier": { "min": 45, "max": 75, "note": "2/8 (L1): simple description of X." }
+      },
+      "examiner_rules": [
+        "Importance strictly means 'what difference did X make for/to Y'—do NOT turn Q3 into a Q2 chronological story.",
+        "End every paragraph with a clear mini-judgement tying X directly back to the exact second half of the question (Y)."
+      ]
+    },
+    "edexcel_12m_explain": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 1 Q4 (12m)", "Edexcel Paper 2B Q2 (12m)", "Edexcel Paper 3 Q2 (12m)"],
+      "timed_exam_minutes": 18,
+      "marking_mode": "Level of Response best-fit (AO2 before AO1; 3 aspects ceiling at 8/12)",
+      "word_budget": {
+        "top_tier": { "min": 250, "max": 310, "note": "12/12 spills onto page 2 of an A4 exam booklet: 3 richly developed PEEL paragraphs with wide-ranging SFD and unmistakable PEEL Bookend Links." },
+        "mid_tier": { "min": 165, "max": 230, "note": "8-9/12 (L3/borderline L4): strong SFD and explanation, missing unmistakable wrap-up question-word Links (or capped at 8/12 for <3 aspects)." },
+        "low_tier": { "min": 55, "max": 95, "note": "4-5/12 (L1/L2): descriptive or simple unsupported points." }
+      },
+      "examiner_rules": [
+        "Strictly 3 developed PEEL paragraphs covering 3 distinct aspects of content—no separate 4th conclusion and no prioritising of causes.",
+        "PEEL Bookend Technique: mirror the exact words of the question at the start of each paragraph (Point) AND in an unmistakable wrap-up Link/mini-judgement at the end ('Therefore, this caused [question words] because...'), giving ~6 question echoes across the answer.",
+        "Fewer than 3 aspects of content caps even analytical responses at 8/12."
       ],
       "ai_coach_feedback_hooks": [
-        "If a pupil writes strong factual explanation in 3 paragraphs but ends with implicit synonyms instead of explicitly reusing the question's words, praise the Level 4 knowledge/analysis and coach them to add a 1-sentence 'Therefore...' wrap-up Link using the exact question stem to lock in the top marks.",
-        "If a pupil covers only the 2 stimulus bullet points without a 3rd own-knowledge aspect, gently flag the 3-aspect ceiling and prompt one own-knowledge factor."
+        "If a pupil writes strong factual explanation in 3 paragraphs but ends with implicit synonyms instead of explicitly reusing the question's words, praise the analysis positively and coach them to add a 1-sentence 'Therefore...' wrap-up Link using the exact question stem.",
+        "If a pupil stays inside the 2 stimulus bullet points without a 3rd aspect of content, gently flag the 3-aspect ceiling and prompt one own-knowledge factor."
       ]
     },
     "edexcel_16m_agree": {
       "status": "LOCKED",
-      "applies_to": [
-        "Edexcel Paper 1 (Thematic, +4 SPaG)",
-        "Edexcel Paper 2B (British Depth, 0 SPaG)"
-      ],
+      "applies_to": ["Edexcel Paper 1 Q5/6 (16+4 SPaG)", "Edexcel Paper 2B Q3/4 (16m, 0 SPaG)"],
       "timed_exam_minutes": 25,
+      "marking_mode": "Level of Response best-fit (AO2 10m + AO1 6m; 3 aspects ceiling at 11/16)",
       "word_budget": {
-        "top_tier": { "min": 330, "max": 410, "note": "Unmistakable 16/16 High-tier benchmark (~1.5–2 exam booklet pages): Thesis Intro + 3 cleanly separated developed PEEL paragraphs + weighed Conclusion with sustained criteria, written in authentic Grade 9 Year 11 prose (zero AI sheen)." },
-        "mid_tier": { "min": 180, "max": 250, "note": "Authentic Level 3 Mid-tier (~9–11/16): solid SFD across two sides, but misses either clear 3rd aspect separation, sustained criteria, or consistent wrap-up Links—never a 50-word stub." },
-        "low_tier": { "min": 60, "max": 100, "note": "Authentic Level 1/2 Low-tier (~4–6/16): simple/one-sided or undeveloped assertions." }
+        "top_tier": { "min": 330, "max": 410, "note": "Unmistakable 16/16 (~1.5-2 exam pages): Thesis Intro + 3 cleanly separated developed PEEL paragraphs + weighed Conclusion with sustained criteria, plain Year 11 English, zero AI sheen." },
+        "mid_tier": { "min": 180, "max": 250, "note": "Authentic L3 (9-11/16): solid SFD across two sides, but misses clear 3rd aspect separation, sustained criteria, or consistent wrap-up Links—never a 50-word stub." },
+        "low_tier": { "min": 60, "max": 100, "note": "Authentic L1/L2 (4-6/16): simple/one-sided or undeveloped assertions." }
       },
       "examiner_rules": [
-        "Focus on unmistakable band separation (Low / Mid / High) rather than hair-splitting 15 vs 16 inside examiner tolerance; the app's High tier should always sit clearly at 16/16.",
-        "Officially Pearson credits 'three aspects of content' as AO1 exemplification (not strictly three paragraphs) under positive best-fit marking (e.g. Sample 2 at 236w cleared L3 into 12–13/16, NOT 16/16).",
-        "Model-answer & coaching rule: always separate 3+ distinct aspects cleanly into 3 developed body paragraphs with explicit PEEL wrap-up Links and sustained judgement criteria (e.g. elite vs ordinary, short-term vs long-term) so pupils unambiguously secure 16/16.",
-        "Strip all AI sheen ('etiology', 'top-down relationship', 'baseline punishments', 'criminalising rural survival') in favour of direct, natural Grade 9 Year 11 English."
+        "Focus on unmistakable Low / Mid / High separation so High is always cleanly 16/16.",
+        "Officially Pearson credits 'three aspects of content' as AO1 exemplification (not strictly 3 paragraphs), but our models and coaching ALWAYS separate 3+ aspects into 3 distinct developed paragraphs with wrap-up Links and sustained criteria (e.g. elite vs ordinary, short-term vs long-term) so pupils unambiguously earn 16/16.",
+        "Must stay focused on the statement in the question even when disagreeing."
       ],
       "ai_coach_feedback_hooks": [
-        "When a pupil squeezes two distinct historical aspects into a single paragraph (e.g. Four Humours + Miasma together), praise the knowledge positively and coach them to split them into separate developed paragraphs so the examiner unambiguously credits 3+ aspects of content.",
-        "If a pupil writes a 230–250w two-body-paragraph essay with a bolt-on conclusion, diagnose it as high Level 3 / borderline Level 4 and coach them to establish clear criteria in Paragraph 1 and develop a 3rd separated aspect."
+        "When a pupil squeezes two distinct aspects into one paragraph (e.g. Four Humours + Miasma), credit the knowledge positively and coach them to split into separate developed paragraphs so the examiner unambiguously credits 3+ aspects.",
+        "If a pupil writes a ~230w essay with a bolt-on conclusion that contradicts Paragraph 1, praise the factual detail and coach them to establish clear criteria in their opening line and sustain it through the conclusion."
+      ]
+    },
+    "edexcel_interp_verdict_16": {
+      "status": "LOCKED",
+      "applies_to": ["Edexcel Paper 3 Q3d Interpretations (16+4 SPaG)"],
+      "timed_exam_minutes": 25,
+      "marking_mode": "Level of Response best-fit across 3 AO4 strands (Judgement + Analysis of both interpretations + Contextual Knowledge)",
+      "word_budget": {
+        "top_tier": { "min": 350, "max": 430, "note": "16/16: evaluates BOTH Interpretation 2 (main focus) and Interpretation 1 with precise own contextual knowledge, explicitly indicates HOW different views are conveyed (tone/language, emphasis, or selection of details), and sustains a justified verdict." },
+        "mid_tier": { "min": 190, "max": 260, "note": "Authentic L3 (9-11/16): discusses both views with own knowledge but omits how views are conveyed or relies on a bolt-on conclusion." },
+        "low_tier": { "min": 65, "max": 105, "note": "Authentic L1/L2 (4-6/16): one interpretation only or surface paraphrase without own knowledge." }
+      },
+      "examiner_rules": [
+        "Interpretation 2 is the anchor focus of the question, but Level 4 requires evaluating BOTH Interpretations 1 and 2.",
+        "To unlock top of Level 4 (15-16/16), the answer MUST indicate HOW the historians convey their views (tone/language, emphasis, or selection of details)—integrated naturally in plain Year 11 English.",
+        "Do not turn Q3d into an AO3 primary-source provenance critique of Sources B & C."
+      ],
+      "ai_coach_feedback_hooks": [
+        "If a pupil evaluates both interpretations with good own knowledge but never mentions HOW each author conveys their view (tone, emphasis, or chosen details), praise their balanced analysis and coach them to add 1-2 short observations on each historian's emphasis or tone to unlock top Level 4."
       ]
     }
   }

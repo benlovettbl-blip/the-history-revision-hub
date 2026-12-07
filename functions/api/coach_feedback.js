@@ -11,6 +11,13 @@
  *   2) `gemini-4-hydrogen` (`POST /v1/interactions`, `store: false`) for asset-first SEND coaching JSON.
  */
 
+import {
+  detectEdexcelStem,
+  getCoachCalibrationGuidance,
+} from './examiner_calibration_bank.js';
+
+export { detectEdexcelStem, getCoachCalibrationGuidance };
+
 const DECISIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/decisions';
 const INTERACTIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1/interactions';
 
@@ -270,7 +277,7 @@ export function buildDecisionQuestions(payload) {
     questions.links_back_to_question = {
       type: 'noul',
       instructions:
-        'Does PUPIL_DRAFT clearly link its historical evidence back to the exact wording, impact, or judgement asked in QUESTION?',
+        'Does PUPIL_DRAFT clearly wrap up its paragraph by linking its historical evidence back to the exact wording, impact, or judgement asked in QUESTION (rather than ending with an implicit synonym)?',
     };
   }
 
@@ -396,15 +403,22 @@ function describeCoachingMove(move, payload) {
         'Give them ONLY that one concrete clue + a "so what?" nudge (do NOT write the evaluation for them), and anchor `starter_suggestion` directly to that source origin and exact enquiry focus (e.g. "Because Source A is a private diary from 1916, it is useful for an enquiry into...").',
       ].join(' ');
     case 'link_to_question':
-      return 'Celebrate their strong historical evidence in this paragraph first! Then, BEFORE they start another paragraph, nudge them to finish THIS paragraph with ONE sentence linking directly back to the exact wording of the question.';
+      return 'Celebrate their strong historical evidence in this paragraph first! Then, BEFORE they start another paragraph, nudge them to finish THIS paragraph with ONE PEEL Bookend wrap-up sentence (e.g. starting with "Therefore..." or "As a result...") reusing the exact wording of the question.';
     case 'polish_conclusion':
       return 'The pupil is showing you ONLY their essay conclusion — do NOT ask them to write earlier body paragraphs or cover both sources! Celebrate their clear final judgement, then offer ONE concrete way to sharpen this conclusion (e.g., weighing why their chosen factor mattered more than another factor, or anchoring it with one crisp piece of evidence).';
     case 'add_causal_link':
       return 'Praise their historical fact, then nudge them to add ONE short "because" or "this meant that" sentence explaining why or how it mattered.';
     case 'add_second_point':
-      return /\buseful\b/i.test(payload.questionText || '')
-        ? 'Celebrate that they hit the Sweet Spot on this source (combining source details, own knowledge, and provenance)! Then invite them to move on to their second paragraph and repeat that exact same pattern on the other source (without writing it for them).'
-        : 'Celebrate that their first paragraph is now really solid and well-supported! Then let them know they are ready to move on to their next paragraph (e.g., a second distinct factor or side from the reading, without writing it for them).';
+      if (/\buseful\b/i.test(payload.questionText || '')) {
+        return 'Celebrate that they hit the Sweet Spot on this source (combining source details, own knowledge, and provenance)! Then invite them to move on to their second paragraph and repeat that exact same pattern on the other source (without writing it for them or asking for a comparison/conclusion).';
+      }
+      if (payload.questionType === 'gcse_exam' && payload.marks === 12) {
+        return 'Celebrate that their first PEEL paragraph is really solid and well-linked! Invite them to move on to their next distinct paragraph (and if they only used printed bullet points, remind them one own-knowledge aspect is needed — no separate fourth conclusion paragraph).';
+      }
+      if (payload.questionType === 'gcse_exam' && payload.marks >= 16) {
+        return 'Celebrate that their first paragraph is solid! Invite them to move on to their next paragraph so each distinct historical aspect sits cleanly in its own paragraph, keeping their main judgement criteria clear throughout.';
+      }
+      return 'Celebrate that their first paragraph is now really solid and well-supported! Then let them know they are ready to move on to their next paragraph (e.g., a second distinct factor or side from the reading, without writing it for them).';
     case 'polish_and_stretch':
       return 'Celebrate how solid their answer already is, and offer ONE tiny stretch nudge (e.g., adding one precise term, date, or linking back to the question).';
     default:
@@ -432,6 +446,7 @@ export function buildHydrogenSystemInstruction(payload) {
     '6. ZERO REPEATED STARTERS: NEVER repeat any phrase in PREVIOUS_STARTERS and NEVER start `starter_suggestion` with words already written in PUPIL_DRAFT. Always write a fresh 5-12 word continuation starter ending with "..." that flows smoothly onto the end of their draft.',
     '7. SEND BREVITY: Keep text ultra-clear and scannable — 1-2 short sentences for `what_you_nailed`, 1 short sentence for `one_next_upgrade` (strictly ONE next step only), and a short `reading_clue` like "Look back at paragraph [2.1]".',
     '8. GENTLE LITERACY / SPaG TIP (`spag_tip`): Support whole-school literacy kindly! ONLY if you spot a clear spelling slip (especially key History terms), a missing capital letter on a proper noun (e.g. "elizabeth" -> "Elizabeth"), or a missing full stop/run-on sentence, write ONE short, warm sentence fixing at most 1-2 items. Never overwhelm SEND learners; if SPaG is fine, return "".',
+    '9. AUTHENTIC PUPIL VOICE (ZERO AI SHEEN): Write `one_next_upgrade` and `starter_suggestion` in natural, everyday British pupil English. Avoid stiff academic or AI thesaurus phrasing (never use words like "etiology", "overarching framework", "manifestations", "hegemony", or "paradigm").',
   ].join('\n');
 }
 
@@ -469,6 +484,10 @@ export function buildHydrogenInput(payload, move) {
   }
   if (detectUnfinishedFragment(payload.pupilAnswer)) {
     lines.push('DRAFT_NOTE: PUPIL_DRAFT appears to contain an unfinished sentence fragment — if helpful, gently encourage them to finish that thought.');
+  }
+  const calibration = getCoachCalibrationGuidance(payload);
+  if (calibration) {
+    lines.push(`EXAMINER_CALIBRATION_GUIDANCE (stem: ${calibration.stem}): ${calibration.coachingNotes}`);
   }
   lines.push(`PUPIL_DRAFT:\n"""\n${payload.pupilAnswer}\n"""`);
   return lines.join('\n\n');
