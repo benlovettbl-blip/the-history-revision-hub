@@ -713,7 +713,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
         partB: matchB ? matchB[1].trim() : 'Describe one feature of Whitechapel policing. [2 marks]',
         partC: extra.partC,
         features: [
-          ...(q1Obj.features || []),
+          ...(q1Obj.features || []).slice(0, 2),
           { name: extra.partCName, answer: extra.partCAnswer },
         ],
         rawQuestion: rawQ1,

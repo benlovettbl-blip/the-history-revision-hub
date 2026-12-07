@@ -5247,6 +5247,163 @@ export default {
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Cardinal Wolsey’s financial reforms (the Tudor subsidy). [4 marks]",
+            "model": "<p>One feature of the Tudor subsidy was replacing frozen medieval 1334 fixed tax quotas with direct income assessments. Royal commissioners valued each taxpayer’s current annual land income, goods, or wages on a progressive scale, raising over £322,000 across Wolsey’s ministry.</p><p>A second feature was the 1522 national wealth survey used to extract forced loans. Initially presented as a military muster, the survey valued lay and Church fortunes accurately to collect £260,000 in loans—provoking bitter pushback from MPs in the 1523 Parliament.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Tudor subsidy was replacing frozen medieval 1334 fixed tax quotas with direct income assessments. Royal commissioners valued each taxpayer’s current annual land income, goods, or wages on a progressive scale, raising over £322,000 across Wolsey’s ministry.</p><p>A second feature was the 1522 national wealth survey used to extract forced loans. Initially presented as a military muster, the survey valued lay and Church fortunes accurately to collect £260,000 in loans—provoking bitter pushback from MPs in the 1523 Parliament.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the Blackfriars legatine court (June–July 1529). [4 marks]",
+            "model": "<p>One feature of Blackfriars was Queen Catherine of Aragon’s dramatic courtroom appeal on 21 June 1529. Kneeling publicly before Henry VIII, Catherine swore before God that her brief teenage marriage to Prince Arthur was unconsummated, rejected Wolsey as biased, and appealed directly to Rome.</p><p>A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Acting on secret orders from Habsburg-pressured Pope Clement VII, Campeggio suspended the London court for Rome’s summer recess before Clement recalled the case permanently to Rome.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Blackfriars was Queen Catherine of Aragon’s dramatic courtroom appeal on 21 June 1529. Kneeling publicly before Henry VIII, Catherine swore before God that her brief teenage marriage to Prince Arthur was unconsummated, rejected Wolsey as biased, and appealed directly to Rome.</p><p>A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Acting on secret orders from Habsburg-pressured Pope Clement VII, Campeggio suspended the London court for Rome’s summer recess before Clement recalled the case permanently to Rome.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Cardinal Wolsey’s enclosure commissions of 1517. [4 marks]",
+            "model": "<p>One feature of the 1517 enclosure commissions was sending royal investigators across thirty-five counties to identify landlords who had illegally fenced off village arable fields and common pasture since 1488 to graze profitable sheep flocks.</p><p>A second feature was prosecuting 264 wealthy landowners—including peers, bishops, and knights—in Chancery and Star Chamber and ordering illegal hedges pulled down, which won praise from poor villagers yet earned bitter gentry hostility.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the 1517 enclosure commissions was sending royal investigators across thirty-five counties to identify landlords who had illegally fenced off village arable fields and common pasture since 1488 to graze profitable sheep flocks.</p><p>A second feature was prosecuting 264 wealthy landowners—including peers, bishops, and knights—in Chancery and Star Chamber and ordering illegal hedges pulled down, which won praise from poor villagers yet earned bitter gentry hostility.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Cardinal Wolsey fell from power in October 1529. [12 marks]",
+            "stimulus": [
+              "the failure of the divorce proceedings at Blackfriars (1529)",
+              "the influence of Anne Boleyn and court nobles"
+            ],
+            "model": "<p>First, the collapse of the Blackfriars legatine court in July 1529 shattered Wolsey’s sole remaining justification for holding supreme power. For two years Wolsey had assured Henry VIII that papal diplomacy would annul his marriage to Catherine of Aragon; once Catherine appealed to Rome, Campeggio adjourned Blackfriars on 30 July for summer recess, and Charles V-dominated Pope Clement VII recalled the suit to Rome, Henry realised Papal Legate Wolsey could never deliver the divorce.</p><p>Second, Anne Boleyn and her aristocratic allies—her father Viscount Rochford and uncles/allies the Dukes of Norfolk and Suffolk—exploited Henry’s fury to poison his trust in Wolsey. Keeping Wolsey away from Henry during the autumn 1529 progress at Grafton, the Boleyn faction whispered that Cardinal Wolsey secretly valued papal authority above his King’s marriage, while nobles eagerly revenged fifteen years of Star Chamber humiliations, enclosure prosecutions, and the 1526 Eltham purge.</p><p>Finally, beyond the prompts, Wolsey’s humiliating foreign and domestic isolation—culminating in the August 1529 Treaty of Cambrai and memories of the 1525 Amicable Grant—left him without a single defender. When France and Charles V made peace behind England’s back at Cambrai in August 1529, Wolsey’s pro-French strategy lay in ruins alongside his domestic unpopularity, prompting Henry to indict him under Praemunire in October 1529.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, the collapse of the Blackfriars legatine court in July 1529 shattered Wolsey’s sole remaining justification for holding supreme power. For two years Wolsey had assured Henry VIII that papal diplomacy would annul his marriage to Catherine of Aragon; once Catherine appealed to Rome, Campeggio adjourned Blackfriars on 30 July for summer recess, and Charles V-dominated Pope Clement VII recalled the suit to Rome, Henry realised Papal Legate Wolsey could never deliver the divorce.</p><p>Second, Anne Boleyn and her aristocratic allies—her father Viscount Rochford and uncles/allies the Dukes of Norfolk and Suffolk—exploited Henry’s fury to poison his trust in Wolsey. Keeping Wolsey away from Henry during the autumn 1529 progress at Grafton, the Boleyn faction whispered that Cardinal Wolsey secretly valued papal authority above his King’s marriage, while nobles eagerly revenged fifteen years of Star Chamber humiliations, enclosure prosecutions, and the 1526 Eltham purge.</p><p>Finally, beyond the prompts, Wolsey’s humiliating foreign and domestic isolation—culminating in the August 1529 Treaty of Cambrai and memories of the 1525 Amicable Grant—left him without a single defender. When France and Charles V made peace behind England’s back at Cambrai in August 1529, Wolsey’s pro-French strategy lay in ruins alongside his domestic unpopularity, prompting Henry to indict him under Praemunire in October 1529.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+              }
+            }
           }
         ]
       },
@@ -10475,6 +10632,163 @@ export default {
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>The humiliating collapse of the Anne of Cleves marriage was the indispensable catalyst that cracked Henry VIII’s confidence in Thomas Cromwell, yet it only produced imprisonment and execution because Norfolk’s conservative faction weaponised deeper religious divisions and a new teenage bride to turn royal embarrassment into treason.</p><p>Strong evidence proves the Cleves fiasco fatally damaged Cromwell’s standing. Having promoted the October 1539 treaty via Holbein’s portrait to counter the 1538 Franco-Imperial Truce of Nice, Cromwell bore direct blame when forty-eight-year-old Henry’s disguised New Year’s Day greeting at Rochester backfired painfully on royal vanity. Forced into an unconsummated wedding on 6 January 1540—only for Charles V and Francis I to quarrel again by spring, rendering the German alliance redundant—furious Henry resented the minister who had ‘put his neck in a yoke’ and struggled to free him quickly. This directly explains why the Cleves failure fatally undermined Cromwell’s standing, stripping away both his diplomatic rationale and the King’s personal goodwill.</p><p>Nevertheless, an embarrassing diplomatic marriage alone need not have cost Cromwell his head—after all, Henry created him Earl of Essex as late as April 1540! What turned embarrassment into lethal danger was the deep religious gulf exposed since the June 1539 Act of Six Articles. From my own knowledge, orthodox Catholic Henry detested Sacramentarian radicals who denied transubstantiation, whereas evangelical-leaning Vicegerent Cromwell quietly patronised reformers in London and English-held Calais. Consequently, deep religious divergence created lethal suspicion between King and minister even before the Cleves marriage collapsed.</p><p>Crucially, the Duke of Norfolk and Bishop Stephen Gardiner fused both marital and religious grievances into a brilliant court trap. Repeating the 1529 Boleyn playbook, Norfolk placed his lively teenage niece Catherine Howard inside Anne’s household and hosted riverside suppers where aging Henry fell infatuated, while Gardiner fed Henry dossiers accusing Cromwell of shielding Calais heretics to subvert the Six Articles. Once Norfolk convinced Henry that Cromwell was both a secret heretic and an obstacle to marrying Catherine Howard—whom Henry wed on 28 July, the exact day Cromwell died—Cromwell was doomed via Attainder.</p><p>Overall, while Norfolk’s faction and religious friction over the Six Articles supplied the fatal treason charges, the failure of the Cleves marriage was the main reason because it shattered Cromwell’s shield of royal favour first and gave Henry a desperate motive to replace both his fourth wife and her architect.</p>",
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Cromwell’s reforms to the Privy Council and regional government. [4 marks]",
+            "model": "<p>One feature was streamlining the sprawling 50-man Royal Council into a compact Privy Council of roughly twenty professional administrators equipped with a dedicated clerk and formal minute book.</p><p>A second feature was unifying outlying jurisdictions under royal law via the 1536 Act Resuming Liberties, the 1536 Laws in Wales Act introducing shires and Welsh MPs, and reorganising York’s permanent Council of the North (1537).</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was streamlining the sprawling 50-man Royal Council into a compact Privy Council of roughly twenty professional administrators equipped with a dedicated clerk and formal minute book.</p><p>A second feature was unifying outlying jurisdictions under royal law via the 1536 Act Resuming Liberties, the 1536 Laws in Wales Act introducing shires and Welsh MPs, and reorganising York’s permanent Council of the North (1537).</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Thomas Cromwell’s role in the fall of Anne Boleyn (1536). [4 marks]",
+            "model": "<p>One feature of Cromwell’s role was turning household gossip into a treasonous court conspiracy after clashing with Anne over monastic revenues and foreign policy. On 30 April 1536 Cromwell detained musician Mark Smeaton at Stepney until he confessed to adultery.</p><p>A second feature was sweeping away the entire Boleyn faction and Privy Chamber rivals inside nineteen days—arresting Norris, Brereton, Weston, and George Boleyn so Cranmer annulled Anne’s marriage before her 19 May execution.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Cromwell’s role was turning household gossip into a treasonous court conspiracy after clashing with Anne over monastic revenues and foreign policy. On 30 April 1536 Cromwell detained musician Mark Smeaton at Stepney until he confessed to adultery.</p><p>A second feature was sweeping away the entire Boleyn faction and Privy Chamber rivals inside nineteen days—arresting Norris, Brereton, Weston, and George Boleyn so Cranmer annulled Anne’s marriage before her 19 May execution.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Thomas Cromwell’s management and use of Parliament between 1529 and 1540. [4 marks]",
+            "model": "<p>One feature was elevating statute law passed by King-in-Parliament into England’s highest constitutional authority across seven sessions of the Reformation Parliament (1529–36), passing 137 statutes reshaping marriage, Supremacy, treason, and Church property.</p><p>A second feature was hands-on Commons management: sitting personally as an MP, drafting persuasive preambles (such as the 1533 ‘empire’ preamble), guiding committees, printing propaganda, and monitoring by-elections.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was elevating statute law passed by King-in-Parliament into England’s highest constitutional authority across seven sessions of the Reformation Parliament (1529–36), passing 137 statutes reshaping marriage, Supremacy, treason, and Church property.</p><p>A second feature was hands-on Commons management: sitting personally as an MP, drafting persuasive preambles (such as the 1533 ‘empire’ preamble), guiding committees, printing propaganda, and monitoring by-elections.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Thomas Cromwell fell from power in summer 1540. [12 marks]",
+            "stimulus": [
+              "the failure of Henry VIII’s marriage to Anne of Cleves",
+              "the Duke of Norfolk, Bishop Gardiner, and religious divisions"
+            ],
+            "model": "<p>First, the humiliating collapse of the Anne of Cleves marriage shattered Henry VIII’s personal confidence in Cromwell’s judgement. Having promoted the October 1539 Cleves match using Holbein’s portrait after the 1538 Truce of Nice, Cromwell took the blame when disguised forty-eight-year-old Henry startled Anne at Rochester on New Year’s Day 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to fall out again by spring, making the German alliance pointless—Henry resented Cromwell deeply.</p><p>Second, conservative rivals led by the Duke of Norfolk and Bishop Stephen Gardiner weaponised both a new teenage bride and fierce religious divisions since the June 1539 Act of Six Articles. Repeating the 1529 Boleyn strategy, Norfolk placed his lively teenage niece Norfolk and Gardiner at court suppers where aging Henry fell infatuated, while Gardiner fed orthodox Catholic Henry dossiers accusing Vicegerent Cromwell of secretly shielding Sacramentarian heretics in Calais who denied transubstantiation.</p><p>Finally, beyond the prompts, Henry’s autocratic suspicion and urgent desire for a swift annulment to wed Norfolk and Gardiner sealed Cromwell’s fate via Parliamentary Attainder. Convinced by Norfolk on 10 June 1540 that Cromwell was stalling the Cleves divorce to impose Lutheranism, Henry condemned him unheard by Attainder, kept him alive in the Tower solely to write non-consummation testimony (annulled 9 July), and beheaded him on 28 July—his fifth wedding day.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, the humiliating collapse of the Anne of Cleves marriage shattered Henry VIII’s personal confidence in Cromwell’s judgement. Having promoted the October 1539 Cleves match using Holbein’s portrait after the 1538 Truce of Nice, Cromwell took the blame when disguised forty-eight-year-old Henry startled Anne at Rochester on New Year’s Day 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to fall out again by spring, making the German alliance pointless—Henry resented Cromwell deeply.</p><p>Second, conservative rivals led by the Duke of Norfolk and Bishop Stephen Gardiner weaponised both a new teenage bride and fierce religious divisions since the June 1539 Act of Six Articles. Repeating the 1529 Boleyn strategy, Norfolk placed his lively teenage niece Norfolk and Gardiner at court suppers where aging Henry fell infatuated, while Gardiner fed orthodox Catholic Henry dossiers accusing Vicegerent Cromwell of secretly shielding Sacramentarian heretics in Calais who denied transubstantiation.</p><p>Finally, beyond the prompts, Henry’s autocratic suspicion and urgent desire for a swift annulment to wed Norfolk and Gardiner sealed Cromwell’s fate via Parliamentary Attainder. Convinced by Norfolk on 10 June 1540 that Cromwell was stalling the Cleves divorce to impose Lutheranism, Henry condemned him unheard by Attainder, kept him alive in the Tower solely to write non-consummation testimony (annulled 9 July), and beheaded him on 28 July—his fifth wedding day.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
               }
             }
           }
@@ -15769,6 +16083,163 @@ export default {
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>Religious grievances were unmistakably the unifying glue and primary catalyst behind the 1536 Pilgrimage of Grace, because only defending the Catholic Church and local monasteries could bind landless northern commons, parish priests, gentry, and peers like Lord Darcy inside one 30,000-strong sworn brotherhood.</p><p>Overwhelming evidence places religion first. Across sparsely populated northern England, religious houses were far more than distant landlords: they sang daily Masses for ancestors in purgatory, sheltered travellers, educated children, and fed the poor. When March 1536’s First Dissolution Act closed lesser priories alongside July’s Ten Articles cutting cherished saint’s-day holidays, popular anxiety boiled over at Louth on 1 October amid rumours commissioners would seize parish silver chalices and tax christenings. Crucially, Robert Aske named the movement a ‘Pilgrimage’, marched beneath the Five Wounds of Christ, restored evicted monks to at least sixteen houses, and placed destroying Lutheran heresy and restoring papal spiritual cure top of December’s Twenty-Four Pontefract Articles. Consequently, religious outrage provided both the unifying ideology and the immediate spark that mobilised northern communities in October 1536.</p><p>Nevertheless, economic distress explains why tens of thousands of upland farmers risked their lives in autumn 1536 rather than earlier in 1534. Back-to-back wet harvests in 1535–36 pushed food prices upward right as commissioners arrived to collect Cromwell’s rare peacetime 1534 subsidy tax, while Cumberland and Westmorland tenants inserted explicit Pontefract demands (Article 13) pulling down gentry enclosures and curbing oppressive gressums entry fines. Therefore, acute economic hardship and resentment over taxation were vital in pushing ordinary northern commons into armed protest.</p><p>Furthermore, from my own knowledge, political and dynastic anger brought crucial gentry and noble leadership—such as Lord Darcy at Pontefract and displaced Percy allies—into the camp. Northern elites resented Cromwell’s 1536 Act Resuming Liberties, despised ‘villain blood’ Cromwell and Rich dominating the Privy Council, and demanded Lady Mary’s restoration to legitimacy. As a result, aristocratic hostility toward Cromwell’s centralising policies supplied the rising with experienced leadership and political weight.</p><p>Overall, while peacetime subsidies, gressums, and noble faction turned discontent explosive in autumn 1536, religious grievances were the main reason: economic protests divided tenants from landlords, whereas defending monasteries and the old faith forged cross-class unity across six northern counties.</p>",
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of opposition to the Reformation from Elizabeth Barton and Bishop John Fisher. [4 marks]",
+            "model": "<p>One feature was popular visionary prophecy led by former Kentish servant Elizabeth Barton (‘the Nun of Kent’), who warned Henry directly he would lose his throne within a month if he married Anne Boleyn before Cromwell hanged her via Attainder in April 1534.</p><p>A second feature was principled episcopal defiance by Bishop John Fisher of Rochester—the sole bishop out of twenty-six to refuse the 1534 Oath—whom furious Henry beheaded in June 1535 after Pope Paul III named him a Cardinal.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was popular visionary prophecy led by former Kentish servant Elizabeth Barton (‘the Nun of Kent’), who warned Henry directly he would lose his throne within a month if he married Anne Boleyn before Cromwell hanged her via Attainder in April 1534.</p><p>A second feature was principled episcopal defiance by Bishop John Fisher of Rochester—the sole bishop out of twenty-six to refuse the 1534 Oath—whom furious Henry beheaded in June 1535 after Pope Paul III named him a Cardinal.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the Twenty-Four Pontefract Articles (December 1536). [4 marks]",
+            "model": "<p>One feature of the Pontefract Articles was defending traditional Catholic faith and dynastic legitimacy, demanding the restoration of dissolved monasteries, papal spiritual headship, destruction of Lutheran books, and restoring Lady Mary’s legitimacy.</p><p>A second feature was combining elite political anger with northern peasant economic grievances—demanding the dismissal and punishment of ‘heretic’ Thomas Cromwell alongside pulling down sheep enclosures and curbing high tenant entry fines (gressums).</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Pontefract Articles was defending traditional Catholic faith and dynastic legitimacy, demanding the restoration of dissolved monasteries, papal spiritual headship, destruction of Lutheran books, and restoring Lady Mary’s legitimacy.</p><p>A second feature was combining elite political anger with northern peasant economic grievances—demanding the dismissal and punishment of ‘heretic’ Thomas Cromwell alongside pulling down sheep enclosures and curbing high tenant entry fines (gressums).</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the Act of Supremacy passed in November 1534. [4 marks]",
+            "model": "<p>One feature of the November 1534 Act of Supremacy was unconditionally recognising Henry VIII and his successors as ‘the only Supreme Head in earth of the Church of England’, dropping the clergy’s 1531 loophole ‘so far as Christ’s law allows’.</p><p>A second feature was transferring full papal powers of Church visitation, clerical discipline, doctrinal reform, and punishing heresy permanently from the downgraded ‘Bishop of Rome’ to the English Crown.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the November 1534 Act of Supremacy was unconditionally recognising Henry VIII and his successors as ‘the only Supreme Head in earth of the Church of England’, dropping the clergy’s 1531 loophole ‘so far as Christ’s law allows’.</p><p>A second feature was transferring full papal powers of Church visitation, clerical discipline, doctrinal reform, and punishing heresy permanently from the downgraded ‘Bishop of Rome’ to the English Crown.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why the Pilgrimage of Grace failed in 1536–37. [12 marks]",
+            "stimulus": [
+              "the role of the Duke of Norfolk at Doncaster",
+              "Robert Aske’s leadership and Bigod’s rising (January 1537)"
+            ],
+            "model": "<p>First, the Duke of Norfolk’s calculating duplicity at Doncaster in November–December 1536 saved an outnumbered Crown without risking battle. Facing over 30,000 armed Pilgrims with barely 8,000 hasty troops along the River Don, Norfolk obeyed Henry’s secret instructions to play for time—receiving the Twenty-Four Pontefract Articles politely and promising a full royal pardon, an untouched pause on monasteries, and a free Parliament at York until winter cold and royal pledges persuaded the invincible rebel host to go home.</p><p>Second, Chief Captain Robert Aske’s conservative royalist ideology and Sir Francis Bigod’s premature January 1537 rising fatally disarmed and split the movement. Because Aske’s Pilgrim Oath swore loyalty to Henry’s person and blamed only ‘evil councillors’ like Cromwell, Aske refused to march south on undefended London in October, trusted Henry’s Christmas flattery at Whitehall, and even helped suppress suspicious knight Sir Francis Bigod’s 1,000-man attacks on Hull and Scarborough in January 1537—which handed Henry the legal excuse to tear up the Doncaster pardon.</p><p>Finally, beyond the prompts, lack of coordination with Lincolnshire and total refusal of southern nobles and gentry to rebel isolated the North. Lincolnshire’s 10,000 rebels had already collapsed by 18 October before Yorkshire marched, while loyal southern peers enabled Henry to send reinforced Norfolk north under martial law in spring 1537 to execute ~178 rebels, hanging Aske in chains at York.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, the Duke of Norfolk’s calculating duplicity at Doncaster in November–December 1536 saved an outnumbered Crown without risking battle. Facing over 30,000 armed Pilgrims with barely 8,000 hasty troops along the River Don, Norfolk obeyed Henry’s secret instructions to play for time—receiving the Twenty-Four Pontefract Articles politely and promising a full royal pardon, an untouched pause on monasteries, and a free Parliament at York until winter cold and royal pledges persuaded the invincible rebel host to go home.</p><p>Second, Chief Captain Robert Aske’s conservative royalist ideology and Sir Francis Bigod’s premature January 1537 rising fatally disarmed and split the movement. Because Aske’s Pilgrim Oath swore loyalty to Henry’s person and blamed only ‘evil councillors’ like Cromwell, Aske refused to march south on undefended London in October, trusted Henry’s Christmas flattery at Whitehall, and even helped suppress suspicious knight Sir Francis Bigod’s 1,000-man attacks on Hull and Scarborough in January 1537—which handed Henry the legal excuse to tear up the Doncaster pardon.</p><p>Finally, beyond the prompts, lack of coordination with Lincolnshire and total refusal of southern nobles and gentry to rebel isolated the North. Lincolnshire’s 10,000 rebels had already collapsed by 18 October before Yorkshire marched, while loyal southern peers enabled Henry to send reinforced Norfolk north under martial law in spring 1537 to execute ~178 rebels, hanging Aske in chains at York.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
               }
             }
           }

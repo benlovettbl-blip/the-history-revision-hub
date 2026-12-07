@@ -4242,6 +4242,31 @@ export default {
               }
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Q2",
+            "type": "narrative_8",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 3",
+            "workbook_source": "wb_fallback",
+            "question": "Write a narrative account analysing the key events in the growth of lawlessness and vigilance committees in California in the years 1848–56. [8 marks]",
+            "stimulus": [
+              "the California Gold Rush (1848–49)",
+              "the San Francisco Vigilance Committee (1851)"
+            ],
+            "model": "<p>Following James Marshall’s January 1848 gold strike at Sutter’s Mill, over 100,000 Forty-Niners flooded into remote California camps where federal US Marshals and courts hardly existed. Fierce competition over diggings, heavy saloon drinking, and anti-immigrant racism fuelled rampant claim-jumping, stagecoach holdups, and violence against Mexican and Chinese miners.</p><p>Because official judges were hundreds of miles away, prospectors improvised rough miners’ courts to settle claim disputes, while crime gangs such as the \"Sydney Ducks\" overwhelmed booming San Francisco. In June 1851, 700 San Francisco businessmen formed a Committee of Vigilance that seized suspects, held secret trials without legal due process, hanged four men, and banished dozens.</p><p>Although the 1851 committee disbanded once arson and robberies briefly fell, political corruption and murder prompted 6,000 armed citizens to revive the San Francisco Vigilance Committee in 1856. While vigilantes restored commercial order for wealthy merchants, their lynch law bypassed constitutional jury trials and inspired copycat vigilante hangings across western mining towns.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Analytical Narrative)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Following James Marshall’s January 1848 gold strike at Sutter’s Mill, over 100,000 Forty-Niners flooded into remote California camps where federal US Marshals and courts hardly existed. Fierce competition over diggings, heavy saloon drinking, and anti-immigrant racism fuelled rampant claim-jumping, stagecoach holdups, and violence against Mexican and Chinese miners.</p><p>Because official judges were hundreds of miles away, prospectors improvised rough miners’ courts to settle claim disputes, while crime gangs such as the \"Sydney Ducks\" overwhelmed booming San Francisco. In June 1851, 700 San Francisco businessmen formed a Committee of Vigilance that seized suspects, held secret trials without legal due process, hanged four men, and banished dozens.</p><p>Although the 1851 committee disbanded once arson and robberies briefly fell, political corruption and murder prompted 6,000 armed citizens to revive the San Francisco Vigilance Committee in 1856. While vigilantes restored commercial order for wealthy merchants, their lynch law bypassed constitutional jury trials and inspired copycat vigilante hangings across western mining towns.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Links chronological trigger, action, and consequence with independent own knowledge."
+              }
+            }
           }
         ]
       },
@@ -5622,6 +5647,73 @@ export default {
               ]
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 1",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the belief in Manifest Destiny in the 1840s. [4 marks]",
+            "model": "<p>One consequence of the belief in Manifest Destiny—coined by John O’Sullivan in 1845—was that tens of thousands of white pioneers felt morally and religiously justified in migrating across Indigenous lands to settle Oregon and California. Convinced Providence ordained American rule from coast to coast, settlers and politicians dismissed Plains nations’ unploughed hunting grounds as \"unused\" wilderness and dismantled the 1834 Permanent Indian Frontier.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the belief in Manifest Destiny—coined by John O’Sullivan in 1845—was that tens of thousands of white pioneers felt morally and religiously justified in migrating across Indigenous lands to settle Oregon and California. Convinced Providence ordained American rule from coast to coast, settlers and politicians dismissed Plains nations’ unploughed hunting grounds as \"unused\" wilderness and dismantled the 1834 Permanent Indian Frontier.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the Donner Party disaster (1846–47). [4 marks]",
+            "model": "<p>One consequence of the Donner Party’s entrapment in Sierra Nevada snows during the winter of 1846–47—in which nearly half of the 87 travellers died and survivors resorted to cannibalism—was a sharp warning to future migrants against untested shortcuts like the Hastings Cutoff. Subsequent wagon trains stuck strictly to established guidebooks, elected experienced trail captains, and timed departures in April–May to clear western mountains before autumn blizzards.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the Donner Party’s entrapment in Sierra Nevada snows during the winter of 1846–47—in which nearly half of the 87 travellers died and survivors resorted to cannibalism—was a sharp warning to future migrants against untested shortcuts like the Hastings Cutoff. Subsequent wagon trains stuck strictly to established guidebooks, elected experienced trail captains, and timed departures in April–May to clear western mountains before autumn blizzards.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Q2 (Mini-Mock)",
+            "type": "narrative_8",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Write a narrative account analysing the key events of the Mormon migration in the years 1846–47. [8 marks]",
+            "stimulus": [
+              "Winter Quarters (1846–47)",
+              "the Great Salt Lake"
+            ],
+            "model": "<p>Following fierce anti-Mormon hostility over rapid community growth, bloc voting, and polygamy that culminated in Joseph Smith’s murder in Illinois in June 1844, new leader Brigham Young decided in 1846 to lead 16,000 Latter-day Saints west beyond US jurisdiction. Forced out of Nauvoo in freezing February weather before spring grass grew, Young halted the exhausted exodus along the Missouri River at Winter Quarters (1846–47), where hundreds died of scurvy and fever while Young drilled families into disciplined companies of hundreds, fifties, and tens.</p><p>This thorough preparation enabled a highly organised crossing in spring 1847. In April 1847 Young led a 148-strong advance Pioneer Band equipped with blacksmiths, surveyors, and boat-builders west along the north bank of the Platte River—mapping waterholes, building ferries, and planting crops so following wagon trains could cross safely to the Great Salt Lake Valley by July 1847.</p><p>Once inside the arid Salt Lake basin (ceded by Mexico to the USA in 1848), Young’s religious authority turned survival into permanent settlement. Abolishing private water speculation, the Church dug communal mountain irrigation ditches, allocated farm plots according to family size, and established the Perpetual Emigrating Fund (1849) to finance thousands of European converts into a thriving Utah Territory.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Analytical Narrative)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Following fierce anti-Mormon hostility over rapid community growth, bloc voting, and polygamy that culminated in Joseph Smith’s murder in Illinois in June 1844, new leader Brigham Young decided in 1846 to lead 16,000 Latter-day Saints west beyond US jurisdiction. Forced out of Nauvoo in freezing February weather before spring grass grew, Young halted the exhausted exodus along the Missouri River at Winter Quarters (1846–47), where hundreds died of scurvy and fever while Young drilled families into disciplined companies of hundreds, fifties, and tens.</p><p>This thorough preparation enabled a highly organised crossing in spring 1847. In April 1847 Young led a 148-strong advance Pioneer Band equipped with blacksmiths, surveyors, and boat-builders west along the north bank of the Platte River—mapping waterholes, building ferries, and planting crops so following wagon trains could cross safely to the Great Salt Lake Valley by July 1847.</p><p>Once inside the arid Salt Lake basin (ceded by Mexico to the USA in 1848), Young’s religious authority turned survival into permanent settlement. Abolishing private water speculation, the Church dug communal mountain irrigation ditches, allocated farm plots according to family size, and established the Perpetual Emigrating Fund (1849) to finance thousands of European converts into a thriving Utah Territory.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Analytical narrative sequencing trigger, process, and consequence with own knowledge."
+              }
+            }
           }
         ]
       },
@@ -8395,6 +8487,27 @@ export default {
               }
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "1 (Workbook)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 6",
+            "workbook_source": "wb_fallback",
+            "question": "Explain one consequence of Joseph McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]",
+            "model": "<p>One consequence of Joseph McCoy building stockyards and a hotel beside the Kansas Pacific Railroad at Abilene in 1867—west of Missouri and eastern Kansas Texas-fever quarantine lines—was a dramatic boom in the Long Drive along the Chisholm Trail. By advertising safe rail transport directly to Chicago meatpackers, McCoy turned $4 Texas Longhorns into $40 northern steers, with over three million cattle driven through Abilene between 1867 and 1871.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence + Specific Evidence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of Joseph McCoy building stockyards and a hotel beside the Kansas Pacific Railroad at Abilene in 1867—west of Missouri and eastern Kansas Texas-fever quarantine lines—was a dramatic boom in the Long Drive along the Chisholm Trail. By advertising safe rail transport directly to Chicago meatpackers, McCoy turned $4 Texas Longhorns into $40 northern steers, with over three million cattle driven through Abilene between 1867 and 1871.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence backed by precise American West historical detail."
+              }
+            }
           }
         ]
       },
@@ -9830,6 +9943,31 @@ export default {
               }
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Q2",
+            "type": "narrative_8",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 7",
+            "workbook_source": "wb_fallback",
+            "question": "Write a narrative account analysing the key events in attempts to establish law and order in Abilene in the years 1870–72. [8 marks]",
+            "stimulus": [
+              "Marshal Thomas \"Bear River\" Smith (1870)",
+              "banning Texas cattle drives (1872)"
+            ],
+            "model": "<p>Every autumn after 1867, thousands of armed, freshly paid Texas cowboys rode into Abilene at the end of the Chisholm Trail, sparking drunken saloon brawls and fatal shootings that overwhelmed wooden lock-ups. Determined to protect townsfolk without losing cattle profits, Mayor Theodore Henry built a stone jail, passed gun-carry ordinances in 1870, and hired former New York policeman Thomas \"Bear River\" Smith as Town Marshal.</p><p>Enforcing the gun ban using boxing fists rather than revolvers, Smith curbed street shootings until he was murdered arresting a homesteader in November 1870. To replace him in spring 1871, Abilene hired famous gunfighter James Butler \"Wild Bill\" Hickok at $150 a month; however, Hickok spent hours gambling in the Alamo Saloon and accidentally shot dead his own deputy, Mike Williams, during an October 1871 shootout with Texas gambler Phil Coe.</p><p>Shocked by continuing bloodshed and growing surrounding farm settlement, respectable citizens defeated saloon owners on Abilene’s council, sacked Hickok, and formally banned Texas cattle drives from entering Dickinson County in 1872—ending Abilene’s rowdy cow-town era and pushing the Long Drive west to Wichita and Dodge City.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Analytical Narrative)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Every autumn after 1867, thousands of armed, freshly paid Texas cowboys rode into Abilene at the end of the Chisholm Trail, sparking drunken saloon brawls and fatal shootings that overwhelmed wooden lock-ups. Determined to protect townsfolk without losing cattle profits, Mayor Theodore Henry built a stone jail, passed gun-carry ordinances in 1870, and hired former New York policeman Thomas \"Bear River\" Smith as Town Marshal.</p><p>Enforcing the gun ban using boxing fists rather than revolvers, Smith curbed street shootings until he was murdered arresting a homesteader in November 1870. To replace him in spring 1871, Abilene hired famous gunfighter James Butler \"Wild Bill\" Hickok at $150 a month; however, Hickok spent hours gambling in the Alamo Saloon and accidentally shot dead his own deputy, Mike Williams, during an October 1871 shootout with Texas gambler Phil Coe.</p><p>Shocked by continuing bloodshed and growing surrounding farm settlement, respectable citizens defeated saloon owners on Abilene’s council, sacked Hickok, and formally banned Texas cattle drives from entering Dickinson County in 1872—ending Abilene’s rowdy cow-town era and pushing the Long Drive west to Wichita and Dodge City.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Links chronological trigger, action, and consequence with independent own knowledge."
+              }
+            }
           }
         ]
       },
@@ -11269,6 +11407,90 @@ export default {
               }
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "1 (Workbook)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 8",
+            "workbook_source": "wb_fallback",
+            "question": "Explain one consequence of Custer’s 1874 expedition to the Black Hills (Pahá Sápa). [4 marks]",
+            "model": "<p>One consequence of Lt Col George Armstrong Custer’s 1874 military survey confirming gold in Pahá Sápa (the Black Hills) was a massive illegal gold rush that shattered the 1868 Second Fort Laramie Treaty. Within months thousands of white miners poured onto sacred Sioux territory, and when Sitting Bull, Crazy Horse, and Red Cloud refused US offers to buy or lease the Hills for $6 million, Washington ordered all off-reservation bands in by January 1876—igniting the Great Sioux War.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence + Specific Evidence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of Lt Col George Armstrong Custer’s 1874 military survey confirming gold in Pahá Sápa (the Black Hills) was a massive illegal gold rush that shattered the 1868 Second Fort Laramie Treaty. Within months thousands of white miners poured onto sacred Sioux territory, and when Sitting Bull, Crazy Horse, and Red Cloud refused US offers to buy or lease the Hills for $6 million, Washington ordered all off-reservation bands in by January 1876—igniting the Great Sioux War.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence backed by precise American West historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 1",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the Timber Culture Act (1873). [4 marks]",
+            "model": "<p>One consequence of the Timber Culture Act (1873) was that existing homesteaders could double their farms from 160 to 320 acres free of charge if they planted trees across 40 acres. Although dry prairie winds killed many saplings before requirements were eased in 1878, larger 320-acre holdings made semi-arid grain farming far more viable while enabling land speculators to snap up extra public plots.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the Timber Culture Act (1873) was that existing homesteaders could double their farms from 160 to 320 acres free of charge if they planted trees across 40 acres. Although dry prairie winds killed many saplings before requirements were eased in 1878, larger 320-acre holdings made semi-arid grain farming far more viable while enabling land speculators to snap up extra public plots.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of Little Crow’s War (1862). [4 marks]",
+            "model": "<p>One consequence of Little Crow’s War in Minnesota between August and December 1862—sparked by withheld annuities and agency starvation—was harsh federal retribution and forced mass expulsion of the Santee Dakota. After military trials, 38 Dakota men were hanged at Mankato in the largest mass execution in US history, and Congress cancelled Dakota treaties, expelling surviving families onto the barren Crow Creek reservation.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of Little Crow’s War in Minnesota between August and December 1862—sparked by withheld annuities and agency starvation—was harsh federal retribution and forced mass expulsion of the Santee Dakota. After military trials, 38 Dakota men were hanged at Mankato in the largest mass execution in US history, and Congress cancelled Dakota treaties, expelling surviving families onto the barren Crow Creek reservation.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks (2 × 4m)",
+            "marks": 8,
+            "qCode": "Q1 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain two consequences of the Homestead Act (1862). [8 marks]",
+            "model": "<p>One consequence of the May 1862 Homestead Act was a major surge in diverse family settlement across the Great Plains, particularly in Nebraska and Kansas after the Civil War ended. By offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans from 1866—over 600,000 claims were filed, turning former open grassland into fenced farm counties.</p><p>A second consequence was widespread land speculation and high early failure rates on arid plots. Because 160 acres was too dry without expensive wind pumps and fencing, roughly 60% of early claimants failed to \"prove up\" five years’ residence, while wealthy speculators and cattle barons used dummy claimants and the $1.25-per-acre cash buyout clause to amass huge estates alongside railroad grant lands.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Two Developed Consequences (4+4m)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the May 1862 Homestead Act was a major surge in diverse family settlement across the Great Plains, particularly in Nebraska and Kansas after the Civil War ended. By offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans from 1866—over 600,000 claims were filed, turning former open grassland into fenced farm counties.</p><p>A second consequence was widespread land speculation and high early failure rates on arid plots. Because 160 acres was too dry without expensive wind pumps and fencing, roughly 60% of early claimants failed to \"prove up\" five years’ residence, while wealthy speculators and cattle barons used dummy claimants and the $1.25-per-acre cash buyout clause to amass huge estates alongside railroad grant lands.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+              }
+            }
           }
         ]
       },
@@ -16817,6 +17039,94 @@ export default {
               }
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "1 (Workbook)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 12",
+            "workbook_source": "wb_fallback",
+            "question": "Explain one consequence of off-reservation boarding schools and reservation courts in the 1880s for Indigenous peoples. [4 marks]",
+            "model": "<p>One consequence of off-reservation boarding schools such as Carlisle (founded 1879) alongside Courts of Indian Offences (1883) was systematic cultural suppression aimed at erasing Indigenous identity. Children had their long hair cut, were punished for speaking Lakota or Cheyenne, and were trained for menial work under the slogan \"Kill the Indian, save the man\", while Indian Police and agency courts outlawed tribal chiefs’ justice, medicine men, and the Sun Dance.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence + Specific Evidence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of off-reservation boarding schools such as Carlisle (founded 1879) alongside Courts of Indian Offences (1883) was systematic cultural suppression aimed at erasing Indigenous identity. Children had their long hair cut, were punished for speaking Lakota or Cheyenne, and were trained for menial work under the slogan \"Kill the Indian, save the man\", while Indian Police and agency courts outlawed tribal chiefs’ justice, medicine men, and the Sun Dance.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence backed by precise American West historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the Oklahoma Land Rush of 1893. [4 marks]",
+            "model": "<p>One consequence of the Cherokee Outlet Oklahoma Land Rush on 16 September 1893—the largest single land run in US history—was the overnight transfer of over six million acres of former Indigenous territory into white farms and boomtowns. As 100,000 settlers raced for 42,000 plots, towns like Enid and Perry sprang up in a single afternoon, confirming the permanent closure of the \"Indian Frontier\".</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the Cherokee Outlet Oklahoma Land Rush on 16 September 1893—the largest single land run in US history—was the overnight transfer of over six million acres of former Indigenous territory into white farms and boomtowns. As 100,000 settlers raced for 42,000 plots, towns like Enid and Perry sprang up in a single afternoon, confirming the permanent closure of the \"Indian Frontier\".</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks (2 × 4m)",
+            "marks": 8,
+            "qCode": "Q1 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain two consequences of the winter of 1886–87 for the cattle industry. [8 marks]",
+            "model": "<p>One consequence of the catastrophic winter of 1886–87 (\"the Great Die-Up\")—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With millions of starving steers freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p><p>A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers fenced pastures with barbed wire, installed wind pumps, and grew winter hay for hardier Hereford stock, turning former trail cowboys into waged ranch hands who mended fences, harvested fodder, and patrolled boundaries.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Two Developed Consequences (4+4m)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the catastrophic winter of 1886–87 (\"the Great Die-Up\")—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With millions of starving steers freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p><p>A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers fenced pastures with barbed wire, installed wind pumps, and grew winter hay for hardier Hereford stock, turning former trail cowboys into waged ranch hands who mended fences, harvested fodder, and patrolled boundaries.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Q2 (Mini-Mock)",
+            "type": "narrative_8",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Write a narrative account analysing the key events of the Johnson County War in 1892. [8 marks]",
+            "stimulus": [
+              "the Wyoming Stock Growers Association (WSGA)",
+              "the siege at the TA Ranch (April 1892)"
+            ],
+            "model": "<p>Following severe financial losses in the 1886–87 winter, wealthy cattle barons in the Wyoming Stock Growers Association (WSGA) blamed small homesteaders and ranchers in Johnson County for cattle rustling. After the 1889 lynching of homesteaders Ella Watson and Jim Averell failed to intimidate settlers—who instead formed a rival association and scheduled their own spring 1892 round-up—WSGA leaders secretly hired 22 Texas gunmen ($5 a day plus $50 per kill) with a 70-name death list and a private Union Pacific train.</p><p>Cutting telegraph wires north of Casper in April 1892, the 50-strong WSGA \"Invaders\" marched toward Buffalo, but fatally lost the element of surprise at the KC Ranch on 9 April. Besieged inside his cabin, small rancher Nate Champion held off the entire force single-handedly all day before being burned out and shot—allowing passing witnesses to gallop ahead and warn Buffalo.</p><p>Consequently, Sheriff Red Angus mobilised nearly 300 armed Johnson County citizens who surrounded the Invaders inside the fortified TA Ranch for three days until Wyoming’s WSGA-backed governor persuaded President Harrison to send US Cavalry from Fort McKinney to rescue them. Although wealthy WSGA lawyers later bankrupted Johnson County’s prosecution so charges were dropped, public outrage permanently broke the cattle barons’ political grip on Wyoming.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Analytical Narrative)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Following severe financial losses in the 1886–87 winter, wealthy cattle barons in the Wyoming Stock Growers Association (WSGA) blamed small homesteaders and ranchers in Johnson County for cattle rustling. After the 1889 lynching of homesteaders Ella Watson and Jim Averell failed to intimidate settlers—who instead formed a rival association and scheduled their own spring 1892 round-up—WSGA leaders secretly hired 22 Texas gunmen ($5 a day plus $50 per kill) with a 70-name death list and a private Union Pacific train.</p><p>Cutting telegraph wires north of Casper in April 1892, the 50-strong WSGA \"Invaders\" marched toward Buffalo, but fatally lost the element of surprise at the KC Ranch on 9 April. Besieged inside his cabin, small rancher Nate Champion held off the entire force single-handedly all day before being burned out and shot—allowing passing witnesses to gallop ahead and warn Buffalo.</p><p>Consequently, Sheriff Red Angus mobilised nearly 300 armed Johnson County citizens who surrounded the Invaders inside the fortified TA Ranch for three days until Wyoming’s WSGA-backed governor persuaded President Harrison to send US Cavalry from Fort McKinney to rescue them. Although wealthy WSGA lawyers later bankrupted Johnson County’s prosecution so charges were dropped, public outrage permanently broke the cattle barons’ political grip on Wyoming.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Analytical narrative sequencing trigger, process, and consequence with own knowledge."
+              }
+            }
           }
         ]
       },

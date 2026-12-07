@@ -5740,6 +5740,166 @@
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the reasons for Viking migration (c800–c1066) were similar to the reasons for Norman migration (1066–c1100). [4 marks]",
+            "model": "<p>One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of Lombard bankers in the fourteenth century. [4 marks]",
+            "model": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian ‘royal chattels’ forced to wear yellow/white tabulae badges, barred from moneylending in 1275, and expelled permanently in 1290. By contrast, fourteenth-century Italian Lombard bankers shared England’s Catholic faith, received royal customs collector posts, and settled permanently around Lombard Street through Letters of Denization.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian ‘royal chattels’ forced to wear yellow/white tabulae badges, barred from moneylending in 1275, and expelled permanently in 1290. By contrast, fourteenth-century Italian Lombard bankers shared England’s Catholic faith, received royal customs collector posts, and settled permanently around Lombard Street through Letters of Denization.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the impact of Viking settlers on medieval England (c800–1066) was different from the impact of Flemish weavers in the fourteenth century. [4 marks]",
+            "model": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen broadcloth.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen broadcloth.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why York (Jorvik) grew into such an important centre of migration and trade under the Vikings (c866–954). [12 marks]",
+            "stimulus": [
+              "rivers Ouse and Foss and North Sea trade",
+              "craft workshops at Coppergate"
+            ],
+            "model": "<p>First, York’s strategic river geography at the confluence of the Ouse and Foss turned Jorvik into the natural maritime crossroads of the Viking world. Captured by the Great Heathen Army in November 866, deep tidal access via the Humber allowed shallow-draught Scandinavian knarr cargo ships to link Jorvik directly with Dublin, Norway, Denmark, Rhineland wine ports, Baltic amber coasts, and even Silk Road silver networks.</p><p>Second, intensive specialist craft production reorganised along planned street tenements such as Coppergate attracted skilled migrant and local artisans alike. Excavations reveal tightly packed timber workshops turning out iron knives, padlocks, double-sided deer-antler combs, turned wooden bowls, leather shoes, glass beads, and high-purity silver pennies struck by royal moneyers—supporting a booming population of 10,000–15,000.</p><p>Finally, pragmatic Anglo-Scandinavian governance and religious accommodation fostered stability that encouraged merchants and families to settle permanently. Rather than destroying English institutions, Scandinavian kings partnered with the Archbishop of York, minted Christian ‘St Peter’ coins, intermarried with Northumbrian families, and farmed fertile Vale of York hinterlands to feed the growing city.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, York’s strategic river geography at the confluence of the Ouse and Foss turned Jorvik into the natural maritime crossroads of the Viking world. Captured by the Great Heathen Army in November 866, deep tidal access via the Humber allowed shallow-draught Scandinavian knarr cargo ships to link Jorvik directly with Dublin, Norway, Denmark, Rhineland wine ports, Baltic amber coasts, and even Silk Road silver networks.</p><p>Second, intensive specialist craft production reorganised along planned street tenements such as Coppergate attracted skilled migrant and local artisans alike. Excavations reveal tightly packed timber workshops turning out iron knives, padlocks, double-sided deer-antler combs, turned wooden bowls, leather shoes, glass beads, and high-purity silver pennies struck by royal moneyers—supporting a booming population of 10,000–15,000.</p><p>Finally, pragmatic Anglo-Scandinavian governance and religious accommodation fostered stability that encouraged merchants and families to settle permanently. Rather than destroying English institutions, Scandinavian kings partnered with the Archbishop of York, minted Christian ‘St Peter’ coins, intermarried with Northumbrian families, and farmed fertile Vale of York hinterlands to feed the growing city.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
+              }
+            }
           }
         ]
       },
@@ -11455,6 +11615,166 @@
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>Shared Protestantism—sharpened by fierce English fear of Catholic absolutism—was indeed the decisive emotional trigger that unlocked immediate public charity and royal sanctuary in the 1680s, yet Huguenots sustained that warm welcome across decades only because their high-value craft skills, financial capital, and self-help institutions enriched Britain without burdening ratepayers.</p><p>First, religious solidarity undoubtedly explains the unprecedented warmth of Huguenots’ initial reception. In an England fearful of Catholic tyranny, graphic broadsheets and sermons describing Louis XIV’s 1681 dragonnades and October 1685 Revocation of the Edict of Nantes turned French <em>réfugiés</em> into Protestant martyrs. Public pressure was so intense that even Catholic King James II authorised nationwide Royal Bounty briefs raising £40,000–£64,000+, while Protestant William III after 1688 welcomed Huguenot regiments fighting France. Therefore, shared Protestant solidarity was clearly the decisive trigger behind England’s generous initial welcome.</p><p>Second, however, religious sympathy alone did not guarantee lasting harmony—as proved in 1709–12 when destitute German Protestant ‘Palatines’ met rapid Tory backlash and repeal of the 1709 Naturalisation Act because they lacked capital and urban trades. Huguenots thrived long-term because they brought France’s finest industrial ‘brain drain’: multiplying Spitalfields silk exports twentyfold through the Royal Lustring Company, pioneering Soho Rococo silver under Paul de Lamerie, crafting watches and Wandsworth hats, making banknote paper under Henri de Portal, and subscribing £104,000 to the 1694 Bank of England under Sir John Houblon. Consequently, Huguenots’ industrial skills and capital were vital in sustaining a positive reception where religious sympathy alone failed later groups.</p><p>Finally, Huguenots’ own self-help institutions—over thirty French churches, <em>La Soupe</em> kitchens, friendly societies, and the 1718 hospital <em>La Providence</em>—kept refugees off English parish poor rates while families rapidly anglicised names (<em>Le Blanc</em> to White). Overall, Protestant solidarity opened England’s door wide in 1685, yet economic brilliance and self-reliance kept that welcome warm until assimilation was complete.</p>",
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the treatment of Flemish weavers in Sandwich (1561–1600) was similar to the treatment of Huguenot refugees in England (1685–1700). [4 marks]",
+            "model": "<p>One clear similarity was active royal protection combined with freedom to worship in their own Protestant congregations. In 1561 Queen Elizabeth I issued Letters Patent granting Sandwich’s Flemish Strangers dedicated churches and rights to weave ‘new draperies’. Similarly, after 1685 Charles II, James II, and William III issued Royal Briefs raising over £40,000 and licensing dozens of French Huguenot churches across Spitalfields and Soho.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One clear similarity was active royal protection combined with freedom to worship in their own Protestant congregations. In 1561 Queen Elizabeth I issued Letters Patent granting Sandwich’s Flemish Strangers dedicated churches and rights to weave ‘new draperies’. Similarly, after 1685 Charles II, James II, and William III issued Royal Briefs raising over £40,000 and licensing dozens of French Huguenot churches across Spitalfields and Soho.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the status of Africans in Tudor England (c1500–1600) was different from the status of Gypsies in Tudor England. [4 marks]",
+            "model": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Africans in Tudor England—such as royal trumpeter John Blanke, salvage witness Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms and burials. By contrast, Parliament singled out nomadic Gypsies under the Egyptians Acts (1530–62) for banishment or execution as vagrants.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Africans in Tudor England—such as royal trumpeter John Blanke, salvage witness Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms and burials. By contrast, Parliament singled out nomadic Gypsies under the Egyptians Acts (1530–62) for banishment or execution as vagrants.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the experience of Jewish communities in England in the 1650s–1690s was different from their experience in the late thirteenth century (1275–1290). [4 marks]",
+            "model": "<p>One fundamental difference lay between state persecution ending in total expulsion versus growing religious toleration and commercial security. Between 1275 and 1290, Edward I barred Jews from moneylending under the Statute of Jewry, taxed them heavily, and expelled the entire community of ~3,000. By contrast, after Oliver Cromwell’s informal 1656 readmission, Sephardic Jews openly opened Creechurch Lane synagogue in London, acquired a burial ground, and kept royal protection under Charles II and William III.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One fundamental difference lay between state persecution ending in total expulsion versus growing religious toleration and commercial security. Between 1275 and 1290, Edward I barred Jews from moneylending under the Statute of Jewry, taxed them heavily, and expelled the entire community of ~3,000. By contrast, after Oliver Cromwell’s informal 1656 readmission, Sephardic Jews openly opened Creechurch Lane synagogue in London, acquired a burial ground, and kept royal protection under Charles II and William III.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Huguenot migrants made such a major impact on English industry, finance, and society in the late seventeenth century. [12 marks]",
+            "stimulus": [
+              "Spitalfields silk weaving and luxury crafts",
+              "Royal Briefs and Protestant sympathy"
+            ],
+            "model": "<p>First, Huguenots arrived with world-leading artisanal skills and capital across luxury textiles, paper, and precision instruments that transformed English manufacturing. Settling densely in Spitalfields, Canterbury, and Wandsworth after 1685, master weavers like James Leman introduced figured silk brocades, velvets, and ribbons that broke France’s luxury monopoly, while Huguenot craftsmen pioneered fine silverwork (Paul de Lamerie’s family tradition), watchmaking, glassblowing, and Henri Portal’s watermarked Bank of England paper.</p><p>Second, Huguenot merchants and financiers injected vital expertise and capital directly into England’s ‘Financial Revolution’. Drawing on international Calvinist family networks in Amsterdam and Geneva, Huguenot investors subscribed roughly £100,000 to help found the Bank of England in 1694—whose first Governor, Sir James Houblon, came from a prominent French-Flemish Protestant family.</p><p>Finally, generous royal and public welcome paired with tight-knit church institutions enabled rapid integration without social marginalisation. Royal Briefs raised over £40,000 in charitable relief alongside the French Hospital (‘La Providence’), while over thirty new French churches in London supported schools and mutual aid as English adopted the very word ‘refugee’.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Huguenots arrived with world-leading artisanal skills and capital across luxury textiles, paper, and precision instruments that transformed English manufacturing. Settling densely in Spitalfields, Canterbury, and Wandsworth after 1685, master weavers like James Leman introduced figured silk brocades, velvets, and ribbons that broke France’s luxury monopoly, while Huguenot craftsmen pioneered fine silverwork (Paul de Lamerie’s family tradition), watchmaking, glassblowing, and Henri Portal’s watermarked Bank of England paper.</p><p>Second, Huguenot merchants and financiers injected vital expertise and capital directly into England’s ‘Financial Revolution’. Drawing on international Calvinist family networks in Amsterdam and Geneva, Huguenot investors subscribed roughly £100,000 to help found the Bank of England in 1694—whose first Governor, Sir James Houblon, came from a prominent French-Flemish Protestant family.</p><p>Finally, generous royal and public welcome paired with tight-knit church institutions enabled rapid integration without social marginalisation. Royal Briefs raised over £40,000 in charitable relief alongside the French Hospital (‘La Providence’), while over thirty new French churches in London supported schools and mutual aid as English adopted the very word ‘refugee’.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
               }
             }
           }
@@ -17433,6 +17753,166 @@
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the experience of Irish migrants in Victorian Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London (c1881–1905). [4 marks]",
+            "model": "<p>One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the Crown in c1550–1700. [4 marks]",
+            "model": "<p>One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the economic contribution of Huguenot migrants (c1685–1700) was similar to the economic contribution of Jewish migrants in the East End of London (c1881–1900). [4 marks]",
+            "model": "<p>One striking similarity was how both refugee communities transformed Spitalfields and East London’s clothing and textile trades. After 1685, French Huguenot master weavers turned Spitalfields into Europe’s leading centre of figured silk weaving. Similarly, in the same Spitalfields and Whitechapel streets after 1881, Russian and Polish Jewish tailors pioneered subdividing workshop production of affordable ready-made coats, boots, and garments.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One striking similarity was how both refugee communities transformed Spitalfields and East London’s clothing and textile trades. After 1685, French Huguenot master weavers turned Spitalfields into Europe’s leading centre of figured silk weaving. Similarly, in the same Spitalfields and Whitechapel streets after 1881, Russian and Polish Jewish tailors pioneered subdividing workshop production of affordable ready-made coats, boots, and garments.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Liverpool grew into such a major and diverse centre of migration during the nineteenth century. [12 marks]",
+            "stimulus": [
+              "the Great Famine in Ireland (1845–52)",
+              "transatlantic and imperial steamship trade"
+            ],
+            "model": "<p>First, Liverpool’s geographical proximity across the Irish Sea and cheap deck fares made it the primary landing port for over a million Irish refugees fleeing the Great Famine of 1845–52. When potato blight ruined subsistence plots and landlords evicted tenant families, steam packets carried destitute arrivals into Clarence Dock for a few shillings; while many re-embarked for America, tens of thousands settled permanently around Vauxhall and Scotland Road so that by 1851 over twenty-two per cent of Liverpool’s population was Irish-born.</p><p>Second, Liverpool’s vast expansion of wet docks—from Albert Dock (1846) along seven miles of Mersey quays—generated relentless demand for casual manual labour, ship-repairers, and warehousing crews. Handling raw Lancashire cotton imports and global manufactured exports required thousands of daily dockers, carters, and coal-heavers alongside Welsh builders, Scottish engineers, and European transmigrants.</p><p>Finally, global imperial shipping lines anchored permanent Black, South Asian, and Chinese maritime communities inside Victorian Liverpool. Elder Dempster’s West African palm-oil steamers employed skilled Kru seamen from Sierra Leone and Liberia; Indian lascars crewed eastern freighters; and Alfred Holt’s Blue Funnel Line sailing to Shanghai and Hong Kong established Pitt Street as Europe’s oldest Chinatown.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Liverpool’s geographical proximity across the Irish Sea and cheap deck fares made it the primary landing port for over a million Irish refugees fleeing the Great Famine of 1845–52. When potato blight ruined subsistence plots and landlords evicted tenant families, steam packets carried destitute arrivals into Clarence Dock for a few shillings; while many re-embarked for America, tens of thousands settled permanently around Vauxhall and Scotland Road so that by 1851 over twenty-two per cent of Liverpool’s population was Irish-born.</p><p>Second, Liverpool’s vast expansion of wet docks—from Albert Dock (1846) along seven miles of Mersey quays—generated relentless demand for casual manual labour, ship-repairers, and warehousing crews. Handling raw Lancashire cotton imports and global manufactured exports required thousands of daily dockers, carters, and coal-heavers alongside Welsh builders, Scottish engineers, and European transmigrants.</p><p>Finally, global imperial shipping lines anchored permanent Black, South Asian, and Chinese maritime communities inside Victorian Liverpool. Elder Dempster’s West African palm-oil steamers employed skilled Kru seamen from Sierra Leone and Liberia; Indian lascars crewed eastern freighters; and Alfred Holt’s Blue Funnel Line sailing to Shanghai and Hong Kong established Pitt Street as Europe’s oldest Chinatown.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
+              }
+            }
           }
         ]
       },
@@ -23310,6 +23790,166 @@
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the government’s response to Polish migrants after the Second World War (1947) was different from its response to Kenyan Asian citizens in 1968. [4 marks]",
+            "model": "<p>One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament funded hostels, language classes, and employment to help ~150,000 Polish soldiers and families settle permanently in Britain. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 within days to strip non-‘patrial’ citizens of automatic entry.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament funded hostels, language classes, and employment to help ~150,000 Polish soldiers and families settle permanently in Britain. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 within days to strip non-‘patrial’ citizens of automatic entry.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the impact of Flemish weavers on sixteenth-century Sandwich was similar to the impact of East African Asian migrants on Leicester after 1972. [4 marks]",
+            "model": "<p>One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees revived Sandwich’s silted port economy by introducing lucrative ‘new draperies’ and market gardening. Similarly, after 1972 East African Asian families bought vacant hosiery and knitwear factories in Leicester and transformed run-down Belgrave Road into the thriving ‘Golden Mile’.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees revived Sandwich’s silted port economy by introducing lucrative ‘new draperies’ and market gardening. Similarly, after 1972 East African Asian families bought vacant hosiery and knitwear factories in Leicester and transformed run-down Belgrave Road into the thriving ‘Golden Mile’.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the reasons for Jewish migration to Britain in 1938–39 were similar to the reasons for Jewish migration to Britain in 1881–1905. [4 marks]",
+            "model": "<p>One powerful similarity was flight as refugees escaping state-backed antisemitic violence and persecution in mainland Europe. Between 1881 and 1905, over 120,000 Russian and Polish Jews fled Tsarist pogroms and the restrictive 1882 May Laws across the Pale of Settlement. Similarly, in 1938–39 following Nazi Germany’s November Pogrom (Kristallnacht) and Nuremberg persecution, nearly 10,000 Jewish children were sent to Britain via the Kindertransport for physical survival.</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One powerful similarity was flight as refugees escaping state-backed antisemitic violence and persecution in mainland Europe. Between 1881 and 1905, over 120,000 Russian and Polish Jews fled Tsarist pogroms and the restrictive 1882 May Laws across the Pale of Settlement. Similarly, in 1938–39 following Nazi Germany’s November Pogrom (Kristallnacht) and Nuremberg persecution, nearly 10,000 Jewish children were sent to Britain via the Kindertransport for physical survival.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Asian migrants were able to establish a thriving, influential community in Leicester from 1945 onward. [12 marks]",
+            "stimulus": [
+              "arrival of Ugandan Asians in 1972",
+              "hosiery factories and Belgrave Road businesses"
+            ],
+            "model": "<p>First, post-war industrial demand in Leicester’s hosiery, knitwear, and footwear factories attracted early Punjabi and Gujarati workers from India and Pakistan in the 1950s–60s, laying down vital kinship, housing, and religious networks in Highfields and Spinney Hills before larger East African arrivals began.</p><p>Second, the arrival of thousands of Kenyan and Ugandan Asians—especially after Idi Amin’s 90-day expulsion order in August 1972—injected exceptional commercial experience, professional qualifications, and English-speaking family enterprise. Ironically, Leicester City Council’s September 1972 advert in the <em>Uganda Argus</em> warning refugees away only advertised that Leicester already possessed established Gujarati temples, mosques, and schools, drawing ~10,000 Ugandan Asians by the end of the 1970s.</p><p>Finally, Asian entrepreneurs pooled family capital and long hours to rescue derelict inner-city textile mills and transform decaying Belgrave Road into the celebrated ‘Golden Mile’ of sari emporia, goldsmiths, and restaurants—turning initial council hostility into civic pride, Asian city councillors, and Europe’s largest Diwali street celebrations outside India.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, post-war industrial demand in Leicester’s hosiery, knitwear, and footwear factories attracted early Punjabi and Gujarati workers from India and Pakistan in the 1950s–60s, laying down vital kinship, housing, and religious networks in Highfields and Spinney Hills before larger East African arrivals began.</p><p>Second, the arrival of thousands of Kenyan and Ugandan Asians—especially after Idi Amin’s 90-day expulsion order in August 1972—injected exceptional commercial experience, professional qualifications, and English-speaking family enterprise. Ironically, Leicester City Council’s September 1972 advert in the <em>Uganda Argus</em> warning refugees away only advertised that Leicester already possessed established Gujarati temples, mosques, and schools, drawing ~10,000 Ugandan Asians by the end of the 1970s.</p><p>Finally, Asian entrepreneurs pooled family capital and long hours to rescue derelict inner-city textile mills and transform decaying Belgrave Road into the celebrated ‘Golden Mile’ of sari emporia, goldsmiths, and restaurants—turning initial council hostility into civic pride, Asian city councillors, and Europe’s largest Diwali street celebrations outside India.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
+              }
+            }
           }
         ]
       },
@@ -24683,12 +25323,12 @@
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Notting Hill Booklet)",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks]",
+            "workbook_badge": "In Printed Workbook • Page 6",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
             "features": [
               {
                 "name": "Houses in Multiple Occupation (HMOs) in Notting Hill",
@@ -24697,9 +25337,13 @@
               {
                 "name": "the Notting Hill Housing Trust (NHHT)",
                 "answer": "One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years."
+              },
+              {
+                "name": "Portobello Road Market in Notting Hill",
+                "answer": "One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub."
               }
             ],
-            "model": "<p><strong>(a) Houses in Multiple Occupation (HMOs) in Notting Hill:</strong> One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.</p><p><strong>(b) the Notting Hill Housing Trust (NHHT):</strong> One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.</p><p><strong>1(b) [2/2]:</strong> One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years.</p><p><strong>1(c) [2/2]:</strong> One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -24727,30 +25371,31 @@
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Bare Identification",
-                "score": "2 / 4 Marks",
-                "level": "AO1 Identification Only (1m + 1m)",
-                "text": "<p>(a) One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne.<br>(b) One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing.</p>",
-                "verdict": "2/4 marks — Identifies one valid feature per sub-question, needing a second supporting sentence of specific W11 detail on each."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Houses in Multiple Occupation (HMOs) in Notting Hill without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies the Notting Hill Housing Trust (NHHT) without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Portobello Road Market in Notting Hill without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "AO1 Full Marks (2m + 2m)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Houses in Multiple Occupation (HMOs) in Notting Hill:</strong> One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.</p><p><strong>(b) the Notting Hill Housing Trust (NHHT):</strong> One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years.</p>",
-                "verdict": "4/4 marks — Both features clearly identified and developed with precise Notting Hill names, streets, and dates."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.</p><p><strong>1(b) [2/2]:</strong> One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years.</p><p><strong>1(c) [2/2]:</strong> One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part."
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Notting Hill Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 5–6",
             "question": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Notting Hill Historic Environment Enquiry (c1948–c1970)",
@@ -24846,87 +25491,143 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Notting Hill Booklet)",
-            "question": "2(b). Study Source B. How could you follow up Source B to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
-            "followup_rows": {
-              "detail": "“There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”",
-              "question_ask": "How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?",
-              "source_type": "Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).",
-              "how_helps": "Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords."
-            },
-            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”</p><p><strong>Question I would ask:</strong> How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how effectively landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints.</p>",
-            "scaffolding": {
-              "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
-              "button_label": "4-Step Chain Guide",
-              "acronym_title": "",
-              "guidance": "",
-              "sentence_starters": [
-                "Detail: “...” (quote a specific claim from the source)",
-                "Question: How widespread / Why did... (must link to the quoted detail AND the enquiry)",
-                "Source type: Royal Borough of Kensington Sanitary Registers / MEPO 2 Police Files / 1961 Census Ward Tables (name a specific archive, NEVER “books” or “the internet”)",
-                "How it helps: This record would show exact figures/dates on..., allowing me to test whether..."
-              ],
-              "connectives_label": "KT 5.2 Archives",
-              "connectives_bank": [
-                "RBKC Sanitary Registers",
-                "Notting Hill Police (MEPO 2) Logs",
-                "West Indian Gazette Issues",
-                "1961 Census Kensington Tables",
-                "NHHT Case Records",
-                "Old Bailey File CRIM 1/5261"
-              ],
-              "vocab_bank": [
-                "Houses in Multiple Occupation (HMOs)",
-                "Rent Act (1957)",
-                "Peter Rachman",
-                "Bruce Kenrick",
-                "Notting Hill Housing Trust (NHHT)",
-                "Portobello Road market",
-                "Colville & Golborne"
-              ]
-            },
-            "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Vague Source Type",
-                "score": "2 / 4 Marks",
-                "level": "Partial Chain (Generic Source)",
-                "text": "<p><strong>Detail:</strong> “There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”<br><strong>Question:</strong> How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?<br><strong>Source:</strong> Old newspapers or books.<br><strong>How it helps:</strong> They would tell me more information about what happened.</p>",
-                "verdict": "2/4 marks — Valid detail and question (2m), but loses the final 2 marks by naming vague “newspapers or books” instead of a specific archival record."
-              },
-              "tier_4m": {
-                "title": "4/4 Seamless Chain ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (4 Linked Steps)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong> “There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”</p><p><strong>Question I would ask:</strong> How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords.</p>",
-                "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
-              }
-            },
-            "sources": [
-              {
-                "id": "mb_l17_wb_source_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
-                "provenance": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
-                "citation": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
-                "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
-                "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
-                "studio_voice_label": "Social Researcher Pearl Jephcott…",
-                "provenance_clue": "Sociological field observation published in 1964 from LSE interviews across Colville and Golborne wards, naming exact room counts, rents, and Rent Tribunal fears."
-              }
-            ],
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study)",
             "followUpParts": [
               "“Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”",
               "How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?",
               "Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).",
-              "Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how effectively landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints."
+              "Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints."
             ],
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact detail, ask 1 linked question, name 1 real Notting Hill archive (RBKC Sanitary/Housing registers, F Division Occurrence Books, MEPO 2 / HO 325, Kensington News, West Indian Gazette—NEVER \"the internet\" or \"books\"), and explain how it helps."
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”<br><br><strong>Question I would ask:</strong><br>How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?<br><br><strong>Type of source I could use:</strong><br>Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).<br><br><strong>How this might help answer my question:</strong><br>Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”<br><strong>Question:</strong> How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”<br><br><strong>Question I would ask:</strong><br>How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?<br><br><strong>Type of source I could use:</strong><br>Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).<br><br><strong>How this might help answer my question:</strong><br>Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "mb_lesson_17_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964)",
+                "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
+                "citation": "Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964)",
+                "provenance": "Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how Peter Rachman operated his slum property empire and how residents fought back? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal",
+            "followUpParts": [
+              "“Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.”",
+              "Which companies did Peter Rachman use to obscure ownership of Colville and St Stephen’s Gardens properties, and how effectively did the 1965 Rent Act stop intimidation?",
+              "1963 Parliamentary Select Committee / Milner Holland Committee evidence on Housing in Greater London and Kensington County Court eviction files (RBKC / TNA HLG).",
+              "The Milner Holland Committee evidence uncovers shell company deeds, harassment complaints, and official comparisons of Notting Hill overcrowding against other London boroughs."
+            ],
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.”<br><br><strong>Question I would ask:</strong><br>Which companies did Peter Rachman use to obscure ownership of Colville and St Stephen’s Gardens properties, and how effectively did the 1965 Rent Act stop intimidation?<br><br><strong>Type of source I could use:</strong><br>1963 Parliamentary Select Committee / Milner Holland Committee evidence on Housing in Greater London and Kensington County Court eviction files (RBKC / TNA HLG).<br><br><strong>How this might help answer my question:</strong><br>The Milner Holland Committee evidence uncovers shell company deeds, harassment complaints, and official comparisons of Notting Hill overcrowding against other London boroughs.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> “Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.”<br><strong>Question:</strong> Which companies did Peter Rachman use to obscure ownership of Colville and St Stephen’s Gardens properties, and how effectively did the 1965 Rent Act stop intimidation?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.”<br><br><strong>Question I would ask:</strong><br>Which companies did Peter Rachman use to obscure ownership of Colville and St Stephen’s Gardens properties, and how effectively did the 1965 Rent Act stop intimidation?<br><br><strong>Type of source I could use:</strong><br>1963 Parliamentary Select Committee / Milner Holland Committee evidence on Housing in Greater London and Kensington County Court eviction files (RBKC / TNA HLG).<br><br><strong>How this might help answer my question:</strong><br>The Milner Holland Committee evidence uncovers shell company deeds, harassment complaints, and official comparisons of Notting Hill overcrowding against other London boroughs.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "mb_lesson_17_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963)",
+                "content": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
+                "citation": "Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963)",
+                "provenance": "Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -26298,12 +26999,12 @@
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Notting Hill Booklet)",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks]",
+            "workbook_badge": "In Printed Workbook • Page 10",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks] (c) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]",
             "features": [
               {
                 "name": "All Saints Road in Notting Hill during the 1960s",
@@ -26312,9 +27013,13 @@
               {
                 "name": "‘pardner’ schemes in the Caribbean community",
                 "answer": "One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11."
+              },
+              {
+                "name": "Caribbean Cafes, Clubs & Barbershops",
+                "answer": "One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie."
               }
             ],
-            "model": "<p><strong>(a) All Saints Road in Notting Hill during the 1960s:</strong> One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs. From March 1968 it was anchored at No. 8 by Frank Crichlow’s Mangrove Restaurant, which served Trinidadian food and gave informal housing and legal advice.</p><p><strong>(b) ‘pardner’ schemes in the Caribbean community:</strong> One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs. From March 1968 it was anchored at No. 8 by Frank Crichlow’s Mangrove Restaurant, which served Trinidadian food and gave informal housing and legal advice.</p><p><strong>1(b) [2/2]:</strong> One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11.</p><p><strong>1(c) [2/2]:</strong> One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -26342,30 +27047,31 @@
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Bare Identification",
-                "score": "2 / 4 Marks",
-                "level": "AO1 Identification Only (1m + 1m)",
-                "text": "<p>(a) One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs.<br>(b) One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged.</p>",
-                "verdict": "2/4 marks — Identifies one valid feature per sub-question, needing a second supporting sentence of specific W11 detail on each."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies All Saints Road in Notting Hill during the 1960s without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies ‘pardner’ schemes in the Caribbean community without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Caribbean Cafes, Clubs & Barbershops without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "AO1 Full Marks (2m + 2m)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) All Saints Road in Notting Hill during the 1960s:</strong> One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs. From March 1968 it was anchored at No. 8 by Frank Crichlow’s Mangrove Restaurant, which served Trinidadian food and gave informal housing and legal advice.</p><p><strong>(b) ‘pardner’ schemes in the Caribbean community:</strong> One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11.</p>",
-                "verdict": "4/4 marks — Both features clearly identified and developed with precise Notting Hill names, streets, and dates."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs. From March 1968 it was anchored at No. 8 by Frank Crichlow’s Mangrove Restaurant, which served Trinidadian food and gave informal housing and legal advice.</p><p><strong>1(b) [2/2]:</strong> One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11.</p><p><strong>1(c) [2/2]:</strong> One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part."
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Notting Hill Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 9–10",
             "question": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the influence of Caribbean culture and self-help on life in Notting Hill, c1948–c1970? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Notting Hill Historic Environment Enquiry (c1948–c1970)",
@@ -26461,87 +27167,143 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Notting Hill Booklet)",
-            "question": "2(b). Study Source B. How could you follow up Source B to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
-            "followup_rows": {
-              "detail": "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
-              "question_ask": "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?",
-              "source_type": "Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.",
-              "how_helps": "Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment."
-            },
-            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, The National Archives MEPO 2 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately compared with white pubs.</p>",
+            "workbook_badge": "In Printed Workbook • Page 11",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2)",
+            "followUpParts": [
+              "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
+              "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?",
+              "Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, TNA MEPO 2 & RBKC Archives).",
+              "Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Uniform patrols pay frequent visits to break up these noisy gatherings.”<br><br><strong>Question I would ask:</strong><br>How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?<br><br><strong>Type of source I could use:</strong><br>Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, TNA MEPO 2 & RBKC Archives).<br><br><strong>How this might help answer my question:</strong><br>Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately.</p>",
             "scaffolding": {
-              "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
-              "button_label": "4-Step Chain Guide",
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail: “...” (quote a specific claim from the source)",
-                "Question: How widespread / Why did... (must link to the quoted detail AND the enquiry)",
-                "Source type: Royal Borough of Kensington Sanitary Registers / MEPO 2 Police Files / 1961 Census Ward Tables (name a specific archive, NEVER “books” or “the internet”)",
-                "How it helps: This record would show exact figures/dates on..., allowing me to test whether..."
-              ],
-              "connectives_label": "KT 5.2 Archives",
-              "connectives_bank": [
-                "RBKC Sanitary Registers",
-                "Notting Hill Police (MEPO 2) Logs",
-                "West Indian Gazette Issues",
-                "1961 Census Kensington Tables",
-                "NHHT Case Records",
-                "Old Bailey File CRIM 1/5261"
-              ],
-              "vocab_bank": [
-                "All Saints Road",
-                "shebeens",
-                "pardner schemes",
-                "Lord Kitchener (Aldwyn Roberts)",
-                "Russ Henderson",
-                "Count Suckle (Wilbert Campbell)",
-                "El Rio & Mangrove"
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
               ]
             },
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
               "tier_2m": {
-                "title": "2/4 Vague Source Type",
+                "title": "2/4 Detail + Question",
                 "score": "2 / 4 Marks",
-                "level": "Partial Chain (Generic Source)",
-                "text": "<p><strong>Detail:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”<br><strong>Question:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?<br><strong>Source:</strong> Old newspapers or books.<br><strong>How it helps:</strong> They would tell me more information about what happened.</p>",
-                "verdict": "2/4 marks — Valid detail and question (2m), but loses the final 2 marks by naming vague “newspapers or books” instead of a specific archival record."
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”<br><strong>Question:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
               },
               "tier_4m": {
-                "title": "4/4 Seamless Chain ★",
+                "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
-                "level": "Full Marks (4 Linked Steps)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.</p><p><strong>How this might help answer my question:</strong> Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment.</p>",
-                "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Uniform patrols pay frequent visits to break up these noisy gatherings.”<br><br><strong>Question I would ask:</strong><br>How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?<br><br><strong>Type of source I could use:</strong><br>Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, TNA MEPO 2 & RBKC Archives).<br><br><strong>How this might help answer my question:</strong><br>Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
               }
             },
             "sources": [
               {
-                "id": "mb_l18_wb_source_b",
-                "letter": "B",
+                "id": "mb_lesson_18_wb_src_c",
+                "letter": "C",
                 "type": "written",
-                "title": "Source B: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
-                "provenance": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
-                "citation": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
+                "title": "Source C: From Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961)",
                 "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
-                "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
-                "studio_voice_label": "Notting Hill Police Officer’s Re…",
-                "provenance_clue": "Internal Metropolitan Police F Division observation report (MEPO 2, 1961) — reliable for underground party locations, music equipment, and crowd size, yet framed around unlicensed disorder."
+                "citation": "Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961)",
+                "provenance": "Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ],
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how Caribbean migrants used mutual-aid saving networks to overcome mortgage exclusion in Notting Hill? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings",
             "followUpParts": [
-              "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
-              "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?",
-              "Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, The National Archives MEPO 2 & RBKC Archives).",
-              "Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately compared with white pubs."
+              "“twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker… bought the lease on our house.”",
+              "How widespread were ‘pardner’ savings circles among West London transport and NHS staff in the 1950s–60s, and did they significantly raise Black homeownership in W11?",
+              "Kensington Rate Books / 1961–71 Census housing tenure tables and Black Cultural Archives oral history collections from Westbourne Park transport staff.",
+              "Rate books and census tenure tables reveal exact changes in owner-occupation vs private landlordism around Colville and Powis wards alongside firsthand banker accounts."
             ],
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact detail, ask 1 linked question, name 1 real Notting Hill archive (RBKC Sanitary/Housing registers, F Division Occurrence Books, MEPO 2 / HO 325, Kensington News, West Indian Gazette—NEVER \"the internet\" or \"books\"), and explain how it helps."
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker… bought the lease on our house.”<br><br><strong>Question I would ask:</strong><br>How widespread were ‘pardner’ savings circles among West London transport and NHS staff in the 1950s–60s, and did they significantly raise Black homeownership in W11?<br><br><strong>Type of source I could use:</strong><br>Kensington Rate Books / 1961–71 Census housing tenure tables and Black Cultural Archives oral history collections from Westbourne Park transport staff.<br><br><strong>How this might help answer my question:</strong><br>Rate books and census tenure tables reveal exact changes in owner-occupation vs private landlordism around Colville and Powis wards alongside firsthand banker accounts.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> “twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker… bought the lease on our house.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker… bought the lease on our house.”<br><strong>Question:</strong> How widespread were ‘pardner’ savings circles among West London transport and NHS staff in the 1950s–60s, and did they significantly raise Black homeownership in W11?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker… bought the lease on our house.”<br><br><strong>Question I would ask:</strong><br>How widespread were ‘pardner’ savings circles among West London transport and NHS staff in the 1950s–60s, and did they significantly raise Black homeownership in W11?<br><br><strong>Type of source I could use:</strong><br>Kensington Rate Books / 1961–71 Census housing tenure tables and Black Cultural Archives oral history collections from Westbourne Park transport staff.<br><br><strong>How this might help answer my question:</strong><br>Rate books and census tenure tables reveal exact changes in owner-occupation vs private landlordism around Colville and Powis wards alongside firsthand banker accounts.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "mb_lesson_18_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive))",
+                "content": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.",
+                "citation": "Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive))",
+                "provenance": "Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive))",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive)). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive)). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -27912,12 +28674,12 @@
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Notting Hill Booklet)",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks]",
+            "workbook_badge": "In Printed Workbook • Page 14",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 Kensington North general election campaign or anti-racist opposition to it. [2 marks]",
             "features": [
               {
                 "name": "the Notting Hill Riots (August–September 1958)",
@@ -27926,9 +28688,13 @@
               {
                 "name": "the community reaction to the murder of Kelso Cochrane (May–June 1959)",
                 "answer": "One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery."
+              },
+              {
+                "name": "Oswald Mosley’s 1959 Election Defeat",
+                "answer": "One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%)."
               }
             ],
-            "model": "<p><strong>(a) the Notting Hill Riots (August–September 1958):</strong> One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road. Crowds of 300–400 Teddy Boys armed with iron bars and milk-bottle petrol bombs attacked Black homes on Bramley Road until Caribbean residents defended Blenheim Crescent and Justice Salmon jailed nine white attackers for four years.</p><p><strong>(b) the community reaction to the murder of Kelso Cochrane (May–June 1959):</strong> One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road. Crowds of 300–400 Teddy Boys armed with iron bars and milk-bottle petrol bombs attacked Black homes on Bramley Road until Caribbean residents defended Blenheim Crescent and Justice Salmon jailed nine white attackers for four years.</p><p><strong>1(b) [2/2]:</strong> One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery.</p><p><strong>1(c) [2/2]:</strong> One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%).</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -27956,30 +28722,31 @@
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Bare Identification",
-                "score": "2 / 4 Marks",
-                "level": "AO1 Identification Only (1m + 1m)",
-                "text": "<p>(a) One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road.<br>(b) One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation.</p>",
-                "verdict": "2/4 marks — Identifies one valid feature per sub-question, needing a second supporting sentence of specific W11 detail on each."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies the Notting Hill Riots (August–September 1958) without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies the community reaction to the murder of Kelso Cochrane (May–June 1959) without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Oswald Mosley’s 1959 Election Defeat without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "AO1 Full Marks (2m + 2m)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) the Notting Hill Riots (August–September 1958):</strong> One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road. Crowds of 300–400 Teddy Boys armed with iron bars and milk-bottle petrol bombs attacked Black homes on Bramley Road until Caribbean residents defended Blenheim Crescent and Justice Salmon jailed nine white attackers for four years.</p><p><strong>(b) the community reaction to the murder of Kelso Cochrane (May–June 1959):</strong> One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery.</p>",
-                "verdict": "4/4 marks — Both features clearly identified and developed with precise Notting Hill names, streets, and dates."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road. Crowds of 300–400 Teddy Boys armed with iron bars and milk-bottle petrol bombs attacked Black homes on Bramley Road until Caribbean residents defended Blenheim Crescent and Justice Salmon jailed nine white attackers for four years.</p><p><strong>1(b) [2/2]:</strong> One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery.</p><p><strong>1(c) [2/2]:</strong> One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%).</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part."
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Notting Hill Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 13–14",
             "question": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into racism, policing, and community responses in Notting Hill in 1958–59? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Notting Hill Historic Environment Enquiry (c1948–c1970)",
@@ -28075,87 +28842,143 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Notting Hill Booklet)",
-            "question": "2(b). Study Source B. How could you follow up Source B to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
-            "followup_rows": {
-              "detail": "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
-              "question_ask": "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
-              "source_type": "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).",
-              "how_helps": "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic."
-            },
-            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
+            "workbook_badge": "In Printed Workbook • Page 15",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones)",
+            "followUpParts": [
+              "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
+              "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
+              "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–Dec 1959).",
+              "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in press briefings."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“within hours senior police officers assured reporters the killing was merely an attempted robbery”<br><br><strong>Question I would ask:</strong><br>Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?<br><br><strong>Type of source I could use:</strong><br>Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–Dec 1959).<br><br><strong>How this might help answer my question:</strong><br>Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in press briefings.</p>",
             "scaffolding": {
-              "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
-              "button_label": "4-Step Chain Guide",
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail: “...” (quote a specific claim from the source)",
-                "Question: How widespread / Why did... (must link to the quoted detail AND the enquiry)",
-                "Source type: Royal Borough of Kensington Sanitary Registers / MEPO 2 Police Files / 1961 Census Ward Tables (name a specific archive, NEVER “books” or “the internet”)",
-                "How it helps: This record would show exact figures/dates on..., allowing me to test whether..."
-              ],
-              "connectives_label": "KT 5.2 Archives",
-              "connectives_bank": [
-                "RBKC Sanitary Registers",
-                "Notting Hill Police (MEPO 2) Logs",
-                "West Indian Gazette Issues",
-                "1961 Census Kensington Tables",
-                "NHHT Case Records",
-                "Old Bailey File CRIM 1/5261"
-              ],
-              "vocab_bank": [
-                "‘sus’ law (1824 Vagrancy Act)",
-                "Teddy Boys",
-                "Notting Hill Riots (1958)",
-                "Mr Justice Cyril Salmon",
-                "Kelso Cochrane",
-                "White Defence League",
-                "Oswald Mosley’s Union Movement"
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
               ]
             },
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
               "tier_2m": {
-                "title": "2/4 Vague Source Type",
+                "title": "2/4 Detail + Question",
                 "score": "2 / 4 Marks",
-                "level": "Partial Chain (Generic Source)",
-                "text": "<p><strong>Detail:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”<br><strong>Question:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?<br><strong>Source:</strong> Old newspapers or books.<br><strong>How it helps:</strong> They would tell me more information about what happened.</p>",
-                "verdict": "2/4 marks — Valid detail and question (2m), but loses the final 2 marks by naming vague “newspapers or books” instead of a specific archival record."
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”<br><strong>Question:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
               },
               "tier_4m": {
-                "title": "4/4 Seamless Chain ★",
+                "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
-                "level": "Full Marks (4 Linked Steps)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
-                "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“within hours senior police officers assured reporters the killing was merely an attempted robbery”<br><br><strong>Question I would ask:</strong><br>Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?<br><br><strong>Type of source I could use:</strong><br>Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–Dec 1959).<br><br><strong>How this might help answer my question:</strong><br>Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in press briefings.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
               }
             },
             "sources": [
               {
-                "id": "mb_l19_wb_source_b",
-                "letter": "B",
+                "id": "mb_lesson_19_wb_src_c",
+                "letter": "C",
                 "type": "written",
-                "title": "Source B: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
-                "provenance": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
-                "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
+                "title": "Source C: From West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959)",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
-                "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
-                "studio_voice_label": "From an editorial in the West In…",
-                "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
+                "citation": "West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959)",
+                "provenance": "West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ],
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about cross-racial community responses and anti-fascist organising in Notting Hill during 1959? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Kensington News and West London Times Report on Kelso Cochrane’s Funeral",
             "followUpParts": [
-              "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
-              "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
-              "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).",
-              "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic."
+              "“Over twelve hundred mourners walked five abreast up Ladbroke Grove… West Indian busmen and nurses side by side with white Irish and English mothers”",
+              "Which local church groups, trade unions, and community committees joined the Inter-Racial Friendship Co-ordinating Council in June–October 1959?",
+              "Minutes of the North Kensington Inter-Racial Council, Kensington North October 1959 General Election agents’ pamphlets, and local church newsletters (RBKC Local Studies).",
+              "Committee minutes and election circulars show how grassroots Black–white coalition building translated public grief at Cochrane’s funeral into active anti-Mosley campaigning."
             ],
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact detail, ask 1 linked question, name 1 real Notting Hill archive (RBKC Sanitary/Housing registers, F Division Occurrence Books, MEPO 2 / HO 325, Kensington News, West Indian Gazette—NEVER \"the internet\" or \"books\"), and explain how it helps."
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Over twelve hundred mourners walked five abreast up Ladbroke Grove… West Indian busmen and nurses side by side with white Irish and English mothers”<br><br><strong>Question I would ask:</strong><br>Which local church groups, trade unions, and community committees joined the Inter-Racial Friendship Co-ordinating Council in June–October 1959?<br><br><strong>Type of source I could use:</strong><br>Minutes of the North Kensington Inter-Racial Council, Kensington North October 1959 General Election agents’ pamphlets, and local church newsletters (RBKC Local Studies).<br><br><strong>How this might help answer my question:</strong><br>Committee minutes and election circulars show how grassroots Black–white coalition building translated public grief at Cochrane’s funeral into active anti-Mosley campaigning.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> “Over twelve hundred mourners walked five abreast up Ladbroke Grove… West Indian busmen and nurses side by side with white Irish and English mothers”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “Over twelve hundred mourners walked five abreast up Ladbroke Grove… West Indian busmen and nurses side by side with white Irish and English mothers”<br><strong>Question:</strong> Which local church groups, trade unions, and community committees joined the Inter-Racial Friendship Co-ordinating Council in June–October 1959?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Over twelve hundred mourners walked five abreast up Ladbroke Grove… West Indian busmen and nurses side by side with white Irish and English mothers”<br><br><strong>Question I would ask:</strong><br>Which local church groups, trade unions, and community committees joined the Inter-Racial Friendship Co-ordinating Council in June–October 1959?<br><br><strong>Type of source I could use:</strong><br>Minutes of the North Kensington Inter-Racial Council, Kensington North October 1959 General Election agents’ pamphlets, and local church newsletters (RBKC Local Studies).<br><br><strong>How this might help answer my question:</strong><br>Committee minutes and election circulars show how grassroots Black–white coalition building translated public grief at Cochrane’s funeral into active anti-Mosley campaigning.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "mb_lesson_19_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959)",
+                "content": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
+                "citation": "Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959)",
+                "provenance": "Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -29530,12 +30353,12 @@
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Notting Hill Booklet)",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks]",
+            "workbook_badge": "In Printed Workbook • Page 18",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of Rhaune Laslett’s 1966 Notting Hill Fayre and Russell Henderson’s steelband street procession. [2 marks]",
             "features": [
               {
                 "name": "Claudia Jones and the 1959 Caribbean Carnival",
@@ -29544,9 +30367,13 @@
               {
                 "name": "the trial of the ‘Mangrove Nine’ (1971)",
                 "answer": "One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing."
+              },
+              {
+                "name": "1966 Outdoor Fayre & Steelband Parade",
+                "answer": "One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road."
               }
             ],
-            "model": "<p><strong>(a) Claudia Jones and the 1959 Caribbean Carnival:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.</p><p><strong>(b) the trial of the ‘Mangrove Nine’ (1971):</strong> One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.</p><p><strong>1(c) [2/2]:</strong> One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -29574,30 +30401,31 @@
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Bare Identification",
-                "score": "2 / 4 Marks",
-                "level": "AO1 Identification Only (1m + 1m)",
-                "text": "<p>(a) One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots.<br>(b) One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners.</p>",
-                "verdict": "2/4 marks — Identifies one valid feature per sub-question, needing a second supporting sentence of specific W11 detail on each."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Claudia Jones and the 1959 Caribbean Carnival without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies the trial of the ‘Mangrove Nine’ (1971) without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies 1966 Outdoor Fayre & Steelband Parade without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "AO1 Full Marks (2m + 2m)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Claudia Jones and the 1959 Caribbean Carnival:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.</p><p><strong>(b) the trial of the ‘Mangrove Nine’ (1971):</strong> One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.</p>",
-                "verdict": "4/4 marks — Both features clearly identified and developed with precise Notting Hill names, streets, and dates."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.</p><p><strong>1(c) [2/2]:</strong> One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part."
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Notting Hill Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 17–18",
             "question": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into Black activism against racism and police harassment in Notting Hill, 1959–70? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Notting Hill Historic Environment Enquiry (c1948–c1970)",
@@ -29693,87 +30521,143 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Notting Hill Booklet)",
-            "question": "2(b). Study Source B. How could you follow up Source B to find out more about Black activism and police harassment of the Mangrove Restaurant in Notting Hill, 1968–70? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
-            "followup_rows": {
-              "detail": "“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”",
-              "question_ask": "On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?",
-              "source_type": "Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).",
-              "how_helps": "Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe."
-            },
-            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”</p><p><strong>Question I would ask:</strong> On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe.</p>",
-            "scaffolding": {
-              "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
-              "button_label": "4-Step Chain Guide",
-              "acronym_title": "",
-              "guidance": "",
-              "sentence_starters": [
-                "Detail: “...” (quote a specific claim from the source)",
-                "Question: How widespread / Why did... (must link to the quoted detail AND the enquiry)",
-                "Source type: Royal Borough of Kensington Sanitary Registers / MEPO 2 Police Files / 1961 Census Ward Tables (name a specific archive, NEVER “books” or “the internet”)",
-                "How it helps: This record would show exact figures/dates on..., allowing me to test whether..."
-              ],
-              "connectives_label": "KT 5.2 Archives",
-              "connectives_bank": [
-                "RBKC Sanitary Registers",
-                "Notting Hill Police (MEPO 2) Logs",
-                "West Indian Gazette Issues",
-                "1961 Census Kensington Tables",
-                "NHHT Case Records",
-                "Old Bailey File CRIM 1/5261"
-              ],
-              "vocab_bank": [
-                "Claudia Jones",
-                "West Indian Gazette",
-                "Notting Hill Carnival",
-                "British Black Panthers",
-                "Mangrove Nine",
-                "Altheia Jones-LeCointe & Darcus Howe",
-                "local and national source types"
-              ]
-            },
-            "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Vague Source Type",
-                "score": "2 / 4 Marks",
-                "level": "Partial Chain (Generic Source)",
-                "text": "<p><strong>Detail:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”<br><strong>Question:</strong> On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?<br><strong>Source:</strong> Old newspapers or books.<br><strong>How it helps:</strong> They would tell me more information about what happened.</p>",
-                "verdict": "2/4 marks — Valid detail and question (2m), but loses the final 2 marks by naming vague “newspapers or books” instead of a specific archival record."
-              },
-              "tier_4m": {
-                "title": "4/4 Seamless Chain ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (4 Linked Steps)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source B that I would follow up:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”</p><p><strong>Question I would ask:</strong> On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe.</p>",
-                "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
-              }
-            },
-            "sources": [
-              {
-                "id": "mb_l20_wb_source_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1971).",
-                "provenance": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
-                "citation": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
-                "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
-                "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
-                "studio_voice_label": "From a confidential Home Office…",
-                "provenance_clue": "Confidential internal Whitehall / New Scotland Yard correspondence (HO 325 / MEPO 31, Dec 1970) — candid private admission of “grave concern” after Judge Clarke’s historic finding."
-              }
-            ],
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about Black activism and police harassment of the Mangrove Restaurant in Notting Hill, 1968–70? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31)",
             "followUpParts": [
               "“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”",
               "On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?",
               "Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).",
-              "Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe."
+              "Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Howe and Jones-LeCointe."
             ],
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact detail, ask 1 linked question, name 1 real Notting Hill archive (RBKC Sanitary/Housing registers, F Division Occurrence Books, MEPO 2 / HO 325, Kensington News, West Indian Gazette—NEVER \"the internet\" or \"books\"), and explain how it helps."
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”<br><br><strong>Question I would ask:</strong><br>On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?<br><br><strong>Type of source I could use:</strong><br>Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).<br><br><strong>How this might help answer my question:</strong><br>Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Howe and Jones-LeCointe.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”<br><strong>Question:</strong> On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”<br><br><strong>Question I would ask:</strong><br>On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?<br><br><strong>Type of source I could use:</strong><br>Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).<br><br><strong>How this might help answer my question:</strong><br>Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Howe and Jones-LeCointe.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "mb_lesson_20_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970)",
+                "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
+                "citation": "Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970)",
+                "provenance": "Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how Claudia Jones used the 1959 Carnival and West Indian Gazette to challenge discrimination? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall)",
+            "followUpParts": [
+              "“testament to the role of the arts in bringing people together for common combat against racial discrimination”",
+              "How much money did ticket sales and souvenir adverts from the 1959 Carnival raise, and how did the West Indian Gazette use those funds to support Notting Hill defendants?",
+              "Back issues of the West Indian Gazette and Afro-Asian Caribbean News (Feb–Dec 1959) and BBC Television Panorama / News broadcasts from St Pancras Town Hall (British Library / BBC Archive).",
+              "Subsequent 1959 issues of the Gazette list legal-defence fund donations, circulation figures, and follow-up campaigns directly linking Caribbean arts to civil rights."
+            ],
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“testament to the role of the arts in bringing people together for common combat against racial discrimination”<br><br><strong>Question I would ask:</strong><br>How much money did ticket sales and souvenir adverts from the 1959 Carnival raise, and how did the West Indian Gazette use those funds to support Notting Hill defendants?<br><br><strong>Type of source I could use:</strong><br>Back issues of the West Indian Gazette and Afro-Asian Caribbean News (Feb–Dec 1959) and BBC Television Panorama / News broadcasts from St Pancras Town Hall (British Library / BBC Archive).<br><br><strong>How this might help answer my question:</strong><br>Subsequent 1959 issues of the Gazette list legal-defence fund donations, circulation figures, and follow-up campaigns directly linking Caribbean arts to civil rights.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> “testament to the role of the arts in bringing people together for common combat against racial discrimination”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “testament to the role of the arts in bringing people together for common combat against racial discrimination”<br><strong>Question:</strong> How much money did ticket sales and souvenir adverts from the 1959 Carnival raise, and how did the West Indian Gazette use those funds to support Notting Hill defendants?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“testament to the role of the arts in bringing people together for common combat against racial discrimination”<br><br><strong>Question I would ask:</strong><br>How much money did ticket sales and souvenir adverts from the 1959 Carnival raise, and how did the West Indian Gazette use those funds to support Notting Hill defendants?<br><br><strong>Type of source I could use:</strong><br>Back issues of the West Indian Gazette and Afro-Asian Caribbean News (Feb–Dec 1959) and BBC Television Panorama / News broadcasts from St Pancras Town Hall (British Library / BBC Archive).<br><br><strong>How this might help answer my question:</strong><br>Subsequent 1959 issues of the Gazette list legal-defence fund donations, circulation figures, and follow-up campaigns directly linking Caribbean arts to civil rights.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "mb_lesson_20_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959)",
+                "content": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against racial discrimination and intolerance, showing Britain the dignity and vitality of West Indian culture.",
+                "citation": "Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959)",
+                "provenance": "Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },

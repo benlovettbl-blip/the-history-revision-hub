@@ -41,117 +41,6 @@ export default {
   "specification_file": "/data/edexcel_medicine_spec.json",
   "mock_exams": [
     {
-      "id": "mock_2025_clone",
-      "title": "Hub Summative Mock Paper: Medicine in Britain & The Western Front",
-      "paper_reference": "1HI0/11",
-      "total_marks": 52,
-      "time_minutes": 80,
-      "section_a": {
-        "title": "SECTION A: The British sector of the Western Front, 1914–18: injuries, treatment and the trenches",
-        "questions": [
-          {
-            "num": "1 (a)",
-            "text": "Describe one feature of how artillery and shrapnel caused severe injuries on the Western Front.",
-            "marks": 2,
-            "lines": 5,
-            "model_answer": "Feature: High-explosive artillery shells and shrapnel balls were the greatest cause of battlefield trauma, inflicting roughly 58% of all British wounds on the Western Front.\n\nDetail: Exploding shells hurled jagged steel fragments at high velocity that shattered limb bones into compound fractures and dragged mud-soaked khaki wool uniform and manure bacteria (Clostridium perfringens) deep into lacerated muscle, triggering lethal gas gangrene."
-          },
-          {
-            "num": "1 (b)",
-            "text": "Describe one feature of how blood transfusions were carried out on the Western Front.",
-            "marks": 2,
-            "lines": 5,
-            "model_answer": "Feature: From 1915, medical officers replaced dangerous vein-to-vein transfusions with indirect syringe-cannula and citrated bottle transfusions to treat haemorrhagic shock.\n\nDetail: Building on Richard Lewisohn’s 1915 sodium citrate anticoagulant and Rous and Turner’s 1916 citrate-glucose solution, Captain Oswald Robertson created the first pre-battle blood depot at Cambrai in November 1917, storing 22 units of universal Group O blood on ice for up to 26 days."
-          },
-          {
-            "num": "2 (a)",
-            "text": "Study Sources A and B in the Sources Booklet.\n\nHow useful are Sources A and B for an enquiry into the challenges of caring for wounded soldiers on the Western Front?\n\nExplain your answer, using Sources A and B and your knowledge of the historical context.",
-            "scaffolding": [
-              "**Provenance Clues:** Analyse the Nature, Origin, and Purpose of the source. Ask yourself: Who wrote it? When? Why? How does their motive or the intended audience affect what they have written and its usefulness for the enquiry?"
-            ],
-            "marks": 8,
-            "lines": 24,
-            "sources": [
-              {
-                "id": "Source A",
-                "provenance": "From the journal of Reverend Arthur Davies, July 1916. He was serving as an army chaplain at a Casualty Clearing Station near the Somme. He is describing the opening days of the offensive.",
-                "content": "1 July 1916\nThe casualties have started to arrive. Throughout the day, the injured and dying are brought in continuously. The volume of patients is overwhelming; every bed is occupied, and men are fortunate just to find a spot on the bare ground. Many will pass away before surgery is possible. We have already admitted 1,500 casualties, and the stream has not stopped.\n\n3 July 1916\nAnother thousand severely injured men arrive daily. The wards, tents, and wooden huts are packed to the limit with suffering soldiers.",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_1_section_a_questions_3_s1.mp3",
-                "studio_voice_label": "Living Archive · Primary Record"
-              },
-              {
-                "id": "Source B",
-                "provenance": "From a letter written by Edith Smith, a VAD nurse, to her sister in December 1917. She was stationed at a base hospital near the French coast.",
-                "content": "Our morning duties (changing the linens, washing patients, recording temperatures, and dispensing medication) begin at 3.30 am! The freezing temperatures are unbearable. Icicles hang thick over the ward windows. I have to work while wearing an extra knitted sweater and my heavy overcoat. Even the kettles, rubber hot water bottles, and washing sponges have frozen solid. The pipes freeze entirely, meaning we must strictly ration the water provided to the wounded. If any water splashes onto the floor, it instantly turns into a sheet of ice.",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_1_section_a_questions_3_s2.mp3",
-                "studio_voice_label": "Living Archive · Primary Record"
-              }
-            ],
-            "model_answer": "Source A is highly useful for an enquiry into the challenges of caring for casualties because its content vividly captures how mass offensives overwhelmed medical capacity at Casualty Clearing Stations (CCSs). Reverend Davies notes that on 1 July 1916—the opening day of the Battle of the Somme—1,500 wounded men poured into his CCS, packing huts, tents, and bare ground while another thousand arrived daily by 3 July, leaving many to die before surgeons could operate. This aligns closely with contextual knowledge: British planners expected roughly 10,000 daily Somme casualties, yet suffered 57,470 on Day 1 alone (including 19,240 killed), swamping CCS surgical teams designed to hold 200–1,000 patients and forcing strict three-tier triage. In terms of provenance, as a contemporaneous private diary written on the spot by an army chaplain tending the dying on 1–3 July 1916, Davies was an eyewitness with no propaganda motive to conceal operational breakdown, making Source A candid evidence of mass-casualty congestion—though as a non-surgeon he does not detail clinical obstacles inside the theatre such as gas gangrene or blood loss.\n\nSource B is equally useful because it illuminates a completely different environmental challenge further down the Chain of Evacuation: bitter winter conditions in coastal Base Hospitals. Writing in December 1917, VAD nurse Edith Smith describes gruelling 3.30 a.m. ward shifts where icicles hung inside windows, pipes froze solid forcing strict water rationing, sponges and hot-water bottles froze, and spilled water turned instantly to sheet ice. Contextually, the winters of 1916–17 and late 1917 were among the coldest in Northern France in decades; Base Hospitals at Boulogne, Étaples, and Rouen often expanded into draughty canvas marquees and uninsulated huts where Volunteer Aid Detachment (VAD) nurses performed exhausting sanitation and nursing duties. Regarding provenance, a personal letter to her sister bypassed press optimism to give an honest picture of daily nursing hardship, though wartime field censorship prevented naming her exact location and her coastal perspective cannot show frontline stretcher-bearer or RAP perils.\n\nOverall, both sources are highly useful in combination: Source A exposes the acute surgical bottleneck created by industrial-scale Somme casualties at forward CCS hubs, while Source B reveals how extreme weather and gruelling nursing conditions impeded recovery even at rear Base Hospitals."
-          },
-          {
-            "num": "2 (b)",
-            "text": "Study Source B.\n\nHow could you follow up Source B to find out more about the conditions faced by medical staff caring for the wounded on the Western Front?\n\nIn your answer, you must give the question you would ask and the type of source you could use.\n\nComplete the table below.",
-            "marks": 4,
-            "type": "follow_up",
-            "model_answer": "Detail in Source B that I would follow up: 'The pipes freeze entirely, meaning we must strictly ration the water provided to the wounded.'\n\nQuestion I would ask: How widespread were frozen water supplies and heating shortages across British Base Hospitals in France during the winter of 1917, and did they increase patient complications?\n\nType of source I could use: Monthly Quartermaster and Commanding Officer inspection reports in the War Diaries of British General (Base) Hospitals at Étaples or Boulogne for December 1917 (TNA WO 95).\n\nHow this might help answer my question: Official Base Hospital war diaries recorded fuel rations, plumbing failures, tented ward temperatures, and pneumonia or wound-recovery rates, showing whether Edith Smith's freezing ward was typical across coastal hospitals."
-          }
-        ]
-      },
-      "section_b": {
-        "title": "SECTION B: Medicine in Britain, c1250–present",
-        "questions": [
-          {
-            "num": "3",
-            "text": "Explain one way in which public and government responses to the Great Plague in London (1665) were similar to responses to the cholera epidemic in London (1854).",
-            "marks": 4,
-            "lines": 12,
-            "model_answer": "One significant similarity was that during both epidemics, public authorities relied heavily on clearing street filth to combat perceived miasma (\"bad air\") because Germ Theory had not yet been discovered.\n\nDuring the 1665 Great Plague in the Medical Renaissance, King Charles II and the Mayor of London’s Plague Orders commanded householders to sweep the streets outside their doors, remove dung-heaps, and burn barrels of pitch, tar, and sweet herbs in the belief that decaying waste released poisonous miasmatic vapours that corrupted the humours.\n\nSimilarly, during the 1854 Soho cholera outbreak in nineteenth-century Britain, the General Board of Health and most physicians stubbornly rejected John Snow’s proof that cholera spread via sewage-contaminated water from the Broad Street pump, insisting instead on whitewashing walls and flushing street gullies to disperse foul miasmatic smells."
-          },
-          {
-            "num": "4",
-            "text": "Explain why understanding of the causes of disease improved rapidly from 1861 to the modern day.\n\nYou may use the following in your answer:\n• Louis Pasteur’s Germ Theory (1861)\n• Robert Koch\n\nYou must also use information of your own.",
-            "marks": 12,
-            "lines": 32,
-            "bullet_points": [
-              "Louis Pasteur's Germ Theory (1861)",
-              "Robert Koch"
-            ],
-            "model_answer": "First, Louis Pasteur’s publication of Germ Theory in 1861 demolished centuries of belief in miasma and spontaneous generation by proving that airborne microorganisms caused decay. Investigating souring French beet alcohol, Pasteur boiled nutrient broth inside curved swan-neck glass flasks: broth exposed to dusty air rapidly turned cloudy with microbes, whereas flasks trapping dust in their bent necks stayed sterile indefinitely. Demonstrating that specific living microbes—not rotting matter—caused decay and silkworm disease inspired British surgeon Joseph Lister (1865) and physicist John Tyndall to link airborne germs directly to human infection.\n\nSecond, German physician Robert Koch transformed Pasteur’s general theory into the precise laboratory science of human bacteriology during the 1870s and 1880s. Because liquid broths mixed countless microbes together, Koch pioneered solid agar jelly plates in Petri dishes to grow pure colonies and used chemical aniline dyes to stain transparent bacteria vividly. Applying his repeatable four-step ‘Postulates’, Koch isolated the exact bacilli causing anthrax (1876), tuberculosis (1882), and cholera (1883–84), enabling fellow ‘microbe hunters’ to identify diphtheria, typhoid, and tetanus bacteria before 1900.\n\nFinally, rapid progress depended on high-powered industrial microscopy and fierce Franco-German government funding. Optical breakthroughs by Carl Zeiss and Ernst Abbe produced 1,000x oil-immersion lenses that eliminated blurring, which Koch paired with photomicrography to publish indisputable photographs of bacteria in medical journals, while post-1871 Franco-Prussian rivalry prompted Paris and Berlin to pour state grants into Pasteur’s and Koch’s rival research institutes. Moreover, extending across the modern era, these nineteenth-century microbiological foundations enabled twentieth-century electron microscopes (1930s) to identify viruses, and Watson, Crick, and Franklin’s 1953 DNA breakthrough alongside the Human Genome Project (1990–2003) to explain genetic causes beyond bacteria."
-          },
-          {
-            "type": "either_or",
-            "instruction": "Answer EITHER Question 5 OR Question 6.\nSpelling, punctuation, grammar and use of specialist terminology will be assessed in this question.",
-            "spag_marks": 4,
-            "q5": {
-              "num": "5",
-              "text": "'The Theory of the Four Humours was the main influence on ideas about the cause of illness in the period c1250–c1700.'\n\nHow far do you agree? Explain your answer.\n\nYou may use the following in your answer:\n• Galen\n• miasma\n\nYou must also use information of your own.",
-              "marks": 16,
-              "bullet_points": [
-                "Galen",
-                "miasma"
-              ],
-              "model_answer": "To a substantial extent, the Theory of the Four Humours formed the dominant intellectual framework for educated medical diagnosis between c1250 and c1700, upheld by reverence for Galen and university teaching. However, arguing that it was the 'main' influence across all of society overstates academic theory: throughout both the Medieval and Renaissance eras, religious belief in divine punishment and environmental fear of miasma exercised an equally powerful—and during major epidemics, even stronger—hold over popular and official explanations of disease.\n\nOn the one hand, the Theory of the Four Humours (blood, phlegm, yellow bile, and black bile), systematised by Roman physician Claudius Galen via the Theory of Opposites, dominated learned medicine for over four centuries. Throughout Medieval England (c1250–c1500), every university-trained physician studied Galen’s texts in Latin, using urine charts (uroscopy), pulse readings, and Zodiac calendars to diagnose internal humoral imbalance. Crucially, even when Renaissance anatomists Andreas Vesalius (1543) and William Harvey (1628) disproved Galen’s anatomical and circulatory errors, humoral pathology survived almost intact at the bedside until 1700—as seen in 1685 when royal physicians bled, blistered, and purged King Charles II to restore his humours—because doctors still lacked microscopes strong enough or Germ Theory to replace it.\n\nOn the other hand, Christian theology and supernatural explanations were arguably an even more pervasive influence on how the vast majority of ordinary people understood why sickness struck, particularly in c1250–c1500. Because the Medieval Catholic Church controlled universities, monastic libraries, and parish life—and endorsed Galen precisely because his belief in a single 'Creator' fitted Christian scripture—ordinary villagers and kings alike viewed disease above all as God’s punishment for sin, a test of faith, or demonic malice. During the 1348–49 Black Death, chroniclers, bishops, and flagellants overwhelmingly blamed God’s wrath against human pride, and even during the 1665 Great Plague in Protestant Renaissance London, bills of fasting, public prayer days, and 'Lord have mercy upon us' door crosses showed that divine providence remained central to explaining catastrophe, even if astrology and witchcraft declined slightly by 1700.\n\nFurthermore, environmental miasma theory and emerging late-Renaissance clinical empiricism provided distinct alternative explanations that bridged elite and popular thought. Both medieval town councils (cleaning muck-heaps in 1348) and Renaissance authorities (lighting street coal fires in 1665 to purify poisoned air) attributed epidemic pestilence not to an individual’s internal dietary humours, but to external foul vapours rising from swamps, cesspits, and rotting corpses. Moreover, by the late seventeenth century, seventeenth-century clinical pioneer Thomas Sydenham (Observationes Medicae, 1676) directly challenged humoral orthodoxy by arguing that diseases like scarlet fever and measles were distinct external species attacking the body depending on atmospheric conditions rather than personal humoral quirks, marking the beginning of the shift away from Galen.\n\nIn conclusion, while the Theory of the Four Humours remained the bedrock of formal physician training and individual bedside diagnosis across c1250–c1700, it never operated in isolation. It survived precisely because the Medieval Church sanctified Galen, while in moments of epidemic crisis—from 1348 to 1665—religious belief in God’s judgement and fear of miasmatic air were at least equally decisive in shaping how society explained illness."
-            },
-            "q6": {
-              "num": "6",
-              "text": "'Government intervention was the main reason why hospital care improved in the period c1800–present.'\n\nHow far do you agree? Explain your answer.\n\nYou may use the following in your answer:\n• the creation of the NHS (1948)\n• Florence Nightingale\n\nYou must also use information of your own.",
-              "marks": 16,
-              "bullet_points": [
-                "the creation of the NHS (1948)",
-                "Florence Nightingale"
-              ],
-              "model_answer": "Government intervention—culminating in the launch of the National Health Service (NHS) in 1948—was undeniably essential in democratising access to modern hospital care and funding uniform national standards in the twentieth century. Nevertheless, across the whole period c1800–present, government action was rarely the *originator* of clinical improvement: during the nineteenth century laissez-faire governments left hospital reform to pioneering individuals like Florence Nightingale and Joseph Lister, while in both centuries breakthroughs in science and technology transformed hospitals from places of custodial care into centres of life-saving cure.\n\nIn support of the statement, twentieth-century government intervention revolutionised who could access hospital care and modernised Britain’s fragmented hospital estate. Throughout the nineteenth and early twentieth centuries, voluntary and municipal hospitals suffered chronic funding shortages, and even the 1911 National Insurance Act excluded women, children, and the elderly from free treatment. Following the 1942 Beveridge Report and wartime Emergency Medical Service, Health Minister Aneurin Bevan nationalised over 2,600 voluntary and council hospitals under the NHS on 5 July 1948, funded by general taxation so every citizen received specialist surgery, maternity wards, and hospital care free at the point of delivery. Subsequent state investment—such as the 1962 Hospital Plan building modern District General Hospitals—ensured new technologies reached working-class communities nationwide rather than remaining private luxuries.\n\nHowever, during the nineteenth century (c1800–c1900), pivotal improvements in hospital hygiene, nursing, and survival owed almost nothing to government legislation and everything to determined individual reformers, notably Florence Nightingale. Before the 1850s, overcrowded Victorian hospitals were dirty, poorly ventilated 'gateways to death' staffed by untrained nurses. Sent to Scutari Military Hospital in the Crimean War (1854), Nightingale enforced rigorous scrubbing, clean bedding, boiled laundry, and sewer clearance alongside the Sanitary Commission, cutting mortality from roughly 42% to 2%. Returning to Britain, her bestsellers Notes on Nursing (1859) and Notes on Hospitals (1859; expanded 1863), together with the charitable £44,000 Nightingale Fund that opened the Nightingale School for Nurses at St Thomas’s Hospital in 1860, professionalised nursing and reshaped hospital architecture around airy, washable 'pavilion-plan' wards.\n\nEqually, advances in medical science and surgical technology were the true drivers that turned clean hospitals into places capable of curing complex internal disease. Even the best-funded Nightingale ward or NHS hospital could not perform safe internal surgery without James Simpson’s chloroform anaesthetic (1847), Joseph Lister’s carbolic antiseptic method (1865—inspired by Pasteur’s Germ Theory, slashing surgical ward sepsis from 46% to 15%), and 1890s aseptic operating theatres with steam autoclaves and rubber gloves. In the modern era, scientific and technological leaps—blood banking (1938/WWII), mass-produced penicillin (1940s), X-rays, CT/MRI scanners, heart-lung bypass machines, Charnley’s hip replacements (1962), transplant surgery, robotic keyhole laparoscopy, and CyberKnife radiotherapy—provided the actual diagnostic and curative tools delivered inside NHS wards.\n\nIn conclusion, government intervention was NOT the sole or even primary reason why hospital clinical quality improved across the entire span from c1800 to the present. Individual pioneers like Nightingale and Lister rescued nineteenth-century hospitals from squalor and sepsis while Westminster clung to laissez-faire, and science and technology created every modern surgical and pharmaceutical cure; government intervention via the NHS was the indispensable partner after 1948 that guaranteed equal, universal access to those breakthroughs."
-            },
-            "lines": 40,
-            "model_answer": "Government intervention—culminating in the launch of the National Health Service (NHS) in 1948—was undeniably essential in democratising access to modern hospital care and funding uniform national standards in the twentieth century. Nevertheless, across the whole period c1800–present, government action was rarely the *originator* of clinical improvement: during the nineteenth century laissez-faire governments left hospital reform to pioneering individuals like Florence Nightingale and Joseph Lister, while in both centuries breakthroughs in science and technology transformed hospitals from places of custodial care into centres of life-saving cure.\n\nIn support of the statement, twentieth-century government intervention revolutionised who could access hospital care and modernised Britain’s fragmented hospital estate. Throughout the nineteenth and early twentieth centuries, voluntary and municipal hospitals suffered chronic funding shortages, and even the 1911 National Insurance Act excluded women, children, and the elderly from free treatment. Following the 1942 Beveridge Report and wartime Emergency Medical Service, Health Minister Aneurin Bevan nationalised over 2,600 voluntary and council hospitals under the NHS on 5 July 1948, funded by general taxation so every citizen received specialist surgery, maternity wards, and hospital care free at the point of delivery. Subsequent state investment—such as the 1962 Hospital Plan building modern District General Hospitals—ensured new technologies reached working-class communities nationwide rather than remaining private luxuries.\n\nHowever, during the nineteenth century (c1800–c1900), pivotal improvements in hospital hygiene, nursing, and survival owed almost nothing to government legislation and everything to determined individual reformers, notably Florence Nightingale. Before the 1850s, overcrowded Victorian hospitals were dirty, poorly ventilated 'gateways to death' staffed by untrained nurses. Sent to Scutari Military Hospital in the Crimean War (1854), Nightingale enforced rigorous scrubbing, clean bedding, boiled laundry, and sewer clearance alongside the Sanitary Commission, cutting mortality from roughly 42% to 2%. Returning to Britain, her bestsellers Notes on Nursing (1859) and Notes on Hospitals (1859; expanded 1863), together with the charitable £44,000 Nightingale Fund that opened the Nightingale School for Nurses at St Thomas’s Hospital in 1860, professionalised nursing and reshaped hospital architecture around airy, washable 'pavilion-plan' wards.\n\nEqually, advances in medical science and surgical technology were the true drivers that turned clean hospitals into places capable of curing complex internal disease. Even the best-funded Nightingale ward or NHS hospital could not perform safe internal surgery without James Simpson’s chloroform anaesthetic (1847), Joseph Lister’s carbolic antiseptic method (1865—inspired by Pasteur’s Germ Theory, slashing surgical ward sepsis from 46% to 15%), and 1890s aseptic operating theatres with steam autoclaves and rubber gloves. In the modern era, scientific and technological leaps—blood banking (1938/WWII), mass-produced penicillin (1940s), X-rays, CT/MRI scanners, heart-lung bypass machines, Charnley’s hip replacements (1962), transplant surgery, robotic keyhole laparoscopy, and CyberKnife radiotherapy—provided the actual diagnostic and curative tools delivered inside NHS wards.\n\nIn conclusion, government intervention was NOT the sole or even primary reason why hospital clinical quality improved across the entire span from c1800 to the present. Individual pioneers like Nightingale and Lister rescued nineteenth-century hospitals from squalor and sepsis while Westminster clung to laissez-faire, and science and technology created every modern surgical and pharmaceutical cure; government intervention via the NHS was the indispensable partner after 1948 that guaranteed equal, universal access to those breakthroughs."
-          }
-        ]
-      },
-      "spag_marks": 4,
-      "has_mark_scheme": true
-    },
-    {
       "id": "mock_a_2026_predict",
       "title": "Predicted Mock Paper A",
       "paper_reference": "1HI0/11",
@@ -23836,7 +23725,7 @@ export default {
           {
             "tariff": "12 marks",
             "type": "explain_why_12",
-            "question": "Explain why hospital care and nursing improved so significantly in Britain in the period c1800–c1900. [12 marks]",
+            "question": "Explain why the standard of hospital care and nursing improved so significantly in the second half of the nineteenth century. [12 marks]",
             "stimulus": [
               "Florence Nightingale’s British reforms (Notes on Nursing & St Thomas’ School 1860)",
               "The pavilion hospital design"
@@ -34980,7 +34869,7 @@ export default {
           {
             "tariff": "12 marks",
             "type": "explain_why_12",
-            "question": "Explain why penicillin and antibiotics were successfully developed and mass-produced in the period c1900–present. [12 marks]",
+            "question": "Explain why penicillin was successfully developed and mass-produced in the period 1928–1945. [12 marks]",
             "stimulus": [
               "Alexander Fleming’s discovery (1928)",
               "The impact of the Second World War"
@@ -38623,12 +38512,14 @@ export default {
       "vocab_cloze_text": "On the Western Front, British infantry rotated into the dangerous [Frontline Trench] closest to No Man’s Land, backed by support lines and a rear [Reserve Trench]. To move vital rations, munitions, and stretcher-borne casualties under cover between parallel lines, soldiers used narrow [Communication Trench] corridors. The bloodiest northern sector remained the low-lying [Ypres Salient], where German artillery fired from three sides across waterlogged Flanders mud. Further south beneath Arras, British medical teams built [Thompson’s Cave], a sheltered 700-bed underground hospital complete with operating theatres, electricity, and piped water.",
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 1 Section A Historic Environment Practice",
-        "tariff": "Question 2(a): Source Utility Assessment [8 marks &bull; 10 mins]",
+        "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "features_4m",
-            "question": "1(a) Describe one feature of the system of communication trenches. [2 marks] 1(b) Describe one feature of the underground hospital at Arras (Thompson’s Cave). [2 marks]",
+            "tariff": "6 marks",
+            "marks": 6,
+            "qCode": "1(a)–(c)",
+            "type": "features_6m",
+            "question": "1(a) Describe one feature of the system of communication trenches on the Western Front. [2 marks] 1(b) Describe one feature of the underground hospital at Arras (Thompson’s Cave). [2 marks] 1(c) Describe one feature of the terrain and mud in the Ypres Salient. [2 marks]",
             "features": [
               {
                 "name": "Communication Trenches",
@@ -38637,48 +38528,53 @@ export default {
               {
                 "name": "Thompson’s Cave (Arras)",
                 "answer": "One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery."
+              },
+              {
+                "name": "Terrain & Mud in the Ypres Salient",
+                "answer": "One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [2/2]:</strong> One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [2/2]:</strong> One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery.</p><p><strong>1(c) [2/2]:</strong> One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud.</p>",
             "scaffolding": {
-              "acronym": "Q1(a) [2m] + Q1(b) [2m] • 1 Feature + 1 Specific Fact Each • 5m",
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
                 "1(a) One feature of communication trenches was... Specifically, ...",
-                "1(b) One feature of thompson’s cave (underground hospital at arras) was... Specifically, ..."
+                "1(b) One feature of Thompson’s Cave (Arras) was... Specifically, ...",
+                "1(c) One feature of the terrain and mud in the Ypres Salient was... Specifically, ..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "2/4 Feature Only (1+1)",
-                "score": "2 / 4 Marks",
-                "level": "1 Mark per Sub-Question (Feature Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Communication trenches connected the frontline and rear trenches.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital beneath Arras.</p>",
-                "verdict": "AO1 (2/4 marks: 1m on 1a + 1m on 1b). Names one valid feature for each part, but stops before adding the second-mark supporting fact."
-              },
-              "tier_2m": {
-                "title": "3/4 One Developed (2+1)",
-                "score": "3 / 4 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital beneath Arras.</p>",
-                "verdict": "AO1 (3/4 marks). Gains both marks on 1(a) with a feature + one supporting fact, while 1(b) gives a feature without supporting detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Communication trenches connected the frontline and rear trenches.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital beneath Arras.</p><p><strong>1(c) [1/2]:</strong> The ground in the Ypres Salient was very muddy and waterlogged.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
               },
               "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/6 Partially Developed (2+1+1)",
+                "score": "4 / 6 Marks",
+                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital beneath Arras.</p><p><strong>1(c) [1/2]:</strong> The ground in the Ypres Salient was very muddy and waterlogged.</p>",
+                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
+              },
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [2/2]:</strong> One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery.</p>",
-                "verdict": "AO1 (4/4 marks: 2m on 1a + 2m on 1b). Full marks—just one valid feature + one simple supporting detail per part.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> They ran perpendicular to the frontline trench, allowing stretcher-bearers to carry wounded men back under cover.<br>• <strong>1(b):</strong> It was fitted with electric lighting and running water, allowing surgeons to operate safely underground."
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [2/2]:</strong> One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery.</p><p><strong>1(c) [2/2]:</strong> One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> They ran perpendicular to the frontline trench, allowing stretcher-bearers to carry wounded men back under cover.<br>• <strong>1(b):</strong> It was fitted with electric lighting and running water, allowing surgeons to operate safely underground.<br>• <strong>1(c):</strong> British troops were overlooked on three sides by German artillery on higher ground such as Messines Ridge, forcing stretcher teams to carry casualties across exposed, cratered mud."
               }
             }
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
-            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the problems of evacuating wounded soldiers across the trench system in the Ypres Salient? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the challenges of trench terrain and medical evacuation on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Flanders Aerial Reconnaissance (Jan 1918) + RAMC War Diary (Oct 1917)",
             "provenanceClue": "Evaluate BOTH sources (Content + Contextual Knowledge + Nature/Origin/Purpose): what does an overhead January 1918 military reconnaissance photo (Source A) reveal about zig-zag trench geometry and shell craters, and how does an October 1917 RAMC Field Ambulance War Diary (Source B) supply the ground-level reality of liquid mud and six-hour carries?",
@@ -38788,6 +38684,147 @@ export default {
                 },
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_1_sB.mp3",
                 "studio_voice_label": "From the Official War Diary of a…"
+              }
+            ],
+            "qCode": "2(a)",
+            "marks": 8
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "follow_up_4m",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how waterlogged terrain affected the movement of troops and casualties at Ypres? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Source C (Photograph): Official Wartime Photograph • Chateau Wood, Ypres Salient (29 October 1917)",
+            "wordBank": "Ypres Salient • Passchendaele • duckboards • shell craters • stretcher bearers • RAMC war diaries",
+            "followUpParts": {
+              "detail": "Soldiers walking single-file along a narrow wooden duckboard track surrounded by flooded shell craters and mud at Chateau Wood.",
+              "question": "How much longer did it take stretcher-bearers to evacuate wounded soldiers along duckboard tracks during Third Ypres compared with dry ground?",
+              "sourceType": "RAMC Field Ambulance war diaries and stretcher-bearer relay logs from the Ypres sector in October 1917.",
+              "howHelps": "These official diaries recorded exact evacuation times, how many extra bearers were needed per stretcher, and how frequently wounded men slipped off duckboards into waterlogged craters."
+            },
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>Soldiers walking single-file along a narrow wooden duckboard track surrounded by flooded shell craters and mud at Chateau Wood.<br><br><strong>Question I would ask:</strong><br>How much longer did it take stretcher-bearers to evacuate wounded soldiers along duckboard tracks during Third Ypres compared with dry ground?<br><br><strong>Type of source I could use:</strong><br>RAMC Field Ambulance war diaries and stretcher-bearer relay logs from the Ypres sector in October 1917.<br><br><strong>How this might help answer my question:</strong><br>These official diaries recorded exact evacuation times, how many extra bearers were needed per stretcher, and how frequently wounded men slipped off duckboards into waterlogged craters.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source C: Men walking on wooden boards across water.<br>Question: Was it muddy at Passchendaele?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source C:</strong> Soldiers walking single-file along a narrow wooden duckboard track surrounded by flooded shell craters and mud at Chateau Wood.<br><strong>Question:</strong> How much longer did it take stretcher-bearers to evacuate wounded soldiers along duckboard tracks during Third Ypres compared with dry ground?<br><strong>Type of source:</strong> A history book about the First World War.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>Soldiers walking single-file along a narrow wooden duckboard track surrounded by flooded shell craters and mud at Chateau Wood.<br><br><strong>Question I would ask:</strong><br>How much longer did it take stretcher-bearers to evacuate wounded soldiers along duckboard tracks during Third Ypres compared with dry ground?<br><br><strong>Type of source I could use:</strong><br>RAMC Field Ambulance war diaries and stretcher-bearer relay logs from the Ypres sector in October 1917.<br><br><strong>How this might help answer my question:</strong><br>These official diaries recorded exact evacuation times, how many extra bearers were needed per stretcher, and how frequently wounded men slipped off duckboards into waterlogged craters.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source C → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> British Army Divisional Medical Officer after-action reports for the Third Battle of Ypres (autumn 1917)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l21_wb_source_c",
+                "letter": "C",
+                "type": "visual",
+                "image": "/images/edexcel_medicine/kt5/med_kt5_l51_s2_chateau_wood_hurley_1917.jpg",
+                "title": "Source C (Photograph): Official Wartime Photograph • Chateau Wood, Ypres Salient (29 October 1917)",
+                "caption": "Official photograph by Captain Frank Hurley at Chateau Wood during the Third Battle of Ypres (Passchendaele, 29 October 1917), showing troops filing along a narrow raised wooden duckboard track across waterlogged shell craters.",
+                "citation": "Australian War Memorial / Imperial War Museum (AWM E01220 / IWM E(AUS) 1220), October 1917.",
+                "provenance": "Australian War Memorial / Imperial War Museum (AWM E01220 / IWM E(AUS) 1220), October 1917.",
+                "teacher_notes": {
+                  "source_context": "Frank Hurley photographed this single-file duckboard track across flooded shell craters at Chateau Wood during Third Ypres in October 1917. Class Discussion: What would happen if a four-man stretcher team met advancing infantry coming the opposite way on this narrow track?"
+                },
+                "source_context": "Frank Hurley photographed this single-file duckboard track across flooded shell craters at Chateau Wood during Third Ypres in October 1917. Class Discussion: What would happen if a four-man stretcher team met advancing infantry coming the opposite way on this narrow track?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "follow_up_4m",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about the effectiveness of underground hospitals on the Western Front? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Source D: From a British Army Medical Officer Account • Arras Underground Hospital (April 1917)",
+            "wordBank": "Arras • Thompson’s Cave • chalk quarries • 700 beds • electric lighting • operating theatres • RAMC",
+            "followUpParts": {
+              "detail": "“Thompson’s Cave: 700 hospital beds in long chalk galleries, operating theatres with electric lighting, a mortuary, and piped water.”",
+              "question": "How many wounded soldiers were treated in Thompson’s Cave during the Battle of Arras, and what were their survival rates compared with surface dressing stations?",
+              "sourceType": "RAMC surgical admission registers and mortality statistics for Thompson’s Cave underground hospital at Arras (April–May 1917).",
+              "howHelps": "Admission registers and surgical logs would show the exact volume of casualties treated underground, how many operations succeeded, and whether shell damage to its water supply forced the hospital to close."
+            },
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Thompson’s Cave: 700 hospital beds in long chalk galleries, operating theatres with electric lighting, a mortuary, and piped water.”<br><br><strong>Question I would ask:</strong><br>How many wounded soldiers were treated in Thompson’s Cave during the Battle of Arras, and what were their survival rates compared with surface dressing stations?<br><br><strong>Type of source I could use:</strong><br>RAMC surgical admission registers and mortality statistics for Thompson’s Cave underground hospital at Arras (April–May 1917).<br><br><strong>How this might help answer my question:</strong><br>Admission registers and surgical logs would show the exact volume of casualties treated underground, how many operations succeeded, and whether shell damage to its water supply forced the hospital to close.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source D: It had 700 hospital beds underground.<br>Question: Was the hospital at Arras good?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “Thompson’s Cave: 700 hospital beds in long chalk galleries, operating theatres with electric lighting, a mortuary, and piped water.”<br><strong>Question:</strong> How many wounded soldiers were treated in Thompson’s Cave during the Battle of Arras, and what were their survival rates compared with surface dressing stations?<br><strong>Type of source:</strong> A soldier’s diary from the First World War.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Thompson’s Cave: 700 hospital beds in long chalk galleries, operating theatres with electric lighting, a mortuary, and piped water.”<br><br><strong>Question I would ask:</strong><br>How many wounded soldiers were treated in Thompson’s Cave during the Battle of Arras, and what were their survival rates compared with surface dressing stations?<br><br><strong>Type of source I could use:</strong><br>RAMC surgical admission registers and mortality statistics for Thompson’s Cave underground hospital at Arras (April–May 1917).<br><br><strong>How this might help answer my question:</strong><br>Admission registers and surgical logs would show the exact volume of casualties treated underground, how many operations succeeded, and whether shell damage to its water supply forced the hospital to close.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source D → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Official War Diary of the New Zealand Tunnelling Company and Third Army Medical Services at Arras (April 1917)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l21_wb_source_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From a British Army Medical Officer Account • Arras Underground Hospital (April 1917)",
+                "content": "“Beneath the ruined city of Arras lies a subterranean city carved out of ancient chalk quarries by the New Zealand Tunnelling Company. Here, thirty feet below ground, safe from the heaviest German artillery, the RAMC has established Thompson’s Cave: 700 hospital beds in long chalk galleries, operating theatres with electric lighting, a mortuary, and piped water.”",
+                "citation": "Account by a British Army Medical Officer at Arras (April 1917), Wellcome Collection / RAMC Historical Records.",
+                "provenance": "Account by a British Army Medical Officer at Arras (April 1917), Wellcome Collection / RAMC Historical Records.",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_1_sD.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Carved 30 feet beneath Arras in dry chalk quarries, Thompson’s Cave housed 700 beds, piped water, and electric operating theatres before shell damage severed its water supply in 1917. Class Discussion: Why could the British build a 700-bed underground hospital at Arras but never at Ypres?"
+                },
+                "source_context": "Carved 30 feet beneath Arras in dry chalk quarries, Thompson’s Cave housed 700 beds, piped water, and electric operating theatres before shell damage severed its water supply in 1917. Class Discussion: Why could the British build a 700-bed underground hospital at Arras but never at Ypres?"
               }
             ]
           }
@@ -40359,12 +40396,14 @@ export default {
       "vocab_cloze_text": "Living in deep mud and freezing water created severe medical challenges for soldiers. Men standing for days in wet ditches suffered from [Trench Foot], a painful necrotic condition where toes turned numb and black with gangrene, often requiring surgical amputation. To protect their skin from moisture, soldiers were ordered to rub pungent [Whale Oil] onto their bare feet daily during compulsory buddy inspections. Frontline troops were also tormented by biting [Body Lice], tiny parasites that bred inside the warm woollen seams of battle-dress uniforms and transmitted [Trench Fever], causing blinding headaches, high fever, and agonising shin pain. To control outbreaks of debilitating waterborne dysentery, battalion sanitation orderlies methodically dumped [Chloride of Lime] into water-cart tanks and communal latrine trenches.",
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 1 Section A Historic Environment Practice",
-        "tariff": "Question 2(b): Follow-Up Enquiry Table [4 marks &bull; 5 mins]",
+        "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "features_4m",
-            "question": "1(a) Describe one feature of the methods used to prevent trench foot on the Western Front. [2 marks] 1(b) Describe one feature of the causes of trench fever among British troops. [2 marks]",
+            "tariff": "6 marks",
+            "marks": 6,
+            "qCode": "1(a)–(c)",
+            "type": "features_6m",
+            "question": "1(a) Describe one feature of the methods used to prevent trench foot on the Western Front. [2 marks] 1(b) Describe one feature of the causes of trench fever among British troops. [2 marks] 1(c) Describe one feature of the symptoms or treatment of shell shock (NYDN) on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "Prevention of Trench Foot",
@@ -40373,86 +40412,94 @@ export default {
               {
                 "name": "Causes of Trench Fever",
                 "answer": "One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites."
+              },
+              {
+                "name": "Shell Shock (NYDN)",
+                "answer": "One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous)."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [2/2]:</strong> One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [2/2]:</strong> One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.</p><p><strong>1(c) [2/2]:</strong> One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous).</p>",
             "scaffolding": {
-              "acronym": "Q1(a) [2m] + Q1(b) [2m] • 1 Feature + 1 Specific Fact Each • 5m",
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "1(a) One feature of prevention of trench foot was... Specifically, ...",
-                "1(b) One feature of causes of trench fever was... Specifically, ..."
+                "1(a) One method used to prevent trench foot was... Specifically, ...",
+                "1(b) One cause of trench fever was... Specifically, ...",
+                "1(c) One feature of shell shock (NYDN) was... Specifically, ..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "2/4 Feature Only (1+1)",
-                "score": "2 / 4 Marks",
-                "level": "1 Mark per Sub-Question (Feature Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Soldiers rubbed whale oil onto their feet.</p><p><strong>1(b) [1/2]:</strong> Trench fever was spread by body lice.</p>",
-                "verdict": "AO1 (2/4 marks: 1m on 1a + 1m on 1b). Names one valid feature for each part, but stops before adding the second-mark supporting fact."
-              },
-              "tier_2m": {
-                "title": "3/4 One Developed (2+1)",
-                "score": "3 / 4 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [1/2]:</strong> Trench fever was spread by body lice.</p>",
-                "verdict": "AO1 (3/4 marks). Gains both marks on 1(a) with a feature + one supporting fact, while 1(b) gives a feature without supporting detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Soldiers rubbed whale oil into their feet to prevent trench foot.</p><p><strong>1(b) [1/2]:</strong> Trench fever was spread by body lice in the trenches.</p><p><strong>1(c) [1/2]:</strong> Shell shock caused soldiers to suffer tremors and breakdown under shellfire.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
               },
               "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/6 Partially Developed (2+1+1)",
+                "score": "4 / 6 Marks",
+                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
+                "text": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [1/2]:</strong> Trench fever was spread by body lice in the trenches.</p><p><strong>1(c) [1/2]:</strong> Shell shock caused soldiers to suffer tremors and breakdown under shellfire.</p>",
+                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
+              },
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [2/2]:</strong> One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.</p>",
-                "verdict": "AO1 (4/4 marks: 2m on 1a + 2m on 1b). Full marks—just one valid feature + one simple supporting detail per part.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Officers held daily foot inspections, checking that men changed into dry socks and dried wet ones.<br>• <strong>1(b):</strong> Unwashed woollen tunics and crowded dugouts allowed lice to spread rapidly from soldier to soldier."
+                "text": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [2/2]:</strong> One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.</p><p><strong>1(c) [2/2]:</strong> One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous).</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Officers carried out mandatory daily foot inspections and ordered soldiers to carry two pairs of dry socks to change every 24 hours.<br>• <strong>1(b):</strong> Overcrowded, unwashed dugouts allowed body lice (Pediculus humanus) to spread rapidly between men until steam delousing stations and Serbian barrels were introduced.<br>• <strong>1(c):</strong> Although early military authorities often dismissed sufferers as cowards, medical officers later treated severe cases with rest away from the front or specialist psychological care at hospitals such as Craiglockhart."
               }
             }
           },
           {
-            "tariff": "4 marks",
-            "type": "follow_up_4m",
-            "question": "Study Source A. How could you follow up Source A to find out more about the living conditions and non-combat illnesses experienced by British soldiers in frontline trenches? [4 marks]",
-            "sourceBadge": "SOURCE A",
-            "sourceSubtitle": "Contemporary Photographic Evidence • Somme Sector (July 1916)",
-            "wordBank": "trench foot &bull; whale oil &bull; buddy-system &bull; gangrene &bull; trench fever &bull; body lice (Pediculus humanus) &bull; delousing stations &bull; Serbian barrels &bull; shell shock &bull; NYDN &bull; dysentery &bull; chloride of lime",
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong><br>Exhausted soldiers of the 1st Battalion, Cheshire Regiment sleeping huddled under waterproof groundsheets directly on the damp trench floor and duckboards.<br><br><strong>Question I would ask:</strong><br>How many men in the 1st Battalion, Cheshire Regiment were evacuated with trench foot or trench fever during their tour on the Somme in summer 1916?<br><br><strong>Type of source I would use:</strong><br>Battalion Medical Officer’s sick-parade logs for the 1st Battalion, Cheshire Regiment on the Somme (1916).<br><br><strong>How this would help my enquiry:</strong><br>The daily sick-parade logs record the exact number of soldiers reporting sick with trench foot or fever each week, showing whether damp sleeping conditions caused a spike in non-combat illness.</p>",
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "2(a)",
+            "type": "utility_8m",
+            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the causes and prevention of trench illnesses on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+            "sourceBadge": "SOURCES A & B",
+            "sourceSubtitle": "Somme Trench Photograph (July 1916) + 2nd Battalion Standing Orders (Dec 1915)",
+            "provenanceClue": "Compare an official war photograph of exhausted soldiers on a damp trench floor (Source A, July 1916) with formal Battalion Standing Orders on whale oil and dry socks (Source B, Dec 1915): what does each show about ideal army regulations vs harsh frontline reality?",
+            "wordBank": "trench foot • whale oil • dry socks • officer inspections • duckboards • trench fever • body lice • shell shock • NYDN • dysentery • chloride of lime",
+            "model": "<p><strong>Source A</strong> is useful for showing the harsh living conditions that directly caused non-combat trench illnesses. Its content depicts exhausted soldiers of the Cheshire Regiment huddled close together on a damp trench floor wrapped in waterproof groundsheets during the Battle of the Somme. From my own knowledge, prolonged exposure to wet mud cut off blood circulation to the toes and caused trench foot, while sleeping packed tightly together in unwashed woollen uniforms allowed body lice (<em>Pediculus humanus</em>) to spread trench fever rapidly across whole battalions. Regarding provenance, Ernest Brooks was an official British War Photographer working under War Office censorship to maintain home-front morale, so he avoided photographing gruesome cases of gangrenous feet or severe shell shock. Furthermore, as a single snapshot taken in dry July 1916 weather, it does not capture the freezing winter waterlogging of 1914–15 or show the army’s preventative routines.</p><p><strong>Source B</strong> is highly useful for revealing the official preventative discipline the British Army introduced to halt trench foot. It details mandatory greasing with whale oil from company stores, carrying two pairs of dry socks, and changing them every twenty-four hours under officer supervision. From my own knowledge, voluntary advice in winter 1914–15 had failed—costing over 20,000 British trench foot casualties—so making foot care a compulsory military routine alongside wooden duckboards and sump drainage sharply reduced amputations. In terms of provenance, these are genuine Routine Standing Orders preserved in The National Archives (December 1915), giving reliable evidence of official army policy at the height of the second winter of trench warfare. However, standing orders only prove what officers <em>commanded</em>, not whether men under heavy artillery bombardment actually had dry socks available, and Source B focuses solely on trench foot rather than trench fever, dysentery, or shell shock.</p>",
             "scaffolding": {
-              "acronym": "Detail + Question + Archival Source + How It Helps • 5m",
+              "acronym": "Content + Own Knowledge + Provenance (NOP) on BOTH Source A and Source B • 12m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source A that I would follow up: The photograph shows...",
-                "Question I would ask: How widespread / severe was...?",
-                "What type of source I could use: RAMC Field Ambulance admission registers / Battalion Medical Officer sick-parade logs...",
-                "How this might help answer my question: It would provide statistical records showing..."
+                "Source A is useful for an enquiry into trench illnesses because it shows... From my own knowledge, ...",
+                "Considering the provenance of Source A (an official war photograph by Ernest Brooks, July 1916), its usefulness is shaped by...",
+                "Source B is also useful because it reveals official preventative routines such as... This matches my knowledge that...",
+                "However, as Battalion Standing Orders from December 1915, Source B is limited because..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Incomplete",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (Single Detail)",
-                "text": "<p>Detail in Source A: Soldiers sleeping on the damp trench floor under groundsheets.<br>Question: Did they get trench foot?</p>",
-                "verdict": "AO3 (1 mark). Incomplete response; omits type of source and explanation of helpfulness."
-              },
               "tier_2m": {
-                "title": "2/4 Partial",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail in Source A: Exhausted soldiers sleeping huddled on the damp trench floor under groundsheets.<br>Question I would ask: How many men in this battalion caught trench foot or trench fever in 1916?<br>Type of source: Look on a history website.</p>",
-                "verdict": "AO3 (2 marks). Valid detail and question, but historical source type is vague/inappropriate and lacks explanation."
+                "title": "2/8 Surface Comprehension",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content Description)",
+                "text": "<p>Source A is useful because it shows soldiers sleeping on the muddy floor of a trench in 1916. Source B is useful because it tells us soldiers had to put whale oil on their feet and wear dry socks every day so they did not get trench foot.</p>",
+                "verdict": "AO3 (2/8 marks, Level 1). Describes surface content of Sources A and B without applying contextual knowledge or evaluating provenance."
               },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
+              "tier_5m": {
+                "title": "5/8 Developed Utility (One-Sided)",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Content + Context, Limited Provenance)",
+                "text": "<p>Source A is useful because it shows cramped, damp conditions on the Somme where soldiers could catch trench foot and trench fever from body lice. However, it is only one photograph from July 1916 so it does not show winter mud. Source B is useful because it shows the army ordered men to rub whale oil onto their feet and change dry socks every 24 hours under an officer’s watch, which helped cut trench foot cases after the winter of 1914–15. However, it does not tell us about other illnesses like dysentery or shell shock.</p>",
+                "verdict": "AO3 (5/8 marks, Level 2). Links content to own knowledge of trench illnesses, but provenance analysis (official war photography censorship vs standing orders showing ideal rules rather than frontline compliance) is underdeveloped."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Content + Contextual Knowledge + Provenance)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong><br>Exhausted soldiers of the 1st Battalion, Cheshire Regiment sleeping huddled under waterproof groundsheets directly on the damp trench floor and duckboards.<br><br><strong>Question I would ask:</strong><br>How many men in the 1st Battalion, Cheshire Regiment were evacuated with trench foot or trench fever during their tour on the Somme in summer 1916?<br><br><strong>Type of source I would use:</strong><br>Battalion Medical Officer’s sick-parade logs for the 1st Battalion, Cheshire Regiment on the Somme (1916).<br><br><strong>How this would help my enquiry:</strong><br>The daily sick-parade logs record the exact number of soldiers reporting sick with trench foot or fever each week, showing whether damp sleeping conditions caused a spike in non-combat illness.</p>",
-                "verdict": "AO3 (4/4 marks). One single, specific archival source named in Part 3, with Part 4 explaining directly how that exact record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> RAMC Field Ambulance admission registers for the Somme sector (1916)."
+                "text": "<p><strong>Source A</strong> is useful for showing the harsh living conditions that directly caused non-combat trench illnesses. Its content depicts exhausted soldiers of the Cheshire Regiment huddled close together on a damp trench floor wrapped in waterproof groundsheets during the Battle of the Somme. From my own knowledge, prolonged exposure to wet mud cut off blood circulation to the toes and caused trench foot, while sleeping packed tightly together in unwashed woollen uniforms allowed body lice (<em>Pediculus humanus</em>) to spread trench fever rapidly across whole battalions. Regarding provenance, Ernest Brooks was an official British War Photographer working under War Office censorship to maintain home-front morale, so he avoided photographing gruesome cases of gangrenous feet or severe shell shock. Furthermore, as a single snapshot taken in dry July 1916 weather, it does not capture the freezing winter waterlogging of 1914–15 or show the army’s preventative routines.</p><p><strong>Source B</strong> is highly useful for revealing the official preventative discipline the British Army introduced to halt trench foot. It details mandatory greasing with whale oil from company stores, carrying two pairs of dry socks, and changing them every twenty-four hours under officer supervision. From my own knowledge, voluntary advice in winter 1914–15 had failed—costing over 20,000 British trench foot casualties—so making foot care a compulsory military routine alongside wooden duckboards and sump drainage sharply reduced amputations. In terms of provenance, these are genuine Routine Standing Orders preserved in The National Archives (December 1915), giving reliable evidence of official army policy at the height of the second winter of trench warfare. However, standing orders only prove what officers <em>commanded</em>, not whether men under heavy artillery bombardment actually had dry socks available, and Source B focuses solely on trench foot rather than trench fever, dysentery, or shell shock.</p>",
+                "verdict": "AO3 (8/8 marks, Level 3 Top). Integrates specific source details, accurate Western Front contextual knowledge (20,000 winter 1914–15 casualties, body lice, duckboards), and sharp provenance evaluation for BOTH sources."
               }
             },
             "sources": [
@@ -40468,6 +40515,161 @@ export default {
                   "source_context": "Taken by official War Office photographer Lieutenant Ernest Brooks on the Somme in July 1916. Class Discussion: Why do crowded, damp sleeping ledges explain both trench foot and louse-borne trench fever?"
                 },
                 "source_context": "Taken by official War Office photographer Lieutenant Ernest Brooks on the Somme in July 1916. Class Discussion: Why do crowded, damp sleeping ledges explain both trench foot and louse-borne trench fever?"
+              },
+              {
+                "id": "med_l22_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From 2nd Battalion Routine Standing Orders • Trench Foot (December 1915)",
+                "content": "“1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores. 2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twenty-four hours under the supervision of a platoon officer.”",
+                "citation": "2nd Battalion Routine Standing Orders on Trench Foot (Dec 1915), The National Archives, Kew (WO 95).",
+                "provenance": "2nd Battalion Routine Standing Orders on Trench Foot (Dec 1915), The National Archives, Kew (WO 95).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sB.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Official battalion standing orders from December 1915 requiring whale oil, dry socks, and officer-supervised foot inspections. Class Discussion: Why did the British Army make foot care a strict military order supervised by officers rather than leaving it to individual soldiers?"
+                },
+                "source_context": "Official battalion standing orders from December 1915 requiring whale oil, dry socks, and officer-supervised foot inspections. Class Discussion: Why did the British Army make foot care a strict military order supervised by officers rather than leaving it to individual soldiers?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "follow_up_4m",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how the British Army tackled trench fever and body lice? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Source C: From a War Office Committee Report • Trench Fever (February 1918)",
+            "wordBank": "trench fever • body lice • Pediculus humanus • delousing stations • Serbian barrels • steam baths",
+            "followUpParts": {
+              "detail": "“Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever... transmitted by the body louse.”",
+              "question": "How sharply did trench fever hospital admissions fall after the British Army expanded steam delousing bathhouses and Serbian barrels in 1918?",
+              "sourceType": "RAMC Divisional Sanitary Section logs and monthly hospital sickness returns from spring to autumn 1918.",
+              "howHelps": "Monthly sickness returns and sanitary logs would show the number of uniforms steam-sterilised at delousing stations alongside weekly hospital admissions for trench fever, measuring whether delousing curbed the disease."
+            },
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever... transmitted by the body louse.”<br><br><strong>Question I would ask:</strong><br>How sharply did trench fever hospital admissions fall after the British Army expanded steam delousing bathhouses and Serbian barrels in 1918?<br><br><strong>Type of source I could use:</strong><br>RAMC Divisional Sanitary Section logs and monthly hospital sickness returns from spring to autumn 1918.<br><br><strong>How this might help answer my question:</strong><br>Monthly sickness returns and sanitary logs would show the number of uniforms steam-sterilised at delousing stations alongside weekly hospital admissions for trench fever, measuring whether delousing curbed the disease.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source C: It was transmitted by body lice.<br>Question: Did soldiers hate body lice?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever... transmitted by the body louse.”<br><strong>Question:</strong> How sharply did trench fever hospital admissions fall after the British Army expanded steam delousing bathhouses and Serbian barrels in 1918?<br><strong>Type of source:</strong> A soldier’s letter home.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever... transmitted by the body louse.”<br><br><strong>Question I would ask:</strong><br>How sharply did trench fever hospital admissions fall after the British Army expanded steam delousing bathhouses and Serbian barrels in 1918?<br><br><strong>Type of source I could use:</strong><br>RAMC Divisional Sanitary Section logs and monthly hospital sickness returns from spring to autumn 1918.<br><br><strong>How this might help answer my question:</strong><br>Monthly sickness returns and sanitary logs would show the number of uniforms steam-sterilised at delousing stations alongside weekly hospital admissions for trench fever, measuring whether delousing curbed the disease.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source C → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> British Army Hygiene and Sanitation Department reports on mobile delousing units (1918)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l22_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a War Office Committee Report • Trench Fever (February 1918)",
+                "content": "“Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe headaches, high temperature, and agonising pain in the shins and back. Our laboratory investigations confirm it is transmitted by the body louse.”",
+                "citation": "Report by the British War Office Committee on Trench Fever (Feb 1918), British Medical Journal.",
+                "provenance": "Report by the British War Office Committee on Trench Fever (Feb 1918), British Medical Journal.",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sC.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "In February 1918 the War Office Trench Fever Committee proved that body lice transmitted trench fever, which caused over 15% of all non-combat hospital admissions. Class Discussion: Why did it take almost four years of trench warfare to prove the link between body lice and trench fever?"
+                },
+                "source_context": "In February 1918 the War Office Trench Fever Committee proved that body lice transmitted trench fever, which caused over 15% of all non-combat hospital admissions. Class Discussion: Why did it take almost four years of trench warfare to prove the link between body lice and trench fever?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "follow_up_4m",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how British army doctors treated soldiers suffering from shell shock? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Source D: From RAMC Medical Officer Case Notes • Shellshock (NYDN) (1917)",
+            "wordBank": "shell shock • NYDN • Craiglockhart • rest treatment • psychiatric care • RAMC clinical notes",
+            "followUpParts": {
+              "detail": "“Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous)... incapable of speech, exhibited violent tremors of both hands.”",
+              "question": "What proportion of soldiers diagnosed as NYDN in 1917 were treated with rest at forward psychiatric centres versus evacuated to specialist hospitals in Britain such as Craiglockhart?",
+              "sourceType": "British Army NYDN Centre treatment registers and patient case records from Craiglockhart War Hospital (1917–1918).",
+              "howHelps": "These clinical registers document the exact therapies used—such as rest, nutrition, talking therapy, or electric shock—and record how many men recovered sufficiently to return to duty or be discharged."
+            },
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous)... incapable of speech, exhibited violent tremors of both hands.”<br><br><strong>Question I would ask:</strong><br>What proportion of soldiers diagnosed as NYDN in 1917 were treated with rest at forward psychiatric centres versus evacuated to specialist hospitals in Britain such as Craiglockhart?<br><br><strong>Type of source I could use:</strong><br>British Army NYDN Centre treatment registers and patient case records from Craiglockhart War Hospital (1917–1918).<br><br><strong>How this might help answer my question:</strong><br>These clinical registers document the exact therapies used—such as rest, nutrition, talking therapy, or electric shock—and record how many men recovered sufficiently to return to duty or be discharged.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source D: He could not speak and had trembling hands.<br>Question: Did lots of men get shell shock?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous)... incapable of speech, exhibited violent tremors of both hands.”<br><strong>Question:</strong> What proportion of soldiers diagnosed as NYDN in 1917 were treated with rest at forward psychiatric centres versus evacuated to specialist hospitals in Britain such as Craiglockhart?<br><strong>Type of source:</strong> A documentary about World War One.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous)... incapable of speech, exhibited violent tremors of both hands.”<br><br><strong>Question I would ask:</strong><br>What proportion of soldiers diagnosed as NYDN in 1917 were treated with rest at forward psychiatric centres versus evacuated to specialist hospitals in Britain such as Craiglockhart?<br><br><strong>Type of source I could use:</strong><br>British Army NYDN Centre treatment registers and patient case records from Craiglockhart War Hospital (1917–1918).<br><br><strong>How this might help answer my question:</strong><br>These clinical registers document the exact therapies used—such as rest, nutrition, talking therapy, or electric shock—and record how many men recovered sufficiently to return to duty or be discharged.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source D → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Report of the War Office Committee of Enquiry into \"Shell-Shock\" (compiled from wartime RAMC medical statistics)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l22_wb_source_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From RAMC Medical Officer Case Notes • Shellshock (NYDN) (1917)",
+                "content": "“Private J. H., aged 21. Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous). The patient was subjected to forty-eight hours of ceaseless drumfire barrage in a dugout near Sanctuary Wood that was twice buried by high-explosive shell bursts. On arrival, he was incapable of speech, exhibited violent tremors of both hands, and flinched in terror at the slightest sound.”",
+                "citation": "Medical Case Notes of an RAMC Medical Officer (1917), Wellcome Collection / RAMC Clinical Archives.",
+                "provenance": "Medical Case Notes of an RAMC Medical Officer (1917), Wellcome Collection / RAMC Clinical Archives.",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sE.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Clinical admission notes recording a 21-year-old private classified as NYDN after 48 hours of heavy bombardment near Sanctuary Wood. Class Discussion: Why did the army introduce the clinical label NYDN instead of immediately using the term \"shell shock\"?"
+                },
+                "source_context": "Clinical admission notes recording a 21-year-old private classified as NYDN after 48 hours of heavy bombardment near Sanctuary Wood. Class Discussion: Why did the army introduce the clinical label NYDN instead of immediately using the term \"shell shock\"?"
               }
             ]
           }
@@ -42063,12 +42265,14 @@ export default {
       "vocab_cloze_text": "Artillery was the greatest killer of the war; detonations from a [High-Explosive Shell] shattered steel casings into thousands of jagged, red-hot shrapnel splinters that sliced through flesh. Deep wounds contaminated with manured French soil frequently developed [Gas Gangrene], an agonising infection caused by anaerobic bacteria producing foul gas pockets that rotted living muscle within hours. Soil contamination also carried [Tetanus], a fatal nervous system toxin that locked victims in painful spinal convulsions until routine antitoxin injections were administered. To protect soldiers from downward-falling aerial shrapnel, the British Army introduced the pressed-steel [Brodie Helmet] in late 1915, drastically reducing head trauma. In 1917, battlefield trauma deepened when the German army deployed blistering [Mustard Gas], an odourless oily vesicant that burned through wet uniforms, blinded eyes, and destroyed the respiratory lining of the lungs.",
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 1 Section A Historic Environment Practice",
-        "tariff": "Question 2(a): Source Utility Assessment [8 marks &bull; 10 mins]",
+        "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "features_4m",
-            "question": "1(a) Describe one feature of the effects of poison gas attacks on soldiers on the Western Front. [2 marks] 1(b) Describe one feature of the design of the British Brodie steel helmet. [2 marks]",
+            "tariff": "6 marks",
+            "marks": 6,
+            "qCode": "1(a)–(c)",
+            "type": "features_6m",
+            "question": "1(a) Describe one feature of the effects of poison gas attacks on soldiers on the Western Front. [2 marks] 1(b) Describe one feature of the design of the British Brodie steel helmet. [2 marks] 1(c) Describe one feature of the causes of gas gangrene in battlefield wounds on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "Effects of Poison Gas",
@@ -42077,41 +42281,46 @@ export default {
               {
                 "name": "Design of the Brodie Helmet",
                 "answer": "One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck."
+              },
+              {
+                "name": "Causes of Gas Gangrene",
+                "answer": "One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [2/2]:</strong> One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [2/2]:</strong> One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck.</p><p><strong>1(c) [2/2]:</strong> One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters.</p>",
             "scaffolding": {
-              "acronym": "Q1(a) [2m] + Q1(b) [2m] • 1 Feature + 1 Specific Fact Each • 5m",
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "1(a) One feature of effects of poison gas was... Specifically, ...",
-                "1(b) One feature of design of the brodie helmet was... Specifically, ..."
+                "1(a) One effect of poison gas attacks was... Specifically, ...",
+                "1(b) One feature of the design of the Brodie steel helmet was... Specifically, ...",
+                "1(c) One cause of gas gangrene in battlefield wounds was... Specifically, ..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "2/4 Feature Only (1+1)",
-                "score": "2 / 4 Marks",
-                "level": "1 Mark per Sub-Question (Feature Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Poison gas burned soldiers’ lungs.</p><p><strong>1(b) [1/2]:</strong> The Brodie helmet was made of steel.</p>",
-                "verdict": "AO1 (2/4 marks: 1m on 1a + 1m on 1b). Names one valid feature for each part, but stops before adding the second-mark supporting fact."
-              },
-              "tier_2m": {
-                "title": "3/4 One Developed (2+1)",
-                "score": "3 / 4 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [1/2]:</strong> The Brodie helmet was made of steel.</p>",
-                "verdict": "AO1 (3/4 marks). Gains both marks on 1(a) with a feature + one supporting fact, while 1(b) gives a feature without supporting detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Chlorine gas attacked soldiers’ lungs and caused suffocation.</p><p><strong>1(b) [1/2]:</strong> The Brodie helmet was made of steel to protect soldiers’ heads.</p><p><strong>1(c) [1/2]:</strong> Gas gangrene was caused by bacteria from muddy soil entering wounds.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
               },
               "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/6 Partially Developed (2+1+1)",
+                "score": "4 / 6 Marks",
+                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
+                "text": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [1/2]:</strong> The Brodie helmet was made of steel to protect soldiers’ heads.</p><p><strong>1(c) [1/2]:</strong> Gas gangrene was caused by bacteria from muddy soil entering wounds.</p>",
+                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
+              },
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [2/2]:</strong> One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck.</p>",
-                "verdict": "AO1 (4/4 marks: 2m on 1a + 2m on 1b). Full marks—just one valid feature + one simple supporting detail per part.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Mustard gas caused severe external skin blisters and temporary blindness for up to several weeks.<br>• <strong>1(b):</strong> Its padded leather lining absorbed impact shock, reducing fatal head wounds by around 80%."
+                "text": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [2/2]:</strong> One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck.</p><p><strong>1(c) [2/2]:</strong> One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Mustard gas (introduced in July 1917) burned through clothing to cause painful external blisters, temporary blindness, and severe internal burns.<br>• <strong>1(b):</strong> Issued widely from late 1915 to replace soft cloth service caps, its steel shell cut fatal head wounds by around 80%.<br>• <strong>1(c):</strong> Because jagged high-explosive shell fragments created deep, airless pockets of dead muscle tissue, anaerobic bacilli multiplied rapidly and produced toxic gas."
               }
             }
           },
@@ -42226,6 +42435,148 @@ export default {
                 "source_context": "First chlorine attack at Second Ypres, 22 April 1915. The Germans released 168 tons of chlorine from 5,730 cylinders.",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sC.mp3",
                 "studio_voice_label": "From an Account by an RAMC Medic…"
+              }
+            ],
+            "qCode": "2(a)",
+            "marks": 8
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "follow_up_4m",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about why gas gangrene was so difficult for RAMC surgeons to prevent? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Source C: From an RAMC Surgical Report • Wound Infections in Flanders (1916)",
+            "wordBank": "gas gangrene • Clostridium • manured soil • uniform cloth • anaerobic • debridement • Carrel-Dakin",
+            "followUpParts": {
+              "detail": "“drives fragments of mud-caked serge uniform deep into the lacerated muscle, where the bacteria multiply with terrifying speed.”",
+              "question": "Why did pre-war antiseptics like carbolic acid fail to kill gas gangrene bacteria inside deep shrapnel wounds, and how often did infection force limb amputation?",
+              "sourceType": "RAMC Casualty Clearing Station surgical case logs and Medical Research Committee bacteriology reports on wound sepsis (1915–1917).",
+              "howHelps": "These surgical and laboratory records show how fast gangrene spread during evacuation delays, why surface antiseptics could not penetrate dead muscle pockets, and what proportion of infected limbs required amputation."
+            },
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“drives fragments of mud-caked serge uniform deep into the lacerated muscle, where the bacteria multiply with terrifying speed.”<br><br><strong>Question I would ask:</strong><br>Why did pre-war antiseptics like carbolic acid fail to kill gas gangrene bacteria inside deep shrapnel wounds, and how often did infection force limb amputation?<br><br><strong>Type of source I could use:</strong><br>RAMC Casualty Clearing Station surgical case logs and Medical Research Committee bacteriology reports on wound sepsis (1915–1917).<br><br><strong>How this might help answer my question:</strong><br>These surgical and laboratory records show how fast gangrene spread during evacuation delays, why surface antiseptics could not penetrate dead muscle pockets, and what proportion of infected limbs required amputation.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source C: Muddy uniform cloth got pushed into wounds.<br>Question: Was gas gangrene dangerous?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “drives fragments of mud-caked serge uniform deep into the lacerated muscle, where the bacteria multiply with terrifying speed.”<br><strong>Question:</strong> Why did pre-war antiseptics like carbolic acid fail to kill gas gangrene bacteria inside deep shrapnel wounds, and how often did infection force limb amputation?<br><strong>Type of source:</strong> A medical website or textbook.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“drives fragments of mud-caked serge uniform deep into the lacerated muscle, where the bacteria multiply with terrifying speed.”<br><br><strong>Question I would ask:</strong><br>Why did pre-war antiseptics like carbolic acid fail to kill gas gangrene bacteria inside deep shrapnel wounds, and how often did infection force limb amputation?<br><br><strong>Type of source I could use:</strong><br>RAMC Casualty Clearing Station surgical case logs and Medical Research Committee bacteriology reports on wound sepsis (1915–1917).<br><br><strong>How this might help answer my question:</strong><br>These surgical and laboratory records show how fast gangrene spread during evacuation delays, why surface antiseptics could not penetrate dead muscle pockets, and what proportion of infected limbs required amputation.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source C → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Base Hospital surgical theatre records from Boulogne and Étaples tracking post-operative gas gangrene mortality (1915–1916)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l23_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From an RAMC Surgical Report • Wound Infections in Flanders (1916)",
+                "content": "“Flanders farmland is saturated with animal manure through centuries of intensive cultivation, containing dense spores of tetanus and anaerobic gas gangrene bacilli. When a shell splinter tears into a thigh or buttock, it drives fragments of mud-caked serge uniform deep into the lacerated muscle, where the bacteria multiply with terrifying speed.”",
+                "citation": "RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222).",
+                "provenance": "RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sB.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Official RAMC surgical analysis explaining how manured Flanders soil and mud-caked uniform cloth seeded deep shrapnel wounds with anaerobic gas gangrene spores. Class Discussion: Why did pre-1914 aseptic theatre techniques fail to stop wounds arriving already infected with gas gangrene?"
+                },
+                "source_context": "Official RAMC surgical analysis explaining how manured Flanders soil and mud-caked uniform cloth seeded deep shrapnel wounds with anaerobic gas gangrene spores. Class Discussion: Why did pre-1914 aseptic theatre techniques fail to stop wounds arriving already infected with gas gangrene?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "follow_up_4m",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about the impact of the Brodie helmet on reducing head injuries? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Source D: From an RAMC Consulting Surgeons’ Report • Steel Helmets (1916)",
+            "wordBank": "Brodie helmet • shrapnel • head wounds • cloth service cap • 1915–1916 • RAMC statistics",
+            "followUpParts": {
+              "detail": "“Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”",
+              "question": "By what exact percentage did fatal versus non-fatal head injuries change in British divisions before and after the universal issue of the Brodie helmet in 1916?",
+              "sourceType": "War Office Medical Department casualty breakdown statistics comparing cranial wound deaths in 1915 against 1916–1917.",
+              "howHelps": "Comparing official 1915 and 1916 casualty tables would verify the exact drop in fatal skull wounds and confirm whether soldiers who previously would have died instantly were now surviving to reach Casualty Clearing Stations."
+            },
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”<br><br><strong>Question I would ask:</strong><br>By what exact percentage did fatal versus non-fatal head injuries change in British divisions before and after the universal issue of the Brodie helmet in 1916?<br><br><strong>Type of source I could use:</strong><br>War Office Medical Department casualty breakdown statistics comparing cranial wound deaths in 1915 against 1916–1917.<br><br><strong>How this might help answer my question:</strong><br>Comparing official 1915 and 1916 casualty tables would verify the exact drop in fatal skull wounds and confirm whether soldiers who previously would have died instantly were now surviving to reach Casualty Clearing Stations.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source D: Fatal head wounds fell after the Brodie helmet was issued.<br>Question: Did soldiers like wearing steel helmets?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”<br><strong>Question:</strong> By what exact percentage did fatal versus non-fatal head injuries change in British divisions before and after the universal issue of the Brodie helmet in 1916?<br><strong>Type of source:</strong> A photograph of soldiers wearing helmets.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”<br><br><strong>Question I would ask:</strong><br>By what exact percentage did fatal versus non-fatal head injuries change in British divisions before and after the universal issue of the Brodie helmet in 1916?<br><br><strong>Type of source I could use:</strong><br>War Office Medical Department casualty breakdown statistics comparing cranial wound deaths in 1915 against 1916–1917.<br><br><strong>How this might help answer my question:</strong><br>Comparing official 1915 and 1916 casualty tables would verify the exact drop in fatal skull wounds and confirm whether soldiers who previously would have died instantly were now surviving to reach Casualty Clearing Stations.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source D → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> RAMC Casualty Clearing Station head-injury admission registers from the Somme sector (July–November 1916)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l23_wb_source_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From an RAMC Consulting Surgeons’ Report • Steel Helmets (1916)",
+                "content": "“Prior to the general issue of the protective steel helmet in the spring of 1916, low-velocity shrapnel balls and jagged shell splinters striking the soft cloth service cap almost invariably fractured the skull and drove infected cloth and bone fragments into the brain. Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”",
+                "citation": "Report of RAMC Consulting Surgeons to the War Office Medical Department (1916).",
+                "provenance": "Report of RAMC Consulting Surgeons to the War Office Medical Department (1916).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sD.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Consulting surgeons reported to the War Office in 1916 that replacing soft cloth caps with Brodie steel helmets sharply cut fatal head injuries. Class Discussion: Why did hospitals actually see MORE surviving head-wound patients after the Brodie helmet was issued?"
+                },
+                "source_context": "Consulting surgeons reported to the War Office in 1916 that replacing soft cloth caps with Brodie steel helmets sharply cut fatal head injuries. Class Discussion: Why did hospitals actually see MORE surviving head-wound patients after the Brodie helmet was issued?"
               }
             ]
           }
@@ -43977,100 +44328,110 @@ export default {
       "vocab_cloze_text": "To handle tens of thousands of battlefield casualties, the Royal Army Medical Corps created the [Chain of Evacuation], systematically moving wounded soldiers from the frontline trench back to base hospitals. Stretcher-bearers first carried wounded infantry to the [Regimental Aid Post (RAP)], located in a dugout a few hundred yards behind the front line for immediate bandaging and morphine. Emergency stabilisation and triage took place seven to twelve miles to the rear at the [Casualty Clearing Station (CCS)], positioned beside railway sidings and equipped with X-rays and operating theatres. Upon arrival, medical officers conducted rapid [Triage], sorting patients into walking wounded, urgent emergency cases, and the moribund. Inside CCS wards, Base Hospitals, and hospital trains, [QAIMNS & VAD Nurses] provided round-the-clock bedside care, wound dressing, and post-operative recovery.",
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 1 Section A Historic Environment Practice",
-        "tariff": "Question 2(b): Follow-Up Enquiry Table [4 marks &bull; 5 mins]",
+        "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "features_4m",
-            "question": "1(a) Describe one feature of the triage system used at Casualty Clearing Stations (CCS) on the Western Front. [2 marks] 1(b) Describe one feature of the work of nurses (such as QAIMNS or VADs) on the Western Front. [2 marks]",
+            "tariff": "6 marks",
+            "marks": 6,
+            "qCode": "1(a)–(c)",
+            "type": "features_6m",
+            "question": "1(a) Describe one feature of the triage system used at Casualty Clearing Stations on the Western Front. [2 marks] 1(b) Describe one feature of the work of nurses (such as QAIMNS or VADs) on the Western Front. [2 marks] 1(c) Describe one feature of the role played by FANY women ambulance drivers on the Western Front. [2 marks]",
             "features": [
               {
-                "name": "Regimental Aid Post (RAP)",
-                "answer": "One feature of the Regimental Aid Post was its forward position within 200 yards of the front line, allowing a Medical Officer to quickly bandage wounds."
+                "name": "CCS Triage System",
+                "answer": "One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine."
               },
               {
-                "name": "Casualty Clearing Stations (CCS)",
-                "answer": "One feature of Casualty Clearing Stations was their location beside railway lines miles behind the front, allowing urgent surgery before long-distance travel."
+                "name": "Work of Nurses (QAIMNS & VADs)",
+                "answer": "One feature of the work of nurses such as QAIMNS sisters and VAD volunteers was providing round-the-clock ward care at Casualty Clearing Stations and Base Hospitals, dressing wounds, monitoring surgical shock, and tending patients on ambulance trains."
+              },
+              {
+                "name": "FANY Women Ambulance Drivers",
+                "answer": "One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of CCS triage was sorting casualties rapidly into three groups—walking wounded, urgent emergency cases for immediate stabilisation/surgery, and hopeless moribund cases eased with morphine.</p><p><strong>1(b) [2/2]:</strong> One feature of Western Front nursing was that trained QAIMNS military sisters and VAD volunteers staffed Casualty Clearing Stations, coastal Base Hospitals, and ambulance trains, monitoring shock, changing dressings, and assisting pre- and post-operative recovery.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [2/2]:</strong> One feature of the work of nurses such as QAIMNS sisters and VAD volunteers was providing round-the-clock ward care at Casualty Clearing Stations and Base Hospitals, dressing wounds, monitoring surgical shock, and tending patients on ambulance trains.</p><p><strong>1(c) [2/2]:</strong> One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals.</p>",
             "scaffolding": {
-              "acronym": "Q1(a) [2m] + Q1(b) [2m] • 1 Feature + 1 Specific Fact Each • 5m",
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "1(a) One feature of triage system at ccs was... Specifically, ...",
-                "1(b) One feature of first aid nursing yeomanry (fany) was... Specifically, ..."
+                "1(a) One feature of the triage system at Casualty Clearing Stations was... Specifically, ...",
+                "1(b) One feature of the work of QAIMNS or VAD nurses was... Specifically, ...",
+                "1(c) One feature of the role played by FANY women ambulance drivers was... Specifically, ..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "2/4 Feature Only (1+1)",
-                "score": "2 / 4 Marks",
-                "level": "1 Mark per Sub-Question (Feature Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> The Regimental Aid Post was close to the front line.</p><p><strong>1(b) [1/2]:</strong> Casualty Clearing Stations carried out emergency operations.</p>",
-                "verdict": "AO1 (2/4 marks: 1m on 1a + 1m on 1b). Names one valid feature for each part, but stops before adding the second-mark supporting fact."
-              },
-              "tier_2m": {
-                "title": "3/4 One Developed (2+1)",
-                "score": "3 / 4 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Regimental Aid Post was its forward position within 200 yards of the front line, allowing a Medical Officer to quickly bandage wounds.</p><p><strong>1(b) [1/2]:</strong> Casualty Clearing Stations carried out emergency operations.</p>",
-                "verdict": "AO1 (3/4 marks). Gains both marks on 1(a) with a feature + one supporting fact, while 1(b) gives a feature without supporting detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Triage sorted wounded soldiers into three groups based on how badly they were hurt.</p><p><strong>1(b) [1/2]:</strong> QAIMNS and VAD nurses cared for wounded soldiers in hospitals behind the lines.</p><p><strong>1(c) [1/2]:</strong> FANY volunteers drove motor ambulances carrying wounded soldiers in France.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
               },
               "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/6 Partially Developed (2+1+1)",
+                "score": "4 / 6 Marks",
+                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [1/2]:</strong> QAIMNS and VAD nurses cared for wounded soldiers in hospitals behind the lines.</p><p><strong>1(c) [1/2]:</strong> FANY volunteers drove motor ambulances carrying wounded soldiers in France.</p>",
+                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
+              },
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Regimental Aid Post was its forward position within 200 yards of the front line, allowing a Medical Officer to quickly bandage wounds.</p><p><strong>1(b) [2/2]:</strong> One feature of Casualty Clearing Stations was their location beside railway lines miles behind the front, allowing urgent surgery before long-distance travel.</p>",
-                "verdict": "AO1 (4/4 marks: 2m on 1a + 2m on 1b). Full marks—just one valid feature + one simple supporting detail per part.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> It was sited in shell craters, dugouts, or ruined cellars to give basic pain relief and triage before evacuation.<br>• <strong>1(b):</strong> They used a colour-coded triage system to separate walking wounded from urgent surgical cases."
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [2/2]:</strong> One feature of the work of nurses such as QAIMNS sisters and VAD volunteers was providing round-the-clock ward care at Casualty Clearing Stations and Base Hospitals, dressing wounds, monitoring surgical shock, and tending patients on ambulance trains.</p><p><strong>1(c) [2/2]:</strong> One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Triage was carried out in the reception marquee immediately upon ambulance arrival so surgeons prioritised men whose lives could be saved by rapid abdominal or limb surgery.<br>• <strong>1(b):</strong> Trained QAIMNS military nursing sisters assisted directly in CCS operating theatres near the front, whereas VAD volunteers often handled cleaning, feeding, and basic wound dressing.<br>• <strong>1(c):</strong> Although initially rejected by the British Army, FANY proved their worth working with Belgian and French forces before taking over British ambulance convoys around Calais in 1916 and running mobile bath and cinema units."
               }
             }
           },
           {
-            "tariff": "4 marks",
-            "type": "follow_up_4m",
-            "question": "Study Source A. How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties from the Western Front? [4 marks]",
-            "sourceBadge": "SOURCE A",
-            "sourceSubtitle": "Contemporary Photographic Evidence • Western Front",
-            "wordBank": "RAMC &bull; FANY &bull; Regimental Aid Post &bull; Advanced Dressing Station &bull; Casualty Clearing Station &bull; Base Hospital &bull; triage system &bull; motor ambulance &bull; hospital train &bull; canal barge",
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong><br>Six mud-caked stretcher-bearers sinking knee-deep in waterlogged mud while struggling to carry a single wounded soldier at Passchendaele (August 1917).<br><br><strong>Question I would ask:</strong><br>How many hours did this mud delay casualty evacuation from the frontline to Dressing Stations during Third Ypres?<br><br><strong>Type of source I would use:</strong><br>RAMC Field Ambulance War Diaries from the Ypres Salient for August–November 1917 (held at The National Archives, WO 95).<br><br><strong>How this would help my enquiry:</strong><br>Field Ambulance war diaries logged daily bearer-squad sizes and exact carry times from Regimental Aid Posts, proving whether Passchendaele’s mud caused systematic evacuation delays.</p>",
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "2(a)",
+            "type": "utility_8m",
+            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the work of stretcher bearers and Regimental Aid Posts in the chain of evacuation? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+            "sourceBadge": "SOURCES A & B",
+            "sourceSubtitle": "Passchendaele Stretcher Bearers Photo (Aug 1917) + Capt. J. C. Dunn RAP Diary (1916)",
+            "provenanceClue": "Compare an official war photograph of stretcher bearers in Passchendaele mud (Source A, Aug 1917) with a Battalion Medical Officer’s personal diary from an RAP (Source B, 1916): what does each reveal about the first two stages of evacuation, and what later stages (ADS, CCS, Base Hospitals) do they omit?",
+            "wordBank": "stretcher bearers • Regimental Aid Post • RAP • tourniquet • antitetanic serum • morphine • Advanced Dressing Station • Casualty Clearing Station • Base Hospital • triage",
+            "model": "<p><strong>Source A</strong> is very useful for showing the extreme physical strain placed on stretcher bearers at the very first link of the Chain of Evacuation. Its content shows six bearers wading knee-deep through liquid mud to carry just one wounded man during Third Ypres. From my own knowledge, while a standard stretcher squad consisted of four men (with 16 bearers per battalion), waterlogged Flanders clay meant six or eight men were often needed per stretcher, slowing evacuations to several hours and leaving bearers exposed to shellfire. In terms of provenance, Lt. John Warwick Brooke was an official British War Photographer capturing dramatic evidence of frontline endurance; although official photography was censored to avoid showing graphic wounds, the deep mud and exhaustion in August 1917 provide authentic visual proof of the Passchendaele terrain. However, Passchendaele represented the worst mud of the entire war, so it is less typical of dry chalk sectors such as Arras, and it does not show what treatment happened once the casualty reached an aid post.</p><p><strong>Source B</strong> is highly useful for explaining the exact clinical purpose and limits of the Regimental Aid Post (RAP). Captain J. C. Dunn explains that his RAP stood in a dugout just 200 yards behind the frontline trench and was strictly for rapid emergency stabilisation—applying tourniquets to halt arterial bleeding, bandaging wounds with sterile gauze, giving antitetanic serum, and injecting morphine—rather than performing operations. From my own knowledge, this matches the wider Chain of Evacuation: lightly wounded men returned to the front while severe cases were moved quickly to Field Ambulance Dressing Stations (ADS/MDS) and then to Casualty Clearing Stations 7–12 miles back where sterile operating theatres existed. Regarding provenance, Dunn was an experienced frontline Battalion Medical Officer writing a personal wartime diary, giving a candid, technically accurate eyewitness record free from official propaganda. However, because it reflects one battalion’s experience in 1916, it covers only the RAP stage and omits later transport by motor ambulances, trains, and barges.</p>",
             "scaffolding": {
-              "acronym": "Detail + Question + Archival Source + How It Helps • 5m",
+              "acronym": "Content + Own Knowledge + Provenance (NOP) on BOTH Source A and Source B • 12m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source A that I would follow up: \"...\"",
-                "Question I would ask: How effective / widespread was...?",
-                "What type of source I could use: RAMC medical records / Casualty Clearing Station war diaries...",
-                "How this might help answer my question: It would provide statistical records showing..."
+                "Source A is useful for investigating stretcher bearers because it clearly shows... From my own knowledge, ...",
+                "Considering its provenance (an official photograph at Passchendaele in August 1917), Source A is valuable yet limited because...",
+                "Source B is especially useful for understanding Regimental Aid Posts because Captain Dunn details... This fits my knowledge that...",
+                "Because Source B is the private diary of a Battalion Medical Officer in 1916, it is reliable for..., though it does not show..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Incomplete",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (Single Detail)",
-                "text": "<p>Detail in Source A: Seven stretcher-bearers struggling knee-deep in mud to carry one stretcher.<br>Question: How long did it take them to reach the aid post?</p>",
-                "verdict": "AO3 (1 mark). Incomplete; lacks source type and justification."
-              },
               "tier_2m": {
-                "title": "2/4 Partial",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail in Source A: Seven men are needed to carry one stretcher through knee-deep Passchendaele mud.<br>Question: How badly did deep mud delay casualty evacuation in 1917?<br>Type of source: A modern textbook.</p>",
-                "verdict": "AO3 (2 marks). Valid detail and question, but 'history book' is secondary and lacks specific archival record focus."
+                "title": "2/8 Surface Comprehension",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content Description)",
+                "text": "<p>Source A is useful because it shows six stretcher bearers carrying a wounded man through thick mud at Passchendaele. Source B is useful because Captain Dunn explains that the Regimental Aid Post was 200 yards behind the trenches and gave morphine and bandages.</p>",
+                "verdict": "AO3 (2/8 marks, Level 1). Describes content accurately without deploying contextual knowledge or evaluating provenance."
               },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
+              "tier_5m": {
+                "title": "5/8 Developed Utility (One-Sided)",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Content + Context, Limited Provenance)",
+                "text": "<p>Source A is useful because it shows how difficult stretcher bearing was in the deep mud of Passchendaele in 1917, needing six men instead of the usual four. However, it only shows one muddy battle. Source B is useful because Captain Dunn was an actual doctor at an RAP and explains he did not do operations, only stopping bleeding with tourniquets, giving anti-tetanus injections, and morphine before sending men back to Dressing Stations and CCSs. However, it does not tell us about Base Hospitals.</p>",
+                "verdict": "AO3 (5/8 marks, Level 2). Connects both sources to the Chain of Evacuation, but needs deeper provenance evaluation (official photographer censorship/typicality of Passchendaele vs personal medical officer diary)."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Content + Contextual Knowledge + Provenance)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong><br>Six mud-caked stretcher-bearers sinking knee-deep in waterlogged mud while struggling to carry a single wounded soldier at Passchendaele (August 1917).<br><br><strong>Question I would ask:</strong><br>How many hours did this mud delay casualty evacuation from the frontline to Dressing Stations during Third Ypres?<br><br><strong>Type of source I would use:</strong><br>RAMC Field Ambulance War Diaries from the Ypres Salient for August–November 1917 (held at The National Archives, WO 95).<br><br><strong>How this would help my enquiry:</strong><br>Field Ambulance war diaries logged daily bearer-squad sizes and exact carry times from Regimental Aid Posts, proving whether Passchendaele’s mud caused systematic evacuation delays.</p>",
-                "verdict": "AO3 (4/4 marks). One single, specific archival source named in Part 3, with Part 4 explaining directly how that exact record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Official RAMC casualty evacuation logs from Advanced Dressing Stations near Boesinghe (1917)."
+                "text": "<p><strong>Source A</strong> is very useful for showing the extreme physical strain placed on stretcher bearers at the very first link of the Chain of Evacuation. Its content shows six bearers wading knee-deep through liquid mud to carry just one wounded man during Third Ypres. From my own knowledge, while a standard stretcher squad consisted of four men (with 16 bearers per battalion), waterlogged Flanders clay meant six or eight men were often needed per stretcher, slowing evacuations to several hours and leaving bearers exposed to shellfire. In terms of provenance, Lt. John Warwick Brooke was an official British War Photographer capturing dramatic evidence of frontline endurance; although official photography was censored to avoid showing graphic wounds, the deep mud and exhaustion in August 1917 provide authentic visual proof of the Passchendaele terrain. However, Passchendaele represented the worst mud of the entire war, so it is less typical of dry chalk sectors such as Arras, and it does not show what treatment happened once the casualty reached an aid post.</p><p><strong>Source B</strong> is highly useful for explaining the exact clinical purpose and limits of the Regimental Aid Post (RAP). Captain J. C. Dunn explains that his RAP stood in a dugout just 200 yards behind the frontline trench and was strictly for rapid emergency stabilisation—applying tourniquets to halt arterial bleeding, bandaging wounds with sterile gauze, giving antitetanic serum, and injecting morphine—rather than performing operations. From my own knowledge, this matches the wider Chain of Evacuation: lightly wounded men returned to the front while severe cases were moved quickly to Field Ambulance Dressing Stations (ADS/MDS) and then to Casualty Clearing Stations 7–12 miles back where sterile operating theatres existed. Regarding provenance, Dunn was an experienced frontline Battalion Medical Officer writing a personal wartime diary, giving a candid, technically accurate eyewitness record free from official propaganda. However, because it reflects one battalion’s experience in 1916, it covers only the RAP stage and omits later transport by motor ambulances, trains, and barges.</p>",
+                "verdict": "AO3 (8/8 marks, Level 3 Top). Thoroughly evaluates content, contextual knowledge (16 bearers per battalion, 4-to-8 man teams, ADS/CCS/Base Hospital chain), and provenance for BOTH sources."
               }
             },
             "sources": [
@@ -44094,6 +44455,159 @@ export default {
                 "source_context": "IWM photograph Q 5935, Third Battle of Ypres. Stretcher bearers were unarmed and sustained some of the highest casualty rates in the BEF.",
                 "src": "/images/stretcher_bearers_passchendaele_1917.jpg",
                 "source": "/images/stretcher_bearers_passchendaele_1917.jpg"
+              },
+              {
+                "id": "med_l24_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From the Diary of Captain J. C. Dunn • Battalion Medical Officer (RAP) (1916)",
+                "content": "“The Regimental Aid Post was set up in a collapsed German dugout 200 yards behind the frontline trench. Throughout the bombardment, casualties poured in in an unending stream. My duty as Battalion Medical Officer is not to perform operations, but to execute rapid triage: stop severe arterial haemorrhage with tourniquets, dress wounds with sterile gauze, inject antitetanic serum, and administer morphine.”",
+                "citation": "Captain J. C. Dunn, Medical Officer, 2nd Bn Royal Welch Fusiliers (1916), The War the Infantry Knew.",
+                "provenance": "Captain J. C. Dunn, Medical Officer, 2nd Bn Royal Welch Fusiliers (1916), The War the Infantry Knew.",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sB.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Captain J. C. Dunn describes running an RAP in a collapsed dugout 200 yards behind the line, focused on tourniquets, dressings, anti-tetanus serum, and morphine rather than surgery. Class Discussion: Why would attempting surgery inside an RAP actually have cost more lives than rapid triage?"
+                },
+                "source_context": "Captain J. C. Dunn describes running an RAP in a collapsed dugout 200 yards behind the line, focused on tourniquets, dressings, anti-tetanus serum, and morphine rather than surgery. Class Discussion: Why would attempting surgery inside an RAP actually have cost more lives than rapid triage?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "follow_up_4m",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how triage and surgery operated at Casualty Clearing Stations? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Source C: From a Surgical Sister’s Journal • No. 10 CCS, Remy Siding (August 1917)",
+            "wordBank": "Casualty Clearing Station • CCS • triage • resuscitation ward • operating theatres • QAIMNS • ambulance train",
+            "followUpParts": {
+              "detail": "“urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”",
+              "question": "What percentage of casualties arriving at No. 10 CCS during Third Ypres were classified as urgent surgical cases, and how many survived emergency operations?",
+              "sourceType": "No. 10 Casualty Clearing Station admission, triage, and surgical theatre registers from Remy Siding (August–November 1917).",
+              "howHelps": "These hospital registers record exact casualty numbers in each triage category, the types of emergency operations performed, and post-operative survival statistics before transfer to Base Hospitals."
+            },
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”<br><br><strong>Question I would ask:</strong><br>What percentage of casualties arriving at No. 10 CCS during Third Ypres were classified as urgent surgical cases, and how many survived emergency operations?<br><br><strong>Type of source I could use:</strong><br>No. 10 Casualty Clearing Station admission, triage, and surgical theatre registers from Remy Siding (August–November 1917).<br><br><strong>How this might help answer my question:</strong><br>These hospital registers record exact casualty numbers in each triage category, the types of emergency operations performed, and post-operative survival statistics before transfer to Base Hospitals.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source C: The Triage Officer sorted wounded men into three streams.<br>Question: Were Casualty Clearing Stations busy?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”<br><strong>Question:</strong> What percentage of casualties arriving at No. 10 CCS during Third Ypres were classified as urgent surgical cases, and how many survived emergency operations?<br><strong>Type of source:</strong> A nurse’s diary.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”<br><br><strong>Question I would ask:</strong><br>What percentage of casualties arriving at No. 10 CCS during Third Ypres were classified as urgent surgical cases, and how many survived emergency operations?<br><br><strong>Type of source I could use:</strong><br>No. 10 Casualty Clearing Station admission, triage, and surgical theatre registers from Remy Siding (August–November 1917).<br><br><strong>How this might help answer my question:</strong><br>These hospital registers record exact casualty numbers in each triage category, the types of emergency operations performed, and post-operative survival statistics before transfer to Base Hospitals.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source C → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Official RAMC War Diary of No. 10 Casualty Clearing Station (The National Archives, WO 95)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l24_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a Surgical Sister’s Journal • No. 10 CCS, Remy Siding (August 1917)",
+                "content": "“In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”",
+                "citation": "Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).",
+                "provenance": "Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sD.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "A QAIMNS Surgical Sister at Remy Siding CCS describes three-stream triage sorting urgent abdominal, chest, and compound-fracture wounds straight into warmed resuscitation wards and operating theatres. Class Discussion: Why were Casualty Clearing Stations expanded into major surgical centres by 1917 instead of acting merely as transit tents?"
+                },
+                "source_context": "A QAIMNS Surgical Sister at Remy Siding CCS describes three-stream triage sorting urgent abdominal, chest, and compound-fracture wounds straight into warmed resuscitation wards and operating theatres. Class Discussion: Why were Casualty Clearing Stations expanded into major surgical centres by 1917 instead of acting merely as transit tents?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "follow_up_4m",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about the contribution of FANY women volunteers to medical transport and care? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Source D: From a Memoir of a FANY Ambulance Driver • Calais Sector (1917)",
+            "wordBank": "FANY • First Aid Nursing Yeomanry • motor ambulances • Calais • Base Hospitals • transport",
+            "followUpParts": {
+              "detail": "“our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais... drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”",
+              "question": "How many casualties did FANY ambulance convoys transport across the Calais and St Omer sectors between 1916 and 1918, and what other medical support duties did they perform?",
+              "sourceType": "Official FANY Convoy logbooks and British Red Cross / War Office transport reports for the Calais Base Hospital sector (1916–1918).",
+              "howHelps": "Convoy logbooks and Red Cross reports record exact mileage, numbers of wounded men evacuated from hospital trains, vehicle maintenance records, and additional FANY services such as mobile bath units and soup kitchens."
+            },
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais... drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”<br><br><strong>Question I would ask:</strong><br>How many casualties did FANY ambulance convoys transport across the Calais and St Omer sectors between 1916 and 1918, and what other medical support duties did they perform?<br><br><strong>Type of source I could use:</strong><br>Official FANY Convoy logbooks and British Red Cross / War Office transport reports for the Calais Base Hospital sector (1916–1918).<br><br><strong>How this might help answer my question:</strong><br>Convoy logbooks and Red Cross reports record exact mileage, numbers of wounded men evacuated from hospital trains, vehicle maintenance records, and additional FANY services such as mobile bath units and soup kitchens.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source D: They drove heavy ambulances without headlights.<br>Question: Was driving an ambulance scary?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais... drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”<br><strong>Question:</strong> How many casualties did FANY ambulance convoys transport across the Calais and St Omer sectors between 1916 and 1918, and what other medical support duties did they perform?<br><strong>Type of source:</strong> A history textbook about women in World War One.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais... drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”<br><br><strong>Question I would ask:</strong><br>How many casualties did FANY ambulance convoys transport across the Calais and St Omer sectors between 1916 and 1918, and what other medical support duties did they perform?<br><br><strong>Type of source I could use:</strong><br>Official FANY Convoy logbooks and British Red Cross / War Office transport reports for the Calais Base Hospital sector (1916–1918).<br><br><strong>How this might help answer my question:</strong><br>Convoy logbooks and Red Cross reports record exact mileage, numbers of wounded men evacuated from hospital trains, vehicle maintenance records, and additional FANY services such as mobile bath units and soup kitchens.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source D → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Imperial War Museum Women’s Work Collection records for the First Aid Nursing Yeomanry (1914–1918)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l24_wb_source_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From a Memoir of a FANY Ambulance Driver • Calais Sector (1917)",
+                "content": "“In the winter of 1916, our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais. The British military authorities had initially refused to allow women drivers near the front, claiming the work was too harrowing and dangerous for females. We drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”",
+                "citation": "Memoir of an Ambulance Driver in the First Aid Nursing Yeomanry (FANY), Calais Sector (1917), IWM Documents.",
+                "provenance": "Memoir of an Ambulance Driver in the First Aid Nursing Yeomanry (FANY), Calais Sector (1917), IWM Documents.",
+                "teacher_notes": {
+                  "source_context": "Memoir of a FANY driver in Calais describing how women ambulance drivers overcame initial War Office resistance and drove heavy ambulances at night without headlights. Class Discussion: Why did the British military authorities change their minds and accept FANY motor ambulance convoys by 1916?"
+                },
+                "source_context": "Memoir of a FANY driver in Calais describing how women ambulance drivers overcame initial War Office resistance and drove heavy ambulances at night without headlights. Class Discussion: Why did the British military authorities change their minds and accept FANY motor ambulance convoys by 1916?"
               }
             ]
           }
@@ -45690,12 +46204,14 @@ export default {
       "vocab_cloze_text": "High-velocity bullet and shrapnel strikes frequently produced a devastating [Compound Fracture], where fractured bone shattered through the skin into the bacteria-choked mud. Early in the war, 80% of soldiers with broken femurs died of shock, but the universal adoption of the [Thomas Splint] in 1915 reduced mortality to under 20%. The metal splint applied constant mechanical [Traction], pulling the leg straight, steadying jagged bone fragments, and preventing internal bleeding during rough ambulance transport. Inside field operating theatres, surgeons pioneered [Wound Debridement], meticulously excising all blackened, dead tissue and uniform shreds to deprive anaerobic bacteria of nutrients. To disinfect deep, ragged wound cavities without corroding living flesh, surgeons flushed damaged tissue using the [Carrel-Dakin Method], continuously running dilute sodium hypochlorite through rubber irrigation tubes.",
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 1 Section A Historic Environment Practice",
-        "tariff": "Question 2(a): Source Utility Assessment [8 marks &bull; 10 mins]",
+        "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "features_4m",
-            "question": "1(a) Describe one feature of the Thomas Splint used on the Western Front. [2 marks] 1(b) Describe one feature of the Carrel-Dakin method of treating infected wounds. [2 marks]",
+            "tariff": "6 marks",
+            "marks": 6,
+            "qCode": "1(a)–(c)",
+            "type": "features_6m",
+            "question": "1(a) Describe one feature of the Thomas Splint used on the Western Front. [2 marks] 1(b) Describe one feature of the Carrel-Dakin method of treating infected wounds. [2 marks] 1(c) Describe one feature of the mobile X-ray units used on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "The Thomas Splint",
@@ -45704,41 +46220,46 @@ export default {
               {
                 "name": "The Carrel-Dakin Method",
                 "answer": "One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria."
+              },
+              {
+                "name": "Mobile X-Ray Units",
+                "answer": "One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [2/2]:</strong> One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [2/2]:</strong> One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria.</p><p><strong>1(c) [2/2]:</strong> One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating.</p>",
             "scaffolding": {
-              "acronym": "Q1(a) [2m] + Q1(b) [2m] • 1 Feature + 1 Specific Fact Each • 5m",
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "1(a) One feature of the thomas splint was... Specifically, ...",
-                "1(b) One feature of the carrel-dakin method was... Specifically, ..."
+                "1(a) One feature of the Thomas Splint was... Specifically, ...",
+                "1(b) One feature of the Carrel-Dakin method was... Specifically, ...",
+                "1(c) One feature of mobile X-ray units was... Specifically, ..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "2/4 Feature Only (1+1)",
-                "score": "2 / 4 Marks",
-                "level": "1 Mark per Sub-Question (Feature Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> The Thomas Splint kept broken leg bones straight.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method washed wounds with chemicals.</p>",
-                "verdict": "AO1 (2/4 marks: 1m on 1a + 1m on 1b). Names one valid feature for each part, but stops before adding the second-mark supporting fact."
-              },
-              "tier_2m": {
-                "title": "3/4 One Developed (2+1)",
-                "score": "3 / 4 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method washed wounds with chemicals.</p>",
-                "verdict": "AO1 (3/4 marks). Gains both marks on 1(a) with a feature + one supporting fact, while 1(b) gives a feature without supporting detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> The Thomas Splint was a metal frame used to hold broken legs still.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method used a chemical liquid to clean infected wounds.</p><p><strong>1(c) [1/2]:</strong> Mobile X-ray vans brought X-ray machines closer to the front line.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
               },
               "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/6 Partially Developed (2+1+1)",
+                "score": "4 / 6 Marks",
+                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method used a chemical liquid to clean infected wounds.</p><p><strong>1(c) [1/2]:</strong> Mobile X-ray vans brought X-ray machines closer to the front line.</p>",
+                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
+              },
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [2/2]:</strong> One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria.</p>",
-                "verdict": "AO1 (4/4 marks: 2m on 1a + 2m on 1b). Full marks—just one valid feature + one simple supporting detail per part.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> It could be fitted by stretcher-bearers on the battlefield, cutting femur fracture deaths from 80% to under 20%.<br>• <strong>1(b):</strong> Wounds were kept open during irrigation rather than stitched shut, preventing anaerobic infection."
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [2/2]:</strong> One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria.</p><p><strong>1(c) [2/2]:</strong> One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Introduced across British field ambulances from December 1915 by Robert Jones, it cut the death rate from compound femur fractures from 80% to under 20%.<br>• <strong>1(b):</strong> Because the solution lost strength after six hours, it had to be freshly prepared on site and pumped continuously after dead tissue had been cut away.<br>• <strong>1(c):</strong> Although the British sector operated six mobile X-ray lorries, fragile glass vacuum tubes overheated quickly and X-rays could not detect buried cloth fragments."
               }
             }
           },
@@ -45845,6 +46366,147 @@ export default {
                 },
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_5_sC.mp3",
                 "studio_voice_label": "From an Official Report by Sir R…"
+              }
+            ],
+            "qCode": "2(a)",
+            "marks": 8
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "follow_up_4m",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how mobile X-ray units helped surgeons locate shrapnel before operating? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Source C (Photograph): Contemporary Photograph • Mobile Field Radiography Van (c.1915)",
+            "wordBank": "mobile X-ray • Voiture Radiologique • Petite Curie • dynamo • Casualty Clearing Station • shrapnel • cloth fragments",
+            "followUpParts": {
+              "detail": "The enclosed mobile radiography van marked with a Red Cross and \"RADIOLOGIE\", equipped with portable apparatus to operate near Casualty Clearing Stations.",
+              "question": "How many wounded soldiers could a single British mobile X-ray lorry scan per day during a major battle, and how often did overheating glass tubes interrupt surgery?",
+              "sourceType": "RAMC Mobile X-Ray Unit operational logbooks and radiographer reports from British Casualty Clearing Stations (1915–1917).",
+              "howHelps": "Operational logbooks would record daily scan totals, how accurately X-rays pinpointed metal shrapnel, and technical limitations such as tube breakages, overheating delays, and missed cloth fragments."
+            },
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>The enclosed mobile radiography van marked with a Red Cross and \"RADIOLOGIE\", equipped with portable apparatus to operate near Casualty Clearing Stations.<br><br><strong>Question I would ask:</strong><br>How many wounded soldiers could a single British mobile X-ray lorry scan per day during a major battle, and how often did overheating glass tubes interrupt surgery?<br><br><strong>Type of source I could use:</strong><br>RAMC Mobile X-Ray Unit operational logbooks and radiographer reports from British Casualty Clearing Stations (1915–1917).<br><br><strong>How this might help answer my question:</strong><br>Operational logbooks would record daily scan totals, how accurately X-rays pinpointed metal shrapnel, and technical limitations such as tube breakages, overheating delays, and missed cloth fragments.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source C: It is a van with RADIOLOGIE painted on the side.<br>Question: Did mobile X-rays work well?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source C:</strong> The enclosed mobile radiography van marked with a Red Cross and \"RADIOLOGIE\", equipped with portable apparatus to operate near Casualty Clearing Stations.<br><strong>Question:</strong> How many wounded soldiers could a single British mobile X-ray lorry scan per day during a major battle, and how often did overheating glass tubes interrupt surgery?<br><strong>Type of source:</strong> A biography of Marie Curie.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>The enclosed mobile radiography van marked with a Red Cross and \"RADIOLOGIE\", equipped with portable apparatus to operate near Casualty Clearing Stations.<br><br><strong>Question I would ask:</strong><br>How many wounded soldiers could a single British mobile X-ray lorry scan per day during a major battle, and how often did overheating glass tubes interrupt surgery?<br><br><strong>Type of source I could use:</strong><br>RAMC Mobile X-Ray Unit operational logbooks and radiographer reports from British Casualty Clearing Stations (1915–1917).<br><br><strong>How this might help answer my question:</strong><br>Operational logbooks would record daily scan totals, how accurately X-rays pinpointed metal shrapnel, and technical limitations such as tube breakages, overheating delays, and missed cloth fragments.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source C → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> British Army Medical Services technical reports on the six British Sector mobile X-ray lorries (1916)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l25_wb_source_c",
+                "letter": "C",
+                "type": "visual",
+                "image": "/images/edexcel_medicine/kt5/med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg",
+                "title": "Source C (Photograph): Contemporary Photograph • Mobile Field Radiography Van (c.1915)",
+                "caption": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\", 1914–15). Organised alongside six British Sector mobile X-ray lorries, these petrol-dynamo vans brought X-ray tubes and darkrooms directly to Casualty Clearing Stations to locate embedded shrapnel.",
+                "citation": "Curie Institute Archive / Bibliothèque nationale de France / Wellcome Collection (c.1915).",
+                "provenance": "Curie Institute Archive / Bibliothèque nationale de France / Wellcome Collection (c.1915).",
+                "teacher_notes": {
+                  "source_context": "Photograph of a wartime Voiture Radiologique mobile X-ray vehicle marked with a Red Cross and \"RADIOLOGIE\", carrying a portable darkroom and dynamo-powered X-ray equipment. Class Discussion: Why was bringing X-ray vans directly to Casualty Clearing Stations a major advance over waiting until patients reached Base Hospitals?"
+                },
+                "source_context": "Photograph of a wartime Voiture Radiologique mobile X-ray vehicle marked with a Red Cross and \"RADIOLOGIE\", carrying a portable darkroom and dynamo-powered X-ray equipment. Class Discussion: Why was bringing X-ray vans directly to Casualty Clearing Stations a major advance over waiting until patients reached Base Hospitals?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "follow_up_4m",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how effectively the Carrel-Dakin method reduced fatal wound infections? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Source D: From a Paper by Dr Alexis Carrel & Dr Henry Dakin • Wound Treatment (1916)",
+            "wordBank": "Carrel-Dakin • sodium hypochlorite • wound debridement • rubber tubes • gas gangrene • delayed primary closure",
+            "followUpParts": {
+              "detail": "“complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”",
+              "question": "How much lower were gas gangrene death and amputation rates in hospitals using Carrel-Dakin irrigation compared with hospitals relying on standard dressings?",
+              "sourceType": "RAMC Base Hospital surgical audit tables and clinical trial records from Boulogne and Compiègne (1916–1917).",
+              "howHelps": "Independent hospital surgical audits would compare infection, amputation, and survival statistics across wards using Carrel-Dakin tubes versus older dressings, testing whether Carrel and Dakin’s claims worked during mass-casualty surges."
+            },
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”<br><br><strong>Question I would ask:</strong><br>How much lower were gas gangrene death and amputation rates in hospitals using Carrel-Dakin irrigation compared with hospitals relying on standard dressings?<br><br><strong>Type of source I could use:</strong><br>RAMC Base Hospital surgical audit tables and clinical trial records from Boulogne and Compiègne (1916–1917).<br><br><strong>How this might help answer my question:</strong><br>Independent hospital surgical audits would compare infection, amputation, and survival statistics across wards using Carrel-Dakin tubes versus older dressings, testing whether Carrel and Dakin’s claims worked during mass-casualty surges.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source D: They flushed wounds with sodium hypochlorite through rubber tubes.<br>Question: Did Carrel-Dakin hurt the patients?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”<br><strong>Question:</strong> How much lower were gas gangrene death and amputation rates in hospitals using Carrel-Dakin irrigation compared with hospitals relying on standard dressings?<br><strong>Type of source:</strong> A doctor’s memoir.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”<br><br><strong>Question I would ask:</strong><br>How much lower were gas gangrene death and amputation rates in hospitals using Carrel-Dakin irrigation compared with hospitals relying on standard dressings?<br><br><strong>Type of source I could use:</strong><br>RAMC Base Hospital surgical audit tables and clinical trial records from Boulogne and Compiègne (1916–1917).<br><br><strong>How this might help answer my question:</strong><br>Independent hospital surgical audits would compare infection, amputation, and survival statistics across wards using Carrel-Dakin tubes versus older dressings, testing whether Carrel and Dakin’s claims worked during mass-casualty surges.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source D → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> British Medical Research Committee wound-infection evaluation reports (1916–1918)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l25_wb_source_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From a Paper by Dr Alexis Carrel & Dr Henry Dakin • Wound Treatment (1916)",
+                "content": "“Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells without reaching bacteria sheltered in deep muscle crevices. Our method involves two vital steps: first, complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”",
+                "citation": "Dr Alexis Carrel & Dr Henry Dakin, Paper on Wound Treatment (1916), The Lancet / British Medical Journal.",
+                "provenance": "Dr Alexis Carrel & Dr Henry Dakin, Paper on Wound Treatment (1916), The Lancet / British Medical Journal.",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_5_sB.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Carrel and Dakin explain why traditional carbolic acid failed in deep battlefield wounds and set out their two-stage debridement and continuous sodium hypochlorite irrigation method. Class Discussion: Why might a paper written by the inventors themselves need cross-checking against independent hospital records?"
+                },
+                "source_context": "Carrel and Dakin explain why traditional carbolic acid failed in deep battlefield wounds and set out their two-stage debridement and continuous sodium hypochlorite irrigation method. Class Discussion: Why might a paper written by the inventors themselves need cross-checking against independent hospital records?"
               }
             ]
           }
@@ -47541,12 +48203,14 @@ export default {
       "vocab_cloze_text": "Medical breakthroughs during the war permanently transformed modern clinical surgery. In 1914, doctors discovered that adding [Sodium Citrate] stopped blood from clotting outside the human body, removing the dangerous necessity of direct person-to-person transfusion. At the Battle of Cambrai in 1917, Canadian officer Oswald Robertson constructed the world’s first [Blood Depot], refrigerating citrated blood in wooden ice chests for up to 28 days to treat haemorrhaging soldiers. For catastrophic head wounds, pioneering American neurosurgeon [Harvey Cushing] used local anaesthetics and magnets to extract shrapnel from cranial wounds, lowering brain surgery mortality to 29%. Meanwhile, at Queen's Hospital in Sidcup, New Zealand surgeon [Harold Gillies] pioneered facial reconstruction using the [Tubed Pedicle], rolling living skin flaps into vascularised cylinders to rebuild shattered jaws and faces.",
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 1 Section A Historic Environment Practice",
-        "tariff": "Question 2(b): Follow-Up Enquiry Table [4 marks &bull; 5 mins]",
+        "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "features_4m",
-            "question": "1(a) Describe one feature of Harvey Cushing’s surgical techniques in operating on head wounds on the Western Front. [2 marks] 1(b) Describe one feature of the surgical methods used by Harold Gillies at Queen’s Hospital, Sidcup. [2 marks]",
+            "tariff": "6 marks",
+            "marks": 6,
+            "qCode": "1(a)–(c)",
+            "type": "features_6m",
+            "question": "1(a) Describe one feature of Harvey Cushing’s surgical techniques in operating on head wounds on the Western Front. [2 marks] 1(b) Describe one feature of the surgical methods used by Harold Gillies at Queen’s Hospital, Sidcup. [2 marks] 1(c) Describe one feature of blood storage and the blood bank at the Battle of Cambrai (1917). [2 marks]",
             "features": [
               {
                 "name": "Harvey Cushing’s Head Surgery",
@@ -47555,86 +48219,94 @@ export default {
               {
                 "name": "Harold Gillies’s Plastic Surgery",
                 "answer": "One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses."
+              },
+              {
+                "name": "Cambrai Blood Bank & Blood Storage (1917)",
+                "answer": "One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [2/2]:</strong> One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [2/2]:</strong> One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses.</p><p><strong>1(c) [2/2]:</strong> One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days.</p>",
             "scaffolding": {
-              "acronym": "Q1(a) [2m] + Q1(b) [2m] • 1 Feature + 1 Specific Fact Each • 5m",
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "1(a) One feature of harvey cushing’s head surgery techniques was... Specifically, ...",
-                "1(b) One feature of harold gillies’ plastic surgery methods was... Specifically, ..."
+                "1(a) One feature of Harvey Cushing’s head surgery was... Specifically, ...",
+                "1(b) One feature of Harold Gillies’s methods at Sidcup was... Specifically, ...",
+                "1(c) One feature of blood storage at the Battle of Cambrai (1917) was... Specifically, ..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "2/4 Feature Only (1+1)",
-                "score": "2 / 4 Marks",
-                "level": "1 Mark per Sub-Question (Feature Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Harvey Cushing used magnets on brain wounds.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies used skin grafts at Sidcup.</p>",
-                "verdict": "AO1 (2/4 marks: 1m on 1a + 1m on 1b). Names one valid feature for each part, but stops before adding the second-mark supporting fact."
-              },
-              "tier_2m": {
-                "title": "3/4 One Developed (2+1)",
-                "score": "3 / 4 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies used skin grafts at Sidcup.</p>",
-                "verdict": "AO1 (3/4 marks). Gains both marks on 1(a) with a feature + one supporting fact, while 1(b) gives a feature without supporting detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Harvey Cushing used an electromagnet to remove shrapnel from the brain.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies developed the tubed pedicle skin graft at Queen’s Hospital, Sidcup.</p><p><strong>1(c) [1/2]:</strong> Oswald Robertson stored universal Group O blood on ice at the Battle of Cambrai in 1917.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
               },
               "tier_4m": {
-                "title": "4/4 Full Marks ★",
-                "score": "4 / 4 Marks",
-                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/6 Partially Developed (2+1+1)",
+                "score": "4 / 6 Marks",
+                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies developed the tubed pedicle skin graft at Queen’s Hospital, Sidcup.</p><p><strong>1(c) [1/2]:</strong> Oswald Robertson stored universal Group O blood on ice at the Battle of Cambrai in 1917.</p>",
+                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
+              },
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [2/2]:</strong> One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses.</p>",
-                "verdict": "AO1 (4/4 marks: 2m on 1a + 2m on 1b). Full marks—just one valid feature + one simple supporting detail per part.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> He operated under local anaesthetic rather than general anaesthetic, preventing dangerous brain swelling.<br>• <strong>1(b):</strong> Surgeons worked alongside dentists and artists at Queen’s Hospital, Sidcup to plan staged reconstructions."
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [2/2]:</strong> One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses.</p><p><strong>1(c) [2/2]:</strong> One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Cushing operated under local anaesthetic instead of general anaesthetic, preventing dangerous brain swelling and sharply cutting mortality in head-wound operations.<br>• <strong>1(b):</strong> Opened in 1917, Queen’s Hospital at Sidcup treated over 5,000 facial-injury patients with dedicated dentists, sculptors, and surgeons performing multi-stage reconstruction.<br>• <strong>1(c):</strong> Because the blood had been collected in advance from healthy donors and treated with citrate-glucose (Rous & Turner, 1916), surgeons could treat severely shocked casualties immediately without waiting for a live donor beside the operating table."
               }
             }
           },
           {
-            "tariff": "4 marks",
-            "type": "follow_up_4m",
-            "question": "Study Source A. How could you follow up Source A to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4 marks]",
-            "sourceBadge": "SOURCE A",
-            "sourceSubtitle": "Primary Medical Artifact • British Army Blood Transfusion Kit (1917)",
-            "wordBank": "Karl Landsteiner &bull; ABO blood groups &bull; sodium citrate (Hustin 1914) &bull; glucose preservative (Rous & Turner 1916) &bull; Oswald Robertson &bull; Battle of Cambrai (1917) &bull; blood depot &bull; Harvey Cushing &bull; silver clips &amp; surgical magnets &bull; Harold Gillies &bull; Queen’s Hospital Sidcup &bull; tubed pedicle graft",
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong><br>The portable wooden British Army blood transfusion case containing a graduated 500 cc glass bottle, sterile transfusion needles, and War Department \"Directions for Use\" for citrated blood.<br><br><strong>Question I would ask:</strong><br>How many severely shocked casualties transfused with stored Group O blood at Captain Oswald Robertson’s Cambrai depot in November 1917 survived surgery?<br><br><strong>Type of source I would use:</strong><br>Surgical resuscitation case logs from No. 48 Casualty Clearing Station at the Battle of Cambrai (November 1917).<br><br><strong>How this would help my enquiry:</strong><br>The CCS resuscitation logs record each patient’s pulse, blood pressure, and survival after receiving stored blood, proving statistically how effective portable transfusion kits were in reducing fatal shock.</p>",
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "2(a)",
+            "type": "utility_8m",
+            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the development of blood transfusions and blood storage on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+            "sourceBadge": "SOURCES A & B",
+            "sourceSubtitle": "British Army Blood Transfusion Kit (1917) + Capt. Oswald Robertson Cambrai Report (Nov 1917)",
+            "provenanceClue": "Compare a surviving British Army blood transfusion kit (Source A, 1917) with Captain Oswald Robertson’s published medical report on his Cambrai blood depot (Source B, 1918): how does each prove the breakthrough in portable stored blood, and what earlier problems (clotting, blood groups) had to be solved first?",
+            "wordBank": "Karl Landsteiner • ABO blood groups • sodium citrate • Albert Hustin • Richard Lewisohn • Rous & Turner • glucose • Oswald Robertson • Cambrai • blood depot • Group O",
+            "model": "<p><strong>Source A</strong> is highly useful as surviving physical evidence showing that indirect citrated blood transfusion had become standardised portable equipment on the Western Front by 1917. Its content shows a wooden transport case holding a graduated glass collection bottle, delivery tubing, needles, and printed War Department \"Directions for Use\" for citrated blood. From my own knowledge, early wartime transfusions using syringes and tubes required the donor to lie beside the patient because blood clotted within minutes; the breakthroughs of Albert Hustin (1914) and Richard Lewisohn (1915) using sodium citrate enabled indirect bottled transfusions like this kit. Regarding provenance, as an authentic 1917 British Army Medical Service artefact preserved in the Science Museum, it is completely free from personal bias and proves War Office standardisation. However, an inanimate kit alone cannot show how many lives were saved or how refrigeration was achieved during major offensives.</p><p><strong>Source B</strong> is exceptionally useful for explaining the crowning 1917 breakthrough in wartime blood storage—the world’s first blood depot at the Battle of Cambrai. Captain Oswald Robertson explains how he stored 22 units of universal Group O blood in advance inside glass bottles mixed with sodium citrate (to stop clotting) and dextrose/glucose (to nourish red blood cells) inside insulated ice chests at CCS No. 48. From my own knowledge, this combined Karl Landsteiner’s 1901 ABO blood-group discovery with Francis Peyton Rous and Joseph Turner’s 1916 citrate-glucose solution, allowing blood to be kept viable for up to four weeks and saving 11 out of 20 severely shocked casualties at Cambrai who otherwise would have died. In terms of provenance, Robertson was the RAMC officer who personally pioneered the depot and published his findings in the <em>British Medical Journal</em> (June 1918) for peer review by fellow doctors, making the technical details highly trustworthy. Nevertheless, because it describes an experimental 22-unit trial at a single CCS late in the war, it does not show how slowly blood banking spread across the entire Western Front before 1918.</p>",
             "scaffolding": {
-              "acronym": "Detail + Question + Archival Source + How It Helps • 5m",
+              "acronym": "Content + Own Knowledge + Provenance (NOP) on BOTH Source A and Source B • 12m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source A that I would follow up: The kit shows...",
-                "Question I would ask: How many severely shocked soldiers survived...?",
-                "What type of source I could use: Casualty Clearing Station resuscitation logs / RAMC clinical reports...",
-                "How this might help answer my question: It would provide clinical survival records showing..."
+                "Source A is useful for an enquiry into blood transfusions because the artefact shows... From my own knowledge, ...",
+                "Considering its provenance as a surviving 1917 British Army Medical Service kit, Source A is reliable for..., although it cannot tell us...",
+                "Source B is especially useful for understanding blood storage because Captain Robertson details... This builds on my knowledge of...",
+                "Published in the British Medical Journal in June 1918 by the doctor who created the Cambrai depot, Source B is trustworthy because..., though it is limited to..."
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Incomplete",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (Single Detail)",
-                "text": "<p>Detail in Source A: A wooden box with a glass blood bottle and needles.<br>Question: Did stored blood transfusions save lives at Cambrai?</p>",
-                "verdict": "AO3 (1 mark). Incomplete; lacks source type and justification."
-              },
               "tier_2m": {
-                "title": "2/4 Partial",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail in Source A: The graduated 500 cc glass transfusion bottle and War Department Directions for Use.<br>Question: How many soldiers survived shock after receiving stored blood at Cambrai in 1917?<br>Type of source: A medical textbook.</p>",
-                "verdict": "AO3 (2 marks). Accurate detail and question, but source type is vague and explanation is missing."
+                "title": "2/8 Surface Comprehension",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content Description)",
+                "text": "<p>Source A is useful because it shows the wooden box, glass bottle, and instructions used for blood transfusions in 1917. Source B is useful because Oswald Robertson explains he kept 22 bottles of Group O blood on ice at the Battle of Cambrai.</p>",
+                "verdict": "AO3 (2/8 marks, Level 1). Describes content from both sources without linking to wider contextual breakthroughs or evaluating provenance."
               },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
+              "tier_5m": {
+                "title": "5/8 Developed Utility (One-Sided)",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Content + Context, Limited Provenance)",
+                "text": "<p>Source A is useful because it is a real 1917 transfusion kit showing that doctors used bottles and sodium citrate instead of direct donor-to-patient transfusions, which had clotted too quickly in 1914. However, it does not show survival rates. Source B is useful because Robertson explains how he used sodium citrate, dextrose, and ice chests to store Group O blood at Cambrai in November 1917, building on Landsteiner’s blood groups and Rous and Turner’s 1916 discovery. However, it only covers one small trial of 22 units.</p>",
+                "verdict": "AO3 (5/8 marks, Level 2). Strong links to Landsteiner, sodium citrate, and Rous & Turner, but provenance evaluation (peer-reviewed BMJ medical report & museum artefact reliability/scope) needs sharpening."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Content + Contextual Knowledge + Provenance)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong><br>The portable wooden British Army blood transfusion case containing a graduated 500 cc glass bottle, sterile transfusion needles, and War Department \"Directions for Use\" for citrated blood.<br><br><strong>Question I would ask:</strong><br>How many severely shocked casualties transfused with stored Group O blood at Captain Oswald Robertson’s Cambrai depot in November 1917 survived surgery?<br><br><strong>Type of source I would use:</strong><br>Surgical resuscitation case logs from No. 48 Casualty Clearing Station at the Battle of Cambrai (November 1917).<br><br><strong>How this would help my enquiry:</strong><br>The CCS resuscitation logs record each patient’s pulse, blood pressure, and survival after receiving stored blood, proving statistically how effective portable transfusion kits were in reducing fatal shock.</p>",
-                "verdict": "AO3 (4/4 marks). One single, specific archival source named in Part 3, with Part 4 explaining directly how that exact record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> British Medical Research Committee Shock Reports (1917–1918)."
+                "text": "<p><strong>Source A</strong> is highly useful as surviving physical evidence showing that indirect citrated blood transfusion had become standardised portable equipment on the Western Front by 1917. Its content shows a wooden transport case holding a graduated glass collection bottle, delivery tubing, needles, and printed War Department \"Directions for Use\" for citrated blood. From my own knowledge, early wartime transfusions using syringes and tubes required the donor to lie beside the patient because blood clotted within minutes; the breakthroughs of Albert Hustin (1914) and Richard Lewisohn (1915) using sodium citrate enabled indirect bottled transfusions like this kit. Regarding provenance, as an authentic 1917 British Army Medical Service artefact preserved in the Science Museum, it is completely free from personal bias and proves War Office standardisation. However, an inanimate kit alone cannot show how many lives were saved or how refrigeration was achieved during major offensives.</p><p><strong>Source B</strong> is exceptionally useful for explaining the crowning 1917 breakthrough in wartime blood storage—the world’s first blood depot at the Battle of Cambrai. Captain Oswald Robertson explains how he stored 22 units of universal Group O blood in advance inside glass bottles mixed with sodium citrate (to stop clotting) and dextrose/glucose (to nourish red blood cells) inside insulated ice chests at CCS No. 48. From my own knowledge, this combined Karl Landsteiner’s 1901 ABO blood-group discovery with Francis Peyton Rous and Joseph Turner’s 1916 citrate-glucose solution, allowing blood to be kept viable for up to four weeks and saving 11 out of 20 severely shocked casualties at Cambrai who otherwise would have died. In terms of provenance, Robertson was the RAMC officer who personally pioneered the depot and published his findings in the <em>British Medical Journal</em> (June 1918) for peer review by fellow doctors, making the technical details highly trustworthy. Nevertheless, because it describes an experimental 22-unit trial at a single CCS late in the war, it does not show how slowly blood banking spread across the entire Western Front before 1918.</p>",
+                "verdict": "AO3 (8/8 marks, Level 3 Top). Seamlessly combines specific visual/textual details, key pre-war and wartime breakthroughs (Landsteiner 1901, Hustin/Lewisohn 1914–15, Rous & Turner 1916, Cambrai 1917), and sharp provenance assessment for BOTH sources."
               }
             },
             "sources": [
@@ -47650,6 +48322,161 @@ export default {
                   "source_context": "Standardised British Army portable blood transfusion apparatus (1917) with War Department broad arrow instructions. Class Discussion: What does mass-issuing a printed instruction sheet inside this portable box tell us about how far blood transfusion had come since 1914?"
                 },
                 "source_context": "Standardised British Army portable blood transfusion apparatus (1917) with War Department broad arrow instructions. Class Discussion: What does mass-issuing a printed instruction sheet inside this portable box tell us about how far blood transfusion had come since 1914?"
+              },
+              {
+                "id": "med_l26_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From a Report by Capt. Oswald Robertson • Stored Blood at Cambrai (November 1917)",
+                "content": "“During the Battle of Cambrai in November 1917, we established an experimental ‘blood depot’ at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose to nourish the red blood cells, packed in insulated ice chests.”",
+                "citation": "Captain Oswald H. Robertson, Report on Stored Blood Transfusions at Cambrai (BMJ, June 1918).",
+                "provenance": "Captain Oswald H. Robertson, Report on Stored Blood Transfusions at Cambrai (BMJ, June 1918).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sC.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Captain Oswald Robertson’s June 1918 BMJ report detailing the first wartime blood depot at Cambrai (Nov 1917), storing 22 units of universal Group O blood in citrate-dextrose ice chests. Class Discussion: Why was collecting blood in advance before an offensive a turning point compared with direct donor-to-patient transfusions?"
+                },
+                "source_context": "Captain Oswald Robertson’s June 1918 BMJ report detailing the first wartime blood depot at Cambrai (Nov 1917), storing 22 units of universal Group O blood in citrate-dextrose ice chests. Class Discussion: Why was collecting blood in advance before an offensive a turning point compared with direct donor-to-patient transfusions?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "follow_up_4m",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how new surgical techniques improved survival rates for brain injuries? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Source C: From the War Diary of Major Harvey Cushing • CCS No. 46, Mendinghem (August 1917)",
+            "wordBank": "Harvey Cushing • CCS No. 46 • electromagnet • local anaesthetic • head injuries • neurosurgery",
+            "followUpParts": {
+              "detail": "“Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent... By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”",
+              "question": "By what exact percentage did mortality rates for penetrating brain wounds fall among patients operated on by Cushing’s team at CCS No. 46 in 1917?",
+              "sourceType": "Surgical operation registers and post-operative mortality statistics from No. 46 Casualty Clearing Station, Mendinghem (August–November 1917).",
+              "howHelps": "These CCS surgical registers record each cranial operation performed using electromagnets and local anaesthetic and track how many patients survived recovery and transfer, proving the exact fall in mortality."
+            },
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent... By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”<br><br><strong>Question I would ask:</strong><br>By what exact percentage did mortality rates for penetrating brain wounds fall among patients operated on by Cushing’s team at CCS No. 46 in 1917?<br><br><strong>Type of source I could use:</strong><br>Surgical operation registers and post-operative mortality statistics from No. 46 Casualty Clearing Station, Mendinghem (August–November 1917).<br><br><strong>How this might help answer my question:</strong><br>These CCS surgical registers record each cranial operation performed using electromagnets and local anaesthetic and track how many patients survived recovery and transfer, proving the exact fall in mortality.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source C: He used an electromagnet and local anaesthetic.<br>Question: Was brain surgery hard to do?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent... By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”<br><strong>Question:</strong> By what exact percentage did mortality rates for penetrating brain wounds fall among patients operated on by Cushing’s team at CCS No. 46 in 1917?<br><strong>Type of source:</strong> A medical encyclopaedia.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent... By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”<br><br><strong>Question I would ask:</strong><br>By what exact percentage did mortality rates for penetrating brain wounds fall among patients operated on by Cushing’s team at CCS No. 46 in 1917?<br><br><strong>Type of source I could use:</strong><br>Surgical operation registers and post-operative mortality statistics from No. 46 Casualty Clearing Station, Mendinghem (August–November 1917).<br><br><strong>How this might help answer my question:</strong><br>These CCS surgical registers record each cranial operation performed using electromagnets and local anaesthetic and track how many patients survived recovery and transfer, proving the exact fall in mortality.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source C → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Harvey Cushing’s 1918 clinical paper in the British Journal of Surgery analysing 219 consecutive brain-wound operations."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l26_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the War Diary of Major Harvey Cushing • CCS No. 46, Mendinghem (August 1917)",
+                "content": "“At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain tissue. By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”",
+                "citation": "Major Harvey Cushing, From a Surgeon’s Journal: 1915–1918 (CCS No. 46, Mendinghem, August 1917).",
+                "provenance": "Major Harvey Cushing, From a Surgeon’s Journal: 1915–1918 (CCS No. 46, Mendinghem, August 1917).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sD.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Major Harvey Cushing’s Passchendaele journal describes replacing rough surgical probing with electromagnets and local anaesthetic at CCS No. 46. Class Discussion: Why was local anaesthetic safer than general anaesthetic like chloroform or ether when operating on a damaged brain?"
+                },
+                "source_context": "Major Harvey Cushing’s Passchendaele journal describes replacing rough surgical probing with electromagnets and local anaesthetic at CCS No. 46. Class Discussion: Why was local anaesthetic safer than general anaesthetic like chloroform or ether when operating on a damaged brain?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "follow_up_4m",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about the work of Queen’s Hospital, Sidcup in facial reconstruction? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Source D: From an Account by Sir Harold Gillies • Queen’s Hospital, Sidcup (1920)",
+            "wordBank": "Harold Gillies • Queen’s Hospital Sidcup • tubed pedicle • skin graft • facial reconstruction • plastic surgery",
+            "followUpParts": {
+              "detail": "“At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”",
+              "question": "How many reconstructive operations did patients at Queen’s Hospital, Sidcup typically undergo, and how successful were tubed pedicle grafts in preventing graft infection and tissue death?",
+              "sourceType": "Patient case files, clinical photographs, and surgical theatre logs from the Gillies Archives at Queen’s Hospital, Sidcup (1917–1921).",
+              "howHelps": "These hospital case files document every stage of a soldier’s multi-operation reconstruction—including Henry Tonks’s surgical diagrams, graft outcomes, and complication rates—showing how effectively Sidcup rebuilt shattered faces."
+            },
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>“At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”<br><br><strong>Question I would ask:</strong><br>How many reconstructive operations did patients at Queen’s Hospital, Sidcup typically undergo, and how successful were tubed pedicle grafts in preventing graft infection and tissue death?<br><br><strong>Type of source I could use:</strong><br>Patient case files, clinical photographs, and surgical theatre logs from the Gillies Archives at Queen’s Hospital, Sidcup (1917–1921).<br><br><strong>How this might help answer my question:</strong><br>These hospital case files document every stage of a soldier’s multi-operation reconstruction—including Henry Tonks’s surgical diagrams, graft outcomes, and complication rates—showing how effectively Sidcup rebuilt shattered faces.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: The source mentions/shows...",
+                "Question I would ask: How effectively / How frequently / What proportion of...?",
+                "What type of source I could use: RAMC medical reports / War Office records / CCS hospital registers from...",
+                "How this might help answer my question: This record would provide direct statistical or eyewitness evidence showing..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Incomplete",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Detail Only)",
+                "text": "<p>Detail in Source D: They developed the tubed pedicle skin graft at Sidcup.<br>Question: Did soldiers feel better after plastic surgery?</p>",
+                "verdict": "AO3 (1/4 marks). Selects a detail from the source, but the question is too general and no specific historical source type or explanation is given."
+              },
+              "tier_2m": {
+                "title": "2/4 Partial (Generic Source)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Detail + Linked Question, Vague Source)",
+                "text": "<p><strong>Detail in Source D:</strong> “At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”<br><strong>Question:</strong> How many reconstructive operations did patients at Queen’s Hospital, Sidcup typically undergo, and how successful were tubed pedicle grafts in preventing graft infection and tissue death?<br><strong>Type of source:</strong> A museum website.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but naming a vague source (like a textbook or diary without specifying whose/which military record) cannot earn marks 3 or 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>“At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”<br><br><strong>Question I would ask:</strong><br>How many reconstructive operations did patients at Queen’s Hospital, Sidcup typically undergo, and how successful were tubed pedicle grafts in preventing graft infection and tissue death?<br><br><strong>Type of source I could use:</strong><br>Patient case files, clinical photographs, and surgical theatre logs from the Gillies Archives at Queen’s Hospital, Sidcup (1917–1921).<br><br><strong>How this might help answer my question:</strong><br>These hospital case files document every stage of a soldier’s multi-operation reconstruction—including Henry Tonks’s surgical diagrams, graft outcomes, and complication rates—showing how effectively Sidcup rebuilt shattered faces.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links logically: specific detail from Source D → focused enquiry question → one named contemporary archival record → clear explanation of how that record answers the question.<br><br><strong>Alternative valid source for Part 3:</strong> Queen’s Hospital, Sidcup annual medical administration reports to the War Office (1917–1920)."
+              }
+            },
+            "sources": [
+              {
+                "id": "med_l26_wb_source_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From an Account by Sir Harold Gillies • Queen’s Hospital, Sidcup (1920)",
+                "content": "“The men who came to us from the front had faces shattered by bullet and shell fragments: noses blown away, jaws pulverised, eyelids burned off by chemical gas. At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”",
+                "citation": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press, 1920).",
+                "provenance": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press, 1920).",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sE.mp3",
+                "studio_voice_label": "Studio Historian",
+                "teacher_notes": {
+                  "source_context": "Sir Harold Gillies describes opening Queen’s Hospital, Sidcup in 1917 and pioneering the tubed pedicle skin graft to rebuild faces shattered by bullets, shrapnel, and gas. Class Discussion: Why did facial reconstruction require surgeons, dentists, and artists working together rather than a single surgeon operating alone?"
+                },
+                "source_context": "Sir Harold Gillies describes opening Queen’s Hospital, Sidcup in 1917 and pioneering the tubed pedicle skin graft to rebuild faces shattered by bullets, shrapnel, and gas. Class Discussion: Why did facial reconstruction require surgeons, dentists, and artists working together rather than a single surgeon operating alone?"
               }
             ]
           }

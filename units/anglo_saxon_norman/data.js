@@ -5512,6 +5512,163 @@ export default {
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against two counter-factors with independent own knowledge and explicit judgement criteria."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the power of the House of Godwin by 1065. [4 marks]",
+            "model": "<p>One feature of Godwin power was immense landed wealth and control of key earldoms. By 1065 Harold held Wessex, Tostig Northumbria, Gyrth East Anglia, and Leofwine the south-east Midlands, generating roughly £7,500 a year—more than King Edward’s own £6,000 estates.</p><p>A second feature was military prestige and royal marriage ties. King Edward was married to Harold’s sister Edith of Wessex, while Harold’s victorious 1063 Welsh campaign against Gruffudd ap Llywelyn proved him England’s foremost military commander.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Godwin power was immense landed wealth and control of key earldoms. By 1065 Harold held Wessex, Tostig Northumbria, Gyrth East Anglia, and Leofwine the south-east Midlands, generating roughly £7,500 a year—more than King Edward’s own £6,000 estates.</p><p>A second feature was military prestige and royal marriage ties. King Edward was married to Harold’s sister Edith of Wessex, while Harold’s victorious 1063 Welsh campaign against Gruffudd ap Llywelyn proved him England’s foremost military commander.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the Battle of Stamford Bridge (25 September 1066). [4 marks]",
+            "model": "<p>One feature of Stamford Bridge was King Harold’s lightning surprise march. Covering 185 miles from London to Yorkshire in just five days, Harold caught Harald Hardrada and Tostig’s Norwegian army divided across the River Derwent without their mail shirts.</p><p>A second feature was the decisive destruction of the Viking invasion at heavy cost to English troops. Hardrada and Tostig were both killed and only 24 of 300 longships sailed home, yet elite English housecarls suffered severe losses days before William landed.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Stamford Bridge was King Harold’s lightning surprise march. Covering 185 miles from London to Yorkshire in just five days, Harold caught Harald Hardrada and Tostig’s Norwegian army divided across the River Derwent without their mail shirts.</p><p>A second feature was the decisive destruction of the Viking invasion at heavy cost to English troops. Hardrada and Tostig were both killed and only 24 of 300 longships sailed home, yet elite English housecarls suffered severe losses days before William landed.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the role of the Witan in Anglo-Saxon England. [4 marks]",
+            "model": "<p>One feature of the Witan was advising the king on major matters of state, war, and law-making. Composed of leading earls, archbishops, and bishops summoned whenever the king chose, the council discussed foreign threats, religious affairs, and rebellions such as the 1065 Northumbrian rising.</p><p>A second feature of the Witan was its constitutional power to elect and legitimise a new monarch when a king died. Because succession was not strictly automatic by birth alone, the Witan chose proven warrior Earl Harold Godwinson on 5–6 January 1066 ahead of young Edgar Aethling.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Witan was advising the king on major matters of state, war, and law-making. Composed of leading earls, archbishops, and bishops summoned whenever the king chose, the council discussed foreign threats, religious affairs, and rebellions such as the 1065 Northumbrian rising.</p><p>A second feature of the Witan was its constitutional power to elect and legitimise a new monarch when a king died. Because succession was not strictly automatic by birth alone, the Witan chose proven warrior Earl Harold Godwinson on 5–6 January 1066 ahead of young Edgar Aethling.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why William of Normandy won the Battle of Hastings on 14 October 1066. [12 marks]",
+            "stimulus": [
+              "Norman tactics and feigned retreats",
+              "Harold’s leadership decisions"
+            ],
+            "model": "<p>First, Duke William’s superior combined-arms army and disciplined afternoon feigned retreats broke a shield wall that frontal charges could not pierce. Unlike Harold’s all-infantry force fighting exclusively on foot, William deployed archers, heavy footmen, and ~2,000 stirruped knights flexibly. After halting morning panic on his Breton wing by lifting his helmet to show his face and cutting down isolated English pursuers, William ordered two deliberate afternoon feigned retreats that lured housecarls and fyrdmen off Senlac ridge onto open ground while high-angled arrows struck defenders around Harold.</p><p>Second, Harold’s strategic exhaustion and hasty command decisions left his army depleted before combat began. Forced to fight Gate Fulford (20 September) and march 185 miles in five days to win Stamford Bridge (25 September), Harold rushed back down from London and provoked battle on 14 October without waiting for northern levies or full southern fyrd reinforcements—leaving gaps filled by undisciplined militias who broke formation down the slope.</p><p>Finally, William’s meticulous pre-battle preparation, pre-cut castles, and papal banner contrasted with catastrophic English command losses late in the day. Landing unopposed at Pevensey while winds finally turned, William rested his well-fed troops behind fortifications and raided Harold’s Wessex estates to force an impulsive march; once Gyrth, Leofwine, and Harold himself fell beneath their banners at dusk, leaderless English survivors fled.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Duke William’s superior combined-arms army and disciplined afternoon feigned retreats broke a shield wall that frontal charges could not pierce. Unlike Harold’s all-infantry force fighting exclusively on foot, William deployed archers, heavy footmen, and ~2,000 stirruped knights flexibly. After halting morning panic on his Breton wing by lifting his helmet to show his face and cutting down isolated English pursuers, William ordered two deliberate afternoon feigned retreats that lured housecarls and fyrdmen off Senlac ridge onto open ground while high-angled arrows struck defenders around Harold.</p><p>Second, Harold’s strategic exhaustion and hasty command decisions left his army depleted before combat began. Forced to fight Gate Fulford (20 September) and march 185 miles in five days to win Stamford Bridge (25 September), Harold rushed back down from London and provoked battle on 14 October without waiting for northern levies or full southern fyrd reinforcements—leaving gaps filled by undisciplined militias who broke formation down the slope.</p><p>Finally, William’s meticulous pre-battle preparation, pre-cut castles, and papal banner contrasted with catastrophic English command losses late in the day. Landing unopposed at Pevensey while winds finally turned, William rested his well-fed troops behind fortifications and raided Harold’s Wessex estates to force an impulsive march; once Gyrth, Leofwine, and Harold himself fell beneath their banners at dusk, leaderless English survivors fled.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+              }
+            }
           }
         ]
       },
@@ -11052,6 +11209,120 @@ export default {
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>Archbishop Lanfranc’s decisive regency leadership was indeed the operational linchpin that dismantled the 1075 Revolt of the Earls so swiftly, yet his orders succeeded so effortlessly only because Anglo-Saxon communities refused to join the conspirators and rebel planning collapsed before Danish ships arrived.</p><p>First, Lanfranc turned intelligence into rapid containment while William remained across the Channel in Normandy. When nervous Earl Waltheof confessed the Exning plot, Lanfranc neither panicked nor recalled the King unnecessarily; instead, he dispatched urgent warnings to royal castellans, sent fatherly letters urging Roger de Breteuil to remember William FitzOsbern’s loyalty, and deployed excommunication to strip Roger of spiritual legitimacy. Directing Bishop Odo and Geoffrey of Coutances against Ralph de Gael in East Anglia, Lanfranc ensured the two rebel earls never united. Consequently, Lanfranc’s calm political and spiritual leadership prevented the conspiracy from escalating and was pivotal in breaking the revolt early.</p><p>Second, however, Lanfranc’s commands worked only because Anglo-Saxon prelates and shire levies actively fought FOR the Crown. Ralph and Roger had gambled that English resentment would rally behind Waltheof. Instead, war-weary Englishmen dreaded baronial disorder and another Harrying: English Bishop Wulfstan of Worcester and Abbot Aethelwig mustered local fyrd troops alongside Sheriff Urse to seal every crossing on the River Severn, trapping Roger inside Herefordshire. Thus, without active Anglo-Saxon military backing on the ground, Lanfranc’s orders alone could not have trapped and defeated the rebels so swiftly.</p><p>Finally, fatal weaknesses inside the conspiracy itself guaranteed defeat. Waltheof’s immediate loss of nerve robbed the plot of northern uprising and secrecy from the start, while Prince Cnut’s 200 Danish warships arrived months too late—only after Countess Emma had surrendered Norwich Castle—leaving the Danes merely to loot York Minster. Overall, while rebel disunity and English loyalty doomed any long-term victory, Lanfranc’s cool command was the main reason the revolt was crushed so cleanly before William even crossed the sea.</p>",
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against two counter-factors with independent own knowledge and explicit judgement criteria."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of motte-and-bailey castles in Norman England. [4 marks]",
+            "model": "<p>One feature of motte-and-bailey castles was their twin-part defensive layout built for speed. Conscripted English labourers heaped up a steep earthen mound (motte) topped by a wooden watchtower keep, overlooking an enclosed outer bailey protected by a timber palisade and deep ditch.</p><p>A second feature was their offensive role housing mounted garrisons inside key towns. Unlike communal Anglo-Saxon burhs, castles demolished urban houses in centres such as York, Lincoln, and Warwick so small troops of Norman knights could sally out rapidly to crush unrest.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of motte-and-bailey castles was their twin-part defensive layout built for speed. Conscripted English labourers heaped up a steep earthen mound (motte) topped by a wooden watchtower keep, overlooking an enclosed outer bailey protected by a timber palisade and deep ditch.</p><p>A second feature was their offensive role housing mounted garrisons inside key towns. Unlike communal Anglo-Saxon burhs, castles demolished urban houses in centres such as York, Lincoln, and Warwick so small troops of Norman knights could sally out rapidly to crush unrest.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Hereward the Wake’s rebellion at Ely (1070–71). [4 marks]",
+            "model": "<p>One feature of the Ely rebellion was guerrilla warfare from a marsh-surrounded Fenland island. Dispossessed Lincolnshire thegn Hereward sacked Peterborough Abbey alongside Danish allies to keep treasure from incoming Norman Abbot Turold, then defended waterlogged Ely with Earl Morcar.</p><p>A second feature was its collapse once Danish ships left and William bridged the marshes. After Sweyn Estrithsson sailed home with plundered silver, local monks showed William’s engineers a secret causeway across the Fens, forcing Morcar’s capture while Hereward escaped.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Ely rebellion was guerrilla warfare from a marsh-surrounded Fenland island. Dispossessed Lincolnshire thegn Hereward sacked Peterborough Abbey alongside Danish allies to keep treasure from incoming Norman Abbot Turold, then defended waterlogged Ely with Earl Morcar.</p><p>A second feature was its collapse once Danish ships left and William bridged the marshes. After Sweyn Estrithsson sailed home with plundered silver, local monks showed William’s engineers a secret causeway across the Fens, forcing Morcar’s capture while Hereward escaped.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the Marcher earldoms created by William I. [4 marks]",
+            "model": "<p>One feature of the Marcher earldoms—Chester, Shrewsbury, and Hereford—was their compact border location granted to trusted companions Hugh d’Avranches, Roger de Montgomery, and William FitzOsbern to block Welsh raids and anchor western shires.</p><p>A second feature was their exceptional military and tax autonomy. Marcher earls controlled their own sheriffs and shire courts, paid zero royal geld tax so revenues funded defence, and could build castles without seeking prior royal permission.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Marcher earldoms—Chester, Shrewsbury, and Hereford—was their compact border location granted to trusted companions Hugh d’Avranches, Roger de Montgomery, and William FitzOsbern to block Welsh raids and anchor western shires.</p><p>A second feature was their exceptional military and tax autonomy. Marcher earls controlled their own sheriffs and shire courts, paid zero royal geld tax so revenues funded defence, and could build castles without seeking prior royal permission.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
               }
             }
           }
@@ -16598,6 +16869,163 @@ export default {
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>Active support from the English population, navy, and fyrd was crucial in giving William Rufus the manpower to outweigh six of his ten mightiest barons in 1088, yet it worked decisively only because Rufus’s pinpoint generalship—backed by Lanfranc and royal cash—exploited Duke Robert Curthose’s fatal failure to cross the Channel.</p><p>First, English military and naval backing rescued Rufus from severe feudal isolation. Because cross-Channel magnates like Odo of Bayeux, Robert of Mortain, and Geoffrey of Coutances rebelled to reunite their estates under pliable Robert, Rufus could not rely solely on feudal knight quotas. Issuing a shrewd appeal branding shirkers nithing and promising fair laws, lower geld taxes, and relaxed Forest rules, Rufus mobilised loyal English sailors who intercepted Norman ships in the Channel and tens of thousands of fyrd infantry who besieged Pevensey and Rochester while Bishop Wulfstan defended Worcester. Therefore, English popular and military backing gave Rufus the essential manpower and naval blockade needed to survive baronial isolation and defeat the 1088 rebellion.</p><p>Second, however, Rufus’s own energetic leadership, Winchester’s treasury, and Archbishop Lanfranc’s moral authority directed that manpower with clinical precision. Securing Lanfranc’s anointing and nearly unanimous episcopal loyalty (save Durham), Rufus used his father’s Domesday cash reserves to hire troops, cleverly detached Shrewsbury’s mighty Marcher Earl Roger de Montgomery through private diplomacy, and ignored western sideshows to strike straight at Odo and Mortain’s coastal strongholds at Pevensey and disease-ridden Rochester Castle. As a result, English troops proved decisive only because Rufus’s own leadership, wealth, and episcopal support divided the rebels and focused force on their key coastal strongholds.</p><p>Finally, Duke Robert Curthose’s lethargy in Normandy turned rebel hopes into a fiasco: squandering borrowed cash and failing to sail in person left Odo starved of relief at Pevensey and Rochester. Overall, while Robert’s absence doomed any rebel triumph, it was Rufus’s shrewd alliance with Lanfranc’s Church and the English fyrd that enabled the Crown to crush England’s richest barons inside one summer.</p>",
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against two counter-factors with independent own knowledge and explicit judgement criteria."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of feudal knight service in Norman England. [4 marks]",
+            "model": "<p>One feature of knight service was the fixed military quota owed conditionally by tenants-in-chief. In return for holding fiefs from the King, ~190 barons and senior churchmen had to equip and supply roughly 5,000 mounted, mail-clad knights upon royal summons.</p><p>A second feature was forty days’ unpaid annual duty and castle-guard. Knights owed up to forty days’ military service a year—including garrisoning royal castles—funded either by living inside a baron’s household or holding sub-infeudated manors worked by peasant villeins.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of knight service was the fixed military quota owed conditionally by tenants-in-chief. In return for holding fiefs from the King, ~190 barons and senior churchmen had to equip and supply roughly 5,000 mounted, mail-clad knights upon royal summons.</p><p>A second feature was forty days’ unpaid annual duty and castle-guard. Knights owed up to forty days’ military service a year—including garrisoning royal castles—funded either by living inside a baron’s household or holding sub-infeudated manors worked by peasant villeins.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the career of Bishop Odo of Bayeux in Norman England. [4 marks]",
+            "model": "<p>One feature of Odo’s career was immense wealth, patronage, and co-regency power. Appointed Earl of Kent after financing 100 invasion ships, William’s half-brother became England’s richest landholder after the King across 22 shires, commissioning the Bayeux Tapestry while provoking anger through ruthless land grabs.</p><p>A second feature was his dramatic fall in 1082 and final exile in 1088. Imprisoned by William for five years as secular Earl of Kent for recruiting knights toward Rome, Odo led the failed 1088 rebellion against William Rufus and was banished from England forever.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Odo’s career was immense wealth, patronage, and co-regency power. Appointed Earl of Kent after financing 100 invasion ships, William’s half-brother became England’s richest landholder after the King across 22 shires, commissioning the Bayeux Tapestry while provoking anger through ruthless land grabs.</p><p>A second feature was his dramatic fall in 1082 and final exile in 1088. Imprisoned by William for five years as secular Earl of Kent for recruiting knights toward Rome, Odo led the failed 1088 rebellion against William Rufus and was banished from England forever.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Norman aristocratic culture and language after 1066. [4 marks]",
+            "model": "<p>One feature of Norman aristocratic culture was chivalric display combined with pious penance. Knights prized heavy warhorses, mail hauberks, deer hunting, and primogeniture inheritance making eldest sons sole heirs, while founding Romanesque abbeys and cathedrals to atone for bloodshed.</p><p>A second feature was a sharp linguistic divide separating rulers from subjects. Anglo-Norman French became the spoken language of court, castles, and law while Latin replaced Old English in royal writs after 1070, leaving English as the everyday tongue of peasant villagers.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Norman aristocratic culture was chivalric display combined with pious penance. Knights prized heavy warhorses, mail hauberks, deer hunting, and primogeniture inheritance making eldest sons sole heirs, while founding Romanesque abbeys and cathedrals to atone for bloodshed.</p><p>A second feature was a sharp linguistic divide separating rulers from subjects. Anglo-Norman French became the spoken language of court, castles, and law while Latin replaced Old English in royal writs after 1070, leaving English as the everyday tongue of peasant villagers.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why relations between King William I and his eldest son Robert Curthose broke down between 1077 and 1080. [12 marks]",
+            "stimulus": [
+              "William’s refusal to share power in Normandy",
+              "the quarrel at L’Aigle and Siege of Gerberoy"
+            ],
+            "model": "<p>First, William stubbornly refused to delegate real land, cash, or ducal authority even though Normandy barons had already recognised Robert Curthose as heir before 1066. Determined never to surrender power before death, William mocked his stocky eldest son as ‘Curthose’ (‘short-boots’) and kept him financially dependent on handouts, leaving Robert humiliated before his own young aristocratic companions.</p><p>Second, sibling rivalry with younger brothers William Rufus and Henry exploded into open rebellion after the 1077 prank at L’Aigle. When Rufus and Henry tipped dirty chamber-pot water onto Robert and his friends from an upper gallery and William failed to punish his dutiful younger sons severely, furious Robert tried to seize Rouen Castle and fled into exile across Flanders and France.</p><p>Finally, foreign meddling by King Philip I of France and secret maternal funding from Queen Matilda escalated family anger into humiliating battlefield combat. Installed by Philip in the border fortress of Gerberoy to raid Normandy—while Matilda secretly sent silver behind William’s back—Robert unhorsed and wounded his own father in January 1079 before nobles and Matilda brokered an uneasy 1080 truce.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, William stubbornly refused to delegate real land, cash, or ducal authority even though Normandy barons had already recognised Robert Curthose as heir before 1066. Determined never to surrender power before death, William mocked his stocky eldest son as ‘Curthose’ (‘short-boots’) and kept him financially dependent on handouts, leaving Robert humiliated before his own young aristocratic companions.</p><p>Second, sibling rivalry with younger brothers William Rufus and Henry exploded into open rebellion after the 1077 prank at L’Aigle. When Rufus and Henry tipped dirty chamber-pot water onto Robert and his friends from an upper gallery and William failed to punish his dutiful younger sons severely, furious Robert tried to seize Rouen Castle and fled into exile across Flanders and France.</p><p>Finally, foreign meddling by King Philip I of France and secret maternal funding from Queen Matilda escalated family anger into humiliating battlefield combat. Installed by Philip in the border fortress of Gerberoy to raid Normandy—while Matilda secretly sent silver behind William’s back—Robert unhorsed and wounded his own father in January 1079 before nobles and Matilda brokered an uneasy 1080 truce.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
               }
             }
           }

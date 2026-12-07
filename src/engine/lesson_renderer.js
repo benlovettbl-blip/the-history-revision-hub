@@ -8733,44 +8733,25 @@ export function renderLesson(lesson) {
         // 1. EDEXCEL MEDICINE
         if (unitId === 'edexcel_medicine') {
           // Key Topic 5: Western Front (4-page spreads, 28-page saddle stitch booklet)
+          // Every lesson (KT5.1–5.6): p.startPg=Notes, p.startPg+1=Q2(a), p.startPg+2=Q2(a) cont. + Q1(a)-(c), p.endPg=2×Q2(b)
           if (ktNum === 5) {
             const startPg = 4 + (lNum - 1) * 4;
             const endPg = startPg + 3;
 
             if (type.includes('features') || text.includes('describe one feature')) {
-              return { inWorkbook: true, label: `In Printed Workbook • Page ${endPg}` };
+              return { inWorkbook: true, label: `In Printed Workbook • Page ${startPg + 2}` };
             }
-            if (lNum % 2 === 1) {
-              if (type.includes('utility') || text.includes('how useful is source')) {
-                return {
-                  inWorkbook: true,
-                  label: `In Printed Workbook • Pages ${startPg}–${endPg}`,
-                };
-              }
-              if (type.includes('follow_up') || text.includes('follow up source')) {
-                const nextPractice =
-                  lNum === 5 ? 'Lesson 4 (KT5.4)' : `Lesson ${lNum + 1} (KT5.${lNum + 1})`;
-                return {
-                  inWorkbook: false,
-                  label: 'Digital Extension • Not in Printed Workbook',
-                  note: `This follow-up enquiry is provided as an optional digital extension. In the printed workbook, Question 2(b) is practiced in ${nextPractice}.`,
-                };
-              }
-            } else {
-              if (type.includes('follow_up') || text.includes('follow up source')) {
-                return {
-                  inWorkbook: true,
-                  label: `In Printed Workbook • Pages ${startPg}–${endPg}`,
-                };
-              }
-              if (type.includes('utility') || text.includes('how useful is source')) {
-                const prevPractice = `Lesson ${lNum - 1} (KT5.${lNum - 1})`;
-                return {
-                  inWorkbook: false,
-                  label: 'Digital Extension • Not in Printed Workbook',
-                  note: `This source utility enquiry is provided as an optional digital extension. In the printed workbook, Question 2(a) is practiced in ${prevPractice}.`,
-                };
-              }
+            if (type.includes('utility') || text.includes('how useful are sources') || text.includes('how useful is source')) {
+              return {
+                inWorkbook: true,
+                label: `In Printed Workbook • Pages ${startPg + 1}–${startPg + 2}`,
+              };
+            }
+            if (type.includes('follow_up') || type.includes('followup') || text.includes('follow up source')) {
+              return {
+                inWorkbook: true,
+                label: `In Printed Workbook • Page ${endPg}`,
+              };
             }
             return { inWorkbook: true, label: `In Printed Workbook • Pages ${startPg}–${endPg}` };
           }
@@ -9681,22 +9662,33 @@ export function renderLesson(lesson) {
         const hasSpag =
           ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
+        const isSplitThreePartFeatures =
+          /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
+          /\(b\)\s*describe\s+one\s+feature/i.test(qRaw) &&
+          /\(c\)\s*describe\s+one\s+feature/i.test(qRaw);
         const isSplitTwoPartFeatures =
+          !isSplitThreePartFeatures &&
           /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
           /\(b\)\s*describe\s+one\s+feature/i.test(qRaw);
         const marksDisplay = hasSpag
           ? '16+4m'
-          : isSplitTwoPartFeatures
-            ? '2+2m'
-            : `${cleanMarks}m`;
+          : isSplitThreePartFeatures
+            ? '2+2+2m'
+            : isSplitTwoPartFeatures
+              ? '2+2m'
+              : `${cleanMarks}m`;
         const projectorMarksLabel = hasSpag
           ? '16 Marks + 4 SPaG'
-          : isSplitTwoPartFeatures
-            ? '2 + 2 Marks (4m Total)'
-            : `${cleanMarks} Marks`;
+          : isSplitThreePartFeatures
+            ? '2 + 2 + 2 Marks (6m Total)'
+            : isSplitTwoPartFeatures
+              ? '2 + 2 Marks (4m Total)'
+              : `${cleanMarks} Marks`;
 
         let qCode = String(q.qCode || '').trim();
-        if (isSplitTwoPartFeatures && (!qCode || qCode === '1')) {
+        if (isSplitThreePartFeatures && (!qCode || qCode === '1')) {
+          qCode = '1(a)–(c)';
+        } else if (isSplitTwoPartFeatures && (!qCode || qCode === '1')) {
           qCode = '1(a) & 1(b)';
         } else if (/^3([a-d])$/i.test(qCode)) {
           qCode = `3(${qCode[1].toLowerCase()})`;

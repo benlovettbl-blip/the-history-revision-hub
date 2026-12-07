@@ -5233,6 +5233,166 @@ export default {
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which recruitment of medieval armies (c1250–1320) changed by 1415. [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which Edward I’s tactics at Falkirk (1298) were similar to Henry V’s tactics at Agincourt (1415). [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which fighting a pitched battle in c1250 was different from fighting at Agincourt in 1415. [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]",
+            "stimulus": [
+              "Welsh and English longbowmen",
+              "commander leadership and terrain"
+            ],
+            "model": "",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
+              }
+            }
           }
         ]
       },
@@ -10129,7 +10289,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (Early Modern Booklet)",
-            "question": "3. Explain one way in which army recruitment and enlistment during the French Wars (1793–1815) was similar to recruitment in early modern England (c1500–c1700). [4 marks]",
+            "question": "3. Explain one way in which cavalry were used differently at Naseby (1645) compared with Waterloo (1815) or earlier medieval battles like Agincourt (1415). [4 marks]",
             "prompt": "Identify ONE clear difference and support it with specific historical evidence from BOTH periods.",
             "examiner_tip": "Never list multiple vague points: 1 valid difference + specific factual detail from Period 1 + specific factual detail from Period 2 = full 4/4 marks.",
             "model": "<p>At Agincourt in 1415, English knights dismounted to fight on foot beside archers, whereas at Naseby in 1645 cavalry made up almost half of both armies and Oliver Cromwell’s mounted Ironsides swung the battle by charging straight into exposed infantry flanks.</p>",
@@ -10247,6 +10407,166 @@ export default {
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>Oliver Cromwell’s disciplined cavalry leadership was the single decisive factor at Naseby, because his tight control turned what began as an evenly matched fight into a total Royalist collapse.</p><p>First, <strong>Oliver Cromwell’s cavalry discipline</strong> shone at the battle’s tipping point. While Royalist infantry veterans were actively pushing Fairfax’s centre backwards, Cromwell defeated Sir Marmaduke Langdale’s northern horse and—unlike reckless peers—halted half his Ironsides swiftly, wheeling them left into the unprotected flanks of Charles’s infantry.</p><p>Second, <strong>Prince Rupert’s errors</strong> created the fatal opening. After scattering Ireton’s wing, Rupert lost grip as his riders galloped miles away to loot Parliament’s baggage train for over an hour, leaving Charles’s outnumbered footmen completely shielded by nobody.</p><p>Finally, from own knowledge, team factors reinforced Cromwell: <strong>sheer New Model superiority (14,000 vs 9,000)</strong>, Colonel Okey’s hedge dragoons enfilading Rupert’s start, and <strong>Sir Thomas Fairfax’s courageous rallying</strong> of second-line infantry kept the centre unbroken until Ironsides struck.</p><p>Overall, numerical strength and Fairfax’s steadiness held the line, yet Cromwell’s unmatched ability to regroup cavalry mid-battle directly delivered victory at Naseby.</p>",
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which recruiting and training the New Model Army (1645) differed from medieval armies (c1250–1500). [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which civilians suffered similarly during Medieval (c1250–1500) and Civil War campaigns (1642–51). [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which infantry combat in 1645 differed from infantry combat by 1700. [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645). [12 marks]",
+            "stimulus": [
+              "Oliver Cromwell and disciplined Ironsides",
+              "Prince Rupert’s cavalry indiscipline"
+            ],
+            "model": "",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
               }
             }
           }
@@ -15261,6 +15581,166 @@ export default {
                 "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained evaluative thesis from opening line to conclusion, weighing three factors with independent own knowledge and precise Tier-3 terminology."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which reporting of British wars changed between Waterloo (1815) and the Crimean War (1854–56). [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which officer recruitment before 1871 differed from Cardwell’s post-1871 British army. [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which infantry weapons by 1871 differed from those used by Wellington’s soldiers in 1815. [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]",
+            "stimulus": [
+              "purchase of officer commissions",
+              "Crimean war reporting by W.H. Russell"
+            ],
+            "model": "",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
+              }
+            }
           }
         ]
       },
@@ -20226,6 +20706,166 @@ export default {
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option 12 evidence with independent own knowledge beyond the stimulus bullets."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 1)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which fighting at Waterloo (1815) or Balaclava (1854) differed from fighting on the Somme (1916). [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Drill 2)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which attitudes toward Conscientious Objectors changed between 1916 and 1939–45. [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q3 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain one way in which the recruitment and role of British armies in 1916 was different from in the Iraq War (2003). [4 marks]",
+            "model": "<p>undefined</p>",
+            "scaffolding": {
+              "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One clear way in which these periods were similar/different was...",
+                "In the first period, specifically...",
+                "Similarly / By contrast, in the second period..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 General Comparison",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Identifies a valid point of similarity or difference between the two periods, but supports only one period with specific historical evidence.</p>",
+                "verdict": "AO1/AO2 (2/4 marks). Must back up BOTH named periods with concrete historical details for Level 2."
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Direct Comparison Across Both Periods)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>undefined</p>",
+                "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4 (Mini-Mock)",
+            "type": "12-mark-explain-why",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why British society was impacted so profoundly by warfare between 1914 and 1945. [12 marks]",
+            "stimulus": [
+              "recruitment of women",
+              "rationing and enemy air raids"
+            ],
+            "model": "",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a major reason why... was... Specifically, ... This mattered because...",
+                "Second, ... also drove this change because... For example, ... Consequently, ...",
+                "Finally, beyond the stimulus points, a third crucial factor was... Ultimately, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Descriptive / Limited Analysis)",
+                "text": "<p>Describes both stimulus points accurately with some dates and names, but drifts into narrative without explaining how each factor caused the outcome or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 maximum without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Factors + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
+              }
+            }
           }
         ]
       },
@@ -21323,15 +21963,15 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 6 (London & WWII 28p Booklet)",
-            "question": "1. Describe two features of pre-war precautions and preparations in London in 1939–40. [4 marks]",
+            "workbook_badge": "In Printed Workbook • Page 6",
+            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of evacuation from London under Operation Pied Piper (1939). [2 marks] (b) Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks] (c) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]",
             "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>(a) Evacuation (Operation Pied Piper):</strong> From 1 September 1939, the government safely evacuated over 600,000 London children, expectant mothers, and teachers by rail to rural towns carrying name tags and gas-mask boxes.</p><p><strong>(b) Anderson Shelters and Gas Masks:</strong> Authorities handed out 38 million civilian gas masks and free corrugated steel Anderson shelters to lower-income garden households, alongside coastal radar and strict Blackout curtains.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.</p><p><strong>1(b) [2/2]:</strong> One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats.</p><p><strong>1(c) [2/2]:</strong> One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -21358,29 +21998,44 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Undeveloped Features",
-                "score": "2 / 4 Marks",
-                "level": "Basic Identification Only",
-                "text": "<p>Feature 1: Evacuation (Operation Pied Piper) helped Londoners stay safe. Feature 2: Anderson Shelters and Gas Masks was also important during the Second World War.</p>",
-                "verdict": "2/4 marks — Identifies two valid features, missing specific supporting historical detail on each (dates, venues, mechanisms)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Evacuation (Operation Pied Piper) without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Anderson Shelters & ARP Preparations without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Window Blackout & Thames Port Target Risks without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part without supporting factual detail."
               },
-              "tier_4m": {
-                "title": "4/4 Precise Features ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (2 × Features + Specific Supporting Fact)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Evacuation (Operation Pied Piper):</strong> From 1 September 1939, the government safely evacuated over 600,000 London children, expectant mothers, and teachers by rail to rural towns carrying name tags and gas-mask boxes.</p><p><strong>(b) Anderson Shelters and Gas Masks:</strong> Authorities handed out 38 million civilian gas masks and free corrugated steel Anderson shelters to lower-income garden households, alongside coastal radar and strict Blackout curtains.</p>",
-                "verdict": "4/4 marks — Two distinct Historic Environment features anchored with exact London WWII facts."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.</p><p><strong>1(b) [2/2]:</strong> One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats.</p><p><strong>1(c) [2/2]:</strong> One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
               }
-            }
+            },
+            "qCode": "1(a)–(c)",
+            "features": [
+              {
+                "name": "Evacuation (Operation Pied Piper)",
+                "answer": "One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter."
+              },
+              {
+                "name": "Anderson Shelters & ARP Preparations",
+                "answer": "One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats."
+              },
+              {
+                "name": "Window Blackout & Thames Port Target Risks",
+                "answer": "One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields."
+              }
+            ]
           },
           {
             "tariff": "8 marks",
             "type": "source_utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 5–6",
             "question": "2(a). Study Sources B and C. How useful are Sources B and C for an enquiry into the effectiveness of preparations to safeguard Londoners in 1939–40? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -21468,7 +22123,7 @@ export default {
             "type": "followup_4m",
             "marks": 4,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Page 7",
             "question": "2(b). Study Source C. How could you follow up Source C to find out more about shelter difficulties facing East End Londoners before the Blitz? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“three hundred Anderson shelters in South Poplar have filled knee-deep with water”",
@@ -21523,7 +22178,78 @@ export default {
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, named archival record, and exact explanation of evidence gained."
               }
             },
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records."
+            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records.",
+            "qCode": "2(b)(i)"
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about pre-Blitz structural flaws in East London surface and private shelters? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive)",
+            "followUpParts": [
+              "“ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.”",
+              "Which East End building contractors supplied faulty lime mortar, and how rapidly did London boroughs reinforce or condemn surface shelters before autumn 1940?",
+              "Local council records (Metropolitan Borough of Stepney Civil Defence Committee Minutes & London County Council Engineer Inspection Ledgers, Aug–Oct 1940).",
+              "Council minutes and engineer ledgers give exact condemnation counts, street repair timetables, and landlord access rulings across neighbouring Stepney and Bethnal Green."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.”<br><br><strong>Question I would ask:</strong><br>Which East End building contractors supplied faulty lime mortar, and how rapidly did London boroughs reinforce or condemn surface shelters before autumn 1940?<br><br><strong>Type of source I could use:</strong><br>Local council records (Metropolitan Borough of Stepney Civil Defence Committee Minutes & London County Council Engineer Inspection Ledgers, Aug–Oct 1940).<br><br><strong>How this might help answer my question:</strong><br>Council minutes and engineer ledgers give exact condemnation counts, street repair timetables, and landlord access rulings across neighbouring Stepney and Bethnal Green.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.”<br><strong>Question:</strong> Which East End building contractors supplied faulty lime mortar, and how rapidly did London boroughs reinforce or condemn surface shelters before autumn 1940?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.”<br><br><strong>Question I would ask:</strong><br>Which East End building contractors supplied faulty lime mortar, and how rapidly did London boroughs reinforce or condemn surface shelters before autumn 1940?<br><br><strong>Type of source I could use:</strong><br>Local council records (Metropolitan Borough of Stepney Civil Defence Committee Minutes & London County Council Engineer Inspection Ledgers, Aug–Oct 1940).<br><br><strong>How this might help answer my question:</strong><br>Council minutes and engineer ledgers give exact condemnation counts, street repair timetables, and landlord access rulings across neighbouring Stepney and Bethnal Green.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "wbs_lesson_17_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940)",
+                "content": "Of four hundred surface brick shelters erected on Stepney housing estates using unreinforced lime mortar watered with salty gravel, ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.",
+                "citation": "Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940)",
+                "provenance": "Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -22644,15 +23370,15 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 10 (London & WWII 28p Booklet)",
-            "question": "1. Describe two features of German aerial attacks on London between 1940 and 1945. [4 marks]",
+            "workbook_badge": "In Printed Workbook • Page 10",
+            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of the Black Saturday air raid on 7 September 1940. [2 marks] (b) Describe one feature of the problems Londoners faced tackling magnesium incendiary bombs. [2 marks] (c) Describe one feature of the V2 rocket attack on Woolworths in Deptford (25 November 1944). [2 marks]",
             "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>(a) Black Saturday & East End Dock Raids (7 Sept 1940):</strong> Starting on 7 September 1940, Luftwaffe fleets targeted East End ports, timber yards, and gasworks with High Explosive bombs and magnesium incendiaries—killing ~436 on day one and starting 57 consecutive nights of attacks.</p><p><strong>(b) V1 and V2 Vengeance Weapons (1944–45):</strong> In 1944–45, Germany switched to unmanned 400-mph V1 Doodlebug flying bombs and silent supersonic V2 rockets—exemplified by the 25 November 1944 Deptford Woolworths V2 strike killing 168 shoppers without siren warning.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.</p><p><strong>1(b) [2/2]:</strong> One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.</p><p><strong>1(c) [2/2]:</strong> One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -22679,29 +23405,44 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Undeveloped Features",
-                "score": "2 / 4 Marks",
-                "level": "Basic Identification Only",
-                "text": "<p>Feature 1: Black Saturday & East End Dock Raids (7 Sept 1940) helped Londoners stay safe. Feature 2: V1 and V2 Vengeance Weapons (1944–45) was also important during the Second World War.</p>",
-                "verdict": "2/4 marks — Identifies two valid features, missing specific supporting historical detail on each (dates, venues, mechanisms)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Black Saturday (7 September 1940) without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Problems Dealing With Incendiaries without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies V1 \"Doodlebug\" & Supersonic V2 Rockets (Deptford 1944) without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part without supporting factual detail."
               },
-              "tier_4m": {
-                "title": "4/4 Precise Features ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (2 × Features + Specific Supporting Fact)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Black Saturday & East End Dock Raids (7 Sept 1940):</strong> Starting on 7 September 1940, Luftwaffe fleets targeted East End ports, timber yards, and gasworks with High Explosive bombs and magnesium incendiaries—killing ~436 on day one and starting 57 consecutive nights of attacks.</p><p><strong>(b) V1 and V2 Vengeance Weapons (1944–45):</strong> In 1944–45, Germany switched to unmanned 400-mph V1 Doodlebug flying bombs and silent supersonic V2 rockets—exemplified by the 25 November 1944 Deptford Woolworths V2 strike killing 168 shoppers without siren warning.</p>",
-                "verdict": "4/4 marks — Two distinct Historic Environment features anchored with exact London WWII facts."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.</p><p><strong>1(b) [2/2]:</strong> One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.</p><p><strong>1(c) [2/2]:</strong> One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
               }
-            }
+            },
+            "qCode": "1(a)–(c)",
+            "features": [
+              {
+                "name": "Black Saturday (7 September 1940)",
+                "answer": "One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing."
+              },
+              {
+                "name": "Problems Dealing With Incendiaries",
+                "answer": "One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps."
+              },
+              {
+                "name": "V1 \"Doodlebug\" & Supersonic V2 Rockets (Deptford 1944)",
+                "answer": "One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more."
+              }
+            ]
           },
           {
             "tariff": "8 marks",
             "type": "source_utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 9–10",
             "question": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into the scale of devastation and public reaction to London bomb attacks between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -22792,7 +23533,7 @@ export default {
             "type": "followup_4m",
             "marks": 4,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Page 11",
             "question": "2(b). Study Source A. How could you follow up Source A to find out more about the extent of housing and dockland bomb damage across specific London streets in 1940–45? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "vertical RAF survey frame showing flattened brick terrace rows around a crater",
@@ -22847,7 +23588,78 @@ export default {
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, named archival record, and exact explanation of evidence gained."
               }
             },
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source A, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records."
+            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source A, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records.",
+            "qCode": "2(b)(i)"
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how London fire services coped with failing water supplies during the 1940 Blitz? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\")",
+            "followUpParts": [
+              "“When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.”",
+              "How severely did broken street mains handicap the London Fire Brigade across Stepney and the City between September and December 1940, and when were emergency static water tanks built?",
+              "London Fire Brigade & Auxiliary Fire Service Occurrence Books and War Cabinet Home Defence Water Supply Reports (London Metropolitan Archives / TNA HO 187).",
+              "Fire brigade occurrence books map exact water-pressure failures, river fireboat deployments, and the emergency basement static-water tank construction launched after 29 December 1940."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.”<br><br><strong>Question I would ask:</strong><br>How severely did broken street mains handicap the London Fire Brigade across Stepney and the City between September and December 1940, and when were emergency static water tanks built?<br><br><strong>Type of source I could use:</strong><br>London Fire Brigade & Auxiliary Fire Service Occurrence Books and War Cabinet Home Defence Water Supply Reports (London Metropolitan Archives / TNA HO 187).<br><br><strong>How this might help answer my question:</strong><br>Fire brigade occurrence books map exact water-pressure failures, river fireboat deployments, and the emergency basement static-water tank construction launched after 29 December 1940.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.”<br><strong>Question:</strong> How severely did broken street mains handicap the London Fire Brigade across Stepney and the City between September and December 1940, and when were emergency static water tanks built?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.”<br><br><strong>Question I would ask:</strong><br>How severely did broken street mains handicap the London Fire Brigade across Stepney and the City between September and December 1940, and when were emergency static water tanks built?<br><br><strong>Type of source I could use:</strong><br>London Fire Brigade & Auxiliary Fire Service Occurrence Books and War Cabinet Home Defence Water Supply Reports (London Metropolitan Archives / TNA HO 187).<br><br><strong>How this might help answer my question:</strong><br>Fire brigade occurrence books map exact water-pressure failures, river fireboat deployments, and the emergency basement static-water tank construction launched after 29 December 1940.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "wbs_lesson_18_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940)",
+                "content": "Pumping beside Canada Wharf until dawn, our brass nozzles blistered inside boiling air while acres of Baltic deal timber stacks burned forty feet high. When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.",
+                "citation": "Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940)",
+                "provenance": "Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -23976,15 +24788,15 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 14 (London & WWII 28p Booklet)",
-            "question": "1. Describe two features of air-raid shelter precautions in London during the Blitz (1940–43). [4 marks]",
+            "workbook_badge": "In Printed Workbook • Page 14",
+            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how Tube stations were adapted as air-raid shelters during the Blitz. [2 marks] (b) Describe one feature of Stepney’s Tilbury Arches (\"Mickey’s Shelter\"). [2 marks] (c) Describe one feature of the Bethnal Green Underground shelter disaster (3 March 1943). [2 marks]",
             "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>(a) London Underground Stations & Ticketing:</strong> From September 1940, thousands camped in deep Underground stations such as Aldwych, pressing officials to install three-tier bunks, medical aid posts, chemical toilets, WVS canteens, and numbered platform tickets.</p><p><strong>(b) Community Self-Help at ‘Mickey’s Shelter’:</strong> At Stepney’s Fruit and Wool Exchange basement holding up to 5,000, Mickey and Doris Davis collected donations to organise volunteer doctors, first-aid stations, bunks, and a canteen—inspiring Lord Horder’s reforms.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.</p><p><strong>1(b) [2/2]:</strong> One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.</p><p><strong>1(c) [2/2]:</strong> One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -24011,29 +24823,44 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Undeveloped Features",
-                "score": "2 / 4 Marks",
-                "level": "Basic Identification Only",
-                "text": "<p>Feature 1: London Underground Stations & Ticketing helped Londoners stay safe. Feature 2: Community Self-Help at ‘Mickey’s Shelter’ was also important during the Second World War.</p>",
-                "verdict": "2/4 marks — Identifies two valid features, missing specific supporting historical detail on each (dates, venues, mechanisms)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Use of Tube Stations & Stepney Campaigns without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Tilbury Arches (\"Mickey’s Shelter\") without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies South Hallsville (1940) & Bethnal Green (1943) without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part without supporting factual detail."
               },
-              "tier_4m": {
-                "title": "4/4 Precise Features ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (2 × Features + Specific Supporting Fact)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) London Underground Stations & Ticketing:</strong> From September 1940, thousands camped in deep Underground stations such as Aldwych, pressing officials to install three-tier bunks, medical aid posts, chemical toilets, WVS canteens, and numbered platform tickets.</p><p><strong>(b) Community Self-Help at ‘Mickey’s Shelter’:</strong> At Stepney’s Fruit and Wool Exchange basement holding up to 5,000, Mickey and Doris Davis collected donations to organise volunteer doctors, first-aid stations, bunks, and a canteen—inspiring Lord Horder’s reforms.</p>",
-                "verdict": "4/4 marks — Two distinct Historic Environment features anchored with exact London WWII facts."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.</p><p><strong>1(b) [2/2]:</strong> One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.</p><p><strong>1(c) [2/2]:</strong> One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
               }
-            }
+            },
+            "qCode": "1(a)–(c)",
+            "features": [
+              {
+                "name": "Use of Tube Stations & Stepney Campaigns",
+                "answer": "One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers."
+              },
+              {
+                "name": "Tilbury Arches (\"Mickey’s Shelter\")",
+                "answer": "One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms."
+              },
+              {
+                "name": "South Hallsville (1940) & Bethnal Green (1943)",
+                "answer": "One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting."
+              }
+            ]
           },
           {
             "tariff": "8 marks",
             "type": "source_utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 13 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 13–14",
             "question": "2(a). Study Sources C and E. How useful are Sources C and E for an enquiry into why shelter tragedies happened in East London and how government censorship shaped morale? Explain your answer, using Sources C and E and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -24121,7 +24948,7 @@ export default {
             "type": "followup_4m",
             "marks": 4,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 15 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Page 15",
             "question": "2(b). Study Source E. How could you follow up Source E to find out more about the true causes and public inquiry findings of the Bethnal Green Tube disaster (1943)? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“ARP marshals locked outer barriers too late and hundreds died”",
@@ -24176,7 +25003,78 @@ export default {
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, named archival record, and exact explanation of evidence gained."
               }
             },
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source E, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records."
+            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source E, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records.",
+            "qCode": "2(b)(i)"
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how public protests pushed Whitehall into improving Stepney shelter hygiene? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234)",
+            "followUpParts": [
+              "“sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets... requiring immediate bunks, nurses, and stoves.”",
+              "How fast did Stepney councils install triple-tier bunks, diphtheria jabs, and nursing posts inside Tilbury Arches after Lord Horder’s November 1940 report?",
+              "Government records (Ministry of Health shelter inspection logs in TNA MH 76) alongside Stepney Tenants Defence League newsletters and East London Advertiser issues.",
+              "Checking MH 76 logs alongside tenant leaflets confirms exact bunk installation dates and reveals how grassroots Stepney pressure drove Whitehall’s winter reforms."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets... requiring immediate bunks, nurses, and stoves.”<br><br><strong>Question I would ask:</strong><br>How fast did Stepney councils install triple-tier bunks, diphtheria jabs, and nursing posts inside Tilbury Arches after Lord Horder’s November 1940 report?<br><br><strong>Type of source I could use:</strong><br>Government records (Ministry of Health shelter inspection logs in TNA MH 76) alongside Stepney Tenants Defence League newsletters and East London Advertiser issues.<br><br><strong>How this might help answer my question:</strong><br>Checking MH 76 logs alongside tenant leaflets confirms exact bunk installation dates and reveals how grassroots Stepney pressure drove Whitehall’s winter reforms.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets... requiring immediate bunks, nurses, and stoves.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets... requiring immediate bunks, nurses, and stoves.”<br><strong>Question:</strong> How fast did Stepney councils install triple-tier bunks, diphtheria jabs, and nursing posts inside Tilbury Arches after Lord Horder’s November 1940 report?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets... requiring immediate bunks, nurses, and stoves.”<br><br><strong>Question I would ask:</strong><br>How fast did Stepney councils install triple-tier bunks, diphtheria jabs, and nursing posts inside Tilbury Arches after Lord Horder’s November 1940 report?<br><br><strong>Type of source I could use:</strong><br>Government records (Ministry of Health shelter inspection logs in TNA MH 76) alongside Stepney Tenants Defence League newsletters and East London Advertiser issues.<br><br><strong>How this might help answer my question:</strong><br>Checking MH 76 logs alongside tenant leaflets confirms exact bunk installation dates and reveals how grassroots Stepney pressure drove Whitehall’s winter reforms.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "wbs_lesson_19_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940)",
+                "content": "During nocturnal inspections at Tilbury Arches and Liverpool Street platforms, our medical officers observed three thousand adults and infants sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets and no diphtheria immunisation—requiring immediate bunks, nurses, and stoves.",
+                "citation": "Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940)",
+                "provenance": "Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -25297,15 +26195,15 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 18 (London & WWII 28p Booklet)",
-            "question": "1. Describe two features of daily life, work disruption, and leisure activities in Blitz-era London. [4 marks]",
+            "workbook_badge": "In Printed Workbook • Page 18",
+            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of everyday dangers and adjustments under London’s wartime Blackout. [2 marks] (b) Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks] (c) Describe one feature of how work and sport continued in bombed London neighbourhoods. [2 marks]",
             "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>(a) Disruption to Work and Transport:</strong> Bomb craters such as the 14 October 1940 Balham Tube flood closed rails and Thames bridges, forced firms like the Bank of England to split offices out of London, and made shops close before dusk sirens.</p><p><strong>(b) Dancehalls, Theatre and Community Leisure:</strong> After brief September 1939 closures, Londoners maintained morale by crowding Myra Hess National Gallery recitals, Noël Coward’s comedy Blithe Spirit, Windmill revues (\"We Never Closed\"), corner pubs, and West End dancehalls.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.</p><p><strong>1(b) [2/2]:</strong> One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris.</p><p><strong>1(c) [2/2]:</strong> One feature was dogged daily adaptation—such as East End shopkeepers nailing \"More Open Than Usual\" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -25332,29 +26230,44 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Undeveloped Features",
-                "score": "2 / 4 Marks",
-                "level": "Basic Identification Only",
-                "text": "<p>Feature 1: Disruption to Work and Transport helped Londoners stay safe. Feature 2: Dancehalls, Theatre and Community Leisure was also important during the Second World War.</p>",
-                "verdict": "2/4 marks — Identifies two valid features, missing specific supporting historical detail on each (dates, venues, mechanisms)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Window Blackout Hazards & Wapping Workers without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Continuance of Cinemas, Theatres & Dancehalls without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Sporting Continuity & Informal Community Resilience without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part without supporting factual detail."
               },
-              "tier_4m": {
-                "title": "4/4 Precise Features ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (2 × Features + Specific Supporting Fact)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Disruption to Work and Transport:</strong> Bomb craters such as the 14 October 1940 Balham Tube flood closed rails and Thames bridges, forced firms like the Bank of England to split offices out of London, and made shops close before dusk sirens.</p><p><strong>(b) Dancehalls, Theatre and Community Leisure:</strong> After brief September 1939 closures, Londoners maintained morale by crowding Myra Hess National Gallery recitals, Noël Coward’s comedy Blithe Spirit, Windmill revues (\"We Never Closed\"), corner pubs, and West End dancehalls.</p>",
-                "verdict": "4/4 marks — Two distinct Historic Environment features anchored with exact London WWII facts."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.</p><p><strong>1(b) [2/2]:</strong> One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris.</p><p><strong>1(c) [2/2]:</strong> One feature was dogged daily adaptation—such as East End shopkeepers nailing \"More Open Than Usual\" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
               }
-            }
+            },
+            "qCode": "1(a)–(c)",
+            "features": [
+              {
+                "name": "Window Blackout Hazards & Wapping Workers",
+                "answer": "One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white."
+              },
+              {
+                "name": "Continuance of Cinemas, Theatres & Dancehalls",
+                "answer": "One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris."
+              },
+              {
+                "name": "Sporting Continuity & Informal Community Resilience",
+                "answer": "One feature was dogged daily adaptation—such as East End shopkeepers nailing \"More Open Than Usual\" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded."
+              }
+            ]
           },
           {
             "tariff": "8 marks",
             "type": "source_utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 17–18",
             "question": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into how far ordinary Londoners truly felt cheerful \"Blitz Spirit\" amidst daily disruption? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -25445,7 +26358,7 @@ export default {
             "type": "followup_4m",
             "marks": 4,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 19 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Page 19",
             "question": "2(b). Study Source C. How could you follow up Source C to find out more about the scale of disruption to West End leisure and everyday commuting during the 1940–41 Blitz? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“sharp resentment targets uneven West End hotel shelters and looting of bombed furniture shops”",
@@ -25500,7 +26413,78 @@ export default {
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, named archival record, and exact explanation of evidence gained."
               }
             },
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records."
+            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records.",
+            "qCode": "2(b)(i)"
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about the scale and appeal of wartime lunchtime concerts and theatres in Central London? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals)",
+            "followUpParts": [
+              "“where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.”",
+              "How many lunchtime concerts were held at the National Gallery between 1939 and 1945, and what audience feedback did Mass Observation record at West End shows?",
+              "National Gallery Concert Archive ledgers (1939–46) alongside Mass Observation directives on civilian cinema and theatre attendance (University of Sussex Archive).",
+              "Concert ledgers prove total audience numbers and ticket revenue across the Blitz, while Mass Observation reveals whether ordinary workers sought escape or patriotic uplift."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.”<br><br><strong>Question I would ask:</strong><br>How many lunchtime concerts were held at the National Gallery between 1939 and 1945, and what audience feedback did Mass Observation record at West End shows?<br><br><strong>Type of source I could use:</strong><br>National Gallery Concert Archive ledgers (1939–46) alongside Mass Observation directives on civilian cinema and theatre attendance (University of Sussex Archive).<br><br><strong>How this might help answer my question:</strong><br>Concert ledgers prove total audience numbers and ticket revenue across the Blitz, while Mass Observation reveals whether ordinary workers sought escape or patriotic uplift.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.”<br><strong>Question:</strong> How many lunchtime concerts were held at the National Gallery between 1939 and 1945, and what audience feedback did Mass Observation record at West End shows?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.”<br><br><strong>Question I would ask:</strong><br>How many lunchtime concerts were held at the National Gallery between 1939 and 1945, and what audience feedback did Mass Observation record at West End shows?<br><br><strong>Type of source I could use:</strong><br>National Gallery Concert Archive ledgers (1939–46) alongside Mass Observation directives on civilian cinema and theatre attendance (University of Sussex Archive).<br><br><strong>How this might help answer my question:</strong><br>Concert ledgers prove total audience numbers and ticket revenue across the Blitz, while Mass Observation reveals whether ordinary workers sought escape or patriotic uplift.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "wbs_lesson_20_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940)",
+                "content": "Even after two delayed-action bombs shattered the Venetian Room roof on 15 October, Dame Myra Hess insisted Beethoven’s Trio resume downstairs at one o’clock inside the reinforced shelter vault, where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.",
+                "citation": "National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940)",
+                "provenance": "National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -26629,15 +27613,15 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 22 (London & WWII 28p Booklet)",
-            "question": "1. Describe two features of London’s leadership and public-space response to the Second World War. [4 marks]",
+            "workbook_badge": "In Printed Workbook • Page 22",
+            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] (b) Describe one feature of London’s underground command or volunteer street defence (1940–45). [2 marks] (c) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]",
             "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>(a) Royal Family & Cabinet War Rooms:</strong> King George VI and Queen Elizabeth stayed at bombed Buckingham Palace, while Winston Churchill and ministers worked safely beneath a 5ft reinforced concrete slab inside the Whitehall Cabinet War Rooms and 24-hour Map Room.</p><p><strong>(b) ‘Dig for Victory’ in Public Spaces:</strong> From 1940, iconic spaces including the Tower of London dry moat, Hyde Park, and Bethnal Green’s Victoria Park (which also hosted a council pig farm) plus East End bomb sites were ploughed into vegetable allotments.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons.</p><p><strong>1(b) [2/2]:</strong> One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s.</p><p><strong>1(c) [2/2]:</strong> One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -26664,29 +27648,44 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Undeveloped Features",
-                "score": "2 / 4 Marks",
-                "level": "Basic Identification Only",
-                "text": "<p>Feature 1: Royal Family & Cabinet War Rooms helped Londoners stay safe. Feature 2: ‘Dig for Victory’ in Public Spaces was also important during the Second World War.</p>",
-                "verdict": "2/4 marks — Identifies two valid features, missing specific supporting historical detail on each (dates, venues, mechanisms)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Continued Presence of Royal Family & Ministers without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Whitehall Cabinet War Rooms & Fire Crews without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Dig for Victory Allotments in Public Spaces without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part without supporting factual detail."
               },
-              "tier_4m": {
-                "title": "4/4 Precise Features ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (2 × Features + Specific Supporting Fact)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Royal Family & Cabinet War Rooms:</strong> King George VI and Queen Elizabeth stayed at bombed Buckingham Palace, while Winston Churchill and ministers worked safely beneath a 5ft reinforced concrete slab inside the Whitehall Cabinet War Rooms and 24-hour Map Room.</p><p><strong>(b) ‘Dig for Victory’ in Public Spaces:</strong> From 1940, iconic spaces including the Tower of London dry moat, Hyde Park, and Bethnal Green’s Victoria Park (which also hosted a council pig farm) plus East End bomb sites were ploughed into vegetable allotments.</p>",
-                "verdict": "4/4 marks — Two distinct Historic Environment features anchored with exact London WWII facts."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons.</p><p><strong>1(b) [2/2]:</strong> One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s.</p><p><strong>1(c) [2/2]:</strong> One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
               }
-            }
+            },
+            "qCode": "1(a)–(c)",
+            "features": [
+              {
+                "name": "Continued Presence of Royal Family & Ministers",
+                "answer": "One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons."
+              },
+              {
+                "name": "Whitehall Cabinet War Rooms & Fire Crews",
+                "answer": "One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s."
+              },
+              {
+                "name": "Dig for Victory Allotments in Public Spaces",
+                "answer": "One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks."
+              }
+            ]
           },
           {
             "tariff": "8 marks",
             "type": "source_utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 21 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 21–22",
             "question": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into how Londoners and national leaders responded to keep Britain fed and steady between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -26777,7 +27776,7 @@ export default {
             "type": "followup_4m",
             "marks": 4,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 23 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Page 23",
             "question": "2(b). Study Source C. How could you follow up Source C to find out more about how successfully working-class East London boroughs without gardens adopted ‘Dig for Victory’? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“people complain seeds cost dearly and soil near old bricks takes backbreaking digging”",
@@ -26832,7 +27831,78 @@ export default {
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, named archival record, and exact explanation of evidence gained."
               }
             },
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records."
+            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records.",
+            "qCode": "2(b)(i)"
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how much food London’s municipal parks and allotments produced during WWII? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club",
+            "followUpParts": [
+              "“four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”",
+              "What exact tonnage of potatoes, onions, and pork did Greater London public-park plots yield annually between 1940 and 1945?",
+              "Government records (Ministry of Agriculture & Fisheries annual Dig for Victory return sheets in TNA MAF 49) and LCC Parks Committee wartime harvest reports.",
+              "MAF 49 statistics and LCC park reports establish real crop tonnage saved against U-boat shortages and confirm which boroughs converted bomb craters into plots."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”<br><br><strong>Question I would ask:</strong><br>What exact tonnage of potatoes, onions, and pork did Greater London public-park plots yield annually between 1940 and 1945?<br><br><strong>Type of source I could use:</strong><br>Government records (Ministry of Agriculture & Fisheries annual Dig for Victory return sheets in TNA MAF 49) and LCC Parks Committee wartime harvest reports.<br><br><strong>How this might help answer my question:</strong><br>MAF 49 statistics and LCC park reports establish real crop tonnage saved against U-boat shortages and confirm which boroughs converted bomb craters into plots.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”<br><strong>Question:</strong> What exact tonnage of potatoes, onions, and pork did Greater London public-park plots yield annually between 1940 and 1945?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”<br><br><strong>Question I would ask:</strong><br>What exact tonnage of potatoes, onions, and pork did Greater London public-park plots yield annually between 1940 and 1945?<br><br><strong>Type of source I could use:</strong><br>Government records (Ministry of Agriculture & Fisheries annual Dig for Victory return sheets in TNA MAF 49) and LCC Parks Committee wartime harvest reports.<br><br><strong>How this might help answer my question:</strong><br>MAF 49 statistics and LCC park reports establish real crop tonnage saved against U-boat shortages and confirm which boroughs converted bomb craters into plots.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "wbs_lesson_21_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942)",
+                "content": "Over four thousand three hundred war-emergency allotment strips now cross Hyde Park, Kensington Gardens, and Regent’s Park, while Victoria Park’s council piggery fattens ninety pigs solely upon salvaged canteen swill collected along Bethnal Green and Hackney terraces.",
+                "citation": "H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942)",
+                "provenance": "H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },
@@ -27953,15 +29023,15 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 26 (London & WWII 28p Booklet)",
-            "question": "1. Describe two features of government use of propaganda and censorship in London during the Blitz. [4 marks]",
+            "workbook_badge": "In Printed Workbook • Page 26",
+            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] (b) Describe one feature of wartime press censorship and how it affected Londoners. [2 marks] (c) Describe one feature that makes LCC Bomb Damage Maps or Mass Observation valuable to historians. [2 marks]",
             "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>(a) Optimistic Propaganda Posters & Newsreels:</strong> The Ministry of Information issued rallying posters (\"Keep Calm and Carry On\", \"Dig for Victory\"), staged cheerful defiance photos (the 1940 milkman stepping over ruins), and shaped cinema newsreels to bolster public resolve.</p><p><strong>(b) Voluntary Press Self-Censorship & D-Notices:</strong> Using quiet D-Notices and editorial agreements, censors stripped specific street targets, Bethnal Green’s 173 crash deaths, South Hallsville’s losses, and 1944 V2 coordinates out of daily press to protect secrecy and prevent morale panics.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.</p><p><strong>1(b) [2/2]:</strong> One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.</p><p><strong>1(c) [2/2]:</strong> One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -27988,29 +29058,44 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_2m": {
-                "title": "2/4 Undeveloped Features",
-                "score": "2 / 4 Marks",
-                "level": "Basic Identification Only",
-                "text": "<p>Feature 1: Optimistic Propaganda Posters & Newsreels helped Londoners stay safe. Feature 2: Voluntary Press Self-Censorship & D-Notices was also important during the Second World War.</p>",
-                "verdict": "2/4 marks — Identifies two valid features, missing specific supporting historical detail on each (dates, venues, mechanisms)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Ministry of Information (MOI) Propaganda without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Press Self-Censorship & Voluntary D-Notices without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies KT 5.2 Local vs National Primary Archives without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part without supporting factual detail."
               },
-              "tier_4m": {
-                "title": "4/4 Precise Features ★",
-                "score": "4 / 4 Marks",
-                "level": "Full Marks (2 × Features + Specific Supporting Fact)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>(a) Optimistic Propaganda Posters & Newsreels:</strong> The Ministry of Information issued rallying posters (\"Keep Calm and Carry On\", \"Dig for Victory\"), staged cheerful defiance photos (the 1940 milkman stepping over ruins), and shaped cinema newsreels to bolster public resolve.</p><p><strong>(b) Voluntary Press Self-Censorship & D-Notices:</strong> Using quiet D-Notices and editorial agreements, censors stripped specific street targets, Bethnal Green’s 173 crash deaths, South Hallsville’s losses, and 1944 V2 coordinates out of daily press to protect secrecy and prevent morale panics.</p>",
-                "verdict": "4/4 marks — Two distinct Historic Environment features anchored with exact London WWII facts."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.</p><p><strong>1(b) [2/2]:</strong> One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.</p><p><strong>1(c) [2/2]:</strong> One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
               }
-            }
+            },
+            "qCode": "1(a)–(c)",
+            "features": [
+              {
+                "name": "Ministry of Information (MOI) Propaganda",
+                "answer": "One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble."
+              },
+              {
+                "name": "Press Self-Censorship & Voluntary D-Notices",
+                "answer": "One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes."
+              },
+              {
+                "name": "KT 5.2 Local vs National Primary Archives",
+                "answer": "One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries."
+              }
+            ]
           },
           {
             "tariff": "8 marks",
             "type": "source_utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 25 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Pages 25–26",
             "question": "2(a). Study Sources B and C. How useful are Sources B and C for an enquiry into how accurately British propaganda, newsreels, and censorship shaped civilian attitudes about the Blitz? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -28098,7 +29183,7 @@ export default {
             "type": "followup_4m",
             "marks": 4,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 27 (London & WWII 28p Booklet)",
+            "workbook_badge": "In Printed Workbook • Page 27",
             "question": "2(b). Study Source C. How could you follow up Source C to find out more about how Londoners actually reacted to censored news of shelter disasters and bombing raids? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“editors knew exact D-Notice secrets never to print, such as exact V2 rocket streets or Bethnal Green crowd tolls”",
@@ -28153,7 +29238,78 @@ export default {
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, named archival record, and exact explanation of evidence gained."
               }
             },
-            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records."
+            "examiner_tip": "Q2(b) Follow-Up (4m): Pick 1 exact quote/detail from Source C, ask 1 specific linked question, name 1 real historical archive (e.g. Borough ARP files, Mass Observation, LCC Bomb Damage Maps, Home Intelligence, local press—NEVER \"the internet\", \"books\", or \"interview a survivor\", which score 0!), and explain what it records.",
+            "qCode": "2(b)(i)"
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 27",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how press censorship operated during the 1944–45 V2 attacks and how citizens reacted? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1)",
+            "followUpParts": [
+              "“Editors will abstain rigidly from printing street names... near south Thames explosions attributed officially to gas mains.”",
+              "When were strict V2 press bans finally lifted in early 1945, and how angrily did South Londoners react to official “flying gas mains” explanations?",
+              "Government records (Ministry of Information / Admiralty Press Censorship D-Notice files, TNA INF 1) paired with South London local newspapers & Mass Observation diaries.",
+              "Matching INF 1 censor files against Mass Observation reports reveals both official timing of press relaxations and genuine public scepticism on streets."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Editors will abstain rigidly from printing street names... near south Thames explosions attributed officially to gas mains.”<br><br><strong>Question I would ask:</strong><br>When were strict V2 press bans finally lifted in early 1945, and how angrily did South Londoners react to official “flying gas mains” explanations?<br><br><strong>Type of source I could use:</strong><br>Government records (Ministry of Information / Admiralty Press Censorship D-Notice files, TNA INF 1) paired with South London local newspapers & Mass Observation diaries.<br><br><strong>How this might help answer my question:</strong><br>Matching INF 1 censor files against Mass Observation reports reveals both official timing of press relaxations and genuine public scepticism on streets.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> “Editors will abstain rigidly from printing street names... near south Thames explosions attributed officially to gas mains.”</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> “Editors will abstain rigidly from printing street names... near south Thames explosions attributed officially to gas mains.”<br><strong>Question:</strong> When were strict V2 press bans finally lifted in early 1945, and how angrily did South Londoners react to official “flying gas mains” explanations?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>“Editors will abstain rigidly from printing street names... near south Thames explosions attributed officially to gas mains.”<br><br><strong>Question I would ask:</strong><br>When were strict V2 press bans finally lifted in early 1945, and how angrily did South Londoners react to official “flying gas mains” explanations?<br><br><strong>Type of source I could use:</strong><br>Government records (Ministry of Information / Admiralty Press Censorship D-Notice files, TNA INF 1) paired with South London local newspapers & Mass Observation diaries.<br><br><strong>How this might help answer my question:</strong><br>Matching INF 1 censor files against Mass Observation reports reveals both official timing of press relaxations and genuine public scepticism on streets.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "wbs_lesson_22_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944)",
+                "content": "Editors will abstain rigidly from printing street names, railway stations, or Borough titles near south Thames explosions attributed officially to gas mains. Disclosing Deptford New Cross impact points aids German rocket battery range-correction onto Whitehall.",
+                "citation": "Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944)",
+                "provenance": "Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
           }
         ]
       },

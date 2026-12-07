@@ -503,8 +503,8 @@ const wfConfigs = [
         hint: 'Identify one category of casualty at the CCS and explain how medical staff prioritised treatment.',
       },
       b: {
-        q: 'Describe one feature of the work of the First Aid Nursing Yeomanry (FANY) on the Western Front.',
-        hint: 'Identify one role carried out by FANY volunteers and describe their work near the front line.',
+        q: 'Describe one feature of the work of nurses (such as QAIMNS or VADs) on the Western Front.',
+        hint: 'Identify one role carried out by QAIMNS or VAD nurses at Casualty Clearing Stations or Base Hospitals.',
       },
     },
     tariff: 'Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]',
@@ -1006,7 +1006,7 @@ const WF_LESSON_EXAM_EXTRAS = {
     },
   },
   6: {
-    q1c: 'Describe one feature of Harvey Cushing’s advances in brain surgery on the Western Front.',
+    q1c: 'Describe one feature of blood storage and the blood bank at the Battle of Cambrai (1917).',
     q2aSecondarySource: {
       badge: 'SOURCE B',
       subtitle: 'Report by Capt. Oswald Robertson • Stored Blood at Cambrai',
@@ -2082,8 +2082,8 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
           <div style="padding: 11px 14px; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
-                <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">Historic Environment Overview</span>
-                <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1.5px 7px; border-radius: 2px;">1914&ndash;1918</span>
+                <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">Historic Environment Overview</span>
+                <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1.5px 7px; border-radius: 2px;">1914&ndash;1918</span>
               </div>
               <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.4pt; font-weight: 900; color: #0f284e; margin: 0 0 8px 0; line-height: 1.15;">
                 Surgery &amp; Survival in the Mud of Flanders
@@ -2100,7 +2100,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
             </div>
           </div>
         </div>
-        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #0f284e; padding: 3px 8px; border-top: 1.5px solid #0f284e; background: #ffffff;">
+        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f284e; padding: 3px 8px; border-top: 1.5px solid #0f284e; background: #ffffff;">
           <span><em>Stretcher Bearers of the RAMC Lifting a Wounded Man out of a Trench</em> &mdash; Gilbert Rogers (c. 1919)</span>
           <span style="font-weight: 600; color: #475569;">Imperial War Museum (IWM ART 2485)</span>
         </div>
@@ -2569,14 +2569,16 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
               <span>Due: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
             </div>
           </div>
-          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 8px; font-family: 'Inter', sans-serif;">
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">Do Now</span><span style="font-weight: 800; color: #0f172a; min-width: 9mm; text-align: right;">/ 10</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 7px; font-family: 'Inter', sans-serif;">
+            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">Do Now</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 10</span></div>
             <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">Q2(a)</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 8</span></div>
+            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">Q1</span><span style="font-weight: 800; color: #0f172a; min-width: 7mm; text-align: right;">/ 6</span></div>
             <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">2&times;Q2(b)</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 8</span></div>
+            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">Q2(a)</span><span style="font-weight: 800; color: #0f172a; min-width: 7mm; text-align: right;">/ 8</span></div>
             <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #b91c1c; font-size: 6.5pt;">10-Q Quiz</span><span style="font-weight: 800; color: #0f172a; min-width: 9mm; text-align: right;">/ 10</span></div>
+            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">2&times;Q2(b)</span><span style="font-weight: 800; color: #0f172a; min-width: 7mm; text-align: right;">/ 8</span></div>
+            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
+            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #b91c1c; font-size: 6.3pt;">10-Q Quiz</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 10</span></div>
           </div>
         </div>
         <div style="width: 15.5mm; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-left: 1px dashed #cbd5e1; padding-left: 6px;">
@@ -2590,7 +2592,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
   const wfAnchorDatesHtml = wfAnchorDates
     .map(
       (d) => `
-      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.24;">
+      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24;">
         <span style="background: #f1f5f9; border: 0.9px solid #0f284e; color: #0f284e; font-weight: 900; font-size: 6.7pt; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${d.date}</span>
         <span style="color: #1e293b; font-weight: 600;">${d.event}</span>
       </div>`,
@@ -2609,7 +2611,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         <!-- Editorial Header Masthead -->
         <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
           <div>
-            <div style="font-size: 7.2pt; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
+            <div style="font-size: 7.5pt; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
               Key Topic 5 &bull; Progress, Homework &amp; Home Revision
             </div>
             <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; color: #0f284e; margin: 0; line-height: 1.06;">
@@ -2620,7 +2622,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
             <div style="font-size: 9.8pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">
               <span class="school-brand-target">The History Department</span>
             </div>
-            <div style="font-size: 7.2pt; font-weight: 600; color: #475569;">
+            <div style="font-size: 7.5pt; font-weight: 600; color: #475569;">
               The History Revision Hub &bull; Edexcel GCSE (1HI0/11)
             </div>
           </div>
@@ -2639,7 +2641,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
           <h2 style="font-size: 8.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.55px; color: #0f284e; margin: 0;">
             Lesson Progress &amp; Home Quiz Tracker
           </h2>
-          <span style="font-size: 7.2pt; font-weight: 600; color: #475569;">
+          <span style="font-size: 7.5pt; font-weight: 600; color: #475569;">
             Scan any QR on a phone for a 2-minute 10-question quiz &amp; audio summary
           </span>
         </div>
@@ -2654,7 +2656,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
           <span style="font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase;">
             Whole-Topic Teacher Feedback &amp; Green-Pen Action (DIRT)
           </span>
-          <div style="display: flex; gap: 14px; font-size: 7.4pt; font-weight: 800;">
+          <div style="display: flex; gap: 14px; font-size: 7.5pt; font-weight: 800;">
             <span>Section A Mock: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 16</span>
             <span>Topic Grade: <span style="display: inline-block; width: 12mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span></span>
           </div>
@@ -2662,16 +2664,16 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         <div style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: flex-start; gap: 7px; flex: 1; min-height: 0;">
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
             <div>
-              <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
+              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
               ${wfOpenLines(2)}
             </div>
             <div>
-              <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
+              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
               ${wfOpenLines(2)}
             </div>
           </div>
           <div>
-            <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (What I will improve in my next exam answer)</div>
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (What I will improve in my next exam answer)</div>
             ${wfOpenLines(4)}
           </div>
           <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 5px; border-top: 1px dashed #cbd5e1; font-size: 7.2pt; font-weight: 800; color: #334155; text-transform: uppercase;">
@@ -2687,7 +2689,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         <div style="border-top: 1.8px solid #0f284e; padding: 5px 0 4px 0; margin-bottom: 6px;">
           <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e; margin-bottom: 4.5px; display: flex; justify-content: space-between; align-items: baseline;">
             <span>Western Front &bull; Six Anchor Dates to Know Cold</span>
-            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 6.9pt;">Cover the events and test yourself from the dates</span>
+            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 7.5pt;">Cover the events and test yourself from the dates</span>
           </div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             ${wfAnchorDatesHtml}
@@ -2698,7 +2700,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #f8fafc; border: 1.2px solid #0f284e; border-left: 4px solid #b91c1c; border-radius: 3.5px; padding: 5.5px 10px; margin-bottom: 4px;">
           <div style="flex: 1;">
             <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1.5px;">How Parents &amp; Carers Can Help in 5 Minutes a Week</div>
-            <p style="font-size: 7.1pt; line-height: 1.3; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>audio narration</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Ask your child to talk through the living timeline (pp. 2&ndash;3) before assessments.</p>
+            <p style="font-size: 7.5pt; line-height: 1.28; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>audio narration</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Ask your child to talk through the living timeline (pp. 2&ndash;3) before assessments.</p>
           </div>
           <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0; padding-left: 10px; border-left: 1px solid #cbd5e1;">
             <div style="text-align: right; font-size: 6.6pt; line-height: 1.24; color: #0f284e;">

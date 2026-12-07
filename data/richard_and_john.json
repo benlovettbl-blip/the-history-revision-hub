@@ -5238,6 +5238,163 @@
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with independent own knowledge beyond the stimulus bullets."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the role of sheriffs in English government, 1189–1216. [4 marks]",
+            "model": "<p>One feature was financial extraction: county sheriffs collected royal demesne farm rents, Eyre court fines, and scutage arrears—paying increasing fixed annual profits (‘increments’) straight into the Winchester Exchequer.</p><p>A second feature was law enforcement and castle custody: sheriffs summoned the shire court twice yearly, impounded rebel estates under royal forfeiture, and garrisoned Crown fortresses such as Dover and Scarborough.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was financial extraction: county sheriffs collected royal demesne farm rents, Eyre court fines, and scutage arrears—paying increasing fixed annual profits (‘increments’) straight into the Winchester Exchequer.</p><p>A second feature was law enforcement and castle custody: sheriffs summoned the shire court twice yearly, impounded rebel estates under royal forfeiture, and garrisoned Crown fortresses such as Dover and Scarborough.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of medieval towns and their role in England, 1189–1216. [4 marks]",
+            "model": "<p>One feature was chartered self-government: towns such as London and Lincoln paid lump sums for royal charters freeing burgesses from sheriff taxes and granting local mayors and borough courts.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed fair weights and prices at weekly markets while attracting runaway villeins seeking freedom after living inside town walls for a year and a day.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was chartered self-government: towns such as London and Lincoln paid lump sums for royal charters freeing burgesses from sheriff taxes and granting local mayors and borough courts.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed fair weights and prices at weekly markets while attracting runaway villeins seeking freedom after living inside town walls for a year and a day.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of how King John raised revenue from his subjects between 1199 and 1214. [4 marks]",
+            "model": "<p>One feature was the aggressive exploitation of feudal incidents: John demanded massive inheritance reliefs—such as 7,000 marks from Nicholas de Stuteville—alongside selling wardships and widowed heiresses to the highest bidder.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was the aggressive exploitation of feudal incidents: John demanded massive inheritance reliefs—such as 7,000 marks from Nicholas de Stuteville—alongside selling wardships and widowed heiresses to the highest bidder.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Hubert Walter was successful in governing England during Richard I’s absence, 1193–98. [12 marks]",
+            "stimulus": [
+              "experience in law, Church, and royal administration",
+              "reforms to local policing and taxation"
+            ],
+            "model": "<p>First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.</p><p>Second, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.</p><p>Finally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.</p><p>Second, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.</p><p>Finally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+              }
+            }
           }
         ]
       },
@@ -10448,6 +10605,163 @@
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of how England raised Richard I’s ransom in 1193–94. [4 marks]",
+            "model": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside confiscating a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee to build the 100,000-mark down payment sent to Germany in February 1194.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside confiscating a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee to build the 100,000-mark down payment sent to Germany in February 1194.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 2",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of how Chateau Gaillard was defended during the siege of 1203–04. [4 marks]",
+            "model": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a sheer drop to the River Seine, angled fluted inner walls that deflected missiles, and stone machicolations.</p><p>A second feature was de Lacy’s ruthless endurance across an eight-month French river blockade: turning out 400 non-combatant civilians into the freezing ditches to preserve rations until sappers breached the weakened outworks in March 1204.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a sheer drop to the River Seine, angled fluted inner walls that deflected missiles, and stone machicolations.</p><p>A second feature was de Lacy’s ruthless endurance across an eight-month French river blockade: turning out 400 non-combatant civilians into the freezing ditches to preserve rations until sappers breached the weakened outworks in March 1204.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of the English crusading army that fought in the Third Crusade, 1189–92. [4 marks]",
+            "model": "<p>One feature was its broad social and multi-regional composition: heavy Anglo-Norman knights marched alongside English infantrymen, fierce Welsh longbowmen, expert siege miners, and crossbowmen financed by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was its broad social and multi-regional composition: heavy Anglo-Norman knights marched alongside English infantrymen, fierce Welsh longbowmen, expert siege miners, and crossbowmen financed by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why King Richard I failed to recapture Jerusalem during the Third Crusade (1191–92). [12 marks]",
+            "stimulus": [
+              "Saladin’s scorched-earth tactics and leadership",
+              "divisions among the crusader leaders and fear of losing Jerusalem after departure"
+            ],
+            "model": "<p>First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.</p><p>Second, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.</p><p>Finally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.</p><p>Second, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.</p><p>Finally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
+              }
+            }
           }
         ]
       },
@@ -15593,6 +15907,125 @@
                 "badge": "Printed Workbook WAGOLL",
                 "text": "<p>There is strong support for arguing that King John’s sudden death at Newark Castle on 18–19 October 1216 transformed England’s civil war overnight. For eighteen months, English barons had endured French alliance largely out of deep personal distrust and hatred toward John himself. Replacing a tyrannical, excommunicated king with his blameless nine-year-old son Henry III instantly weakened Prince Louis’s moral appeal, turning French knights from welcome rescuers into suspicious foreign conquerors.</p><p>Nevertheless, John’s death alone could never have saved a helpless boy-king without William Marshal’s statesmanship as Protector. Accepting charge of the fractured realm at nearly seventy, Marshal moved within weeks to secure Henry’s coronation at Gloucester and reissue a modified Magna Carta at Bristol in November 1216—proving Henry III’s government offered the fair laws barons wanted, thereby tempting undecided rebels smoothly back from Louis.</p><p>Finally, decisive military and papal resolve sealed Louis’s expulsion. Papal Legate Guala turned royal resistance into a blessed crusade, while stubborn royalist commanders—Hubert de Burgh holding Dover throughout 1216 and Nicola de la Haye defending Lincoln before Marshal’s May 1217 triumph and the naval victory off Sandwich—broke French supply lines. Overall, therefore, John’s death created the vital political opening, yet William Marshal’s Bristol charter and military leadership actually won the crown back.</p>",
                 "verdict": "Level 4 (16/16) — Sustained thesis from opening line to conclusion, weighing the stated factor against counter-factors with independent own knowledge and explicit judgement criteria."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Drill 1",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of how King John’s quarrels with the barons escalated between 1204 and 1214. [4 marks]",
+            "model": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs up to 10,000 marks, and rewarded loyal Poitevin mercenaries over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside Windsor in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Identifies two distinct historical features accurately without adding specific supporting dates, names, or institutional details.</p>",
+                "verdict": "AO1 (2/4 marks). Must back each feature with specific historical detail to reach 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs up to 10,000 marks, and rewarded loyal Poitevin mercenaries over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside Windsor in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct features each backed by crisp factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q4(a) Mini-Mock",
+            "type": "two_features_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe two features of Magna Carta sealed at Runnymede in June 1215. [4 marks]",
+            "model": "<p>One feature was protecting free people and barons against arbitrary royal justice and extortion: Clause 2 capped feudal inheritance reliefs at £100 per barony, while Clauses 39 and 40 barred unlawful imprisonment and promised never to sell or delay justice.</p><p>A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One feature of ... was... Specifically, ...",
+                "A second feature was... For instance, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (2 Valid Features, No Detail)",
+                "text": "<p>Names two valid historical features without supporting factual detail.</p>",
+                "verdict": "AO1 (2/4 marks). Add one exact date, name, or statute per feature for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature was protecting free people and barons against arbitrary royal justice and extortion: Clause 2 capped feudal inheritance reliefs at £100 per barony, while Clauses 39 and 40 barred unlawful imprisonment and promised never to sell or delay justice.</p><p>A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.</p>",
+                "verdict": "AO1 (4/4 marks). Two distinct, factually supported features."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Q4(b) Mini-Mock",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why English barons rebelled against King John in 1215. [12 marks]",
+            "stimulus": [
+              "King John’s financial exactions and scutage",
+              "defeat at the Battle of Bouvines (1214)"
+            ],
+            "model": "<p>First, John’s relentless financial exactions drained baronial estates year after year without restoring their lost French lands. Charging eleven scutages—nearly every year—alongside crushing 7,000-to-10,000-mark inheritance reliefs, forest fines, and the 1207 thirteenth drove peers into Jewish and Crown debt, leaving barons angry that John bled them dry solely to enrich mercenary Poitevin favourites.</p><p>Second, John’s humiliating failure to regain Normandy at the Battle of Bouvines in July 1214 shattered his last shred of military credibility. Having spent nearly 200,000 marks wrung from England on German and Flemish allies, John fled back empty-handed from Poitou as Philip II crushed Otto IV’s coalition—prompting northerners to refuse John’s fresh 1214 Poitou scutage outright.</p><p>Finally, beyond the stimulus prompts, John’s arbitrary cruelty and distrust convinced barons he could never be bound by unwritten feudal custom. Seizing noble children as hostages and starving Maud de Braose and her son at Windsor in 1210 made peers fear for their lives, pushing rebel Robert FitzWalter’s ‘Army of God’ to march on London in May 1215 once peaceful talks failed.</p>",
+            "scaffolding": {
+              "acronym": "3 PEEL Causal Paragraphs (2 Stimulus + 1 Own Knowledge — Cap 8/12 Without) • 18m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "First, a decisive cause was... Specifically, ... This mattered because...",
+                "Second, ... also drove this outcome because... Consequently, ...",
+                "Finally, beyond the stimulus points, ... was crucial because..."
+              ]
+            },
+            "model_tiers": {
+              "tier_6m": {
+                "title": "6/12 Level 2 Description",
+                "score": "6 / 12 Marks",
+                "level": "Level 2 (Stimulus-Bound)",
+                "text": "<p>Describes both stimulus points accurately without explaining causal links or adding a third own-knowledge factor.</p>",
+                "verdict": "AO1/AO2 (6/12 marks). Capped at 8/12 without a third factor beyond the two stimulus bullets."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (3 Analytical PEEL Causes + Mini-Judgements)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, John’s relentless financial exactions drained baronial estates year after year without restoring their lost French lands. Charging eleven scutages—nearly every year—alongside crushing 7,000-to-10,000-mark inheritance reliefs, forest fines, and the 1207 thirteenth drove peers into Jewish and Crown debt, leaving barons angry that John bled them dry solely to enrich mercenary Poitevin favourites.</p><p>Second, John’s humiliating failure to regain Normandy at the Battle of Bouvines in July 1214 shattered his last shred of military credibility. Having spent nearly 200,000 marks wrung from England on German and Flemish allies, John fled back empty-handed from Poitou as Philip II crushed Otto IV’s coalition—prompting northerners to refuse John’s fresh 1214 Poitou scutage outright.</p><p>Finally, beyond the stimulus prompts, John’s arbitrary cruelty and distrust convinced barons he could never be bound by unwritten feudal custom. Seizing noble children as hostages and starving Maud de Braose and her son at Windsor in 1210 made peers fear for their lives, pushing rebel Robert FitzWalter’s ‘Army of God’ to march on London in May 1215 once peaceful talks failed.</p>",
+                "verdict": "AO1/AO2 (12/12 marks). Analytical causation across three factors including own knowledge beyond the stimulus."
               }
             }
           }

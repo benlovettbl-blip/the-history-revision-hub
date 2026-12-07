@@ -18129,6 +18129,105 @@
                 "verdict": "Level 4 (12/12) — Deep factual analysis of both bullets, explicit explanation of how one enabled the other, and a decisive comparative judgement."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q1",
+            "type": "aqa_interp_diff_4",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 89)",
+            "workbook_source": "capstone",
+            "question": "How does Interpretation B differ from Interpretation A about why Hitler became Chancellor in January 1933? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "A",
+                "title": "Interpretation A: Former Conservative Politician (1947 Memoir)",
+                "author": "Former Conservative Politician (1947 Memoir)",
+                "provenance": "Adapted from memoirs published in 1947 by a conservative politician who served in Weimar cabinets during 1932.",
+                "content": "Nothing could have stopped Adolf Hitler once six million Germans stood desperate in the dole queues after the Wall Street Crash. Traditional moderate parties had lost all public faith, leaving conservative leaders with no realistic choice except to bring the largest party into government in January 1933."
+              },
+              {
+                "interpNum": "B",
+                "title": "Interpretation B: Modern Political Historian (2019)",
+                "author": "Modern Political Historian (2019)",
+                "provenance": "Adapted from a 2019 academic study of Weimar politics using private letters and cabinet records from 1932–33.",
+                "content": "The Great Depression created the crisis, yet it did not hand Hitler the Chancellorship automatically. Nazi support actually fell by two million votes in November 1932, leaving the party nearly bankrupt. Hitler entered power only because Franz von Papen’s backstairs intrigue fooled President Hindenburg into appointing him."
+              }
+            ],
+            "model": "<p>Interpretation A argues that Hitler’s appointment was unavoidable because mass unemployment during the Great Depression shattered faith in moderate parties, leaving conservative leaders with “no realistic choice” except to bring the largest party into power. In sharp contrast, Interpretation B argues that the Depression did not make Hitler’s Chancellorship automatic, noting that Nazi votes actually fell by two million in November 1932 while the party neared bankruptcy—and instead claims Hitler only reached office because Franz von Papen’s backstairs intrigue persuaded President Hindenburg to appoint him.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "AQA Benchmark",
+                "text": "<p>Interpretation A argues that Hitler’s appointment was unavoidable because mass unemployment during the Great Depression shattered faith in moderate parties, leaving conservative leaders with “no realistic choice” except to bring the largest party into power. In sharp contrast, Interpretation B argues that the Depression did not make Hitler’s Chancellorship automatic, noting that Nazi votes actually fell by two million in November 1932 while the party neared bankruptcy—and instead claims Hitler only reached office because Franz von Papen’s backstairs intrigue persuaded President Hindenburg to appoint him.</p>",
+                "verdict": "AO4 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q2",
+            "type": "aqa_interp_why_4",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 90)",
+            "workbook_source": "capstone",
+            "question": "Why might the authors of Interpretations A and B have a different interpretation about why Hitler became Chancellor in January 1933? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "A",
+                "title": "Interpretation A: Former Conservative Politician (1947 Memoir)",
+                "author": "Former Conservative Politician (1947 Memoir)",
+                "provenance": "Adapted from memoirs published in 1947 by a conservative politician who served in Weimar cabinets during 1932.",
+                "content": "Nothing could have stopped Adolf Hitler once six million Germans stood desperate in the dole queues after the Wall Street Crash. Traditional moderate parties had lost all public faith, leaving conservative leaders with no realistic choice except to bring the largest party into government in January 1933."
+              },
+              {
+                "interpNum": "B",
+                "title": "Interpretation B: Modern Political Historian (2019)",
+                "author": "Modern Political Historian (2019)",
+                "provenance": "Adapted from a 2019 academic study of Weimar politics using private letters and cabinet records from 1932–33.",
+                "content": "The Great Depression created the crisis, yet it did not hand Hitler the Chancellorship automatically. Nazi support actually fell by two million votes in November 1932, leaving the party nearly bankrupt. Hitler entered power only because Franz von Papen’s backstairs intrigue fooled President Hindenburg into appointing him."
+              }
+            ],
+            "model": "<p>Their interpretations differ because of their contrasting personal motives, dates, and sources. The author of Interpretation A was a former conservative politician writing in 1947—immediately after the devastation of Nazi defeat—and therefore had a strong self-justifying motive to portray Hitler’s appointment as an unstoppable consequence of the Depression rather than admitting conservative politicians’ own fatal miscalculation in January 1933. By contrast, the modern political historian writing in 2019 had no personal reputation to protect and drew on private letters and cabinet minutes from 1932–33, allowing an objective assessment of Papen’s Cologne plotting and the November 1932 Nazi electoral decline.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "AQA Benchmark",
+                "text": "<p>Their interpretations differ because of their contrasting personal motives, dates, and sources. The author of Interpretation A was a former conservative politician writing in 1947—immediately after the devastation of Nazi defeat—and therefore had a strong self-justifying motive to portray Hitler’s appointment as an unstoppable consequence of the Depression rather than admitting conservative politicians’ own fatal miscalculation in January 1933. By contrast, the modern political historian writing in 2019 had no personal reputation to protect and drew on private letters and cabinet minutes from 1932–33, allowing an objective assessment of Papen’s Cologne plotting and the November 1932 Nazi electoral decline.</p>",
+                "verdict": "AO4 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Mini-Mock Q6",
+            "type": "aqa_two_bullets_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Mini-Mock (pp. 91–92)",
+            "workbook_source": "capstone",
+            "question": "Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933: • the impact of the Great Depression (1929–32) • backstairs intrigue and the weaknesses of Weimar politicians (1932–33)? [12 marks]",
+            "stimulus": [
+              "the impact of the Great Depression (1929–32)",
+              "backstairs intrigue and the weaknesses of Weimar politicians (1932–33)?"
+            ],
+            "model": "<p>The Great Depression triggered by the October 1929 Wall Street Crash was essential because it transformed the Nazis from a fringe group of 12 seats in May 1928 into Germany’s largest party. As US banks recalled short-term Dawes loans, industrial output plunged over 40%, major banks collapsed in July 1931, and unemployment reached six million. Desperate Protestant middle-class savers, indebted northern farmers, and industrialists terrified of the surging 100-seat Communist KPD turned to Hitler’s “Work and Bread” slogans and Goebbels’s modern campaigns, lifting Nazi seats to 107 in 1930 and 230 (37.3%) in July 1932. Without economic catastrophe, Hitler would have remained politically irrelevant.</p><p>However, backstairs intrigue and the fatal weaknesses of conservative elites directly unlocked the Chancellorship at the exact moment Nazi electoral momentum was failing. Because proportional representation and Heinrich Brüning’s reliance on 66 Article 48 decrees had hollowed out the Reichstag, real power sat with ageing President Hindenburg and a narrow circle of conservative advisers. After Nazi support dropped by two million votes to 196 seats in November 1932—leaving the party broke and facing internal splits—ousted ex-Chancellor Franz von Papen secretly met Hitler in Cologne on 4 January 1933 to destroy rival General Kurt von Schleicher, promising Hindenburg that a cabinet with only three Nazis out of twelve would “box Hitler in”.</p><p>These two factors interacted tightly: the Depression created the mass Nazi movement that made Hitler impossible to ignore, yet economic slump alone never delivered a Reichstag majority. Overall, while the Great Depression was the vital underlying precondition, backstairs intrigue was the more decisive immediate reason why Hitler actually became Chancellor on 30 January 1933, because without Papen’s revenge plot and Hindenburg’s miscalculation, a declining and cash-strapped Nazi Party could not have taken office legally.</p>",
+            "model_tiers": {
+              "tier_12m": {
+                "title": "12/12 Grade 9 ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Sustained Judgement)",
+                "badge": "AQA Benchmark",
+                "text": "<p>The Great Depression triggered by the October 1929 Wall Street Crash was essential because it transformed the Nazis from a fringe group of 12 seats in May 1928 into Germany’s largest party. As US banks recalled short-term Dawes loans, industrial output plunged over 40%, major banks collapsed in July 1931, and unemployment reached six million. Desperate Protestant middle-class savers, indebted northern farmers, and industrialists terrified of the surging 100-seat Communist KPD turned to Hitler’s “Work and Bread” slogans and Goebbels’s modern campaigns, lifting Nazi seats to 107 in 1930 and 230 (37.3%) in July 1932. Without economic catastrophe, Hitler would have remained politically irrelevant.</p><p>However, backstairs intrigue and the fatal weaknesses of conservative elites directly unlocked the Chancellorship at the exact moment Nazi electoral momentum was failing. Because proportional representation and Heinrich Brüning’s reliance on 66 Article 48 decrees had hollowed out the Reichstag, real power sat with ageing President Hindenburg and a narrow circle of conservative advisers. After Nazi support dropped by two million votes to 196 seats in November 1932—leaving the party broke and facing internal splits—ousted ex-Chancellor Franz von Papen secretly met Hitler in Cologne on 4 January 1933 to destroy rival General Kurt von Schleicher, promising Hindenburg that a cabinet with only three Nazis out of twelve would “box Hitler in”.</p><p>These two factors interacted tightly: the Depression created the mass Nazi movement that made Hitler impossible to ignore, yet economic slump alone never delivered a Reichstag majority. Overall, while the Great Depression was the vital underlying precondition, backstairs intrigue was the more decisive immediate reason why Hitler actually became Chancellor on 30 January 1933, because without Papen’s revenge plot and Hindenburg’s miscalculation, a declining and cash-strapped Nazi Party could not have taken office legally.</p>",
+                "verdict": "AO1/AO2 (12/12 marks)."
+              }
+            }
           }
         ]
       },

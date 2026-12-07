@@ -8652,6 +8652,69 @@ export default {
             },
             "inWorkbook": true,
             "examiner_tip": "Explain the specific historical IMPORTANCE/IMPACT (consequences, turning points, or diplomatic shifts)—do NOT just narrate causes of the event. Cover at least 3 aspects of content to access Level 3 (max 8/8). Note: Paper 2 awards 0 SPaG marks."
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q1(a)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of Israel passing the Law of Return (1950). [4 marks]",
+            "model": "<p>One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q1(b)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of Britain’s decision to hand Palestine over to the United Nations (1947). [4 marks]",
+            "model": "<p>One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Mini-Mock Q3",
+            "type": "8-mark-importance",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain the importance of Nasser for Egypt’s leadership of the Arab world in the years 1955–63. [8 marks]",
+            "model": "<p>First, Gamal Abdel Nasser made Egypt the champion of Arab anti-colonial defiance by standing up to Western powers between 1955 and 1956. Refusing Western alliance conditions after Israel’s 1955 Gaza raid, Nasser broke the Western arms monopoly through the September 1955 Soviet-backed Czech arms deal and nationalised the Anglo-French Suez Canal Company on 26 July 1956 after the USA cancelled Aswan High Dam loans. When US and Soviet pressure forced British, French, and Israeli forces to withdraw while Egypt kept the canal, Nasser emerged from the Suez Crisis with immense prestige across the Middle East.</p><p>Second, Nasser turned that prestige into concrete Pan-Arab political leadership, shown most clearly by the creation of the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s triumph over European imperialism, Syria merged with Egypt into a single Arab state under Nasser’s presidency, proving Cairo’s unmatched influence over Arab nationalism and opposition to Israel. Even after Syria left the union in 1961, Egypt remained the diplomatic leader of the Arab states heading into the 1964 Cairo Summit.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Gamal Abdel Nasser made Egypt the champion of Arab anti-colonial defiance by standing up to Western powers between 1955 and 1956. Refusing Western alliance conditions after Israel’s 1955 Gaza raid, Nasser broke the Western arms monopoly through the September 1955 Soviet-backed Czech arms deal and nationalised the Anglo-French Suez Canal Company on 26 July 1956 after the USA cancelled Aswan High Dam loans. When US and Soviet pressure forced British, French, and Israeli forces to withdraw while Egypt kept the canal, Nasser emerged from the Suez Crisis with immense prestige across the Middle East.</p><p>Second, Nasser turned that prestige into concrete Pan-Arab political leadership, shown most clearly by the creation of the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s triumph over European imperialism, Syria merged with Egypt into a single Arab state under Nasser’s presidency, proving Cairo’s unmatched influence over Arab nationalism and opposition to Israel. Even after Syria left the union in 1961, Egypt remained the diplomatic leader of the Arab states heading into the 1964 Cairo Summit.</p>",
+                "verdict": "AO1/AO2 (8/8 marks)."
+              }
+            }
           }
         ]
       },
@@ -15590,6 +15653,69 @@ export default {
             ],
             "inWorkbook": true,
             "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q1(a)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the PFLP airplane hijacks of 1970. [4 marks]",
+            "model": "<p>One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q1(b)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the OAPEC oil embargo during the Yom Kippur War (1973). [4 marks]",
+            "model": "<p>One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Mini-Mock Q3",
+            "type": "8-mark-importance",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain the importance of Israel’s consolidation of control of the occupied territories for Arab-Israeli relations in the years 1967–73. [8 marks]",
+            "model": "<p>First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>",
+                "verdict": "AO1/AO2 (8/8 marks)."
+              }
+            }
           }
         ]
       },
@@ -22589,6 +22715,111 @@ export default {
               "Oslo II (1995)"
             ],
             "inWorkbook": true
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 1",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Workout",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]",
+            "model": "<p>One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Workout",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the 1982 Israeli invasion of Lebanon. [4 marks]",
+            "model": "<p>One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 3",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Workout",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the Israel–Jordan peace treaty (1994). [4 marks]",
+            "model": "<p>One consequence of the October 1994 Israel–Jordan peace treaty signed by Prime Minister Yitzhak Rabin and King Hussein was full diplomatic normalisation and secure Eastern borders between the two neighbours. Unlocked by the 1993 Oslo I breakthrough with the PLO, the treaty ended forty-six years of formal war, settled border and Jordan River water-sharing disputes, and opened tourism, trade, and US debt relief for Jordan.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the October 1994 Israel–Jordan peace treaty signed by Prime Minister Yitzhak Rabin and King Hussein was full diplomatic normalisation and secure Eastern borders between the two neighbours. Unlocked by the 1993 Oslo I breakthrough with the PLO, the treaty ended forty-six years of formal war, settled border and Jordan River water-sharing disputes, and opened tourism, trade, and US debt relief for Jordan.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Mini-Mock Q1(a)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of US involvement in the Gulf War (1991). [4 marks]",
+            "model": "<p>One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>",
+                "verdict": "AO1/AO2 (4/4 marks)."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Mini-Mock Q3",
+            "type": "8-mark-importance",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock",
+            "workbook_source": "capstone",
+            "question": "Explain the importance of changing superpower policies and the end of the Cold War for attempts to find a solution in the Middle East. [8 marks]",
+            "model": "<p>First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.</p><p>Second, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.</p><p>Second, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.</p>",
+                "verdict": "AO1/AO2 (8/8 marks)."
+              }
+            }
           }
         ]
       },

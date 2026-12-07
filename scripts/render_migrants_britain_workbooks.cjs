@@ -836,7 +836,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum, eraMeta) {
         partB: `Describe one feature of ${feats[1] ? feats[1].name : 'aspect 2'}. [2 marks]`,
         partC: extra.partC,
         features: [
-          ...feats,
+          ...feats.slice(0, 2),
           { name: extra.partCName, answer: extra.partCAnswer },
         ],
         model: q1.model || '',

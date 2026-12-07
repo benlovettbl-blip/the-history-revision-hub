@@ -748,6 +748,24 @@ async function runSync(preferDataJs = false) {
     }
   }
 
+  // Step 5a-parity: Hard Workbook-to-App Exam Question Parity Gate (blocks drift)
+  if (unitId !== 'trip_ypres') {
+    console.log(
+      `\n[Step 5a-parity/6] 🛡️ Enforcing Workbook-to-App exam question parity for ${unitId}...`,
+    );
+    try {
+      execSync(`node scripts/audit_all_workbook_app_questions.cjs ${unitId}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.error(
+        `❌ Fatal: Printed workbook exam question(s) missing from data/${unitId}.json exam_practice/tasks. Build aborted.`,
+      );
+      return false;
+    }
+  }
+
   // Step 5b: Right-Hand Write-Up & Word-Bank Grounding Audit + Pedagogical Standards Audit
   if (unitId !== 'trip_ypres') {
     console.log(

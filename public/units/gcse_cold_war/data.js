@@ -6089,6 +6089,69 @@ export default {
                 "Berlin Crisis (1958)"
               ]
             }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 1",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the Long and Novikov telegrams (1946). [4 marks]",
+            "model": "<p>One consequence of the Long and Novikov telegrams in 1946 was a sharp hardening of mutual superpower distrust that ended wartime cooperation. Kennan’s Long Telegram (February 1946) convinced President Truman that the USSR sought to destroy rival capitalist power and had to be met with firm containment, while Novikov’s September 1946 telegram convinced Stalin that America sought \"world supremacy\", accelerating Moscow’s creation of Eastern European satellite states.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the Long and Novikov telegrams in 1946 was a sharp hardening of mutual superpower distrust that ended wartime cooperation. Kennan’s Long Telegram (February 1946) convinced President Truman that the USSR sought to destroy rival capitalist power and had to be met with firm containment, while Novikov’s September 1946 telegram convinced Stalin that America sought \"world supremacy\", accelerating Moscow’s creation of Eastern European satellite states.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of Cominform (1947) and Comecon (1949). [4 marks]",
+            "model": "<p>One consequence of establishing Cominform (September 1947) and Comecon (January 1949) was the strict political and economic binding of Eastern Europe’s satellite states to Moscow. Stalin used Cominform to enforce ideological obedience—expelling Tito’s independent Yugoslavia in 1948—while Comecon barred satellite governments from accepting American Marshall Aid and redirected their trade exclusively around Soviet industrial priorities.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of establishing Cominform (September 1947) and Comecon (January 1949) was the strict political and economic binding of Eastern Europe’s satellite states to Moscow. Stalin used Cominform to enforce ideological obedience—expelling Tito’s independent Yugoslavia in 1948—while Comecon barred satellite governments from accepting American Marshall Aid and redirected their trade exclusively around Soviet industrial priorities.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks (2 × 4m)",
+            "marks": 8,
+            "qCode": "Q1 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain two consequences of the formation of the Warsaw Pact (1955). [8 marks]",
+            "model": "<p>One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p><p>A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Two Developed Consequences (4+4m)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p><p>A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+              }
+            }
           }
         ]
       },
@@ -12436,6 +12499,94 @@ export default {
               ]
             },
             "inWorkbook": true
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 1",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of Khrushchev’s Berlin ultimatum (1958). [4 marks]",
+            "model": "<p>One consequence of Khrushchev’s November 1958 Berlin ultimatum was a three-year series of high-stakes superpower summit meetings between 1959 and 1961. Because neither Eisenhower nor Khrushchev wanted nuclear war over West Berlin, foreign ministers met at Geneva (May 1959) and the two leaders met personally at Camp David (September 1959), where Khrushchev temporarily withdrew his six-month deadline ahead of the 1960 Paris and 1961 Vienna summits.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of Khrushchev’s November 1958 Berlin ultimatum was a three-year series of high-stakes superpower summit meetings between 1959 and 1961. Because neither Eisenhower nor Khrushchev wanted nuclear war over West Berlin, foreign ministers met at Geneva (May 1959) and the two leaders met personally at Camp David (September 1959), where Khrushchev temporarily withdrew his six-month deadline ahead of the 1960 Paris and 1961 Vienna summits.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of Kennedy’s visit to West Berlin in 1963. [4 marks]",
+            "model": "<p>One consequence of Kennedy’s June 1963 visit to West Berlin was a major Cold War propaganda triumph for the West alongside reassurance for West Berliners. Addressing hundreds of thousands of cheering citizens with the words \"Ich bin ein Berliner\", Kennedy contrasted democratic freedom with a Communist system that had to build a concrete wall to keep its own people in, reaffirming that the USA would permanently defend West Berlin.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of Kennedy’s June 1963 visit to West Berlin was a major Cold War propaganda triumph for the West alongside reassurance for West Berliners. Addressing hundreds of thousands of cheering citizens with the words \"Ich bin ein Berliner\", Kennedy contrasted democratic freedom with a Communist system that had to build a concrete wall to keep its own people in, reaffirming that the USA would permanently defend West Berlin.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks (2 × 4m)",
+            "marks": 8,
+            "qCode": "Q1 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain two consequences of the construction of the Berlin Wall in 1961. [8 marks]",
+            "model": "<p>One consequence of the construction of the Berlin Wall from 13 August 1961 was an immediate end to East Germany’s crippling refugee \"brain drain\" at terrible human cost. By sealing the 43km border through Berlin with barbed wire, concrete slabs, watchtowers, and armed guards, the GDR stopped the exodus that had cost nearly three million citizens since 1949, stabilising East Germany’s economy while splitting families and killing over 130 escapees.</p><p>A second consequence was that the Wall paradoxically reduced the immediate danger of superpower war over Berlin while handing the West a lasting propaganda victory. As President Kennedy remarked that \"a wall is a hell of a lot better than a war\", Khrushchev abandoned his ultimatum to expel Western troops from West Berlin, while Kennedy’s June 1963 speech used the Wall worldwide as proof of Communist failure.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Two Developed Consequences (4+4m)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the construction of the Berlin Wall from 13 August 1961 was an immediate end to East Germany’s crippling refugee \"brain drain\" at terrible human cost. By sealing the 43km border through Berlin with barbed wire, concrete slabs, watchtowers, and armed guards, the GDR stopped the exodus that had cost nearly three million citizens since 1949, stabilising East Germany’s economy while splitting families and killing over 130 escapees.</p><p>A second consequence was that the Wall paradoxically reduced the immediate danger of superpower war over Berlin while handing the West a lasting propaganda victory. As President Kennedy remarked that \"a wall is a hell of a lot better than a war\", Khrushchev abandoned his ultimatum to expel Western troops from West Berlin, while Kennedy’s June 1963 speech used the Wall worldwide as proof of Communist failure.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "Q2 (Mini-Mock)",
+            "type": "narrative_8",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Write a narrative account analysing the key events in superpower relations over Cuba in the years 1959–62. [8 marks]",
+            "stimulus": [
+              "the Cuban Revolution (1959)",
+              "the Cuban Missile Crisis (1962)"
+            ],
+            "model": "<p>Following Fidel Castro’s overthrow of US-backed dictator Batista in the January 1959 Cuban Revolution, Castro nationalised American-owned land and sugar refineries, prompting President Eisenhower to impose a sugar embargo and sever diplomatic ties. Pushed toward Moscow for Soviet oil, trade, and weapons, Castro defeated 1,400 CIA-trained Cuban exiles at the Bay of Pigs in April 1961—humiliating President Kennedy and leading Castro to declare Cuba Communist and request Soviet military protection.</p><p>To deter a full-scale US invasion and counter American Jupiter missiles in Turkey, Nikita Khrushchev secretly shipped medium-range nuclear missiles to Cuba in 1962. When an American U-2 spy plane photographed the launch sites on 14 October 1962, triggering the Cuban Missile Crisis, Kennedy convened ExComm and announced a 500-mile US naval quarantine on 22 October while placing US nuclear forces on DEFCON 2; at the brink of war on 24 October, Soviet ships turned back before the blockade line.</p><p>Following urgent back-channel diplomacy between Robert Kennedy and Soviet Ambassador Dobrynin alongside Khrushchev’s two letters, Khrushchev agreed on 28 October 1962 to dismantle and withdraw all Soviet missiles from Cuba. In return, Kennedy publicly pledged not to invade Cuba and secretly agreed to remove US Jupiter missiles from Turkey, leading directly to the 1963 Moscow–Washington \"hotline\" and Limited Test Ban Treaty.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Analytical Narrative)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Following Fidel Castro’s overthrow of US-backed dictator Batista in the January 1959 Cuban Revolution, Castro nationalised American-owned land and sugar refineries, prompting President Eisenhower to impose a sugar embargo and sever diplomatic ties. Pushed toward Moscow for Soviet oil, trade, and weapons, Castro defeated 1,400 CIA-trained Cuban exiles at the Bay of Pigs in April 1961—humiliating President Kennedy and leading Castro to declare Cuba Communist and request Soviet military protection.</p><p>To deter a full-scale US invasion and counter American Jupiter missiles in Turkey, Nikita Khrushchev secretly shipped medium-range nuclear missiles to Cuba in 1962. When an American U-2 spy plane photographed the launch sites on 14 October 1962, triggering the Cuban Missile Crisis, Kennedy convened ExComm and announced a 500-mile US naval quarantine on 22 October while placing US nuclear forces on DEFCON 2; at the brink of war on 24 October, Soviet ships turned back before the blockade line.</p><p>Following urgent back-channel diplomacy between Robert Kennedy and Soviet Ambassador Dobrynin alongside Khrushchev’s two letters, Khrushchev agreed on 28 October 1962 to dismantle and withdraw all Soviet missiles from Cuba. In return, Kennedy publicly pledged not to invade Cuba and secretly agreed to remove US Jupiter missiles from Turkey, leading directly to the 1963 Moscow–Washington \"hotline\" and Limited Test Ban Treaty.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Analytical narrative sequencing trigger, process, and consequence with own knowledge."
+              }
+            }
           }
         ]
       },
@@ -18816,6 +18967,69 @@ export default {
                 "Soviet Troop Withdrawals",
                 "End of the Warsaw Pact (1 July 1991)"
               ]
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 1",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of SALT 1 (1972). [4 marks]",
+            "model": "<p>One consequence of SALT 1 in May 1972 was the first formal superpower cap on strategic nuclear launchers alongside major symbolic momentum for détente. By restricting both the USA and USSR to two Anti-Ballistic Missile (ABM) sites each and freezing ICBM and submarine launcher numbers for five years, Nixon and Brezhnev slowed the strategic arms race and paved the way for reciprocal Moscow–Washington summits (though MIRV warheads remained unrestricted).</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of SALT 1 in May 1972 was the first formal superpower cap on strategic nuclear launchers alongside major symbolic momentum for détente. By restricting both the USA and USSR to two Anti-Ballistic Missile (ABM) sites each and freezing ICBM and submarine launcher numbers for five years, Nixon and Brezhnev slowed the strategic arms race and paved the way for reciprocal Moscow–Washington summits (though MIRV warheads remained unrestricted).</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "Q1 Drill 2",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Explain one consequence of the Olympic boycotts (1980 and 1984). [4 marks]",
+            "model": "<p>One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the \"Second Cold War\". After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Consequence)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the \"Second Cold War\". After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>",
+                "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks (2 × 4m)",
+            "marks": 8,
+            "qCode": "Q1 (Mini-Mock)",
+            "type": "4-mark",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Explain two consequences of the Soviet invasion of Afghanistan (1979). [8 marks]",
+            "model": "<p>One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p><p>A second consequence was a costly decade-long guerrilla war (\"the USSR’s Vietnam\") that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>",
+            "model_tiers": {
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Two Developed Consequences (4+4m)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p><p>A second consequence was a costly decade-long guerrilla war (\"the USSR’s Vietnam\") that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>",
+                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+              }
             }
           }
         ]

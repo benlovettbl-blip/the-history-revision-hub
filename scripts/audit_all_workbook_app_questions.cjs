@@ -1,161 +1,234 @@
+#!/usr/bin/env node
+/**
+ * scripts/audit_all_workbook_app_questions.cjs
+ *
+ * Permanent Zero-Blindspot Global Workbook-to-App Exam Question Gate.
+ *
+ * Scans EVERY active `public/units/<unit>/pupil_workbook*.html` across ALL units
+ * (excluding markschemes) and verifies that 100% of genuine printed exam questions
+ * exist inside `data/<unit>.json` -> `lesson.exam_practice` / `lesson.tasks`
+ * (NEVER matching loosely against narrative prose).
+ *
+ * Exits with code 1 if ANY printed workbook exam question is missing from the app.
+ */
 const fs = require('fs');
 const path = require('path');
 
-function cleanQuestionStem(q) {
-  return q.toLowerCase()
-    .replace(/explain\s+one\s+way\s+in\s+which/g, '')
-    .replace(/explain\s+why/g, '')
-    .replace(/how\s+useful\s+(are|is)\s+sources?\s+[a-z0-9\s&,]+\s+for\s+an\s+enquiry\s+into/g, '')
-    .replace(/describe\s+two\s+features\s+of/g, '')
-    .replace(/give\s+two\s+reasons\s+why/g, '')
-    .replace(/how\s+far\s+do\s+you\s+agree\s+with\s+this\s+statement\??/g, '')
-    .replace(/how\s+far\s+do\s+you\s+agree\??/g, '')
-    .replace(/\[\d+\s*marks?\]/g, '')
+const ROOT = path.resolve(__dirname, '..');
+const PUB_UNITS_DIR = path.join(ROOT, 'public', 'units');
+const DATA_DIR = path.join(ROOT, 'data');
+
+const stripHtml = (s) =>
+  String(s || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&ndash;|&mdash;/g, '-')
+    .replace(/&bull;/g, ' ')
+    .replace(/&times;/g, 'x')
+    .replace(/&amp;/g, '&')
+    .replace(/&#39;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&quot;|&ldquo;|&rdquo;/g, '"')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+const norm = (s) =>
+  stripHtml(s)
+    .toLowerCase()
+    .replace(/\[\s*\d+\s*marks?[^\]]*\]/gi, '')
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+
+const STOP_WORDS = new Set([
+  'describe', 'feature', 'features', 'useful', 'enquiry', 'into', 'follow', 'find',
+  'more', 'about', 'explain', 'agree', 'statement', 'interpretation', 'interpretations',
+  'source', 'sources', 'marks', 'could', 'would', 'which', 'from', 'with', 'that',
+  'this', 'were', 'between', 'during', 'period', 'years', 'answer', 'using', 'context',
+  'historical', 'question', 'write', 'narrative', 'account', 'analysing', 'events',
+  'consequence', 'consequences', 'importance', 'similar', 'different', 'reasons',
+  'reason', 'suggest', 'main', 'difference', 'views', 'give', 'things', 'infer',
+  'convincing', 'authors', 'ways', 'following', 'these', 'their', 'what', 'when',
+]);
+
+function getActiveWorkbooks(dir) {
+  const all = fs
+    .readdirSync(dir)
+    .filter((f) => /^pupil_workbook.*\.html$/i.test(f) && !/markscheme/i.test(f));
+  const split = all.filter((f) => f !== 'pupil_workbook.html' && f !== 'pupil_workbook_MASTER.html');
+  return split.length > 0 ? split : all;
 }
 
-async function audit() {
-  console.log('======================================================================');
-  console.log('🔍 PRECISE AUDIT: SUBSTANTIVE WORKBOOK QUESTIONS VS APP DATA.JS');
-  console.log('======================================================================\n');
+function extractGenuineExamStems(html) {
+  const body = html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+  const pages = body.split(/(?=<div[^>]+class="[^"]*page[^"]*")/i).slice(1);
+  const qs = [];
 
-  const rootDir = path.resolve(__dirname, '..');
-  const unitsDir = path.join(rootDir, 'units');
-  const unitDirs = fs.readdirSync(unitsDir).filter(f => fs.statSync(path.join(unitsDir, f)).isDirectory());
+  const patterns = [
+    /(?:1\([a-z]\)\s*)?Describe (?:one|two) features? of [^.?\[\n]{8,180}[.?]/gi,
+    /Study Sources? [A-Z](?: and [A-Z])?\.\s*How useful (?:are|is) Sources? [^?\n]{15,240}\?/gi,
+    /(?:2\(b\)\([iv]+\)\s*)?Study Source [A-Z]\.\s*How could you follow up Source [A-Z] [^?\n]{15,220}\?/gi,
+    /Explain (?:one way in which|two consequences of|the importance of) [^.?\[\n]{15,240}[.?]/gi,
+    /(?:Question\s+\d+[^:]*:\s*|Mark:\s*\/\s*12\s*\d*\s*)?Explain why [^.?:\[\n]{15,200}\./gi,
+    /Write a narrative account analysing [^.?\[\n]{15,240}\./gi,
+    /Give two things you can infer from Source [A-Z] [^.?\[\n]{10,200}[.?]/gi,
+    /['"“][^'"”]{15,240}['"”]\s*How far do you agree[^?\n]{0,120}\?/gi,
+    /How far do you agree with Interpretation \d[^?\n]{10,220}\?/gi,
+    /How convincing is Interpretation [A-Z] [^?\n]{15,200}\?/gi,
+    /How does Interpretation [A-Z] differ from Interpretation [A-Z] [^?\n]{10,200}\?/gi,
+    /Why might the authors of Interpretations [A-Z] and [A-Z] have a different interpretation[^?\n]{0,180}\?/gi,
+  ];
 
-  const allDiscrepancies = [];
+  pages.forEach((p, idx) => {
+    const pNum = idx + 1;
+    // Skip cover (1) and back cover (last page)
+    if (pNum === 1 || pNum === pages.length) return;
+    const text = stripHtml(p);
 
-  for (const unitId of unitDirs) {
-    const dataJsPath = path.join(unitsDir, unitId, 'data.js');
-    if (!fs.existsSync(dataJsPath)) continue;
+    // Skip Key Topic Chronology & Causation table pages (contain historical summary statements, not exam stems)
+    const isChronologyConsolidation = /Sequencing\s+[\s\S]*?TASK A\s+Number Events/i.test(text);
 
-    let data;
-    try {
-      const fileUrl = 'file:///' + dataJsPath.replace(/\\/g, '/');
-      const module = await import(fileUrl);
-      data = module.default || module;
-    } catch (e) {
-      continue;
-    }
-
-    const lessons = data.lessons || [];
-
-    const wbPaths = [];
-    const checkDirs = [
-      path.join(rootDir, 'public', 'units', unitId),
-      path.join(rootDir, 'units', unitId)
-    ];
-
-    for (const dir of checkDirs) {
-      if (fs.existsSync(dir)) {
-        const files = fs.readdirSync(dir);
-        for (const file of files) {
-          if ((file.startsWith('pupil_workbook') || file.startsWith('workbook')) && file.endsWith('.html')) {
-            const fullPath = path.join(dir, file);
-            if (!wbPaths.some(p => path.basename(p) === file)) {
-              wbPaths.push(fullPath);
-            }
-          }
+    for (const pat of patterns) {
+      for (const m of text.matchAll(pat)) {
+        const q = m[0].trim();
+        if (q.length < 28) continue;
+        // Skip rubric / instruction / scaffold lines
+        if (/3 causal peel|paragraphs explaining why|this mattered for the question|identify 1 valid|evaluate both sources|pick a detail|own knowledge beyond stimulus|avoid 50\/50|private inventions for the wealthy|map university physicians|write 3 peel paragraphs|monastic hospitals practiced/i.test(q)) {
+          continue;
         }
+        // Skip non-exam chronology table bullets or Legal Doctrine card headings
+        if (isChronologyConsolidation && !/Describe (?:one|two) features?|How far do you agree|\[(?:4|6|8|12|16)\s*marks?\]/i.test(q)) {
+          continue;
+        }
+        if (/LEGAL DOCTRINE/i.test(text) && /classified the continent as nobody's land/i.test(q)) {
+          continue;
+        }
+        qs.push({ page: pNum, text: q });
       }
     }
+  });
 
-    if (wbPaths.length === 0) continue;
-
-    // Collect all substantive texts from data.js
-    const appSubstantiveStrings = [];
-    function extractStrings(obj) {
-      if (typeof obj === 'string') {
-        const cleaned = cleanQuestionStem(obj);
-        if (cleaned.length > 15) {
-          appSubstantiveStrings.push({ raw: obj, cleaned });
-        }
-      } else if (Array.isArray(obj)) {
-        obj.forEach(extractStrings);
-      } else if (obj && typeof obj === 'object') {
-        for (const k of Object.keys(obj)) {
-          extractStrings(obj[k]);
-        }
-      }
-    }
-    extractStrings(lessons);
-
-    let unitMismatches = 0;
-
-    for (const wbPath of wbPaths) {
-      const html = fs.readFileSync(wbPath, 'utf8');
-      const wbName = path.basename(wbPath);
-
-      const regexPatterns = [
-        /(?:Explain\s+one\s+way\s+in\s+which|Explain\s+why|How\s+useful\s+are|How\s+useful\s+is|Describe\s+two\s+features|Give\s+two\s+reasons)[^<\n\r]+\[\d+\s*marks?\]/gi,
-        /[“"][^”"]+[”"]\s*How\s+far\s+do\s+you\s+agree[^<\n\r]+\[\d+\s*marks?\]/gi
-      ];
-
-      const foundWbQuestions = new Set();
-      for (const regex of regexPatterns) {
-        const matches = html.matchAll(regex);
-        for (const m of matches) {
-          const qText = m[0].replace(/\s+/g, ' ').trim();
-          if (qText.toLowerCase().includes('continued') || qText.toLowerCase().includes('drill')) continue;
-          foundWbQuestions.add(qText);
-        }
-      }
-
-      foundWbQuestions.forEach(wbQ => {
-        const cleanWb = cleanQuestionStem(wbQ);
-        if (cleanWb.length < 15) return;
-
-        // Check if there's any item in appSubstantiveStrings that has strong overlap (>70% words)
-        const wbWords = cleanWb.split(' ').filter(w => w.length > 3);
-        
-        let bestScore = 0;
-        let bestMatch = null;
-
-        for (const appItem of appSubstantiveStrings) {
-          if (wbWords.length === 0) continue;
-          let matchCount = 0;
-          for (const w of wbWords) {
-            if (appItem.cleaned.includes(w)) matchCount++;
-          }
-          const score = matchCount / wbWords.length;
-          if (score > bestScore) {
-            bestScore = score;
-            bestMatch = appItem.raw;
-          }
-        }
-
-        // Also check if cleanWb is substring or appItem is substring
-        const isSub = appSubstantiveStrings.some(appItem => 
-          appItem.cleaned.includes(cleanWb) || cleanWb.includes(appItem.cleaned)
-        );
-
-        if (!isSub && bestScore < 0.70) {
-          unitMismatches++;
-          allDiscrepancies.push({
-            unitId,
-            workbook: wbName,
-            wbQuestion: wbQ,
-            bestScore: Math.round(bestScore * 100) + '%',
-            closestAppText: bestMatch ? bestMatch.substring(0, 100) + '...' : 'None'
-          });
-        }
-      });
-    }
-
-    console.log(`▶ [${unitId}]: checked ${wbPaths.length} workbooks, found ${unitMismatches} potential mismatch(es).`);
-  }
-
-  console.log('\n======================================================================');
-  console.log(`AUDIT COMPLETE: Found ${allDiscrepancies.length} substantive question discrepancies:`);
-  console.log('======================================================================\n');
-
-  allDiscrepancies.forEach((d, i) => {
-    console.log(`[${i + 1}] Unit: ${d.unitId} | Workbook: ${d.workbook}`);
-    console.log(`    Workbook Question: "${d.wbQuestion}"`);
-    console.log(`    Closest Match (${d.bestScore}): "${d.closestAppText}"\n`);
+  const seen = new Set();
+  return qs.filter((x) => {
+    const k = norm(x.text).slice(0, 72);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
   });
 }
 
-audit();
+function loadAppExamQuestions(unitId) {
+  const jsonPath = path.join(DATA_DIR, `${unitId}.json`);
+  if (!fs.existsSync(jsonPath)) return null;
+  const u = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  const list = [];
+  for (const l of u.lessons || []) {
+    const eps = Array.isArray(l.exam_practice)
+      ? l.exam_practice
+      : l.exam_practice?.questions || (l.exam_practice ? [l.exam_practice] : []);
+    for (const q of eps) {
+      const s = [
+        q.question,
+        q.prompt,
+        q.stem,
+        q.title,
+        ...(q.features || []).map((f) => `${f.name || ''} ${f.question || ''}`),
+      ]
+        .filter(Boolean)
+        .join(' ');
+      if (s) list.push(norm(s));
+    }
+    for (const t of l.tasks || []) {
+      const s = [t.question, t.prompt, t.title, t.description].filter(Boolean).join(' ');
+      if (s) list.push(norm(s));
+    }
+  }
+  return list;
+}
+
+function main() {
+  const targetUnitArg = process.argv.slice(2).find((a) => !a.startsWith('-'));
+  console.log('======================================================================');
+  console.log(
+    targetUnitArg
+      ? `🔍 WORKBOOK-TO-APP EXAM QUESTION PARITY GATE [${targetUnitArg}]`
+      : '🔍 GLOBAL WORKBOOK-TO-APP EXAM QUESTION PARITY GATE (ALL UNITS)',
+  );
+  console.log('======================================================================\n');
+
+  const unitDirs = targetUnitArg
+    ? [targetUnitArg].filter(
+        (u) =>
+          fs.existsSync(path.join(PUB_UNITS_DIR, u)) &&
+          fs.statSync(path.join(PUB_UNITS_DIR, u)).isDirectory(),
+      )
+    : fs
+        .readdirSync(PUB_UNITS_DIR)
+        .filter((u) => fs.statSync(path.join(PUB_UNITS_DIR, u)).isDirectory());
+
+  let totalWorkbooks = 0;
+  let totalQuestions = 0;
+  const failures = [];
+
+  for (const unitId of unitDirs) {
+    const appQs = loadAppExamQuestions(unitId);
+    if (!appQs) continue;
+    const dir = path.join(PUB_UNITS_DIR, unitId);
+    const files = getActiveWorkbooks(dir);
+    if (files.length === 0) continue;
+
+    for (const f of files) {
+      totalWorkbooks++;
+      const html = fs.readFileSync(path.join(dir, f), 'utf8');
+      const qs = extractGenuineExamStems(html);
+      totalQuestions += qs.length;
+
+      for (const q of qs) {
+        const nq = norm(q.text)
+          .replace(/^1\s+[a-z]\s+/, '')
+          .replace(/^2\s+b\s+[iv]+\s+/, '')
+          .replace(/^mark\s+12\s+\d*\s*/, '')
+          .replace(/study sources?\s+[a-z](?:\s+and\s+[a-z])?\s+/, '')
+          .trim();
+
+        const tokens = nq.split(' ').filter((w) => w.length > 3 && !STOP_WORDS.has(w));
+        if (tokens.length < 2) continue;
+
+        let best = 0;
+        for (const aq of appQs) {
+          let hit = 0;
+          for (const w of tokens) {
+            if (aq.includes(w)) hit++;
+          }
+          const score = hit / tokens.length;
+          if (score > best) best = score;
+        }
+
+        if (best < 0.72) {
+          failures.push({
+            unitId,
+            file: f,
+            page: q.page,
+            bestPct: Math.round(best * 100),
+            text: q.text,
+          });
+        }
+      }
+    }
+  }
+
+  console.log(
+    `Scanned ${totalWorkbooks} active pupil workbooks across ${unitDirs.length} unit directories (${totalQuestions} genuine exam stems).\n`
+  );
+
+  if (failures.length > 0) {
+    console.error(`❌ PARITY GATE FAILED: ${failures.length} printed workbook question(s) missing from app exam_practice/tasks:\n`);
+    for (const fail of failures) {
+      console.error(`  [${fail.unitId} | ${fail.file} p.${fail.page} | best=${fail.bestPct}%] ${fail.text}`);
+    }
+    process.exit(1);
+  }
+
+  console.log(`🎉 100% GLOBAL PARITY PASSED: All ${totalQuestions}/${totalQuestions} printed workbook exam questions are present in the digital app!`);
+}
+
+main();

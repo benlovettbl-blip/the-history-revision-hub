@@ -2234,32 +2234,43 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       });
     }
   } else if (unitId === 'edexcel_medicine') {
-    // 1. Q3 Similarity/Difference [4m] or Western Front Inference [4m]
+    const isWesternFront = /^lesson_5_/i.test(String(lesson?.id || ''));
+    // 1. Q3 Similarity/Difference [4m] or Western Front Q1 Features [6m / 4m]
     const q1 = rawQuestions.find(
       (q) =>
         q.type === 'similarity_difference_4m' ||
+        q.type === 'features_6m' ||
+        q.type === 'features_4m' ||
         q.type === 'source_inference_4m' ||
-        (q.tariff && q.tariff.toLowerCase().includes('4 mark'))
+        (q.tariff && (q.tariff.toLowerCase().includes('6 mark') || q.tariff.toLowerCase().includes('4 mark')))
     );
     if (q1) {
       const isSim = q1.type === 'similarity_difference_4m';
+      const isFeatures = isWesternFront || /features/i.test(String(q1.type || '')) || /describe one feature/i.test(String(q1.question || ''));
+      const is6m = q1.type === 'features_6m' || String(q1.tariff || '').includes('6');
       results.push({
         id: 'q1',
-        pillLabel: isSim ? 'Similarity/Diff [4m]' : 'Inference [4m]',
-        badge: isSim ? 'Edexcel Paper 1 • Q3 Similarity/Difference' : 'Edexcel Paper 1 (Section A) • Q1 Inference',
-        tariff: '4 Marks • 5 Mins',
+        pillLabel: isSim ? 'Similarity/Diff [4m]' : isFeatures ? (is6m ? 'Q1: Features [6m]' : 'Q1: Features [4m]') : 'Inference [4m]',
+        badge: isSim
+          ? 'Edexcel Paper 1 • Q3 Similarity/Difference'
+          : isFeatures
+            ? 'Edexcel Paper 1 (Section A) • Q1 Key Features'
+            : 'Edexcel Paper 1 (Section A) • Q1 Inference',
+        tariff: isFeatures && is6m ? '6 Marks (3 × 2m) • 7 Mins' : '4 Marks • 5 Mins',
         prompt: q1.question,
         stimulus: q1.prompt || null,
-        formulaTitle: isSim ? 'Direct Comparison Formula' : 'Two Inferences Formula',
+        formulaTitle: isSim ? 'Direct Comparison Formula' : isFeatures ? 'Feature + Specific Fact Formula' : 'Two Inferences Formula',
         formula: isSim
           ? 'State one clear point of similarity/difference, backed by specific evidence from both specified periods.'
-          : 'State two separate inferences supported by literal details or quotes from the Western Front source.',
+          : isFeatures
+            ? 'For each 2-mark part, identify 1 valid historical feature [1m] and add 1 specific supporting Western Front fact [1m].'
+            : 'State two separate inferences supported by literal details or quotes from the Western Front source.',
         tip: q1.examiner_tip || 'Keep answers concise and directly focused on the criteria.',
-        model: q1.model || q1.model_tiers?.tier_4m?.text || null,
+        model: q1.model || q1.model_tiers?.tier_6m?.text || q1.model_tiers?.tier_4m?.text || null,
       });
     }
 
-    // 2. Q4/Q5 Causation / Explain Why [12m]
+    // 2. Q4/Q5 Causation / Explain Why [12m] OR Western Front Q2(a) Utility [8m]
     const q2 = rawQuestions.find(
       (q) =>
         q.type === 'causal_explanation_12m' ||
@@ -2289,13 +2300,14 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       (q) =>
         q.type === 'judgement_essay_16m' ||
         q.type === 'source_utility_8m' ||
+        q.type === 'utility_8m' ||
         (q.tariff && (q.tariff.includes('16 mark') || q.tariff.includes('8 mark')))
     );
     if (q3) {
       const isEssay = q3.type === 'judgement_essay_16m' || (q3.tariff && q3.tariff.includes('16'));
       results.push({
         id: 'q3',
-        pillLabel: isEssay ? 'Judgement [16m]' : 'Utility [8m]',
+        pillLabel: isEssay ? 'Judgement [16m]' : 'Q2(a): Utility [8m]',
         badge: isEssay ? 'Edexcel Paper 1 • Q6 Judgement Essay' : 'Edexcel Paper 1 (Section A) • Q2(a) Utility',
         tariff: isEssay ? '16 Marks + 4 SPaG • 25 Mins' : '8 Marks • 12 Mins',
         prompt: q3.question,
@@ -2306,6 +2318,29 @@ function extractTopicExamQuestions(lesson, unitId, item) {
           : 'Evaluate utility of both Sources A and B using Content, Own Knowledge, and Provenance.',
         tip: q3.examiner_tip || 'Sustained judgement: explain why one factor or period was most decisive.',
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
+      });
+    }
+
+    // 4. Western Front Q2(b) Follow-Up Enquiries [4m each]
+    if (isWesternFront) {
+      const followUps = rawQuestions.filter(
+        (q) => q.type === 'follow_up_4m' || q.type === 'followup_4m'
+      );
+      followUps.forEach((fu, fIdx) => {
+        const roman = fIdx === 0 ? 'i' : 'ii';
+        results.push({
+          id: `q2b_${fIdx + 1}`,
+          pillLabel: `Q2(b)(${roman}): Follow-Up [4m]`,
+          badge: `Edexcel Paper 1 (Section A) • Q2(b)(${roman}) Follow-Up`,
+          tariff: '4 Marks • 5 Mins',
+          prompt: fu.question,
+          stimulus: fu.prompt || null,
+          formulaTitle: '4-Step Follow-Up Enquiry Formula',
+          formula:
+            '1. Quote a specific detail from the source. 2. Ask a linked historical question. 3. Name one specific contemporary archival source type. 4. Explain how that source answers your question.',
+          tip: fu.examiner_tip || 'Avoid generic answers like "a diary" or "a book" — name a specific wartime RAMC or military archive record.',
+          model: fu.model || fu.model_tiers?.tier_4m?.text || null,
+        });
       });
     }
   } else if (unitId === 'eee') {

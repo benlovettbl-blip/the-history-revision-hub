@@ -6090,6 +6090,203 @@ export default {
               }
             },
             "examiner_tip": "Link Mary’s arrival (1568) cleanly to Catholic plots (Northern Earls 1569, Ridolfi 1571, Throckmorton 1583, Babington 1586) rather than narrating her Scottish reign in detail. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or your essay is capped at 11/16 (top of Level 3)."
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(a)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of Elizabeth’s character and strengths. [2 marks]",
+            "model": "<p>One feature of Elizabeth’s character and strengths was her exceptional humanist education and linguistic skill. Tutored by Roger Ascham, she spoke Latin, French, Italian, and Greek fluently, enabling her to negotiate directly with foreign ambassadors and craft persuasive speeches to Parliament.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabeth’s character and strengths was her exceptional humanist education and linguistic skill. Tutored by Roger Ascham, she spoke Latin, French, Italian, and Greek fluently, enabling her to negotiate directly with foreign ambassadors and craft persuasive speeches to Parliament.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(b)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of religious divisions in England in 1558. [2 marks]",
+            "model": "<p>One feature of religious divisions in 1558 was the sharp geographical split between regions. While London, the south-east, and East Anglia strongly favoured Protestantism—reinforced by returning Marian exiles—northern and western shires under traditional earls remained deeply loyal to Roman Catholic Mass.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of religious divisions in 1558 was the sharp geographical split between regions. While London, the south-east, and East Anglia strongly favoured Protestantism—reinforced by returning Marian exiles—northern and western shires under traditional earls remained deeply loyal to Roman Catholic Mass.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the role of the Papacy and foreign powers in the Catholic challenge, 1559–69. [2 marks]",
+            "model": "<p>One feature of the Papacy’s role before 1569 was cautious restraint rather than active crusade. In 1566 Pope Pius V instructed English Catholics not to attend Anglican services, yet stopped short of excommunicating Elizabeth or backing military rebellion during the 1560s, limiting domestic Catholic resistance.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Papacy’s role before 1569 was cautious restraint rather than active crusade. In 1566 Pope Pius V instructed English Catholics not to attend Anglican services, yet stopped short of excommunicating Elizabeth or backing military rebellion during the 1560s, limiting domestic Catholic resistance.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(e)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of Elizabethan government in 1558. [2 marks]",
+            "model": "<p>One feature of Elizabethan government in 1558 was executive rule through the Privy Council. Elizabeth streamlined her Privy Council to 19 trusted nobles and administrators led by Principal Secretary William Cecil, meeting almost daily to manage finance, defence, and local Justices of the Peace.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabethan government in 1558 was executive rule through the Privy Council. Elizabeth streamlined her Privy Council to 19 trusted nobles and administrators led by Principal Secretary William Cecil, meeting almost daily to manage finance, defence, and local Justices of the Peace.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(f)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of Elizabeth’s financial weaknesses in 1558. [2 marks]",
+            "model": "<p>One feature of Elizabeth’s financial weaknesses in 1558 was the crippling £300,000 Crown debt inherited from Mary I’s French war. With ordinary royal revenue around £286,000 a year, the Crown relied on high-interest 14% loans from Antwerp bankers.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabeth’s financial weaknesses in 1558 was the crippling £300,000 Crown debt inherited from Mary I’s French war. With ordinary royal revenue around £286,000 a year, the Crown relied on high-interest 14% loans from Antwerp bankers.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "16 marks",
+            "marks": 16,
+            "qCode": "Blueprint B",
+            "type": "essay_16",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Essay Blueprint (p. 35)",
+            "workbook_source": "capstone",
+            "question": "‘Financial weaknesses were the main challenge facing Elizabeth at home and from abroad in 1558.’ How far do you agree? Explain your answer. [16 marks]",
+            "stimulus": [
+              "Crown debt",
+              "the French threat"
+            ],
+            "model": "",
+            "model_tiers": {
+              "tier_16m": {
+                "title": "16/16 Blueprint Plan ★",
+                "score": "16 / 16 Plan",
+                "level": "Printed Workbook Model Plan",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2. Structured 3-paragraph plan including independent own knowledge beyond the stimulus bullets."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Mini-Mock 1(a)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of Elizabeth’s religious settlement (1559). [2 marks]",
+            "model": "<p>One feature of Elizabeth’s religious settlement (1559) was the Act of Supremacy, which ended papal authority in England and named Elizabeth ‘Supreme Governor’ of the Church of England. All clergy and royal officials had to swear an Oath of Supremacy accepting her authority or lose their posts.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabeth’s religious settlement (1559) was the Act of Supremacy, which ended papal authority in England and named Elizabeth ‘Supreme Governor’ of the Church of England. All clergy and royal officials had to swear an Oath of Supremacy accepting her authority or lose their posts.</p>",
+                "verdict": "AO1 (2/2 marks). Valid feature + specific supporting fact."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Mini-Mock 1(b)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the problem of marriage for Elizabeth. [2 marks]",
+            "model": "<p>One feature of the problem of marriage was the no-win political choice between domestic and foreign suitors. Marrying an English courtier like Robert Dudley risked violent noble jealousy and faction, whereas marrying a foreign Catholic prince like Philip II risked foreign domination and Protestant anger.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the problem of marriage was the no-win political choice between domestic and foreign suitors. Marrying an English courtier like Robert Dudley risked violent noble jealousy and faction, whereas marrying a foreign Catholic prince like Philip II risked foreign domination and Protestant anger.</p>",
+                "verdict": "AO1 (2/2 marks). Valid feature + specific supporting fact."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Mini-Mock Q2",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why Elizabeth faced challenges to the religious settlement in the years 1559–69. [12 marks]",
+            "stimulus": [
+              "The Puritan challenge",
+              "Foreign powers"
+            ],
+            "model": "<p>First, radical domestic Puritans challenged the 1559 settlement as a ‘half-reformed’ compromise retaining popish superstitions. Returning Protestant exiles shaped by Geneva opposed crucifixes, organs, and clerical vestments, condemning the white linen surplice as ‘rags of Rome’. This sparked the 1562 Crucifix Controversy in the Royal Chapel and open defiance in 1566 when 37 London ministers refused to wear the surplice under Archbishop Matthew Parker and were dismissed.</p><p>Second, entrenched Catholic loyalty among northern nobles and rural gentry obstructed Protestant uniformity. Roughly one-third of peers and most northern JPs sympathised with Catholicism; many conformed outwardly on Sundays while remaining loyal to Rome in private. After Pope Pius V urged Catholics in 1566 to boycott Anglican worship and Catholic claimant Mary, Queen of Scots entered England in May 1568, the Earls of Northumberland and Westmorland launched the 1569 Revolt of the Northern Earls.</p><p>Finally, shifting actions by Catholic foreign powers heightened pressure on the settlement by the late 1560s. Although civil war in France distracted French intervention, Counter-Reformation hostility grew and Philip II sent the Duke of Alba with 10,000 Spanish troops to the Netherlands in 1567. Alongside the 1568 Genoese Loan crisis, Alba’s nearby army alarmed England and encouraged Catholic resistance.</p>",
+            "model_tiers": {
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Edexcel Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, radical domestic Puritans challenged the 1559 settlement as a ‘half-reformed’ compromise retaining popish superstitions. Returning Protestant exiles shaped by Geneva opposed crucifixes, organs, and clerical vestments, condemning the white linen surplice as ‘rags of Rome’. This sparked the 1562 Crucifix Controversy in the Royal Chapel and open defiance in 1566 when 37 London ministers refused to wear the surplice under Archbishop Matthew Parker and were dismissed.</p><p>Second, entrenched Catholic loyalty among northern nobles and rural gentry obstructed Protestant uniformity. Roughly one-third of peers and most northern JPs sympathised with Catholicism; many conformed outwardly on Sundays while remaining loyal to Rome in private. After Pope Pius V urged Catholics in 1566 to boycott Anglican worship and Catholic claimant Mary, Queen of Scots entered England in May 1568, the Earls of Northumberland and Westmorland launched the 1569 Revolt of the Northern Earls.</p><p>Finally, shifting actions by Catholic foreign powers heightened pressure on the settlement by the late 1560s. Although civil war in France distracted French intervention, Counter-Reformation hostility grew and Philip II sent the Duke of Alba with 10,000 Spanish troops to the Netherlands in 1567. Alongside the 1568 Genoese Loan crisis, Alba’s nearby army alarmed England and encouraged Catholic resistance.</p>",
+                "verdict": "AO1/AO2. Three analytical PEEL paragraphs including own knowledge beyond the stimulus bullets."
+              }
+            }
           }
         ],
         "examiner_tip": "Link Mary’s arrival (1568) cleanly to Catholic plots (Northern Earls 1569, Ridolfi 1571, Throckmorton 1583, Babington 1586) rather than narrating her Scottish reign in detail. Note: Paper 2 awards 0 SPaG marks."
@@ -13606,6 +13803,228 @@ export default {
               }
             },
             "examiner_tip": "Examiner Red Flag: avoid \"narrative dumps\" retelling the Armada battle hour-by-hour! Explain WHY English tactics (fireships, long-range cannon) + weather + Spanish leadership flaws caused defeat. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: address at least THREE distinct aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4."
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(a)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the Revolt of the Northern Earls, 1569–70. [2 marks]",
+            "model": "<p>One feature of the Revolt of the Northern Earls was its religious defiance against Elizabeth’s Protestant settlement. In November 1569, the Catholic Earls of Northumberland and Westmorland seized Durham Cathedral, tore up the English Bible and Prayer Book, and celebrated a traditional Latin Mass.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Revolt of the Northern Earls was its religious defiance against Elizabeth’s Protestant settlement. In November 1569, the Catholic Earls of Northumberland and Westmorland seized Durham Cathedral, tore up the English Bible and Prayer Book, and celebrated a traditional Latin Mass.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(b)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the Ridolfi Plot (1571). [2 marks]",
+            "model": "<p>One feature of the 1571 Ridolfi Plot was its plan for a coordinated foreign Catholic invasion and domestic coup. Italian banker Roberto Ridolfi arranged for 10,000 Spanish troops from the Netherlands to land in England while the Duke of Norfolk married Mary, Queen of Scots and deposed Elizabeth.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the 1571 Ridolfi Plot was its plan for a coordinated foreign Catholic invasion and domestic coup. Italian banker Roberto Ridolfi arranged for 10,000 Spanish troops from the Netherlands to land in England while the Duke of Norfolk married Mary, Queen of Scots and deposed Elizabeth.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the Throckmorton Plot (1583). [2 marks]",
+            "model": "<p>One feature of the 1583 Throckmorton Plot was joint Franco-Spanish Catholic involvement. Uncovered when Walsingham’s agents tortured courier Francis Throckmorton, the plot planned for the French Duke of Guise to invade Sussex financed by Spanish gold, leading to ambassador Mendoza’s expulsion.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the 1583 Throckmorton Plot was joint Franco-Spanish Catholic involvement. Uncovered when Walsingham’s agents tortured courier Francis Throckmorton, the plot planned for the French Duke of Guise to invade Sussex financed by Spanish gold, leading to ambassador Mendoza’s expulsion.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(e)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the Babington Plot (1586). [2 marks]",
+            "model": "<p>One feature of the 1586 Babington Plot was Walsingham’s interception of coded letters smuggled inside Chartley Hall beer barrels. Codebreaker Thomas Phelippes deciphered Mary Stuart’s 17 July reply explicitly endorsing Elizabeth’s assassination, providing the treason evidence that sealed Mary’s execution.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the 1586 Babington Plot was Walsingham’s interception of coded letters smuggled inside Chartley Hall beer barrels. Codebreaker Thomas Phelippes deciphered Mary Stuart’s 17 July reply explicitly endorsing Elizabeth’s assassination, providing the treason evidence that sealed Mary’s execution.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(f)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of political and religious rivalry between England and Spain. [2 marks]",
+            "model": "<p>One feature of Anglo-Spanish political and religious rivalry was conflict over the Protestant Dutch Revolt in the Spanish Netherlands. Elizabeth covertly sent loans, volunteers, and temporary harbour shelter to William of Orange’s rebels to stop Catholic Spain stationing a hostile army opposite the Thames.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Anglo-Spanish political and religious rivalry was conflict over the Protestant Dutch Revolt in the Spanish Netherlands. Elizabeth covertly sent loans, volunteers, and temporary harbour shelter to William of Orange’s rebels to stop Catholic Spain stationing a hostile army opposite the Thames.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Blueprint A",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Essay Blueprint (p. 35)",
+            "workbook_source": "capstone",
+            "question": "Explain why the Revolt of the Northern Earls took place in 1569–70. [12 marks]",
+            "stimulus": [
+              "the Duke of Norfolk",
+              "Catholicism in the north"
+            ],
+            "model": "<p><strong>Reason 1 (Stimulus 1):</strong> 1569 court plot for Catholic-sympathising Duke of Norfolk to marry Mary, Queen of Scots; Elizabeth sent Norfolk to the Tower (Oct 1569).</p><p><strong>Reason 2 (Stimulus 2):</strong> Deep northern Catholic loyalty; Protestant Bishop James Pilkington of Durham alienated local gentry; rebels held Latin Mass in Durham Cathedral.</p><p><strong>Reason 3 (Own Knowledge):</strong> Loss of noble political power & income under Elizabeth: Cecil and Protestant ‘new men’ replaced Northumberland and Westmorland in northern offices.</p>",
+            "model_tiers": {
+              "tier_12m": {
+                "title": "12/12 Blueprint Plan ★",
+                "score": "12 / 12 Plan",
+                "level": "Printed Workbook Model Plan",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Reason 1 (Stimulus 1):</strong> 1569 court plot for Catholic-sympathising Duke of Norfolk to marry Mary, Queen of Scots; Elizabeth sent Norfolk to the Tower (Oct 1569).</p><p><strong>Reason 2 (Stimulus 2):</strong> Deep northern Catholic loyalty; Protestant Bishop James Pilkington of Durham alienated local gentry; rebels held Latin Mass in Durham Cathedral.</p><p><strong>Reason 3 (Own Knowledge):</strong> Loss of noble political power & income under Elizabeth: Cecil and Protestant ‘new men’ replaced Northumberland and Westmorland in northern offices.</p>",
+                "verdict": "AO1/AO2. Structured 3-paragraph plan including independent own knowledge beyond the stimulus bullets."
+              }
+            }
+          },
+          {
+            "tariff": "16 marks",
+            "marks": 16,
+            "qCode": "Blueprint B",
+            "type": "essay_16",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Essay Blueprint (p. 35)",
+            "workbook_source": "capstone",
+            "question": "‘Drake’s raid on Cadiz (1587) was the main reason for the English victory over the Spanish Armada.’ How far do you agree? Explain your answer. [16 marks]",
+            "stimulus": [
+              "Cadiz harbour (1587)",
+              "English ship design and tactics"
+            ],
+            "model": "",
+            "model_tiers": {
+              "tier_16m": {
+                "title": "16/16 Blueprint Plan ★",
+                "score": "16 / 16 Plan",
+                "level": "Printed Workbook Model Plan",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2. Structured 3-paragraph plan including independent own knowledge beyond the stimulus bullets."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Mini-Mock 1(a)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of English direct involvement in the Netherlands. [2 marks]",
+            "model": "<p>One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch. Under its terms, Elizabeth agreed to fund and dispatch 7,400 English soldiers under Robert Dudley, Earl of Leicester, to protect Dutch Protestant rebels and Channel ports against Spain.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch. Under its terms, Elizabeth agreed to fund and dispatch 7,400 English soldiers under Robert Dudley, Earl of Leicester, to protect Dutch Protestant rebels and Channel ports against Spain.</p>",
+                "verdict": "AO1 (2/2 marks). Valid feature + specific supporting fact."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Mini-Mock 1(b)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the significance of Mary, Queen of Scots’ execution in 1587. [2 marks]",
+            "model": "<p>One feature of the significance of Mary’s execution in February 1587 was that it removed the main Catholic figurehead for domestic plots inside England while provoking international fury from Philip II of Spain, who accelerated preparations for the 1588 Armada to claim the English crown himself.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the significance of Mary’s execution in February 1587 was that it removed the main Catholic figurehead for domestic plots inside England while provoking international fury from Philip II of Spain, who accelerated preparations for the 1588 Armada to claim the English crown himself.</p>",
+                "verdict": "AO1 (2/2 marks). Valid feature + specific supporting fact."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Mini-Mock Q2",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why relations with Spain deteriorated in the years 1585–88. [12 marks]",
+            "stimulus": [
+              "English direct involvement in the Netherlands",
+              "Drake and the raid on Cadiz"
+            ],
+            "model": "<p>First, English direct military involvement in the Netherlands from August 1585 turned covert rivalry into open war with Spain. Alarmed by William of Orange’s assassination and the Franco-Spanish Catholic Treaty of Joinville (1584), Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 soldiers under Robert Dudley, Earl of Leicester, against Philip II’s commander, the Duke of Parma. When Dudley accepted the title ‘Governor-General’ in January 1586, Philip saw an intolerable challenge to Spanish rule, seizing English ships and preparing invasion.</p><p>Second, Francis Drake’s aggressive naval raids between 1585 and 1587 repeatedly humiliated Spain and provoked retaliation. After attacking Spanish ports in the Caribbean, Drake sailed into Cadiz harbour in April 1587 (‘singeing the King of Spain’s beard’), destroying around 30 Spanish ships and vital naval stores before raiding coastal shipping. Though delaying invasion twelve months, the public humiliation hardened Philip’s determination to crush England.</p><p>Finally, executing Catholic Mary, Queen of Scots at Fotheringhay Castle in February 1587 ended hopes of peaceful Catholic succession and sparked a religious crusade. Bypassing her Protestant son James VI, Mary left her English claim to Philip II, locking Spain onto launching the 130-ship Spanish Armada in May 1588.</p>",
+            "model_tiers": {
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Edexcel Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, English direct military involvement in the Netherlands from August 1585 turned covert rivalry into open war with Spain. Alarmed by William of Orange’s assassination and the Franco-Spanish Catholic Treaty of Joinville (1584), Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 soldiers under Robert Dudley, Earl of Leicester, against Philip II’s commander, the Duke of Parma. When Dudley accepted the title ‘Governor-General’ in January 1586, Philip saw an intolerable challenge to Spanish rule, seizing English ships and preparing invasion.</p><p>Second, Francis Drake’s aggressive naval raids between 1585 and 1587 repeatedly humiliated Spain and provoked retaliation. After attacking Spanish ports in the Caribbean, Drake sailed into Cadiz harbour in April 1587 (‘singeing the King of Spain’s beard’), destroying around 30 Spanish ships and vital naval stores before raiding coastal shipping. Though delaying invasion twelve months, the public humiliation hardened Philip’s determination to crush England.</p><p>Finally, executing Catholic Mary, Queen of Scots at Fotheringhay Castle in February 1587 ended hopes of peaceful Catholic succession and sparked a religious crusade. Bypassing her Protestant son James VI, Mary left her English claim to Philip II, locking Spain onto launching the 130-ship Spanish Armada in May 1588.</p>",
+                "verdict": "AO1/AO2. Three analytical PEEL paragraphs including own knowledge beyond the stimulus bullets."
+              }
+            }
           }
         ],
         "examiner_tip": "Examiner Red Flag: avoid \"narrative dumps\" retelling the Armada battle hour-by-hour! Explain WHY English tactics (fireships, long-range cannon) + weather + Spanish leadership flaws caused defeat. Note: Paper 2 awards 0 SPaG marks."
@@ -21228,6 +21647,207 @@ export default {
               }
             },
             "examiner_tip": "Examiner Red Flag: avoid vague claims like \"bad weather\" for the 1585–86 Virginia failure—name the late April departure, The Tiger hitting a sandbar (ruining seed corn), military/gentlemen settler imbalance, Ralph Lane’s leadership, and Algonquian hostility (Wingina). Keep focus on 1585–86 rather than 1587/1590. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or your essay is capped at 11/16 (top of Level 3)."
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(a)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of education in the home in early Elizabethan England. [2 marks]",
+            "model": "<p>One feature of education in the home was private tuition for children of the nobility. Wealthy noble boys and girls were taught at home by university-educated tutors in Latin, French, music, dancing, and horse-riding, though noble girls also learned needlework and household management.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of education in the home was private tuition for children of the nobility. Wealthy noble boys and girls were taught at home by university-educated tutors in Latin, French, music, dancing, and horse-riding, though noble girls also learned needlework and household management.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(b)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the theatre in early Elizabethan England. [2 marks]",
+            "model": "<p>One feature of the Elizabethan theatre was socially mixed yet physically tiered audiences inside open-air playhouses like The Theatre (1576). Poorer ‘groundlings’ paid just one penny to stand in the uncovered yard around the stage while wealthy gentry paid extra to sit in covered galleries.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Elizabethan theatre was socially mixed yet physically tiered audiences inside open-air playhouses like The Theatre (1576). Poorer ‘groundlings’ paid just one penny to stand in the uncovered yard around the stage while wealthy gentry paid extra to sit in covered galleries.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of changing attitudes towards the poor in early Elizabethan England. [2 marks]",
+            "model": "<p>One feature of changing attitudes towards the poor was Parliament’s recognition by the 1576 Poor Relief Act that some able-bodied people were genuinely unemployed rather than lazy criminals, leading parishes to provide raw wool and flax so the deserving unemployed could earn a living.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of changing attitudes towards the poor was Parliament’s recognition by the 1576 Poor Relief Act that some able-bodied people were genuinely unemployed rather than lazy criminals, leading parishes to provide raw wool and flax so the deserving unemployed could earn a living.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(d)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of Drake’s circumnavigation of the globe. [2 marks]",
+            "model": "<p>One feature of Drake’s 1577–80 circumnavigation was raiding Spanish Pacific ports and treasure ships along South America. Sailing the Golden Hind through the Strait of Magellan, Drake captured the Spanish galleon Cacafuego carrying £140,000 in silver and jewels before crossing the Pacific home.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Drake’s 1577–80 circumnavigation was raiding Spanish Pacific ports and treasure ships along South America. Sailing the Golden Hind through the Strait of Magellan, Drake captured the Spanish galleon Cacafuego carrying £140,000 in silver and jewels before crossing the Pacific home.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Q1 1(f)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the increase in vagabondage in early Elizabethan England. [2 marks]",
+            "model": "<p>One feature of the increase in vagabondage was rural eviction caused by land enclosure for sheep farming. As landlords fenced village arable fields into low-labour pastures, displaced farmhands wandered toward towns seeking work, fuelling gentry fears of crime and rebellion.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark (1 Feature + 1 Specific Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the increase in vagabondage was rural eviction caused by land enclosure for sheep farming. As landlords fenced village arable fields into low-labour pastures, displaced farmhands wandered toward towns seeking work, fuelling gentry fears of crime and rebellion.</p>",
+                "verdict": "AO1 (2/2 marks). Clear feature paired with precise Elizabethan historical detail."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Blueprint A",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Essay Blueprint (p. 35)",
+            "workbook_source": "capstone",
+            "question": "Explain why English sailors went on voyages of exploration in the years 1558–88. [12 marks]",
+            "stimulus": [
+              "the drive to expand trade",
+              "new technology on ships and sailing"
+            ],
+            "model": "<p><strong>Reason 1 (Stimulus 1):</strong> Antwerp cloth market disruption & Spanish embargoes hit woollen exports; merchants formed joint-stock companies for global trade.</p><p><strong>Reason 2 (Stimulus 2):</strong> Brass astrolabes, quadrants/back-staffs, Mercator’s 1569 map projection, and Hawkins’s sleek race-built galleons with lateen sails.</p><p><strong>Reason 3 (Own Knowledge):</strong> Privateering wealth & Protestant rivalry with Spain: Drake’s 1577–80 Golden Hind raid on the Cacafuego yielded a 4,700% investor return.</p>",
+            "model_tiers": {
+              "tier_12m": {
+                "title": "12/12 Blueprint Plan ★",
+                "score": "12 / 12 Plan",
+                "level": "Printed Workbook Model Plan",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Reason 1 (Stimulus 1):</strong> Antwerp cloth market disruption & Spanish embargoes hit woollen exports; merchants formed joint-stock companies for global trade.</p><p><strong>Reason 2 (Stimulus 2):</strong> Brass astrolabes, quadrants/back-staffs, Mercator’s 1569 map projection, and Hawkins’s sleek race-built galleons with lateen sails.</p><p><strong>Reason 3 (Own Knowledge):</strong> Privateering wealth & Protestant rivalry with Spain: Drake’s 1577–80 Golden Hind raid on the Cacafuego yielded a 4,700% investor return.</p>",
+                "verdict": "AO1/AO2. Structured 3-paragraph plan including independent own knowledge beyond the stimulus bullets."
+              }
+            }
+          },
+          {
+            "tariff": "16 marks",
+            "marks": 16,
+            "qCode": "Blueprint B",
+            "type": "essay_16",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Essay Blueprint (p. 35)",
+            "workbook_source": "capstone",
+            "question": "‘Education in the home and schools changed very little in early Elizabethan England.’ How far do you agree? Explain your answer. [16 marks]",
+            "stimulus": [
+              "grammar schools",
+              "petty and dame schools"
+            ],
+            "model": "",
+            "model_tiers": {
+              "tier_16m": {
+                "title": "16/16 Blueprint Plan ★",
+                "score": "16 / 16 Plan",
+                "level": "Printed Workbook Model Plan",
+                "badge": "Edexcel Benchmark",
+                "text": "",
+                "verdict": "AO1/AO2. Structured 3-paragraph plan including independent own knowledge beyond the stimulus bullets."
+              }
+            }
+          },
+          {
+            "tariff": "2 marks",
+            "marks": 2,
+            "qCode": "Mini-Mock 1(a)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_source": "capstone",
+            "question": "Describe one feature of the drive to expand trade in the Elizabethan era. [2 marks]",
+            "model": "<p>One feature of the drive to expand trade was establishing royal chartered joint-stock companies to bypass Spanish and Antwerp markets. Merchants pooled capital in the Muscovy Company (Russia) and Levant Company (1581, Ottoman Empire) while explorers like Martin Frobisher searched for a Northwest Passage to Asia.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Benchmark",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the drive to expand trade was establishing royal chartered joint-stock companies to bypass Spanish and Antwerp markets. Merchants pooled capital in the Muscovy Company (Russia) and Levant Company (1581, Ottoman Empire) while explorers like Martin Frobisher searched for a Northwest Passage to Asia.</p>",
+                "verdict": "AO1 (2/2 marks). Valid feature + specific supporting fact."
+              }
+            }
+          },
+          {
+            "tariff": "12 marks",
+            "marks": 12,
+            "qCode": "Mini-Mock Q2",
+            "type": "explain_why_12",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_source": "capstone",
+            "question": "Explain why the first settlement in Virginia failed. [12 marks]",
+            "stimulus": [
+              "Supplies and the voyage",
+              "Relations with Native Americans"
+            ],
+            "model": "<p>First, disastrous problems with the 1585 voyage and lost supplies crippled the Roanoke settlement from the moment it reached North America. Setting sail from Plymouth in April 1585—already too late in the agricultural year to plant spring crops—flagship Tiger struck a shallow sandbar at Ocracoke Inlet on 29 June 1585. Flooding seawater ruined almost all the expedition’s seed corn, salt, and gunpowder, leaving the settlers unable to grow harvests for the coming winter or preserve meat and fish.</p><p>Second, flawed recruitment and weak colonial planning compounded these supply shortages. Sir Walter Raleigh’s 107 all-male colonists lacked essential farming families, stone-masons, and fishermen: roughly half were soldiers and status-conscious gentlemen expecting easy gold or Native labour rather than manual agricultural toil, while military governor Ralph Lane clashed bitterly with naval commander Sir Richard Grenville. Without seed grain or farming skills, the garrison could never achieve self-sufficiency before Grenville sailed back to England for resupply.</p><p>Finally, deteriorating relations with local Algonquian Native Americans destroyed the settlers’ only remaining source of food and forced total evacuation in June 1586. Initially reliant on Chief Wingina’s Secotan people for corn and fish traps, Grenville torched the village of Aquascogoc over a missing silver cup, and as winter hunger bit, Wingina (renamed Pemisapan) refused to hand over scarce tribal grain stores and planned resistance. When Ralph Lane launched a preemptive ambush on 1 June 1586 and beheaded Wingina, surrounding tribes cut off all food supplies; facing starvation and retaliation, the surviving colonists abandoned Virginia aboard Francis Drake’s passing fleet on 18 June 1586.</p>",
+            "model_tiers": {
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Edexcel Benchmark)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, disastrous problems with the 1585 voyage and lost supplies crippled the Roanoke settlement from the moment it reached North America. Setting sail from Plymouth in April 1585—already too late in the agricultural year to plant spring crops—flagship Tiger struck a shallow sandbar at Ocracoke Inlet on 29 June 1585. Flooding seawater ruined almost all the expedition’s seed corn, salt, and gunpowder, leaving the settlers unable to grow harvests for the coming winter or preserve meat and fish.</p><p>Second, flawed recruitment and weak colonial planning compounded these supply shortages. Sir Walter Raleigh’s 107 all-male colonists lacked essential farming families, stone-masons, and fishermen: roughly half were soldiers and status-conscious gentlemen expecting easy gold or Native labour rather than manual agricultural toil, while military governor Ralph Lane clashed bitterly with naval commander Sir Richard Grenville. Without seed grain or farming skills, the garrison could never achieve self-sufficiency before Grenville sailed back to England for resupply.</p><p>Finally, deteriorating relations with local Algonquian Native Americans destroyed the settlers’ only remaining source of food and forced total evacuation in June 1586. Initially reliant on Chief Wingina’s Secotan people for corn and fish traps, Grenville torched the village of Aquascogoc over a missing silver cup, and as winter hunger bit, Wingina (renamed Pemisapan) refused to hand over scarce tribal grain stores and planned resistance. When Ralph Lane launched a preemptive ambush on 1 June 1586 and beheaded Wingina, surrounding tribes cut off all food supplies; facing starvation and retaliation, the surviving colonists abandoned Virginia aboard Francis Drake’s passing fleet on 18 June 1586.</p>",
+                "verdict": "AO1/AO2. Three analytical PEEL paragraphs including own knowledge beyond the stimulus bullets."
+              }
+            }
           }
         ],
         "examiner_tip": "Examiner Red Flag: avoid vague claims like \"bad weather\" for the 1585–86 Virginia failure—name the late April departure, The Tiger hitting a sandbar (ruining seed corn), military/gentlemen settler imbalance, Ralph Lane’s leadership, and Algonquian hostility (Wingina). Keep focus on 1585–86 rather than 1587/1590. Note: Paper 2 awards 0 SPaG marks."

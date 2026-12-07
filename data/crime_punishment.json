@@ -23460,11 +23460,11 @@
         "tariff": "4m Features + 8m Utility + 4m Follow-Up",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks]",
+            "question": "Q1. Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]",
             "features": [
               {
                 "name": "The 1881 Peabody Estate (Royal Mint Street)",
@@ -23473,11 +23473,15 @@
               {
                 "name": "Whitechapel Workhouses & Casual Wards",
                 "answer": "One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel."
+              },
+              {
+                "name": "Sweated Trades in Whitechapel",
+                "answer": "One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste."
               }
             ],
             "prompt": "Identify each feature clearly (1 mark) and develop each with precise Whitechapel detail—1881 Royal Mint Street, 286 flats, 3s–6s rent; Baker’s Row casual ward, family separation, oakum-picking (2nd mark).",
             "examiner_tip": "Do NOT explain causes on Q1—simply state two distinct characteristics backed by concrete Whitechapel facts for 4/4 in 5 minutes!",
-            "model": "<p>One feature of the <strong>Peabody Estate</strong> was that it opened in 1881 on cleared rookery land off Royal Mint Street, providing eleven brick blocks of 286 sanitary flats with flushing lavatories and shared laundries. However, weekly rents of three to six shillings paid strictly in advance priced out Whitechapel’s poorest casual labourers.<br><br>One feature of the <strong>Whitechapel workhouses</strong> (including Baker’s Row casual wards and South Grove infirmary) was deliberate Poor Law deterrence. Inmates wore rough uniforms, families were split into separate dormitories, and casual vagrants had to pick tarred oakum rope or break stones to earn basic gruel and a bed.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.</p><p><strong>1(b) [2/2]:</strong> One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel.</p><p><strong>1(c) [2/2]:</strong> One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Clear Characteristic + 1 Specific Fact) • 5m",
               "button_label": "Sentence Starters",
@@ -23491,37 +23495,31 @@
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Simple Statement",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (Assertion Only)",
-                "text": "<p>The Peabody Estate was better flats built in Whitechapel. The Whitechapel workhouses were harsh places for poor people.</p>",
-                "verdict": "AO1 (1–2 marks). Identifies basic ideas without supporting historical detail (dates, rents, oakum-picking, split dormitories)."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies The 1881 Peabody Estate (Royal Mint Street) without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Whitechapel Workhouses & Casual Wards without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Sweated Trades in Whitechapel without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_2m": {
-                "title": "2/4 One Feature Detailed",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Partial)",
-                "text": "<p>One feature of the Peabody Estate was that it opened in 1881 off Royal Mint Street with 286 sanitary flats charging 3s to 6s rent. Another feature was that Whitechapel had poor workhouses.</p>",
-                "verdict": "AO1 (2 marks). Feature (a) earns 2/2 with precise facts; Feature (b) lacks supporting detail on family separation or oakum-picking."
-              },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the <strong>Peabody Estate</strong> was that it opened in 1881 on cleared rookery land off Royal Mint Street, providing eleven brick blocks of 286 sanitary flats with flushing lavatories and shared laundries. However, weekly rents of three to six shillings paid strictly in advance priced out Whitechapel’s poorest casual labourers.<br><br>One feature of the <strong>Whitechapel workhouses</strong> (including Baker’s Row casual wards and South Grove infirmary) was deliberate Poor Law deterrence. Inmates wore rough uniforms, families were split into separate dormitories, and casual vagrants had to pick tarred oakum rope or break stones to earn basic gruel and a bed.</p>",
-                "verdict": "AO1 (4 marks). Full marks: two distinct features each developed with accurate Whitechapel evidence."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.</p><p><strong>1(b) [2/2]:</strong> One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel.</p><p><strong>1(c) [2/2]:</strong> One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 6 (Key Topic 5 Booklet (20p))"
+            "workbook_badge": "In Printed Workbook • Page 6",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5–Page 6 (Key Topic 5 Booklet (20p))",
+            "workbook_badge": "In Printed Workbook • Pages 5–6",
             "question": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into housing conditions and poverty in Whitechapel, c1870–c1900? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Charles Booth’s Poverty Map (1889) + Dr John Liddle’s Sanitary Report (1881)",
@@ -23611,73 +23609,142 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "sourceBadge": "SOURCE A",
-            "question": "Q2(b). Study Source A. How could you follow up Source A to find out more about household overcrowding and occupations inside Whitechapel’s poorest rookery streets? In your answer, you must give the question you would ask and the type of source you would use. [4 marks]",
-            "followup_table": {
-              "detail": "Solid black poverty shading along Flower and Dean Street and Dorset Street just east of Commercial Street (\"Lowest class: vicious, semi-criminal\").",
-              "question": "How many residents per room—and which sweated or casual occupations—were recorded inside tenements on Flower and Dean Street in 1891?",
-              "source_type": "1891 Census returns for Whitechapel (enumerators’ street books for Flower and Dean Street) alongside Charles Booth’s original police-beat survey notebooks.",
-              "how_helps": "Census enumerators’ schedules list every named householder’s room count, age, birthplace, and trade per address, testing statistically how overcrowded and casually employed Booth’s black-shaded tenements actually were."
-            },
-            "prompt": "Complete all 4 linked rows: (1) Specific detail from Source A, (2) Focused historical question on overcrowding/occupations, (3) Specific archival record (1891 Whitechapel Census returns), (4) How that record answers your question.",
-            "examiner_tip": "Never write vague source types like \"books\" or \"newspapers\"—name a precise local record such as the 1891 Whitechapel Census returns or Whitechapel Board of Works housing records! Never write \"the internet\", \"a textbook\", or a generic \"diary from 1888\" (0 marks)—name specific archives such as H Division / MEPO 3 records, Charles Booth’s survey, lodging house registers, The Jewish Chronicle, or the East London Observer.",
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong><br>The solid black blocks shading Flower and Dean Street and Dorset Street (\"Lowest class: vicious, semi-criminal\").<br><br><strong>Question I would ask:</strong><br>How many inhabitants per room and what types of sweated or casual jobs were recorded in Flower and Dean Street tenements?<br><br><strong>What type of source I could use:</strong><br>The 1891 Census enumerators’ returns for Flower and Dean Street in Whitechapel (or Charles Booth’s original street survey notebooks).<br><br><strong>How this might help answer my question:</strong><br>Census returns record the number of occupied rooms, household size, and exact occupation at each numbered tenement, allowing me to calculate overcrowding and employment patterns behind Booth’s black shading.</p>",
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about public concern over Whitechapel’s slum rookeries and crime in 1888? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "John Tenniel, “The Nemesis of Neglect” • Punch Magazine",
+            "followUpParts": [
+              "A shadowy figure marked \"CRIME\" stalking out of neglected Whitechapel tenements and damp cellar steps.",
+              "What did Whitechapel Medical Officers and Parliament report about whether slum conditions directly bred violent crime and disease in the 1880s?",
+              "Whitechapel District Board of Works Sanitary Reports alongside the 1888 House of Lords Select Committee on the Sweating System.",
+              "Official sanitary and parliamentary reports provide street-level death rates, lodging conditions, and witness depositions testing whether Punch’s link between slums and crime matched reality."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>A shadowy figure marked \"CRIME\" stalking out of neglected Whitechapel tenements and damp cellar steps.<br><br><strong>Question I would ask:</strong><br>What did Whitechapel Medical Officers and Parliament report about whether slum conditions directly bred violent crime and disease in the 1880s?<br><br><strong>Type of source I could use:</strong><br>Whitechapel District Board of Works Sanitary Reports alongside the 1888 House of Lords Select Committee on the Sweating System.<br><br><strong>How this might help answer my question:</strong><br>Official sanitary and parliamentary reports provide street-level death rates, lodging conditions, and witness depositions testing whether Punch’s link between slums and crime matched reality.</p>",
             "scaffolding": {
-              "acronym": "1 Detail + 1 Linked Question + 1 Specific Archive + 1 Explanation • 5m",
-              "button_label": "Follow-Up Starters",
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source A that I would follow up: The solid black shading on...",
-                "Question I would ask: How many people per room and what jobs...?",
-                "What type of source I could use: 1891 Whitechapel Census returns / housing records...",
-                "How this might help answer my question: It lists each address’s inhabitants and trades so..."
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
               ]
             },
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Detail Only",
                 "score": "1 / 4 Marks",
-                "level": "Level 1 (Incomplete)",
-                "text": "<p>Detail: Black streets on Booth’s map.<br>Question: Why were people in Whitechapel poor?</p>",
-                "verdict": "AO3 (1 mark). Valid visual detail, but question is overly broad and omits archival source and explanation."
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> A shadowy figure marked \"CRIME\" stalking out of neglected Whitechapel tenements and damp cellar steps.</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
               },
               "tier_2m": {
-                "title": "2/4 Vague Source Type",
+                "title": "2/4 Detail + Question",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail: Black blocks on Flower and Dean Street.<br>Question: How many people lived in each house on Flower and Dean Street?<br>Source: Old history books about London.</p>",
-                "verdict": "AO3 (2 marks). Valid detail and linked question, but \"history books\" is not a primary archival source."
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> A shadowy figure marked \"CRIME\" stalking out of neglected Whitechapel tenements and damp cellar steps.<br><strong>Question:</strong> What did Whitechapel Medical Officers and Parliament report about whether slum conditions directly bred violent crime and disease in the 1880s?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong><br>The solid black blocks shading Flower and Dean Street and Dorset Street (\"Lowest class: vicious, semi-criminal\").<br><br><strong>Question I would ask:</strong><br>How many inhabitants per room and what types of sweated or casual jobs were recorded in Flower and Dean Street tenements?<br><br><strong>What type of source I could use:</strong><br>The 1891 Census enumerators’ returns for Flower and Dean Street in Whitechapel (or Charles Booth’s original street survey notebooks).<br><br><strong>How this might help answer my question:</strong><br>Census returns record the number of occupied rooms, household size, and exact occupation at each numbered tenement, allowing me to calculate overcrowding and employment patterns behind Booth’s black shading.</p>",
-                "verdict": "AO3 (4 marks). All four elements tightly aligned using an authentic KT5 local archival source."
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>A shadowy figure marked \"CRIME\" stalking out of neglected Whitechapel tenements and damp cellar steps.<br><br><strong>Question I would ask:</strong><br>What did Whitechapel Medical Officers and Parliament report about whether slum conditions directly bred violent crime and disease in the 1880s?<br><br><strong>Type of source I could use:</strong><br>Whitechapel District Board of Works Sanitary Reports alongside the 1888 House of Lords Select Committee on the Sweating System.<br><br><strong>How this might help answer my question:</strong><br>Official sanitary and parliamentary reports provide street-level death rates, lodging conditions, and witness depositions testing whether Punch’s link between slums and crime matched reality.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 7 (Key Topic 5 Booklet (20p))",
-            "followUpParts": [
-              "The solid black blocks shading Flower and Dean Street and Dorset Street (\"Lowest class: vicious, semi-criminal\").",
-              "How many inhabitants per room and what types of sweated or casual jobs were recorded in Flower and Dean Street tenements?",
-              "The 1891 Census enumerators’ returns for Flower and Dean Street in Whitechapel (or Charles Booth’s original street survey notebooks).",
-              "Census returns record the number of occupied rooms, household size, and exact occupation at each numbered tenement, allowing me to calculate overcrowding and employment patterns behind Booth’s black shading."
-            ],
             "sources": [
               {
-                "id": "cp_l5_1_wb_source_a",
-                "letter": "A",
+                "id": "cp_lesson_5_1_wb_src_c",
+                "letter": "C",
                 "type": "visual",
-                "title": "Source A: Charles Booth’s Descriptive Map of London Poverty — Whitechapel Sheet (1889)",
-                "image": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
-                "caption": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\").",
-                "citation": "LSE Charles Booth Archive / Wikimedia Commons (1889, Public Domain).",
-                "provenance_clue": "Created by social researcher Charles Booth using School Board visitors and police reports to map East London poverty street by street; highly reliable for showing where extreme poverty clustered, though middle-class moral labels (\"vicious, semi-criminal\") conflated poverty with criminality."
+                "image": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
+                "title": "Source C (Visual): John Tenniel, “The Nemesis of Neglect” • Punch Magazine (29 September 1888)",
+                "caption": "John Tenniel’s Punch cartoon (29 September 1888) depicting a spectral killer branded “CRIME” emerging from Whitechapel’s neglected slum courts.",
+                "citation": "John Tenniel, “The Nemesis of Neglect” • Punch Magazine (29 September 1888)",
+                "provenance": "John Tenniel, “The Nemesis of Neglect” • Punch Magazine (29 September 1888)",
+                "teacher_notes": {
+                  "source_context": "John Tenniel’s Punch cartoon (29 September 1888) depicting a spectral killer branded “CRIME” emerging from Whitechapel’s neglected slum courts. Class Discussion: What key detail in Source C raises a question that requires cross-checking with another contemporary archival record?"
+                },
+                "source_context": "John Tenniel’s Punch cartoon (29 September 1888) depicting a spectral killer branded “CRIME” emerging from Whitechapel’s neglected slum courts. Class Discussion: What key detail in Source C raises a question that requires cross-checking with another contemporary archival record?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about why destitute residents avoided Whitechapel’s workhouses and casual wards? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Dr Thomas Barnardo, Night and Day (Stepney Causeway)",
+            "followUpParts": [
+              "\"They would sooner freeze upon the slates than face the workhouse master and the oakum shed.\"",
+              "How many destitute people entered—or were turned away from—Whitechapel’s Baker’s Row casual ward and South Grove workhouse during winter 1887–88?",
+              "Whitechapel Poor Law Union Guardians’ Minute Books and Baker’s Row Casual Ward admission and punishment registers (London Metropolitan Archives).",
+              "Workhouse admission ledgers and Guardians’ minutes record nightly bed numbers, oakum-picking tasks, and disciplinary punishments, testing whether deterrence truly drove paupers onto the streets."
+            ],
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>\"They would sooner freeze upon the slates than face the workhouse master and the oakum shed.\"<br><br><strong>Question I would ask:</strong><br>How many destitute people entered—or were turned away from—Whitechapel’s Baker’s Row casual ward and South Grove workhouse during winter 1887–88?<br><br><strong>Type of source I could use:</strong><br>Whitechapel Poor Law Union Guardians’ Minute Books and Baker’s Row Casual Ward admission and punishment registers (London Metropolitan Archives).<br><br><strong>How this might help answer my question:</strong><br>Workhouse admission ledgers and Guardians’ minutes record nightly bed numbers, oakum-picking tasks, and disciplinary punishments, testing whether deterrence truly drove paupers onto the streets.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> \"They would sooner freeze upon the slates than face the workhouse master and the oakum shed.\"</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> \"They would sooner freeze upon the slates than face the workhouse master and the oakum shed.\"<br><strong>Question:</strong> How many destitute people entered—or were turned away from—Whitechapel’s Baker’s Row casual ward and South Grove workhouse during winter 1887–88?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>\"They would sooner freeze upon the slates than face the workhouse master and the oakum shed.\"<br><br><strong>Question I would ask:</strong><br>How many destitute people entered—or were turned away from—Whitechapel’s Baker’s Row casual ward and South Grove workhouse during winter 1887–88?<br><br><strong>Type of source I could use:</strong><br>Whitechapel Poor Law Union Guardians’ Minute Books and Baker’s Row Casual Ward admission and punishment registers (London Metropolitan Archives).<br><br><strong>How this might help answer my question:</strong><br>Workhouse admission ledgers and Guardians’ minutes record nightly bed numbers, oakum-picking tasks, and disciplinary punishments, testing whether deterrence truly drove paupers onto the streets.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "cp_lesson_5_1_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From Dr Thomas Barnardo, Night and Day (Stepney Causeway) (c. 1870)",
+                "content": "“Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the casual ward, the eldest boy shuddered and answered that they would sooner freeze upon the slates than face the workhouse master and the oakum shed.”",
+                "citation": "Dr Thomas Barnardo, Night and Day (Stepney Causeway) (c. 1870)",
+                "provenance": "Dr Thomas Barnardo, Night and Day (Stepney Causeway) (c. 1870)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Dr Thomas Barnardo, Night and Day (Stepney Causeway) (c. 1870). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Dr Thomas Barnardo, Night and Day (Stepney Causeway) (c. 1870). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
             ]
           }
@@ -24943,11 +25010,11 @@
         "tariff": "4m Features + 8m Utility + 4m Follow-Up",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks]",
+            "question": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of Irish migration or Fenian and anarchist tensions in Whitechapel, c1870–c1900. [2 marks]",
             "features": [
               {
                 "name": "Common Lodging Houses (\"Doss-Houses\")",
@@ -24956,11 +25023,15 @@
               {
                 "name": "1880s Eastern European Jewish Migration",
                 "answer": "One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens."
+              },
+              {
+                "name": "Irish Migration & Political Tension",
+                "answer": "One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End."
               }
             ],
             "prompt": "State each feature clearly (1m) and back it with crisp Whitechapel facts: >200 houses, ~8,500 beds, 4d/8d/2d rope; post-1881 Russian pogroms, >30,000 Yiddish-speaking refugees, Brick Lane / Jewish Board of Guardians (2nd m).",
             "examiner_tip": "Include exact numbers (200+ houses, ~8,500 beds, 4d; 1881, >30,000 refugees, 95% streets) so both features score an instant 2/2!",
-            "model": "<p>One feature of <strong>common lodging houses</strong> in Whitechapel was that over 200 \"doss-houses\" rented around 8,500 beds by the night—charging fourpence for a single bed, eightpence for couples, or twopence to lean across a rope. Because strangers paid cash nightly and moved constantly, they created a fluctuating population without ties to the community.<br><br>One feature of <strong>Jewish migration during the 1880s</strong> was that over 30,000 Yiddish-speaking refugees fled Russian and Polish pogroms after Tsar Alexander II’s 1881 assassination. Settling densely around Spitalfields and Brick Lane (up to 95% of some streets), many worked in tailoring sweatshops and relied on the Jewish Board of Guardians rather than workhouses.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.</p><p><strong>1(b) [2/2]:</strong> One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens.</p><p><strong>1(c) [2/2]:</strong> One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Clear Characteristic + 1 Specific Fact) • 5m",
               "button_label": "Sentence Starters",
@@ -24974,37 +25045,31 @@
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Simple Assertion",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (General)",
-                "text": "<p>Common lodging houses were cheap places to sleep for one night. Many Jewish immigrants moved to Whitechapel in the 1880s.</p>",
-                "verdict": "AO1 (1–2 marks). Valid basic statements lacking supporting Whitechapel detail."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Common Lodging Houses (\"Doss-Houses\") without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies 1880s Eastern European Jewish Migration without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Irish Migration & Political Tension without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_2m": {
-                "title": "2/4 One Feature Detailed",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Partial)",
-                "text": "<p>One feature of common lodging houses was that over 200 doss-houses rented 8,500 beds for 4d a night or 2d over a rope. Another feature was Jewish people moving to East London.</p>",
-                "verdict": "AO1 (2 marks). Full 2/2 on lodging houses; add 1881 pogroms, >30,000 Yiddish-speaking refugees, and Spitalfields/Brick Lane for 4/4."
-              },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of <strong>common lodging houses</strong> in Whitechapel was that over 200 \"doss-houses\" rented around 8,500 beds by the night—charging fourpence for a single bed, eightpence for couples, or twopence to lean across a rope. Because strangers paid cash nightly and moved constantly, they created a fluctuating population without ties to the community.<br><br>One feature of <strong>Jewish migration during the 1880s</strong> was that over 30,000 Yiddish-speaking refugees fled Russian and Polish pogroms after Tsar Alexander II’s 1881 assassination. Settling densely around Spitalfields and Brick Lane (up to 95% of some streets), many worked in tailoring sweatshops and relied on the Jewish Board of Guardians rather than workhouses.</p>",
-                "verdict": "AO1 (4 marks). Precise statistical and contextual detail across both features."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.</p><p><strong>1(b) [2/2]:</strong> One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens.</p><p><strong>1(c) [2/2]:</strong> One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 10 (Key Topic 5 Booklet (20p))"
+            "workbook_badge": "In Printed Workbook • Page 10",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9–Page 10 (Key Topic 5 Booklet (20p))",
+            "workbook_badge": "In Printed Workbook • Pages 9–10",
             "question": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into living conditions and transience in Whitechapel’s common lodging houses? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Dorset Street Photograph (c1900) + Hugh Edward Hoare’s Lodging-House Account (Sept 1888)",
@@ -25094,74 +25159,141 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "sourceBadge": "SOURCE B",
-            "question": "Q2(b). Study Source B. How could you follow up Source B to find out more about how transience in Whitechapel’s common lodging houses hindered police crime investigations? In your answer, you must give the question you would ask and the type of source you would use. [4 marks]",
-            "followup_table": {
-              "detail": "\"Few stay above two nights together, nor does any man ask his neighbour’s true name.\"",
-              "question": "How often were H Division police unable to trace theft or assault suspects because witnesses in common lodging houses knew them only by nicknames?",
-              "source_type": "Local police records from H Division Leman Street station (Occurrence Books, charge sheets, and CID house-to-house lodging-house inquiry logs, 1888).",
-              "how_helps": "H Division station charge sheets and detective inquiry logs record whether deputies or fellow lodgers could supply a suspect’s real name and next address, showing directly how transient anonymity obstructed arrests."
-            },
-            "prompt": "Link (1) Hoare’s quote on two-night stays / unknown names -> (2) Focused policing question -> (3) Local H Division Leman Street police records / CID lodging-house logs -> (4) How those records answer your question.",
-            "examiner_tip": "Make sure all four rows form ONE unbroken chain about transience hindering policing! Never write \"the internet\", \"a textbook\", or a generic \"diary from 1888\" (0 marks)—name specific archives such as H Division / MEPO 3 records, Charles Booth’s survey, lodging house registers, The Jewish Chronicle, or the East London Observer.",
-            "model": "<p><strong>Detail in Source B that I would follow up:</strong><br>\"Few stay above two nights together, nor does any man ask his neighbour’s true name.\"<br><br><strong>Question I would ask:</strong><br>How frequently did H Division detectives fail to trace suspects in Whitechapel common lodging houses because deputies and lodgers did not know their real names?<br><br><strong>What type of source I could use:</strong><br>Local police records from H Division Leman Street station (Occurrence Books and 1888 CID lodging-house inquiry reports).<br><br><strong>How this might help answer my question:</strong><br>Station Occurrence Books and detective house-to-house logs record witness statements from lodging-house deputies, showing how often suspects escaped capture by moving beds under aliases.</p>",
+            "workbook_badge": "In Printed Workbook • Page 11",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about working hours and living conditions among Jewish migrants near Brick Lane? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Abraham Mund, House of Lords Sweating Committee",
+            "followUpParts": [
+              "\"Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.\"",
+              "How typical were sixteen-hour days and crowded garret tailoring workshops across Spitalfields and Brick Lane in 1888?",
+              "Factory Inspectors’ Reports and full witness transcripts of the 1888–89 House of Lords Select Committee on the Sweating System (Parliamentary Papers).",
+              "Official factory inspections and sworn depositions compare wage rates, workshop dimensions, and hours across dozens of East End tailors rather than relying on one testimony."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>\"Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.\"<br><br><strong>Question I would ask:</strong><br>How typical were sixteen-hour days and crowded garret tailoring workshops across Spitalfields and Brick Lane in 1888?<br><br><strong>Type of source I could use:</strong><br>Factory Inspectors’ Reports and full witness transcripts of the 1888–89 House of Lords Select Committee on the Sweating System (Parliamentary Papers).<br><br><strong>How this might help answer my question:</strong><br>Official factory inspections and sworn depositions compare wage rates, workshop dimensions, and hours across dozens of East End tailors rather than relying on one testimony.</p>",
             "scaffolding": {
-              "acronym": "1 Quote/Detail + 1 Focused Question + 1 Specific Archive + 1 Explanation • 5m",
-              "button_label": "Follow-Up Starters",
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source B that I would follow up: \"Few stay above two nights together...\"",
-                "Question I would ask: How often did H Division officers fail to trace suspects in lodging houses because...?",
-                "What type of source I could use: Local police records from H Division Leman Street station...",
-                "How this might help answer my question: These station logs record deputy interviews showing..."
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
               ]
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/4 Single Element",
+                "title": "1/4 Detail Only",
                 "score": "1 / 4 Marks",
-                "level": "Level 1 (Incomplete)",
-                "text": "<p>Detail: \"nor does any man ask his neighbour’s true name.\"<br>Question: What were the lodgers’ real names?</p>",
-                "verdict": "AO3 (1 mark). Valid detail, but question cannot be answered generally and omits archival source."
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> \"Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.\"</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
               },
               "tier_2m": {
-                "title": "2/4 Partial Chain",
+                "title": "2/4 Detail + Question",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail: \"Few stay above two nights together.\"<br>Question: Did criminals hide in lodging houses from police?<br>Source: Newspapers.</p>",
-                "verdict": "AO3 (2 marks). Valid detail and question, but \"Newspapers\" is too vague compared to H Division Leman Street police records."
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> \"Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.\"<br><strong>Question:</strong> How typical were sixteen-hour days and crowded garret tailoring workshops across Spitalfields and Brick Lane in 1888?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source B that I would follow up:</strong><br>\"Few stay above two nights together, nor does any man ask his neighbour’s true name.\"<br><br><strong>Question I would ask:</strong><br>How frequently did H Division detectives fail to trace suspects in Whitechapel common lodging houses because deputies and lodgers did not know their real names?<br><br><strong>What type of source I could use:</strong><br>Local police records from H Division Leman Street station (Occurrence Books and 1888 CID lodging-house inquiry reports).<br><br><strong>How this might help answer my question:</strong><br>Station Occurrence Books and detective house-to-house logs record witness statements from lodging-house deputies, showing how often suspects escaped capture by moving beds under aliases.</p>",
-                "verdict": "AO3 (4 marks). Tightly linked four-step enquiry grounded in local H Division police records."
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>\"Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.\"<br><br><strong>Question I would ask:</strong><br>How typical were sixteen-hour days and crowded garret tailoring workshops across Spitalfields and Brick Lane in 1888?<br><br><strong>Type of source I could use:</strong><br>Factory Inspectors’ Reports and full witness transcripts of the 1888–89 House of Lords Select Committee on the Sweating System (Parliamentary Papers).<br><br><strong>How this might help answer my question:</strong><br>Official factory inspections and sworn depositions compare wage rates, workshop dimensions, and hours across dozens of East End tailors rather than relying on one testimony.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 5 Booklet (20p))",
-            "followUpParts": [
-              "\"Few stay above two nights together, nor does any man ask his neighbour’s true name.\"",
-              "How often were H Division police unable to trace theft or assault suspects because witnesses in common lodging houses knew them only by nicknames?",
-              "Local police records from H Division Leman Street station (Occurrence Books, charge sheets, and CID house-to-house lodging-house inquiry logs, 1888).",
-              "H Division station charge sheets and detective inquiry logs show real cases where lodging-house searches stalled because transient lodgers had moved on or used false names."
-            ],
             "sources": [
               {
-                "id": "cp_l5_2_wb_source_b",
-                "letter": "B",
+                "id": "cp_lesson_5_2_wb_src_c",
+                "letter": "C",
                 "type": "written",
-                "title": "Source B: Hugh Edward Hoare’s Eyewitness Account Inside a Whitechapel Lodging House (1888)",
-                "citation": "Hugh Edward Hoare, National Review / Cambridge Independent Press (14 September 1888, Public Domain).",
-                "content": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women were sitting on long wooden benches round the fire... On the first floor were the beds for couples at eightpence, and above that a large dormitory for single men. Few stay above two nights together, nor does any man ask his neighbour’s true name.",
-                "provenance_clue": "Published in the Cambridge Independent Press on 14 September 1888 at the height of the Whitechapel murder panic by middle-class observer Hugh Edward Hoare; provides vivid insider detail on the 4d/8d fee structure and rapid nightly turnover, though written from an outsider’s perspective for shocked provincial readers.",
-                "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sB.mp3",
-                "studio_voice_label": "Hugh Edward Hoare’s Eyewitness A…"
+                "title": "Source C: From Abraham Mund, House of Lords Sweating Committee (1888)",
+                "content": "“When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.”",
+                "citation": "Abraham Mund, House of Lords Sweating Committee (1888)",
+                "provenance": "Abraham Mund, House of Lords Sweating Committee (1888)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Abraham Mund, House of Lords Sweating Committee (1888). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Abraham Mund, House of Lords Sweating Committee (1888). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about anti-Jewish tension and “Leather Apron” scapegoating in Whitechapel during September 1888? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "East London Observer Report on Anti-Jewish Disturbances",
+            "followUpParts": [
+              "\"Threatening crowds gathered along Whitechapel Road... repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the murders.\"",
+              "How many extra H Division constables were deployed to prevent anti-Jewish riots—and what arrests followed—in Whitechapel during September 1888?",
+              "Metropolitan Police H Division Daily Occurrence Books and Home Office / MEPO 3 telegrams on John Pizer (\"Leather Apron\") and East End disorder.",
+              "Police Occurrence Books and MEPO 3 dispatches log exact patrol deployments, arrests for threatening behaviour, and how detectives cleared John Pizer’s alibi."
+            ],
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>\"Threatening crowds gathered along Whitechapel Road... repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the murders.\"<br><br><strong>Question I would ask:</strong><br>How many extra H Division constables were deployed to prevent anti-Jewish riots—and what arrests followed—in Whitechapel during September 1888?<br><br><strong>Type of source I could use:</strong><br>Metropolitan Police H Division Daily Occurrence Books and Home Office / MEPO 3 telegrams on John Pizer (\"Leather Apron\") and East End disorder.<br><br><strong>How this might help answer my question:</strong><br>Police Occurrence Books and MEPO 3 dispatches log exact patrol deployments, arrests for threatening behaviour, and how detectives cleared John Pizer’s alibi.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> \"Threatening crowds gathered along Whitechapel Road... repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the murders.\"</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> \"Threatening crowds gathered along Whitechapel Road... repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the murders.\"<br><strong>Question:</strong> How many extra H Division constables were deployed to prevent anti-Jewish riots—and what arrests followed—in Whitechapel during September 1888?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>\"Threatening crowds gathered along Whitechapel Road... repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the murders.\"<br><br><strong>Question I would ask:</strong><br>How many extra H Division constables were deployed to prevent anti-Jewish riots—and what arrests followed—in Whitechapel during September 1888?<br><br><strong>Type of source I could use:</strong><br>Metropolitan Police H Division Daily Occurrence Books and Home Office / MEPO 3 telegrams on John Pizer (\"Leather Apron\") and East End disorder.<br><br><strong>How this might help answer my question:</strong><br>Police Occurrence Books and MEPO 3 dispatches log exact patrol deployments, arrests for threatening behaviour, and how detectives cleared John Pizer’s alibi.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "cp_lesson_5_2_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From East London Observer Report on Anti-Jewish Disturbances (September 1888)",
+                "content": "“Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the Buck’s Row and Hanbury Street murders. Several shops kept their shutters bolted while extra constables patrolled the pavement.”",
+                "citation": "East London Observer Report on Anti-Jewish Disturbances (September 1888)",
+                "provenance": "East London Observer Report on Anti-Jewish Disturbances (September 1888)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from East London Observer Report on Anti-Jewish Disturbances (September 1888). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from East London Observer Report on Anti-Jewish Disturbances (September 1888). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
             ]
           }
@@ -26427,11 +26559,11 @@
         "tariff": "4m Features + 8m Utility + 4m Follow-Up",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks]",
+            "question": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs (such as the Bessarabian Tigers) stretched H Division policing. [2 marks]",
             "features": [
               {
                 "name": "Work of an H Division ‘Beat Constable’",
@@ -26440,11 +26572,15 @@
               {
                 "name": "Protection Rackets in Whitechapel",
                 "answer": "One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly \"protection\" payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence."
+              },
+              {
+                "name": "Pubs, Alcohol & Gang Extortion",
+                "answer": "One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted \"protection\" money from Yiddish-speaking shopkeepers too frightened to testify."
               }
             ],
             "prompt": "Give 1 clear characteristic + 1 crisp supporting detail for each: (a) Leman St H Division fixed route at 2.5 mph with truncheon, whistle & bullseye lantern; (b) Bessarabian Tigers / Odessians extorting shopkeepers via property damage and witness intimidation.",
             "examiner_tip": "Name specific equipment (truncheon, 1884 whistle, bullseye lantern) and specific gangs (Bessarabian Tigers, Odessians) for an effortless 4/4!",
-            "model": "<p>One feature of the work of an <strong>H Division ‘beat constable’</strong> was patrolling a fixed street route out of Leman Street station at a steady 2.5 mph pace to deter crime. Equipped with a wooden truncheon, a brass whistle, and a shuttered bullseye lantern, constables checked doors, questioned suspicious loiterers, and reported every incident to their sergeant.<br><br>One feature of <strong>protection rackets</strong> in Whitechapel was organised extortion by violent gangs such as the Bessarabian Tigers and the Odessians. They demanded regular cash from vulnerable small businesses to \"protect\" their premises, smashing windows and beating traders who refused while terrifying witnesses out of testifying to police.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.</p><p><strong>1(b) [2/2]:</strong> One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly \"protection\" payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence.</p><p><strong>1(c) [2/2]:</strong> One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted \"protection\" money from Yiddish-speaking shopkeepers too frightened to testify.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Clear Characteristic + 1 Specific Fact) • 5m",
               "button_label": "Sentence Starters",
@@ -26458,37 +26594,31 @@
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Simple Statement",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (General)",
-                "text": "<p>Beat constables walked around Whitechapel streets to stop crime. Protection rackets were gangs who took money from shops.</p>",
-                "verdict": "AO1 (1–2 marks). Valid outline statements, but lacks equipment/routine detail and named gang examples."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies Work of an H Division ‘Beat Constable’ without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies Protection Rackets in Whitechapel without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Pubs, Alcohol & Gang Extortion without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_2m": {
-                "title": "2/4 One Feature Detailed",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Partial)",
-                "text": "<p>One feature of an H Division beat constable was walking a fixed beat from Leman Street carrying a truncheon, whistle, and bullseye lantern to deter thieves. Protection rackets were bad gangs.</p>",
-                "verdict": "AO1 (2 marks). Feature (a) scores 2/2; add Bessarabian Tigers, smashed property, and witness fear on Feature (b)."
-              },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the work of an <strong>H Division ‘beat constable’</strong> was patrolling a fixed street route out of Leman Street station at a steady 2.5 mph pace to deter crime. Equipped with a wooden truncheon, a brass whistle, and a shuttered bullseye lantern, constables checked doors, questioned suspicious loiterers, and reported every incident to their sergeant.<br><br>One feature of <strong>protection rackets</strong> in Whitechapel was organised extortion by violent gangs such as the Bessarabian Tigers and the Odessians. They demanded regular cash from vulnerable small businesses to \"protect\" their premises, smashing windows and beating traders who refused while terrifying witnesses out of testifying to police.</p>",
-                "verdict": "AO1 (4 marks). Accurate, specific historical detail on both features."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.</p><p><strong>1(b) [2/2]:</strong> One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly \"protection\" payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence.</p><p><strong>1(c) [2/2]:</strong> One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted \"protection\" money from Yiddish-speaking shopkeepers too frightened to testify.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 14 (Key Topic 5 Booklet (20p))"
+            "workbook_badge": "In Printed Workbook • Page 14",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 13–Page 14 (Key Topic 5 Booklet (20p))",
+            "workbook_badge": "In Printed Workbook • Pages 13–14",
             "question": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the difficulties of policing Whitechapel in the late 1880s? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Punch \"Blind-Man’s Buff\" Cartoon (22 Sept 1888) + H Division Night Beat Report (1888)",
@@ -26578,74 +26708,142 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "sourceBadge": "SOURCE B",
-            "question": "Q2(b). Study Source B. How could you follow up Source B to find out more about violent assaults on H Division beat constables in Whitechapel? In your answer, you must give the question you would ask and the type of source you would use. [4 marks]",
-            "followup_table": {
-              "detail": "\"A hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.\"",
-              "question": "How many H Division constables were injured or prosecuting attackers for assaulting police on night beats around Flower and Dean Street in 1888?",
-              "source_type": "Thames Police Court magistrates’ registers and H Division Leman Street station Occurrence and Divisional Surgeon injury logs (1888).",
-              "how_helps": "Station surgeon injury logs and Thames Police Court charge books record every prosecuted assault on an H Division constable by street, time, and weapon, testing whether night-beat attacks were as frequent as Source B claims."
-            },
-            "prompt": "Connect (1) \"hail of brickbats or empty bottles...\" -> (2) Statistical question on assaults against H Division police -> (3) Thames Police Court registers / Leman St Occurrence & surgeon logs -> (4) How they verify frequency.",
-            "examiner_tip": "Remember: petty street assaults on constables went to Thames Police Court (local magistrates) and Leman Street station logs—NOT the Old Bailey (which tried major felonies like murder)! Never write \"the internet\", \"a textbook\", or a generic \"diary from 1888\" (0 marks)—name specific archives such as H Division / MEPO 3 records, Charles Booth’s survey, lodging house registers, The Jewish Chronicle, or the East London Observer.",
-            "model": "<p><strong>Detail in Source B that I would follow up:</strong><br>\"A hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.\"<br><br><strong>Question I would ask:</strong><br>How many H Division beat constables were injured by crowds or brought charges for assaulting an officer in Whitechapel during 1888?<br><br><strong>What type of source I could use:</strong><br>Local police records from Leman Street station (Occurrence Books and Divisional Surgeon injury registers) alongside Thames Police Court charge sheets.<br><br><strong>How this might help answer my question:</strong><br>Divisional injury logs and magistrates’ court registers record exact dates, streets, and injuries whenever constables were attacked making arrests, showing statistically how common crowd violence against H Division really was.</p>",
+            "workbook_badge": "In Printed Workbook • Page 15",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how H Division disciplined constables or organised night beats in 1888? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Metropolitan Police Instruction Book (HMSO)",
+            "followUpParts": [
+              "\"The Constable will patrol his beat steadily at two-and-a-half miles per hour... and use his truncheon only as a last extremity.\"",
+              "How strictly did H Division inspectors enforce fixed beat speeds, and how often were constables punished for drinking or leaving their beat in 1888?",
+              "Metropolitan Police H Division Defaulters’ Books, Beat Duty Rosters, and Commissioner Sir Charles Warren’s Police Orders (1886–88).",
+              "Defaulters’ Books and station duty rosters reveal real disciplinary offences, beat timings, and staffing shortages behind the ideal rules printed in the Instruction Book."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>\"The Constable will patrol his beat steadily at two-and-a-half miles per hour... and use his truncheon only as a last extremity.\"<br><br><strong>Question I would ask:</strong><br>How strictly did H Division inspectors enforce fixed beat speeds, and how often were constables punished for drinking or leaving their beat in 1888?<br><br><strong>Type of source I could use:</strong><br>Metropolitan Police H Division Defaulters’ Books, Beat Duty Rosters, and Commissioner Sir Charles Warren’s Police Orders (1886–88).<br><br><strong>How this might help answer my question:</strong><br>Defaulters’ Books and station duty rosters reveal real disciplinary offences, beat timings, and staffing shortages behind the ideal rules printed in the Instruction Book.</p>",
             "scaffolding": {
-              "acronym": "1 Quote/Detail + 1 Linked Question + 1 Specific Archive + 1 Explanation • 5m",
-              "button_label": "Follow-Up Starters",
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source B that I would follow up: \"A hail of brickbats or empty bottles greets the officer...\"",
-                "Question I would ask: How many H Division constables were injured on night beats in 1888?",
-                "What type of source I could use: Local H Division Leman Street Occurrence Books and Thames Police Court registers...",
-                "How this might help answer my question: These records log every arrest and officer injury by street..."
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
               ]
             },
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Detail Only",
                 "score": "1 / 4 Marks",
-                "level": "Level 1 (Incomplete)",
-                "text": "<p>Detail: People threw bricks and bottles at the officer.<br>Question: Why did people hate the police?</p>",
-                "verdict": "AO3 (1 mark). Valid quote, but broad question and missing source/explanation."
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> \"The Constable will patrol his beat steadily at two-and-a-half miles per hour... and use his truncheon only as a last extremity.\"</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
               },
               "tier_2m": {
-                "title": "2/4 Partial",
+                "title": "2/4 Detail + Question",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail: \"hail of brickbats or empty bottles greets the officer\".<br>Question: How many Whitechapel policemen were injured by bricks in 1888?<br>Source: Police files.</p>",
-                "verdict": "AO3 (2–3 marks). Good question; specify \"H Division Leman Street Occurrence Books / Thames Police Court registers\" and explain how they answer it."
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> \"The Constable will patrol his beat steadily at two-and-a-half miles per hour... and use his truncheon only as a last extremity.\"<br><strong>Question:</strong> How strictly did H Division inspectors enforce fixed beat speeds, and how often were constables punished for drinking or leaving their beat in 1888?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source B that I would follow up:</strong><br>\"A hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.\"<br><br><strong>Question I would ask:</strong><br>How many H Division beat constables were injured by crowds or brought charges for assaulting an officer in Whitechapel during 1888?<br><br><strong>What type of source I could use:</strong><br>Local police records from Leman Street station (Occurrence Books and Divisional Surgeon injury registers) alongside Thames Police Court charge sheets.<br><br><strong>How this might help answer my question:</strong><br>Divisional injury logs and magistrates’ court registers record exact dates, streets, and injuries whenever constables were attacked making arrests, showing statistically how common crowd violence against H Division really was.</p>",
-                "verdict": "AO3 (4 marks). Precise local policing and magistrates’ archives matched to the exact source detail."
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>\"The Constable will patrol his beat steadily at two-and-a-half miles per hour... and use his truncheon only as a last extremity.\"<br><br><strong>Question I would ask:</strong><br>How strictly did H Division inspectors enforce fixed beat speeds, and how often were constables punished for drinking or leaving their beat in 1888?<br><br><strong>Type of source I could use:</strong><br>Metropolitan Police H Division Defaulters’ Books, Beat Duty Rosters, and Commissioner Sir Charles Warren’s Police Orders (1886–88).<br><br><strong>How this might help answer my question:</strong><br>Defaulters’ Books and station duty rosters reveal real disciplinary offences, beat timings, and staffing shortages behind the ideal rules printed in the Instruction Book.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 15 (Key Topic 5 Booklet (20p))",
-            "followUpParts": [
-              "\"A hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.\"",
-              "How many H Division beat constables were injured by crowds or brought charges for assaulting an officer in Whitechapel during 1888?",
-              "Local police records from Leman Street station (Occurrence Books and Divisional Surgeon injury registers) alongside Thames Police Court charge sheets.",
-              "Divisional injury logs and magistrates’ court registers record exact dates, streets, and injuries whenever constables were attacked making arrests, showing statistically how common crowd violence against H Division really was."
-            ],
             "sources": [
               {
-                "id": "cp_l5_3_wb_source_b",
-                "letter": "B",
+                "id": "cp_lesson_5_3_wb_src_c",
+                "letter": "C",
                 "type": "written",
-                "title": "Source B: H Division Night Sergeant’s Beat Report on Patrolling Flower and Dean Street (1888)",
-                "citation": "Metropolitan Police H Division Records / East End Policing Inquiries (1888, Public Domain).",
-                "content": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves slip through back passages into the next street, and a hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.",
-                "provenance_clue": "Internal H Division night-beat operational report from 1888; gives authentic frontline evidence on how narrow interconnected alleys, lookouts, and crowd hostility thwarted lone beat constables, though police officers had reason to stress street hostility when defending missed arrests to superiors.",
-                "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sB.mp3",
-                "studio_voice_label": "H Division Night Sergeant’s Beat…"
+                "title": "Source C: From Metropolitan Police Instruction Book (HMSO) (1886)",
+                "content": "“The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.”",
+                "citation": "Metropolitan Police Instruction Book (HMSO) (1886)",
+                "provenance": "Metropolitan Police Instruction Book (HMSO) (1886)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Metropolitan Police Instruction Book (HMSO) (1886). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Metropolitan Police Instruction Book (HMSO) (1886). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about street crowding and everyday theft on Wentworth Street in the 1870s–80s? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "Gustave Doré, Crowded Wentworth Street, Whitechapel",
+            "followUpParts": [
+              "Packed crowds of street traders, families, and open tenement doorways lining narrow Wentworth Street.",
+              "What types of street thefts and assaults were tried from Wentworth Street and Spitalfields market in the 1870s and 1880s?",
+              "Thames Police Court magistrates’ charge registers and Illustrated Police News local court reports for Spitalfields/Whitechapel.",
+              "Thames Police Court registers list day-to-day summary prosecutions for pickpocketing, street obstruction, and assault on named Whitechapel streets."
+            ],
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>Packed crowds of street traders, families, and open tenement doorways lining narrow Wentworth Street.<br><br><strong>Question I would ask:</strong><br>What types of street thefts and assaults were tried from Wentworth Street and Spitalfields market in the 1870s and 1880s?<br><br><strong>Type of source I could use:</strong><br>Thames Police Court magistrates’ charge registers and Illustrated Police News local court reports for Spitalfields/Whitechapel.<br><br><strong>How this might help answer my question:</strong><br>Thames Police Court registers list day-to-day summary prosecutions for pickpocketing, street obstruction, and assault on named Whitechapel streets.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> Packed crowds of street traders, families, and open tenement doorways lining narrow Wentworth Street.</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> Packed crowds of street traders, families, and open tenement doorways lining narrow Wentworth Street.<br><strong>Question:</strong> What types of street thefts and assaults were tried from Wentworth Street and Spitalfields market in the 1870s and 1880s?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>Packed crowds of street traders, families, and open tenement doorways lining narrow Wentworth Street.<br><br><strong>Question I would ask:</strong><br>What types of street thefts and assaults were tried from Wentworth Street and Spitalfields market in the 1870s and 1880s?<br><br><strong>Type of source I could use:</strong><br>Thames Police Court magistrates’ charge registers and Illustrated Police News local court reports for Spitalfields/Whitechapel.<br><br><strong>How this might help answer my question:</strong><br>Thames Police Court registers list day-to-day summary prosecutions for pickpocketing, street obstruction, and assault on named Whitechapel streets.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "cp_lesson_5_3_wb_src_d",
+                "letter": "D",
+                "type": "visual",
+                "image": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
+                "title": "Source D (Visual): Gustave Doré, Crowded Wentworth Street, Whitechapel (1872)",
+                "caption": "Gustave Doré’s engraving of Wentworth Street, Whitechapel (1872), showing packed pavements, street traders, and upper-floor lookouts.",
+                "citation": "Gustave Doré, Crowded Wentworth Street, Whitechapel (1872)",
+                "provenance": "Gustave Doré, Crowded Wentworth Street, Whitechapel (1872)",
+                "teacher_notes": {
+                  "source_context": "Gustave Doré’s engraving of Wentworth Street, Whitechapel (1872), showing packed pavements, street traders, and upper-floor lookouts. Class Discussion: What key detail in Source D raises a question that requires cross-checking with another contemporary archival record?"
+                },
+                "source_context": "Gustave Doré’s engraving of Wentworth Street, Whitechapel (1872), showing packed pavements, street traders, and upper-floor lookouts. Class Discussion: What key detail in Source D raises a question that requires cross-checking with another contemporary archival record?"
               }
             ]
           }
@@ -27975,11 +28173,11 @@
         "tariff": "4m Features + 8m Utility + 4m Follow-Up",
         "questions": [
           {
-            "tariff": "4 marks",
+            "tariff": "6 marks",
             "type": "features_4m",
-            "marks": 4,
+            "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks]",
+            "question": "Q1. Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]",
             "features": [
               {
                 "name": "CID Investigative Policing Techniques in 1888",
@@ -27988,11 +28186,15 @@
               {
                 "name": "The Whitechapel Vigilance Committee (1888)",
                 "answer": "One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work."
+              },
+              {
+                "name": "Met Police vs City Police Rivalry",
+                "answer": "One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it."
               }
             ],
             "prompt": "Develop both features with crisp 1888 facts: (a) Inspector Abberline, 80,000 handbills, 2,000+ lodging-house interviews, sketches & Miller’s Court photographs; (b) George Lusk, 10 Sept 1888, private reward & night patrols.",
             "examiner_tip": "Two sentences per part (1 clear feature + 1 specific Whitechapel fact) secures 4/4 cleanly!",
-            "model": "<p>One feature of <strong>CID investigative techniques</strong> in 1888 was large-scale witness canvassing and visual recording led by Inspector Frederick Abberline. Lacking fingerprinting, detectives distributed 80,000 house-to-house handbills, interviewed over 2,000 lodging-house residents, followed up coroners’ post-mortems at hospitals and slaughterhouses, and took crime-scene sketches and photographs of Miller’s Court.<br><br>One feature of the <strong>Whitechapel Vigilance Committee</strong> was that local businessmen chaired by builder George Lusk founded it on 10 September 1888 because Home Secretary Henry Matthews refused an official reward. Members funded their own reward posters and hired private night watchmen with whistles and galoshes, inadvertently hampering police surveillance with noisy patrols and false leads.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of CID investigative techniques under Inspector Frederick Abberline was extensive ground-level enquiry without modern forensics: detectives distributed 80,000 house-to-house handbills, conducted over 2,000 lodging-house interviews, checked hospitals and slaughterhouses after coroners’ post-mortems, and took crime-scene sketches and photographs at Miller’s Court.</p><p><strong>1(b) [2/2]:</strong> One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work.</p><p><strong>1(c) [2/2]:</strong> One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Clear Characteristic + 1 Specific Fact) • 5m",
               "button_label": "Sentence Starters",
@@ -28006,37 +28208,31 @@
               ]
             },
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Simple Statement",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 (General)",
-                "text": "<p>CID detectives interviewed witnesses to find Jack the Ripper. The Whitechapel Vigilance Committee was local men patrolling the streets.</p>",
-                "verdict": "AO1 (1–2 marks). Valid basic statements lacking supporting 1888 evidence."
+              "tier_3m": {
+                "title": "3/6 Features Only (1+1+1)",
+                "score": "3 / 6 Marks",
+                "level": "1 Mark per Sub-Question (Feature Identified Only)",
+                "text": "<p><strong>1(a) [1/2]:</strong> Identifies CID Investigative Policing Techniques in 1888 without adding supporting historical detail.</p><p><strong>1(b) [1/2]:</strong> Identifies The Whitechapel Vigilance Committee (1888) without adding supporting historical detail.</p><p><strong>1(c) [1/2]:</strong> Identifies Met Police vs City Police Rivalry without adding supporting historical detail.</p>",
+                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
               },
-              "tier_2m": {
-                "title": "2/4 One Feature Detailed",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Partial)",
-                "text": "<p>One feature of CID techniques was Inspector Abberline distributing 80,000 handbills, taking crime-scene photographs and sketches, and interviewing lodging houses. Another feature was businessmen patrolling Whitechapel.</p>",
-                "verdict": "AO1 (2 marks). Full 2/2 on CID techniques; add George Lusk, 10 September 1888, and private reward offers for 4/4."
-              },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of <strong>CID investigative techniques</strong> in 1888 was large-scale witness canvassing and visual recording led by Inspector Frederick Abberline. Lacking fingerprinting, detectives distributed 80,000 house-to-house handbills, interviewed over 2,000 lodging-house residents, followed up coroners’ post-mortems at hospitals and slaughterhouses, and took crime-scene sketches and photographs of Miller’s Court.<br><br>One feature of the <strong>Whitechapel Vigilance Committee</strong> was that local businessmen chaired by builder George Lusk founded it on 10 September 1888 because Home Secretary Henry Matthews refused an official reward. Members funded their own reward posters and hired private night watchmen with whistles and galoshes, inadvertently hampering police surveillance with noisy patrols and false leads.</p>",
-                "verdict": "AO1 (4 marks). Precise, well-developed historical detail on both features."
+              "tier_6m": {
+                "title": "6/6 Full Marks ★",
+                "score": "6 / 6 Marks",
+                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of CID investigative techniques under Inspector Frederick Abberline was extensive ground-level enquiry without modern forensics: detectives distributed 80,000 house-to-house handbills, conducted over 2,000 lodging-house interviews, checked hospitals and slaughterhouses after coroners’ post-mortems, and took crime-scene sketches and photographs at Miller’s Court.</p><p><strong>1(b) [2/2]:</strong> One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work.</p><p><strong>1(c) [2/2]:</strong> One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it.</p>",
+                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 18 (Key Topic 5 Booklet (20p))"
+            "workbook_badge": "In Printed Workbook • Page 18",
+            "qCode": "1(a)–(c)"
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17–Page 18 (Key Topic 5 Booklet (20p))",
+            "workbook_badge": "In Printed Workbook • Pages 17–18",
             "question": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into why the police failed to catch ‘Jack the Ripper’ in 1888? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "Met Police Householder Handbill (30 Sept 1888) + Red-Ink \"Dear Boss\" Letter (25 Sept 1888)",
@@ -28126,73 +28322,141 @@
           },
           {
             "tariff": "4 marks",
-            "type": "followup_4m",
             "marks": 4,
+            "qCode": "2(b)(i)",
+            "type": "followup_4m",
             "inWorkbook": true,
-            "sourceBadge": "SOURCE A",
-            "question": "Q2(b). Study Source A. How could you follow up Source A to find out more about how CID detectives investigated public tip-offs in Whitechapel after 30 September 1888? In your answer, you must give the question you would ask and the type of source you would use. [4 marks]",
-            "followup_table": {
-              "detail": "\"Should you know of any person to whom suspicion is attached, you are earnestly requested to communicate at once with the nearest Police Station.\" (30th September, 1888)",
-              "question": "How many suspect tip-offs from Whitechapel residents were investigated and cleared by Inspector Abberline’s CID team after the 80,000 handbills were distributed?",
-              "source_type": "Scotland Yard CID records of crimes and police investigations (National Archives MEPO 3 witness statements and Inspector Abberline’s suspect inquiry reports, October–November 1888).",
-              "how_helps": "Confidential MEPO 3 CID reports record every named local suspect reported after the handbill, how detectives checked their alibis at lodging houses or workplaces, and why each lead was eliminated."
-            },
-            "prompt": "Link (1) Source A’s appeal to report local suspects -> (2) Question on how many public tip-offs CID investigated/eliminated -> (3) Scotland Yard CID investigation records (MEPO 3) -> (4) How MEPO 3 alibi logs answer your question.",
-            "examiner_tip": "Avoid Old Bailey trial records here (since Jack the Ripper was never tried!)—select Scotland Yard CID investigation files (MEPO 3) or Leman Street H Division suspect books! Never write \"the internet\", \"a textbook\", or a generic \"diary from 1888\" (0 marks)—name specific archives such as H Division / MEPO 3 records, Charles Booth’s survey, lodging house registers, The Jewish Chronicle, or the East London Observer.",
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong><br>\"Should you know of any person to whom suspicion is attached, you are earnestly requested to communicate at once with the nearest Police Station.\"<br><br><strong>Question I would ask:</strong><br>How many public tip-offs against local Whitechapel suspects did CID detectives investigate—and how were their alibis checked—after 30 September 1888?<br><br><strong>What type of source I could use:</strong><br>Records of crimes and police investigations from Scotland Yard CID (National Archives MEPO 3 reports compiled by Inspector Frederick Abberline).<br><br><strong>How this might help answer my question:</strong><br>Confidential MEPO 3 detective files log every suspect reported at police stations in response to the 80,000 handbills and record the house-to-house interviews used to verify or eliminate their alibis.</p>",
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about the medical evidence recorded at Whitechapel inquests in 1888? [4 marks]",
+            "sourceBadge": "SOURCE C",
+            "sourceSubtitle": "Dr George Bagster Phillips at Annie Chapman’s Inquest",
+            "followUpParts": [
+              "\"The post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife.\"",
+              "Did other police surgeons and doctors at the 1888 Whitechapel inquests agree with Dr Phillips that the killer possessed surgical skill?",
+              "Coroner Wynne Baxter’s official inquest depositions and Dr Thomas Bond’s post-mortem report on Mary Jane Kelly (National Archives MEPO 3/140–3153).",
+              "Comparing Dr Phillips’s testimony with Dr Thomas Bond’s later autopsy notes tests whether forensic medical opinion stayed consistent across the 1888 murders."
+            ],
+            "model": "<p><strong>Detail in Source C that I would follow up:</strong><br>\"The post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife.\"<br><br><strong>Question I would ask:</strong><br>Did other police surgeons and doctors at the 1888 Whitechapel inquests agree with Dr Phillips that the killer possessed surgical skill?<br><br><strong>Type of source I could use:</strong><br>Coroner Wynne Baxter’s official inquest depositions and Dr Thomas Bond’s post-mortem report on Mary Jane Kelly (National Archives MEPO 3/140–3153).<br><br><strong>How this might help answer my question:</strong><br>Comparing Dr Phillips’s testimony with Dr Thomas Bond’s later autopsy notes tests whether forensic medical opinion stayed consistent across the 1888 murders.</p>",
             "scaffolding": {
-              "acronym": "1 Quote/Detail + 1 Targeted Question + 1 Relevant Archive + 1 Explanation • 5m",
-              "button_label": "Follow-Up Starters",
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "Detail in Source A that I would follow up: \"Should you know of any person to whom suspicion is attached...\"",
-                "Question I would ask: How many public tip-offs did Inspector Abberline’s CID team investigate after 30 September 1888?",
-                "What type of source I could use: Scotland Yard CID records of crimes and police investigations (MEPO 3)...",
-                "How this might help answer my question: These confidential CID files log every reported suspect and alibi check..."
+                "Detail in Source C that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
               ]
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/4 Wrong Archive Trap",
+                "title": "1/4 Detail Only",
                 "score": "1 / 4 Marks",
-                "level": "Level 1 (Mismatched Source)",
-                "text": "<p>Detail: \"Women were murdered in or near Whitechapel.\"<br>Question: Who murdered the women?<br>Source: Old Bailey trial records.</p>",
-                "verdict": "AO3 (1 mark). Classic trap: unanswerable question + Old Bailey never tried Jack the Ripper because no suspect was prosecuted!"
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source C:</strong> \"The post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife.\"</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
               },
               "tier_2m": {
-                "title": "2/4 Partial",
+                "title": "2/4 Detail + Question",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Two Elements)",
-                "text": "<p>Detail: \"communicate at once with the nearest Police Station.\"<br>Question: Did Whitechapel residents give useful leads to the police after reading the handbill?<br>Source: London newspapers.</p>",
-                "verdict": "AO3 (2 marks). Valid detail and question, but newspapers did not hold confidential CID suspect alibi checks (use MEPO 3 police investigation files)."
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source C:</strong> \"The post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife.\"<br><strong>Question:</strong> Did other police surgeons and doctors at the 1888 Whitechapel inquests agree with Dr Phillips that the killer possessed surgical skill?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
-                "level": "Level 2 Top (Pearson Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p><strong>Detail in Source A that I would follow up:</strong><br>\"Should you know of any person to whom suspicion is attached, you are earnestly requested to communicate at once with the nearest Police Station.\"<br><br><strong>Question I would ask:</strong><br>How many public tip-offs against local Whitechapel suspects did CID detectives investigate—and how were their alibis checked—after 30 September 1888?<br><br><strong>What type of source I could use:</strong><br>Records of crimes and police investigations from Scotland Yard CID (National Archives MEPO 3 reports compiled by Inspector Frederick Abberline).<br><br><strong>How this might help answer my question:</strong><br>Confidential MEPO 3 detective files log every suspect reported at police stations in response to the 80,000 handbills and record the house-to-house interviews used to verify or eliminate their alibis.</p>",
-                "verdict": "AO3 (4 marks). Textbook follow-up selecting the exact prescribed national CID archive (MEPO 3)."
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source C that I would follow up:</strong><br>\"The post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife.\"<br><br><strong>Question I would ask:</strong><br>Did other police surgeons and doctors at the 1888 Whitechapel inquests agree with Dr Phillips that the killer possessed surgical skill?<br><br><strong>Type of source I could use:</strong><br>Coroner Wynne Baxter’s official inquest depositions and Dr Thomas Bond’s post-mortem report on Mary Jane Kelly (National Archives MEPO 3/140–3153).<br><br><strong>How this might help answer my question:</strong><br>Comparing Dr Phillips’s testimony with Dr Thomas Bond’s later autopsy notes tests whether forensic medical opinion stayed consistent across the 1888 murders.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
               }
             },
-            "workbook_badge": "In Printed Workbook • Page 19 (Key Topic 5 Booklet (20p))",
-            "followUpParts": [
-              "\"Should you know of any person to whom suspicion is attached, you are earnestly requested to communicate at once with the nearest Police Station.\"",
-              "How many public tip-offs against local Whitechapel suspects did CID detectives investigate—and how were their alibis checked—after 30 September 1888?",
-              "Records of crimes and police investigations from Scotland Yard CID (National Archives MEPO 3 reports compiled by Inspector Frederick Abberline).",
-              "Confidential MEPO 3 detective files log every suspect reported at police stations in response to the 80,000 handbills and record the house-to-house interviews used to verify or eliminate their alibis."
-            ],
             "sources": [
               {
-                "id": "cp_l5_4_wb_source_a",
-                "letter": "A",
-                "type": "visual",
-                "title": "Source A: Metropolitan Police House-to-House Handbill — \"POLICE NOTICE. TO THE OCCUPIER.\" (30 September 1888)",
-                "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
-                "caption": "Original printed Metropolitan Police handbill (\"POLICE NOTICE. TO THE OCCUPIER.\", 30th September 1888): 80,000 copies were delivered door-to-door across Whitechapel appealing for suspicion against local residents.",
-                "citation": "The National Archives, Kew, MEPO 3/140 (Crown Copyright Expired / Public Domain).",
-                "provenance_clue": "Official Metropolitan Police Office leaflet distributed in 80,000 copies on the day of the 30 September 1888 double murder; proves how urgently CID detectives appealed to neighbours for tips because they lacked forensic tools, yet shows police could not name any prime suspect."
+                "id": "cp_lesson_5_4_wb_src_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
+                "content": "“Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: ‘The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.’”",
+                "citation": "Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
+                "provenance": "Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+              }
+            ]
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "2(b)(ii)",
+            "type": "followup_4m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "workbook_source": "4p_extra",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how local citizens challenged police leadership and funded private patrols in 1888? [4 marks]",
+            "sourceBadge": "SOURCE D",
+            "sourceSubtitle": "George Lusk, Whitechapel Vigilance Committee Petition",
+            "followUpParts": [
+              "\"Our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night.\"",
+              "Why did Home Secretary Henry Matthews reject the Vigilance Committee’s reward demand, and how did CID react to its private patrols?",
+              "Home Office correspondence files (National Archives HO 144/221) and Inspector Abberline’s CID letters on the Whitechapel Vigilance Committee (MEPO 3).",
+              "HO 144 files contain Home Secretary Matthews’s official refusal letters and police reports on whether Lusk’s night watchmen helped or hindered detective work."
+            ],
+            "model": "<p><strong>Detail in Source D that I would follow up:</strong><br>\"Our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night.\"<br><br><strong>Question I would ask:</strong><br>Why did Home Secretary Henry Matthews reject the Vigilance Committee’s reward demand, and how did CID react to its private patrols?<br><br><strong>Type of source I could use:</strong><br>Home Office correspondence files (National Archives HO 144/221) and Inspector Abberline’s CID letters on the Whitechapel Vigilance Committee (MEPO 3).<br><br><strong>How this might help answer my question:</strong><br>HO 144 files contain Home Secretary Matthews’s official refusal letters and police reports on whether Lusk’s night watchmen helped or hindered detective work.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Linked Question + Specific Archival Source + How It Helps • 5m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Detail in Source D that I would follow up: ...",
+                "Question I would ask: ...",
+                "Type of source I could use: ...",
+                "How this might help answer my question: ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Detail Only",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Single Element)",
+                "text": "<p><strong>Detail in Source D:</strong> \"Our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night.\"</p>",
+                "verdict": "AO3 (1/4 marks). Selects a relevant detail from the source but omits a linked enquiry question, specific archival source, and justification."
+              },
+              "tier_2m": {
+                "title": "2/4 Detail + Question",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (Generic Source)",
+                "text": "<p><strong>Detail in Source D:</strong> \"Our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night.\"<br><strong>Question:</strong> Why did Home Secretary Henry Matthews reject the Vigilance Committee’s reward demand, and how did CID react to its private patrols?<br><strong>Type of source:</strong> A history textbook or newspaper.</p>",
+                "verdict": "AO3 (2/4 marks). Strong linked detail and question, but the source type is too generic to earn marks 3 and 4."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (4-Step Linked Enquiry)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>Detail in Source D that I would follow up:</strong><br>\"Our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night.\"<br><br><strong>Question I would ask:</strong><br>Why did Home Secretary Henry Matthews reject the Vigilance Committee’s reward demand, and how did CID react to its private patrols?<br><br><strong>Type of source I could use:</strong><br>Home Office correspondence files (National Archives HO 144/221) and Inspector Abberline’s CID letters on the Whitechapel Vigilance Committee (MEPO 3).<br><br><strong>How this might help answer my question:</strong><br>HO 144 files contain Home Secretary Matthews’s official refusal letters and police reports on whether Lusk’s night watchmen helped or hindered detective work.</p>",
+                "verdict": "AO3 (4/4 marks). Every step links tightly from a concrete detail in the source to a specific contemporary archival record and a clear explanation of how it answers the enquiry."
+              }
+            },
+            "sources": [
+              {
+                "id": "cp_lesson_5_4_wb_src_d",
+                "letter": "D",
+                "type": "written",
+                "title": "Source D: From George Lusk, Whitechapel Vigilance Committee Petition (September 1888)",
+                "content": "“We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night to guard our wives and daughters.”",
+                "citation": "George Lusk, Whitechapel Vigilance Committee Petition (September 1888)",
+                "provenance": "George Lusk, Whitechapel Vigilance Committee Petition (September 1888)",
+                "teacher_notes": {
+                  "source_context": "Contemporary primary extract from George Lusk, Whitechapel Vigilance Committee Petition (September 1888). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                },
+                "source_context": "Contemporary primary extract from George Lusk, Whitechapel Vigilance Committee Petition (September 1888). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
             ]
           }
